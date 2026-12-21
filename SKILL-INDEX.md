@@ -28,3 +28,7 @@
 
 ## 卢梭《社会契约论与论说》
 - [书目索引：18 个原著 Skill + 5 个跨书目 Skill](books/rousseau-social-contract-discourses/SKILL-INDEX.md)
+
+
+## 康德《纯粹理性批判》
+- [书目索引：20 个原著 Skill + 6 个跨书目 Skill](books/kant-critique-of-pure-reason/SKILL-INDEX.md)
