@@ -49,6 +49,16 @@
 
 首轮包含 18 个原著 Skill 和 5 个跨书目 Skill。注意该底本为 William Wallace 英译的《哲学全书》逻辑学部分，并非《逻辑科学》两卷本的完整翻译。
 
+
+### 黑格尔《精神哲学》
+- [书目说明](books/hegel-philosophy-of-mind/README.md)
+- [整体理论框架](books/hegel-philosophy-of-mind/FRAMEWORK.md)
+- [原书结构与版本说明](books/hegel-philosophy-of-mind/BOOKS.md)
+- [25 个 Skill 索引](books/hegel-philosophy-of-mind/SKILL-INDEX.md)
+- [来源与质量审计](books/hegel-philosophy-of-mind/audits/source-and-quality-audit.md)
+
+首轮包含 20 个原著 Skill 和 5 个跨书目 Skill。底本为 William Wallace 1894 年英译本；译者明确说明省略编辑者附加的 *Zusätze*，并附有五篇译者导论文章，均已与黑格尔正文区分。
+
 ## 方法原则
 
 1. 原著解释与当代操作化分开。
