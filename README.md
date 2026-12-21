@@ -22,6 +22,15 @@
 
 首轮包含 14 个康德原著 Skill 和 4 个跨书目 Skill。
 
+### 康德《论心灵的力量》
+- [书目说明](books/kant-power-of-mind-dietetics/README.md)
+- [理论框架](books/kant-power-of-mind-dietetics/FRAMEWORK.md)
+- [原书结构与文本分层](books/kant-power-of-mind-dietetics/BOOKS.md)
+- [13 个 Skill 索引](books/kant-power-of-mind-dietetics/SKILL-INDEX.md)
+- [来源与质量审计](books/kant-power-of-mind-dietetics/audits/source-and-quality-audit.md)
+
+首轮包含 10 个原著 Skill 和 3 个跨书目 Skill。
+
 ## 方法原则
 
 1. 原著解释与当代操作化分开。
