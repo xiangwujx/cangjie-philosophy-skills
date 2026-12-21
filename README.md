@@ -40,6 +40,15 @@
 
 首轮包含 19 个原著 Skill 和 4 个跨书目 Skill。
 
+### 黑格尔《逻辑学》（《哲学全书》逻辑学部分）
+- [书目说明](books/hegel-logic/README.md)
+- [理论框架](books/hegel-logic/FRAMEWORK.md)
+- [原书结构与版本说明](books/hegel-logic/BOOKS.md)
+- [23 个 Skill 索引](books/hegel-logic/SKILL-INDEX.md)
+- [来源与质量审计](books/hegel-logic/audits/source-and-quality-audit.md)
+
+首轮包含 18 个原著 Skill 和 5 个跨书目 Skill。注意该底本为 William Wallace 英译的《哲学全书》逻辑学部分，并非《逻辑科学》两卷本的完整翻译。
+
 ## 方法原则
 
 1. 原著解释与当代操作化分开。
