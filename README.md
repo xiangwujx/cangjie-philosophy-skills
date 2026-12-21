@@ -114,3 +114,13 @@
 - [来源与质量审计](books/mill-utilitarianism/audits/source-and-quality-audit.md)
 
 底本为 1879 年第七版重印文本（Project Gutenberg #11224）。本项目重点覆盖最大幸福原则、快乐的质差异、道德制裁、终极目的证明，以及正义、权利和安全的关系。
+
+
+### 密尔《论自由》
+- [项目说明](books/mill-on-liberty/README.md)
+- [整体理论框架](books/mill-on-liberty/FRAMEWORK.md)
+- [原书结构与版本说明](books/mill-on-liberty/BOOKS.md)
+- [24 个 Skill 索引（18 个原著 + 6 个跨书目）](books/mill-on-liberty/SKILL-INDEX.md)
+- [来源与质量审计](books/mill-on-liberty/audits/source-and-quality-audit.md)
+
+底本为 Project Gutenberg #34901 英文电子文本；已将 W. L. Courtney 导论与密尔正文分层，覆盖伤害原则、思想自由、个性发展、社会权威边界及制度应用。
