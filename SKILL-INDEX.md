@@ -32,3 +32,7 @@
 
 ## 康德《纯粹理性批判》
 - [书目索引：20 个原著 Skill + 6 个跨书目 Skill](books/kant-critique-of-pure-reason/SKILL-INDEX.md)
+
+
+## 卢梭《爱弥儿》
+- [书目索引：19 个原著 Skill + 5 个跨书目 Skill](books/rousseau-emile/SKILL-INDEX.md)
