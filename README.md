@@ -134,3 +134,13 @@
 - [来源与质量审计](books/mill-system-of-logic/audits/source-and-quality-audit.md)
 
 底本为 1882 年第八版英文文本（Project Gutenberg #27942）。项目覆盖语言与命题、推理、归纳、因果与实验方法、科学解释、谬误及道德科学方法。
+
+
+### 密尔《政治经济学原理》（Laughlin 删节编订本）
+- [项目说明](books/mill-principles-of-political-economy/README.md)
+- [整体理论框架](books/mill-principles-of-political-economy/FRAMEWORK.md)
+- [原书结构与版本说明](books/mill-principles-of-political-economy/BOOKS.md)
+- [26 个 Skill 索引](books/mill-principles-of-political-economy/SKILL-INDEX.md)
+- [来源与质量审计](books/mill-principles-of-political-economy/audits/source-and-quality-audit.md)
+
+底本为 Project Gutenberg #30107，J. Laurence Laughlin 1884 年删节编订本。严格区分密尔原文、编者增补、改写与删节，不将其视为完整原著。
