@@ -95,3 +95,12 @@
 - [来源与质量审计](books/kant-critique-of-pure-reason/audits/source-and-quality-audit.md)
 
 首轮包含 20 个原著 Skill 和 6 个跨书目 Skill。底本为 J. M. D. Meiklejohn 英译本（Project Gutenberg #4280）；已特别标记 1781 A 版与 1787 B 版校勘限制。
+
+### 卢梭《爱弥儿》
+- [项目说明](books/rousseau-emile/README.md)
+- [整体理论框架](books/rousseau-emile/FRAMEWORK.md)
+- [原书结构与版本说明](books/rousseau-emile/BOOKS.md)
+- [24 个 Skill 索引（19 个原著 + 5 个跨书目）](books/rousseau-emile/SKILL-INDEX.md)
+- [来源与质量审计](books/rousseau-emile/audits/source-and-quality-audit.md)
+
+首轮包含 19 个原著 Skill 和 5 个跨书目 Skill。底本为 Barbara Foxley 英译本（Project Gutenberg #5427）；已标明英译本校勘限制及第五卷性别教育论述的批判边界。
