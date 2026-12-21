@@ -2,7 +2,7 @@
 
 底本：John Stuart Mill, *Utilitarianism*, Seventh Edition, London: Longmans, Green, and Co., 1879；Project Gutenberg #11224。
 
-## 原著 Skill（16）
+## 原著 Skill（17）
 1. [道德标准与实践规则的层级区分](skills/moral-criterion-and-practical-rules.md) — Chapter I
 2. [最大幸福原则](skills/greatest-happiness-principle.md) — Chapter II
 3. [快乐的质与量](skills/pleasure-quality-distinction.md) — Chapter II
@@ -29,4 +29,4 @@
 5. [密尔与卢梭：个人幸福、共同利益与政治共同体](cross-book/mill-rousseau-general-will.md)
 6. [密尔正义论与现代权利理论：效用基础的压力测试](cross-book/mill-justice-rights-institutions.md)
 
-说明：本轮实际创建 17 个原著 Skill 文件（索引按 17 项列出），另有 6 个跨书目 Skill。
+说明：本轮共创建 17 个原著 Skill 和 6 个跨书目 Skill，合计 23 个。
