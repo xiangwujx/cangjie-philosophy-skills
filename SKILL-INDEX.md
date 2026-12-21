@@ -52,3 +52,7 @@
 
 ## 密尔《政治经济学原理》（Laughlin 删节编订本）
 - [书目索引：20 个主题 Skill + 6 个跨书目 Skill](books/mill-principles-of-political-economy/SKILL-INDEX.md)
+
+
+## 洛克《教育漫谈》
+- [书目索引：18 个原著主题 Skill + 6 个跨书目 Skill](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
