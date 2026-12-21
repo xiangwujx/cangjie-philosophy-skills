@@ -40,3 +40,7 @@
 
 ## 密尔《功利主义》
 - [书目索引：17 个原著 Skill + 6 个跨书目 Skill](books/mill-utilitarianism/SKILL-INDEX.md)
+
+
+## 密尔《论自由》
+- [书目索引：18 个原著 Skill + 6 个跨书目 Skill](books/mill-on-liberty/SKILL-INDEX.md)
