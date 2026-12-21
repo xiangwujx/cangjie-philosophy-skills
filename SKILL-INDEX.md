@@ -1,7 +1,10 @@
 # 仓颉哲学 Skill 总索引
 
 ## 康德《判断力批判》
+- [书目索引：13 个原著 Skill + 4 个跨书目 Skill](books/kant-critique-of-judgement/SKILL-INDEX.md)
 
-本书目首轮 17 个 Skill：13 个康德原著 Skill、4 个跨书目方法论 Skill。
+## 康德《实践理性批判》
+- [书目索引：14 个原著 Skill + 4 个跨书目 Skill](books/kant-critique-of-practical-reason/SKILL-INDEX.md)
 
-详见 [完整索引](books/kant-critique-of-judgement/SKILL-INDEX.md)。
+## 使用说明
+按具体研究问题调用对应书目的原著 Skill；需要比较两部著作时，再调用相应跨书目 Skill。不可用跨书目概括替代原著的逐章论证。
