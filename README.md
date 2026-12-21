@@ -11,4 +11,21 @@
 - [17 个 Skill 索引](books/kant-critique-of-judgement/SKILL-INDEX.md)
 - [来源与质量审计](books/kant-critique-of-judgement/audits/source-and-quality-audit.md)
 
-首轮蒸馏包含 13 个原著方法论 Skill 和 4 个跨书目 Skill。康德与惠威尔、奥肯的理论立场保持区分。
+首轮包含 13 个康德原著 Skill 和 4 个跨书目 Skill。
+
+### 康德《实践理性批判》
+- [书目说明](books/kant-critique-of-practical-reason/README.md)
+- [理论框架](books/kant-critique-of-practical-reason/FRAMEWORK.md)
+- [原书结构](books/kant-critique-of-practical-reason/BOOKS.md)
+- [18 个 Skill 索引](books/kant-critique-of-practical-reason/SKILL-INDEX.md)
+- [来源与质量审计](books/kant-critique-of-practical-reason/audits/source-and-quality-audit.md)
+
+首轮包含 14 个康德原著 Skill 和 4 个跨书目 Skill。
+
+## 方法原则
+
+1. 原著解释与当代操作化分开。
+2. 每个 Skill 标明文本锚点、触发场景、执行步骤和适用边界。
+3. 跨传统比较保留概念差异，不以相似性代替理论同一性。
+4. 重要结论必须能回溯原著论证和证据。
+5. 允许反例、修正和版本迭代。
