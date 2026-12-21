@@ -2,7 +2,7 @@
 
 底本：Jean-Jacques Rousseau, *Emile*, trans. Barbara Foxley, Project Gutenberg #5427（用户上传 EPUB）。
 
-## 原著 Skill（18）
+## 原著 Skill（19）
 1. [natural-development-sequence](skills/natural-development-sequence.md) — 自然发展顺序
 2. [negative-education](skills/negative-education.md) — 消极教育
 3. [nature-society-tension](skills/nature-society-tension.md) — 自然人与社会人张力审查
