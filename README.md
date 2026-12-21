@@ -124,3 +124,13 @@
 - [来源与质量审计](books/mill-on-liberty/audits/source-and-quality-audit.md)
 
 底本为 Project Gutenberg #34901 英文电子文本；已将 W. L. Courtney 导论与密尔正文分层，覆盖伤害原则、思想自由、个性发展、社会权威边界及制度应用。
+
+
+### 密尔《逻辑学体系：演绎与归纳》
+- [项目说明](books/mill-system-of-logic/README.md)
+- [整体理论框架](books/mill-system-of-logic/FRAMEWORK.md)
+- [原书结构与版本说明](books/mill-system-of-logic/BOOKS.md)
+- [28 个 Skill 索引（22 个原著 + 6 个跨书目）](books/mill-system-of-logic/SKILL-INDEX.md)
+- [来源与质量审计](books/mill-system-of-logic/audits/source-and-quality-audit.md)
+
+底本为 1882 年第八版英文文本（Project Gutenberg #27942）。项目覆盖语言与命题、推理、归纳、因果与实验方法、科学解释、谬误及道德科学方法。
