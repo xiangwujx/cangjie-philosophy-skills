@@ -12,5 +12,8 @@
 ## 黑格尔《美术哲学》
 - [书目索引：19 个原著 Skill + 4 个跨书目 Skill](books/hegel-philosophy-of-fine-art/SKILL-INDEX.md)
 
+## 黑格尔《逻辑学》（《哲学全书》逻辑学部分）
+- [书目索引：18 个原著 Skill + 5 个跨书目 Skill](books/hegel-logic/SKILL-INDEX.md)
+
 ## 使用说明
 按具体研究问题调用对应书目的原著 Skill；需要比较不同著作时，再调用相应跨书目 Skill。不可用跨书目概括替代原著的逐章论证。涉及健康与医学主题时，历史文本只作为思想史材料，不构成诊疗建议。
