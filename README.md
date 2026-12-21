@@ -104,3 +104,13 @@
 - [来源与质量审计](books/rousseau-emile/audits/source-and-quality-audit.md)
 
 首轮包含 19 个原著 Skill 和 5 个跨书目 Skill。底本为 Barbara Foxley 英译本（Project Gutenberg #5427）；已标明英译本校勘限制及第五卷性别教育论述的批判边界。
+
+
+### 密尔《功利主义》
+- [项目说明](books/mill-utilitarianism/README.md)
+- [整体理论框架](books/mill-utilitarianism/FRAMEWORK.md)
+- [原书结构与版本说明](books/mill-utilitarianism/BOOKS.md)
+- [23 个 Skill 索引（17 个原著 + 6 个跨书目）](books/mill-utilitarianism/SKILL-INDEX.md)
+- [来源与质量审计](books/mill-utilitarianism/audits/source-and-quality-audit.md)
+
+底本为 1879 年第七版重印文本（Project Gutenberg #11224）。本项目重点覆盖最大幸福原则、快乐的质差异、道德制裁、终极目的证明，以及正义、权利和安全的关系。
