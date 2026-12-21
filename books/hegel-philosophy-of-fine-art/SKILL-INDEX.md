@@ -1,8 +1,8 @@
 # 黑格尔《美术哲学》四卷 Skill 索引
 
-首轮蒸馏共 **21 个 Skill**：17 个原著 Skill + 4 个跨书目 Skill。
+首轮蒸馏共 **23 个 Skill**：19 个原著 Skill + 4 个跨书目 Skill。
 
-## 原著 Skill（17）
+## 原著 Skill（19）
 
 | # | Skill | 主题 |
 |---:|---|---|
@@ -23,6 +23,8 @@
 | 15 | [绘画、图像与主体性](skills/painting-image-and-subjectivity/SKILL.md) | 绘画 |
 | 16 | [音乐、声音与内在性](skills/music-sound-and-inwardness/SKILL.md) | 音乐 |
 | 17 | [诗歌、语言与想象](skills/poetry-language-and-imagination/SKILL.md) | 诗歌 |
+| 18 | [史诗、抒情诗与戏剧的体裁差异](skills/epic-lyric-dramatic-genres/SKILL.md) | 诗歌体裁 |
+| 19 | [艺术媒介、感性材料与表达能力](skills/artistic-medium-and-sensuous-material/SKILL.md) | 媒介理论 |
 
 ## 跨书目 Skill（4）
 
