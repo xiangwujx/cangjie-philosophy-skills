@@ -66,3 +66,13 @@
 3. 跨传统比较保留概念差异，不以相似性代替理论同一性。
 4. 重要结论必须能回溯原著论证和证据。
 5. 允许反例、修正和版本迭代。
+
+
+### 黑格尔《精神现象学》
+- [项目说明](books/hegel-phenomenology-of-spirit/README.md)
+- [理论框架](books/hegel-phenomenology-of-spirit/FRAMEWORK.md)
+- [原书结构与版本说明](books/hegel-phenomenology-of-spirit/BOOKS.md)
+- [26 个 Skill 索引](books/hegel-phenomenology-of-spirit/SKILL-INDEX.md)
+- [来源与质量审计](books/hegel-phenomenology-of-spirit/audits/source-and-quality-audit.md)
+
+首轮包含 20 个原著 Skill 和 6 个跨书目 Skill。底本为1807年德文原著电子文本（Project Gutenberg #6698）。
