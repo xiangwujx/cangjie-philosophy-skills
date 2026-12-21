@@ -16,7 +16,7 @@
 ## 项目结构
 - [整体理论框架](FRAMEWORK.md)
 - [原书结构与版本说明](BOOKS.md)
-- [22 个 Skill 索引](SKILL-INDEX.md)
+- [23 个 Skill 索引](SKILL-INDEX.md)
 - [跨书目比较 Skill](cross-book/)
 - [来源与质量审计](audits/source-and-quality-audit.md)
 
