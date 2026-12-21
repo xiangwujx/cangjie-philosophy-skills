@@ -31,6 +31,15 @@
 
 首轮包含 10 个原著 Skill 和 3 个跨书目 Skill。
 
+### 黑格尔《美术哲学》
+- [四卷书目说明](books/hegel-philosophy-of-fine-art/README.md)
+- [整体理论框架](books/hegel-philosophy-of-fine-art/FRAMEWORK.md)
+- [四卷原书结构](books/hegel-philosophy-of-fine-art/BOOKS.md)
+- [23 个 Skill 索引](books/hegel-philosophy-of-fine-art/SKILL-INDEX.md)
+- [来源与质量审计](books/hegel-philosophy-of-fine-art/audits/source-and-quality-audit.md)
+
+首轮包含 19 个原著 Skill 和 4 个跨书目 Skill。
+
 ## 方法原则
 
 1. 原著解释与当代操作化分开。
