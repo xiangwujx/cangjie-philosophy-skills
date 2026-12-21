@@ -47,4 +47,4 @@
 
 
 ## 密尔《逻辑学体系：演绎与归纳》
-- [书目索引：22 个原著 Skill + 6 个跨书目 Skill](books/mill-system-of-logic/SKILL-INDEX.md)
+- [书目索引：24 个原著 Skill + 6 个跨书目 Skill](books/mill-system-of-logic/SKILL-INDEX.md)
