@@ -144,3 +144,13 @@
 - [来源与质量审计](books/mill-principles-of-political-economy/audits/source-and-quality-audit.md)
 
 底本为 Project Gutenberg #30107，J. Laurence Laughlin 1884 年删节编订本。严格区分密尔原文、编者增补、改写与删节，不将其视为完整原著。
+
+
+### 洛克《教育漫谈》
+- [项目说明](books/locke-some-thoughts-concerning-education/README.md)
+- [整体理论框架](books/locke-some-thoughts-concerning-education/FRAMEWORK.md)
+- [原书结构与版本说明](books/locke-some-thoughts-concerning-education/BOOKS.md)
+- [24 个 Skill 索引：18 个原著 + 6 个跨书目](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
+- [来源与质量审计](books/locke-some-thoughts-concerning-education/audits/source-and-quality-audit.md)
+
+用户上传本为 J. V. Lehtonen 1914 年芬兰文译本；译者导论、洛克正文和注释分层处理。
