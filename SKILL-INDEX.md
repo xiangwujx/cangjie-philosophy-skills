@@ -36,3 +36,7 @@
 
 ## 卢梭《爱弥儿》
 - [书目索引：19 个原著 Skill + 5 个跨书目 Skill](books/rousseau-emile/SKILL-INDEX.md)
+
+
+## 密尔《功利主义》
+- [书目索引：17 个原著 Skill + 6 个跨书目 Skill](books/mill-utilitarianism/SKILL-INDEX.md)
