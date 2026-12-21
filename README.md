@@ -86,3 +86,12 @@
 - [来源与质量审计](books/rousseau-social-contract-discourses/audits/source-and-quality-audit.md)
 
 首轮包含 18 个原著 Skill 和 5 个跨书目 Skill。底本为 G. D. H. Cole 英译本（1920 印本；Project Gutenberg #46333），并将译者导论与卢梭正文分层。
+
+### 康德《纯粹理性批判》
+- [项目说明](books/kant-critique-of-pure-reason/README.md)
+- [整体理论框架](books/kant-critique-of-pure-reason/FRAMEWORK.md)
+- [原书结构与版本说明](books/kant-critique-of-pure-reason/BOOKS.md)
+- [26 个 Skill 索引](books/kant-critique-of-pure-reason/SKILL-INDEX.md)
+- [来源与质量审计](books/kant-critique-of-pure-reason/audits/source-and-quality-audit.md)
+
+首轮包含 20 个原著 Skill 和 6 个跨书目 Skill。底本为 J. M. D. Meiklejohn 英译本（Project Gutenberg #4280）；已特别标记 1781 A 版与 1787 B 版校勘限制。
