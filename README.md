@@ -76,3 +76,13 @@
 - [来源与质量审计](books/hegel-phenomenology-of-spirit/audits/source-and-quality-audit.md)
 
 首轮包含 20 个原著 Skill 和 6 个跨书目 Skill。底本为1807年德文原著电子文本（Project Gutenberg #6698）。
+
+
+### 卢梭《社会契约论与论说》
+- [项目说明](books/rousseau-social-contract-discourses/README.md)
+- [整体理论框架](books/rousseau-social-contract-discourses/FRAMEWORK.md)
+- [原书结构与版本说明](books/rousseau-social-contract-discourses/BOOKS.md)
+- [23 个 Skill 索引](books/rousseau-social-contract-discourses/SKILL-INDEX.md)
+- [来源与质量审计](books/rousseau-social-contract-discourses/audits/source-and-quality-audit.md)
+
+首轮包含 18 个原著 Skill 和 5 个跨书目 Skill。底本为 G. D. H. Cole 英译本（1920 印本；Project Gutenberg #46333），并将译者导论与卢梭正文分层。
