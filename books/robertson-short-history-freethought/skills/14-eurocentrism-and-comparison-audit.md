@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapters II–X；Vol. II, Chapter XXI §8
 tags: [eurocentrism, comparative-civilization, historiography, colonial-critique]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysis, cangjie-robertson-freethought-08-historical-evidence-inference-audit, cangjie-robertson-freethought-16-author-stance-reflexive-audit]
 ---
 
 # 文明比较中的欧洲中心论审计
