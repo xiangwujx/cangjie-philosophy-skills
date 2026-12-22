@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter I §3
 tags: [psychology, belief, doubt, bias, critical-thinking]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-01-terminology-genealogy-audit, cangjie-robertson-freethought-03-intellectual-freedom-ecology, cangjie-robertson-freethought-08-historical-evidence-inference-audit]
 ---
 
 # 信念—怀疑心理对称性审查
