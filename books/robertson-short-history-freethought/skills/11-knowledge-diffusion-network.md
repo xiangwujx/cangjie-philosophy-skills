@@ -58,7 +58,9 @@ related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, 
 
 ## 相关 skills
 
-- composes-with: `03-intellectual-freedom-ecology`\n- composes-with: `05-cross-cultural-contact-analysis`\n- composes-with: `12-multidomain-rationalization-map`
+- composes-with: `03-intellectual-freedom-ecology`
+- composes-with: `05-cross-cultural-contact-analysis`
+- composes-with: `12-multidomain-rationalization-map`
 
 ## 审计信息
 
