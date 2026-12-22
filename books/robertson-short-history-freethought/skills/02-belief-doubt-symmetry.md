@@ -57,7 +57,8 @@ related_skills: [cangjie-robertson-freethought-01-terminology-genealogy-audit, c
 
 ## 相关 skills
 
-- composes-with: `03-intellectual-freedom-ecology`\n- contrasts-with: `08-historical-evidence-inference-audit`
+- composes-with: `03-intellectual-freedom-ecology`
+- contrasts-with: `08-historical-evidence-inference-audit`
 
 ## 审计信息
 
