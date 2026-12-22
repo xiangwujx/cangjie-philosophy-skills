@@ -173,3 +173,13 @@
 - [来源与质量审计](books/freud-general-introduction-to-psychoanalysis/audits/source-and-quality-audit.md)
 
 底本为 G. Stanley Hall 英译本（Project Gutenberg #38219），正文二十八讲，分为错误心理学、梦、神经症一般理论三部分。项目强调原著重建与现代证据审计分层。
+
+
+### J. B. Bury《思想自由史》
+- [项目说明](books/bury-history-of-freedom-of-thought/README.md)
+- [整体理论框架](books/bury-history-of-freedom-of-thought/FRAMEWORK.md)
+- [原书结构与文本边界](books/bury-history-of-freedom-of-thought/BOOKS.md)
+- [15 个 Skill 索引](books/bury-history-of-freedom-of-thought/SKILL-INDEX.md)
+- [来源与质量审计](books/bury-history-of-freedom-of-thought/audits/source-and-quality-audit.md)
+
+首轮包含 15 个原著 Skill，覆盖思想自由概念、压制机制、古代与中世纪制度条件、文艺复兴与宽容、理性主义、科学与经典批判、密尔式规范论证，以及进步史观和欧洲中心论审计。底本为 Project Gutenberg #10684 英文电子文本，正文八章。
