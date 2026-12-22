@@ -212,3 +212,12 @@
 - [来源与质量审计](books/montesquieu-spirit-of-laws/audits/source-and-quality-audit.md)
 
 本项目包含 18 个原著方法论 Skill 和 5 个跨书目研究框架。底本为 Paul Janet 编订的 1892 年法文选本（Project Gutenberg #27573），并明确标注其非完整三十一卷本的版本边界。
+
+### 洛克《政府论》第二篇
+- [项目说明](books/locke-second-treatise/README.md)
+- [整体理论框架](books/locke-second-treatise/FRAMEWORK.md)
+- [原书结构与文本边界](books/locke-second-treatise/BOOKS.md)
+- [21 项 Skill 索引（16 个原著 + 5 个跨书目）](books/locke-second-treatise/SKILL-INDEX.md)
+- [来源与质量审计](books/locke-second-treatise/audits/source-and-quality-audit.md)
+
+底本为 Project Gutenberg #7370 英文原文，依据 1764 年 Hollis 校订版重排，含序言与 §1–§243。项目覆盖自然权利、自然法、财产、同意、政府信托、权力分工、特权、暴政及政府解体。
