@@ -58,7 +58,9 @@ related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-
 
 ## 相关 skills
 
-- composes-with: `08-historical-evidence-inference-audit`\n- composes-with: `14-eurocentrism-and-comparison-audit`\n- composes-with: `15-freedom-progress-causality-audit`
+- composes-with: `08-historical-evidence-inference-audit`
+- composes-with: `14-eurocentrism-and-comparison-audit`
+- composes-with: `15-freedom-progress-causality-audit`
 
 ## 审计信息
 
