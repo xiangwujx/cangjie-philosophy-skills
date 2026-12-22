@@ -57,7 +57,8 @@ related_skills: [cangjie-robertson-freethought-01-terminology-genealogy-audit, c
 
 ## 相关 skills
 
-- composes-with: `01-terminology-genealogy-audit`\n- composes-with: `06-religion-power-institution-audit`
+- composes-with: `01-terminology-genealogy-audit`
+- composes-with: `06-religion-power-institution-audit`
 
 ## 审计信息
 
