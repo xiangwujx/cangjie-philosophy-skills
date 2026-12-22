@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. II, Chapter XXI, Sections 1–8
 tags: [rationalization, science, literature, biblical-criticism, ethics]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-audit, cangjie-robertson-freethought-11-knowledge-diffusion-network, cangjie-robertson-freethought-14-eurocentrism-and-comparison-audit]
 ---
 
 # 多领域理性化路径映射
