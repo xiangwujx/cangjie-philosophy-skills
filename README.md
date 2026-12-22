@@ -203,3 +203,12 @@
 - [来源与质量审计](books/us-constitution-analysis-interpretation/audits/source-and-quality-audit.md)
 
 底本为 Edward S. Corwin 主编、美国国会图书馆立法参考处编制的 1953 年版，判例注释截止 1952 年 6 月 30 日。新增 15 个方法论 Skill，重点覆盖宪法条文与判例解释、联邦制、权力分立、法治、实质性正当程序、联邦部门权限、权利保障与判例演变。
+
+### 孟德斯鸠《论法的精神》
+- [项目说明](books/montesquieu-spirit-of-laws/README.md)
+- [整体理论框架](books/montesquieu-spirit-of-laws/FRAMEWORK.md)
+- [选本结构与版本边界](books/montesquieu-spirit-of-laws/BOOKS.md)
+- [23 个 Skill 索引](books/montesquieu-spirit-of-laws/SKILL-INDEX.md)
+- [来源与质量审计](books/montesquieu-spirit-of-laws/audits/source-and-quality-audit.md)
+
+本项目包含 18 个原著方法论 Skill 和 5 个跨书目研究框架。底本为 Paul Janet 编订的 1892 年法文选本（Project Gutenberg #27573），并明确标注其非完整三十一卷本的版本边界。
