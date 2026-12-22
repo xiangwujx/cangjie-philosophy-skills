@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapters II–III
 tags: [myth, ritual, social-mechanism, anthropology, historical-analysis]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysis, cangjie-robertson-freethought-14-eurocentrism-and-comparison-audit]
 ---
 
 # 神话、恐惧与习俗的社会机制分析
