@@ -3,7 +3,7 @@ name: rationalist-criticism-method
 title: 理性主义对启示与教义的批判方法
 book: J. B. Bury, A History of Freedom of Thought
 source_chapters: ["VI"]
-related_skills: ["historical-biblical-criticism-protocol", "science-theology-conflict-audit", "author-progress-teleology-audit"]
+related_skills: ["historical-biblical-criticism-protocol", "science-theology-conflict-audit", "progress-teleology-audit"]
 tags: ["理性主义", "自然宗教", "启示", "证据批判"]
 ---
 
