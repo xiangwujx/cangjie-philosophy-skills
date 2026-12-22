@@ -56,3 +56,7 @@
 
 ## 洛克《教育漫谈》
 - [书目索引：18 个原著主题 Skill + 6 个跨书目 Skill](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
+
+
+## J. M. Robertson《古今自由思想简史》
+- [书目索引：16 个原著方法论 Skill](books/robertson-short-history-freethought/SKILL-INDEX.md)
