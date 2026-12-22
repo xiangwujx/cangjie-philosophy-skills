@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-02-belief-doubt-symmetry, cangjie
 
 ## 相关 skills
 
-- composes-with: `02-belief-doubt-symmetry`\n- composes-with: `07-heresy-dissent-freethought-distinction`\n- audited-by: `08-historical-evidence-inference-audit`
+- composes-with: `02-belief-doubt-symmetry`
+- composes-with: `07-heresy-dissent-freethought-distinction`
+- audited-by: `08-historical-evidence-inference-audit`
 
 ## 审计信息
 
