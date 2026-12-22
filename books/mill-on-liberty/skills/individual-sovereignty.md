@@ -18,7 +18,7 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 
 ## I — 方法论骨架 (Interpretation)
 
-本 Skill 处理的问题：确定个人在身体、思想、情感和生活选择方面的优先决定权。。其核心操作是：界定选择领域→确认行动者是否具备判断能力→识别是否存在他人权利受损→区分劝告与强制→评估自主决定的责任范围。
+本 Skill 处理的问题：确定个人在身体、思想、情感和生活选择方面的优先决定权。其核心操作是：界定选择领域→确认行动者是否具备判断能力→识别是否存在他人权利受损→区分劝告与强制→评估自主决定的责任范围。
 
 应区分三个层次：
 1. **密尔的文本主张**：原著明确提出的论点。
@@ -93,7 +93,6 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 ## 相关 skills
 - composes-with: `cangjie-mill-on-liberty-harm-principle`
 - contrasts-with: `cangjie-mill-on-liberty-limits-of-social-authority`
-- audited-by: `cangjie-mill-on-liberty-individual-sovereignty`
 
 ## 审计信息
 - **三重验证**：V1 ✓（核对章节锚点与核心论证主题）／V2 ✓（转化为可执行分析程序）／V3 ✓（标明概念边界、例外与时代限制）
