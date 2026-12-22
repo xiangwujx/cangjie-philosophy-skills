@@ -154,3 +154,13 @@
 - [来源与质量审计](books/locke-some-thoughts-concerning-education/audits/source-and-quality-audit.md)
 
 用户上传本为 J. V. Lehtonen 1914 年芬兰文译本；译者导论、洛克正文和注释分层处理。
+
+
+### J. M. Robertson《古今自由思想简史》
+- [项目说明](books/robertson-short-history-freethought/README.md)
+- [整体理论框架](books/robertson-short-history-freethought/FRAMEWORK.md)
+- [两卷结构与文本边界](books/robertson-short-history-freethought/BOOKS.md)
+- [16 个原著 Skill 索引](books/robertson-short-history-freethought/SKILL-INDEX.md)
+- [来源与质量审计](books/robertson-short-history-freethought/audits/source-and-quality-audit.md)
+
+本项目以用户上传的第三版修订扩充两卷本为底本，首轮形成 16 个原著方法论 Skill，重点覆盖术语谱系、信念与怀疑、思想自由条件、跨文化接触、制度分析、历史证据、知识传播、多领域理性化及作者立场审计。
