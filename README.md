@@ -183,3 +183,13 @@
 - [来源与质量审计](books/bury-history-of-freedom-of-thought/audits/source-and-quality-audit.md)
 
 首轮包含 15 个原著 Skill，覆盖思想自由概念、压制机制、古代与中世纪制度条件、文艺复兴与宽容、理性主义、科学与经典批判、密尔式规范论证，以及进步史观和欧洲中心论审计。底本为 Project Gutenberg #10684 英文电子文本，正文八章。
+
+
+### 《墨子》
+- [项目说明](books/mozi/README.md)
+- [整体方法论框架](books/mozi/FRAMEWORK.md)
+- [底本与篇章结构](books/mozi/BOOKS.md)
+- [16 个原著 Skill 索引](books/mozi/SKILL-INDEX.md)
+- [来源与质量审计](books/mozi/audits/source-and-quality-audit.md)
+
+首轮包含 16 个原著方法论 Skill，覆盖兼爱、非攻、尚贤、尚同、节用、天志、非命、修身、墨辩、类推审计、公输与城守伦理，并设置文本层累与归属审计。底本为 Project Gutenberg #24240 中文 EPUB；篇章归属与成书层次保留待考。
