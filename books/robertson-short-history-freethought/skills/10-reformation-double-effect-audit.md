@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapters XI–XIII
 tags: [reformation, political-history, religious-freedom, institutional-change]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-06-religion-power-institution-audit, cangjie-robertson-freethought-07-heresy-dissent-freethought-distinction, cangjie-robertson-freethought-08-historical-evidence-inference-audit]
 ---
 
 # 宗教改革的双重效应审查
