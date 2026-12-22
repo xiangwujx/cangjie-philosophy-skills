@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter I §3；Vol. II, Conclusion
 tags: [causality, progress, freedom, social-theory, historical-analysis]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, cangjie-robertson-freethought-09-periodization-and-change-mechanism, cangjie-robertson-freethought-16-author-stance-reflexive-audit]
 ---
 
 # 思想自由与社会进步因果审查
