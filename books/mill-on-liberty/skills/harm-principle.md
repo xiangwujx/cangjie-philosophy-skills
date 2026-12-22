@@ -18,7 +18,7 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 
 ## I — 方法论骨架 (Interpretation)
 
-本 Skill 处理的问题：判断社会或国家何时可以正当地对个人施加强制。。其核心操作是：界定行为主体与受影响者→区分自涉行为和涉他行为→确认是否存在可识别的他人伤害→检验因果与风险证据→比较强制与非强制手段→说明限制的必要边界。
+本 Skill 处理的问题：判断社会或国家何时可以正当地对个人施加强制。其核心操作是：界定行为主体与受影响者→区分自涉行为和涉他行为→确认是否存在可识别的他人伤害→检验因果与风险证据→比较强制与非强制手段→说明限制的必要边界。
 
 应区分三个层次：
 1. **密尔的文本主张**：原著明确提出的论点。
@@ -91,7 +91,6 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 - 自由不等于任性；社会批评不等于强制；冒犯不自动等于伤害；允许表达不等于认可表达内容；保护个人不自动授权家长主义。
 
 ## 相关 skills
-- composes-with: `cangjie-mill-on-liberty-harm-principle`
 - contrasts-with: `cangjie-mill-on-liberty-limits-of-social-authority`
 - audited-by: `cangjie-mill-on-liberty-individual-sovereignty`
 
