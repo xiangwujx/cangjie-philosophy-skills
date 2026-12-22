@@ -58,7 +58,9 @@ related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, 
 
 ## 相关 skills
 
-- composes-with: `03-intellectual-freedom-ecology`\n- composes-with: `09-periodization-and-change-mechanism`\n- audited-by: `16-author-stance-reflexive-audit`
+- composes-with: `03-intellectual-freedom-ecology`
+- composes-with: `09-periodization-and-change-mechanism`
+- audited-by: `16-author-stance-reflexive-audit`
 
 ## 审计信息
 
