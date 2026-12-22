@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter I §1
 tags: [concept-history, terminology, classification, intellectual-history]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-02-belief-doubt-symmetry, cangjie-robertson-freethought-07-heresy-dissent-freethought-distinction, cangjie-robertson-freethought-08-historical-evidence-inference-audit]
 ---
 
 # 自由思想术语与标签谱系审计
