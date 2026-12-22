@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, 
 
 ## 相关 skills
 
-- composes-with: `03-intellectual-freedom-ecology`\n- composes-with: `10-reformation-double-effect-audit`\n- audited-by: `08-historical-evidence-inference-audit`
+- composes-with: `03-intellectual-freedom-ecology`
+- composes-with: `10-reformation-double-effect-audit`
+- audited-by: `08-historical-evidence-inference-audit`
 
 ## 审计信息
 
