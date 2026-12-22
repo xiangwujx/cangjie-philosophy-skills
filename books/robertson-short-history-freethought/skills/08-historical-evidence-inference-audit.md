@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: 全书，重点 Vol. I, Chapters I–XIII；Vol. II, Chapters XIII–XXI
 tags: [historical-method, evidence, source-criticism, inference, historiography]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysis, cangjie-robertson-freethought-09-periodization-and-change-mechanism, cangjie-robertson-freethought-16-author-stance-reflexive-audit]
 ---
 
 # 历史证据与作者推断分层审计
