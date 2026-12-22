@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-02-belief-doubt-symmetry, cangjie
 
 ## 相关 skills
 
-- composes-with: `02-belief-doubt-symmetry`\n- composes-with: `11-knowledge-diffusion-network`\n- contrasts-with: `06-religion-power-institution-audit`
+- composes-with: `02-belief-doubt-symmetry`
+- composes-with: `11-knowledge-diffusion-network`
+- contrasts-with: `06-religion-power-institution-audit`
 
 ## 审计信息
 
