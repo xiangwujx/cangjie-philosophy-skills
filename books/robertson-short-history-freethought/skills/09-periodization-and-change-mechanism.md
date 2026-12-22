@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: 全书；重点 Vol. I, Chapters II–XIII；Vol. II, Chapters XIII–XXI
 tags: [periodization, historical-change, causality, intellectual-history]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-audit, cangjie-robertson-freethought-11-knowledge-diffusion-network, cangjie-robertson-freethought-15-freedom-progress-causality-audit]
 ---
 
 # 历史分期与思想变迁机制分析
