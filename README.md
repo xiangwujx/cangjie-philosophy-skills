@@ -164,3 +164,12 @@
 - [来源与质量审计](books/robertson-short-history-freethought/audits/source-and-quality-audit.md)
 
 本项目以用户上传的第三版修订扩充两卷本为底本，首轮形成 16 个原著方法论 Skill，重点覆盖术语谱系、信念与怀疑、思想自由条件、跨文化接触、制度分析、历史证据、知识传播、多领域理性化及作者立场审计。
+
+### 弗洛伊德《精神分析概论》
+- [项目说明](books/freud-general-introduction-to-psychoanalysis/README.md)
+- [整体理论框架](books/freud-general-introduction-to-psychoanalysis/FRAMEWORK.md)
+- [原书结构与版本说明](books/freud-general-introduction-to-psychoanalysis/BOOKS.md)
+- [13 个原著 Skill 索引](books/freud-general-introduction-to-psychoanalysis/SKILL-INDEX.md)
+- [来源与质量审计](books/freud-general-introduction-to-psychoanalysis/audits/source-and-quality-audit.md)
+
+底本为 G. Stanley Hall 英译本（Project Gutenberg #38219），正文二十八讲，分为错误心理学、梦、神经症一般理论三部分。项目强调原著重建与现代证据审计分层。
