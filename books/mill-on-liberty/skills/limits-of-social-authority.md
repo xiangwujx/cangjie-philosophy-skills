@@ -18,7 +18,7 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 
 ## I — 方法论骨架 (Interpretation)
 
-本 Skill 处理的问题：系统判断社会可以通过法律或舆论干预个人行为的条件。。其核心操作是：界定干预主体→说明被保护利益→区分伤害与冒犯→评估证据与风险→比较强制和劝说→审查比例、程序及救济。
+本 Skill 处理的问题：系统判断社会可以通过法律或舆论干预个人行为的条件。其核心操作是：界定干预主体→说明被保护利益→区分伤害与冒犯→评估证据与风险→比较强制和劝说→审查比例、程序及救济。
 
 应区分三个层次：
 1. **密尔的文本主张**：原著明确提出的论点。
@@ -92,8 +92,6 @@ related_skills: [cangjie-mill-on-liberty-harm-principle, cangjie-mill-on-liberty
 
 ## 相关 skills
 - composes-with: `cangjie-mill-on-liberty-harm-principle`
-- contrasts-with: `cangjie-mill-on-liberty-limits-of-social-authority`
-- audited-by: `cangjie-mill-on-liberty-individual-sovereignty`
 
 ## 审计信息
 - **三重验证**：V1 ✓（核对章节锚点与核心论证主题）／V2 ✓（转化为可执行分析程序）／V3 ✓（标明概念边界、例外与时代限制）
