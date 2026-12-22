@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter I §3
 tags: [freedom-of-expression, knowledge-ecology, public-sphere, institutions]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-02-belief-doubt-symmetry, cangjie-robertson-freethought-11-knowledge-diffusion-network, cangjie-robertson-freethought-13-social-conditions-and-resistance]
 ---
 
 # 思想自由的交往条件审计
