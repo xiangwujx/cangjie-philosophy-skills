@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: 全书；重点 Vol. I, Chapters I–III；Vol. II, Chapters XVI–XXI
 tags: [social-conditions, resistance, institutions, knowledge-growth]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, cangjie-robertson-freethought-06-religion-power-institution-audit, cangjie-robertson-freethought-15-freedom-progress-causality-audit]
 ---
 
 # 自由思想的社会条件与阻力分析
