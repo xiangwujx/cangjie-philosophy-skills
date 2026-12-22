@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: 全书；重点 Vol. I, Chapter I；Vol. II, Chapter XXI 与 Conclusion
 tags: [historiography, author-bias, reflexivity, progress-narrative, critical-reading]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-audit, cangjie-robertson-freethought-14-eurocentrism-and-comparison-audit, cangjie-robertson-freethought-15-freedom-progress-causality-audit]
 ---
 
 # 作者立场与进步史观反身审计
