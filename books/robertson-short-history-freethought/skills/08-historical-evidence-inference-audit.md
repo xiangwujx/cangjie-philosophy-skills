@@ -58,7 +58,9 @@ related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysi
 
 ## 相关 skills
 
-- composes-with: `05-cross-cultural-contact-analysis`\n- composes-with: `09-periodization-and-change-mechanism`\n- audited-by: `16-author-stance-reflexive-audit`
+- composes-with: `05-cross-cultural-contact-analysis`
+- composes-with: `09-periodization-and-change-mechanism`
+- audited-by: `16-author-stance-reflexive-audit`
 
 ## 审计信息
 
