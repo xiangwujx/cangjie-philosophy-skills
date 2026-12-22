@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-06-religion-power-institution-aud
 
 ## 相关 skills
 
-- composes-with: `06-religion-power-institution-audit`\n- composes-with: `07-heresy-dissent-freethought-distinction`\n- audited-by: `08-historical-evidence-inference-audit`
+- composes-with: `06-religion-power-institution-audit`
+- composes-with: `07-heresy-dissent-freethought-distinction`
+- audited-by: `08-historical-evidence-inference-audit`
 
 ## 审计信息
 
