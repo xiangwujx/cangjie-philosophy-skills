@@ -1,6 +1,6 @@
 # Skill 索引
 
-本项目首轮建立 14 个原著 Skill，按研究流程分组。
+本项目首轮建立 15 个原著 Skill，按研究流程分组。
 
 ## A. 概念与压制机制
 1. [思想自由的操作性定义与层次区分](skills/freedom-of-thought-operational-definition.md)
@@ -22,7 +22,8 @@
 11. [密尔思想自由论证的结构重建](skills/mill-liberty-argument-reconstruction.md)
 12. [思想自由史中的进步叙事与目的论审计](skills/progress-teleology-audit.md)
 13. [作者立场、欧洲中心论与文明比较审计](skills/author-eurocentrism-audit.md)
-14. [思想自由史料与因果证据审计](skills/source-evidence-audit.md)
+14. [知识制度中的权威集中与异议控制审计](skills/institutional-authority-capture-audit.md)
+15. [思想自由史料与因果证据审计](skills/source-evidence-audit.md)
 
 ## 组合工作流
 - 概念界定：1 → 2 → 14
