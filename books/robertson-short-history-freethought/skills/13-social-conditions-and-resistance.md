@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, 
 
 ## 相关 skills
 
-- composes-with: `03-intellectual-freedom-ecology`\n- composes-with: `06-religion-power-institution-audit`\n- composes-with: `15-freedom-progress-causality-audit`
+- composes-with: `03-intellectual-freedom-ecology`
+- composes-with: `06-religion-power-institution-audit`
+- composes-with: `15-freedom-progress-causality-audit`
 
 ## 审计信息
 
