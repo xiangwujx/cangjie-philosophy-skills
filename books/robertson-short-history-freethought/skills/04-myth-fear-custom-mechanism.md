@@ -57,7 +57,8 @@ related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysi
 
 ## 相关 skills
 
-- composes-with: `05-cross-cultural-contact-analysis`\n- audited-by: `14-eurocentrism-and-comparison-audit`
+- composes-with: `05-cross-cultural-contact-analysis`
+- audited-by: `14-eurocentrism-and-comparison-audit`
 
 ## 审计信息
 
