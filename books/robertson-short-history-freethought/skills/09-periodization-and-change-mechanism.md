@@ -58,7 +58,9 @@ related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-
 
 ## 相关 skills
 
-- composes-with: `08-historical-evidence-inference-audit`\n- composes-with: `11-knowledge-diffusion-network`\n- audited-by: `16-author-stance-reflexive-audit`
+- composes-with: `08-historical-evidence-inference-audit`
+- composes-with: `11-knowledge-diffusion-network`
+- audited-by: `16-author-stance-reflexive-audit`
 
 ## 审计信息
 
