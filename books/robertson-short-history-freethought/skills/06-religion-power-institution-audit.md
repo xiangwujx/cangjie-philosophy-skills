@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapters IV; VII–XII; Vol. II, Chapters XIV–XX
 tags: [religion-and-politics, institutions, power, law, intellectual-history]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, cangjie-robertson-freethought-07-heresy-dissent-freethought-distinction, cangjie-robertson-freethought-10-reformation-double-effect-audit]
 ---
 
 # 宗教权威与政治制度关系分析
