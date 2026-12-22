@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapters IV–IX; Vol. II, Chapters XIV–XVIII
 tags: [heresy, dissent, orthodoxy, classification, religious-history]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-01-terminology-genealogy-audit, cangjie-robertson-freethought-06-religion-power-institution-audit, cangjie-robertson-freethought-08-historical-evidence-inference-audit]
 ---
 
 # 异议、异端与思想自由的概念区分
