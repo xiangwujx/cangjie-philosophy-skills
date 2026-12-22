@@ -57,7 +57,9 @@ related_skills: [cangjie-robertson-freethought-05-cross-cultural-contact-analysi
 
 ## 相关 skills
 
-- composes-with: `05-cross-cultural-contact-analysis`\n- composes-with: `04-myth-fear-custom-mechanism`\n- audited-by: `08-historical-evidence-inference-audit`
+- composes-with: `05-cross-cultural-contact-analysis`
+- composes-with: `04-myth-fear-custom-mechanism`
+- audited-by: `08-historical-evidence-inference-audit`
 
 ## 审计信息
 
