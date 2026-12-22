@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter III; Chapters IX–X; Vol. II, Chapter XXI §8
 tags: [comparative-history, cultural-contact, transmission, religion]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-08-historical-evidence-inference-audit, cangjie-robertson-freethought-09-periodization-and-change-mechanism, cangjie-robertson-freethought-14-eurocentrism-and-comparison-audit]
 ---
 
 # 宗教接触与跨文化变迁分析
