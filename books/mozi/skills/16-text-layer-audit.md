@@ -5,8 +5,7 @@ book: 墨子
 type: original-text-method
 source: Project Gutenberg #24240
 framework: RIA++
-related_skills:
-  - 16-text-layer-audit
+related_skills: []
 audit_status: first-pass-source-anchored
 ---
 
