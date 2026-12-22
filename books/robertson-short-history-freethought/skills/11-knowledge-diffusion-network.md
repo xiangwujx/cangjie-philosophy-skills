@@ -5,7 +5,7 @@ description: |
 source_book: 《古今自由思想简史》 J. M. Robertson
 source_chapter: Vol. I, Chapter XIII；Vol. II, Chapters XIV–XXI
 tags: [knowledge-diffusion, networks, publishing, intellectual-history]
-related_skills: []
+related_skills: [cangjie-robertson-freethought-03-intellectual-freedom-ecology, cangjie-robertson-freethought-05-cross-cultural-contact-analysis, cangjie-robertson-freethought-12-multidomain-rationalization-map]
 ---
 
 # 知识传播网络与思想运动分析
