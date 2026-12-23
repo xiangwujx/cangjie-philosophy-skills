@@ -5,7 +5,7 @@ description: |
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
 source_chapter: 合规说明 二 书名之辨；八 立场之辨
 tags: [gadamer, hermeneutics, cangjie]
-related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-limits-three]
+related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-language-as-horizon]
 ---
 
 # 这本书不是「拿真理骂方法」
@@ -55,7 +55,7 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 - `cangjie-gadamer-truth-and-method-truth-beyond-method`
 - `cangjie-gadamer-truth-and-method-prejudice-rehabilitate`
-- `cangjie-gadamer-truth-and-method-limits-three`
+- `cangjie-gadamer-truth-and-method-language-as-horizon`
 
 ## 审计信息
 

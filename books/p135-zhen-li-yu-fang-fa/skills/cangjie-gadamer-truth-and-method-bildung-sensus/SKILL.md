@@ -5,7 +5,7 @@ description: |
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
 source_chapter: 一部 教化与共通感；合规说明 五
 tags: [gadamer, bildung, cangjie]
-related_skills: [cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer-truth-and-method-application-is-understanding, cangjie-gadamer-truth-and-method-limits-three]
+related_skills: [cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer-truth-and-method-application-is-understanding, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
 
 # 判断力是养出来的，不是考出来的
@@ -55,7 +55,7 @@ related_skills: [cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer
 
 - `cangjie-gadamer-truth-and-method-game-as-truth`
 - `cangjie-gadamer-truth-and-method-application-is-understanding`
-- `cangjie-gadamer-truth-and-method-limits-three`
+- `cangjie-gadamer-truth-and-method-horizon-fusion`
 
 ## 审计信息
 

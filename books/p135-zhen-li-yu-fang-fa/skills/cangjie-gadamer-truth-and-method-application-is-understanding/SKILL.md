@@ -5,7 +5,7 @@ description: |
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
 source_chapter: 二部 应用；合规说明 五
 tags: [gadamer, application, cangjie]
-related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-limits-three]
+related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-bildung-sensus]
 ---
 
 # 理解就是把话用到现在
@@ -55,7 +55,7 @@ related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-ga
 
 - `cangjie-gadamer-truth-and-method-hermeneutic-circle`
 - `cangjie-gadamer-truth-and-method-dialogue-question`
-- `cangjie-gadamer-truth-and-method-limits-three`
+- `cangjie-gadamer-truth-and-method-bildung-sensus`
 
 ## 审计信息
 
