@@ -5,7 +5,7 @@ description: |
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
 source_chapter: 2.2 核心立论一
 tags: [wittgenstein, logic, cangjie]
-related_skills: [cangjie-wittgenstein-tractatus-picture-shared-form, cangjie-wittgenstein-tractatus-simple-objects, cangjie-wittgenstein-tractatus-same-token-different-function]
+related_skills: [cangjie-wittgenstein-tractatus-picture-shared-form, cangjie-wittgenstein-tractatus-logic-is-tautology, cangjie-wittgenstein-tractatus-same-token-different-function]
 ---
 
 # 世界是事实的总和，不是东西的清单
@@ -54,7 +54,7 @@ related_skills: [cangjie-wittgenstein-tractatus-picture-shared-form, cangjie-wit
 ## 相关 Skills
 
 - `cangjie-wittgenstein-tractatus-picture-shared-form`
-- `cangjie-wittgenstein-tractatus-simple-objects`
+- `cangjie-wittgenstein-tractatus-logic-is-tautology`
 - `cangjie-wittgenstein-tractatus-same-token-different-function`
 
 ## 审计信息
