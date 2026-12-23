@@ -1,0 +1,66 @@
+---
+name: cangjie-shaoyong-huangji-jingshi-mixed-radix-time
+description: |
+  当你要给一个很长的时间跨度立刻度，用单一的十进制既不直观也不好记时使用：进位核——按习惯周期交替进位（十二、三十）再算总长；判据是「一条位权表＋一次独立验算」。适用于长期规划、年鉴编排、轮值排期、代际工作。不适用于须依法定历法确定日期的事项（按历法）。英文触发： mixed-radix time reckoning.
+source_book: 邵雍《皇极经世》
+source_chapter: 2.2（元会运世算术）
+tags: [shaoyong, number, cangjie]
+related_skills: [cangjie-shaoyong-huangji-jingshi-everything-has-a-scale, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth, cangjie-shaoyong-huangji-jingshi-arith-versus-history]
+---
+
+# 混合进位：三十与十二交替着算
+
+## R — 原文 / 原著方法论资源
+
+解析述时间刻度的精确算术：1 世 = 30 年；1 运 = 12 世 = 360 年；1 会 = 30 运 = 10,800 年；1 元 = 12 会 = 129,600 年——进位是交替的：世→运用十二，运→会用三十，会→元用十二，构成一个混合进位制，与十进的历法体系不同，而与十二月、三十日的历法直觉相合（2.2）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+十二、三十交替着进，才合人的日子。
+
+## A1 — 原著中的应用
+
+解析稿把混合进位判为全书最经得起检验的部分（2.2）。
+
+## A2 — 触发场景
+
+一律十进，单位记不住。
+
+## E — 可执行步骤
+
+1. 定四级刻度
+2. 写各级的位权
+3. 按交替进位算总数
+4. 独立验算一遍
+5. 做成一张对照表
+6. 请人核对
+
+**预期产出**：刻度、位权、总数、验算、表、核对。
+
+**判停条件**：须依法定历法确定日期的事项，按历法。
+
+## B — 边界
+
+混合进位不便换算：解析承认；故本卡要求对照表（2.2）。
+
+### 使用纪律
+
+- R 段为解析稿对 2.2 的转述。
+- 须一条位权表。
+- 须一次独立验算。
+
+## 相关 Skills
+
+- `cangjie-shaoyong-huangji-jingshi-everything-has-a-scale`
+- `cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth`
+- `cangjie-shaoyong-huangji-jingshi-arith-versus-history`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：邵雍《皇极经世》（解析稿：邵雍《皇极经世》.md）
+- **蒸馏日期**：2026-12-23。
