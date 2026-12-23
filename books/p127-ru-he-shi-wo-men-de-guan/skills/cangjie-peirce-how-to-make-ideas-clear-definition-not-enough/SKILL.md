@@ -1,0 +1,66 @@
+---
+name: cangjie-peirce-how-to-make-ideas-clear-definition-not-enough
+description: |
+  当一份文件、方案或教材把关键概念都下了定义，读者仍不知怎么做时使用：定义之后补三句——它排除什么、它要求做什么、做错会怎样；判据是「一条定义＋三句补充」。适用于制度起草、教材编写、合同条款、说明书。不适用于须严格依标准文本引用的场合（按标准）。英文触发： a definition is not yet clarity.
+source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
+source_chapter: 2 核心形态；〇 合规说明
+tags: [peirce, definition, cangjie]
+related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, cangjie-peirce-how-to-make-ideas-clear-concept-as-habit, cangjie-peirce-how-to-make-ideas-clear-abstract-word-audit]
+---
+
+# 定义清楚，不等于概念清楚
+
+## R — 原文 / 原著方法论资源
+
+仅有名义定义（能说出它是什么）不足以使观念清楚，须进一步给出它在实践中的后果与用法（2 核心形态；〇 合规说明 措辞处理）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+定义是门牌，不是房间。
+
+## A1 — 原著中的应用
+
+解析稿指出本文所论为「概念何以有意义」，与只作定义说明的做法不同（前言；2）。
+
+## A2 — 触发场景
+
+制度写了十条定义，执行时各行其是。
+
+## E — 可执行步骤
+
+1. 抄下那条定义
+2. 补一句：它排除什么（反例）
+3. 补一句：它要求做什么（动作）
+4. 补一句：做错会怎样（后果）
+5. 请一位执行者复述
+6. 按复述修订
+
+**预期产出**：定义、三句补充、复述、修订。
+
+**判停条件**：须严格依标准文本引用的条款，按标准原文表述。
+
+## B — 边界
+
+补充也可能过窄：解析稿所述为意义澄清而非立法；故本卡要求由执行者回校（2）。
+
+### 使用纪律
+
+- R 段为解析稿对 2、〇 的转述。
+- 须三句。
+- 须执行者复述。
+
+## 相关 Skills
+
+- `cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity`
+- `cangjie-peirce-how-to-make-ideas-clear-concept-as-habit`
+- `cangjie-peirce-how-to-make-ideas-clear-abstract-word-audit`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》（解析稿：查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》Y.md）
+- **蒸馏日期**：2026-12-23。
