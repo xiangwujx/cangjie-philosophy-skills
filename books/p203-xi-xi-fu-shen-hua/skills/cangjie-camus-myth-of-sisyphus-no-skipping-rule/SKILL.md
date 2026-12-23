@@ -5,7 +5,7 @@ description: |
 source_book: 阿尔贝·加缪《西西弗神话》
 source_chapter: 合规说明·读法声明；第一部
 tags: [camus, method, cangjie]
-related_skills: [cangjie-camus-myth-of-sisyphus-philosophical-suicide, cangjie-camus-myth-of-sisyphus-three-consequences, cangjie-camus-myth-of-sisyphus-read-as-forbidden-leap-reasoning]
+related_skills: [cangjie-camus-myth-of-sisyphus-philosophical-suicide, cangjie-camus-myth-of-sisyphus-three-consequences, cangjie-camus-myth-of-sisyphus-three-readings]
 ---
 
 # 禁令只有一条：不许跳
@@ -55,7 +55,7 @@ related_skills: [cangjie-camus-myth-of-sisyphus-philosophical-suicide, cangjie-c
 
 - `cangjie-camus-myth-of-sisyphus-philosophical-suicide`
 - `cangjie-camus-myth-of-sisyphus-three-consequences`
-- `cangjie-camus-myth-of-sisyphus-read-as-forbidden-leap-reasoning`
+- `cangjie-camus-myth-of-sisyphus-three-readings`
 
 ## 审计信息
 
