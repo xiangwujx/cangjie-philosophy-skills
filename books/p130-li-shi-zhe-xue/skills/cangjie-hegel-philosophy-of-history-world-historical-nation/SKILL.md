@@ -1,0 +1,66 @@
+---
+name: cangjie-hegel-philosophy-of-history-world-historical-nation
+description: |
+  当一个时期里只有某一类单位（先进地区、头部企业、名校）被视为标杆，其他都被当作「落后阶段」时使用：载体检验——问这些「先进者」凭什么被选中、其他类型各自解决了什么问题；判据是「一处选中理由＋三类各自贡献」。适用于经验推广、评比排名、发展话语、教育评价。不适用于须依统一评比办法执行的场合（按统一）。英文触发： who gets to be the carrier?
+source_book: 格奥尔格·黑格尔《历史哲学》
+source_chapter: 四分法；质控说明 批评
+tags: [hegel, teleology, cangjie]
+related_skills: [cangjie-hegel-philosophy-of-history-eurocentrism-audit, cangjie-hegel-philosophy-of-history-end-of-history-check, cangjie-hegel-philosophy-of-history-world-spirit-stage]
+---
+
+# 当红的那一家，不等于唯一标准
+
+## R — 原文 / 原著方法论资源
+
+「世界历史民族」是世界精神的阶段性载体（如古希腊、罗马、日耳曼—基督教世界），其他民族被置于「史前阶段」或「不成熟形态」（质控说明 概念表；四分法）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+被选为标杆，也是一种叙事安排。
+
+## A1 — 原著中的应用
+
+解析稿引库内批评：将非欧洲民族视为史前阶段、将欧洲视为终点，已被后殖民理论解构（质控说明 批评条）。
+
+## A2 — 触发场景
+
+只学一个样板村；把不同路径一律说成「还没走到」。
+
+## E — 可执行步骤
+
+1. 写下当前被树为标杆的对象
+2. 查它被选中的理由（三条）
+3. 列三类被当作落后的对象
+4. 各写它们解决的一个问题
+5. 指出叙事上的排除
+6. 补一条多元评价标准
+
+**预期产出**：标杆、理由、三类、贡献、排除、新标准。
+
+**判停条件**：须依统一评比办法执行的，按统一办法。
+
+## B — 边界
+
+相对化不等于否认优劣：解析稿只指其叙事排他；故本卡要求补标准而非取消比较（质控说明）。
+
+### 使用纪律
+
+- R 段为解析稿对 四分法、质控说明 的转述。
+- 须三类贡献。
+- 须补标准。
+
+## 相关 Skills
+
+- `cangjie-hegel-philosophy-of-history-eurocentrism-audit`
+- `cangjie-hegel-philosophy-of-history-end-of-history-check`
+- `cangjie-hegel-philosophy-of-history-world-spirit-stage`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：格奥尔格·黑格尔《历史哲学》（解析稿：格奥尔格·黑格尔《历史哲学》LY.md）
+- **蒸馏日期**：2026-12-23。
