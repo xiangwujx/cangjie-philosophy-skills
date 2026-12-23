@@ -1,0 +1,66 @@
+---
+name: cangjie-gadamer-truth-and-method-application-is-understanding
+description: |
+  当你引用一条旧规定、一段经典、一句老话，只顾考据原意而不管今天怎么用，结果无人能用时使用：三合一检验——解释（它说什么）、理解（我懂什么）、应用（此处怎么做）三段齐全；判据是「三段俱全＋一个当下动作」。适用于政策落地、经典研读、家风传承、法律适用。不适用于须严格依原文表述的法律条文（按原文）。英文触发： application is part of understanding.
+source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
+source_chapter: 二部 应用；合规说明 五
+tags: [gadamer, application, cangjie]
+related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-limits-three]
+---
+
+# 理解就是把话用到现在
+
+## R — 原文 / 原著方法论资源
+
+应用（Applikation）不是理解之后的附加步骤，而是理解本身的构成环节：理解总已包含把所理解者应用于当下处境（二部；合规说明 五）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+不能落到今天的理解，还没完成。
+
+## A1 — 原著中的应用
+
+解析稿把「应用」列为关键译名，并强调本书不以步骤授人（合规说明 五、六）。
+
+## A2 — 触发场景
+
+学文件只背原文，不知本村怎么办。
+
+## E — 可执行步骤
+
+1. 写下那条原意（一句）
+2. 写下你的理解（一句）
+3. 写下当前处境的关键事实（三条）
+4. 写一个当下动作
+5. 说明为何这个动作符合原意
+6. 试行一周
+
+**预期产出**：原意、理解、处境、动作、理由、试行。
+
+**判停条件**：须严格依原文表述的法律条文适用，按原文与法定程序。
+
+## B — 边界
+
+应用会走样：解析稿设地域与制度边界；故本卡要求写理由（合规说明 七）。
+
+### 使用纪律
+
+- R 段为解析稿对 二部、合规说明 五 的转述。
+- 须三段俱全。
+- 须一个动作。
+
+## 相关 Skills
+
+- `cangjie-gadamer-truth-and-method-hermeneutic-circle`
+- `cangjie-gadamer-truth-and-method-dialogue-question`
+- `cangjie-gadamer-truth-and-method-limits-three`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：汉斯-格奥尔格·伽达默尔《真理与方法》（解析稿：汉斯-格奥尔格·伽达默尔《真理与方法》LY.md）
+- **蒸馏日期**：2026-12-23。
