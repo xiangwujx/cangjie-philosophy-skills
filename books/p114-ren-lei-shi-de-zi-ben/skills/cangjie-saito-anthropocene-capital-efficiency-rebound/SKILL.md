@@ -1,0 +1,66 @@
+---
+name: cangjie-saito-anthropocene-capital-efficiency-rebound
+description: |
+  当你靠「提高效率」来论证能省资源时使用：追回弹——省下的成本若被再投资于扩大生产或增加消费，总量反而上升（杰文斯悖论）；判据是「省下金额的去向＋总量变化」。适用于节能方案、成本优化、工艺改造、家庭节能账。不适用于效率提升同时设定刚性总量上限的方案（按上限）。英文触发： where did the savings go?
+source_book: 斋藤幸平《人类世的“资本论”》
+source_chapter: 二 论点三；第二章 杰文斯悖论
+tags: [saito, efficiency, cangjie]
+related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-externalization-mirror]
+---
+
+# 省下来的那笔钱，又投到哪去了
+
+## R — 原文 / 原著方法论资源
+
+杰文斯悖论：效率提高反而增加环境负担——省下的成本转入再投资，扩大总产量；故「效率」之省被「规模」之增抵（中译·第二章；论点三 推理）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+单位省了，总量没省，甚至更多。
+
+## A1 — 原著中的应用
+
+解析稿把该悖论列为论点三的核心证据，并指其为「技术乐观不足以救」的理由（二 论点三）。
+
+## A2 — 触发场景
+
+节水灌溉后扩种面积；油耗降低后多跑车次。
+
+## E — 可执行步骤
+
+1. 写下效率改进项
+2. 算单位节省（钱、水、电）
+3. 问：省下的资源投向何处
+4. 查总量一年后变化
+5. 若无总量上限，设一条
+6. 重述结论：省单位不等于省总量
+
+**预期产出**：改进项、单位节省、投向、总量变化、上限、结论。
+
+**判停条件**：同时设定刚性总量上限的方案，按上限考核。
+
+## B — 边界
+
+悖论非铁律：解析稿指出其成立需条件；故本卡要求查投向而非断言必增（第二章）。
+
+### 使用纪律
+
+- R 段为解析稿对 第二章 的转述。
+- 须追投向。
+- 须查总量。
+
+## 相关 Skills
+
+- `cangjie-saito-anthropocene-capital-decoupling-ruler`
+- `cangjie-saito-anthropocene-capital-institutional-anchor`
+- `cangjie-saito-anthropocene-capital-externalization-mirror`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **蒸馏日期**：2026-12-23。
