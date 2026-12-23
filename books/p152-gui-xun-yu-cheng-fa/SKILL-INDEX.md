@@ -1,7 +1,7 @@
 # 米歇尔·福柯《规训与惩罚》 · Skill 索引
 
 - 源稿：`米歇尔·福柯《规训与惩罚》LY.md`
-- 卡片数：11
+- 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
@@ -16,3 +16,4 @@
 | 9 | `cangjie-foucault-discipline-and-punish-case-anchored-argument` | 用一处细节（作息表）撬动一个大判断 | 当你写论证时只有大词与结论，读者不信；或反过来堆了一堆细节却无判断时使用：细节锚定——为一个判断找一处可核的细节（表格、 |
 | 10 | `cangjie-foucault-discipline-and-punish-triple-audit` | 三重审计：主张、证据、程序 | 当你审读一份理论性或研究性材料，只觉得「观点新颖」或「证据很多」，却判断不了它站不站得住时使用：三栏审计——主张是什么、 |
 | 11 | `cangjie-foucault-discipline-and-punish-structure-of-four-parts` | 四部结构：酷刑—惩罚—规训—监狱 | 当你读一本结构复杂的书或梳理一项制度史，抓不住主线、记不住各部分关系时使用：结构复原——按「旧法—新话语—新技术—制度定 |
+| 12 | `cangjie-foucault-discipline-and-punish-engage-then-research` | 先进现场，再谈理论 | 当你写调研报告、问需于民，材料全来自汇报与总结、没有一手证词时使用：介入式取证——先进现场收一手材料（问卷、访谈、证词） |
