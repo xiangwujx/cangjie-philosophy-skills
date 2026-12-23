@@ -5,7 +5,7 @@ description: |
 source_book: 塞克斯都·恩披里柯《皮浪主义纲要》
 source_chapter: 二 学科突破；八 局限四
 tags: [sextus, method, cangjie]
-related_skills: [cangjie-sextus-pyrrhonism-record-not-dogma, cangjie-sextus-pyrrhonism-label-not-argument, cangjie-sextus-pyrrhonism-self-suspension]
+related_skills: [cangjie-sextus-pyrrhonism-record-not-dogma, cangjie-sextus-pyrrhonism-self-suspension, cangjie-sextus-pyrrhonism-self-suspension]
 ---
 
 # 论敌的解剖报告：研究消失流派先找对手的转述
@@ -54,7 +54,7 @@ related_skills: [cangjie-sextus-pyrrhonism-record-not-dogma, cangjie-sextus-pyrr
 ## 相关 Skills
 
 - `cangjie-sextus-pyrrhonism-record-not-dogma`
-- `cangjie-sextus-pyrrhonism-label-not-argument`
+- `cangjie-sextus-pyrrhonism-self-suspension`
 - `cangjie-sextus-pyrrhonism-self-suspension`
 
 ## 审计信息

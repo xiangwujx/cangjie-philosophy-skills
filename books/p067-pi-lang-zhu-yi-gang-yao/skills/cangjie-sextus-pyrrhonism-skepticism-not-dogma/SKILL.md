@@ -5,7 +5,7 @@ description: |
 source_book: 塞克斯都·恩披里柯《皮浪主义纲要》
 source_chapter: 一 1.2 立论一；四 4.2 悬隔判断 边界；八 时代边界
 tags: [sextus, critique, cangjie]
-related_skills: [cangjie-sextus-pyrrhonism-equal-force-steelman, cangjie-sextus-pyrrhonism-action-belief-decoupling, cangjie-sextus-pyrrhonism-label-not-argument]
+related_skills: [cangjie-sextus-pyrrhonism-equal-force-steelman, cangjie-sextus-pyrrhonism-action-belief-decoupling, cangjie-sextus-pyrrhonism-equal-force-steelman]
 ---
 
 # 怀疑不是结论：别把「都不可信」当成新教条
@@ -55,7 +55,7 @@ related_skills: [cangjie-sextus-pyrrhonism-equal-force-steelman, cangjie-sextus-
 
 - `cangjie-sextus-pyrrhonism-equal-force-steelman`
 - `cangjie-sextus-pyrrhonism-action-belief-decoupling`
-- `cangjie-sextus-pyrrhonism-label-not-argument`
+- `cangjie-sextus-pyrrhonism-equal-force-steelman`
 
 ## 审计信息
 
