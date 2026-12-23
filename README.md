@@ -2,6 +2,35 @@
 
 本仓库用于整理哲学原著、哲学问题与跨传统比较研究的可执行方法论 Skills。
 
+## 规模总表
+
+| # | 书目 | Skill 数 | 目录 |
+|---|---|---|---|
+| 1 | J. B. Bury《思想自由史》 | 仅提纲 | `books/bury-history-of-freedom-of-thought/` |
+| 2 | 弗洛伊德《精神分析概论》 | 仅提纲 | `books/freud-general-introduction-to-psychoanalysis/` |
+| 3 | 黑格尔《逻辑学》 | 仅提纲 | `books/hegel-logic/` |
+| 4 | 黑格尔《精神现象学》 | 仅提纲 | `books/hegel-phenomenology-of-spirit/` |
+| 5 | 黑格尔《精神哲学》 | 仅提纲 | `books/hegel-philosophy-of-mind/` |
+| 6 | 黑格尔《美术哲学》四卷 | 23 张（含跨书 4） | `books/hegel-philosophy-of-fine-art/` |
+| 7 | 康德《纯粹理性批判》 | 仅提纲 | `books/kant-critique-of-pure-reason/` |
+| 8 | 康德《判断力批判》 | 17 张（含跨书 4） | `books/kant-critique-of-judgement/` |
+| 9 | 康德《实践理性批判》 | 18 张（含跨书 4） | `books/kant-critique-of-practical-reason/` |
+| 10 | 康德《论心灵的力量》 | 13 张（含跨书 3） | `books/kant-power-of-mind-dietetics/` |
+| 11 | 洛克《政府论》第二篇 | 仅提纲 | `books/locke-second-treatise/` |
+| 12 | 洛克《教育漫谈》 | 仅提纲 | `books/locke-some-thoughts-concerning-education/` |
+| 13 | 密尔《论自由》 | 仅提纲 | `books/mill-on-liberty/` |
+| 14 | 密尔《功利主义》 | 仅提纲 | `books/mill-utilitarianism/` |
+| 15 | 密尔《逻辑学体系：演绎与归纳》 | 仅提纲 | `books/mill-system-of-logic/` |
+| 16 | 密尔《政治经济学原理》 | 仅提纲 | `books/mill-principles-of-political-economy/` |
+| 17 | 孟德斯鸠《论法的精神》 | 仅提纲 | `books/montesquieu-spirit-of-laws/` |
+| 18 | 《墨子》 | 仅提纲 | `books/mozi/` |
+| 19 | J. M. Robertson《古今自由思想简史》 | 仅提纲 | `books/robertson-short-history-freethought/` |
+| 20 | 卢梭《爱弥儿》 | 仅提纲 | `books/rousseau-emile/` |
+| 21 | 卢梭《社会契约论与论说》 | 仅提纲 | `books/rousseau-social-contract-discourses/` |
+| 22 | 《美利坚合众国宪法：分析与解释》 | 仅提纲 | `books/us-constitution-analysis-interpretation/` |
+
+**22 个书目槽位，其中 4 本已出卡、共 71 个 Skill**（另含跨书目 Skill 15 个）；其余 18 本已建成框架与索引，卡片尚未蒸馏。本表口径按磁盘实文件核对（2026-12-23）。
+
 ## 书目
 
 ### 康德《判断力批判》
