@@ -5,7 +5,7 @@ description: |
 source_book: 墨子《墨子》
 source_chapter: 三 3 第一段伦理学；五 结语
 tags: [mozi, ethics, cangjie]
-related_skills: [cangjie-mozi-cost-without-benefit-cut, cangjie-mozi-three-source-evidence, cangjie-mozi-argue-by-absurdity]
+related_skills: [cangjie-mozi-cost-without-benefit-cut, cangjie-mozi-three-source-evidence, cangjie-mozi-double-standard-inversion]
 ---
 
 # 把「应该」译成「有利」：看他译丢了什么
@@ -55,7 +55,7 @@ related_skills: [cangjie-mozi-cost-without-benefit-cut, cangjie-mozi-three-sourc
 
 - `cangjie-mozi-cost-without-benefit-cut`
 - `cangjie-mozi-three-source-evidence`
-- `cangjie-mozi-argue-by-absurdity`
+- `cangjie-mozi-double-standard-inversion`
 
 ## 审计信息
 
