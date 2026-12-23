@@ -1,0 +1,66 @@
+---
+name: cangjie-greene-laws-of-human-nature-empathy-over-judgement
+description: |
+  当一个人反复做错事，你反复批评却毫无改变时使用：同理替代——先把他行为的来由说清，再谈要求；判据是「一段来由叙述＋一条要求」。适用于信访、帮扶、矫正、家庭沟通。不适用于须依规作出处分决定的事项（按规）。英文触发： understanding before judging.
+source_book: 罗伯特·格林《人性的法则》
+source_chapter: 一（任务设定：看见—承认—转化）
+tags: [greene, communication, cangjie]
+related_skills: [cangjie-greene-laws-of-human-nature-observe-decode-translate, cangjie-greene-laws-of-human-nature-shadows-own, cangjie-greene-laws-of-human-nature-boundaries-not-manipulation]
+---
+
+# 用理解替代评判，才谈得下去
+
+## R — 原文 / 原著方法论资源
+
+解析述本书的任务设定：看见—承认—转化，以对他人的同理心替代评判，最后把认识转成边界与策略（一 核心问题意识）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+先说他为什么这样，再提要求。
+
+## A1 — 原著中的应用
+
+解析稿把「同理替代评判」判为任务设定的中段（一）。
+
+## A2 — 触发场景
+
+批评十次，一次没改。
+
+## E — 可执行步骤
+
+1. 写下那件反复出错的事
+2. 写他行为的三条来由
+3. 写他的处境里最难的一处
+4. 写一条具体要求
+5. 按此谈一次
+6. 记录反应与后续
+
+**预期产出**：事、三来由、最难、要求、谈、记录。
+
+**判停条件**：须依规作出处分决定的事项，按规。
+
+## B — 边界
+
+同理不是免罚：解析仍要求边界；故本卡要求配要求（一）。
+
+### 使用纪律
+
+- R 段为解析稿对 一 的转述。
+- 须一段来由叙述。
+- 须一条要求。
+
+## 相关 Skills
+
+- `cangjie-greene-laws-of-human-nature-observe-decode-translate`
+- `cangjie-greene-laws-of-human-nature-shadows-own`
+- `cangjie-greene-laws-of-human-nature-boundaries-not-manipulation`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：罗伯特·格林《人性的法则》（解析稿：罗伯特·格林《人性的法则》.md）
+- **蒸馏日期**：2026-12-23。
