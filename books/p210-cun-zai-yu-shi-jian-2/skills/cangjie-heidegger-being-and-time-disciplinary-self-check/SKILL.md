@@ -5,7 +5,7 @@ description: |
 source_book: 马丁·海德格尔《存在与时间》
 source_chapter: 第二部分（应用启示）
 tags: [heidegger, method, cangjie]
-related_skills: [cangjie-heidegger-being-and-time-ontological-difference, cangjie-heidegger-being-and-time-readiness-break, cangjie-heidegger-being-and-time-projection-as-possibility]
+related_skills: [cangjie-heidegger-being-and-time-ontological-difference, cangjie-heidegger-being-and-time-breakdown-exposes, cangjie-heidegger-being-and-time-projection-as-possibility]
 ---
 
 # 每个学科都该查一次：哪些概念混了两层
@@ -54,7 +54,7 @@ related_skills: [cangjie-heidegger-being-and-time-ontological-difference, cangji
 ## 相关 Skills
 
 - `cangjie-heidegger-being-and-time-ontological-difference`
-- `cangjie-heidegger-being-and-time-readiness-break`
+- `cangjie-heidegger-being-and-time-breakdown-exposes`
 - `cangjie-heidegger-being-and-time-projection-as-possibility`
 
 ## 审计信息
