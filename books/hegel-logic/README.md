@@ -34,3 +34,8 @@
 ## 版本与引用边界
 
 Wallace 译本依据《哲学全书》逻辑学部分，主要呈现其纲要结构。正式研究应核对德文《哲学全书》各版（1817、1827、1830）及《逻辑科学》，尤其是术语 *Sein*、*Wesen*、*Begriff*、*Aufhebung*、*Dasein*、*Wirklichkeit* 的译法。
+
+## 规模
+- 原著方法论 Skill：18 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：5 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 23 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

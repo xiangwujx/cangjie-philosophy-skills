@@ -14,3 +14,8 @@
 2. 区分作者论证、解释性重构和现代方法转译。
 3. 明示归纳、因果和社会科学方法的前提与限制。
 4. 保留反例与未决问题。
+
+## 规模
+- 原著方法论 Skill：24 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：6 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 30 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

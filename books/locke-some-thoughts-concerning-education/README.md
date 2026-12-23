@@ -13,3 +13,8 @@
 ## 版本警告
 
 芬兰译者导论中的洛克生平叙述、哲学评价和教育史定位属于译者材料；注释也需与正文区分。洛克关于冷水、饮食、服装和身体锻炼的若干建议属于十七世纪经验医学语境，不可作为现代儿童健康建议。
+
+## 规模
+- 原著方法论 Skill：18 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：6 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 24 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

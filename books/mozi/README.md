@@ -19,3 +19,7 @@ Project Gutenberg #24240，中文 EPUB《墨子》，2008-01-11 发布。电子�
 
 ## 工作流
 文本层次识别 → 概念与因果分析 → 规范和制度审查 → 证据验证 → 应用边界复核。
+
+## 规模
+- 原著方法论 Skill：16 张（`skills/cangjie-*/SKILL.md`）。
+- 合计 16 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

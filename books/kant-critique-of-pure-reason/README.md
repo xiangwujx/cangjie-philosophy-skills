@@ -22,3 +22,8 @@
 3. 不把现象等同于幻觉，也不把物自身解释成一个可被认识的隐藏对象。
 4. 范畴的客观有效性限于可能经验；理性理念的规约性使用不等于构成性知识。
 5. 对 A/B 两版差异、译者术语和段落结构作明确标记。
+
+## 规模
+- 原著方法论 Skill：20 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：6 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 26 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

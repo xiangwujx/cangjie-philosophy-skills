@@ -6,28 +6,28 @@
 
 | # | 书目 | Skill 数 | 目录 |
 |---|---|---|---|
-| 1 | J. B. Bury《思想自由史》 | 仅提纲 | `books/bury-history-of-freedom-of-thought/` |
-| 2 | 弗洛伊德《精神分析概论》 | 仅提纲 | `books/freud-general-introduction-to-psychoanalysis/` |
-| 3 | 黑格尔《逻辑学》 | 仅提纲 | `books/hegel-logic/` |
-| 4 | 黑格尔《精神现象学》 | 仅提纲 | `books/hegel-phenomenology-of-spirit/` |
+| 1 | J. B. Bury《思想自由史》 | 15 张 | `books/bury-history-of-freedom-of-thought/` |
+| 2 | 弗洛伊德《精神分析概论》 | 13 张 | `books/freud-general-introduction-to-psychoanalysis/` |
+| 3 | 黑格尔《逻辑学》 | 23 张（含跨书 5） | `books/hegel-logic/` |
+| 4 | 黑格尔《精神现象学》 | 26 张（含跨书 6） | `books/hegel-phenomenology-of-spirit/` |
 | 5 | 黑格尔《美术哲学》四卷 | 23 张（含跨书 4） | `books/hegel-philosophy-of-fine-art/` |
-| 6 | 黑格尔《精神哲学》 | 仅提纲 | `books/hegel-philosophy-of-mind/` |
+| 6 | 黑格尔《精神哲学》 | 25 张（含跨书 5） | `books/hegel-philosophy-of-mind/` |
 | 7 | 康德《判断力批判》Skill 子库 | 17 张（含跨书 4） | `books/kant-critique-of-judgement/` |
 | 8 | 康德《实践理性批判》Skill 子库 | 18 张（含跨书 4） | `books/kant-critique-of-practical-reason/` |
-| 9 | 康德《纯粹理性批判》方法论项目 | 仅提纲 | `books/kant-critique-of-pure-reason/` |
+| 9 | 康德《纯粹理性批判》方法论项目 | 26 张（含跨书 6） | `books/kant-critique-of-pure-reason/` |
 | 10 | 康德《论心灵的力量》 | 13 张（含跨书 3） | `books/kant-power-of-mind-dietetics/` |
-| 11 | 洛克《政府论》第二篇：项目 | 仅提纲 | `books/locke-second-treatise/` |
-| 12 | 洛克《教育漫谈》项目 | 仅提纲 | `books/locke-some-thoughts-concerning-education/` |
-| 13 | 密尔《论自由》 | 仅提纲 | `books/mill-on-liberty/` |
-| 14 | 密尔《政治经济学原理》项目 | 仅提纲 | `books/mill-principles-of-political-economy/` |
-| 15 | 密尔《逻辑学体系：演绎与归纳》 | 仅提纲 | `books/mill-system-of-logic/` |
-| 16 | 密尔《功利主义》 | 仅提纲 | `books/mill-utilitarianism/` |
+| 11 | 洛克《政府论》第二篇：项目 | 21 张（含跨书 5） | `books/locke-second-treatise/` |
+| 12 | 洛克《教育漫谈》项目 | 24 张（含跨书 6） | `books/locke-some-thoughts-concerning-education/` |
+| 13 | 密尔《论自由》 | 24 张（含跨书 6） | `books/mill-on-liberty/` |
+| 14 | 密尔《政治经济学原理》项目 | 26 张（含跨书 6） | `books/mill-principles-of-political-economy/` |
+| 15 | 密尔《逻辑学体系：演绎与归纳》 | 30 张（含跨书 6） | `books/mill-system-of-logic/` |
+| 16 | 密尔《功利主义》 | 23 张（含跨书 6） | `books/mill-utilitarianism/` |
 | 17 | 孟德斯鸠《论法的精神》 | 23 张（含跨书 5） | `books/montesquieu-spirit-of-laws/` |
-| 18 | 《墨子》方法论 | 仅提纲 | `books/mozi/` |
-| 19 | J. M. Robertson《古今自由思想简史》 | 仅提纲 | `books/robertson-short-history-freethought/` |
-| 20 | 卢梭《爱弥儿》 | 仅提纲 | `books/rousseau-emile/` |
+| 18 | 《墨子》方法论 | 16 张 | `books/mozi/` |
+| 19 | J. M. Robertson《古今自由思想简史》 | 16 张 | `books/robertson-short-history-freethought/` |
+| 20 | 卢梭《爱弥儿》 | 24 张（含跨书 5） | `books/rousseau-emile/` |
 | 21 | 卢梭《社会契约论与论说》方法论项目 | 23 张（含跨书 5） | `books/rousseau-social-contract-discourses/` |
-| 22 | 《美利坚合众国宪法：分析与解释》 | 仅提纲 | `books/us-constitution-analysis-interpretation/` |
+| 22 | 《美利坚合众国宪法：分析与解释》 | 15 张 | `books/us-constitution-analysis-interpretation/` |
 | 23 | G.E.M.安斯康姆《现代道德哲学》 | 7 张 | `books/p001-xian-dai-dao-de-zhe-xue/` |
 | 24 | H.L.门肯《尼采哲学》 | 10 张 | `books/p002-ni-cai-zhe-xue/` |
 | 25 | J. J. C. 斯玛特《功利主义伦理学体系纲要》 | 11 张 | `books/p003-gong-li-zhu-yi-lun-li/` |

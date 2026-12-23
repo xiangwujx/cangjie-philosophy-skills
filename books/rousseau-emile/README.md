@@ -29,3 +29,8 @@
 
 ## 跨库调用
 教育方法可与 [仓颉教育学 Skill 库](https://github.com/xiangwujx/cangjie-edu-skills) 中的布鲁纳、雅斯贝尔斯、怀特海、罗杰斯等方法交叉调用；心理学问题可参考 [仓颉心理学 Skill 库](https://github.com/xiangwujx/cangjie-psych-skills) 中温尼科特、罗杰斯、斯金纳等相关方法。跨库调用只表示研究工具互补，不代表理论同一。
+
+## 规模
+- 原著方法论 Skill：19 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：5 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 24 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

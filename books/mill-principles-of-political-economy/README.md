@@ -15,3 +15,8 @@
 3. 经济规律结论必须说明制度前提、时间范围和历史条件。
 4. 对工资基金、人口、地租、货币和国际贸易等理论标注其历史语境，不能未经检验直接套用现代经济。
 5. 不把描述性经济命题直接推导成规范性政策结论。
+
+## 规模
+- 原著方法论 Skill：20 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：6 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 26 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。

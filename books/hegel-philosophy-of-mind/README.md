@@ -47,3 +47,8 @@ Project Gutenberg #39064：<https://www.gutenberg.org/ebooks/39064>。
 正式研究宜核对德文《哲学全书》1817、1827、1830 各版，尤其是段落修订及术语变化。由于 Wallace 明确省略 *Zusätze*，本译本不包含后世编辑所收录的全部讲课补充材料。研究具体学说时，还应分别参照《法哲学原理》《精神现象学》以及艺术、宗教和哲学史讲演文本。
 
 术语应回查德文：*Geist*、*Seele*、*Bewusstsein*、*Selbstbewusstsein*、*Anerkennung*、*Gewohnheit*、*freier Geist*、*Recht*、*Moralität*、*Sittlichkeit*、*objektiver Geist*、*absoluter Geist*。
+
+## 规模
+- 原著方法论 Skill：20 张（`skills/cangjie-*/SKILL.md`）。
+- 跨书目研究方向：5 张（`cross-book/cangjie-cross-book-*/SKILL.md`）。
+- 合计 25 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式（补 frontmatter、R/I/A1/A2/E/B 分区、related_skills 与审计信息）。
