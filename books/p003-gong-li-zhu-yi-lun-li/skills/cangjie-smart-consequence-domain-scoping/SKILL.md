@@ -5,7 +5,7 @@ description: |
 source_book: J. J. C. 斯玛特《功利主义伦理学体系纲要》
 source_chapter: 第1节（导言：行为与后果的定义）、第9节
 tags: [utilitarianism, scope, assessment, cangjie]
-related_skills: [cangjie-smart-smart-five-step-audit, cangjie-smart-rule-as-rule-of-thumb]
+related_skills: [cangjie-smart-five-step-audit, cangjie-smart-rule-as-rule-of-thumb]
 ---
 
 # 后果域确认：先划清这件事影响谁
@@ -53,7 +53,7 @@ related_skills: [cangjie-smart-smart-five-step-audit, cangjie-smart-rule-as-rule
 
 ## 相关 Skills
 
-- `cangjie-smart-smart-five-step-audit`
+- `cangjie-smart-five-step-audit`
 - `cangjie-smart-rule-as-rule-of-thumb`
 
 ## 审计信息

@@ -5,7 +5,7 @@ description: |
 source_book: J. J. C. 斯玛特《功利主义伦理学体系纲要》
 source_chapter: 第6节（行为的正确与错误）
 tags: [utilitarianism, evaluation, management, cangjie]
-related_skills: [cangjie-smart-smart-five-step-audit, cangjie-smart-value-monism-or-plural]
+related_skills: [cangjie-smart-five-step-audit, cangjie-smart-value-monism-or-plural]
 ---
 
 # 正当与可赞扬：两套评价别混用
@@ -53,7 +53,7 @@ related_skills: [cangjie-smart-smart-five-step-audit, cangjie-smart-value-monism
 
 ## 相关 Skills
 
-- `cangjie-smart-smart-five-step-audit`
+- `cangjie-smart-five-step-audit`
 - `cangjie-smart-value-monism-or-plural`
 
 ## 审计信息

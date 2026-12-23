@@ -5,7 +5,7 @@ description: |
 source_book: J. J. C. 斯玛特《功利主义伦理学体系纲要》
 source_chapter: 第3节（享乐型与非享乐型功利主义）
 tags: [utilitarianism, value, design, cangjie]
-related_skills: [cangjie-smart-total-vs-average-choice, cangjie-smart-smart-five-step-audit]
+related_skills: [cangjie-smart-total-vs-average-choice, cangjie-smart-five-step-audit]
 ---
 
 # 价值定性：一元还是多元，先说明白
@@ -54,7 +54,7 @@ related_skills: [cangjie-smart-total-vs-average-choice, cangjie-smart-smart-five
 ## 相关 Skills
 
 - `cangjie-smart-total-vs-average-choice`
-- `cangjie-smart-smart-five-step-audit`
+- `cangjie-smart-five-step-audit`
 
 ## 审计信息
 

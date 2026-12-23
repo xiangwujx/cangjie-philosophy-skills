@@ -1,5 +1,5 @@
 ---
-name: cangjie-smart-smart-five-step-audit
+name: cangjie-smart-five-step-audit
 description: |
   当要对一项重要决策做伦理与后果的完整审查时使用：五步连跑——后果域确认→规则地位裁决→价值定性→总量与平均选择→极限检验；五步走完，决策从「凭感觉」变为「立场可陈述」；做法是五步各留一行结论，并标注不确定处；判据是「五行结论＋一处不确定标注」。适用于合规审查、政策评估、AI 目标函数设计、重大项目伦理评估。语言信号：「这事合不合适」。不适用于日常琐碎决定（成本过高）。英文触发：smart five step audit.
 source_book: J. J. C. 斯玛特《功利主义伦理学体系纲要》

@@ -5,7 +5,7 @@ description: |
 source_book: J. J. C. 斯玛特《功利主义伦理学体系纲要》
 source_chapter: 第2节（规则崇拜论证的前提）、第7.1节
 tags: [utilitarianism, uncertainty, method, cangjie]
-related_skills: [cangjie-smart-rule-worship-test, cangjie-smart-smart-five-step-audit]
+related_skills: [cangjie-smart-rule-worship-test, cangjie-smart-five-step-audit]
 ---
 
 # 「确知」审计：你的后果判断有几成把握
@@ -54,7 +54,7 @@ related_skills: [cangjie-smart-rule-worship-test, cangjie-smart-smart-five-step-
 ## 相关 Skills
 
 - `cangjie-smart-rule-worship-test`
-- `cangjie-smart-smart-five-step-audit`
+- `cangjie-smart-five-step-audit`
 
 ## 审计信息
 
