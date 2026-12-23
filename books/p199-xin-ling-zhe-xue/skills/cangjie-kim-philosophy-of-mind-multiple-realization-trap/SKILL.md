@@ -1,0 +1,66 @@
+---
+name: cangjie-kim-philosophy-of-mind-multiple-realization-trap
+description: |
+  当「一件事可以在很多载体上实现，所以它有自己的规律」被当作论证时使用：实现核——查多重实现是自主的证据还是因果力流失的迹象；判据是「一处多重实现＋一条因果力归属」。适用于软件与硬件、跨平台制度、通用方法、AI 能力讨论。不适用于须依技术规范确定实现方式的事项（按规范）。英文触发： multiple realization is not autonomy.
+source_book: 金在权《心灵哲学》
+source_chapter: 前言；第五节
+tags: [kim, mind, cangjie]
+related_skills: [cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-apply-to-ai]
+---
+
+# 能实现于多处，不等于有自主权
+
+## R — 原文 / 原著方法论资源
+
+解析述前言：1970 年代功能主义的胜利（心理状态如软件，可实现于多种硬件）使还原论成为过时货，而金在权的排他论证证明：功能主义的胜利是空洞的——多重实现不是心理自主性的证明，而是心理因果性流失的证据（布洛克「因果力流失」：心理属性被实现者架空）（前言）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+能装在多种机器上，说明它自己没劲儿。
+
+## A1 — 原著中的应用
+
+解析稿把多重实现的反转判为本书核心判断（前言）。
+
+## A2 — 触发场景
+
+「通用所以自主」。
+
+## E — 可执行步骤
+
+1. 写下这个多重实现物
+2. 列它的各个实现者
+3. 查因果力落在哪一层
+4. 写一条归属判断
+5. 改你的论证
+6. 复核
+
+**预期产出**：实现物、实现者、因果力、判断、改、复核。
+
+**判停条件**：须依技术规范确定实现方式的事项，按规范。
+
+## B — 边界
+
+此论会否掉层次自主性：解析要求归属；故本卡要求判断（前言）。
+
+### 使用纪律
+
+- R 段为解析稿对 前言、第五节 的转述。
+- 须一处多重实现。
+- 须一条因果力归属。
+
+## 相关 Skills
+
+- `cangjie-kim-philosophy-of-mind-two-check-protocol`
+- `cangjie-kim-philosophy-of-mind-exclusion-dilemma`
+- `cangjie-kim-philosophy-of-mind-apply-to-ai`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
+- **蒸馏日期**：2026-12-23。
