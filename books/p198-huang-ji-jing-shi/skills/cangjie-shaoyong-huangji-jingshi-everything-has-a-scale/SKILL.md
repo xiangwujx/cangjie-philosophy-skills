@@ -5,7 +5,7 @@ description: |
 source_book: 邵雍《皇极经世》
 source_chapter: 2.1；3.1 结构式一
 tags: [shaoyong, number, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-frame-has-a-cost, cangjie-shaoyong-huangji-jingshi-cycle-length-question]
+related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-framework-cost, cangjie-shaoyong-huangji-jingshi-cycle-length-question]
 ---
 
 # 给宇宙编一部历书
@@ -54,7 +54,7 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shao
 ## 相关 Skills
 
 - `cangjie-shaoyong-huangji-jingshi-mixed-radix-time`
-- `cangjie-shaoyong-huangji-jingshi-frame-has-a-cost`
+- `cangjie-shaoyong-huangji-jingshi-framework-cost`
 - `cangjie-shaoyong-huangji-jingshi-cycle-length-question`
 
 ## 审计信息
