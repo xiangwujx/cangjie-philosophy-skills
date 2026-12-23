@@ -5,7 +5,7 @@ description: |
 source_book: 托比·奥德《深渊》
 source_chapter: 贰 2.2 悬崖期；壹 1.2
 tags: [ord, governance, cangjie]
-related_skills: [cangjie-ord-precipice-three-concepts-split, cangjie-ord-precipice-priority-reorder, cangjie-ord-precipice-division-of-labour]
+related_skills: [cangjie-ord-precipice-three-concepts-split, cangjie-ord-precipice-priority-reorder, cangjie-ord-precipice-number-provenance]
 ---
 
 # 能力跑得比治理快：这是窗口期
@@ -55,7 +55,7 @@ related_skills: [cangjie-ord-precipice-three-concepts-split, cangjie-ord-precipi
 
 - `cangjie-ord-precipice-three-concepts-split`
 - `cangjie-ord-precipice-priority-reorder`
-- `cangjie-ord-precipice-division-of-labour`
+- `cangjie-ord-precipice-number-provenance`
 
 ## 审计信息
 
