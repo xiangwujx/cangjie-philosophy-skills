@@ -22,7 +22,7 @@
 | 14 | 密尔《政治经济学原理》项目 | 仅提纲 | `books/mill-principles-of-political-economy/` |
 | 15 | 密尔《逻辑学体系：演绎与归纳》 | 仅提纲 | `books/mill-system-of-logic/` |
 | 16 | 密尔《功利主义》 | 仅提纲 | `books/mill-utilitarianism/` |
-| 17 | 孟德斯鸠《论法的精神》 | 仅提纲 | `books/montesquieu-spirit-of-laws/` |
+| 17 | 孟德斯鸠《论法的精神》 | 23 张（含跨书 5） | `books/montesquieu-spirit-of-laws/` |
 | 18 | 《墨子》方法论 | 仅提纲 | `books/mozi/` |
 | 19 | J. M. Robertson《古今自由思想简史》 | 仅提纲 | `books/robertson-short-history-freethought/` |
 | 20 | 卢梭《爱弥儿》 | 仅提纲 | `books/rousseau-emile/` |

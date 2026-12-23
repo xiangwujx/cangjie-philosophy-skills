@@ -1,34 +1,34 @@
 # 孟德斯鸠《论法的精神》Skill 索引
 
-底本：Paul Janet 编订法文第二版选本（巴黎，1892；Project Gutenberg #27573）。不是完整三十一卷本。
+底本：Paul Janet 编订法文第二版选本（巴黎 Librairie Ch. Delagrave，1892；Project Gutenberg #27573），非完整三十一卷本。
 
 ## 原著方法论 Skill（18）
 
-1. [法律的关系性定义与系统分析](skills/01-law-as-relations.md)
-2. [政体性质与政体原则的双层辨析](skills/02-nature-and-principle-of-government.md)
-3. [共和、君主与专制政体比较](skills/03-government-typology.md)
-4. [法律与政体原则的协调分析](skills/04-laws-and-government-principles.md)
-5. [立法、教育与公民品格的关系](skills/05-education-and-civic-formation.md)
-6. [法律制度的多因素情境分析](skills/06-contextual-multifactor-analysis.md)
-7. [气候、地理与法律关系的审慎分析](skills/07-climate-geography-and-law.md)
-8. [法律、风俗与礼仪的边界辨析](skills/08-laws-mores-manners.md)
-9. [政治自由与权力分立分析](skills/09-political-liberty-separation.md)
-10. [法律与历史演变的比较研究](skills/10-historical-comparative-law.md)
-11. [刑法、刑罚与司法程序审查](skills/11-criminal-law-and-punishment.md)
-12. [政体腐化与制度失衡诊断](skills/12-corruption-of-government.md)
-13. [经济制度、贸易与法律关系分析](skills/13-economy-commerce-and-law.md)
-14. [宗教与政治法律秩序的关系分析](skills/14-religion-and-political-order.md)
-15. [奴隶制、支配关系与规范批判](skills/15-slavery-and-domination.md)
-16. [法律移植与制度适配性审查](skills/16-legal-transplant-and-fit.md)
-17. [比较政治制度的类型学方法](skills/17-comparative-institutional-method.md)
-18. [原著、编者导论与注释的文本分层审计](skills/18-textual-layer-audit.md)
+1. [「法即关系」：把条文放回关系网里定位](skills/cangjie-montesquieu-law-as-relations/SKILL.md)
+2. [政体性质与政体原则：双层辨析](skills/cangjie-montesquieu-nature-principle-dual/SKILL.md)
+3. [共和、君主、专制：理想类型比较](skills/cangjie-montesquieu-government-typology/SKILL.md)
+4. [法律与政体原则的协调审查](skills/cangjie-montesquieu-laws-and-principles-fit/SKILL.md)
+5. [教育、法律与公民品格的形成](skills/cangjie-montesquieu-education-civic-formation/SKILL.md)
+6. [多因素情境解释：从因素清单到机制](skills/cangjie-montesquieu-multifactor-context/SKILL.md)
+7. [气候、地理与制度：把环境降为条件变量](skills/cangjie-montesquieu-climate-geography-caution/SKILL.md)
+8. [法律、风俗与礼仪：三条规范的边界](skills/cangjie-montesquieu-laws-mores-manners-boundary/SKILL.md)
+9. [政治自由与权力制约：从职能分立到实质制衡](skills/cangjie-montesquieu-liberty-separation-of-powers/SKILL.md)
+10. [法律的历史比较：可比性与不可移植条件](skills/cangjie-montesquieu-historical-comparative-law/SKILL.md)
+11. [刑法、刑罚与程序：权力滥用的检查点](skills/cangjie-montesquieu-criminal-law-punishment/SKILL.md)
+12. [政体腐化与制度失衡诊断](skills/cangjie-montesquieu-corruption-diagnosis/SKILL.md)
+13. [经济、贸易与法律：激励与权力分配](skills/cangjie-montesquieu-economy-commerce-law/SKILL.md)
+14. [宗教与政治法律秩序：三层区分](skills/cangjie-montesquieu-religion-political-order/SKILL.md)
+15. [奴役与支配：解释与正当化必须分开](skills/cangjie-montesquieu-slavery-domination-critique/SKILL.md)
+16. [法律移植与适配性审查](skills/cangjie-montesquieu-legal-transplant-fit/SKILL.md)
+17. [制度比较框架的搭建与检验](skills/cangjie-montesquieu-institutional-typology-method/SKILL.md)
+18. [选本、导论与注释：文本分层审计](skills/cangjie-montesquieu-textual-layer-audit/SKILL.md)
 
 ## 跨书目研究方向（5）
 
-1. [孟德斯鸠与卢梭：制度制衡与人民主权](cross-book/01-montesquieu-rousseau.md)
-2. [孟德斯鸠与洛克：权力限制与政治自由](cross-book/02-montesquieu-locke.md)
-3. [孟德斯鸠与美国宪法：权力分立的理论与制度化](cross-book/03-montesquieu-us-constitution.md)
-4. [孟德斯鸠与亚里士多德：政体分类与制度目的](cross-book/04-montesquieu-aristotle.md)
-5. [孟德斯鸠与马克思：法律、社会关系与历史条件](cross-book/05-montesquieu-marx.md)
+1. [孟德斯鸠与卢梭：制度制衡与人民主权](cross-book/cangjie-cross-book-montesquieu-rousseau/SKILL.md)
+2. [孟德斯鸠与洛克：权利限制与结构限制](cross-book/cangjie-cross-book-montesquieu-locke/SKILL.md)
+3. [孟德斯鸠与美国宪法：影响、改造与偏离](cross-book/cangjie-cross-book-montesquieu-us-constitution/SKILL.md)
+4. [孟德斯鸠与亚里士多德：政体分类与制度目的](cross-book/cangjie-cross-book-montesquieu-aristotle/SKILL.md)
+5. [孟德斯鸠与马克思：法律、社会结构与历史条件](cross-book/cangjie-cross-book-montesquieu-marx/SKILL.md)
 
-原著 Skill 18 个；跨书目研究方向 5 个。跨书目条目为后续研究框架，不表示当前选本已经包含相关作者原典或完成比较论证。
+原著 Skill 18 个；跨书目研究方向 5 个。跨书目条目为研究框架，不表示当前选本已包含相关作者原典或已完成比较论证。
