@@ -1,0 +1,66 @@
+---
+name: cangjie-feldman-epistemology-well-foundedness
+description: |
+  当「有道理」「合理」「讲得通」这类说法让讨论无法推进时使用：奠基替换——把含糊的辩护换成「他的信念是否由恰当的依据良好奠基」；判据是「一句替换＋一处可查依据」。适用于方案评审、意见采纳、干部考核评价、学术评议。不适用于须依评分细则打分的正式考评（按细则）。英文触发： well-founded, not just plausible.
+source_book: 理查德·费尔德曼《知识论》
+source_chapter: 一 变体判定；二 第 4 章 基础主义
+tags: [feldman, concept, cangjie]
+related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-epistemology-defeater-check]
+---
+
+# 把「有道理」换成「站得住」
+
+## R — 原文 / 原著方法论资源
+
+作者以「良好奠基」（well-foundedness）替代含混的「辩护」（justification）作为知识的核心条件（一 变体判定）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+「有道理」不是判据，「由什么托住」才是。
+
+## A1 — 原著中的应用
+
+解析稿把良好奠基判为本书的核心理论主张之一（一 变体判定）。
+
+## A2 — 触发场景
+
+评审意见写「总体合理」。
+
+## E — 可执行步骤
+
+1. 抄下那句「有道理」
+2. 问：它由什么托住（依据一件）
+3. 查这依据是否恰当（相关、可信）
+4. 查信念是否真由它产生
+5. 写一句「站得住／站不住」
+6. 把结论写进意见
+
+**预期产出**：原话、依据、恰当性、产生关系、结论、意见。
+
+**判停条件**：须依评分细则打分的正式考评，按细则。
+
+## B — 边界
+
+替换也会生硬：解析提示本书为教材型导论，术语服务教学；故本卡要求用日常话解释一次（一 变体判定）。
+
+### 使用纪律
+
+- R 段为解析稿对 一、二 的转述。
+- 须一句替换。
+- 须一处可查依据。
+
+## 相关 Skills
+
+- `cangjie-feldman-epistemology-evidentialism`
+- `cangjie-feldman-epistemology-jtb-not-enough`
+- `cangjie-feldman-epistemology-defeater-check`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：理查德·费尔德曼《知识论》（解析稿：理查德·费尔德曼《知识论》SY.md）
+- **蒸馏日期**：2026-12-23。
