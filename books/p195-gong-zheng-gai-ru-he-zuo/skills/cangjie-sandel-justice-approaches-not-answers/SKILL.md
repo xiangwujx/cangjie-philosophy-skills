@@ -5,7 +5,7 @@ description: |
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
 source_chapter: һ 复述（易错处一）
 tags: [sandel, justice, cangjie]
-related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-each-approach-has-cost, cangjie-sandel-justice-motivation-not-consequence]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-motivation-not-consequence, cangjie-sandel-justice-case-first-method]
 ---
 
 # 三条路不是三个答案
@@ -54,8 +54,8 @@ related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice
 ## 相关 Skills
 
 - `cangjie-sandel-justice-three-approaches`
-- `cangjie-sandel-justice-each-approach-has-cost`
 - `cangjie-sandel-justice-motivation-not-consequence`
+- `cangjie-sandel-justice-case-first-method`
 
 ## 审计信息
 
