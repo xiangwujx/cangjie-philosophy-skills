@@ -1,0 +1,19 @@
+# 查尔斯·泰勒《自我的根源》 · Skill 索引
+
+- 源稿：`查尔斯·泰勒《自我的根源》.md`
+- 卡片数：12
+
+| # | Skill | 名称 | 何时用 |
+|---|---|---|---|
+| 1 | `cangjie-taylor-sources-of-the-self-inescapable-framework` | 没有人能站在框架之外看世界 | 当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明 |
+| 2 | `cangjie-taylor-sources-of-the-self-strong-evaluation-map` | 把「好坏轻重」的用词列成一张表 | 当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不 |
+| 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当一个人（或一个单位）陷入身份困惑、说不出自己是谁时使用：定向诊断——问「你在朝什么好、离开什么坏」，答不出即定向丧失； |
+| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 当你解释一个现代观念（如「做自己」「平凡生活的价值」「跟着感觉走」）却只给一种来源时使用：三源归位——内在性转向、日常生 |
+| 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 当有人把「听从内心」「扪心自问」当作不言自明的做法时使用：查这条路的来历——奥古斯丁的内转、笛卡尔的退后式理性、洛克的个 |
+| 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 当你（或他人）习惯性地把「有意义」只归于大事、英雄、非凡成就，而瞧不起日常劳作与家庭生活时使用：日常肯定检验——为一件普 |
+| 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 当你把「表达」（写作、说话、手艺、创作）当成可有可无的附加项时使用：表达检验——为一个被压住的表达找出口，观察表达后本人 |
+| 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了 | 当一个组织或一个人「什么都有、就是没劲」时使用：根源诊断——查它原先靠什么背景支撑意义（信念、传统、共同体、土地），现在 |
+| 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把自我成长理解为「独自想清楚」而回避与人对话时使用：对话检验——列出三个能真正反驳你的对话者，各约一次；判据是「三位 |
+| 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你面试、述职、做自我陈述时说不清自己的经历有何连贯性时使用：叙事检验——把经历写成「从……到……」的一段，含一次转折与 |
+| 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗 | 当一个群体（村民、职工、少数民族、外来者）反复要求「被看见」而你只当它是情绪时使用：承认分析——查它要的是什么承认（存在 |
+| 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去 | 当有人（或你自己）把对现代问题的批评变成「还是从前好」时使用：双栏法——左栏写现代失去什么，右栏写现代得到什么，再问「能 |
