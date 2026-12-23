@@ -1,0 +1,66 @@
+---
+name: cangjie-tanabe-philosophy-as-metanoetics-repentance-not-remorse
+description: |
+  当有人（或自己）用一份检讨、一次道歉就宣布「已经悔过了」，行为却毫无改变时使用：忏悔辨析——查他是否承认「靠自己改不了」并转向外部力量；判据是「一句辨析＋一个正例一个反例」。适用于警示教育、组织复盘、公共道歉、家风教育。不适用于须依纪依法给予处分的审查程序（按纪法）。英文触发： metanoia is not remorse.
+source_book: 田边元《作为忏悔道的哲学》
+source_chapter: 范式落地 第 2 层；合规说明 三
+tags: [tanabe, concept, cangjie]
+related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession, cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn]
+---
+
+# 忏悔不是「后悔做错了事」
+
+## R — 原文 / 原著方法论资源
+
+忏悔不是道德悔恨：忏悔的起点是承认自己无能力悔改，并在此无能处转向他力（范式落地 第 2 层）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+说「我错了」不算，承认「我改不了」才算开头。
+
+## A1 — 原著中的应用
+
+解析稿把「忏悔不是后悔做了错事」判为第 2 层的可检验标准（范式落地 第 2 层）。
+
+## A2 — 触发场景
+
+一份检讨书，隔年同样的事再犯。
+
+## E — 可执行步骤
+
+1. 写下那件错事
+2. 写他的表述（是悔恨还是忏悔）
+3. 查有无一处「靠自己改不了」的自认
+4. 查是否转向一种外部力量（人、制度、信仰）
+5. 写一句辨析结论
+6. 据此定一项可持续的改法
+
+**预期产出**：错事、表述、自认、转向、结论、改法。
+
+**判停条件**：须依纪依法给予处分的审查程序，按纪法办理。
+
+## B — 边界
+
+忏悔不可验：解析明示本书主张「只能以行动信证」；故本卡要求落到行动（合规说明 三）。
+
+### 使用纪律
+
+- R 段为解析稿对 范式落地、合规说明 的转述。
+- 须一句辨析。
+- 须一正一反两例。
+
+## 相关 Skills
+
+- `cangjie-tanabe-philosophy-as-metanoetics-other-power`
+- `cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession`
+- `cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **蒸馏日期**：2026-12-23。
