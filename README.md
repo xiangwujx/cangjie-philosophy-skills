@@ -26,7 +26,7 @@
 | 18 | 《墨子》方法论 | 仅提纲 | `books/mozi/` |
 | 19 | J. M. Robertson《古今自由思想简史》 | 仅提纲 | `books/robertson-short-history-freethought/` |
 | 20 | 卢梭《爱弥儿》 | 仅提纲 | `books/rousseau-emile/` |
-| 21 | 卢梭《社会契约论与论说》方法论项目 | 仅提纲 | `books/rousseau-social-contract-discourses/` |
+| 21 | 卢梭《社会契约论与论说》方法论项目 | 23 张（含跨书 5） | `books/rousseau-social-contract-discourses/` |
 | 22 | 《美利坚合众国宪法：分析与解释》 | 仅提纲 | `books/us-constitution-analysis-interpretation/` |
 | 23 | G.E.M.安斯康姆《现代道德哲学》 | 7 张 | `books/p001-xian-dai-dao-de-zhe-xue/` |
 | 24 | H.L.门肯《尼采哲学》 | 10 张 | `books/p002-ni-cai-zhe-xue/` |

@@ -10,6 +10,11 @@
 4. *A Discourse on Political Economy*（《政治经济学论》）。
 另有 G. D. H. Cole 的导论、书目说明及编者材料；这些不能归入卢梭原著。
 
+## 规模
+- 原著方法论 Skill：18 张（`skills/cangjie-rousseau-*/SKILL.md`）。
+- 跨书目研究方向：5 张（`cross-book/cangjie-cross-book-rousseau-*/SKILL.md`：霍布斯、洛克、康德、黑格尔、现代民主）。
+- 合计 23 张。2026-12-24 由早期扁平 `.md` 卡迁移为 `SKILL.md` 目录格式，逐张重写触发判据、可执行步骤与边界，并补 `related_skills` 与审计信息。
+
 ## 使用原则
 - 严格区分自然状态的假设性重构、历史事实判断与规范性政治论证。
 - 区分 *volonté générale*（公意）与众意/个别意志的简单加总；英文译词须回查法文。
