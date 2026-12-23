@@ -1,0 +1,66 @@
+---
+name: cangjie-rorty-philosophy-mirror-nature-two-pillars
+description: |
+  当你检查一套理论或制度的地基，想知道它靠哪几根柱子撑着时使用：拆柱检验——找出它默认的两条区分（感觉直接给材料、语言与事实可分），逐条查是否守得住；判据是「两根柱子＋一处失守」。适用于理论审查、方案评估、制度建设、数据分析。不适用于须依审计准则核查账目的财务审计（按准则）。英文触发： which pillars hold it up?
+source_book: 理查德·罗蒂《哲学与自然之镜》
+source_chapter: 第一部分；第二部分 第 4—5 章
+tags: [rorty, critique, cangjie]
+related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, cangjie-rorty-philosophy-mirror-nature-vocabulary-invention, cangjie-rorty-philosophy-mirror-nature-conversation-not-court]
+---
+
+# 两根承重柱：所与神话与分析/综合
+
+## R — 原文 / 原著方法论资源
+
+认识论大厦的两根承重柱：塞拉斯批判「所与神话」（感觉材料不能自我证明）、奎因批判「分析／综合」二分（语言与事实之分是程度非界线）；两批判合流则认识论无对象（第 4—5 章）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+先找承重柱，再谈修补。
+
+## A1 — 原著中的应用
+
+解析稿把「双拆」判为第二部分的执行任务（前言 核心形态）。
+
+## A2 — 触发场景
+
+在坏地基上加装修。
+
+## E — 可执行步骤
+
+1. 写下那套理论的核心结论
+2. 列它默认的两条区分
+3. 逐条找反例（一个即够）
+4. 判哪条先失守
+5. 写结论：还能撑／须换地基
+6. 给一个换法或加固法
+
+**预期产出**：结论、两区分、反例、先失、判断、对策。
+
+**判停条件**：须依审计准则核查账目的财务审计，按准则。
+
+## B — 边界
+
+拆柱不等于全否：解析保留实用主义重建一步；故本卡要求给对策（第 7—8 章）。
+
+### 使用纪律
+
+- R 段为解析稿对 第一部分、第二部分 的转述。
+- 须两根柱子。
+- 须一处失守。
+
+## 相关 Skills
+
+- `cangjie-rorty-philosophy-mirror-nature-invented-not-eternal`
+- `cangjie-rorty-philosophy-mirror-nature-vocabulary-invention`
+- `cangjie-rorty-philosophy-mirror-nature-conversation-not-court`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：理查德·罗蒂《哲学与自然之镜》（解析稿：理查德·罗蒂《哲学与自然之镜》Y.md）
+- **蒸馏日期**：2026-12-23。

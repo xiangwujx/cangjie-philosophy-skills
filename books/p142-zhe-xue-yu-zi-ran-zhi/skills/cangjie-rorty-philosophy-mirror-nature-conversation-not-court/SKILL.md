@@ -1,0 +1,66 @@
+---
+name: cangjie-rorty-philosophy-mirror-nature-conversation-not-court
+description: |
+  当讨论被一个人（或一个部门）垄断为「谁对谁错」的裁决，其他人不再发言时使用：席位转换——把裁决句式改成参与句式（我先说我看到的，你怎么看）；判据是「一次句式改写＋一轮真实交换」。适用于会议主持、群众工作、家校沟通、评审座谈。不适用于须依职权作出裁决的行政与司法程序（按职权）。英文触发: from the bench to the conversation.
+source_book: 理查德·罗蒂《哲学与自然之镜》
+source_chapter: 第三部分 第 7—8 章；2.1
+tags: [rorty, dialogue, cangjie]
+related_skills: [cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic, cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie-rorty-philosophy-mirror-nature-vocabulary-invention]
+---
+
+# 从法官席上下来，进入会话
+
+## R — 原文 / 原著方法论资源
+
+哲学的功能不再是「精确表象」的法官，而是「人类会话」的参与者：从认识论到解释学，从系统哲学到教化哲学（第 7—8 章；2.1）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+坐在法官席上，就听不到别的声音了。
+
+## A1 — 原著中的应用
+
+解析稿把「从法官到参与者」判为全书的转型处方（2.1 定调）。
+
+## A2 — 触发场景
+
+开会就是宣布结论。
+
+## E — 可执行步骤
+
+1. 录下一次会议的头三句发言
+2. 标出其中的裁决句式
+3. 改写为参与句式
+4. 下次会议开头用改写句
+5. 记录他人发言次数变化
+6. 复盘一次
+
+**预期产出**：三句、裁决句式、改句、使用、次数、复盘。
+
+**判停条件**：须依职权作出裁决的行政与司法程序，按职权与法定。
+
+## B — 边界
+
+参与不等于无立场：解析提示规范缺口之争议；故本卡要求仍须表态（1.4）。
+
+### 使用纪律
+
+- R 段为解析稿对 第 7—8 章、2.1 的转述。
+- 须一次句式改写。
+- 须一轮真实交换。
+
+## 相关 Skills
+
+- `cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic`
+- `cangjie-rorty-philosophy-mirror-nature-fourth-question`
+- `cangjie-rorty-philosophy-mirror-nature-vocabulary-invention`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：理查德·罗蒂《哲学与自然之镜》（解析稿：理查德·罗蒂《哲学与自然之镜》Y.md）
+- **蒸馏日期**：2026-12-23。
