@@ -1,7 +1,7 @@
 # 约翰·洛克《论人类的认识》 · Skill 索引
 
 - 源稿：`约翰·洛克《论人类的认识》.md`
-- 卡片数：11
+- 卡片数：13
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
@@ -16,3 +16,5 @@
 | 9 | `cangjie-locke-essay-human-understanding-plain-method-education-equality` | 白板说的实践后果：教育能改命 | 当一项帮扶或教育投入被质疑「这些人本来就不行」时使用：实践辩护——用可塑性论证投入的正当性，并给出可观察的改进证据；判据 |
 | 10 | `cangjie-locke-essay-human-understanding-plain-method-science-defense` | 为「看得见的东西」做认识论辩护 | 当有人主张「只有讲道理推出来的才算知识」，贬低实验与观察所得时使用：经验辩护——指出可靠知识根植于对可观察现象的系统经验 |
 | 11 | `cangjie-locke-essay-human-understanding-plain-method-same-book-different-title` | 同一本书，两个书名 | 当你发现两个不同书名的材料其实是同一部书（或同一材料的两个版本）时使用：同书辨认——核作者、原作名、结构，判断是否重复； |
+| 12 | `cangjie-locke-essay-human-understanding-plain-method-input-construction` | 能力是输入一点点堆出来的 | 当一项培训或队伍建设想一步到位、指望一堂课改变一切时使用：输入建构——把能力拆成可积累的输入，按序堆叠；判据是「一张输入 |
+| 13 | `cangjie-locke-essay-human-understanding-plain-method-go-to-the-scene` | 有一类知识只能到现场拿 | 当一份材料的结论全由文件和转述拼成、没有一次实地观察时使用：现场补证——把能到现场核的事排上日程，取第一手；判据是「一处 |
