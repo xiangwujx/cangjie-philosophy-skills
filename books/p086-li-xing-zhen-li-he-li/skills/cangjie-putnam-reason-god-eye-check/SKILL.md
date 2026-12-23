@@ -5,7 +5,7 @@ description: |
 source_book: 希拉里·普特南《理性、真理和历史》
 source_chapter: 第 3 章；5.2 第一步；8.1 模型一
 tags: [putnam, objectivity, cangjie]
-related_skills: [cangjie-putnam-reason-two-vantage, cangjie-putnam-reason-independence-not-viewlessness, cangjie-putnam-reason-no-neutral-facts]
+related_skills: [cangjie-putnam-reason-two-vantage, cangjie-putnam-reason-weak-skepticism-limit, cangjie-putnam-reason-no-neutral-facts]
 ---
 
 # 这个「绝对标准」真能用吗
@@ -54,7 +54,7 @@ related_skills: [cangjie-putnam-reason-two-vantage, cangjie-putnam-reason-indepe
 ## 相关 Skills
 
 - `cangjie-putnam-reason-two-vantage`
-- `cangjie-putnam-reason-independence-not-viewlessness`
+- `cangjie-putnam-reason-weak-skepticism-limit`
 - `cangjie-putnam-reason-no-neutral-facts`
 
 ## 审计信息

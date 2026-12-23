@@ -5,7 +5,7 @@ description: |
 source_book: 希拉里·普特南《理性、真理和历史》
 source_chapter: 第 3 章；7.5 误读二；2.1
 tags: [putnam, realism, cangjie]
-related_skills: [cangjie-putnam-reason-god-eye-check, cangjie-putnam-reason-independence-not-viewlessness, cangjie-putnam-reason-idealized-acceptability]
+related_skills: [cangjie-putnam-reason-god-eye-check, cangjie-putnam-reason-self-refutation-disinfect, cangjie-putnam-reason-idealized-acceptability]
 ---
 
 # 「不否认它存在」，但「独立于一切视角」说不出口
@@ -54,7 +54,7 @@ related_skills: [cangjie-putnam-reason-god-eye-check, cangjie-putnam-reason-inde
 ## 相关 Skills
 
 - `cangjie-putnam-reason-god-eye-check`
-- `cangjie-putnam-reason-independence-not-viewlessness`
+- `cangjie-putnam-reason-self-refutation-disinfect`
 - `cangjie-putnam-reason-idealized-acceptability`
 
 ## 审计信息
