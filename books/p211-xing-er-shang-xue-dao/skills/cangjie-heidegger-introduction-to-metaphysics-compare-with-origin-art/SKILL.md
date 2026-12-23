@@ -5,7 +5,7 @@ description: |
 source_book: 马丁·海德格尔《形而上学导论》
 source_chapter: 一·1.3；库内 word_41 定位
 tags: [heidegger, reading, cangjie]
-related_skills: [cangjie-heidegger-introduction-to-metaphysics-turning-kehe, cangjie-heidegger-introduction-to-metaphysics-political-stratum, cangjie-heidegger-introduction-to-metaphysics-essay-form-caution]
+related_skills: [cangjie-heidegger-introduction-to-metaphysics-turning-kehe, cangjie-heidegger-introduction-to-metaphysics-political-stratum, cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution]
 ---
 
 # 同一年两副面孔：得两本对读
@@ -55,7 +55,7 @@ related_skills: [cangjie-heidegger-introduction-to-metaphysics-turning-kehe, can
 
 - `cangjie-heidegger-introduction-to-metaphysics-turning-kehe`
 - `cangjie-heidegger-introduction-to-metaphysics-political-stratum`
-- `cangjie-heidegger-introduction-to-metaphysics-essay-form-caution`
+- `cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution`
 
 ## 审计信息
 

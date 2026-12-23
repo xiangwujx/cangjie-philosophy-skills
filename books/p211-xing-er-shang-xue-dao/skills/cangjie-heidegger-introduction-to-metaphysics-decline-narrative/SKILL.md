@@ -5,7 +5,7 @@ description: |
 source_book: 马丁·海德格尔《形而上学导论》
 source_chapter: 1.4（特殊之处）
 tags: [heidegger, critique, cangjie]
-related_skills: [cangjie-heidegger-introduction-to-metaphysics-etymology-audit, cangjie-heidegger-introduction-to-metaphysics-political-stratum, cangjie-heidegger-introduction-to-metaphysics-essay-form-caution]
+related_skills: [cangjie-heidegger-introduction-to-metaphysics-etymology-audit, cangjie-heidegger-introduction-to-metaphysics-political-stratum, cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution]
 ---
 
 # 「西方精神的没落」，与语源学搅在一起
@@ -55,7 +55,7 @@ related_skills: [cangjie-heidegger-introduction-to-metaphysics-etymology-audit, 
 
 - `cangjie-heidegger-introduction-to-metaphysics-etymology-audit`
 - `cangjie-heidegger-introduction-to-metaphysics-political-stratum`
-- `cangjie-heidegger-introduction-to-metaphysics-essay-form-caution`
+- `cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution`
 
 ## 审计信息
 

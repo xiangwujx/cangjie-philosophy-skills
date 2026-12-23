@@ -5,7 +5,7 @@ description: |
 source_book: 马丁·海德格尔《形而上学导论》
 source_chapter: 一·1.1（方法前提审计）
 tags: [heidegger, method, cangjie]
-related_skills: [cangjie-heidegger-introduction-to-metaphysics-grammar-as-judge, cangjie-heidegger-introduction-to-metaphysics-being-and-thinking, cangjie-heidegger-introduction-to-metaphysics-essay-form-caution]
+related_skills: [cangjie-heidegger-introduction-to-metaphysics-grammar-as-judge, cangjie-heidegger-introduction-to-metaphysics-being-and-thinking, cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution]
 ---
 
 # 词源能提示，不能当证明
@@ -55,7 +55,7 @@ related_skills: [cangjie-heidegger-introduction-to-metaphysics-grammar-as-judge,
 
 - `cangjie-heidegger-introduction-to-metaphysics-grammar-as-judge`
 - `cangjie-heidegger-introduction-to-metaphysics-being-and-thinking`
-- `cangjie-heidegger-introduction-to-metaphysics-essay-form-caution`
+- `cangjie-heidegger-introduction-to-metaphysics-lecture-transcript-caution`
 
 ## 审计信息
 
