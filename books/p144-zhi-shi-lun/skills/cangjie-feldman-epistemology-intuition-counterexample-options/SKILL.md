@@ -1,0 +1,66 @@
+---
+name: cangjie-feldman-epistemology-intuition-counterexample-options
+description: |
+  当你主持一场争议讨论，各方直接抛立场、没有共同检验路径时使用：四步议事——先把直觉摆出来、再构造反例、再列两三个竞争方案、最后比代价；判据是「四步齐＋一处代价比较」。适用于理论学习会、方案比选、疑难问题会商、教学讨论。不适用于须依职权当场表决的会议程序（按议事规则）。英文触发： intuition, counterexample, options, cost.
+source_book: 理查德·费尔德曼《知识论》
+source_chapter: 一 教学痕迹；第 2—3 章
+tags: [feldman, method, cangjie]
+related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-epistemology-one-map-not-the-map, cangjie-feldman-epistemology-standard-view]
+---
+
+# 四步走：直觉、反例、两三个方案、比代价
+
+## R — 原文 / 原著方法论资源
+
+解析指出本书的编排带课堂痕迹：先摆直觉，再构造反例，再给两三个竞争方案，最后以「哪种方案代价更小」收束（一 教学痕迹）。
+
+— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+
+## I — 方法论骨架
+
+先摆直觉，再找反例，最后比代价。
+
+## A1 — 原著中的应用
+
+解析稿把「问题—选项—评估」的四步编排判为课堂写法（一 教学痕迹）。
+
+## A2 — 触发场景
+
+开会各说各话，散会无结论。
+
+## E — 可执行步骤
+
+1. 写下大家的共同直觉（一句）
+2. 构造一个反例
+3. 列两三个可选方案
+4. 为每案写两项代价
+5. 比较并选定
+6. 写明所付代价由谁承担
+
+**预期产出**：直觉、反例、方案、代价、选定、承担者。
+
+**判停条件**：须依职权当场表决的会议程序，按议事规则。
+
+## B — 边界
+
+课堂四步会简化技术细节：解析提醒易把作者选择当学界结论；故本卡要求标取舍（一 教学痕迹）。
+
+### 使用纪律
+
+- R 段为解析稿对 一、第 2—3 章 的转述。
+- 须四步齐。
+- 须一处代价比较。
+
+## 相关 Skills
+
+- `cangjie-feldman-epistemology-jtb-not-enough`
+- `cangjie-feldman-epistemology-one-map-not-the-map`
+- `cangjie-feldman-epistemology-standard-view`
+
+## 审计信息
+
+- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
+- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
+- **底本**：理查德·费尔德曼《知识论》（解析稿：理查德·费尔德曼《知识论》SY.md）
+- **蒸馏日期**：2026-12-23。
