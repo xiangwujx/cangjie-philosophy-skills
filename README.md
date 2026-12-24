@@ -480,9 +480,9 @@
 | 241 | 《圣经》 | 7 张 | `books/p220-sheng-jing/` |
 | 242 | 《金刚般若波罗蜜经》 | 7 张 | `books/p221-jin-gang-bo-re-bo-luo-mi-jing/` |
 | 243 | 中国社会科学院《中华宗教思想通史编》 | 7 张 | `books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/` |
-| 244 | 休斯顿·史密斯《人的宗教》 | 待蒸馏 | `books/p223-ren-de-zong-jiao/` |
-| 245 | 传统编纂《古兰经》 | 待蒸馏 | `books/p224-gu-lan-jing/` |
-| 246 | 传统编纂《奥义书》 | 待蒸馏 | `books/p225-ao-yi-shu/` |
+| 244 | 休斯顿·史密斯《人的宗教》 | 7 张 | `books/p223-ren-de-zong-jiao/` |
+| 245 | 传统编纂《古兰经》 | 7 张 | `books/p224-gu-lan-jing/` |
+| 246 | 传统编纂《奥义书》 | 7 张 | `books/p225-ao-yi-shu/` |
 | 247 | 伪狄奥尼修斯《论神圣名号》 | 待蒸馏 | `books/p226-lun-shen-sheng-ming-hao/` |
 | 248 | 保罗·蒂利希《信仰的动力》 | 待蒸馏 | `books/p227-xin-yang-de-dong-li/` |
 | 249 | 保罗·蒂利希《存在的勇气》 | 待蒸馏 | `books/p228-cun-zai-de-yong-qi/` |
