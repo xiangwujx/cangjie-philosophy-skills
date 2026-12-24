@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest
+name: cangjie-nishi-amane-hyakuichi-shinron-translated-term-contest
 description: |
   当你提出一套新说法（工作法、口号、术语），却发现推不动时使用：译名竞争核——查它是否连上了旧词、是否比旧词更好用；判据是「一处旧词对接＋一条好用证据」。适用于理论宣讲、工作品牌、课程命名、方案汇报。不适用于须依上级统一提法表述的事项（按提法）。英文触发： a term wins by competition.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·四
 tags: [nishi, language, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention]
 ---
 
 # 一个词能通行，是竞争出来的
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline, 
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline`
-- `cangjie-nishi-amané-hyakuichi-shinron-distinguish-field`
-- `cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention`
+- `cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline`
+- `cangjie-nishi-amane-hyakuichi-shinron-distinguish-field`
+- `cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention`
 
 ## 审计信息
 

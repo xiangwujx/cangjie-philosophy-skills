@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention
+name: cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention
 description: |
   当你需要引进一个新概念、新工具，纠结要不要「自己造」时使用：接力核查——查前人或别处是否已有可用之词；判据是「一处来源追溯＋一条改造说明」。适用于制度引进、术语使用、方法移植、跨境经验借鉴。不适用于须依知识产权规定使用的事项（按权属）。英文触发： a translation is a relay.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·四
 tags: [nishi, language, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest, cangjie-nishi-amané-hyakuichi-shinron-learning-vs-art, cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-translated-term-contest, cangjie-nishi-amane-hyakuichi-shinron-learning-vs-art, cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume]
 ---
 
 # 译名不是发明，是接力
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest,
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest`
-- `cangjie-nishi-amané-hyakuichi-shinron-learning-vs-art`
-- `cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume`
+- `cangjie-nishi-amane-hyakuichi-shinron-translated-term-contest`
+- `cangjie-nishi-amane-hyakuichi-shinron-learning-vs-art`
+- `cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume`
 
 ## 审计信息
 

@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-distinguish-field
+name: cangjie-nishi-amane-hyakuichi-shinron-distinguish-field
 description: |
   当一件事里「外部条件」与「人的内在」混在一起谈，怎么做都不对时使用：两域分流——先分清哪是外、哪是内，各配各的方法；判据是「两栏清单＋一条分治做法」。适用于乡村治理、教育干预、健康管理、组织问题。不适用于须依统一口径上报的事项（按口径）。英文触发： separate the physical from the mental.
 source_book: 西周《百一新论》
 source_chapter: 卷上（物理与心理之辨）
 tags: [nishi, method, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amané-hyakuichi-shinron-two-column-check]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amane-hyakuichi-shinron-two-column-check]
 ---
 
 # 物理与心理，先分清再谈方法
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one, ca
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one`
-- `cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching`
-- `cangjie-nishi-amané-hyakuichi-shinron-two-column-check`
+- `cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one`
+- `cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching`
+- `cangjie-nishi-amane-hyakuichi-shinron-two-column-check`
 
 ## 审计信息
 

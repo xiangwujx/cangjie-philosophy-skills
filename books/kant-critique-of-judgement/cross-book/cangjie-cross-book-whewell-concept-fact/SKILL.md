@@ -5,7 +5,7 @@ description: |
 source_book: 康德《判断力批判》；惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Kant: Introduction §§ IV–IX; Whewell: History of Scientific Ideas, Book I
 tags: [kant, critique-of-judgement, methodology, cangjie, cross-book]
-related_skills: [cangjie-kant-kant-reflective-judgment, cangjie-kant-kant-mechanism-teleology-coordination]
+related_skills: [cangjie-kant-reflective-judgment, cangjie-kant-mechanism-teleology-coordination]
 ---
 
 # 先验判断原则与事实协调的层级审查

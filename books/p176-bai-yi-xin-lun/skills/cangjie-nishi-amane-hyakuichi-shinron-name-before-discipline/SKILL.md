@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline
+name: cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline
 description: |
   当一项工作干了很久，却连名字都没有（说不清是什么、无法被列入计划、无人承接）时使用：立名先行——为它定一个能通行开来的名称与边界；判据是「一个可用之名＋一句界说」。适用于新岗位、新项目、乡村新业态、地方工作法。不适用于须依机构编制核定的事项（按编制）。英文触发： name it before it becomes a discipline.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·三；范式落地（第1层）
 tags: [nishi, method, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest, cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amané-hyakuichi-shinron-distinguish-field]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-translated-term-contest, cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amane-hyakuichi-shinron-distinguish-field]
 ---
 
 # 先有个名字，才有一门学问
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest,
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-translated-term-contest`
-- `cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one`
-- `cangjie-nishi-amané-hyakuichi-shinron-distinguish-field`
+- `cangjie-nishi-amane-hyakuichi-shinron-translated-term-contest`
+- `cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one`
+- `cangjie-nishi-amane-hyakuichi-shinron-distinguish-field`
 
 ## 审计信息
 

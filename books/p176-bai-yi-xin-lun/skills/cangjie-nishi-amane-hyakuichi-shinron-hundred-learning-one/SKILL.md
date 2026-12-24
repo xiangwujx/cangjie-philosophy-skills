@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one
+name: cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one
 description: |
   当一群专业各说各话、无人统摄，开会变成轮流汇报时使用：统摄之学——先设一门管「怎么判断」的元层工作，再谈专业；判据是「一个元层安排＋一条交叉案例」。适用于部门协同、项目群管理、乡村多业并举、课程体系。不适用于须依既定分工执行的事项（按分工）。英文触发： one learning over a hundred.
 source_book: 西周《百一新论》
 source_chapter: 卷上（哲学总论）；范式落地（第3层）
 tags: [nishi, method, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangjie-nishi-amané-hyakuichi-shinron-two-column-check]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-two-column-check]
 ---
 
 # 百学之首：得有一门管全局的学
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline, 
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline`
-- `cangjie-nishi-amané-hyakuichi-shinron-distinguish-field`
-- `cangjie-nishi-amané-hyakuichi-shinron-two-column-check`
+- `cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline`
+- `cangjie-nishi-amane-hyakuichi-shinron-distinguish-field`
+- `cangjie-nishi-amane-hyakuichi-shinron-two-column-check`
 
 ## 审计信息
 

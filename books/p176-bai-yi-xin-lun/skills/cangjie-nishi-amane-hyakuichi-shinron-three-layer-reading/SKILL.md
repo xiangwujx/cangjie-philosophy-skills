@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading
+name: cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading
 description: |
   当你读一份材料分不清哪些是定义、哪些是分类、哪些是主张时使用：三层分读——逐段标出它在做哪件事；判据是「逐段三层标注＋一条总结」。适用于读理论、读政策、读方案、备课。不适用于须依条文逐条执行的办理事项（按条文）。英文触发： read in three layers.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·三；表1 第1层
 tags: [nishi, reading, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic, cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amané-hyakuichi-shinron-two-column-check]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic, cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-two-column-check]
 ---
 
 # 读它要分三层：造词、分科、论政
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic, cangjie
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic`
-- `cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume`
-- `cangjie-nishi-amané-hyakuichi-shinron-two-column-check`
+- `cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic`
+- `cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume`
+- `cangjie-nishi-amane-hyakuichi-shinron-two-column-check`
 
 ## 审计信息
 

@@ -5,7 +5,7 @@ description: |
 source_book: 康德《判断力批判》；惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Kant: Part II §§ 64–68, 80–82; Oken: Elements of Physiophilosophy, Parts I–III
 tags: [kant, critique-of-judgement, methodology, cangjie, cross-book]
-related_skills: [cangjie-kant-kant-natural-purpose-organism, cangjie-kant-kant-internal-external-purposiveness]
+related_skills: [cangjie-kant-natural-purpose-organism, cangjie-kant-internal-external-purposiveness]
 ---
 
 # 有机整体分析与目的性类比审计

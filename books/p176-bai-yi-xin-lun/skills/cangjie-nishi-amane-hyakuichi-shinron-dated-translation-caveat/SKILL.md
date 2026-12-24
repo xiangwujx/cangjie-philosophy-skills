@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-dated-translation-caveat
+name: cangjie-nishi-amane-hyakuichi-shinron-dated-translation-caveat
 description: |
   当你沿用一套旧译名、旧提法（几十年前的术语）来解释今天的现象时使用：时代折价——标清该词的原始所指与今日偏移；判据是「一处语义偏移＋一条今日用法」。适用于理论引用、宣讲用词、教材编写、政策解读。不适用于须依现行规范表述的事项（按规范）。英文触发： discount century-old terms.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·一、四
 tags: [nishi, citation, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic]
 ---
 
 # 一百五十年前的译词，得打折用
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translation-not-inventio
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention`
-- `cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume`
-- `cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic`
+- `cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention`
+- `cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume`
+- `cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic`
 
 ## 审计信息
 

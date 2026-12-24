@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-learning-vs-art
+name: cangjie-nishi-amane-hyakuichi-shinron-learning-vs-art
 description: |
   当培训只讲道理不练手，或只练手不讲理，结果两头都虚时使用：学术分流——把「懂原理」与「会操作」分开设训练；判据是「一条原理课＋一条实操课」。适用于技能培训、干部培训、农技推广、师徒带教。不适用于须依课程大纲考核的事项（按大纲）。英文触发： learning versus art.
 source_book: 西周《百一新论》
 source_chapter: 卷下（学与术）
 tags: [nishi, education, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amané-hyakuichi-shinron-two-column-check]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amane-hyakuichi-shinron-two-column-check]
 ---
 
 # 学与术：知与能要分开练
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching, ca
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching`
-- `cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention`
-- `cangjie-nishi-amané-hyakuichi-shinron-two-column-check`
+- `cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching`
+- `cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention`
+- `cangjie-nishi-amane-hyakuichi-shinron-two-column-check`
 
 ## 审计信息
 

@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic
+name: cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic
 description: |
   当你读一份文件、方案、理论，觉得它讲得零散、跳跃时使用：论战识别——先找它的对手是谁，再读它的话；判据是「一个隐含对手＋一句针对性主张」。适用于读经典、读政策文件、读竞品方案、读批评文章。不适用于须依文本原意作解释的公文办理（按公文）。英文触发： read it as a polemic.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·三
 tags: [nishi, reading, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading, cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline]
 ---
 
 # 这本书是在跟人吵架，别当教科书读
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading, can
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading`
-- `cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching`
-- `cangjie-nishi-amané-hyakuichi-shinron-name-before-discipline`
+- `cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading`
+- `cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching`
+- `cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline`
 
 ## 审计信息
 

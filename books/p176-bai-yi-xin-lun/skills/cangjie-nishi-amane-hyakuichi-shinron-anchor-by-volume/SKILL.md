@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-anchor-by-volume
+name: cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume
 description: |
   当你引用一部体例古旧、无现代章节的材料，别人问「出自哪里」时使用：锚点自定——按卷次与论题定位并声明体例差异；判据是「一处卷题锚点＋一条体例声明」。适用于古籍引用、方志使用、档案引用、家谱研究。不适用于须依校勘体例作考订的研究（按校勘）。英文触发： anchor by volume and topic.
 source_book: 西周《百一新论》
 source_chapter: 合规说明·二（锚点制度）
 tags: [nishi, citation, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading, cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading, cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic]
 ---
 
 # 老书没有章节，就按卷和题锚
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-translation-not-inventio
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-translation-not-invention`
-- `cangjie-nishi-amané-hyakuichi-shinron-three-layer-reading`
-- `cangjie-nishi-amané-hyakuichi-shinron-text-is-polemic`
+- `cangjie-nishi-amane-hyakuichi-shinron-translation-not-invention`
+- `cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading`
+- `cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic`
 
 ## 审计信息
 

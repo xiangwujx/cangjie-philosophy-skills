@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-two-column-check
+name: cangjie-nishi-amane-hyakuichi-shinron-two-column-check
 description: |
   当讨论里概念互相借用、越说越乱时使用：两栏对照——把两个易混概念分列，各举三例；判据是「一张两栏表＋一条界说」。适用于会议讨论、政策解读、课程设计、纠纷调解。不适用于须依现行定义执行的事项（按定义）。英文触发： a two-column distinction table.
 source_book: 西周《百一新论》
 source_chapter: 范式落地（表1 第2层）
 tags: [nishi, method, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one]
 ---
 
 # 一张两栏表，辨清混同之病
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangj
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-distinguish-field`
-- `cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching`
-- `cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one`
+- `cangjie-nishi-amane-hyakuichi-shinron-distinguish-field`
+- `cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching`
+- `cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one`
 
 ## 审计信息
 

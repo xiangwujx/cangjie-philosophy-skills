@@ -1,11 +1,11 @@
 ---
-name: cangjie-nishi-amané-hyakuichi-shinron-politics-vs-teaching
+name: cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching
 description: |
   当把宣传、教育、治理当成同一件事，用一套办法包打天下时使用：政教分流——查这件事该用「治」的办法还是「教」的办法；判据是「一句政教之别＋一条对应办法」。适用于基层治理、乡村振兴、学校与家庭、企业文化。不适用于须依法定职责分工办理的事项（按职责）。英文触发： government is not teaching.
 source_book: 西周《百一新论》
 source_chapter: 卷下（政与教之辨）
 tags: [nishi, politics, cangjie]
-related_skills: [cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangjie-nishi-amané-hyakuichi-shinron-learning-vs-art, cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-learning-vs-art, cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one]
 ---
 
 # 治国与教化，不是一回事
@@ -53,9 +53,9 @@ related_skills: [cangjie-nishi-amané-hyakuichi-shinron-distinguish-field, cangj
 
 ## 相关 Skills
 
-- `cangjie-nishi-amané-hyakuichi-shinron-distinguish-field`
-- `cangjie-nishi-amané-hyakuichi-shinron-learning-vs-art`
-- `cangjie-nishi-amané-hyakuichi-shinron-hundred-learning-one`
+- `cangjie-nishi-amane-hyakuichi-shinron-distinguish-field`
+- `cangjie-nishi-amane-hyakuichi-shinron-learning-vs-art`
+- `cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one`
 
 ## 审计信息
 
