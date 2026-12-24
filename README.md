@@ -495,9 +495,9 @@
 | 256 | 慧能《六祖坛经》 | 7 张 | `books/p235-liu-zu-tan-jing/` |
 | 257 | 戈特弗里德·莱布尼茨《论中国人的自然神学》 | 7 张 | `books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/` |
 | 258 | 托勒密《占星四书》 | 待蒸馏 | `books/p237-zhan-xing-si-shu/` |
-| 259 | 托马斯·阿奎那《神学大全》 | 待蒸馏 | `books/p238-shen-xue-da-quan/` |
-| 260 | 扬布利科斯《论埃及秘仪》 | 待蒸馏 | `books/p239-lun-ai-ji-mi-yi/` |
-| 261 | 毗耶娑《薄伽梵歌》 | 待蒸馏 | `books/p240-bao-ga-fan-ge/` |
+| 259 | 托马斯·阿奎那《神学大全》 | 7 张 | `books/p238-shen-xue-da-quan/` |
+| 260 | 扬布利科斯《论埃及秘仪》 | 7 张 | `books/p239-lun-ai-ji-mi-yi/` |
+| 261 | 毗耶娑《薄伽梵歌》 | 7 张 | `books/p240-bao-ga-fan-ge/` |
 | 262 | 玄奘《般若波罗蜜多心经》 | 待蒸馏 | `books/p241-bo-re-bo-luo-mi-duo-xin-jing/` |
 | 263 | 玄奘揉译《成唯识论》 | 待蒸馏 | `books/p242-cheng-wei-shi-lun/` |
 | 264 | 米尔恰·伊利亚德《神圣与世俗》 | 待蒸馏 | `books/p243-shen-sheng-yu-shi-su/` |
