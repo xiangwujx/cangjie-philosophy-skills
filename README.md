@@ -503,6 +503,6 @@
 | 264 | 米尔恰·伊利亚德《神圣与世俗》 | 7 张 | `books/p243-shen-sheng-yu-shi-su/` |
 | 265 | 般剌蜜帝《大佛顶首楞严经》 | 待蒸馏 | `books/p244-da-fu-ding-shou-leng-yan-jing/` |
 | 266 | 迈蒙尼德《迷途指津》 | 待蒸馏 | `books/p245-mi-tu-zhi-jin/` |
-| 267 | 铃木大拙《禅学入门》 | 待蒸馏 | `books/p246-chan-xue-ru-men/` |
-| 268 | 龙树《中论》 | 待蒸馏 | `books/p247-zhong-lun/` |
+| 267 | 铃木大拙《禅学入门》 | 7 张 | `books/p246-chan-xue-ru-men/` |
+| 268 | 龙树《中论》 | 7 张 | `books/p247-zhong-lun/` |
 
