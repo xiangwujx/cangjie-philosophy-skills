@@ -483,9 +483,9 @@
 | 244 | 休斯顿·史密斯《人的宗教》 | 7 张 | `books/p223-ren-de-zong-jiao/` |
 | 245 | 传统编纂《古兰经》 | 7 张 | `books/p224-gu-lan-jing/` |
 | 246 | 传统编纂《奥义书》 | 7 张 | `books/p225-ao-yi-shu/` |
-| 247 | 伪狄奥尼修斯《论神圣名号》 | 待蒸馏 | `books/p226-lun-shen-sheng-ming-hao/` |
-| 248 | 保罗·蒂利希《信仰的动力》 | 待蒸馏 | `books/p227-xin-yang-de-dong-li/` |
-| 249 | 保罗·蒂利希《存在的勇气》 | 待蒸馏 | `books/p228-cun-zai-de-yong-qi/` |
+| 247 | 伪狄奥尼修斯《论神圣名号》 | 7 张 | `books/p226-lun-shen-sheng-ming-hao/` |
+| 248 | 保罗·蒂利希《信仰的动力》 | 7 张 | `books/p227-xin-yang-de-dong-li/` |
+| 249 | 保罗·蒂利希《存在的勇气》 | 8 张 | `books/p228-cun-zai-de-yong-qi/` |
 | 250 | 凯伦·阿姆斯特朗《神的历史》 | 待蒸馏 | `books/p229-shen-de-li-shi/` |
 | 251 | 奥古斯丁《忏悔录》 | 待蒸馏 | `books/p230-chan-hui-lu/` |
 | 252 | 奥古斯丁《论美与适宜》 | 待蒸馏 | `books/p231-lun-mei-yu-shi-yi/` |
