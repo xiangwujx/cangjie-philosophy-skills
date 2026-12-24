@@ -486,9 +486,9 @@
 | 247 | 伪狄奥尼修斯《论神圣名号》 | 7 张 | `books/p226-lun-shen-sheng-ming-hao/` |
 | 248 | 保罗·蒂利希《信仰的动力》 | 7 张 | `books/p227-xin-yang-de-dong-li/` |
 | 249 | 保罗·蒂利希《存在的勇气》 | 8 张 | `books/p228-cun-zai-de-yong-qi/` |
-| 250 | 凯伦·阿姆斯特朗《神的历史》 | 待蒸馏 | `books/p229-shen-de-li-shi/` |
-| 251 | 奥古斯丁《忏悔录》 | 待蒸馏 | `books/p230-chan-hui-lu/` |
-| 252 | 奥古斯丁《论美与适宜》 | 待蒸馏 | `books/p231-lun-mei-yu-shi-yi/` |
+| 250 | 凯伦·阿姆斯特朗《神的历史》 | 7 张 | `books/p229-shen-de-li-shi/` |
+| 251 | 奥古斯丁《忏悔录》 | 7 张 | `books/p230-chan-hui-lu/` |
+| 252 | 奥古斯丁《论美与适宜》 | 7 张 | `books/p231-lun-mei-yu-shi-yi/` |
 | 253 | 威廉·詹姆斯《宗教经验之种种》 | 待蒸馏 | `books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/` |
 | 254 | 安瑟尔谟《论选择的自由》 | 待蒸馏 | `books/p233-lun-xuan-ze-de-zi-you/` |
 | 255 | 彼得·阿伯拉尔《是与否》 | 待蒸馏 | `books/p234-shi-yu-fou/` |
