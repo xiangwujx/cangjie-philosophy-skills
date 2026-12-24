@@ -489,9 +489,9 @@
 | 250 | 凯伦·阿姆斯特朗《神的历史》 | 7 张 | `books/p229-shen-de-li-shi/` |
 | 251 | 奥古斯丁《忏悔录》 | 7 张 | `books/p230-chan-hui-lu/` |
 | 252 | 奥古斯丁《论美与适宜》 | 7 张 | `books/p231-lun-mei-yu-shi-yi/` |
-| 253 | 威廉·詹姆斯《宗教经验之种种》 | 待蒸馏 | `books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/` |
-| 254 | 安瑟尔谟《论选择的自由》 | 待蒸馏 | `books/p233-lun-xuan-ze-de-zi-you/` |
-| 255 | 彼得·阿伯拉尔《是与否》 | 待蒸馏 | `books/p234-shi-yu-fou/` |
+| 253 | 威廉·詹姆斯《宗教经验之种种》 | 7 张 | `books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/` |
+| 254 | 安瑟尔谟《论选择的自由》 | 7 张 | `books/p233-lun-xuan-ze-de-zi-you/` |
+| 255 | 彼得·阿伯拉尔《是与否》 | 7 张 | `books/p234-shi-yu-fou/` |
 | 256 | 慧能《六祖坛经》 | 待蒸馏 | `books/p235-liu-zu-tan-jing/` |
 | 257 | 戈特弗里德·莱布尼茨《论中国人的自然神学》 | 待蒸馏 | `books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/` |
 | 258 | 托勒密《占星四书》 | 待蒸馏 | `books/p237-zhan-xing-si-shu/` |
