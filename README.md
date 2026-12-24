@@ -499,8 +499,8 @@
 | 260 | 扬布利科斯《论埃及秘仪》 | 7 张 | `books/p239-lun-ai-ji-mi-yi/` |
 | 261 | 毗耶娑《薄伽梵歌》 | 7 张 | `books/p240-bao-ga-fan-ge/` |
 | 262 | 玄奘《般若波罗蜜多心经》 | 待蒸馏 | `books/p241-bo-re-bo-luo-mi-duo-xin-jing/` |
-| 263 | 玄奘揉译《成唯识论》 | 待蒸馏 | `books/p242-cheng-wei-shi-lun/` |
-| 264 | 米尔恰·伊利亚德《神圣与世俗》 | 待蒸馏 | `books/p243-shen-sheng-yu-shi-su/` |
+| 263 | 玄奘揉译《成唯识论》 | 7 张 | `books/p242-cheng-wei-shi-lun/` |
+| 264 | 米尔恰·伊利亚德《神圣与世俗》 | 7 张 | `books/p243-shen-sheng-yu-shi-su/` |
 | 265 | 般剌蜜帝《大佛顶首楞严经》 | 待蒸馏 | `books/p244-da-fu-ding-shou-leng-yan-jing/` |
 | 266 | 迈蒙尼德《迷途指津》 | 待蒸馏 | `books/p245-mi-tu-zhi-jin/` |
 | 267 | 铃木大拙《禅学入门》 | 待蒸馏 | `books/p246-chan-xue-ru-men/` |
