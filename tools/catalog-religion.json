@@ -1,0 +1,282 @@
+[
+ {
+  "idx": "p220",
+  "no": 241,
+  "dir": "p220-sheng-jing",
+  "label": "《圣经》",
+  "author": "（待补）",
+  "title": "圣经",
+  "subject": "宗教学",
+  "src": "《圣经》.md"
+ },
+ {
+  "idx": "p221",
+  "no": 242,
+  "dir": "p221-jin-gang-bo-re-bo-luo-mi-jing",
+  "label": "《金刚般若波罗蜜经》",
+  "author": "（待补）",
+  "title": "金刚般若波罗蜜经",
+  "subject": "宗教学",
+  "src": "《金刚般若波罗蜜经》.md"
+ },
+ {
+  "idx": "p222",
+  "no": 243,
+  "dir": "p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian",
+  "label": "中国社会科学院《中华宗教思想通史编》",
+  "author": "中国社会科学院",
+  "title": "中华宗教思想通史编",
+  "subject": "宗教学",
+  "src": "中国社会科学院《中华宗教思想通史编》.md"
+ },
+ {
+  "idx": "p223",
+  "no": 244,
+  "dir": "p223-ren-de-zong-jiao",
+  "label": "休斯顿·史密斯《人的宗教》",
+  "author": "休斯顿·史密斯",
+  "title": "人的宗教",
+  "subject": "宗教学",
+  "src": "休斯顿·史密斯《人的宗教》.md"
+ },
+ {
+  "idx": "p224",
+  "no": 245,
+  "dir": "p224-gu-lan-jing",
+  "label": "传统编纂《古兰经》",
+  "author": "传统编纂",
+  "title": "古兰经",
+  "subject": "宗教学",
+  "src": "传统编纂《古兰经》.md"
+ },
+ {
+  "idx": "p225",
+  "no": 246,
+  "dir": "p225-ao-yi-shu",
+  "label": "传统编纂《奥义书》",
+  "author": "传统编纂",
+  "title": "奥义书",
+  "subject": "宗教学",
+  "src": "传统编纂《奥义书》.md"
+ },
+ {
+  "idx": "p226",
+  "no": 247,
+  "dir": "p226-lun-shen-sheng-ming-hao",
+  "label": "伪狄奥尼修斯《论神圣名号》",
+  "author": "伪狄奥尼修斯",
+  "title": "论神圣名号",
+  "subject": "宗教学",
+  "src": "伪狄奥尼修斯《论神圣名号》.md"
+ },
+ {
+  "idx": "p227",
+  "no": 248,
+  "dir": "p227-xin-yang-de-dong-li",
+  "label": "保罗·蒂利希《信仰的动力》",
+  "author": "保罗·蒂利希",
+  "title": "信仰的动力",
+  "subject": "宗教学",
+  "src": "保罗·蒂利希《信仰的动力》SY.md"
+ },
+ {
+  "idx": "p228",
+  "no": 249,
+  "dir": "p228-cun-zai-de-yong-qi",
+  "label": "保罗·蒂利希《存在的勇气》",
+  "author": "保罗·蒂利希",
+  "title": "存在的勇气",
+  "subject": "宗教学",
+  "src": "保罗·蒂利希《存在的勇气》LY.md"
+ },
+ {
+  "idx": "p229",
+  "no": 250,
+  "dir": "p229-shen-de-li-shi",
+  "label": "凯伦·阿姆斯特朗《神的历史》",
+  "author": "凯伦·阿姆斯特朗",
+  "title": "神的历史",
+  "subject": "宗教学",
+  "src": "凯伦·阿姆斯特朗《神的历史》J.md"
+ },
+ {
+  "idx": "p230",
+  "no": 251,
+  "dir": "p230-chan-hui-lu",
+  "label": "奥古斯丁《忏悔录》",
+  "author": "奥古斯丁",
+  "title": "忏悔录",
+  "subject": "宗教学",
+  "src": "奥古斯丁《忏悔录》Y.md"
+ },
+ {
+  "idx": "p231",
+  "no": 252,
+  "dir": "p231-lun-mei-yu-shi-yi",
+  "label": "奥古斯丁《论美与适宜》",
+  "author": "奥古斯丁",
+  "title": "论美与适宜",
+  "subject": "宗教学",
+  "src": "奥古斯丁《论美与适宜》Y.md"
+ },
+ {
+  "idx": "p232",
+  "no": 253,
+  "dir": "p232-zong-jiao-jing-yan-zhi-zhong-zhong",
+  "label": "威廉·詹姆斯《宗教经验之种种》",
+  "author": "威廉·詹姆斯",
+  "title": "宗教经验之种种",
+  "subject": "宗教学",
+  "src": "威廉·詹姆斯《宗教经验之种种》SY.md"
+ },
+ {
+  "idx": "p233",
+  "no": 254,
+  "dir": "p233-lun-xuan-ze-de-zi-you",
+  "label": "安瑟尔谟《论选择的自由》",
+  "author": "安瑟尔谟",
+  "title": "论选择的自由",
+  "subject": "宗教学",
+  "src": "安瑟尔谟《论选择的自由》Y.md"
+ },
+ {
+  "idx": "p234",
+  "no": 255,
+  "dir": "p234-shi-yu-fou",
+  "label": "彼得·阿伯拉尔《是与否》",
+  "author": "彼得·阿伯拉尔",
+  "title": "是与否",
+  "subject": "宗教学",
+  "src": "彼得·阿伯拉尔《是与否》LY.md"
+ },
+ {
+  "idx": "p235",
+  "no": 256,
+  "dir": "p235-liu-zu-tan-jing",
+  "label": "慧能《六祖坛经》",
+  "author": "慧能",
+  "title": "六祖坛经",
+  "subject": "宗教学",
+  "src": "慧能《六祖坛经》SY.md"
+ },
+ {
+  "idx": "p236",
+  "no": 257,
+  "dir": "p236-lun-zhong-guo-ren-de-zi-ran-shen-xue",
+  "label": "戈特弗里德·莱布尼茨《论中国人的自然神学》",
+  "author": "戈特弗里德·莱布尼茨",
+  "title": "论中国人的自然神学",
+  "subject": "宗教学",
+  "src": "戈特弗里德·莱布尼茨《论中国人的自然神学》Y.md"
+ },
+ {
+  "idx": "p237",
+  "no": 258,
+  "dir": "p237-zhan-xing-si-shu",
+  "label": "托勒密《占星四书》",
+  "author": "托勒密",
+  "title": "占星四书",
+  "subject": "宗教学",
+  "src": "托勒密《占星四书》.md"
+ },
+ {
+  "idx": "p238",
+  "no": 259,
+  "dir": "p238-shen-xue-da-quan",
+  "label": "托马斯·阿奎那《神学大全》",
+  "author": "托马斯·阿奎那",
+  "title": "神学大全",
+  "subject": "宗教学",
+  "src": "托马斯·阿奎那《神学大全》Y.md"
+ },
+ {
+  "idx": "p239",
+  "no": 260,
+  "dir": "p239-lun-ai-ji-mi-yi",
+  "label": "扬布利科斯《论埃及秘仪》",
+  "author": "扬布利科斯",
+  "title": "论埃及秘仪",
+  "subject": "宗教学",
+  "src": "扬布利科斯《论埃及秘仪》.md"
+ },
+ {
+  "idx": "p240",
+  "no": 261,
+  "dir": "p240-bao-ga-fan-ge",
+  "label": "毗耶娑《薄伽梵歌》",
+  "author": "毗耶娑",
+  "title": "薄伽梵歌",
+  "subject": "宗教学",
+  "src": "毗耶娑《薄伽梵歌》.md"
+ },
+ {
+  "idx": "p241",
+  "no": 262,
+  "dir": "p241-bo-re-bo-luo-mi-duo-xin-jing",
+  "label": "玄奘《般若波罗蜜多心经》",
+  "author": "玄奘",
+  "title": "般若波罗蜜多心经",
+  "subject": "宗教学",
+  "src": "玄奘《般若波罗蜜多心经》LY.md"
+ },
+ {
+  "idx": "p242",
+  "no": 263,
+  "dir": "p242-cheng-wei-shi-lun",
+  "label": "玄奘揉译《成唯识论》",
+  "author": "玄奘揉译",
+  "title": "成唯识论",
+  "subject": "宗教学",
+  "src": "玄奘揉译《成唯识论》.md"
+ },
+ {
+  "idx": "p243",
+  "no": 264,
+  "dir": "p243-shen-sheng-yu-shi-su",
+  "label": "米尔恰·伊利亚德《神圣与世俗》",
+  "author": "米尔恰·伊利亚德",
+  "title": "神圣与世俗",
+  "subject": "宗教学",
+  "src": "米尔恰·伊利亚德《神圣与世俗》SY.md"
+ },
+ {
+  "idx": "p244",
+  "no": 265,
+  "dir": "p244-da-fu-ding-shou-leng-yan-jing",
+  "label": "般剌蜜帝《大佛顶首楞严经》",
+  "author": "般剌蜜帝",
+  "title": "大佛顶首楞严经",
+  "subject": "宗教学",
+  "src": "般剌蜜帝《大佛顶首楞严经》SY.md"
+ },
+ {
+  "idx": "p245",
+  "no": 266,
+  "dir": "p245-mi-tu-zhi-jin",
+  "label": "迈蒙尼德《迷途指津》",
+  "author": "迈蒙尼德",
+  "title": "迷途指津",
+  "subject": "宗教学",
+  "src": "迈蒙尼德《迷途指津》LY.md"
+ },
+ {
+  "idx": "p246",
+  "no": 267,
+  "dir": "p246-chan-xue-ru-men",
+  "label": "铃木大拙《禅学入门》",
+  "author": "铃木大拙",
+  "title": "禅学入门",
+  "subject": "宗教学",
+  "src": "铃木大拙《禅学入门》.md"
+ },
+ {
+  "idx": "p247",
+  "no": 268,
+  "dir": "p247-zhong-lun",
+  "label": "龙树《中论》",
+  "author": "龙树",
+  "title": "中论",
+  "subject": "宗教学",
+  "src": "龙树《中论》SY.md"
+ }
+]

@@ -470,3 +470,39 @@
 - [来源与质量审计](books/locke-second-treatise/audits/source-and-quality-audit.md)
 
 底本为 Project Gutenberg #7370 英文原文，依据 1764 年 Hollis 校订版重排，含序言与 §1–§243。项目覆盖自然权利、自然法、财产、同意、政府信托、权力分工、特权、暴政及政府解体。
+
+## 宗教学卷规模总表（28 册）
+
+本卷为并入本库的第二个学科卷（2026-12-24 起），源稿为「名著简牍·宗教学」目录（同名 .md/.docx 取 .md），去重后共 **28 册**，编号接续 p220 起；上表 240 行不因本卷改动。
+
+| # | 书目 | Skill 数 | 目录 |
+|---|---|---|---|
+| 241 | 《圣经》 | 7 张 | `books/p220-sheng-jing/` |
+| 242 | 《金刚般若波罗蜜经》 | 7 张 | `books/p221-jin-gang-bo-re-bo-luo-mi-jing/` |
+| 243 | 中国社会科学院《中华宗教思想通史编》 | 7 张 | `books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/` |
+| 244 | 休斯顿·史密斯《人的宗教》 | 待蒸馏 | `books/p223-ren-de-zong-jiao/` |
+| 245 | 传统编纂《古兰经》 | 待蒸馏 | `books/p224-gu-lan-jing/` |
+| 246 | 传统编纂《奥义书》 | 待蒸馏 | `books/p225-ao-yi-shu/` |
+| 247 | 伪狄奥尼修斯《论神圣名号》 | 待蒸馏 | `books/p226-lun-shen-sheng-ming-hao/` |
+| 248 | 保罗·蒂利希《信仰的动力》 | 待蒸馏 | `books/p227-xin-yang-de-dong-li/` |
+| 249 | 保罗·蒂利希《存在的勇气》 | 待蒸馏 | `books/p228-cun-zai-de-yong-qi/` |
+| 250 | 凯伦·阿姆斯特朗《神的历史》 | 待蒸馏 | `books/p229-shen-de-li-shi/` |
+| 251 | 奥古斯丁《忏悔录》 | 待蒸馏 | `books/p230-chan-hui-lu/` |
+| 252 | 奥古斯丁《论美与适宜》 | 待蒸馏 | `books/p231-lun-mei-yu-shi-yi/` |
+| 253 | 威廉·詹姆斯《宗教经验之种种》 | 待蒸馏 | `books/p232-zong-jiao-jing-yan-zhi-zhong-zhong/` |
+| 254 | 安瑟尔谟《论选择的自由》 | 待蒸馏 | `books/p233-lun-xuan-ze-de-zi-you/` |
+| 255 | 彼得·阿伯拉尔《是与否》 | 待蒸馏 | `books/p234-shi-yu-fou/` |
+| 256 | 慧能《六祖坛经》 | 待蒸馏 | `books/p235-liu-zu-tan-jing/` |
+| 257 | 戈特弗里德·莱布尼茨《论中国人的自然神学》 | 待蒸馏 | `books/p236-lun-zhong-guo-ren-de-zi-ran-shen-xue/` |
+| 258 | 托勒密《占星四书》 | 待蒸馏 | `books/p237-zhan-xing-si-shu/` |
+| 259 | 托马斯·阿奎那《神学大全》 | 待蒸馏 | `books/p238-shen-xue-da-quan/` |
+| 260 | 扬布利科斯《论埃及秘仪》 | 待蒸馏 | `books/p239-lun-ai-ji-mi-yi/` |
+| 261 | 毗耶娑《薄伽梵歌》 | 待蒸馏 | `books/p240-bao-ga-fan-ge/` |
+| 262 | 玄奘《般若波罗蜜多心经》 | 待蒸馏 | `books/p241-bo-re-bo-luo-mi-duo-xin-jing/` |
+| 263 | 玄奘揉译《成唯识论》 | 待蒸馏 | `books/p242-cheng-wei-shi-lun/` |
+| 264 | 米尔恰·伊利亚德《神圣与世俗》 | 待蒸馏 | `books/p243-shen-sheng-yu-shi-su/` |
+| 265 | 般剌蜜帝《大佛顶首楞严经》 | 待蒸馏 | `books/p244-da-fu-ding-shou-leng-yan-jing/` |
+| 266 | 迈蒙尼德《迷途指津》 | 待蒸馏 | `books/p245-mi-tu-zhi-jin/` |
+| 267 | 铃木大拙《禅学入门》 | 待蒸馏 | `books/p246-chan-xue-ru-men/` |
+| 268 | 龙树《中论》 | 待蒸馏 | `books/p247-zhong-lun/` |
+
