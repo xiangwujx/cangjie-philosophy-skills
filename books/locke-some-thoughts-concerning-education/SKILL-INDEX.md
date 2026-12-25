@@ -23,13 +23,11 @@
 17. [旅行、交往与世界经验](skills/cangjie-locke-education-travel-conversation-and-worldly-judgment/SKILL.md)
 18. [德性基础：诚实、仁厚与正直](skills/cangjie-locke-education-virtue-truthfulness-and-good-nature/SKILL.md)
 
-## 跨书目研究方向（6）
+## 跨书目研究方向（4）
 
 1. [洛克与卢梭：习惯养成、自然发展与社会化](cross-book/cangjie-cross-book-locke-education-01-locke-rousseau-education/SKILL.md)
 2. [洛克与福禄贝尔：习惯训练与自我活动](cross-book/cangjie-cross-book-locke-education-02-locke-froebel-self-activity/SKILL.md)
 3. [洛克与蒙台梭利：经验教育、观察与环境设计](cross-book/cangjie-cross-book-locke-education-03-locke-montessori-observation/SKILL.md)
-4. [洛克与斯金纳：习惯、奖惩与行为塑造](cross-book/cangjie-cross-book-locke-education-04-locke-skinner-behavior-and-discipline/SKILL.md)
-5. [洛克与德西、瑞安：外在权威与动机内化](cross-book/cangjie-cross-book-locke-education-05-locke-deci-ryan-autonomy/SKILL.md)
 6. [洛克与康德：道德教育、纪律与自主](cross-book/cangjie-cross-book-locke-education-06-locke-kant-moral-education/SKILL.md)
 
-原著 Skill 18 个；跨书目 6 个。2026-12-24 由早期扁平卡迁移为 SKILL.md 目录格式。
+原著 Skill 18 个；跨书目 4 个。2026-12-24 由早期扁平卡迁移为 SKILL.md 目录格式。
