@@ -5,7 +5,6 @@ description: |
 source_book: 约翰·洛克《教育漫谈》
 source_chapter: 见本册 BOOKS.md 结构说明
 tags: [locke, comparative-education, philosophy-of-education, critical-comparison, cangjie]
-related_skills: [cangjie-cross-book-locke-education-05-locke-deci-ryan-autonomy]
 ---
 
 # 洛克与康德：道德教育、纪律与自主
@@ -53,7 +52,6 @@ related_skills: [cangjie-cross-book-locke-education-05-locke-deci-ryan-autonomy]
 
 ## 相关 Skills
 
-- `cangjie-cross-book-locke-education-05-locke-deci-ryan-autonomy`
 
 ## 审计信息
 
