@@ -5,7 +5,6 @@ description: |
 source_book: 约翰·洛克《教育漫谈》
 source_chapter: 见本册 BOOKS.md 结构说明
 tags: [locke, comparative-education, philosophy-of-education, critical-comparison, cangjie]
-related_skills: [cangjie-cross-book-locke-education-02-locke-froebel-self-activity, cangjie-cross-book-locke-education-04-locke-skinner-behavior-and-discipline]
 ---
 
 # 洛克与蒙台梭利：经验教育、观察与环境设计
@@ -54,7 +53,6 @@ related_skills: [cangjie-cross-book-locke-education-02-locke-froebel-self-activi
 ## 相关 Skills
 
 - `cangjie-cross-book-locke-education-02-locke-froebel-self-activity`
-- `cangjie-cross-book-locke-education-04-locke-skinner-behavior-and-discipline`
 
 ## 审计信息
 
