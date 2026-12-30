@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ### 使用纪律
 
-- R 段为解析稿存疑条目的转述。
+- R 段说明原著未定义该正式术语；本卡流程是通用认识论防错方法。
 - 不得以通行印象代填命题内容。
 - 引用目的须与原句语境相符，不夸大其分量。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。
