@@ -372,3 +372,23 @@ Paasch是二手研究载体，但引文标出拉丁文本和批判版行号，�
 当前已形成Skill的方法范围：序论qq.1–7、第一卷d.2 qq.3–8、d.3 qq.5–8，以及OTh III d.9 q.3。OTh III d.4–d.18其余部分完成候选筛选与处置，不代表逐段审计完毕。第一卷d.19–d.48及第二至第四卷Reportatio不在本轮已核验范围内。正式Skill由4张增至5张。结案口径为“已完成当前可核验范围的Skill重组与候选处置”，不得表述为四卷注释的全书级蒸馏或全卷原典审计完成。
 
 来源：JT Paasch, “Ockham on Priority and Posteriority,” https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority 。
+
+## 19. OTh IV d.48 q. unica：意志符合的三种关系
+
+### 19.1 原典定位与证据
+
+OTh IV（1979）覆盖Ordinatio I, d.19–48。Eric W. Hagedorn编译的 *William of Ockham: Questions on Virtue, Goodness, and the Will* 收录d.48唯一问，章节题为“Is Every Created Will Obligated to Conform Itself to the Divine Will?”，译文页码140–144，批判版范围为OTh IV, 686–691。Jenny Pelletier在“Ockham on Group Reality and Group Action”中引录d.48 q.un.的拉丁原句，定位OTh IV, p.687。
+
+奥卡姆区分意志A符合意志B的三种方式：A意愿B所意愿的对象；A意愿B意愿A去意愿的对象；A意愿B意愿A去意愿的对象，并以B意愿该对象的同一种方式去意愿。随后又区分实际符合与习惯性符合，并将习惯性倾向分为直接倾向和经由中间认知活动的间接倾向。
+
+### 19.2 方法判断
+
+三分法具有独立的方法价值：它阻止把结果或对象相同，直接推成指令服从、动机相同或价值认同。它与d.9的关系类型辨析不同，前者区分意愿符合的内部条件，后者区分先后关系的类型与判准，因此不合并。
+
+### 19.3 方法固化
+
+新增第六张正式Skill：skills/cangjie-ockham-sentences-will-conformity/SKILL.md。原典锚点为Ordinatio I, d.48, q. unica；OTh IV, pp.686–691，三分法见p.687。使用时依次检查对象符合、对行动者的指令符合、意愿方式符合，并另行标记实际符合或习惯性符合。
+
+此方法的原始语境是受造意志与神圣意志的神学伦理问题。迁移到组织或个人分析时，只能作为概念区分工具，不能将奥卡姆的神学义务结论直接搬用。本轮依据批判版页码定位、拉丁引文及Hagedorn可靠英译选本；未直接回看OTh IV扫描页，证据限制已写入Skill。
+
+来源：Jenny Pelletier, “Ockham on Group Reality and Group Action,” https://lirias.kuleuven.be/retrieve/67650477-beb8-48be-9721-53b8989eb89d；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.13, pp.140–144, https://www.cambridge.org/core/books/william-of-ockham-questions-on-virtue-goodness-and-the-will/is-every-created-will-obligated-to-conform-itself-to-the-divine-will-ord-d-48-q-un/823EEA8F734B4DF8301A2FC313C25FEA 。
