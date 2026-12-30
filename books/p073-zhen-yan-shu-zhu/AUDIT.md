@@ -610,3 +610,11 @@ Reportatio II, q.20, OTh V, p.435。Russell L. Friedman与Can Laurens Löwe于20
 方法处置：新增第八张正式Skill：skills/cangjie-ockham-sentences-faculty-individuation/SKILL.md。该卡把能力与活动分开，并将能力区分转化为受控反事实比较；不能从任务、对象或输出差异直接推断系统需要独立模块。原著论题是灵魂能力，现代组织和工程应用只属于方法迁移。
 
 来源：Russell L. Friedman and Can Laurens Löwe, “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (2025), pp.210–231；OTh V, p.435。
+
+## 32. OTh V Reportatio II, qq.3–4：道德恶与义务违反
+
+研究者引述Reportatio II, qq.3–4, OTh V, p.59：*Malum nihil aliud est quam facere aliquid ad cuius oppositum faciendum aliquis obligatur*，即在此道德语境中，恶可以被分析为实施某行为，而行动者负有实施其相反行为的义务。该句与q.15, OTh V, p.353“道德善恶意涵着行动者有义务实施该行为或其相反行为”相互支持。
+
+方法处置：将q.3–4补入will-conformity Skill，与q.15共同构成义务审查程序：先明确行为与行动者，再确定义务及其来源，判断行为是否违背该义务，最后作道德评价。此方法的原始语境是神学伦理和神圣命令，不能将其简化为“凡不合某个组织规则即为道德恶”；必须先证明相关规则对该行动者具有规范约束力。
+
+来源：OTh V, pp.59–61；OTh V, p.353；相关引文见“Powers versus Laws: God and the Order of the World”及“Is To Will It as Bad as To Do It? The Fourteenth Century Debate”。
