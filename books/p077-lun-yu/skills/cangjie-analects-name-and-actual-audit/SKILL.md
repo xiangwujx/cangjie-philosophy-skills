@@ -3,7 +3,7 @@ name: cangjie-analects-name-and-actual-audit
 description: |
   当政治或组织角色的名称、职责、言语承诺与实际行为发生错位，并由此造成秩序混乱时使用：先界定角色和名分的规范含义，再检查其职责、权力、制度程序和实际行为是否相符。适用于制度设计、公共治理和组织职责分析。不适用于把“正名”简化为改名称、贴标签或压制异议。
 source_book: 《论语》
-source_chapter: 子路13.3；八佾3.1、3.3、3.14
+source_chapter: 子路13.3；八佾3.1、3.3
 tags: [analects, rectification-of-names, ritual, political-order, cangjie]
 ---
 
