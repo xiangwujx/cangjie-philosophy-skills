@@ -155,3 +155,5 @@
 | 117 | `cangjie-p045-2026-debate-medium-agenda-boundary-audit` | 哲学论战中的媒介选择与议题边界审查 | 分析口头讨论、书面发表、手稿控制和议题限制如何影响争论的公开性、可复核性与程序公平；依据Wolff致Francke的1721年7月14日书信档案记录。 |
 
 | 118 | `cangjie-p045-2026-crossreligious-moral-figure-comparison-audit` | 跨宗教道德人物比较的维度分离与等价性审查 | 比较不同传统中的道德典范时，区分道德行为、规范原则、动机、知识来源、宗教身份和历史角色，防止从伦理可比直接推出宗教等价；依据Wolff比较孔子与耶稣的研究线索及2026年版专题。 |
+
+| 119 | `cangjie-p045-2026-public-philosophical-speech-audience-risk-audit` | 公开哲学演讲的受众设计与争议风险审查 | 分析发言场合、受众结构、表达目标、修辞选择和可预见争议，区分作者意图、受众反应与事后制度后果；依据Rohrbasser 2026年版对Wolff 1721年演讲场合的研究。 |
