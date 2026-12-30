@@ -833,7 +833,13 @@ Reportatio IV, q.1, OTh VII, p.17。Hagen的研究引述奥卡姆原文：某命
 
 方法处置：并入theology-and-science Skill。判断神学主张时，分别核对文本权威、经验支持与自明前提上的推理；三者均不足时，不把命题称为明证知识，应区分信仰确信、概率意见与证据不足。该条件针对神学命题，不能把圣经权威移作自然科学证据。
 
-来源：OTh VII, q.1, p.17；Hagen, “The Changing Role of Theological Authority in Ockham’s Razor,” 2025, p.6。
+### 同问的因果区分：自然原因与制度设定的*causa sine qua non*
+
+Reportatio IV, q.1, OTh VII, p.17还区分“原因”一词的两种意义：一是依事物本性，X存在时Y自然随之发生；二是X存在时Y随之发生，但该联系不是由事物本性决定，而是由某个意志者设定的规则建立。奥卡姆以圣事与恩宠为例，指出圣事不是自然地生产恩宠的有效原因，而是在上帝意志设定的秩序中作为*causa sine qua non*与恩宠相联系；功德行为与奖赏的联系也可属于第二种意义。
+
+方法处置：并入priority-relations Skill。分析因果主张时，区分自然生产性原因与制度设定的条件联系；不能仅因X出现时Y随之出现，就把X称为自然有效原因。须检查X是否具有自身生产能力，还是仅因某个意志者或规则设定而成为必要条件。
+
+来源：OTh VII, q.1, p.17；Hagen, “The Changing Role of Theological Authority in Ockham’s Razor,” 2025, p.6；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 对q.1, OTh VII, p.17的引文与分析。
 
 ## 53. OTh VII Reportatio IV, q.2：由偶性直觉认识承载主体
 
