@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-wide-category-trap
 description: |
   当你的核心概念被用来解释一切（「本质上是沟通问题」「一切都是动力问题」），而无法据此作出具体判准与预测时使用：为核心概念设三条排除项与一条判准，若做不到即缩减其适用范围；判据是「三条排除项＋一条判准」。适用于理论建构、咨询框架、管理话术自查、评审他人框架。不适用于通用词汇的正常使用（无需设限）。英文触发： an over-wide category explains nothing.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 二 六 范畴过宽；6 审计；7 反方一
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, concept, cangjie]
 related_skills: [cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
 
+> 归属提醒：本卡为项目级批判或引用工具，不是已核实的Barrette原著方法。R段来源于旧LY解析稿或其转述的外部批评；该源稿当前不可访问，所有细节须待原著正文核验。
+
 # 范畴太宽的自伤：什么都能装，就什么都装不住
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/外部来源记录（非原著核验）
 
 本书最大的风险是「范畴过宽」：若追问无所不在，则「胡塞尔哲学是探究现象学」就可能只是「胡塞尔像所有哲学家一样好奇」的另一种说法（二 第六条；反方一）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette
 
 能解释一切的概念，通常也判不了任何一件具体事。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿把「范畴过宽、近乎不可反驳」列为须警惕的第一点，并引书评要求作者补出「什么算反证」（3 三 须警惕；反方一）。
 
