@@ -582,3 +582,31 @@ OTh IV, p.543。Jenny Pelletier引录奥卡姆解释“我将向你显示一切�
 OTh IV, pp.564–570。批判版卷VI序论指出，奥卡姆在d.37 q.un.提及“运动者与被运动者同时”的亚里士多德命题，并预告会在第三卷进一步展开；对应论证在后续Reportatio III有更完整讨论。当前不能用第三卷Reportatio替代本卷Ordinatio的实际论证，故只记定位，不提炼P073新Skill。
 
 来源：Fabrizio Amerini, “Ockham on Mental Syncategoremata,” in *The Language of Thought in Late Medieval Philosophy* (2017), pp.149–162；John Kilcullen and John Scott, *Ockham’s Philosophical Theology*；Marilyn McCord Adams, “Relations, Inherence and Subsistence: or, Was Ockham a Nestorian in Christology?”；Jenny Pelletier关于d.22 q.1与d.36 q.1的研究；OTh IV, pp.366–395、405–406、416、422、470–473、543、564–570。
+
+## 29. OTh V Reportatio II, qq.12–13：种象理论的解释力审查
+
+《Reportatio》第二卷第十二至第十三问，OTh V, pp.256–276，另见pp.287、295–296。John Kilcullen的课程讲义明确指出，这两问虽以天使认知为表面议题，却扩展到人类理智；奥卡姆认为习性能够解释种象理论试图解释的全部现象，因此不必额外设定种象。该论证将简约原则落实为解释充分性检验：先确定理论要保存的现象，再比较有无种象时解释是否同样充分；若不设种象也能解释相关现象，种象便不是必要假设。
+
+个别思维问题上，研究者引用OTh V, pp.287、295–296，重建奥卡姆关于认知活动如何确定指向某个个体的因果解释：同种个体在认知活动内容上可以相似，个别指向不必由内容内部差异提供，而与该认知活动的自然因果来源有关。此处存在内在主义/外在主义解释争议，不能把某一研究者重建写成无争议定论。
+
+方法处置：并入“直觉与抽象认识”Skill，增加认知中介的解释力审查与个别思维的因果来源检查，不另建卡。其与d.27 q.3的去中介实体审查相连，但两者所讨论的理论实体不同：前者为种象，后者为显现对象。
+
+来源：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge”；Peter King关于Ockham个别思维因果理论的研究；Susan Brower-Toland对因果理论的不同解释；Hyman and Walsh, *Philosophy in the Middle Ages* (1983), pp.626–635（译文对应Reportatio II, qq.12–13）。
+
+## 30. OTh V Reportatio II, q.15：行为类型与道德义务
+
+Reportatio II, q.15, OTh V, pp.343–353。Marilyn McCord Adams逐项引用该问，尤其p.353：*bonitas moralis et malitia connotant, quod agens obligatur ad illum actum vel eius oppositum*，即道德善恶意涵着行动者有义务实施该行为或其相反行为。奥卡姆以此区分绝对行为/意愿活动与行为的道德地位：同一种绝对活动由不同主体实施，可能因主体所负义务不同而具有不同道德评价；上帝不承担受造者所承担的同类义务。
+
+方法处置：补入“意志符合”Skill，形成“对象符合/指令符合/方式符合”与“行为绝对描述/行动者义务/道德评价”两组相互关联但不混同的检查。该问属于Reportatio，必须标明其未经作者最终修订；“仇恨上帝”等具体措辞存在校勘异文，只有里昂印本有特定补语，不得将其当成所有见证一致的文本。
+
+来源：Marilyn McCord Adams, “Is To Will It as Bad as To Do It? The Fourteenth Century Debate,” pp.20–25，引用OTh V, pp.348、352–353并讨论异文；Philotheus Boehner相关文献；OTh V, p.353拉丁引文。
+
+## 31. OTh V Reportatio II, q.20：能力个体化的反事实判准
+
+Reportatio II, q.20, OTh V, p.435。Russell L. Friedman与Can Laurens Löwe于2025年出版的学术选译《Medieval Philosophical Writings on the Powers of the Soul》pp.210–231完整收录该问。奥卡姆认为记忆、理智与意志不是三个彼此不同的实体能力，理性灵魂与理智、意志同一；思想活动和意愿活动虽然不同，却不能仅据活动差异推断能力差异。
+
+奥卡姆同时给出能力区分判准：若主体之外一切条件保持相同，主体能够实施一种能力的活动，却不能实施另一种活动，则必须承认相关能力不同。视觉与听觉因存在“能听不能看”或“能看不能听”的情况而可区分。
+
+方法处置：新增第八张正式Skill：skills/cangjie-ockham-sentences-faculty-individuation/SKILL.md。该卡把能力与活动分开，并将能力区分转化为受控反事实比较；不能从任务、对象或输出差异直接推断系统需要独立模块。原著论题是灵魂能力，现代组织和工程应用只属于方法迁移。
+
+来源：Russell L. Friedman and Can Laurens Löwe, “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (2025), pp.210–231；OTh V, p.435。
