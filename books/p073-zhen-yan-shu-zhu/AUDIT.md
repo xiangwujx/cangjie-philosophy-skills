@@ -702,3 +702,13 @@ Reportatio II, q.17, OTh V, pp.382–394。Susan Brower-Toland在“Ockham on th
 文本顺序说明：Boehner的OTh VI序论指出，Reportatio II qq.17–18在一些手稿中被移至第三卷，但编辑认为它们确实属于原始Reportatio内容。故本项目按OTh V批判版收录位置引用，同时记录手稿传承中的卷次移动，不把卷次差异误判为文本伪作。
 
 来源：Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，尤其pp.203–204；Philotheus Boehner, “Introduction,” OTh VI, pp.16*–18*；OTh V, pp.382–394。
+
+## 42. OTh V Reportatio II, q.7：局部运动是否增加额外实体
+
+Reportatio II, q.7, OTh V, p.119及后续页，讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。OTh VI序论在解释后续第三卷的相关讨论时，明确回指第二卷q.7，并说明奥卡姆曾反对“局部运动中另有一个绝对实体被获得”的意见。该问属于Boehner确认的原始Reportatio核心问题（qq.4–7）。
+
+方法处置：并入relation-ontology-audit Skill，将关系实体审查扩展为对过程实体的审查：先列出运动主体、位置/状态变化与终点，再检查是否有独立证据要求增加一个额外的运动实体。承认运动事实，不自动意味着必须承认一个与运动者和其变化状态不同的绝对运动实体。
+
+边界：此处讨论的是中世纪局部运动的本体论，不得直接等同现代事件本体论、惯性理论或物理学中的运动定义。当前依据OTh V页码回指及OTh VI序论交叉定位，未直接回看OTh V扫描页。
+
+来源：OTh VI, Introduction, pp.16*–17*，回引Reportatio II, q.7, OTh V, p.119及后续页；相关文本见OTh V, q.7。
