@@ -8,8 +8,6 @@ tags: [historiography, classification, argument-audit, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
 
-思想史定位与论证的关系：人物角色标签是否遮蔽差异
-
 # 思想史定位与论证的关系：人物角色标签是否遮蔽差异
 
 ## S — 来源与归属审计（非原著方法）
