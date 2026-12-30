@@ -642,3 +642,13 @@ Reportatio II, q.10, OTh V, pp.183–231。John Kilcullen与John Scott在《Ockh
 方法处置：并入priority-relations Skill。分析时间问题时分开被测量的运动、作为被计数者的先后部分、灵魂的计量活动及时间概念的完整含义；不将测量活动误作外在时间实体，也不因测量需要心灵就把客观运动主观化。
 
 来源：John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” notes 69–90；OTh V, pp.185/212、197；“La teoría del tiempo en Ockham y la autenticidad de ...”对Reportatio II, q.10, p.197的引用。
+
+## 35. OTh V Reportatio II, qq.1–2：相似性与内在/外在关系
+
+Marilyn McCord Adams在“Ockham’s Theory of Natural Signification”引录Reportatio II, q.1的拉丁文：*similitudo non dicit aliud nisi duo alba vel significat unam albedinem connotando aliam*。相似性不必指称一个独立于两个白色对象之外的第三实体；它可以表示两个白色对象本身，或表示一个白色并意涵另一个白色。该分析与Ordinatio I, d.30, q.1关于关系事实不要求额外关系实体的主张形成跨卷互证。
+
+同一研究还引录Reportatio II, q.2对内在关系与外在关系的区分：内在关系在关系项、关系基础及关系本身一经成立后，只要关系项持续存在，关系便持续；外在关系则可能依赖额外条件，关系项不变时关系仍可因外部条件变化而变化。
+
+方法处置：并入relation-ontology-audit Skill。先判断关系是否由关系项及内在基础充分决定，再检查是否依赖外部条件；随后仍须区分关系事实与额外关系实体。此分类不能被简化为现代形而上学中某一套固定的“内在/外在关系”理论；其定义必须按奥卡姆原文语境使用。
+
+来源：Marilyn McCord Adams, “Ockham’s Theory of Natural Signification,” pp.455–457，引用Reportatio II, q.1、q.2及Ordinatio I, d.30, q.1；OTh V, qq.1–2。
