@@ -20,7 +20,7 @@ related_skills: [cangjie-windelband-history-eternal-question-is-built, cangjie-w
 
 名单本身就是一种主张，只是它常常不署名。
 
-## A1 — 原著中的应用
+## A1 — 对原著的批判性检视
 
 解析稿在思维盲区中指出该书完全没有女性哲学家的位置、也没有对哲学话语中性别建构的反思；并在适用短板中指明其对东方哲学完全沉默（八 思维盲区（3）；八 适用短板）。
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-windelband-history-eternal-question-is-built, cangjie-w
 
 ### 使用纪律
 
-- R 段为解析稿对 五 问题七 的转述。
+- R 段区分文德尔班的原著取舍与后世正典批判；权力机制分析不得归于作者本人。
 - 须写纳入机制。
 - 保留原清单。
 
