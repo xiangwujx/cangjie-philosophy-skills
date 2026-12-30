@@ -4,7 +4,7 @@
 - 编号：`p045`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985（拉丁文—德文对照）
-- 当前有效 Skill：32 个，见 [Skill 索引](SKILL-INDEX.md)
+- 当前有效 Skill：33 个，见 [Skill 索引](SKILL-INDEX.md)
 - 方法结构：RIA++（R 原著依据／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
 - 最近更新：2026-12-30
 
