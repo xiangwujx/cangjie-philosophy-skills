@@ -3,7 +3,7 @@ name: cangjie-windelband-history-historical-continuity-and-rupture
 description: |
   当一段思想史被写成从A到B再到C的线性进步过程时使用：核对真实的传承、转向、断裂和重新提出问题的过程。适用于学科史、思想史、技术路线和制度沿革。不适用于必须按法定时间顺序归档的记录。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 1891 年序言；§§1–3
+source_chapter: §§2–3
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 思想史的连续、断裂与体系重构
