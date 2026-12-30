@@ -5,7 +5,7 @@ description: |
 source_book: 塞克斯都·恩披里柯《皮浪主义纲要》
 source_chapter: PH II 1–259；PH III 1–281
 tags: [sextus, dialectic, immanent-critique, logic, physics, ethics, cangjie]
-related_skills: [cangjie-sextus-pyrrhonism-equipollence-epochē, cangjie-sextus-pyrrhonism-modes-of-suspension]
+related_skills: [cangjie-sextus-pyrrhonism-equipollence-epoche, cangjie-sextus-pyrrhonism-modes-of-suspension]
 ---
 
 # 内在检验：从逻辑、物理与伦理学的核心前提出发
