@@ -531,3 +531,5 @@
 - **p007《直觉泵与其他思考工具》**：以 Daniel C. Dennett 2013 年英文第一版文本重新蒸馏 17 张 Skills，独立存放于 `books/p007-zhi-jue-beng/rebuild-2013-original/`。全文扫描件为2014年平装印本，版权页及版本差异已记录；书目信息由W. W. Norton和日本国立国会图书馆交叉核验。
 
 - **p008《论人的尊严》**：以Pico拉丁文原著重新蒸馏13张Skills，独立存放于 `books/p008-lun-ren-de-zun-yan/rebuild-latin-original/`。全文使用The Latin Library拉丁文转录，Brown University Pico Project及Cambridge学术版用于版本核对；两数字文本分节差异已明确记录。
+
+- **p009《伦理学原理》**：以G. E. Moore 1903年英文原著重新蒸馏14张Skills，独立存放于 `books/p009-lun-li-xue-yuan-li/rebuild-1903-original/`。全文阅读依据作者声明未作实质改动的1922年Cambridge重印本；1903年初版由馆藏记录和扫描件核验。
