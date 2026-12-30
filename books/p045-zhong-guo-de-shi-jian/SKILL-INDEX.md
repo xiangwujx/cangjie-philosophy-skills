@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：67
+- 当前有效卡片：68
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -75,6 +75,7 @@
 | 65 | `cangjie-p045-2026-education-access-selection` | 教育分流中的能力选拔与身份排斥审查 | 评估分层教育时，区分身份门槛、能力标准、准备资源和实际社会流动机会。 |
 | 66 | `cangjie-p045-2026-purposeful-learning-transfer` | 以明确目的和实际运用组织学习 | 以实际问题确定学习目的、选择知识、检验理解、完成应用并根据结果反馈调整学习路径。 |
 | 67 | `cangjie-p045-2026-cognition-affect-body-action-chain` | 认识、情感、身体倾向与自愿行动的递进机制 | 诊断道德行动形成时，追踪事物认识、善恶判断、情感定向、欲求／身体协调与自愿行动之间的环节。 |
+| 68 | `cangjie-p045-2026-self-government-and-voluntary-obedience` | 自我治理与自愿守法的政治能力机制 | 分析规则遵守如何从外部控制转向规范理解、自我治理和自愿行动，并检查统治者命令的公共利益根据。 |
 
 ## 使用约束
 
