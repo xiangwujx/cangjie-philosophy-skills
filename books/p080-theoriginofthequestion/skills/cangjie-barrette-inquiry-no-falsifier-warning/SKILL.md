@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-no-falsifier-warning
 description: |
   当你提出一个覆盖面很大的命题（「这本质上就是……」「我们这套方法是根本性的」），而无法说出什么情况会推翻它时使用：自设至少两条反证条件，若设不出即缩减命题范围；判据是「两条反证条件＋一句范围缩减」。适用于提出理论、写立项创新点、推销方法论、评估他人主张。不适用于不可反驳的定义性约定（按约定）。英文触发: name what would refute you.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 6 三处结构问题；7 一；反方一
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, argument, cangjie]
 related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-wide-category-trap, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
 
+> 归属提醒：本卡为项目级批判或引用工具，不是已核实的Barrette原著方法。R段来源于旧LY解析稿或其转述的外部批评；该源稿当前不可访问，所有细节须待原著正文核验。
+
 # 先替自己写出反证条件
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/外部来源记录（非原著核验）
 
 书评直言：若说不出什么样的情况会推翻「胡塞尔哲学即探究现象学」，此命题近乎不可反驳——这不是逻辑错误，而是论证策略上的疏漏（6 审计；反方一）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barr
 
 说不出什么会推翻它，它就没在说什么。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿把「缺反例清单」列为三处结构性问题之一，并把「什么算反证」列为本著不能回答的第一问（6；7 五）。
 
