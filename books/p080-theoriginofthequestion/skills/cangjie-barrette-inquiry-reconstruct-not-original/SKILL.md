@@ -4,6 +4,8 @@ description: |
   当你引用一套「某位思想家认为……」的说法，而那其实是后人把零散材料串成的体系时使用：标出哪些是原文、哪些是重构、哪些是自己的改写，并据此调整引用措辞；判据是「一句归属标注＋一句改写措辞」。适用于写论文、做讲义、写综述、汇报理论。不适用于已有定本的原著直引（按版本）。英文触发： reconstruction is not the author's own claim.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 二 承认胡塞尔本人没有这套学说；5 误区二；7 误读二
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, citation, cangjie]
 related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette-inquiry-read-as-index]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barr
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级批判、归属或边界审查工具，不是已核实的Barrette原著操作方法。其论据来自旧解析稿、外部批评或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
