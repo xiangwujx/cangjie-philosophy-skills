@@ -135,3 +135,5 @@
 | 107 | `cangjie-p045-2026-biographical-words-deeds-crosscheck` | 传记研究中的言行互证与生命历程重建 | 将人物言论、实际行动、情境与时间顺序放入同一生命历程交叉核验，识别长期实践模式、言行冲突及传记选择偏差；依据Granado对1726年第20注等内容的研究性引述。 |
 
 | 108 | `cangjie-p045-2026-explicit-implicit-consistency-audit` | 显性主张、隐含前提与文本内在一致性审查 | 提取作者明说的命题、重建必要隐含前提、展开逻辑后果并对照整体体系，区分真实矛盾、层次差异与研究者推论；研究问题参照Schotte 2024。 |
+
+| 109 | `cangjie-p045-2026-chronology-historical-continuity-audit` | 编年证据与思想传统历史存在审查 | 使用年表和跨文明纪年定位思想活动时，核验纪年体系、来源链、事件锚定与连续性推论，区分时间先后、传统传承和直接影响；依据Granado对Couplet编年表及Wolff使用方式的分析。 |
