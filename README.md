@@ -525,3 +525,5 @@
 - **p004《论何物存在》**：以 W. V. Quine 1948 年原刊全文（*The Review of Metaphysics* 2(5), pp. 21–38）重新蒸馏 9 张 Skills，独立存放于 `books/p004-lun-he-wu-cun-zai/rebuild-1948-original/`。统一使用1948年原刊页码，1953年重印本页码另行记录。
 
 - **p005《语词与对象》**：以 W. V. Quine 1960 年英文首版全文重新蒸馏 12 张 Skills，独立存放于 `books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/`。覆盖七章56节的核心论证主线；原文副本为非出版社托管扫描件，MIT Press官方书目用于书目信息核验。
+
+- **p006《意识的解释》**：以 Daniel C. Dennett 1991 年英文原著重新蒸馏 14 张 Skills，独立存放于 `books/p006-yi-shi-de-jie-shi/rebuild-1991-original/`。全文依据为非出版社托管英文文本副本，书目信息由Google Books与图书馆目录交叉核验。
