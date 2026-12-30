@@ -8,8 +8,6 @@ tags: [inoue, conceptual-analysis, argument-audit, cangjie]
 related_skills: [cangjie-inoue-kogaku-retro-as-innovation, cangjie-inoue-kogaku-critic-absorption]
 ---
 
-寂静主义与活动主义框架审查：评价标签是否替代具体论证
-
 # 寂静主义与活动主义框架审查：评价标签是否替代具体论证
 
 ## S — 来源与归属审计（非原著方法）
