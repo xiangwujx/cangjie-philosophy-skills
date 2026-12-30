@@ -1,3 +1,7 @@
+# W. V. Quine《语词与对象》Skill 索引
+
+> 本轮以1960年英文首版为底本，独立新建12张Skills，见[原著重建版索引](rebuild-1960-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # W.V.O. 蒯因《语词与对象》 · Skill 索引
 
 - 源稿：`W.V.O. 蒯因《语词与对象》LY.md`

@@ -1,3 +1,7 @@
+# Daniel C. Dennett《意识的解释》Skill 索引
+
+> 本轮以1991年英文原著为底本，独立新建14张Skills，见[原著重建版索引](rebuild-1991-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # 丹尼尔·丹尼特《意识的解释》 · Skill 索引
 
 - 源稿：`丹尼尔·丹尼特《意识的解释》@.md`

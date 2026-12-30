@@ -29,3 +29,34 @@
 
 ## 使用说明
 按具体研究问题调用对应书目的原著 Skill；需要比较不同著作时，再调用相应跨书目 Skill。不可用跨书目概括替代原著的逐章论证。涉及健康与医学主题时，历史文本只作为思想史材料，不构成诊疗建议。
+
+
+## 原著重建工程
+
+- **G. E. M. Anscombe《现代道德哲学》1958原刊重建版（8张）** → [重建索引](books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/SKILL-INDEX.md)
+
+- **H. L. Mencken《尼采哲学》1913年第三版重建版（10张）** → [原著重建索引](books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/SKILL-INDEX.md)
+
+- **J. J. C. Smart《功利主义伦理学体系纲要》1973年修订版重建（10张）** → [原著重建索引](books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/SKILL-INDEX.md)
+
+- **W. V. Quine《论何物存在》1948年原刊重建（9张）** → [原著重建索引](books/p004-lun-he-wu-cun-zai/rebuild-1948-original/SKILL-INDEX.md)
+
+- **W. V. Quine《语词与对象》1960年首版重建（12张）** → [原著重建索引](books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/SKILL-INDEX.md)
+
+- **Daniel C. Dennett《意识的解释》1991年英文原著重建（14张）** → [原著重建索引](books/p006-yi-shi-de-jie-shi/rebuild-1991-original/SKILL-INDEX.md)
+
+- **Daniel C. Dennett《直觉泵与其他思考工具》2013年英文第一版重建（17张）** → [原著重建索引](books/p007-zhi-jue-beng/rebuild-2013-original/SKILL-INDEX.md)
+
+- **Giovanni Pico della Mirandola《论人的尊严》拉丁文原著重建（13张）** → [原著重建索引](books/p008-lun-ren-de-zun-yan/rebuild-latin-original/SKILL-INDEX.md)
+
+- **G. E. Moore《伦理学原理》1903年英文原著重建（14张）** → [原著重建索引](books/p009-lun-li-xue-yuan-li/rebuild-1903-original/SKILL-INDEX.md)
+
+- **George Berkeley《人类知识原理》1710年英文第一版重建（16张）** → [原著重建索引](books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/SKILL-INDEX.md)
+
+- **George Berkeley《视觉新论》1709年英文第一版重建（14张）** → [原著重建索引](books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/SKILL-INDEX.md)
+
+- **George H. Mead《十九世纪的思想运动》1936年编辑讲课文本重建（18张）** → [原著重建索引](books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/SKILL-INDEX.md)
+
+- **九鬼周造《「粹」的构造》1930年日文原著重建（15张）** → [原著重建索引](books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/SKILL-INDEX.md)
+
+- **九鬼周造著作选编主题：1930年代日文随笔原著重建（8张）** → [原著重建索引](books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/SKILL-INDEX.md)

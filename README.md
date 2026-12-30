@@ -510,3 +510,36 @@
 **本卷小计：28 册、198 张 Skill**（每册 7 张为下限；p228《存在的勇气》、p237《占星四书》为 8 张）。全库现为 **268 册、3314 张**。
 
 **本卷方法纪律（宗教文本专用）**：①正典/经文类先声明所据范围与译本（新教 66 卷 vs 天主教 73 卷；罗什本 vs 玄奘本）；②锚点用「卷 章:节」「品次」「章.偈」「部-问题-论条」「章次」等原生单位，一律不标页码；③公版经文可直引原文，无法逐字核验者一律降级【转述·推断】并如实从缺；④托名、佚书、演述、揉译、集体编纂等「非单一作者」文本须先做作者层审计，再谈内容；⑤形而上学真伪问题加括号悬置，陈述分〔文本〕/【推断】/〔史实〕三类；⑥通史与集体著作锚到「卷次＋分册」，金句改「纲领性表述」并注来源层级。
+
+
+## 原著驱动重建进度（独立于旧卡审计）
+
+- **p001《现代道德哲学》**：已从 Cambridge University Press 1958 年原刊全文重新蒸馏 8 张 RIA++ Skills，位于 `books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/`。本组是独立新建成果，不与旧目录7张卡片合并计数；原文依据、版本范围和归属纪律见该目录的 `SOURCE-RECORD.md`。
+- 旧版 README 规模统计仍按旧目录口径暂存；在逐书重建完成并替换目录口径前，不将新旧卡片简单相加。
+- 当前仓库没有 `catalog.json` 文件；本次以书目 README、SKILL-INDEX 和逐书来源记录维护索引，不创建不完整的全库 catalog。
+
+- **p002《尼采哲学》**：以 H. L. Mencken 1913 年第三版全文重新蒸馏 10 张 Skills，独立存放于 `books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/`。该书是Mencken对Nietzsche的二手解释，卡片均明确区分解释者与被解释者；不得将其直接视为尼采原著结论。
+
+- **p003《功利主义伦理学体系纲要》**：以 J. J. C. Smart 1973 年修订版（收入 *Utilitarianism: For and Against*）重新蒸馏 10 张 Skills，独立存放于 `books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/`。本组只处理Smart第1—74页论文，不将Bernard Williams的批判篇章混入。
+
+- **p004《论何物存在》**：以 W. V. Quine 1948 年原刊全文（*The Review of Metaphysics* 2(5), pp. 21–38）重新蒸馏 9 张 Skills，独立存放于 `books/p004-lun-he-wu-cun-zai/rebuild-1948-original/`。统一使用1948年原刊页码，1953年重印本页码另行记录。
+
+- **p005《语词与对象》**：以 W. V. Quine 1960 年英文首版全文重新蒸馏 12 张 Skills，独立存放于 `books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/`。覆盖七章56节的核心论证主线；原文副本为非出版社托管扫描件，MIT Press官方书目用于书目信息核验。
+
+- **p006《意识的解释》**：以 Daniel C. Dennett 1991 年英文原著重新蒸馏 14 张 Skills，独立存放于 `books/p006-yi-shi-de-jie-shi/rebuild-1991-original/`。全文依据为非出版社托管英文文本副本，书目信息由Google Books与图书馆目录交叉核验。
+
+- **p007《直觉泵与其他思考工具》**：以 Daniel C. Dennett 2013 年英文第一版文本重新蒸馏 17 张 Skills，独立存放于 `books/p007-zhi-jue-beng/rebuild-2013-original/`。全文扫描件为2014年平装印本，版权页及版本差异已记录；书目信息由W. W. Norton和日本国立国会图书馆交叉核验。
+
+- **p008《论人的尊严》**：以Pico拉丁文原著重新蒸馏13张Skills，独立存放于 `books/p008-lun-ren-de-zun-yan/rebuild-latin-original/`。全文使用The Latin Library拉丁文转录，Brown University Pico Project及Cambridge学术版用于版本核对；两数字文本分节差异已明确记录。
+
+- **p009《伦理学原理》**：以G. E. Moore 1903年英文原著重新蒸馏14张Skills，独立存放于 `books/p009-lun-li-xue-yuan-li/rebuild-1903-original/`。全文阅读依据作者声明未作实质改动的1922年Cambridge重印本；1903年初版由馆藏记录和扫描件核验。
+
+- **p010《人类知识原理》**：以George Berkeley 1710年英文第一版文本重新蒸馏16张Skills，独立存放于 `books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/`。全文依据University of Oregon Renascence Editions的1710年文本转录，并以Wikisource／Internet Archive第一版扫描核验；1734年第二版未混入。
+
+- **p011《视觉新论》**：以George Berkeley 1709年英文第一版重新蒸馏14张Skills，独立存放于 `books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/`。全文采用以第一版为底本的校勘转录，并由Wellcome Library原版扫描核验；明确区分1709年第二版和1732年版的修订。
+
+- **p012《十九世纪的思想运动》**：依据Mead 1936年身后出版的英文讲课记录重新蒸馏18张Skills，独立存放于 `books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/`。文本由Merritt H. Moore编辑，基于1928年课程讲授记录；明确不将其冒称为Mead亲自撰写和定稿的专著。
+
+- **p013《「粹」的构造》**：以九鬼周造1930年日文原著重新蒸馏15张Skills，独立存放于 `books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/`。全文阅读使用青空文库据1979年岩波文库版制作的日文转录，其底本亲本为1930年初版；初版书目由日本国立国会图书馆核验，未冒称取得初版全页影像。
+
+- **p014《九鬼周造著作精粹》**：以在线可读的四篇日文原作「外来語所感」「伝統と進取」「偶然の産んだ駄洒落」「かれいの贈物」重建8张Skills，独立存放于 `books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/`。该条目是选编主题，不冒称为作者出版的同名专著。

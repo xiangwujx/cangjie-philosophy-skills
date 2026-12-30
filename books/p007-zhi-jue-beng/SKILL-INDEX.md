@@ -1,3 +1,7 @@
+# Daniel C. Dennett《直觉泵与其他思考工具》Skill 索引
+
+> 本轮以2013年英文第一版为底本，独立新建17张Skills，见[原著重建版索引](rebuild-2013-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # 丹尼尔·丹尼特《直觉泵》 · Skill 索引
 
 - 源稿：`丹尼尔·丹尼特《直觉泵》.md`

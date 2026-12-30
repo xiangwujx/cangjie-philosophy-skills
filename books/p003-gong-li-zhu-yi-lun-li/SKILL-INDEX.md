@@ -1,3 +1,7 @@
+# J. J. C. Smart《功利主义伦理学体系纲要》Skill 索引
+
+> 本轮以1973年修订版为底本，独立新建10张Skills，见[原著重建版索引](rebuild-1973-cambridge-edition/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # J. J. C. 斯玛特《功利主义伦理学体系纲要》 · Skill 索引
 
 - 源稿：`J. J. C. 斯玛特《功利主义伦理学体系纲要》Y.md`
