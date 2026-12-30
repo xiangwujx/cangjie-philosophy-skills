@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系谓词（相似、相等、依赖、相属等）被直接当作额外实体，或有人认为否认关系实体就等于否认关系事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问，区分关系作为独立实体与关系命题所表达的客观事实，并检验关系谓词是否需要额外本体承诺。英文触发：audit the ontology of relations.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio XXX, quaestio I；Opera Theologica IV (1979), pp.281–317
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Opera Theologica IV (1979), pp.281–317, 470–473
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -30,6 +30,19 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 - **关系实体**：是否还必须假定一个与关系项不同的额外存在者。
 
 否认第三层，不自动否认第二层；使用关系谓词，也不自动证明第三层存在。
+
+### 补充：关系理性存在不等于上帝心灵中另有关系实体
+
+第三十五辨第四问讨论上帝心灵中的理智关系（*relationes rationis*）。奥卡姆指出，这些关系在上帝那里只以客观方式存在，即作为被认识的对象；它们并非上帝内部额外产生的主观关系实体。上帝要分别认识自身之外的事物，不需要先在自身内部增设相对名称或理智关系。相对名称可以被设定并真实地述谓上帝，但这些名称不是上帝认识其他事物的必要中介（OTh IV, pp.470–473，关键引文见p.473）。
+
+这一补充要求继续区分：
+
+- 关系作为被认识、被述谓的对象；
+- 理智活动及其概念；
+- 心灵之外的真实关系事实；
+- 与关系项相区别的额外实体。
+
+不能因为某关系可被上帝认识或可用相对名称真实述谓，就推断上帝心灵中必须有一个与之对应的额外关系实体。
 
 ## A1 — 原著中的应用
 
@@ -68,7 +81,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.30, q.1；OTh IV, pp.281–317，重点见pp.306–317。
+- 原典锚点：Ordinatio I, d.30, q.1；d.35, q.4；OTh IV, pp.281–317、470–473。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -81,9 +94,9 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XXX, quaestio I。
+- **原著文本**：Ordinatio I, distinctio XXX, quaestio I；distinctio XXXV, quaestio IV。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
-- **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）。
+- **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
 - **证据等级**：有批判版页码、拉丁原文引文及学术解释交叉支持；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
