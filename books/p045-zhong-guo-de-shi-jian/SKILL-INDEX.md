@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：78
+- 当前有效卡片：79
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -86,6 +86,7 @@
 | 76 | `cangjie-p045-2026-instruction-practice-habit-loop` | 道德规范讲授、实践训练与习惯形成闭环 | 将规范说明、理由理解、行为练习、反馈修正和稳定习惯连成教育闭环。 |
 | 77 | `cangjie-p045-2026-virtue-diffusion-network` | 德性知识与实践在社会网络中的扩散机制 | 将个人德性进步转化为知识分享、榜样示范、关系传播和群体规范形成的循环。 |
 | 78 | `cangjie-p045-2026-music-memory-moral-learning` | 音乐与叙事在道德学习中的记忆强化机制 | 比较音乐、叙事和言语媒介对注意、记忆、理解与道德迁移的不同影响，并区分历史理论与现代实证。 |
+| 79 | `cangjie-p045-2026-inner-tranquility-moral-feedback` | 内在安宁与道德行动后果的反馈分析 | 分析行动后的安宁、不安和内在冲突时，区分心理后果、因果关系和规范正当性。 |
 
 ## 使用约束
 
