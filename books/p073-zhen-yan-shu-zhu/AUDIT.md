@@ -899,3 +899,13 @@ Reportatio IV, q.14, OTh VII, pp.290–298、310–311。奥卡姆区分记忆�
 
 
 来源：OTh VII, q.14, pp.290–298、310–311；Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021)；OTh VII, q.16, pp.345–357；Pasnau, “Teleology and the Will in Ockham”。
+
+## 56. OTh VII Reportatio IV, qq.10–11：大罪的名义定义与规范身份
+
+Reportatio IV, qq.10–11, OTh VII, pp.195–198、208–210、220。Eric W. Hagedorn的2021年选译指出，奥卡姆认为大罪（*peccatum mortale*）只有名义定义（*definitio nominalis*），没有实在定义（*definitio realis*），因为“大罪”并不指称一个单一实在事物：它既不是新的实体，也不是灵魂中的绝对偶性、某种被剥夺的性质或一个额外关系。其名义定义是：某人实施或遗漏了某行为，因此负有遭受永恒惩罚的义务。
+
+方法处置：并入will-conformity Skill。分析道德身份时，区分行为本身与行为之后的规范身份；将“罪”还原为行动者的行为/遗漏及其所承担的义务，不在灵魂中额外设定一个“罪实体”。这与Reportatio II q.15的“道德善恶与义务”分析相连，但q.15提供的是道德评价与义务条件，qq.10–11提供的是大罪概念的名义定义及其本体论边界。
+
+文本身份：Boehner确认Reportatio IV qq.4–14属于原始Reportatio核心问次，因此qq.10–11属于核心文本。Hagedorn的选译仅摘录该长问的部分段落，不代表完整问题已全部审计。
+
+来源：OTh VII, qq.10–11, pp.195–198、208–210、220；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.19, pp.249–254；Boehner, “The Text Tradition of Ockham’s Reportatio,” pp.4–6。
