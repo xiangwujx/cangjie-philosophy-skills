@@ -1,7 +1,8 @@
-# 卡尔·波普尔《猜想与反驳》 · 仓颉 Skill 项目
+# 卡尔·波普尔《猜想与反驳》· 仓颉 Skill 项目
 
-- 源稿：`卡尔·波普尔《猜想与反驳》.md`（名著简牍 · 哲学卷）
-- 编号：`p051`
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- **原著**：Karl R. Popper, *Conjectures and Refutations: The Growth of Scientific Knowledge*。
+- **版本基准**：Routledge & Kegan Paul，1963年英文初版。
+- **项目编号**：P051。
+- **核心 Skills**：4项，见 [Skill 索引](SKILL-INDEX.md)。
+- **重组原则**：先按原著论文结构辨认作者提出的理论与方法，再合并重复卡片；后世理论、解析稿补丁和其他著作观点不冒充本书方法。
+- **原文来源与核验范围**：见 [研究规范](RESEARCH-STANDARDS.md)。
