@@ -4,7 +4,7 @@
 
 原 14 张卡重组为 4 张核心 Skill：
 
-1. `cangjie-sextus-pyrrhonism-equipollence-epochē`：对立论证与悬隔。
+1. `cangjie-sextus-pyrrhonism-equipollence-epoche`：对立论证与悬隔。
 2. `cangjie-sextus-pyrrhonism-modes-of-suspension`：悬隔模式。
 3. `cangjie-sextus-pyrrhonism-phenomenon-guided-life`：现象引导的非教条生活。
 4. `cangjie-sextus-pyrrhonism-immanent-examination`：逻辑、物理与伦理学的内在检验。
