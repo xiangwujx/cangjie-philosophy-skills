@@ -964,6 +964,8 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
 
+q.4的论证范围已有一项组内引文线索：Nicolás Vaughan将一段反驳司各脱“全部原因”定义的拉丁文定位为Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。奥卡姆指出，同一效果可以有两个全部原因；若其中一个被撤去，另一个仍可能产生该效果。全部原因的判准是：在该原因被设定、其他条件全部排除时，效果仍可由它产生（*omni alio circumscripto*）。该区分与现有priority-relations Skill中的全部原因/部分原因审查相邻，但该二手引文标为qq.3–4，q.3又属于附加争辩问题，尚不能将这段论证独占归给核心q.4。故仅作组内补充证据，不宣称q.4已完成逐问审计。
+
 q.9的文本传统已有一项明确线索：Boehner指出，手稿H在q.9中省略了从“*Quia omnis respectus subiecti potest manere*”至“*quia sicut tu arguis de affirmationibus*”的一段；旁注称被回应的后续论证并未写在Wilhelm的书中。手稿M则常在奥卡姆答复前补入简短的论证摘要。Boehner推测部分被省略的是司各脱的论证，但明确不把这一解释视为最终结论。该记录说明q.9的异议文本存在抄本差异，不能未经校勘就把所有异议都归为奥卡姆本人；但它尚未揭示q.9完整的哲学主题和最终论证。
 
 q.11的局部内容已取得拉丁引文。Boehner引录q.11 C、E：“*mensura aliquando immo ut saepius est imperfectior mensurato*”，并说明若测量者只在灵魂中具有客观存在，它就是理性存在，完善性低于现实存在者。该区分已并入priority-relations Skill，用于审查测量标准与被测对象的本体地位；但目前尚未找到OTh V批判版的具体页码，也未核验q.11全问，故仍列为未结案。
