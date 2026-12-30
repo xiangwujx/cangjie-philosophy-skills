@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：103
+- 当前有效卡片：104
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -118,6 +118,8 @@
 | 102 | `cangjie-p045-2026-reading-depth-evidence-audit` | 思想家原典阅读深度的证据分级审查 | 区分书目接触、提要阅读、正文摘录、语境理解与结构性掌握，避免仅凭书评或引文夸大作者对原典的阅读深度；依据Schaab-Hanke 2025年对沃尔夫《孟子》阅读的文本比较。 |
 
 | 103 | `cangjie-p045-2026-classic-commentary-layer-separation` | 经典原文与后世注释层的分离审查 | 将经典原文、后世注释、传教士译本与欧洲接受者的理论重构分层，避免把朱熹解释直接归于先秦作者；依据Schaab-Hanke 2025年对四书与沃尔夫译本来源的研究。 |
+
+| 104 | `cangjie-p045-2026-textual-silence-reception-audit` | 思想接受研究中的文本缺席证据审查 | 区分文本未出现、作者未接触、未理解、主动筛选与明确拒绝，控制从思想沉默推断接受立场的证据强度；依据Schaab-Hanke 2025年对孟子恻隐之心论证与沃尔夫《Oratio》的比较。 |
 
 ## 使用约束
 
