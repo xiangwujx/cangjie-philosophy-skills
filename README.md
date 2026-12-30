@@ -101,7 +101,7 @@
 | 93 | 大卫·休谟《道德原则研究》 | 3 张（重组后） | `books/p071-dao-de-yuan-ze-yan-jiu/` |
 | 94 | 奥卡姆的威廉《逻辑大全》 | 5 张（重组后） | `books/p072-luo-ji-da-quan/` |
 | 95 | 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》（Ordinatio I 与 Reportatio II–IV） | 8 张（已形成的方法范围；全书未结案） | `books/p073-zhen-yan-shu-zhu/` |
-| 96 | 威廉·文德尔班《哲学史教程》 | 13 张 | `books/p074-zhe-xue-shi-jiao-cheng/` |
+| 96 | 威廉·文德尔班《哲学史》 | 6 张（整合重组） | `books/p074-zhe-xue-shi-jiao-cheng/` |
 | 97 | 威廉·狄尔泰《人文科学导论》 | 14 张 | `books/p075-ren-wen-ke-xue-dao-lun/` |
 | 98 | 威廉·詹姆斯《实用主义》 | 14 张 | `books/p076-shi-yong-zhu-yi/` |
 | 99 | 孔子及其门人《论语》 | 15 张 | `books/p077-lun-yu/` |
