@@ -1,10 +1,10 @@
 ---
 name: cangjie-inoue-kogaku-position-over-argument
 description: |
-  当思想史叙述用「鼻祖、嚆矢、先锋」等角色标签评价人物时使用：区分时间先后、学术开创、代表性和理论贡献，检查标签是否遮蔽人物差异。适用于学科史、思想史和理论谱系研究。英文触发：intellectual positioning and argument audit.
+  当思想史叙述用「鼻祖、嚆矢、先锋」等角色标签评价人物时使用：区分时间先后、学术开创、代表性和理论贡献，检查标签是否遮蔽人物差异。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
-tags: [inoue, historiography, evaluation, cangjie]
+source_chapter: 不适用；通用现代思想史定位审查工具
+tags: [historiography, classification, argument-audit, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
 
@@ -56,10 +56,8 @@ related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogak
 
 ## 审计信息
 
-- **V1 来源定位**：旧解析稿章节锚点不可复核；R/S段相关内容仅为待核假设，不构成原著证据。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **分析对象**：井上哲次郎《日本古学派之哲学》1902年初版。
-- **方法来源状态**：本 Skill 的操作步骤属于当代重构，不能归为井上哲次郎原著方法。
-- **原始分析稿状态**：仓库中缺失此前引用的解析稿文件；旧章节锚点及相关转述暂不可复核。
-- **蒸馏日期**：2026-12-23。
+- **方法来源状态**：本卡为现代分析工具，不归为井上原著方法。
+- **证据状态**：通用现代工具；本书角色标签的初版原文仍待核。
+- **原始解析稿状态**：此前引用的解析稿未在仓库找到；旧章节锚点不作为原著定位。
+- **本轮处理日期**：2026-12-30。
