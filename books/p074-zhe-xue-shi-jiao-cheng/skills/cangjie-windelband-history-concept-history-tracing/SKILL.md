@@ -3,7 +3,7 @@ name: cangjie-windelband-history-concept-history-tracing
 description: |
   当同一术语在不同时代或理论体系中含义发生变化时使用：追踪概念的历史来源、语义转换、问题功能及当代用法。适用于概念史、术语辨析、政策话语和跨学科研究。不适用于已有明确现行标准定义且无需历史考察的任务。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 序言；§2
+source_chapter: 1891 年序言；§§1–3
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 概念的历史生成与变迁追踪
