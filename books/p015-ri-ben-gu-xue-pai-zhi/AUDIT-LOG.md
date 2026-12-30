@@ -584,3 +584,8 @@ method-to-character-jump已补入该对照基准，并明确1910—1911年刊本
 ## 46. 清理旧卡正文开头的重复标题行（2026-12-30）
 
 在逐卡核读正文时发现，五张旧卡在frontmatter之后先出现一行无Markdown标题标记的重复题名，随后又出现正式H1，造成正文开头重复。已清理negative-coalition、empty-practical-binary、rival-to-heir、critic-absorption、position-over-argument五张卡的重复题名行。现12张卡的正文第一行均为唯一H1标题，索引标题保持一致。
+
+
+## 47. 十二卡正文标题与元数据复检（2026-12-30）
+
+清理重复标题行并更新仁斋—徂徕关系线索后，再次对12张Skill逐一复检：12/12 YAML无重复键；description各1项；审计信息区块各1项；均有执行步骤和适用边界；正文首行H1与索引标题一致；内部相关Skill引用无断链。全量结构检查通过。
