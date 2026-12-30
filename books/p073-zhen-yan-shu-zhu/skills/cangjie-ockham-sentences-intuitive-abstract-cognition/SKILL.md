@@ -98,19 +98,38 @@ Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思
 
 镜面视觉也不要求在镜面中设定一个独立的视觉种象。奥卡姆认为，外部对象与镜面可以作为部分原因，共同使主体沿反射路径看见对象；被看见的是对象本身，而非镜面中另一个代表对象的实体（OTh VI, pp.95–97）。
 
-### 补充：感觉器官中的残留性质、内在习性与被回忆对象
+### 补充：感觉印痕与记忆习性是两种不同的残留机制
 
-《Reportatio》第三卷第三问（OTh VI, pp.98–129）讨论感觉能力或器官中是否存在先于感觉活动的种象。奥卡姆指出，强烈感觉之后可能留下某种性质，但它不是代表对象的种象（OTh VI, p.128）。在内在感官中，留下的可以是使主体倾向于重新想象先前感知对象的习性。所谓意象、幻象或影像，不必是一个与外在对象真实区别的中介实体；它可以指对象本身在对象缺席时成为内在感官活动的对象。
+《Reportatio》第三卷第三问（OTh VI, pp.98–129，尤其pp.108、111–112、120–125、128–129）区分感觉器官中的印痕与内在感官能力中的习性。两者都可能在外部对象缺席后继续存在，但位置、来源和因果功能不同，不能统称为一个“记忆表象”。
 
-分析感知与记忆时，分别检查：
+**一、感觉器官中的印痕（impressio）**
 
-1. 媒介或器官是否发生物理变化；
-2. 该变化是否承担代表对象的功能，还是仅为非充分的先行条件；
-3. 感觉活动是否已经发生；
-4. 活动之后留下的是某种身体性性质、认知习性，还是被设定为独立对象的表象实体；
-5. 回忆时所指向的是先前感知的对象，还是另一个被误认为对象的内部实体。
+可感对象可以在视觉器官中留下某种性质。该性质与视觉活动同时由外部对象引起，但它不是视觉活动本身，不是种象，也不是由视觉活动产生的习性。它可能增强或削弱器官，并在对象离开后继续存在；某些印痕还可解释残像或运动后效等感知错觉（OTh VI, pp.106–112、128）。
 
-不能从“感官留下某种变化”直接推出“存在一个代表对象的种象”；也不能把习性、认知活动与对象混为一谈。
+**二、内在感官能力中的习性（habitus）**
+
+奥卡姆分析感性记忆时，区分感性直觉认识、第一抽象活动和后续抽象活动：
+
+1. 外部对象与身体感觉器官共同引发感性直觉认识。
+2. 感性直觉认识与想象能力（*potentia phantastica*）作为部分原因，共同产生第一抽象活动。此时外部对象是该活动的间接原因，即“原因的原因”，而不是该第一抽象活动的直接部分原因（OTh VI, p.123）。
+3. 第一抽象活动在想象能力中产生习性。
+4. 当外部对象及原先直觉认识不再存在时，习性与想象能力仍可作为部分原因，产生后续抽象活动，使主体再次以该对象为认知对象（OTh VI, pp.120–125）。
+5. 后续抽象活动构成对过去对象的感性记忆；习性不是被回忆的对象，而是使后续活动成为可能的倾向性原因。
+
+**执行时分别追踪两条链：**
+
+- 器官印痕链：外部对象 → 器官印痕（与视觉活动同时产生）→ 器官增强/削弱或残像效应。
+- 感性记忆链：外部对象＋器官 → 感性直觉认识；感性直觉认识＋想象能力 → 第一抽象活动 → 想象能力中的习性；习性＋想象能力 → 后续抽象活动 → 对缺席对象的感性记忆。
+
+**审查纪律：**
+
+- 不把器官印痕与内在能力中的习性混为一物。
+- 不把习性当成记忆内容或记忆对象；习性是产生后续记忆活动的部分原因。
+- 不把外部对象直接说成第一抽象活动的部分原因；按奥卡姆的因果分析，它是通过引发感性直觉认识而间接起作用。
+- 不把后续抽象活动说成原先直觉活动的原样复活；它是新的活动，其对象指向和内容由因果链与习性结构得到解释。
+- 奥卡姆将这套机制用于动物感性记忆；不要把它等同于人类理智记忆。理智记忆的过去行动、完整命题和间接对象结构，另见Reportatio IV, q.14。
+
+此处的机制重建依赖拉丁原文及Lydia Deni Gamboa对OTh VI q.3的逐段引述。她把习性类比为记忆痕迹或engram，是现代研究者的比较性解释，不是奥卡姆使用的现代神经科学概念。
 
 ### 补充：通过直觉认识事故性质，再认识其承载主体
 
@@ -185,7 +204,7 @@ Perler对习性机制的解释强调，习性传递的是意向结构，不是�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–312）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129，q.3感性记忆机制尤见pp.120–125）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–312）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -202,5 +221,5 @@ Perler对习性机制的解释强调，习性传递的是意向结构，不是�
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；J. Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021), 引述Reportatio IV, q.14, OTh VII, pp.295–298及310–311。
+- **补充来源**：Lydia Deni Gamboa, “La teoría de Ockham sobre la cognición sensitiva y la racionalidad animal no-humana,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，尤其pp.55–57、64–65，逐段引述Reportatio III, q.3, OTh VI, pp.106–112、120–125、128–129；R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；J. Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021), 引述Reportatio IV, q.14, OTh VII, pp.295–298及310–311。
 - **记忆理论补充研究**：Dominik Perler, “Ockham on Memory and Double Intentionality,” *Topoi* 41 (2022), pp.133–142，DOI: 10.1007/s11245-020-09728-9；尤其引用OTh VII, pp.292、295–298、310–312。Perler的“双重意向性”是研究者的解释框架，不能直接写成奥卡姆自己的术语。\n- **重蒸馏日期**：2026-12-30。
