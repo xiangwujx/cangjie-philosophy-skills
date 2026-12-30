@@ -163,3 +163,30 @@ https://archive.org/stream/venerabilisincep0003will/venerabilisincep0003will_djv
 1. d.9的关系类型辨析列为优先候选Skill；尚待扫描页直接复核，不提前创建。
 2. d.17的必要条件与秩序条件区分暂作为神学论证的局部方法，不与d.9合并，也不直接迁移为一般制度分析工具。
 3. 本轮新增的是原典定位与方法判断，不改变现有四张Skill的验收状态。
+
+## 10. 续审补充：d.10、d.14及d.9方法边界
+
+### 10.1 d.10, q.2：圣灵发出与神性能力
+
+本轮检索到Jonas Goehl 2024年研究《Gottes Vermögen zum Bösen》，其中明确定位Ockham, Scriptum in librum primum Sententiarum I, d.10, q.2, OTh III, p.339；同一研究在后文引述该问OTh III, 340.19–21，涉及圣灵发出作为内在神学关系的必要性。现阶段这只确认了辨、问与页码定位，尚未取得该问完整拉丁论证，不能把二手作者的系统解释直接归给奥卡姆。
+
+该研究同时指出，奥卡姆在讨论神的绝对能力与有序能力时，不应被理解为在上帝内部设定两种现实能力；相关表述须与OTh IX, Quodlibet VI, q.1区分，不能将后期Quodlibet论述倒灌为d.10原文。此处暂作文本辨析提示，不建立Skill。
+
+### 10.2 d.14, q.2：拒绝把简约原则变成神学效率定律
+
+Rondo Keele, Formal Ontology in the Fourteenth Century（2002）逐段讨论OTh III, p.430，并引述奥卡姆：上帝所做的某些事情，确实使用了比完成这些事情所需更少手段更多的东西；不应再寻求其他解释，因为上帝意愿如此，事情便适宜而非徒劳。
+
+这项证据进一步明确：奥卡姆拒绝把“上帝必定以最少实体、最少中介或最高效率行动”作为普遍原则。不能把后世所谓奥卡姆剃刀直接扩张成宇宙运行必然遵循最简方案的定律。该论证应作为现有共相/本体论分析的边界提醒，不另立Skill。
+
+来源：Rondo Keele, Formal Ontology in the Fourteenth Century: The Chatton Principle and Ockham's Razor（PhD dissertation, Indiana University, 2002），正文对OTh III, 430的引文与讨论。该材料为二手研究引用原文，仍须回看批判版扫描页以完成直接核验。
+
+### 10.3 d.9, q.3：方法仍待扫描页复核
+
+关系类型辨析的原文定位目前来自JT Paasch对OTh III d.9 q.3的逐行引用。Internet Archive OCR直链在本轮网页读取端仍无法打开，因此本轮没有把二手引文冒充为已直接检查的扫描页。该候选继续保留，但暂不新建Skill。
+
+### 10.4 当前方法决策
+
+1. d.9：关系类型辨析仍是优先候选；必须取得OTh III相应扫描页或可靠拉丁转录，核对完整上下文后才固化。
+2. d.10：目前只确认神学论题及文本页码；不从研究者的系统重构中提炼奥卡姆Skill。
+3. d.14：更多中介的论证支持对“简约原则”作严格限界；并入审计边界，不另立卡。
+4. d.15、d.16、d.18仍缺少足够的一手文本链，继续标记未完成，不以二手综述补齐。
