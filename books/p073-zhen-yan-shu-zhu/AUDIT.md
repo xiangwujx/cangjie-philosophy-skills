@@ -947,3 +947,13 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 证据边界：目前只核实到qq.3–5这一组问次中的明确引文和页码，尚未取得三问各自的完整题目、分界和论证文本。因此只记录组内有直接引文支持的规范秩序区分，不将该结论拆分归给q.3、q.4或q.5，也不宣称三问已逐问审计完成。
 
 来源：Nicolás Vaughan, *Ockham’s Conception of Logic as a Rational Science: An Inferentialist Interpretation* (D.Phil. thesis, Oxford, 2013), pp.90–91, notes 118–120，引用OTh VII, pp.45, 55；OTh VII, qq.3–5（各问题目和完整文本范围待核）。
+
+## 59. OTh V Reportatio II：剩余问次范围登记（未结案）
+
+对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.6、q.8–9、q.11及qq.21–24。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
+
+本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
+
+处置：将q.4、q.6、q.8–9、q.11及qq.21–24明确保留为第二卷未完成范围；后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
+
+来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Internet Archive, OTh V (1981), item venerabilisincep0005will（馆藏记录标注access-restricted）。
