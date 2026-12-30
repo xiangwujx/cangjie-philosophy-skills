@@ -97,7 +97,7 @@
 | 89 | 塞克斯都·恩披里柯《皮浪主义纲要》 | 4 张（重组后） | `books/p067-pi-lang-zhu-yi-gang-yao/` |
 | 90 | 墨子《墨子》 | 4 张（重组后） | `books/p068-mo-zi/` |
 | 91 | 大卫·休谟《人性论》 | 6 张（重组后） | `books/p069-ren-xing-lun/` |
-| 92 | 大卫·休谟《人类理智研究》 | 14 张 | `books/p070-ren-lei-li-zhi-yan-jiu/` |
+| 92 | 大卫·休谟《人类理智研究》 | 5 张（重组后） | `books/p070-ren-lei-li-zhi-yan-jiu/` |
 | 93 | 大卫·休谟《道德原则研究》 | 13 张 | `books/p071-dao-de-yuan-ze-yan-jiu/` |
 | 94 | 奥卡姆的威廉《逻辑大全》 | 14 张 | `books/p072-luo-ji-da-quan/` |
 | 95 | 威廉·奥卡姆《箴言书注》 | 13 张 | `books/p073-zhen-yan-shu-zhu/` |
