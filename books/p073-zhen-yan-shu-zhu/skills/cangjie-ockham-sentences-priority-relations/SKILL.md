@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Opera Theologica III (1977) 与 IV (1979)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4；Opera Theologica III (1977)、IV (1979) 与 V (1981)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -62,6 +62,20 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 4. 区分该判准支持的是即时因果关系，还是仅仅相关、共同出现或原因链中的间接参与。
 5. 牢记奥卡姆在此只说该条件“足以”判定即时原因，并未声称这是所有因果关系的完整一般定义。
 
+### 补充：相关共现不等于已证明的因果关系
+
+Reportatio II, qq.3–4（OTh V, pp.71–75）讨论受造者是否具有真正的因果能力。奥卡姆指出，仅凭火接近可燃物、随后燃烧这一规律性共现，不能严格证明火就是该效果的原因：上帝也可能设定另一种因果秩序，使同一燃烧效果由太阳等其他原因产生。观察到稳定共现，不等于已经识别出真正的生产性原因。
+
+同一问还区分全部原因与部分原因：两个部分原因可以共同产生整个效果，而不必各自产生效果的一部分；它们之所以是部分原因，是因为单独一个并不足以构成完整原因。不能把“部分原因”误解为“只造成效果的一部分”。
+
+将因果论证拆成三层：
+
+1. **共现证据**：X出现时Y是否经常出现？这只能建立规律性关联。
+2. **因果能力**：是否有独立理由表明X具有产生Y的因果能力？不能仅凭共现就断定。
+3. **原因结构**：X是全部原因还是与其他原因共同构成部分原因？多个部分原因可以共同产生整个效果。
+
+此问属于神学上的神圣协同与受造因果能力争论。它揭示共现证据的不足，不提供一套可无条件替代现代实验因果推断的通用理论。
+
 ## A1 — 原著中的应用
 
 奥卡姆以三位一体问题为背景，考察圣父与圣子之间的先后关系。他区分生产性先后与时间、自然先后：按生产性而言，圣父先于圣子；但这不意味着圣父在时间或自然意义上先于圣子（OTh III, 299.5–7；301.3–7）。这个例子显示，同一对象组合可以在一种关系中有先后，而在另一种关系中没有。
@@ -96,7 +110,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；OTh III, pp.292–307；OTh IV, pp.610–622、661–669。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.3–4；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, pp.71–75。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -109,10 +123,10 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
-- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, qq.3–4中共现不足以证明因果关系；M. Tóth关于Ockham因果论的研究引用OTh V, p.75的部分原因段落。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
