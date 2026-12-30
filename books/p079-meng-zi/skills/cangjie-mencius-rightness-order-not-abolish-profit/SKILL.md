@@ -4,6 +4,7 @@ description: |
   当公共决策或利益分配只以收益最大化为目标时使用：先审查利益追求是否破坏仁义关系、是否导致上下相互争夺，再讨论利益创造、分配和实际效果。适用于公共政策、组织治理与利益分配分析。不用于替代财务测算、合同谈判或法律审查。英文触发： order material benefit within a moral relationship.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 梁惠王上·何必曰利；梁惠王上·制民之产
+method_type: source_derived_application
 tags: [mencius, ethics, political-economy, cangjie]
 related_skills: [cangjie-mencius-property-then-teaching, cangjie-mencius-king-versus-hegemon]
 ---
