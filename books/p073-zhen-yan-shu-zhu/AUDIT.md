@@ -909,3 +909,23 @@ Reportatio IV, qq.10–11, OTh VII, pp.195–198、208–210、220。Eric W. Hag
 文本身份：Boehner确认Reportatio IV qq.4–14属于原始Reportatio核心问次，因此qq.10–11属于核心文本。Hagedorn的选译仅摘录该长问的部分段落，不代表完整问题已全部审计。
 
 来源：OTh VII, qq.10–11, pp.195–198、208–210、220；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.19, pp.249–254；Boehner, “The Text Tradition of Ockham’s Reportatio,” pp.4–6。
+
+## 57. OTh VII Reportatio IV, qq.12–13：全部/部分原因与单向可分离
+
+### q.12：两个自然全部原因与多个共同部分原因
+
+Reportatio IV, q.12, OTh VII, pp.248–250。相关研究直接引述奥卡姆：“*Sed quod respectu eiusdem effectus sint duae causae totales naturales est impossibile*”（同一效果存在两个自然全部原因是不可能的）。若多个行动者共同产生一个效果，而其中任何一个单独行动者都不足以产生该效果，那么它们相对于该效果就是部分原因；同一行动者对某些效果可以是全部原因，对另一些效果则可以只是部分原因。
+
+方法处置：并入priority-relations Skill。先确定效果及其条件，再逐一检验候选原因单独存在时是否足够；单个原因均不足而多个原因共同足够时，标记为共同部分原因。不得把多个参与因素误写为多个全部原因。该限制针对自然原因，不应不加限定地推广到上帝作为超自然原因的情形。
+
+来源：OTh VII, q.12, pp.248–250；Robert Pasnau相关研究对OTh VII 249–250的引用；Robert, “L’explication causale selon Guillaume d’Ockham”；“Causation and Mental Content: Against the Externalist Reading of Ockham”对OTh VII 250的解释。
+
+### q.13：质料与实体形式的单向可分离
+
+Reportatio IV, q.13, OTh VII, p.275。Marilyn McCord Adams在“Aristotelian Substance and Supposits”中直接定位该页，并指出奥卡姆认为每一块质料都可能在没有某一特定实体形式的情况下存在，而某一实体形式也可能在没有那块质料的情况下存在；单向可分离性足以支持现实区分。这里的论证涉及质料、实体形式及其构成关系，不能简化成“概念不同所以实体不同”。
+
+方法处置：并入real-vs-mental-distinction Skill，补充单向可分离与双向可分离的区别：若只证明X能脱离Y存在，不得加强为双方都能独立存在；但单向可分离已可能支持现实区分。必须与“理智分别理解”严格区分。
+
+文本身份：Boehner确认第四卷qq.4–14属于原始Reportatio核心问次；q.12、q.13因此均属于核心文本。Boehner还指出第四卷q.1–3虽在一份手稿中缺失，但仍不应视为外来材料；q.15–16则不属于其确认的核心清单。
+
+来源：OTh VII, q.13, p.275；Marilyn McCord Adams, “Aristotelian Substance and Supposits,” pp.18–19；Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham*, pp.295–298。
