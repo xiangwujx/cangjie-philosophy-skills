@@ -4,28 +4,28 @@
 - 原有卡片：14项
 - 重蒸馏后：10项
 - 原典范围：《孟子》十四篇
-- 方法分类：7项原典方法转化；3项项目级研究工具
+- 方法分类：8项原典方法转化；2项项目级研究工具
 
-## 一、原典方法转化（7项）
+## 一、原典方法转化（8项）
 
 | # | Skill | 名称 | 原典核心 | 何时用 |
 |---|---|---|---|---|
 | 1 | `cangjie-mencius-tip-not-whole` | 四端是端绪，性善须扩充 | 性善、四端、扩而充之 | 判断道德端绪如何发展为稳定德行，设计修养与德育实践 |
-| 2 | `cangjie-mencius-forget-not-force` | 勿忘勿助长：持续践义，不强求结果 | 集义所生、非义袭而取、勿忘勿助长 | 长期修养出现放任或急于求成时 |
+| 2 | `cangjie-mencius-forget-not-force` | 勿忘勿助长：持续践义，不强求结果 | 集义所生、非义袭而取、勿忘勿助长、反求诸己 | 长期修养出现放任或急于求成时，或行动未达目标需自我校正时 |
 | 3 | `cangjie-mencius-extend-by-order` | 推恩：由亲亲而仁民，再由仁民而爱物 | 善推其所为、亲亲而仁民、仁民而爱物 | 将已有的亲爱之心推及公共关怀与万物 |
 | 4 | `cangjie-mencius-property-then-teaching` | 先安民生，再导之以善 | 制民之产、恒产与恒心、庠序之教 | 制度要求与基本生计条件脱节时 |
 | 5 | `cangjie-mencius-king-versus-hegemon` | 王道与霸道：服从来自强制还是德服 | 以力假仁、以德行仁、中心悦而诚服 | 分析领导方式、治理政策与服从机制 |
 | 6 | `cangjie-mencius-legitimacy-not-democracy` | 民贵：规范优先，不等于现成的制度设计 | 民为贵、得乎丘民、诸侯危社稷则变置 | 解释民本原则及其与现代制度的关系 |
 | 7 | `cangjie-mencius-rightness-order-not-abolish-profit` | 义利之辨：利益须置于仁义秩序中 | 何必曰利、上下交征利、制民之产 | 分析利益最大化与公共伦理之间的冲突 |
+| 8 | `cangjie-mencius-know-speech` | 知言：从言辞偏蔽追到判断与行动 | 詖、淫、邪、遁；生于其心、害于其政 | 诊断偏颇、夸张、偏离或回避的言论及其政策后果 |
 
-## 二、项目级研究工具（3项）
+## 二、项目级研究工具（2项）
 
 这些工具由本项目根据《孟子》的文本形态与解释史建立，不归为孟子本人明示的操作方法。
 
 | # | Skill | 名称 | 工具用途 |
 |---|---|---|---|
-| 8 | `cangjie-mencius-analogy-slide-check` | 同名同白，不等于同类同性 | 检查共同属性能否支持本质相同或类别相同的推论 |
-| 9 | `cangjie-mencius-restore-the-opponent` | 复原对话双方，再判断论证是否成立 | 从对话文本中恢复各方主张并检查回应是否击中要害 |
+| 9 | `cangjie-mencius-restore-the-opponent` | 复原对话双方，检验论证结构 | 从对话文本中恢复各方主张，检查回应是否击中要害，并核验类比推论 |
 | 10 | `cangjie-mencius-layer-separation-commentary` | 原典、注疏与时代语境分层 | 追溯文本出处，区分原典、编纂层、历代注疏和现代解释，并结合时代语境阅读 |
 
 ## 三、删除与合并记录
@@ -34,7 +34,8 @@
 - 删除`cangjie-mencius-accumulate-rightness`：把“集义”误释为积累组织威信，合并修正到“勿忘勿助长”修养卡。
 - 删除`cangjie-mencius-unfalsifiable-excuse`：旧卡将现代证伪批评直接归因于孟子原典，依据不足。
 - 删除`cangjie-mencius-trace-the-antiquity`：与原典来源及历史语境工具重复，合并到第10项。
-- 旧类比卡的“孟子论证滑转”判断撤销，改为检查共同属性与结论之间是否存在充分推论关系。
+- 删除`cangjie-mencius-analogy-slide-check`：原卡把孟子白羽、白雪、白玉之辩直接定性为论证滑转；其有效的类比推论检查已并入第9项。
+- 新增`cangjie-mencius-know-speech`：依据《公孙丑上》“我知言”与詖、淫、邪、遁四类言辞，提炼言辞诊断方法。
 
 ## 四、使用纪律
 
