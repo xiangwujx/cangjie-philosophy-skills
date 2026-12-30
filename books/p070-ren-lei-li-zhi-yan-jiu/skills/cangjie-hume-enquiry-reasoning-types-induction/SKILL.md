@@ -5,7 +5,7 @@ description: |
 source_book: 大卫·休谟《人类理智研究》
 source_chapter: Section IV, §§1–25
 tags: [hume, induction, reasoning-types, cangjie]
-related_skills: [cangjie-hume-enquiry-causal-belief, cangjie-hume-enquiry-testimony-evidence, cangjie-hume-enquiry-mitigated-skepticism]
+related_skills: [cangjie-hume-enquiry-causal-belief-habit, cangjie-hume-enquiry-testimony-evidence, cangjie-hume-enquiry-mitigated-skepticism-scope]
 ---
 
 # 推理类型分类与归纳检验：先分清确定性来自哪里
