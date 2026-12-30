@@ -1,3 +1,7 @@
+# W. V. Quine《论何物存在》Skill 索引
+
+> 本轮以1948年原刊为底本，独立新建9张Skills，见[原著重建版索引](rebuild-1948-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # W.V.O. 蒯因《论何物存在》 · Skill 索引
 
 - 源稿：`W.V.O. 蒯因《论何物存在》.md`
