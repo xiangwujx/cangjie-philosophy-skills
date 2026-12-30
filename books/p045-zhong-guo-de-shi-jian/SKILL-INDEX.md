@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：61
+- 当前有效卡片：62
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -69,6 +69,7 @@
 | 59 | `cangjie-p045-2026-universal-principle-local-custom` | 普遍道德原则与地方习俗形式的区分 | 跨文化比较时，区分规范原则、地方习俗形式、社会功能、替代方案和正当性边界。 |
 | 60 | `cangjie-p045-2026-nature-criterion-is-ought-boundary` | 人性尺度的可行性检验与规范正当性边界 | 使用人性检验规范时，区分人性事实、行动可行性与规范正当性，明确从事实走向义务的论证桥梁。 |
 | 61 | `cangjie-p045-2026-ex-eventu-moral-judgment` | 依据行为结果识别善恶的经验判断机制 | 利用行为结果和经验反馈识别善恶时，区分主观感受、客观结果、因果归属与规范校验。 |
+| 62 | `cangjie-p045-2026-governance-model-transfer` | 跨文化治理模式的可迁移性与制度适配审查 | 借鉴其他文化或历史治理模式时，区分规范目标、制度机制、文化条件、权力约束和迁移成本。 |
 
 ## 使用约束
 
