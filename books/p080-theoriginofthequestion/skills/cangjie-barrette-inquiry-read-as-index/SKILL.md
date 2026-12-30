@@ -4,6 +4,8 @@ description: |
   当你面对一部难度很高的重构型著作或一套庞大理论，纠结「要不要先读完全部原典」时使用：把它当索引——先读它，按其指引回查原文关键处，标出哪些是它的推断；判据是「一张回查清单＋一句不可替代声明」。适用于读理论专著、带读书会、写文献综述、跨界学习。不适用于须独立判断的一手校勘（按原本）。英文触发： use the book as an index, not a gate.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 8 路线二、纠偏；5 误区一
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, reading, cangjie]
 related_skills: [cangjie-barrette-inquiry-reconstruct-not-original, cangjie-barrette-inquiry-fine-description, cangjie-barrette-inquiry-two-attitudes-split]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-reconstruct-not-original, cangjie-barr
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级阅读、描述或研究设计工具，不是已核实的Barrette原著操作方法。其步骤来自旧解析稿或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
