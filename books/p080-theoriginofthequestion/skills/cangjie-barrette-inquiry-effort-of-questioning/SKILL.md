@@ -5,7 +5,7 @@ description: |
 source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
 source_chapter: Chapter 3, The Genesis of Inquiry, pp. 75–112
 method_type: source_derived_conceptual_application
-evidence_level: publisher_chapter_abstract_and_library_toc
+evidence_level: publisher_chapter_abstract_and_library_toc_crosschecked
 tags: [barrette, inquiry, genesis, cangjie]
 cross_library_skills: [cangjie-husserl-prepredicative-experience-grounding, cangjie-husserl-logical-investigations-intentional-fulfillment]
 related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barrette-inquiry-generative-position]
@@ -19,7 +19,7 @@ related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barr
 
 KAIST图书馆目录进一步列出本章结构：亚里士多德关于原因与起源的科学问题；胡塞尔对发生的发现与描述；被动性与主动性；发生现象学中的规范性；探究作为多层次的规定与区分之奋求；探究在被动性中的起源；noetic活动；兴趣与无兴趣探究的态度构成；以及进一步发生分析的需要。
 
-**证据限制：** 上述内容来自章节摘要和目录，不是第三章全文。下列执行步骤是摘要级现代应用，不是作者原文列出的标准操作流程。
+**本轮交叉核验补充：** PhilPapers独立章节摘要确认，作者将探究放回个体事实性与意向生活，界定为在趋向规定的奋求中出现的活动；探究努力旨在规定并区分有意义的存在，且可能超出知觉当前直接给予的内容。作者明确把兴趣/无兴趣之分与科学、现象学科学对“事情本身”的探究联系起来。目录还明确列出被动性、主动性、发生现象学的规范性、noetic活动及进一步发生分析的必要性。\n\n**证据限制：** 上述内容来自章节摘要、独立章节摘要和目录，不是第三章全文。下列执行步骤是摘要级现代应用，不是作者原文列出的标准操作流程。
 
 ## I — 方法论骨架
 
@@ -48,7 +48,7 @@ KAIST图书馆目录进一步列出本章结构：亚里士多德关于原因与
 2. **先作细部描述**：区分实际观察到的情境、变化与当下把握程度；把解释、因果判断和评价另列，不让解释冒充观察。
 3. **识别被动触发**：指出哪些内容自行凸显、引起注意或造成不确定。
 4. **识别主动探究**：说明研究者如何转向对象，尝试规定、比较和区分。
-5. **明确待规定之处**：写出目前尚未确定的对象、关系或差异。
+5. **明确待规定之处**：写出目前尚未确定的对象、关系或差异，并标出哪些意义超出当前知觉直接给予的内容。
 6. **检查规范性**：说明当前探究采用了什么判断标准，标准来自何处。
 7. **处理兴趣结构**：辨认实践关切是否影响问题形成；必要时参照“兴趣与无兴趣探究”卡。
 8. **适度拆分问题**：若一个问题包含多个可区分部分，可拆成子问题；若对象仍处于开放状态，则保留未定部分，不强行切割。
@@ -74,6 +74,6 @@ KAIST图书馆目录进一步列出本章结构：亚里士多德关于原因与
 ## 来源与归属
 
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
-- Chapter 3 DOI: https://doi.org/10.1007/978-3-032-13569-8_4
+- Chapter 3 DOI: https://doi.org/10.1007/978-3-032-13569-8_4\n- 独立章节摘要：PhilPapers, “The Genesis of Inquiry”。
 - 章节摘要与目录：Springer/PhilPapers公开摘要；KAIST Library详细目录。
 - 本卡为摘要级方法转化，待完整正文核验。
