@@ -3,7 +3,7 @@ name: cangjie-ockham-logic-proposition-analysis
 description: |
   当一个命题的真值取决于量词、否定、条件、模态、时态或词项涵摄时使用：先识别命题类型，再检查主谓词项的涵摄、逻辑算子的分配范围和模态复合/分离意义，最后依据命题形式给出真值条件。适用于精确阅读、逻辑表达和论证形式审查。不得把奥卡姆的空主项规则写成“全称肯定必假、特称否定必真”。
 source_book: 奥卡姆《逻辑大全》
-source_chapter: Part II, chapters 1–57；尤其 chapters 2–10, 11–20, 30–57
+source_chapter: Part II, chapters 1–37；尤其 chapters 2–10, 11–20, 21–29, 30–37
 tags: [ockham, propositions, syncategoremata, modality, tense, truth-conditions, cangjie]
 related_skills: [cangjie-ockham-logic-term-semantics, cangjie-ockham-logic-proof-demonstration, cangjie-ockham-logic-inference-fallacy]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-ockham-logic-term-semantics, cangjie-ockham-logic-proof
 
 ## R — 原著资源
 
-《逻辑大全》第二部从简单命题的真值条件开始，使用第一部的涵摄理论解释主项和谓项如何共同决定命题真假（II.2–8）。奥卡姆区分直言命题与条件命题，并讨论过去、现在、未来命题、模态命题及其他复杂命题（II.7–20、30–57）。
+《逻辑大全》第二部从简单命题的真值条件开始，使用第一部的涵摄理论解释主项和谓项如何共同决定命题真假（II.2–8）。奥卡姆区分直言命题与条件命题，并讨论过去、现在、未来命题、模态命题及其他复杂命题（II.7–20、30–37）。
 
 奥卡姆指出，诸如“每一个”“没有”“任何”等普遍符号本身不意指某个确定对象，而是改变其所附加词项的涵摄范围，使该词项为其全部所意指者涵摄；这类词项属于不完全意指的助范畴词项（syncategoremata）（II.4）。
 
