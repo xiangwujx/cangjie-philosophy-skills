@@ -66,7 +66,7 @@
 | 58 | 伏尔泰《哲学通信》 | 12 张（新蒸馏） | `books/p036-zhe-xue-tong-xin/` |
 | 59 | 伏尔泰《论宽容》 | 12 张（新蒸馏） | `books/p037-lun-kuan-rong/` |
 | 60 | 伯特兰·罗素《哲学问题》 | 12 张（新蒸馏） | `books/p038-zhe-xue-wen-ti/` |
-| 61 | 伯特兰·罗素《心的分析》 | 10 张 | `books/p039-xin-de-fen-xi/` |
+| 61 | 伯特兰·罗素《心的分析》 | 12 张（新蒸馏） | `books/p039-xin-de-fen-xi/` |
 | 62 | 伯特兰·罗素《西方哲学史》 | 10 张 | `books/p040-xi-fang-zhe-xue-shi/` |
 | 63 | 伯纳德·威廉姆斯《伦理学与哲学的限度》 | 10 张 | `books/p041-lun-li-xue-yu-zhe-xue-de/` |
 | 64 | 伯纳德·威廉姆斯《道德运气》 | 10 张 | `books/p042-dao-de-yun-qi/` |
