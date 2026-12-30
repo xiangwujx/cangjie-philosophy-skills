@@ -8,8 +8,6 @@ tags: [inoue, school-boundary, comparative-history, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
 
-共同点强度检验：共享反对对象是否足以构成学派
-
 # 共同点强度检验：共享反对对象是否足以构成学派
 
 ## S — 来源与归属审计（非原著方法）
