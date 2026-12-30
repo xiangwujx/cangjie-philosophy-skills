@@ -634,3 +634,11 @@ Reportatio II, qq.3–4, OTh V, pp.71–75，讨论受造者是否具有真正�
 方法处置：并入priority-relations Skill，扩展其因果分析：区分规律性共现与已证明的因果关系；区分因果能力与观察相关；区分部分原因与全部原因；不得把部分原因理解成只产生效果的一部分。该问同时支持q.3–4道德义务方法与q.20能力区分方法，说明同一问次可提供多个不同的论证线索，但不能把它们混成一个方法。
 
 来源：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67；M. Tóth, “William Ockham on Causality and the Divine Concurrence” (2017), pp.191–196；Aurélien Robert, “Causal Explanation in Ockham,” *Quaestio* 2 (2002), 241–265；OTh V, pp.58–59、71–75。
+
+## 34. OTh V Reportatio II, q.10：时间与心灵计量
+
+Reportatio II, q.10, OTh V, pp.183–231。John Kilcullen与John Scott在《Ockham’s Philosophical Theology》“Motion, Time and Place”部分引用OTh V, pp.185/212，说明奥卡姆否认时间是与运动及持存事物完全分离的绝对实体；西班牙语研究引用q.10, p.197，指出奥卡姆还区分时间的第三种不严格意义，即与想象运动相关的时间。该问的核心区分是：时间的实在基础在外在运动，测量则涉及灵魂按照先后对运动进行计数；时间概念的完整含义包含测量关系，但不因此意味着外在运动依赖心灵才存在。
+
+方法处置：并入priority-relations Skill。分析时间问题时分开被测量的运动、作为被计数者的先后部分、灵魂的计量活动及时间概念的完整含义；不将测量活动误作外在时间实体，也不因测量需要心灵就把客观运动主观化。
+
+来源：John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” notes 69–90；OTh V, pp.185/212、197；“La teoría del tiempo en Ockham y la autenticidad de ...”对Reportatio II, q.10, p.197的引用。
