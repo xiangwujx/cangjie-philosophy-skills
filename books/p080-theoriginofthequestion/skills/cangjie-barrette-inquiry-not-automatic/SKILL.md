@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-not-automatic
 description: |
   当一段历史叙事被读成「必然如此、一路进步」（技术演进、学科发展、文明阶段），并据此做预测时使用：找出作者的自我限定语，把必然进程改写成可逆可断的过程，并标出可能的瓦解与重启；判据是「一句限定引用＋一处可断点」。适用于读发展史、写规划、评估趋势判断、教史学。不适用于有硬约束的技术路线图（按约束）。英文触发： not automatic, not without effort.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 论点 F；金句2、3；4 红线三
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, history, cangjie]
 related_skills: [cangjie-barrette-inquiry-generative-position, cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
 
+> 归属提醒：本卡为项目级批判或引用工具，不是已核实的Barrette原著方法。R段来源于旧LY解析稿或其转述的外部批评；该源稿当前不可访问，所有细节须待原著正文核验。
+
 # 「并非自动」：发展叙事别读成阶梯
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/外部来源记录（非原著核验）
 
 第六章以「潜伏—显明—明证」概括全程，同时强调这一通过「并非自动，并非无需努力」，其中有「发展与瓦解、开端与重启、连续与危机」（论点 F；金句2、3）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-generative-position, cangjie-barrette-
 
 能被写成阶梯的历史，通常是事后挑出来的。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿把「不可把生成史读成阶段论」列为迁移红线三，并指出作者的「并非自动」一句正是为防止这种读法（4 红线三；7 误读三）。
 
