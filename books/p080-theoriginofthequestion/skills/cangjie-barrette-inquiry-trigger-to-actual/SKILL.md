@@ -4,6 +4,8 @@ description: |
   当一个团队「都知道有问题却没人真去问」，或你自己长期有疑问却迟迟不动时使用：找出把潜伏疑问唤入实际追问的那个断裂（怀疑、异常、意义不足），据此设计一个触发点；判据是「一句断裂定位＋一个触发设计」。适用于课题启动、质量改进、团队议事、个人行动。不适用于无异常的例行工作（按流程）。英文触发： what wakes a latent question.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 7 反方一（门槛未被标出）；7 五 第二问
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, inquiry, cangjie]
 related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-no-falsifier-warning]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barr
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级阅读、描述或研究设计工具，不是已核实的Barrette原著操作方法。其步骤来自旧解析稿或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
