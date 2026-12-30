@@ -61,6 +61,16 @@ tags: [dilthey, geisteswissenschaften, claims, cangjie]
 
 Wilhelm Dilthey, *Einleitung in die Geisteswissenschaften*, Leipzig: Duncker & Humblot, 1883, Erstes einleitendes Buch, §6, insbesondere S. 32–34（原著页码）。
 
+## 原著应用验收（1883年初版 §6）
+
+**测试对象：** §6本身就是三类断言的原著示范。作者先区分知觉中给予的现实事实，再区分从现实部分内容中抽象出的规律性理论，最后区分价值判断与规则，并把三类内容视为精神科学共同构成的基本关系。§14讨论历史认识时又指出，历史判断与评价活动不能被彻底“化学式分离”。
+
+**通过判据：**
+- 能准确区分历史事实、理论抽象、价值判断与规则。
+- 能说明三类内容在同一研究中如何联系。
+- 不把分析分类误写成互不相证的绝对禁令。
+- 不把作者的三类结构简化为“事实—规律—价值”后遗漏规则。
+
 ## 使用纪律
 
 - 原著方法：三类断言及其共同关系。
