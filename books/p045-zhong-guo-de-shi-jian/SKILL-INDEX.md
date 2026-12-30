@@ -149,3 +149,5 @@
 | 114 | `cangjie-p045-2026-opponent-critique-argument-mapping` | 对手批注与原著论证的双重文本层分离 | 分开处理原作者演讲、作者注释、对手批注和批评附录，重建批评前提与推理链，检验批评针对性和反驳效力；依据Rohrbasser编校2026年版所收Lange批评文本。 |
 
 | 115 | `cangjie-p045-2026-philosophical-controversy-event-causality-audit` | 哲学争议的事件链重建与因果归属审查 | 将思想文本、即时反应、后续论战、制度决策和处分结果分开排序，核验行动者、机制及竞争解释，避免把时间先后直接写成因果关系；依据Rohrbasser编校2026年版的事件结构。 |
+
+| 116 | `cangjie-p045-2026-ritual-classification-crosscultural-audit` | 礼仪争议中的宗教与民事功能分层审查 | 区分仪式行为、参与者意义、社会功能、外部宗教解释和机构裁定，追踪术语翻译与分类权力，避免将外部神学判断直接等同于原文化意义；依据2026年版礼仪争议专题及Foucquet档案研究。 |
