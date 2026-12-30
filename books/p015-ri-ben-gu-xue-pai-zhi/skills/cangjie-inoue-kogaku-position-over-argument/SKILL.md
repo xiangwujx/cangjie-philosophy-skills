@@ -3,7 +3,7 @@ name: cangjie-inoue-kogaku-position-over-argument
 description: |
   当思想史叙述用「鼻祖、嚆矢、先锋」等角色标签评价人物时使用：区分时间先后、学术开创、代表性和理论贡献，检查标签是否遮蔽人物差异。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 不适用；通用现代思想史定位审查工具
+source_chapter: 第一篇「山鹿素行」、第二篇「伊藤仁斋及仁斋学派」、第三篇「物徂徕及徂徕学派」；人物定位词的1902年原文待核；方法为通用现代思想史定位审查工具
 tags: [historiography, classification, argument-audit, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
