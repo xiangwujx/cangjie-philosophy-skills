@@ -1,7 +1,8 @@
-# 吉勒·德勒兹《差异与重复》 · 仓颉 Skill 项目
+# 吉勒·德勒兹《差异与重复》· 仓颉 Skill 项目
 
-- 源稿：`吉勒·德勒兹《差异与重复》LY.md`（名著简牍 · 哲学卷）
-- 编号：`p053`
-- 卡片：11 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- **原著**：Gilles Deleuze, *Différence et répétition*。
+- **版本基准**：Paris: Presses Universitaires de France，1968年法文初版，411页（不同目录记录409—411页）。
+- **项目编号**：P053。
+- **核心 Skills**：1项，见 [Skill 索引](SKILL-INDEX.md)。
+- **重组原则**：严格区分原著哲学论证、后世评论和解析稿作者的操作工具；本书以哲学理论建构为主，不追求技能数量。
+- **原文来源与核验范围**：见 [研究规范](RESEARCH-STANDARDS.md)。
