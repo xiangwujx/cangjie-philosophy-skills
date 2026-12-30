@@ -42,3 +42,5 @@
 - **W. V. Quine《论何物存在》1948年原刊重建（9张）** → [原著重建索引](books/p004-lun-he-wu-cun-zai/rebuild-1948-original/SKILL-INDEX.md)
 
 - **W. V. Quine《语词与对象》1960年首版重建（12张）** → [原著重建索引](books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/SKILL-INDEX.md)
+
+- **Daniel C. Dennett《意识的解释》1991年英文原著重建（14张）** → [原著重建索引](books/p006-yi-shi-de-jie-shi/rebuild-1991-original/SKILL-INDEX.md)
