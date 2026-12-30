@@ -680,3 +680,13 @@ Reportatio II, q.19, OTh V, pp.421–423，讨论物质实体及其偶性何者�
 方法处置：补入priority-relations Skill，区分行动者与能力来源，检查因果能力是否必须由额外偶性承担，并区分整体实体“凭借其部分而有能力”与本质部分本身的严格因果作用。此为特定中世纪实体—形式理论的分析，现代迁移不得把实体形式直接等同现代物理场或工程模块。
 
 来源：Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), pp.102–122；OTh V, pp.421–423。
+
+## 40. OTh V Reportatio II, q.18：质料同一性与简约原则的边界
+
+Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料。Warren Zev Harvey指出，奥卡姆主张天界与地界的质料具有同一性；其论证使用简约理由：如果同一种质料已足以解释生成与转化，就没有必要另设不同种类的质料。该主张挑战了传统亚里士多德天界质料与地界质料相异的体系。
+
+方法处置：并入relation-ontology-audit Skill，作为“实体承诺审查”的跨主题例证：先明确理论需要解释的现象，再检查额外实体是否有独立解释贡献；若现有实体与机制已足够，不因传统分类习惯额外增设实体。
+
+边界：不能把这一方法改写成“现实总是采用最少实体”。Ordinatio I, d.14 q.2明确指出，上帝有时会以更多因素完成本可由更少因素完成的事情。简约原则是理论解释中的必要性审查，不是关于现实必定最简的普遍定律。q.18本身属于神学与自然哲学交界的质料论，不能把其具体结论直接迁移为现代物理学的物质同一性理论。
+
+来源：Warren Zev Harvey, “Nissim of Gerona and William of Ockham on Prime Matter,” *Jewish History* 6 (1992), pp.87–98；OTh V, q.18, esp. pp.398–399；Ordinatio I, d.14, q.2, OTh III, pp.430–432。
