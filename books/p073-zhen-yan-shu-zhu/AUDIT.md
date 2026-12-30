@@ -957,3 +957,11 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 处置：将q.4、q.6、q.8–9、q.11及qq.21–24明确保留为第二卷未完成范围；后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
 
 来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Internet Archive, OTh V (1981), item venerabilisincep0005will（馆藏记录标注access-restricted）。
+
+### q.4–5：不可分辨者同一性原则的必然性受到质疑（仅有旧版引文线索）
+
+Peter Geach在“Primitive Thisness and Primitive Identity”（*The Journal of Philosophy* 76/1, 1979, p.14, n.17）指出，奥卡姆否认“不可分辨者同一性”是必然真理，所引出处为里昂1494–1496年《Opera Plurima》中的Reportatio IV, q.4N与q.5。该线索提示：不能仅凭两个个体在全部可述性质上不可分辨，就把数值同一性当作必然结论；还需区分性质不可分辨、空间/时间位置与个体数值同一。
+
+方法处置：暂列为q.4–5的候选辨析问题，不新增Skill，也不直接并入现有个体化Skill。Geach所引的是里昂旧版问次标记“q.4N、q.5”，尚未与OTh VII批判版的具体页码、段落和手稿异文完成对应；在完成对应前，不将其作为OTh VII原文已核实的结论。它与上一节qq.3–5中“神圣债务依赖设定秩序”的引文属于不同论证线索，不能混为一谈。
+
+来源：Peter Geach, “Primitive Thisness and Primitive Identity,” *The Journal of Philosophy* 76/1 (1979), p.14, n.17；所引旧版：*Opera Plurima* (Lyon, 1494–1496), Reportatio IV, q.4N and q.5。
