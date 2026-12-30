@@ -965,7 +965,7 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
 
-处置：将q.4、q.6、q.8–9、q.11及qq.21–24明确保留为第二卷未完成范围；后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
+处置：将q.4、q.9、q.11保留为第二卷未完成范围；q.6已依据OTh V pp.88–89及拉丁引文并入intuitive-abstract-cognition Skill；q.8已依据手稿传统排除出原始Reportatio核心。旧清单qq.21–24暂不作为明确缺失范围，须先与1981年批判版及OTh VI跨卷迁移记录完成对应。后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
 
 来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Internet Archive, OTh V (1981), item venerabilisincep0005will（馆藏记录标注access-restricted）。
 
