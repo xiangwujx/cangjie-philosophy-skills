@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：102
+- 当前有效卡片：103
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -116,6 +116,8 @@
 | 101 | `cangjie-p045-2026-multitranslation-comparison-bias-audit` | 多译本并读与译文选择偏差审查 | 逐段比较Noël与Couplet译本，核验作者在1721年演讲与1726年刊本中的译本接触、选择、并读及其解释影响；依据2025年研究，具体段落待原典核验。 |
 
 | 102 | `cangjie-p045-2026-reading-depth-evidence-audit` | 思想家原典阅读深度的证据分级审查 | 区分书目接触、提要阅读、正文摘录、语境理解与结构性掌握，避免仅凭书评或引文夸大作者对原典的阅读深度；依据Schaab-Hanke 2025年对沃尔夫《孟子》阅读的文本比较。 |
+
+| 103 | `cangjie-p045-2026-classic-commentary-layer-separation` | 经典原文与后世注释层的分离审查 | 将经典原文、后世注释、传教士译本与欧洲接受者的理论重构分层，避免把朱熹解释直接归于先秦作者；依据Schaab-Hanke 2025年对四书与沃尔夫译本来源的研究。 |
 
 ## 使用约束
 
