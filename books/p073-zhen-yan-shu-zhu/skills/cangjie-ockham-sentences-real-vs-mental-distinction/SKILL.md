@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-real-vs-mental-distinction
 description: |
   当一个论证把“理智上能够分别理解”直接推成“现实中能够分离”，或把概念区分当作实体区分时使用。依奥卡姆《Ordinatio》第一卷第二辨第三问，区分现实中的构成、理智的分析与现实可分离性。英文触发：distinguish real composition from intellectual division.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio II, quaestio III；Opera Theologica II (1970), pp. 84–91
+source_chapter: I, distinctio II, quaestio III；I, distinctio XLVI, quaestio I；Opera Theologica II (1970) 与 IV (1979)
 tags: [ockham, metaphysics, distinction, cangjie]
 related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -25,6 +25,18 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 3. 两项是否能够在现实中彼此分离、独立存在。
 
 三者不能互相替代。概念上可分别思考，不自动证明现实中可分离；现实中不可分离，也不自动证明两项在构成上完全相同。
+
+### 补充：词语层面的区分不等于对象中的多重实体
+
+奥卡姆在第四十六辨第一问讨论“上帝的意志是否会被受造者阻碍”时，指出“意志”在经文中有多种用法：有时相当于命令，有时相当于禁止、劝告、许可或实际完成。这里的分类并不表示上帝内部存在多个意志实体；它是不同词语和表达方式对同一神圣意志的不同指称方式（OTh IV, pp.670–676，尤其第9段）。
+
+同样，“先行意志”与“后继意志”也不能理解为上帝内部先后发生的两个意志活动；奥卡姆将其解释为不同名称所表达的条件结构。分析者应把三个层次分开：
+
+1. 对象或主体中实际存在什么；
+2. 语言使用了哪些名称、谓词或表达方式；
+3. 这些表达在当前语境中分别表示什么条件或关系。
+
+不能从多个表达直接推出对象中存在多个实体、多个能力或多个活动。
 
 ## A1 — 原著中的应用
 
@@ -56,7 +68,7 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, q.3；OTh II, pp. 84–91。
+- 原典锚点：Ordinatio I, d.2, q.3；d.46, q.1；OTh II, pp.84–91；OTh IV, pp.670–676。
 - 不把思想实验的可设想性等同于现实可能性。
 - 结论必须标明属于现实、理智还是模态层面。
 
@@ -68,7 +80,7 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio II, quaestio III。
+- **原著文本**：Ordinatio I, distinctio II, quaestio III；distinctio XLVI, quaestio I。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* II, ed. Stephanus Brown, 1970。
 - **数字文本**：Internet Archive 扫描本OCR；关键引文须回看扫描页。
-- **重蒸馏日期**：2026-12-30。
+- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.11, pp.130–134；对应OTh IV, pp.670–676。\n- **重蒸馏日期**：2026-12-30。
