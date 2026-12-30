@@ -1,17 +1,38 @@
-# 佚名《周易》 · Skill 索引
+# 佚名《周易》· 新蒸馏 Skill 索引
 
-- 源稿：`佚名《周易》经传（经与十翼）.md`
-- 卡片数：10
+- 编号：p043
+- 新建卡片：12 个基于本经与传文分层的文本方法 Skill
+- 文本性质：复合经典；早期《周易》本经与后续《易传》须分层处理
+- 原文语言：古汉语
+- RIA++结构：R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-zhouyi-jing-zhuan-layering` | 经传分层：这句话是谁说的、什么时候说的 | 当你要引用一句古书名言支撑判断（「天行健」「穷则变」）时使用：先标三层——哪句是早期占筮文本（经）、哪句是战国至汉的哲学 |
-| 2 | `cangjie-zhouyi-six-position-scan` | 六位扫描：先定位，再论好坏 | 当你要判断一个人、一个项目或一个部门当前处境，而手上信息不全时使用：把对象放进六位框架，逐位看三件事——当不当位（形式位 |
-| 3 | `cangjie-zhouyi-relation-before-substance` | 关系优先：性质由位置、邻居和时机决定 | 当你按「这人本性如何」「这东西本身好不好」下判断，却发现同一人同一物在不同场合表现相反时使用：改问三件事——它在什么位置 |
-| 4 | `cangjie-zhouyi-qiong-bian-tong-jiu` | 穷的判据：什么时候才真该改 | 当有人以「穷则变，变则通」为一次改革或调整背书，或你自己想改又拿不准时使用：先查「穷」是否成立——老办法是否试尽、代价是 |
-| 5 | `cangjie-zhouyi-yan-xiang-yi` | 言—象—意：先讲一件物，再讲这件事 | 当你要把一份政策、方案或道理讲给不熟悉它的人听，而直接念文件对方听不懂时使用：在「意」与「言」之间插入一层「象」——用对 |
-| 6 | `cangjie-zhouyi-zhi-ji-signal` | 知几：把「早发现」变成可记的事实 | 当你要在一个容易出问题的领域（地界、水渠、赡养、安全、舆情）提前发现苗头，而现行做法是「等闹大再说」时使用：先定易起争端 |
-| 7 | `cangjie-zhouyi-sign-choice-discipline` | 取象取舍要有据：为什么取这个不取那个 | 当有人用同一部经典或同一套模型，为你支持和反对同一个决定都找出依据时使用：追问他取的是哪一象、为何取此舍彼；一卦多象而取 |
-| 8 | `cangjie-zhouyi-coverage-not-explanation` | 覆盖不等于解释：64 种组合不是万能钥匙 | 当一套框架号称「什么都能解释」（易经、性格分类、模型、理论），并因此被奉为万能时使用：分清两件事——形式完备（无遗漏、无 |
-| 9 | `cangjie-zhouyi-yi-ci-duan-shi` | 以辞断事：古人替你想好了，但没替你看过 | 当你或别人打算把一句古语、一条老经验、一个成功案例的结论直接套到眼前这件事上时使用：先补做识别工作——对象处在什么位置、 |
-| 10 | `cangjie-zhouyi-falsifiable-setup` | 先定规则再判断：让不可检验的变成可检验的 | 当你使用一套弹性很大的判断框架（模型、评分、经验法则），而事后总能自圆其说时使用：在事前把识别规则与权重写死（谁算在哪一 |
+| # | 新 Skill | 方法单元 |
+|---:|---|---|
+| 1 | [经文层次拆分](skills/cangjie-zhouyi-original-2026-text-layer-separation/SKILL.md) | 卦画、卦辞、爻辞、传文与注疏分层 |
+| 2 | [占问事项界定](skills/cangjie-zhouyi-original-2026-oracle-question-specification/SKILL.md) | 界定占问对象、主体、时间与可选行动 |
+| 3 | [占断语与观察语分离](skills/cangjie-zhouyi-original-2026-judgment-vs-observation/SKILL.md) | 区分情境描述、占断语、行动建议和结果 |
+| 4 | [吉凶悔吝风险语汇辨析](skills/cangjie-zhouyi-original-2026-risk-signal-calibration/SKILL.md) | 按具体语境解释占断词汇 |
+| 5 | [青铜时代情境复原](skills/cangjie-zhouyi-original-2026-historical-context-reconstruction/SKILL.md) | 以同期史料复原早期文本语境 |
+| 6 | [传世本与出土异文互校](skills/cangjie-zhouyi-original-2026-textual-variant-crosscheck/SKILL.md) | 比较传世本与出土文献异文 |
+| 7 | [作者归属与成书传说证据分级](skills/cangjie-zhouyi-original-2026-historical-claim-evidence-grading/SKILL.md) | 检验伏羲、文王、周公、孔子等归属主张 |
+| 8 | [占筮与政治决策关系分析](skills/cangjie-zhouyi-original-2026-divination-as-decision-history/SKILL.md) | 还原占筮嵌入政治制度的决策链 |
+| 9 | [爻辞的全卦位置语境](skills/cangjie-zhouyi-original-2026-line-context-not-isolated/SKILL.md) | 结合卦辞、爻位和相邻爻辞解释 |
+| 10 | [《易传》哲学化解释追踪](skills/cangjie-zhouyi-original-2026-ten-wings-conceptual-transformation/SKILL.md) | 追踪本经到传文的概念变化 |
+| 11 | [占筮解释的现代适用边界](skills/cangjie-zhouyi-original-2026-divination-limit-and-modern-use/SKILL.md) | 区分历史研究、象征反思与预测主张 |
+| 12 | [卦序与编排层次分析](skills/cangjie-zhouyi-original-2026-sequence-and-arrangement/SKILL.md) | 比较传世本与出土本的排列结构 |
+
+## 使用顺序
+
+- 文本读取：1 → 3 → 9。
+- 占筮文本及语用：2 → 4 → 8。
+- 文本史和历史语境：5 → 6 → 7 → 12。
+- 哲学解释和现代应用：10 → 11。
+
+## 使用纪律
+
+1. 本经、传文、注疏分层；不能把《易传》思想反投射为西周本经原义。
+2. 传世本与出土本并读，异文不自动等于讹误。
+3. 对作者归属、成书年代和卦序意图只按证据强度下结论。
+4. 古代占筮语汇不等于现代统计预测或科学因果模型。
+5. 现代操作步骤属于当代重建，不冒充古代文本明示的方法流程。
