@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系谓词（相似、相等、依赖、相属等）被直接当作额外实体，或有人认为否认关系实体就等于否认关系事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问，区分关系作为独立实体与关系命题所表达的客观事实，并检验关系谓词是否需要额外本体承诺。英文触发：audit the ontology of relations.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Opera Theologica IV (1979), pp.281–317, 470–473
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -44,6 +44,19 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 不能因为某关系可被上帝认识或可用相对名称真实述谓，就推断上帝心灵中必须有一个与之对应的额外关系实体。
 
+### 补充：区分内在关系与外在关系，并检查关系是否需要额外实体
+
+Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外在关系。奥卡姆以两个白色对象说明相似性：相似性不必表示一个独立于两个白色对象的第三物；它可以表示这两个白色对象本身，或表示一个白色并同时意涵另一个白色。由此，关系谓词可以表达对象之间的客观情况，却不因此引入独立关系实体。
+
+第二问还区分内在关系与外在关系：内在关系在关系项及其基础成立后，只要这些关系项和基础持续存在，该关系便持续成立；外在关系则可能依赖额外外部条件，关系项和基础不变时，关系仍可能因外部条件改变而改变。
+
+执行时补充检查：
+
+1. 识别关系是否由关系项及其内在基础充分决定。
+2. 若关系项及其基础保持不变，关系是否必然保持？若是，支持内在关系分析。
+3. 若关系还依赖额外外部对象、制度安排或观察条件，检查这些条件改变时关系是否随之改变。
+4. 即使关系客观成立，也继续检验是否需要额外关系实体；不能从关系谓词直接推出第三实体。
+
 ## A1 — 原著中的应用
 
 奥卡姆以苏格拉底和柏拉图都具有白这一绝对性质为例：只要两者确实都白，就可以在不添加独立关系实体的情况下成立“苏格拉底与柏拉图相似”。这不是说相似性只是任意主观想象；关键是关系命题的客观真值可以由关系项及其绝对性质充分说明。
@@ -81,7 +94,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.30, q.1；d.35, q.4；OTh IV, pp.281–317、470–473。
+- 原典锚点：Ordinatio I, d.30, q.1；d.35, q.4；Reportatio II, qq.1–2；OTh IV, pp.281–317、470–473；OTh V, qq.1–2。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -94,7 +107,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XXX, quaestio I；distinctio XXXV, quaestio IV。
+- **原著文本**：Ordinatio I, distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
 - **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
