@@ -950,7 +950,7 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 ## 59. OTh V Reportatio II：剩余问次范围登记（未结案）
 
-对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.6、q.8–9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
+对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.8–9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
 
 本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
 
@@ -972,8 +972,8 @@ Peter Geach在“Primitive Thisness and Primitive Identity”（*The Journal of 
 
 Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁文：“*angelus non potest aliquid causare nisi volendo et intelligendo. Quia unus potest alium intuitive videre et diligere, igitur angelus visus potest esse causa partialis cognitionis intuitivae et volitionis alterius, sicut obiectum est causa partialis sine aliqua intellectione et volitione praevia*。”其论证指出，一个天使能够直觉认识并爱另一个天使，因此被看见的天使可以成为另一主体直觉认识与意愿活动的部分原因；对象不必先对主体形成认识或意愿活动，才能作为部分原因参与主体活动。
 
-方法处置：并入intuitive-abstract-cognition Skill。分析认知因果关系时，分别识别主体、对象、认知活动、意愿活动及共同原因；区分对象的部分因果贡献与主体自身活动，不把部分原因误称为全部原因，也不擅自增加对象必须先认知主体的中介步骤。
+方法处置：并入intuitive-abstract-cognition Skill。分析认知因果关系时，分别识别主体、对象、认知活动、意愿活动及共同原因；区分对象的部分因果贡献与主体自身活动，不把部分原因误称为全部原因，也不擅自增加对象必须先认知主体的中介步骤。该例是对另一主体活动的第三人称对象认识，不是自我反思；同一主体条件和意志引导的反思机制见《Quaestiones Variae》q.5（OTh VIII, pp.177–178），属于P073之外的文本，不混入本问结论。
 
 边界：该论证以天使之间的认知和意愿为神学案例，不可未经论证推广为所有人类认知活动的普遍因果模型。其方法价值在于把对象因果贡献与主体认知活动分层。
 
-来源：OTh V, q.6, pp.88–89；Sonja Schierbaum, “Ockham on Awareness of One’s Acts: A Way Out of the Circle,” *Vivarium* 56 (2018), pp.??，引文注39（页码待核）。
+来源：OTh V, q.6, pp.88–89；Sonja Schierbaum, “Ockham on Awareness of One’s Acts: A Way Out of the Circle,” *Society and Politics* 12/2(24) (2018), p.16, n.39。
