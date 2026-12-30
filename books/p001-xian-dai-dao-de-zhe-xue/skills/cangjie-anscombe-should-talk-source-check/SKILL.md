@@ -48,7 +48,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-n
 
 ### 使用纪律
 
-- R 段为解析稿迁移建议的转述，非原文主张。
+- R 段依据原刊概念区分作中文概括；三问流程是蒸馏者的现代迁移。
 - 检查对象是句子与其依据，不对人作道德评判。
 - 改写句须保留原要求的实质，不得偷换。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-n
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。
