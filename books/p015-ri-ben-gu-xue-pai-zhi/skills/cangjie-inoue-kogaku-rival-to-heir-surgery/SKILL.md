@@ -3,7 +3,7 @@ name: cangjie-inoue-kogaku-rival-to-heir-surgery
 description: |
   当思想史叙述把相邻人物写成「承传」「集成」「一脉相承」时使用：分别核验师承、文本影响、自我认同、共同主张及公开论争。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 不适用；通用现代关系审查工具
+source_chapter: 第三篇「物徂徕及徂徕学派」中仁斋—徂徕关系；具体1902年页码待核；方法为通用现代关系审查工具
 tags: [intellectual-succession, influence, historiography, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-position-over-argument]
 ---
