@@ -59,7 +59,7 @@
 | 51 | 亨利·柏格森《时间与自由意志》 | 10 张 | `books/p029-shi-jian-yu-zi-you-yi/` |
 | 52 | 《京房易学（京氏易）解析》 | 10 张 | `books/p030-jing-fang-yi-xue-jing/` |
 | 53 | 以赛亚·伯林《俄国思想家》 | 10 张 | `books/p031-e-guo-si-xiang-jia/` |
-| 54 | 伊曼努尔·康德《实践理性批判》 | 11 张 | `books/p032-shi-jian-li-xing-pi-pan/` |
+| 54 | 伊曼努尔·康德《实践理性批判》 | 12 张（新蒸馏） | `books/p032-shi-jian-li-xing-pi-pan/` |
 | 55 | 伊曼努尔·康德《纯粹理性批判》 | 10 张 | `books/p033-chun-cui-li-xing-pi-pan/` |
 | 56 | 伊曼努尔·康德《道德形而上学》 | 10 张 | `books/p034-dao-de-xing-er-shang-xue/` |
 | 57 | 伊曼努尔·康德《道德形而上学奠基》 | 10 张 | `books/p035-dao-de-xing-er-shang-xue-2/` |
