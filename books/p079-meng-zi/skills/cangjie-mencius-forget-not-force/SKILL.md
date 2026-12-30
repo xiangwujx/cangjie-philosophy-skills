@@ -4,6 +4,7 @@ description: |
   当长期道德修养或能力养成出现两种偏差——放任不做，或急于求成、强行催熟——时使用：以持续实践积累正当行为，保持自觉而不预设速成结果；定期检查行为是否合义、是否内外一致。适用于个人修养、德育、长期学习与习惯养成。不适用于有明确工期和交付指标的项目管理。英文触发： cultivate through accumulated right action, without forcing growth.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 公孙丑上·浩然之气与勿忘勿助长
+method_type: source_derived_application
 tags: [mencius, cultivation, moral-practice, cangjie]
 related_skills: [cangjie-mencius-tip-not-whole, cangjie-mencius-extend-by-order]
 ---
