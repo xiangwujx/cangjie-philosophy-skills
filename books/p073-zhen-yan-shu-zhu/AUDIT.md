@@ -428,3 +428,23 @@ Hagedorn选译本收录d.46 q.1，OTh IV, pp.670–676。奥卡姆明确指出�
 Hagedorn选译本收录d.47唯一问，OTh IV, pp.680–685。该问先讨论“上帝能否意愿坏事”，再讨论“上帝能否命令坏事”，并呈现不同立场对“坏事”“做坏事”“以坏的方式做事”及命令效力的不同分析。奥卡姆对埃及人取财的初始论证回应为：该行为在该情形下并非坏事，而是善事。由于本问中多种意见与层次化回应并存，当前不把其中某一立场简化成奥卡姆的一般道德方法，也不另建Skill。
 
 来源：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), chs.10–12, pp.124–139；对应OTh IV, pp.661–685。
+
+## 23. OTh IV d.30 q.1：关系事实与额外关系实体
+
+### 原典定位
+
+第一卷第三十辨第一问，OTh IV（1979）pp.281–317，问题为：撇开信仰权威与某些哲学家意见，是否更容易否认而非承认每一种关系都是区别于绝对项的真实存在者。John Kilcullen与John Scott的《Philosophical Theology》注释逐项引述该问：OTh IV, p.310.1–8，以苏格拉底和柏拉图皆白说明相似性无需额外“关系小实体”；pp.316–317说明理智并不制造对象本身的事实；pp.281–282则明确限定哲学论证所能确立的范围。
+
+奥卡姆区分“真实关系”的两种用法：其一，关系词指称心灵外区别于绝对项的额外实体；其二，关系词指称绝对项及其不依赖理智活动而成立的客观情形。第一种意义下，他否认一般关系都必须是额外实体；第二种意义下，他承认关系事实可以真实成立。其结论不是关系纯属主观，也不是任何神学关系都不可能真实存在。
+
+### 方法判断与写回
+
+该论证具有独立且可迁移的本体论审查价值，且不等同P072词项语义Skill：P072处理词项意指、涵摄与命题结构；本卡处理关系事实是否要求增加独立实体。新增第七张正式Skill：skills/cangjie-ockham-sentences-relation-ontology-audit/SKILL.md。
+
+操作程序：写明关系命题与关系项；解析关系谓词；列出相关绝对性质；检查这些事实是否足以支持关系命题；只有在有独立论证时才增加关系实体；若涉及神学特殊关系，另标教义前提与证据，不把自然哲学结论无限推广。
+
+### 边界
+
+奥卡姆在该问中没有证明任何关系实体在所有可能语境中都不可能存在；他指出哲学论证不能普遍迫使我们承认额外关系实体，同时保留信仰权威可能确立某些特殊关系的空间。故不得将该卡简化为“所有关系都不存在”。本轮依据批判版页码、拉丁原文引文与学术注释交叉核对，未直接回看OTh IV扫描页，证据等级已在Skill中明示。
+
+来源：John Kilcullen and John Scott, *Philosophical Theology* (British Academy online text), notes 31–34, https://publications.thebritishacademy.ac.uk/pubs/dialogus/PhilTheolTEXT.pdf；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3, https://plato.stanford.edu/entries/ockham/ 。
