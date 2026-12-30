@@ -5,7 +5,7 @@ description: |
 description: |
   当思想史叙述把某一学派、人物或实践传统连接到现代国家道德、民族精神或政治正当性时使用：追踪中间的历史连接、选择性材料、排除对象和制度用途；区分作者自述目的、文本实际论证、后续政治运用和研究者批评。适用于思想史、民族主义研究和传统再造分析。英文触发：intellectual genealogy to national-morality audit.
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
+source_chapter: 第一篇「山鹿素行」第三「學說」第八「武士道論」（印刷页87起，第89—90页线索）及第四「批判」（第124—126页线索）；扫描页逐字核验未完成
 tags: [inoue, generalization, culture, cangjie]
 related_skills: [cangjie-inoue-kogaku-critic-absorption, cangjie-inoue-kogaku-dual-standard-audit]
 ---
