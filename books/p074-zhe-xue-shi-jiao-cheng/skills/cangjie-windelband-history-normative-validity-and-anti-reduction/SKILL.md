@@ -3,7 +3,7 @@ name: cangjie-windelband-history-normative-validity-and-anti-reduction
 description: |
   当你需要评价一种哲学理论，却容易用自己的立场或时代标准直接裁判时使用：先重建其自身问题和前提，再检验形式逻辑一致性与思想生产力，并区分经验生成解释和规范有效性判断。适用于思想史、哲学论证和理论评议。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 1891 年序言；§§1–3
+source_chapter: §§2–3
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 历史评价的内在批判与规范尺度
