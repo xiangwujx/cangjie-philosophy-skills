@@ -4,6 +4,7 @@ description: |
   当评价一种政治或组织领导方式时，不能只看短期是否有效，还要辨别服从的来源：是因力量压服、无力反抗，还是因德行与政策使人由衷认同。适用于领导方式、治理政策与组织权威分析。不替代法律合规审查，也不把“王道”简化为温和或无强制。英文触发： distinguish coercive submission from willing allegiance.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 公孙丑上·以力假仁者霸；梁惠王上·保民而王
+method_type: source_derived_application
 tags: [mencius, politics, legitimacy, cangjie]
 related_skills: [cangjie-mencius-legitimacy-not-democracy, cangjie-mencius-property-then-teaching]
 ---
