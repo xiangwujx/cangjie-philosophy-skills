@@ -58,6 +58,16 @@ tags: [william-james, temperament, hidden-premise, philosophy, cangjie]
 
 William James, *Pragmatism*, 1907, Lecture I, “The Present Dilemma in Philosophy”.
 
+## 原著应用验收（1907年初版 Lecture I）
+
+**测试对象：** 第一讲对柔性气质与刚性气质、理性主义与经验主义的对照。詹姆斯明确说明，这些类型是为讲解方便而选择的常见组合，并非固定人格类别；多数人的思想倾向包含混合成分。
+
+**通过判据：**
+- 能识别气质如何影响问题选择和证据权重。
+- 能把立场形成的心理来源与立场的论证有效性分开。
+- 不将气质类型变成固定人格标签。
+- 不用“对方气质如此”代替对其论据的回应。
+
 ## 使用纪律
 
 - 原著方法：把气质作为哲学立场形成的影响因素，并使隐藏前提进入公开讨论。
