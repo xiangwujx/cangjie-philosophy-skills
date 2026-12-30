@@ -157,3 +157,5 @@
 | 118 | `cangjie-p045-2026-crossreligious-moral-figure-comparison-audit` | 跨宗教道德人物比较的维度分离与等价性审查 | 比较不同传统中的道德典范时，区分道德行为、规范原则、动机、知识来源、宗教身份和历史角色，防止从伦理可比直接推出宗教等价；依据Wolff比较孔子与耶稣的研究线索及2026年版专题。 |
 
 | 119 | `cangjie-p045-2026-public-philosophical-speech-audience-risk-audit` | 公开哲学演讲的受众设计与争议风险审查 | 分析发言场合、受众结构、表达目标、修辞选择和可预见争议，区分作者意图、受众反应与事后制度后果；依据Rohrbasser 2026年版对Wolff 1721年演讲场合的研究。 |
+
+| 120 | `cangjie-p045-2026-retrospective-testimony-reputation-bias-audit` | 回顾性证言的时间距离与声誉滤镜审查 | 使用多年后的传记或回忆重建历史时，检查时间距离、作者处境、声誉变化和后见之明，并与同期材料对照；依据Gottsched 1755年对Wolff 1721年演讲的回顾及Rohrbasser 2026年分析。 |
