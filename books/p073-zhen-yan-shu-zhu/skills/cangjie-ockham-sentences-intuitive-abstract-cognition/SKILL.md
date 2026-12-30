@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；Opera Theologica II (1970), pp. 473–541
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Opera Theologica I (1967), II (1970), IV (1979)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -25,6 +25,17 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 - 直觉认识在特定条件下能够支持对偶然真理的明证判断。
 
 因此，必须分清“理解一个概念”与“知道对象事实上如此”。
+
+### 补充：解释感知错觉时，不要先假设一个“显现对象”
+
+奥卡姆在第一卷第二十七辨第三问反驳彼得·奥里奥尔关于 *esse apparens*（显现存在）的解释。船上行进时岸边树木似乎移动，并不意味着感官实际把一个“显现的运动对象”作为对象；奥卡姆区分两种说法：若声称感官直接把真实或可能真实的运动当作被感知对象，该说法不成立；若只是说感官中有若干不同对象的感知活动，足以引发类似于看到真实运动时的反应，则可以承认，但这仍不推出存在一个额外的显现运动实体。
+
+在双烛火错觉、弯曲水中木棒、旋转木棒形成光圈等例子中，奥卡姆反对在外物与认知活动之间增设一个独立的显现对象。错误可以发生在判断：对象本身、对象的部分、认知能力及其活动，已足以解释错觉，无须额外设定一个中介实体。由此可形成感知审查程序：
+
+1. 区分“对象看起来如何”与“感官实际 apprehend 的对象是什么”；
+2. 检查错觉是否来自对象真实运动，还是观察者与对象之间的相对运动、持续的感觉器官状态或认知判断；
+3. 将外部对象、感知活动、后续判断分开；
+4. 只有在独立证据要求时才增加显现对象或中介实体，不能从“似乎如此”直接推出“有一个如此显现的对象”。
 
 ## A1 — 原著中的应用
 
@@ -57,7 +68,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -69,8 +80,8 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
-- **重蒸馏日期**：2026-12-30。
+- **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。\n- **重蒸馏日期**：2026-12-30。
