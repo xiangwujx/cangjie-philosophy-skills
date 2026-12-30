@@ -378,3 +378,8 @@ negative-coalition-test与retro-as-innovation已同步修订。此举避免将�
 - PDF扫描页8：可见印刷页1的叙论起始页及同一扫描图中的附录页图像；由于该扫描图版面组合异常，未将其用于正文论证。
 
 这确认Commons预览可直接读取部分初版页图像，且印刷页与PDF扫描页并非简单一一对应。当前访问工具在Commons PDF预览页13及之后的部分页面请求上出现访问错误，故尚未直接取得印刷页89—90、124—126的图像。后续页码定位必须根据实际扫描页图像和书内印刷页码建立映射，不能仅按PDF页数推算。
+
+
+## 29. 更正Hildesheim书目链接的目标平台说明（2026-12-30）
+
+重新点击Hildesheim大学「Japanese Confucian Philosophy and Thought」页面中1902年条目的链接后，确认其实际跳转至NDL数字馆藏 `https://dl.ndl.go.jp/info:ndljp/pid/754788`，并非Internet Archive站点。该页面链接文字标注为「Internet archive」，但目标URL属于日本国立国会图书馆数字馆藏。今后将其作为NDL馆藏入口，不再将它列作独立Internet Archive镜像。
