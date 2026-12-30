@@ -1,10 +1,10 @@
 ---
 name: cangjie-inoue-kogaku-critic-absorption
 description: |
-  当一套正统叙事处理内部批判者时使用：检查其具体批判是否得到回应、被排斥、被重新解释或被吸纳；不得把「吸纳」预设为压制，也不得把影响关系直接等同于收编。适用于思想史、制度史、学科史与组织记忆研究。英文触发：critic-in-canon audit.
+  当正统叙事处理内部批判者时使用：检查具体批判是否被回应、排斥、重新解释或吸纳，避免把「吸纳」预设为压制。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
-tags: [inoue, genealogy, power, cangjie]
+source_chapter: 不适用；通用现代叙事审查工具
+tags: [criticism, canon, historiography, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-method-to-character-jump]
 ---
 
@@ -53,10 +53,8 @@ related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kog
 
 ## 审计信息
 
-- **V1 来源定位**：旧解析稿章节锚点不可复核；R/S段相关内容仅为待核假设，不构成原著证据。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **分析对象**：井上哲次郎《日本古学派之哲学》1902年初版。
-- **方法来源状态**：本 Skill 的操作步骤属于当代重构，不能归为井上哲次郎原著方法。
-- **原始分析稿状态**：仓库中缺失此前引用的解析稿文件；旧章节锚点及相关转述暂不可复核。
-- **蒸馏日期**：2026-12-23。
+- **方法来源状态**：本卡为现代分析工具，不归为井上原著方法。
+- **证据状态**：通用现代工具；本书具体「批判者收编」命题未证实。
+- **原始解析稿状态**：此前引用的解析稿未在仓库找到；旧章节锚点不作为原著定位。
+- **本轮处理日期**：2026-12-30。
