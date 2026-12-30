@@ -527,3 +527,13 @@ method-to-character-jump已补入该对照基准，并明确1910—1911年刊本
 - 图像则通过NDL IIIF Image API按PID和R帧号请求。
 
 因此，若目标PID 754788进入下一代数字图书馆全文数据集合，最有效的取证路线是先用Page API定位关键词所在帧，再读取该帧的OCR与坐标，最后调用IIIF图像与1902年印刷页码校对。当前web工具可通过NDL官方文档中的示例链接读取示例API JSON，但无法直接打开为本书构造的API URL；这仍是工具访问限制。官方文档第1.2节明确说明metadata API不含OCR，第1.3节说明fulltext-json包含全部帧的OCR文本与坐标，第2.1—2.2节说明单书全文搜索和页帧读取。
+
+
+## 42. NDL Reader内单书全文搜索路由确认（2026-12-30）
+
+检查NDL下一代数字图书馆前端源码后，确认阅读页路由为 `/dl/book/:id`；URL查询参数 `keyword` 会自动切换到单书全文搜索标签，并调用Page API执行该书内部检索。目标测试URL已记录为：
+
+- `https://lab.ndl.go.jp/dl/book/754788?keyword=山鹿素行`
+- `https://lab.ndl.go.jp/dl/book/754788?keyword=武教小学`
+
+当前web工具无法读取该SPA页面，直接打开时返回不可访问；这与官方API文档中的Page API功能相符，但尚未取得查询结果。后续如能通过可执行JavaScript的浏览器或API客户端访问，优先使用此路由检索关键术语，再用Page API返回的PID_帧号读取OCR和坐标。
