@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, qq.5, 11–12；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -68,6 +68,41 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的* fomes peccati*直接等同某一现代生理或心理机制。
 
+### 补充：道德行动必须有意志参与，不能只看行为与理性的外在符合
+
+《Reportatio》第三卷第十一问（OTh VI, pp.352–390）讨论德性习性是否以理智部分为主体。奥卡姆区分行为本身的实质与行为被称为善或恶的道德归属：严格意义上的道德恶只存在于意志，因为罪必须是自愿的；感性部分或理智活动可以因与意志的德性活动及正当理性相符合，而被外在地称为善或恶，但这不等于它们本身具有独立的道德德性。
+
+奥卡姆还指出，行为仅仅符合正当理性，并不足以构成德性行为或功德行为。如果上帝在意志中直接造成一个符合正当理性的活动，而意志本身没有参与，该活动仍不因此成为主体的功德行为。道德评价必须同时检查行为对象、相关情境、正当理性、行动目的，以及意志是否真正实施该行为。
+
+执行时补充检查：
+
+1. 区分行为的实质内容与行为的道德评价。
+2. 确认行动是否由主体的意志自愿实施，而非仅仅在主体内部发生。
+3. 检查行为是否符合正当理性，以及对象、目的和其他情境是否适当。
+4. 区分严格的内在道德善恶与因符合意志活动而获得的外在称谓。
+5. 不从外在行为符合规范，直接推出主体具有德性或应获道德功绩。
+
+### 补充：区分自然倾向、习性与经由行动形成的德性
+
+《Reportatio》第三卷第十二问（OTh VI, pp.391–?）讨论德性习性是否由行动产生。奥卡姆区分自然倾向与真正的德性习性：人的身体构造、气质或先天条件可以使其更容易趋向某种行为，但这种倾向本身不是德性习性。德性习性是在相应行动中逐渐形成的，并反过来使主体更容易实施同类行动。
+
+因此，德性形成不能仅凭“天生有某种倾向”来判断，也不能把单次行为直接等同稳定德性。应区分：
+
+- **自然倾向**：由身体构造、气质或其他先天条件形成的行为易感性；
+- **实际行动**：主体在具体情境中自愿实施的行为；
+- **习性形成**：相应行动逐步形成并保留的稳定倾向；
+- **德性表现**：习性在正当对象、目的和情境中引导的自愿行动。
+
+执行时：
+
+1. 识别主体原有的自然倾向，但不把它直接称为德性。
+2. 记录主体实际实施的行为及其自愿程度。
+3. 检查这些行为是否反复、稳定地形成相应习性。
+4. 区分习性对后续行动的影响与行动对习性的进一步强化。
+5. 评价德性时，仍须检查行为是否符合正当理性、对象与目的是否适当。
+
+此处与q.7关于习性和行动的阶段性因果关系相连：先前行动形成后续习性，习性再影响后续行动；这不是同一个行动造成自身。
+
 ## A1 — 原著中的应用
 
 奥卡姆以“受造意志是否有义务符合神圣意志”为问题背景。初始异议指出，如果把符合仅理解为意愿同一对象，就会出现某人履行对父母的义务、却因上帝并不意愿该对象而被判为不符合的困难。三分法使问题变得精确：对象相同、上位意志对行动者的指令、以及行动者是否以同一方式意愿，是不同判断。
@@ -100,7 +135,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，感性倾向与意志控制见q.5。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, qq.5、11–12；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161、352–390及q.12，分别涉及感性倾向、意志控制、道德归属与德性习性形成。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
@@ -112,7 +147,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5。
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, qq.5、11–12。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
