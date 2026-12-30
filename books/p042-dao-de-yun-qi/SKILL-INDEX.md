@@ -1,17 +1,35 @@
-# 伯纳德·威廉姆斯《道德运气》 · Skill 索引
+# 伯纳德·威廉姆斯《道德运气》· 新蒸馏 Skill 索引
 
-- 源稿：`伯纳德·威廉姆斯《道德运气》LY.md`
-- 卡片数：10
+- 编号：p042
+- 新建卡片：13 个原著论文方法论 Skill
+- 原著：Bernard Williams, Moral Luck: Philosophical Papers 1973–1980，Cambridge University Press, 1981
+- 原著语言：英语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-williams-moral-luck-luck-inventory` | 运气盘点：这笔评价里有多少不是他能控的 | 当你要夸人、骂人、给自己或别人下结论时使用：先列当事人无法控制的因素（出身、资质、身体、机遇、时机、他人反应），再问剩下 |
-| 2 | `cangjie-williams-moral-luck-intrinsic-vs-extrinsic-luck` | 海难还是没画成：两种失败不是一回事 | 当一次努力失败、要判断这次失败是否说明选择本身有问题时使用：分两类——计划之外的意外（海难、政策突变、天灾）与计划之内的 |
-| 3 | `cangjie-williams-moral-luck-retrospective-justification` | 账要等结局才结：但结局不是唯一凭据 | 当你被迫在结果不明时决定做不做，或事后被人用结果倒推你当初该不该时使用：承认证成本质上是回溯性的——事先无法作完整道德判 |
-| 4 | `cangjie-williams-moral-luck-agent-regret` | 行为者悔恨：没过错也要还的那笔账 | 当一件事你没做错、却确实由你造成伤害，而你或旁人用「你没错，别想了」来收场时使用：承认存在第一人称的行为者悔恨——它不同 |
-| 5 | `cangjie-williams-moral-luck-plan-constitutes-character` | 计划就是人：别把人的项目当可替换项 | 当一套方案、考核或动员把每个人的在意之事当作可随时替换的偏好时使用：识别「计划」——一个人的欲望与关切的总体，它构成品格 |
-| 6 | `cangjie-williams-moral-luck-non-personal-demand-check` | 非个人性检查：谁在要求你抹掉「特定的人」 | 当一套道德或管理话语要求你同等对待所有人、抹去亲疏与承诺时使用：查它是否属「非个人性」要求——把道德动机从与特定他人的特 |
-| 7 | `cangjie-williams-moral-luck-integrity-vs-impartiality` | 正直与总账：为什么「都算进去」让人做不成人 | 当一项整体计算（总效益、全局最优）要求你亲手做一件违背自己立身之事，而理由是「算总账更划算」时使用：识别这是正直与不偏不 |
-| 8 | `cangjie-williams-moral-luck-no-neutral-vantage` | 没有天台：你只能从此处看自己的人生 | 当你要在两种人生方案之间作「客观比较」，或有人宣称能站在人生之外替你评最优时使用：承认不存在一组既固定又相关的偏好，也无 |
-| 9 | `cangjie-williams-moral-luck-outcome-praise-blind` | 成败评价偏差：夸的和该夸的不是一回事 | 当你要表彰、追责或总结经验，而评价实际上只按结果给时使用：把评价拆成三段——选择质量（当时可知的信息）、执行质量（可控制 |
-| 10 | `cangjie-williams-moral-luck-label-trap` | 别用一句标签了结一个人：论文合集不是体系 | 当你准备用一个词（相对主义、非理性主义、躺平派、愤青）概括某人或某书，并据此不再读下去时使用：先查该标签能否解释其最硬的 |
+| # | 新 Skill | 原著论文 | 方法单元 |
+|---:|---|---|---|
+| 1 | [人格—品格—道德关系分析](skills/cangjie-williams-moral-luck-1981-persons-character-morality/SKILL.md) | 1 | 分析普遍道德模型是否遗漏具体人格与个人计划 |
+| 2 | [道德运气分解](skills/cangjie-williams-moral-luck-1981-moral-luck-control-and-assessment/SKILL.md) | 2 | 区分可控选择与构成结果的偶然条件 |
+| 3 | [功利计算与正直冲突检验](skills/cangjie-williams-moral-luck-1981-utilitarianism-integrity-self-indulgence/SKILL.md) | 3 | 分析结果理由与行动者参与承诺的冲突 |
+| 4 | [政治肮脏之手分析](skills/cangjie-williams-moral-luck-1981-political-dirty-hands-character/SKILL.md) | 4 | 分开政治必要性、道德代价和人格要求 |
+| 5 | [价值冲突分析](skills/cangjie-williams-moral-luck-1981-value-conflict-no-total-reconciliation/SKILL.md) | 5 | 识别不可通约价值及不可消除损失 |
+| 6 | [正义作为品格分析](skills/cangjie-williams-moral-luck-1981-justice-as-character-virtue/SKILL.md) | 6 | 结合分配利益与行动动机分析正义 |
+| 7 | [无知条件决策论证审计](skills/cangjie-williams-moral-luck-1981-rawls-pascal-wager-decision-audit/SKILL.md) | 7 | 审查原初状态决策论证的假设 |
+| 8 | [内在与外在理由区分](skills/cangjie-williams-moral-luck-1981-internal-external-reasons-distinction/SKILL.md) | 8 | 澄清理由陈述与动机条件 |
+| 9 | [“应当”语义分层](skills/cangjie-williams-moral-luck-1981-ought-obligation-sense-analysis/SKILL.md) | 9 | 区分适宜性判断和特殊义务判断 |
+| 10 | [实践必然性检验](skills/cangjie-williams-moral-luck-1981-practical-necessity-first-person-test/SKILL.md) | 10 | 分析第一人称承诺所形成的行动必然性 |
+| 11 | [相对主义结构检验](skills/cangjie-williams-moral-luck-1981-relativism-system-relations/SKILL.md) | 11 | 判断不同信念系统之间的相对化条件 |
+| 12 | [语言与世界边界分析](skills/cangjie-williams-moral-luck-1981-wittgenstein-solipsism-language-world-limits/SKILL.md) | 12 | 分析唯我论、逻辑界限和可说性 |
+| 13 | [时间视角与他心陈述分析](skills/cangjie-williams-moral-luck-1981-temporal-perspective-and-other-minds/SKILL.md) | 13 | 分离事件描述与说话者时空位置 |
+
+## 使用顺序
+
+- 行动者与评价：1 → 2 → 3 → 4。
+- 价值与制度：5 → 6 → 7。
+- 理由与规范语言：8 → 9 → 10。
+- 文化、语言与认识边界：11 → 12 → 13。
+
+## 使用原则
+
+本书是1973—1980年论文集。威廉姆斯在序言中说明各文的修订程度不一，并指出论文之间有反复出现的问题和实践思想图景，但它们提出的问题多于已经给出的答案。不可将论文集强行拼成一个封闭理论体系。
