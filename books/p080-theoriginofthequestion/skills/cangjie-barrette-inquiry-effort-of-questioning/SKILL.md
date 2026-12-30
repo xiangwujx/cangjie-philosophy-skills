@@ -8,7 +8,7 @@ method_type: source_derived_conceptual_application
 evidence_level: publisher_chapter_abstract_and_library_toc
 tags: [barrette, inquiry, genesis, cangjie]
 cross_library_skills: [cangjie-husserl-prepredicative-experience-grounding, cangjie-husserl-logical-investigations-intentional-fulfillment]
-related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barrette-inquiry-paired-terms-check]
+related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barrette-inquiry-generative-position]
 ---
 
 # 从被动触发到主动规定：追问的个体发生
