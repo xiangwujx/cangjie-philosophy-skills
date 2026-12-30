@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：94
+- 当前有效卡片：95
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -102,6 +102,7 @@
 | 92 | `cangjie-p045-2026-universal-access-moral-knowledge` | 道德知识的普遍可及性与神意主义论证审查 | 分析道德知识是否必须依赖特殊启示，区分规范根据、认识条件、主体范围、宗教动机和德性层级。 |
 | 93 | `cangjie-p045-2026-intrinsic-virtue-vs-mercenary-action` | 内在德性动机与恐惧／奖赏型雇佣行为的区分 | 评价德性动机时，区分对善本身的认同、惩罚规避、奖赏追求和社会认可，并检查外部激励是否挤出内在动机。 |
 | 94 | `cangjie-p045-2026-virtue-limits-proportionality` | 德性实践的限度、比例与可持续性审查 | 讨论德性要求是否存在能力、对象、义务、资源或正当性边界时，区分规范要求与无限投入，并检查多重义务冲突。当前仅有目录定位，待正文核验。 |
+| 95 | `cangjie-p045-2026-philosophical-exposition-rhetorical-restraint` | 哲学论述的内容显现与修辞节制 | 撰写哲学或学术论述时，先显现对象、概念和推理结构，再选择适配表达；删除遮蔽内容的装饰性修辞，同时保留有解释功能的比喻。依据演讲第21页可核验正文。 |
 
 ## 使用约束
 
