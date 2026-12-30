@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-faculty-individuation
 description: |
   当理论因认知活动或行为功能不同，就推断主体必须具有多个独立能力、模块或机能时使用。依奥卡姆《第二卷箴言集》Reportatio II, q.20，区分能力与能力的活动，并通过控制主体之外条件的反事实比较，检验是否必须假定不同能力。英文触发：test whether distinct acts require distinct faculties.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第二卷《Reportatio》
-source_chapter: Reportatio II, qq.3–4, q.20；Opera Theologica V (1981), pp.58–59、435
+source_chapter: Reportatio II, q.20；Opera Theologica V (1981), p.435
 tags: [ockham, psychology, faculty, cognition, will, parsimony, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-real-vs-mental-distinction]
 ---
@@ -15,15 +15,6 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 《Reportatio》第二卷第二十问讨论记忆、理智与意志是否为真实不同的能力。奥卡姆否认它们是三个彼此不同的实体能力，主张理性灵魂、理智与意志在现实中同一；思想活动与意愿活动可以彼此不同，但活动不同并不足以证明产生这些活动的能力不同。
 
 奥卡姆同时给出一个判断能力是否必须区分的标准：如果在主体之外的一切条件保持相同的情况下，主体能够实施某一种能力的活动，却不能实施另一种活动，那么就必须承认两种能力有区别。例如，有人能够听却不能看，另一些人能够看却不能听；若其他条件相同，这表明视觉与听觉是不同能力。
-
-### 补充：先消除“能力”一词的两种含义
-
-在Reportatio II, qq.3–4中，奥卡姆区分“能力”的两种意义：
-
-1. **灵魂一侧的能力/原则**：指灵魂本身作为活动原则。此意义下，活动种类不同，不足以推出灵魂中有不同能力。
-2. **完成某种活动所必需的全部条件**：指为了产生某种活动而必须共同具备的因素，其中可以包括身体器官。此意义下，视觉与听觉的器官不同，因而可以说所需能力不同。
-
-因此，在判断能力是否不同之前，必须先问“能力”指灵魂内部的活动原则，还是指包含器官在内的完整因果条件。否则会把不同身体器官造成的条件差异，误写成灵魂内部存在多个实体能力。
 
 ## I — 方法论骨架
 
@@ -70,7 +61,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Reportatio II, qq.3–4；q.20；OTh V, pp.58–59、435。
+- 原典锚点：Reportatio II, q.20；OTh V, p.435。
 - 必须区分能力与活动，不从对象或任务差异直接推出能力实体差异。
 - 反事实比较必须控制主体之外的条件；条件未控制时，不作强本体论结论。
 - 将简约原则与独立的能力差异证据结合使用，不以“简约”代替经验检验。
@@ -82,9 +73,9 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ## 审计信息
 
-- **原著文本**：William of Ockham, *Reportatio* II, qq.3–4, q.20。
+- **原著文本**：William of Ockham, *Reportatio* II, q.20。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* V, ed. Gedeon Gál and Rega Wood (1981), p.435。
 - **英译辅助**：Russell L. Friedman and Can Laurens Löwe, trans., “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (Cambridge University Press, 2025), pp.210–231。
-- **补充研究**：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，引用OTh V, p.58并区分两种能力含义。
-- **证据等级**：qq.3–4有拉丁引文和二手研究页码；q.20有批判版页码及2025年学术选译；本轮未直接回看OTh V扫描页。
+- 
+- **证据等级**：q.20有批判版页码及2025年学术选译；本轮未直接回看OTh V扫描页。
 - **重蒸馏日期**：2026-12-30。
