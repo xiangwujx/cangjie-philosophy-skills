@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14；Opera Theologica I (1967), II (1970), IV (1979), V (1981), VI (1982), VII (1984)
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, q.6, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14；Opera Theologica I (1967), II (1970), IV (1979), V (1981), VI (1982), VII (1984)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -173,6 +173,20 @@ Perler对习性机制的解释强调，习性传递的是意向结构，不是�
 
 **边界**：奥卡姆关于记忆的讨论嵌入灵魂分离与末日审判等神学语境；现代应用只能借用对象分层、时间标记和因果链审查，不得把其灵魂本体论或习性理论直接等同现代认知科学。
 
+### 补充：对象可以作为另一主体直觉认识与意愿的部分原因
+
+《Reportatio》第二卷第六问（OTh V, pp.88–89）讨论受造者的因果能力。奥卡姆以天使为例：一个天使能够直觉地看见并爱另一个天使，因此被看见的天使可以成为观察者直觉认识与意愿的部分原因。关键点在于，对象可以作为认知或意愿活动的部分原因，而不必先对观察者形成某种认识或意愿活动；对象的因果贡献与主体自身的认知/意愿活动应分别识别。
+
+分析认知因果关系时：
+
+1. 明确认知主体、认知对象、认知活动及其他可能的共同原因。
+2. 判断对象是否直接参与产生认知活动，还是仅提供触发条件。
+3. 区分对象的部分因果贡献与主体能力、主体活动及上帝共同作用；不得把部分原因误称为全部原因。
+4. 检查对象是否必须先对主体进行认知或意愿，才能成为主体活动的原因；若原文允许无此先行活动，就不要擅自加入中介步骤。
+5. 将“对象是认知活动的部分原因”与“对象本身就是认知活动”严格区分。
+
+该论证的直接语境是天使之间的认知与意愿，不能未经论证就推广为所有人类认知活动的普遍因果模型。其方法价值在于：分析认知因果时，分别标注对象、主体能力、主体活动及其他共同原因，避免把对象作用和主体活动混为一谈。
+
 ## A1 — 原著中的应用
 
 奥卡姆用“苏格拉底是白的”说明两种认识的差异：直觉地认识苏格拉底及其白色，能够支持对这一偶然事实的明证判断；只抽象地认识苏格拉底与白色，则不能据此确定苏格拉底事实上是白的。
@@ -204,7 +218,7 @@ Perler对习性机制的解释强调，习性传递的是意向结构，不是�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129，q.3感性记忆机制尤见pp.120–125）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–312）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, q.6、qq.12–14、qq.16–17（OTh V, pp.88–89、256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129，q.3感性记忆机制尤见pp.120–125）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–312）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
