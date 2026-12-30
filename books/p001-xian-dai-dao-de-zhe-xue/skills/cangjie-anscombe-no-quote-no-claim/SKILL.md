@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealo
 
 ## A1 — 原著中的应用
 
-本轮已取得1958年英文原刊全文，适用时应按原刊页码（pp. 1–19）核验；“解析稿〇节锚点制度”属于项目内部规范，不是安斯康姆的方法。
+本轮已取得1958年英文原刊全文，适用时应按原刊页码（pp. 1–19）核验；原项目内部的锚点制度属于仓库编制规范，不是安斯康姆的方法。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealo
 
 ### 使用纪律
 
-- R 段为解析稿自身处理方式的转述。
+- R 段说明本书当前可用的原文证据状态；无据不引是通用条件性方法。
 - 标记须一致，同类内容用同类标记。
 - 升级条件要具体到可执行的取书路径。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealo
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。
