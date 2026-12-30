@@ -159,3 +159,5 @@
 | 119 | `cangjie-p045-2026-public-philosophical-speech-audience-risk-audit` | 公开哲学演讲的受众设计与争议风险审查 | 分析发言场合、受众结构、表达目标、修辞选择和可预见争议，区分作者意图、受众反应与事后制度后果；依据Rohrbasser 2026年版对Wolff 1721年演讲场合的研究。 |
 
 | 120 | `cangjie-p045-2026-retrospective-testimony-reputation-bias-audit` | 回顾性证言的时间距离与声誉滤镜审查 | 使用多年后的传记或回忆重建历史时，检查时间距离、作者处境、声誉变化和后见之明，并与同期材料对照；依据Gottsched 1755年对Wolff 1721年演讲的回顾及Rohrbasser 2026年分析。 |
+
+| 121 | `cangjie-p045-2026-education-curriculum-social-role-reproduction-audit` | 教育课程与政治角色匹配的社会再生产审查 | 分析不同教育层级如何配置知识、服从、自我治理和治理他人的能力，并检查课程分流是否将身份等级固化为权力资格；依据沃尔夫对中国两级学校的描述。 |
