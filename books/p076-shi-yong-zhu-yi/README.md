@@ -7,7 +7,7 @@
 - 原著全文（Project Gutenberg）：https://www.gutenberg.org/cache/epub/5116/pg5116-images.html
 - 1907年版扫描件（Internet Archive）：https://archive.org/details/pragmatismnewnam01jame
 - 核心 Skill：6 项；原有14张卡已重组为6项。
-- 当前状态：进行中；已完成第一轮原著重蒸馏，尚需完成六项应用测试、职责边界和索引一致性验收。
+- 当前状态：进行中；已完成第一轮原著重蒸馏、六项原著应用测试及职责分工检查，尚需完成最终文件和索引一致性复核。
 
 ## 底本和版本范围
 
