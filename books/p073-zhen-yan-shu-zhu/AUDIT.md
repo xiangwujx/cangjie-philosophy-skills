@@ -392,3 +392,11 @@ OTh IV（1979）覆盖Ordinatio I, d.19–48。Eric W. Hagedorn编译的 *Willia
 此方法的原始语境是受造意志与神圣意志的神学伦理问题。迁移到组织或个人分析时，只能作为概念区分工具，不能将奥卡姆的神学义务结论直接搬用。本轮依据批判版页码定位、拉丁引文及Hagedorn可靠英译选本；未直接回看OTh IV扫描页，证据限制已写入Skill。
 
 来源：Jenny Pelletier, “Ockham on Group Reality and Group Action,” https://lirias.kuleuven.be/retrieve/67650477-beb8-48be-9721-53b8989eb89d；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.13, pp.140–144, https://www.cambridge.org/core/books/william-of-ockham-questions-on-virtue-goodness-and-the-will/is-every-created-will-obligated-to-conform-itself-to-the-divine-will-ord-d-48-q-un/823EEA8F734B4DF8301A2FC313C25FEA 。
+
+## 20. OTh IV d.39 q.3：知识数量与所知内容的区分
+
+Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions”逐项重建奥卡姆第一卷第三十九辨第三问，并将原文定位于OTh IV, p.589。奥卡姆首先区分两个问题：上帝能否知道比现在数量更多的对象；上帝能否知道不同于现在所知的对象。前者涉及所知对象的数量，后者涉及所知内容是否改变。其次区分“知道”的广义与狭义：广义相当于认知，可涉及命题/非命题、真/假、可能/不可能；狭义则是认知真实者。
+
+这两组区分可以构成清晰的两轴问题澄清程序：先判定争论讨论数量增加还是内容变化，再判定“知道”指广义认知还是严格知识。由此避免把“所知内容改变”直接推成“所知总量增加”，也避免把广义认知等同严格知识。该方法与现有theology-and-science Skill同属知识概念辨析，故作为补充并入该卡，不另建Skill，以控制卡片数量。
+
+证据来源：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” pp.3–6，明确引用OTh IV, p.589；https://philpapers.org/archive/BROCGK.pdf 。本轮没有直接回看OTh IV扫描页，已在Skill中标注证据边界。
