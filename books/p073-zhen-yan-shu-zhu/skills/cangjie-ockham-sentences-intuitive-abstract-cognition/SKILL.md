@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Opera Theologica I (1967), II (1970), IV (1979)
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–13；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -37,6 +37,20 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 3. 将外部对象、感知活动、后续判断分开；
 4. 只有在独立证据要求时才增加显现对象或中介实体，不能从“似乎如此”直接推出“有一个如此显现的对象”。
 
+### 补充：认知理论中的中介实体必须通过解释力检验
+
+《Reportatio》第二卷第十二至第十三问进一步讨论认知是否必须依赖心灵或感官中的种象（*species*）。奥卡姆反对仅因“认识者必须与对象相似”就推定必须有一个先于认知活动的相似形式。他认为，种象理论所要解释的认知现象，可以由习性（*habitus*）及认知活动本身解释；如果不设种象也能充分解释全部相关现象，就没有理由额外增加这种中介实体。
+
+这组问答还涉及个别对象思维的指向问题。研究者的一种重建认为：认知活动在内容相似性上可能同样适用于同类多个个体，但它之所以确定地指向某一个体，取决于其自然因果来源，而不必由认知内容内部某个独特标记来保证。该解释在学界存在不同解读，不能当作毫无争议的奥卡姆定论。
+
+分析认知理论时，增加以下检查：
+
+1. 明确理论拟解释的现象，例如对象识别、知识保持、相似性或个别指向。
+2. 列出理论所假定的中介实体及其独立解释功能。
+3. 检查习性、认知活动和对象的因果关系是否已经足以解释这些现象。
+4. 若中介实体没有解释任何无法由现有机制解释的现象，就不应仅凭传统理论预设保留它。
+5. 对个别对象的指向，区分概念内容的相似性与认知活动的因果来源；同时标注这一解释的学术争议。
+
 ## A1 — 原著中的应用
 
 奥卡姆用“苏格拉底是白的”说明两种认识的差异：直觉地认识苏格拉底及其白色，能够支持对这一偶然事实的明证判断；只抽象地认识苏格拉底与白色，则不能据此确定苏格拉底事实上是白的。
@@ -68,7 +82,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–13（OTh V, pp.256–276、287、295–296）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -80,9 +94,9 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–13。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **重蒸馏日期**：2026-12-30。
+- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Susan Brower-Toland对因果理论的解释提出不同意见。\n- **重蒸馏日期**：2026-12-30。
