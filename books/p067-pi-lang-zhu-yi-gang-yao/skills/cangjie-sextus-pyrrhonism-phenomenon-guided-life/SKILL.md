@@ -5,7 +5,7 @@ description: |
 source_book: 塞克斯都·恩披里柯《皮浪主义纲要》
 source_chapter: PH I 13–30；I 187–209；参照 I 210–241
 tags: [sextus, appearances, non-dogmatic-life, ataraxia, cangjie]
-related_skills: [cangjie-sextus-pyrrhonism-equipollence-epochē, cangjie-sextus-pyrrhonism-modes-of-suspension]
+related_skills: [cangjie-sextus-pyrrhonism-equipollence-epoche, cangjie-sextus-pyrrhonism-modes-of-suspension]
 ---
 
 # 现象引导的非教条生活：悬隔判断而继续行动
