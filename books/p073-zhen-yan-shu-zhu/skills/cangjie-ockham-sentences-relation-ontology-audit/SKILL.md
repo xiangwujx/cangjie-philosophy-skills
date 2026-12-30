@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -49,6 +49,26 @@ Reportatio III, q.1（OTh VI, pp.1–43）讨论圣子是否独自将人性联�
 该问还给出一组反证：如果联合只是一个不增加任何东西的名称，只表示两端的存在，那么凡是同一理性下的其他个体也应以同样方式被联合；但这会推出并非所有人性个体都与圣言联合的错误结论。并且，人性可以在不发生自身形式或位置变化的情况下被解除联合，说明联合不能仅由两端的绝对性质说明。奥卡姆由此承认特定真实关系。
 
 这与d.30 q.1的普通关系分析构成边界互证：一般相似关系不必增加独立实体，但基督论的联合关系在教义前提下被判定为真实且区别于两端。分析时应先检查普通关系是否可由关系项及其性质说明；若特殊论证显示仅靠两端无法解释关系的成立与解除，再检验是否必须承认真实关系。
+
+### 补充：数量、密度与稀疏不必对应新的绝对实体
+
+Reportatio IV, q.6（OTh VII, pp.63–100）讨论量是否是区别于实体与性质的独立事物。奥卡姆主张，量不必被设定为一个与实体或性质相区别的额外绝对实体；数量概念可以主要指称实体或性质，并意涵其部分与空间部分之间的共存关系。
+
+Reportatio IV, q.9（OTh VII, pp.174–175）进一步解释稀疏化与密集化：它们不必由新产生的绝对量或绝对性质造成，而可以是同一物体的部分在较多或较少的空间部分中共存。稀疏化是物体部分扩展并与更多空间部分共存；密集化则是同一批部分与较少空间部分共存。由此，分析变化时应检查空间关系和部分配置是否已经足以解释现象，不能自动增加一个“密度实体”或“稀疏实体”。
+
+执行时：
+
+1. 列出发生变化的实体或性质及其组成部分。
+2. 检查变化是否表现为部分与空间部分之间共存范围的变化。
+3. 区分实体/性质本身与描述其空间分布的密度、稀疏等概念。
+4. 若现有部分及其空间关系足以解释变化，不额外设定新产生的绝对实体。
+5. 若额外实体被提出，要求其提供独立且不可替代的解释贡献。
+
+### 补充：圣餐中的“质变”被解释为实体相继，不是通常意义的转化
+
+Reportatio IV, q.8（OTh VII, pp.136–140）将变体（transubstantiation）解释为一种实体相继：先前的面饼实体停止存在，基督的身体在先前实体的偶性之下开始存在，而这些偶性由上帝保存。奥卡姆强调，严格说来，面饼实体并未转化为基督的身体；这里发生的是一个实体在特定偶性之下被另一个实体取代。
+
+此论证是圣餐教义的特殊模型，不能把它直接推广为所有物理变化都是“替换”而非转化。它的分析价值在于要求区分：原实体是否继续存在、偶性是否继续存在、后继实体是否与原偶性共存，以及“转化”一词是否准确描述了实际结构。
 
 ## I — 方法论骨架
 
@@ -123,7 +143,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43；OTh VII, pp.63–100、136–140、174–175。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -136,7 +156,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1。
+- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
 - **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
