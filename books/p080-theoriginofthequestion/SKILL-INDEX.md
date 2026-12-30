@@ -2,38 +2,46 @@
 
 - P080
 - 原有卡片：14项（2026-12-23旧蒸馏）
-- 当前状态：全部为待原著核验的候选成果；尚未完成2026年Springer图书全文核验。
+- 当前保留：13项（“个体发生”与“初心追溯”两卡合并）
+- 当前状态：候选成果摘要级重审进行中；尚未完成2026年Springer图书全文核验。
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
 - 来源审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
-## 重要说明
+## 一、官方章节摘要/目录可支持的候选方法（5项）
 
-现有卡片以旧LY解析稿内部标题（如“定理式总结”“模型M1”“审计”“反方”）定位，不是2026年图书的正式章节编号。源稿LY.md当前未在可访问的Library或GitHub目录中找到。故下表只表示旧卡存在，不表示已证明它们是作者原著方法。
+这些卡的核心主题可由2026年图书官方章节摘要和详细目录部分支持；操作步骤仍属于现代应用设计，不能冒充作者原文流程。
 
-| # | Skill | 旧卡名称 | 当前证据判断 |
+| # | Skill | 当前名称 | 原著锚点 | 当前边界 |
+|---|---|---|---|---|
+| 1 | cangjie-barrette-inquiry-three-part-inquiry-check | 问句不是命题：分析意向行为与回答充实 | Chapter 1, The Act and Intentional Essence of Inquiry | 已撤销旧“三件套”；当前为问句表达、意向行为、对象与充实关系的摘要级应用 |
+| 2 | cangjie-barrette-inquiry-two-attitudes-split | 自然探究与先验现象学探究：对象、来源与视域 | Chapter 2, Toward the Source and Horizon of Acts of Inquiry | 自然/先验问题、怀疑/探究、纯粹自我、世界视域与epoché；停点规则不是作者已核方法 |
+| 3 | cangjie-barrette-inquiry-effort-of-questioning | 从被动触发到主动规定：追问的个体发生 | Chapter 3, The Genesis of Inquiry | 合并原genesis-of-your-question；被动/主动、规范性、规定与区分的多层奋求 |
+| 4 | cangjie-barrette-inquiry-interested-disinterested | 兴趣与无兴趣探究：辨认实践关切如何进入求知 | Chapter 3, The Genesis of Inquiry | interest/disinterest有摘要级依据；两问法与比例量化属于现代工具 |
+| 5 | cangjie-barrette-inquiry-generative-position | 追问的生成根源：从家园好奇到哲学惊异 | Chapter 5, The Generative Roots of Inquiry | 删除“技术式”阶段；依据家园/异乡、童年、本能/理性、神话—哲学—理论科学及现象学回问 |
+
+## 二、项目级概念审校与批判工具（8项）
+
+这些卡不是已核实的Barrette原著方法。其价值在于项目研究、引用归属或批判性复核；使用时须保留来源限制。
+
+| # | Skill | 当前用途 | 证据状态 |
 |---|---|---|---|
-| 1 | cangjie-barrette-inquiry-three-part-inquiry-check | 真问题的三件套：未定、要理由、可反问自己 | 现有三项判据未获第一章官方摘要支持；待原文核验，暂列项目模型 |
-| 2 | cangjie-barrette-inquiry-two-attitudes-split | 两层追问：问对象，还是问我凭什么这样问 | 自然探究/先验现象学探究的区分获第二章摘要支持；反身问句和停点为现代应用 |
-| 3 | cangjie-barrette-inquiry-effort-of-questioning | 会提问是练出来的：把含糊切成可答的小问 | 规定与区分的奋求获第三章摘要支持；“切成两三个小问”是现代应用 |
-| 4 | cangjie-barrette-inquiry-interested-disinterested | 为用还是为知：动机混了要标出来 | interest/disinterest区分获第三章摘要支持；两问法和比例量化为现代应用 |
-| 5 | cangjie-barrette-inquiry-genesis-of-your-question | 题目漂了？回到那点「不对劲」 | 个体事实性与探究发生有摘要级依据；“只追溯一次”待核 |
-| 6 | cangjie-barrette-inquiry-generative-position | 这一问诉诸谁的理由：神话式、哲学式还是技术式 | 历史生成主题有摘要级依据；“技术式”分类未获支持，需纠正 |
-| 7 | cangjie-barrette-inquiry-no-falsifier-warning | 先替自己写出反证条件 | 旧卡依据书评/解析稿批评，不是作者方法；项目级批判工具候选 |
-| 8 | cangjie-barrette-inquiry-reconstruct-not-original | 重构不是原文：引用时说清是谁的话 | 可保留为引用归属工具；不能直接归为Barrette的原著方法 |
-| 9 | cangjie-barrette-inquiry-not-automatic | 「并非自动」：发展叙事别读成阶梯 | 旧卡所引限定语尚未由官方摘要核实；待正文 |
-| 10 | cangjie-barrette-inquiry-wide-category-trap | 范畴太宽的自伤：什么都能装，就什么都装不住 | 旧卡依据外部批评，不是作者方法；项目级批判工具候选 |
-| 11 | cangjie-barrette-inquiry-fine-description | 先描述，别急着解释 | 当前执行流程为项目练习；尚无正文证据证明是作者提出的标准方法 |
-| 12 | cangjie-barrette-inquiry-trigger-to-actual | 潜伏的疑问怎么被叫醒：找出那个断裂 | 旧卡来自对作者理论缺口的批评，属项目研究问题/试验工具 |
-| 13 | cangjie-barrette-inquiry-read-as-index | 拿它当索引，不拿它当门槛 | 尚未核实为作者原文主张；暂列项目阅读策略 |
-| 14 | cangjie-barrette-inquiry-paired-terms-check | 两个译名一混，整章就废了 | 个体发生与生成性之间有摘要级主题依据；具体术语界说待正文 |
+| 6 | cangjie-barrette-inquiry-paired-terms-check | 对照genesis与generativity的章节层次 | 依据Chapter 3/5目录与摘要的项目级概念审校；严格定义待全文 |
+| 7 | cangjie-barrette-inquiry-no-falsifier-warning | 为理论主张设计反例或反证条件 | 旧卡依据解析稿转述的外部批评，不是作者方法 |
+| 8 | cangjie-barrette-inquiry-reconstruct-not-original | 区分Barrette重构与Husserl原文 | 项目级引用归属工具 |
+| 9 | cangjie-barrette-inquiry-not-automatic | 检查发展叙事是否被误读为自动阶梯 | 旧卡所引限定语未由官方摘要核实，待正文 |
+| 10 | cangjie-barrette-inquiry-wide-category-trap | 检查概念范畴是否过宽 | 旧卡依据外部批评，不是作者方法 |
+| 11 | cangjie-barrette-inquiry-fine-description | 现象学描述练习 | 当前步骤为项目设计，尚无正文证据证明是作者标准方法 |
+| 12 | cangjie-barrette-inquiry-trigger-to-actual | 检查探究触发条件与实际发生机制 | 旧卡依据解析稿的批评，属于项目研究问题 |
+| 13 | cangjie-barrette-inquiry-read-as-index | 将全书当作研究地图的阅读策略 | 尚未核实为作者主张，暂列项目阅读策略 |
 
-## 结构缺口
+## 三、尚未覆盖的核心内容
 
-旧卡没有充分覆盖第四章“Knowing, Valuing, and Further Reflections on Inquiry and Method”：认识与价值、意志 deliberation、Why/Because动机关系、方法与规范性、现象学伦理学作为实践科学。取得正文后优先检查这些论题是否形成可复用方法。
+第四章“Knowing, Valuing, and Further Reflections on Inquiry and Method”在旧卡中没有充分对应。目录与摘要涉及科学统一、认识与价值、对象化与价值、Why/Because动机关系、方法与技术、Leitfaden与Leitmotifs，以及现象学伦理学作为实践科学。取得正文后优先核验，不根据摘要机械新建Skill。
 
-## 使用纪律
+## 四、执行纪律
 
-- 不把旧解析稿编号当作原书章节锚点。
+- 官方章节摘要和图书馆目录是结构级证据，不是章节正文。
+- 不把旧LY解析稿模型编号当作原书章节锚点。
 - 不把Barrette对Husserl的重构写成Husserl原文。
-- 不把现代操作步骤伪称为Barrette原著方法。
+- 不把现代应用流程伪称为Barrette原著方法。
 - 旧卡可合并、重写或删除，不以14项数量为目标。
