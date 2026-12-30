@@ -16,7 +16,9 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 
 2026年图书第三章正式标题为“The Genesis of Inquiry”。官方章节摘要明确讨论interest与disinterest的区分：无兴趣探究暂时脱离实践利益和直接关切，力求规定事物本身及其相互关系；这种区分对于理解科学探究，尤其是现象学科学，具有重要意义。KAIST图书馆目录进一步将“Interested and disinterested inquiry and the constitution of inquiring attitudes”列为第三章的小节。
 
-**本轮交叉核验补充：** PhilPapers独立章节摘要进一步明确：无兴趣探究会从实践利益和直接关切中抽离，以规定事物本身及其相互关系；作者认为这一差异对于理解科学、尤其是现象学科学追求“事情本身”至关重要。该摘要将此区分放在第三章对探究发生和个体事实性的分析之内，因此它应被理解为探究态度的构成问题，而非一般意义上的利益冲突审计。\n\n**证据限制：** 以上来自章节摘要、独立章节摘要与目录。下列问题和步骤是现代研究伦理应用，不是Barrette原文提出的标准测量表。
+**本轮交叉核验补充：** PhilPapers独立章节摘要进一步明确：无兴趣探究会从实践利益和直接关切中抽离，以规定事物本身及其相互关系；作者认为这一差异对于理解科学、尤其是现象学科学追求“事情本身”至关重要。该摘要将此区分放在第三章对探究发生和个体事实性的分析之内，因此它应被理解为探究态度的构成问题，而非一般意义上的利益冲突审计。
+
+**证据限制：** 以上来自章节摘要、独立章节摘要与目录。下列问题和步骤是现代研究伦理应用，不是Barrette原文提出的标准测量表。
 
 ## I — 方法论骨架
 
@@ -41,7 +43,8 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 
 1. 写下研究问题、预期用途和主要利益相关者。
 2. 列出研究启动时的实践关切：要解决什么问题、服务谁、影响哪些决定。
-3. 区分“实践利益暂时退出”与“研究者没有任何动机”：说明研究者是否把直接用途从当前规定任务中悬置。\n4. 说明哪些结论必须由证据决定，即使它们不利于委托方或研究者预期。
+3. 区分“实践利益暂时退出”与“研究者没有任何动机”：说明研究者是否把直接用途从当前规定任务中悬置。
+4. 说明哪些结论必须由证据决定，即使它们不利于委托方或研究者预期。
 5. 检查实践关切是否影响了样本、方法、证据纳入和结果表达。
 6. 判断当前探究属于实践性、无兴趣或混合形态，并说明依据。
 7. 写明利益冲突的处理方式，如数据透明、独立复核、披露资助关系。
@@ -62,6 +65,7 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 ## 来源与归属
 
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
-- Chapter 3 DOI: https://doi.org/10.1007/978-3-032-13569-8_4\n- 独立章节摘要：PhilPapers, “The Genesis of Inquiry”。
+- Chapter 3 DOI: https://doi.org/10.1007/978-3-032-13569-8_4
+- 独立章节摘要：PhilPapers, “The Genesis of Inquiry”。
 - 章节摘要与目录：Springer/PhilPapers公开摘要；KAIST Library详细目录。
 - 本卡执行步骤属于现代研究伦理应用，待完整正文核验。
