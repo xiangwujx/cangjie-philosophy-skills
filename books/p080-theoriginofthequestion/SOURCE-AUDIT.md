@@ -181,3 +181,34 @@ Chapter 4不是普通的附带章节，而是全书把探究与伦理学连接�
 - 新增knowing-valuing-method，作为Chapter 4摘要级候选方法，未取得正文前不得视为定稿。
 
 当前8项的所有方法步骤仍需在取得2026年图书正文后复核。
+
+
+## 13. 2026-12-31 官方页面与章节摘要复核
+
+本轮重新打开Springer官方图书页面并核对目录、书目信息和访问状态：
+- 2026年第一版，作者Andrew D. Barrette，Phaenomenologica第245卷；eBook ISBN 978-3-032-13569-8，硬精装ISBN 978-3-032-13568-1；XIII + 226页。
+- 官方简介将全书定位为对胡塞尔探究分析的现象学研究，论证探究对于理解胡塞尔伦理思想及现象学的重要性，并强调探究的结构、个体发生及世代共同参与的追问精神。
+- 正文页面标记为订阅内容；当前公开页面展示完整目录和部分章节摘要。页面另提供前置材料与后置材料的PDF下载入口，但本轮没有取得主体章节全文。
+- 正式章节顺序为：Introduction；The Act and Intentional Essence of Inquiry；Toward the Source and Horizon of Acts of Inquiry；The Genesis of Inquiry；Knowing, Valuing, and Further Reflections on Inquiry and Method；The Generative Roots of Inquiry；Concluding Overview: From Latent to Patent unto Manifest Reason；Back Matter。
+
+本轮补核的章节摘要：
+- Chapter 1：问句不对事态真假作断言，因而不属于经典逻辑的典型apophantic形式；问句仍在思维的意向生活中有意义，表达使意向行为获得表达；形式化会抽离其意向生活背景。
+- Chapter 2：纯粹自我是探究来源，世界是探究视域；自然探究不追问来源与视域，先验现象学探究通过epoché追问立场采取如何可能；作者也讨论实践探究对早期先验方法局限的挑战。
+- Chapter 3：探究发生于个体事实性中的意向生活，表现为趋向规定和区分的活动；interest/disinterest的区别涉及暂时脱离直接实践利害，以考察事物本身及其关系。
+- Chapter 4：讨论认识与价值、价值判断、意志对最佳可能选择的审议、Why/Because动机关系、方法与规范性及方法间关系，并以现象学伦理学作为实践科学。
+- Chapter 5：追问从儿童好奇和家园世界发生；从神话好奇转向哲学惊异和理论科学；理论科学的客观化倾向可能留下主体—世界相关性未被追问的问题，因而要求现象学回问。
+- Concluding Overview：官方目录标题为“From Latent to Patent unto Manifest Reason”；未取得结论正文，不对三个术语之间的精确阶段关系作确定解释。
+
+**目录来源补充**：KAIST Library的书目记录提供Chapter 1–5的详细章内目录，包括Chapter 4的method/technique、Leitfaden/Leitmotifs，以及Chapter 5的home/alien、instinct/reason、childhood、imitation、myth-to-philosophy等小节。此资料用于定位结构，不视为正文证据。
+
+## 14. 当前理论结构与Skill状态
+
+已在项目目录新增 [FRAMEWORK.md](FRAMEWORK.md)，形成目录/摘要级六层理论结构：问句意向意义；探究的先验来源与世界视域；个体发生；认识—价值—意志—方法规范性；生成性历史；潜在理性到显明理性。文件逐层标明摘要、目录和项目重建的证据等级，并列出正文取得后的优先核验问题。
+
+现有8项Skill的当前分层保持不变：
+- 6项章节摘要级候选方法：Chapter 1问句意向分析；Chapter 2自然/先验探究；Chapter 3个体探究发生；Chapter 3兴趣/无兴趣；Chapter 4认识/价值/方法规范性；Chapter 5生成根源。
+- 2项项目级工具：理论主张审查；原典/重构/项目应用归属控制。
+
+本轮回读了8项Skill正文，并对照P062、P063、P064、P065的对应Husserl Skills，确认跨书目对照只用于概念校验，不把胡塞尔的方法反向归为Barrette原著方法。已回读的胡塞尔方法包括：历史回问与原初奠基；前谓词经验对判断的奠基；自然态度悬置与现象学还原；意向相关结构；意向充实与认识明证。
+
+**当前结论**：P080的书目身份、正式目录、公开章节摘要和目录级理论结构已复核；8项Skill的证据层级与项目工具归属已明确。2026年图书主体章节全文仍未取得，故本轮不能标记为原著全文核验完成，也不能将摘要级候选卡定稿。
