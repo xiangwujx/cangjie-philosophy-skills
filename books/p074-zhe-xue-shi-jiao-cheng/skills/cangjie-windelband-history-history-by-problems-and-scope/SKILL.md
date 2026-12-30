@@ -3,7 +3,7 @@ name: cangjie-windelband-history-history-by-problems-and-scope
 description: |
   当你要梳理一个思想领域，却发现人物年表无法说明思想之间的关系时使用：先确定核心问题，再追踪不同时代的提出方式、回应与范围变化；同时检查问题清单的传统边界与被遗漏对象。适用于学科史、哲学史、课程设计和跨文化比较。不适用于仅需人物年表或文献目录的任务。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 序言；§2
+source_chapter: 1891 年序言；§§1–3
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 以问题为轴的哲学史重建
