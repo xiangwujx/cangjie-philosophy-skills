@@ -4,6 +4,7 @@ description: |
   当你需要判断一项道德品质如何从初发端绪发展为稳定德行时使用：区分性善的道德根据、四端的具体表现与扩充工夫；以具体行为和持续实践检查扩充过程，不把一时反应等同完整人格。适用于德育设计、自我修养、组织伦理与道德判断。不得把“孺子将入于井”当作面试或识人测验。英文触发： distinguish moral sprouts from cultivated virtue.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 公孙丑上·四端；告子上·性善之辩；滕文公上·道性善
+method_type: source_derived_application
 tags: [mencius, human-nature, moral-cultivation, cangjie]
 related_skills: [cangjie-mencius-forget-not-force, cangjie-mencius-extend-by-order]
 ---
