@@ -345,3 +345,30 @@ d.16的材料提供了一个可能的局部程序：先把一个复合神学表�
 本轮结论：没有新增d.18原文，也不把Google Books索引误称为原文访问。继续保留d.18未核验状态。下一阶段继续以OTh III完整d.4–d.18为范围，不误入OTh IV。
 
 来源：Franciscan Institute Publications, *Theological Works of William of Ockham*, Volume III说明； *The Cambridge Companion to Ockham*, “Ockham’s Writings”对OTh I–VII卷册范围的说明；Google Books OTh III书目页（数字化记录）。
+
+## 18. d.9 q.3 方法固化与本轮重组决策
+
+### 18.1 原文证据
+
+JT Paasch, “Ockham on Priority and Posteriority”全文逐行引录《Ordinatio》第一卷第九辨第三问的拉丁原文及OTh III页行号。关键锚点：时间先后，*prius secundum durationem*（298.8–9）；自然先后，*Prius natura est illud quod potest esse sine posteriori sed non e converso*（298.10–14）；因果/生产性先后，*Prius causalitate est omnis causa respectu sui causati*（298.23–299.2）；原因不因此自然先于结果（299.2–7）；共同性/逻辑先后（299.8–28）；完善性/尊位与位置先后（300.1–6）；外在序列对应与内在关系排序（302.5–22）；同一对象可在不同先后类型中呈现不同排序（305.3–9）。
+
+Paasch是二手研究载体，但引文标出拉丁文本和批判版行号，足以支持范围受限的关系类型辨析Skill。当前未直接检查OTh III纸本扫描页，故不宣称完成扫描页校勘。
+
+### 18.2 方法固化
+
+新增第五张正式Skill：skills/cangjie-ockham-sentences-priority-relations/SKILL.md。原典锚点为Ordinatio I, d.9, q.3；OTh III, pp.292–307。核心操作是先分类时间、位置、因果/生产、自然、完善性与逻辑先后，再按各自判准检验，禁止跨类型直接推论。自然先后必须同时满足X能无Y而存在、Y不能无X而存在；它不等于因果依赖，也不能直接等同现代grounding理论。
+
+### 18.3 第四至第十八辨的整体处置
+
+1. d.9 q.3：分类、判准及跨类型推论风险明确，形成独立Skill。
+2. d.4、d.5、d.8：词项指称、谓词归属及概念述谓与现有“共相与普遍概念”Skill重叠；目前无充分理由另立卡。
+3. d.12、d.13：心灵项目、概念形成及客观存在问题与现有共相/概念Skill相邻，不拆成独立Skill。d.13关于虚构对象仅有客观存在的说法须保留其意见归属限定，不当作奥卡姆无条件定论。
+4. d.14：上帝有时使用更多中介的论证，作为反对绝对化简约原则的边界记录，不新建Skill。
+5. d.10、d.11、d.15、d.16、d.17：保留论题定位及证据限制；当前材料不足以提炼独立且可归属作者的方法，不继续追索以填满目录。
+6. d.18：没有足够可靠的具体问次与论证锚点，不作内容推断，不建Skill。
+
+### 18.4 P073 本轮范围结论
+
+当前已形成Skill的方法范围：序论qq.1–7、第一卷d.2 qq.3–8、d.3 qq.5–8，以及OTh III d.9 q.3。OTh III d.4–d.18其余部分完成候选筛选与处置，不代表逐段审计完毕。第一卷d.19–d.48及第二至第四卷Reportatio不在本轮已核验范围内。正式Skill由4张增至5张。结案口径为“已完成当前可核验范围的Skill重组与候选处置”，不得表述为四卷注释的全书级蒸馏或全卷原典审计完成。
+
+来源：JT Paasch, “Ockham on Priority and Posteriority,” https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority 。
