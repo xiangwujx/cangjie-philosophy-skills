@@ -83,4 +83,5 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 - **原著文本**：Ordinatio I, distinctio II, quaestio III；distinctio XLVI, quaestio I。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* II, ed. Stephanus Brown, 1970。
 - **数字文本**：Internet Archive 扫描本OCR；关键引文须回看扫描页。
-- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.11, pp.130–134；对应OTh IV, pp.670–676。\n- **重蒸馏日期**：2026-12-30。
+- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.11, pp.130–134；对应OTh IV, pp.670–676。
+- **重蒸馏日期**：2026-12-30。
