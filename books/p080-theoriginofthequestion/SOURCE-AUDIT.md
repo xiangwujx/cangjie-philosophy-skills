@@ -113,3 +113,35 @@ P080仍为进行中。已完成作品身份纠正、官方目录和章节摘要�
 - 不把项目应用流程伪称为Barrette的原著方法；
 - 只对官方章节摘要直接支持的内容作有限修正；
 - 保留原有14项为待审查的旧成果，不因数量目标而机械增删。
+
+
+## 8. KAIST图书馆详细目录补充
+
+KAIST Library电子资源书目记录提供了比Springer概览更细的章内目录，可作为章节结构定位依据（仍非正文）：https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1187714&se=b0&ty=B
+
+- **Chapter 1**：问答逻辑与先验问题；经典逻辑与问句；胡塞尔对怀疑论的回应；意向分析；现象学的开端与突破；对象化/非对象化行为及奠基关系；探究作为中介充实的问答逻辑；内在声音与外在表达。
+- **Chapter 2**：先验问题的激进化；δόξα与ἐπιστήμη；自然问题与先验问题；形而上学与绝对认识要求；怀疑与探究比较；先验现象学的直观方法；世界内部的自然探究；纯粹自我作为探究来源；自然实践态度；相关分析与回溯程序。
+- **Chapter 3**：亚里士多德关于原因与起源的科学问题；胡塞尔对发生的发现与描述；被动性/主动性；发生现象学中的规范性；探究作为多层次的规定与区分之奋求；探究在被动性中的起源；noetic活动；兴趣/无兴趣探究与探究态度的构成；进一步发生分析的需要。
+- **Chapter 4**：伦理学作为实践科学；科学统一及其统一原则；认识与价值的关系；对象化与价值；哲学伦理学中的Why/Because；方法的若干意义；方法与技术；Leitfaden与Leitmotifs（方法之间出现与获得的线索）；走向探究的生成性分析。
+- **Chapter 5**：历史问题；原则与给予；家园/异乡问题；本能与理性；世界探究参与世界视域；出生、童年与探究本能的发展；本能、模仿与历史的原初问题Why；从神话到哲学的Why问题转变；神话世界中的意义与价值；神话世界相遇与希腊哲学惊异的出现。
+- **Concluding Overview**：从潜在理性到显明理性的发展。
+
+### 章节摘要DOI定位
+
+- Chapter 1, The Act and Intentional Essence of Inquiry: https://doi.org/10.1007/978-3-032-13569-8_2
+- Chapter 2, Toward the Source and Horizon of Acts of Inquiry: https://doi.org/10.1007/978-3-032-13569-8_3
+- Chapter 3, The Genesis of Inquiry: https://doi.org/10.1007/978-3-032-13569-8_4
+- Chapter 4, Knowing, Valuing, and Further Reflections on Inquiry and Method: https://doi.org/10.1007/978-3-032-13569-8_5
+- Chapter 5, The Generative Roots of Inquiry: https://doi.org/10.1007/978-3-032-13569-8_6
+- Concluding Overview: https://doi.org/10.1007/978-3-032-13569-8_7
+
+这些DOI页面目前提供章节书目信息/摘要，并不意味着章节全文公开可读。
+
+## 9. 章节4的缺口优先级
+
+Chapter 4不是普通的附带章节，而是全书把探究与伦理学连接起来的关键部分。目录显示它从“伦理学作为实践科学”开始，依次讨论科学统一、认识与价值、对象化与价值、Why/Because动机关系、方法与技术、Leitfaden/Leitmotifs，以及探究的生成性分析。取得正文后，优先检查：
+1. Why/Because是否构成理解动机与理由的具体分析程序；
+2. 方法与技术的区分是否有明确判据；
+3. Leitfaden与Leitmotifs分别指什么，以及它们如何在不同方法之间起作用；
+4. 认识与价值如何统一于实践科学，而不被简化成“事实/价值二分”；
+5. 现象学伦理学的实践性结论是否依赖前几章对探究行为的分析。
