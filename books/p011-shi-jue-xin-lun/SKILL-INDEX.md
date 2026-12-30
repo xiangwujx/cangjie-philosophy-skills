@@ -1,3 +1,7 @@
+# George Berkeley《视觉新论》Skill 索引
+
+> 本轮以1709年英文第一版为底本，独立新建14张Skills，见[原著重建版索引](rebuild-1709-first-edition/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # 乔治·贝克莱《视觉新论》 · Skill 索引
 
 - 源稿：`乔治·贝克莱《视觉新论》Y.md`
