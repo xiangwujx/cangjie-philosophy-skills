@@ -1,18 +1,33 @@
-# 伊曼努尔·康德《实践理性批判》 · Skill 索引
+# 伊曼努尔·康德《实践理性批判》· 新蒸馏 Skill 索引
 
-- 源稿：`伊曼努尔·康德《实践理性批判》Y.md`
-- 卡片数：11
+- 编号：p032
+- 新建卡片：12 个原著方法论 Skill
+- 底本：1788 年德文原著文本；Thomas Kingsmill Abbott 英译本作对照
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 本轮日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-kant-practical-operational-maxim-translation-sentence` | 准则翻译句：把「没办法」写成一个可公开的原则 | 当一个决定只以「赶进度」「大家都这样」「我也是没办法」表述时使用：用固定句式把它译成准则——在什么情况下、为了什么目的、 |
-| 2 | `cangjie-kant-practical-operational-universalization-four-questions` | 四问普遍化：一致性、对称、可争议、描述宽窄 | 当要做一次「如果人人都这样」的检验却流于口号时使用：四问分开问——①人人如此，原则是否破坏它所依赖的制度；②我是否只愿自 |
-| 3 | `cangjie-kant-practical-operational-wide-narrow-description-check` | 宽窄描述：同一件事，怎么描述决定结论 | 当同一个行为在两方嘴里被说成两件不同的事、道德结论也随之相反时使用：把两种描述并列——过窄（此刻为这个人做这件事）会让检 |
-| 4 | `cangjie-kant-practical-operational-means-only-check` | 只当工具检查：他有没有申辩的余地 | 当一项措施把人当作达成目的的手段（数据、指标、流量、稳定）时使用：查三件事——是否告知、能否纠错、能否申辩；三者缺一，即 |
-| 5 | `cangjie-kant-practical-operational-interest-rightness-dual-track` | 利益轨与正当轨：先把该不该做和划不划算分开 | 当一个方案只因「收益很高」就被通过、或只因「原则正确」就无视代价时使用：三行并置——利益轨（我想要什么、结果与代价）、正 |
-| 6 | `cangjie-kant-practical-operational-capacity-responsibility-support` | 能力—责任—支持三环：别把组织的事推给最弱者 | 当一个要求「你要有担当」落到没有条件的人身上时使用：三环分查——能力环（他有信息、技能与真实选择吗）、责任环（他是否仍把 |
-| 7 | `cangjie-kant-practical-operational-cannot-versus-will-not` | 我不能，还是我不愿付代价 | 当听到「我实在没办法」「我做不到」时使用：把它拆成「我不能」（能力、信息、真实强迫的界限）与「我不愿付这个代价」（可归责 |
-| 8 | `cangjie-kant-practical-operational-motive-act-result-review` | 动机、行为、结果：三层分开复盘 | 当复盘陷入「我是好意」或「结果不错」的相互抵消时使用：三层分记——动机是否由可认可的原则驱动、行为实际做了什么、结果造成 |
-| 9 | `cangjie-kant-practical-operational-duty-hope-accounting` | 义务账与希望账：别拿好报换良心 | 当有人说「好人没好报，何必守规矩」或反过来「忍着吧，将来有报」时使用：两账分开——义务账回答「即使无回报，我为何仍应做」 |
-| 10 | `cangjie-kant-practical-operational-postulate-boundary` | 公设不越界：你的信念不能替别人立法 | 当有人用「天意」「因果报应」「历史必然」「终极价值」为一项公共决定作不可质疑的理由时使用：把个人终极信念与公共可辩护理由 |
-| 11 | `cangjie-kant-practical-operational-exception-scan` | 例外扫描：谁在给自己开后门 | 当一套规则在推行中总被「特事特办」绕过时使用：把所有已获批的例外集中列出，逐条问「凭什么只有他可以」，再看例外是否已实际 |
+| # | Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [意志根据筛查](skills/cangjie-kant-practical-material-principle-screen/SKILL.md) | 识别经验性、质料性决定根据 | 要素论·分析论·第一编第一章 |
+| 2 | [准则与法则分层](skills/cangjie-kant-practical-maxim-law-level/SKILL.md) | 主观准则与客观实践法则 | 要素论·分析论·第一编第一章 |
+| 3 | [自由与道德法则的双向定位](skills/cangjie-kant-practical-freedom-ground-reciprocity/SKILL.md) | 存在根据与认识根据 | 序言；分析论第一章、第三章 |
+| 4 | [善恶判断次序校正](skills/cangjie-kant-practical-good-evil-order/SKILL.md) | 法则先于善恶对象 | 要素论·分析论·第一编第二章 |
+| 5 | [自由法则类型法](skills/cangjie-kant-practical-typic-test/SKILL.md) | 用自然法则形式检验具体准则 | 要素论·分析论·第一编第二章 |
+| 6 | [义务动机辨析](skills/cangjie-kant-practical-duty-motive-audit/SKILL.md) | 合乎义务与出于义务 | 要素论·分析论·第一编第三章 |
+| 7 | [敬重的来源定位](skills/cangjie-kant-practical-respect-origin/SKILL.md) | 敬重是法则影响的结果 | 要素论·分析论·第一编第三章 |
+| 8 | [至善结构分析](skills/cangjie-kant-practical-highest-good-relation/SKILL.md) | 德性与幸福的关系 | 要素论·辩证论·第二编第二章 |
+| 9 | [实践二律背反处理](skills/cangjie-kant-practical-antimony-resolution/SKILL.md) | 重建德性—幸福因果冲突 | 要素论·辩证论·第二编第二章 |
+| 10 | [实践悬设分工](skills/cangjie-kant-practical-postulate-role-separation/SKILL.md) | 自由、不朽、上帝的不同功能 | 要素论·辩证论·第二编第二章 |
+| 11 | [理性信仰权限检验](skills/cangjie-kant-practical-practical-faith-boundary/SKILL.md) | 实践承认与理论知识分界 | 要素论·辩证论·第二编第二章 |
+| 12 | [道德陶冶设计](skills/cangjie-kant-practical-moral-cultivation-design/SKILL.md) | 使法则进入主体判断与准则 | 纯粹实践理性的方法论 |
+
+## 使用顺序
+
+- 判断一个行为的道德根据：1 → 2 → 4 → 5 → 6 → 7。
+- 处理自由与责任：3 → 2 → 5。
+- 分析德性、幸福与终极目的：8 → 9 → 10 → 11。
+- 设计道德判断训练：1 → 2 → 5 → 6 → 12。
+
+## 使用原则
+
+单一问题调用对应方法单元；复杂问题按上述依赖关系组合。所有当代操作化均与康德原著论证分开标识，不将执行步骤冒充原文。
