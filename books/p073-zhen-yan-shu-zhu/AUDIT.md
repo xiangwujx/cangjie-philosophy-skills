@@ -400,3 +400,15 @@ Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discuss
 这两组区分可以构成清晰的两轴问题澄清程序：先判定争论讨论数量增加还是内容变化，再判定“知道”指广义认知还是严格知识。由此避免把“所知内容改变”直接推成“所知总量增加”，也避免把广义认知等同严格知识。该方法与现有theology-and-science Skill同属知识概念辨析，故作为补充并入该卡，不另建Skill，以控制卡片数量。
 
 证据来源：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” pp.3–6，明确引用OTh IV, p.589；https://philpapers.org/archive/BROCGK.pdf 。本轮没有直接回看OTh IV扫描页，已在Skill中标注证据边界。
+
+## 21. OTh IV 关系论材料的去重处置
+
+本轮补查OTh IV中与关系概念相关的三个定位：
+
+- d.26 q.1：OTh IV, pp.156–157，奥卡姆在神学信仰权威的语境下承认神圣位格由起源关系构成并区分。该结论高度依赖三位一体教义，不提炼为一般关系本体论Skill。
+- d.30 q.1：OTh IV, pp.281–317，讨论关系是否必须是与关系项相区别的额外实体。相关研究引述d.30 q.1, OTh IV, p.310.1–8，说明相似关系可由两个对象及其性质事实成立，不必另设一个“相似性小实体”。
+- d.35 q.4：OTh IV, pp.470–471，讨论“理智关系”的两种理解：相对词/概念作为符号，或该符号所指称的对象。相关研究引述OTh IV, 470.13–16，并说明关系词具有符号使用及意志设定的语用维度。
+
+去重判断：这些材料与P072《逻辑大全》的词项语义审查、命题结构分析存在明显重叠。其神学语境中的关系实体论问题可作为P073知识背景和边界补充，但现阶段没有足够理由再建一张与P072语义Skill重复的独立卡。d.26的神学结论也不应被改写成普遍关系理论。此处只记录去重决策，不扩充Skill数量。
+
+来源：Alfred J. Freddoso, “Ockham on Faith and Reason”对d.26 q.1的引文；“William of Ockham on the Ontology of Social Objects”对d.35 q.4的拉丁引文；《British Academy》论文对d.30 q.1及关系事实的引述。
