@@ -3,7 +3,7 @@ name: cangjie-anscombe-obligation-genealogy-audit
 description: |
   当一段道德话语以「义务」「应当」「必须」为中枢而不交代来路时使用：把义务当作有历史来源的概念来审，而不是当作自明的规范形式；做法是四步：摘出话语中的义务词（应当／必须／有责任）→追问它依托哪套规范框架（法律、宗教、职业伦理、习俗）→判断该框架是否仍在场→对已不在场者标出「靠惯性使用」；判据是「义务词清单＋框架在场判定」。不适用于已明确援引现行法规或契约条款的场合。英文触发：obligation genealogy.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.1节、第5节）
+source_chapter: "pp. 5–8（特殊道德义务概念的历史谱系）"
 tags: [ethics, obligation, genealogy, cangjie]
 related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-institution-vs-life-boundary]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-ins
 
 ## A1 — 原著中的应用
 
-解析稿记载本文为「义务概念批判的起点」与「道德建制批判的谱系源头」，其批判对象是以义务、应当、可归咎性为中枢的历史性道德体系。
+原著 pp. 5–8 追溯特殊道德意义的 obligation、duty 与 moral ought 的历史来源，并说明它们与法概念伦理观的关系。
 
 ## A2 — 触发场景
 
