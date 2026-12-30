@@ -1,17 +1,33 @@
-# 伯特兰·罗素《心的分析》 · Skill 索引
+# 伯特兰·罗素《心的分析》· 新蒸馏 Skill 索引
 
-- 源稿：`伯特兰·罗素《心的分析》LY.md`
-- 卡片数：10
+- 编号：p039
+- 新建卡片：12 个原著方法论 Skill
+- 原著：The Analysis of Mind，London: Allen & Unwin, 1921
+- 原著语言：英语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-russell-mind-analysis-two-materials-or-two-arrangements` | 是两类东西，还是同一批东西的两种排法 | 当一场争论把双方说成「两种不同的东西」（先天／后天、结构／内容、心／物、天赋／努力）时使用：先问一句——它们是两类材料， |
-| 2 | `cangjie-russell-mind-analysis-construct-over-postulate` | 别假设它存在，把它构造出来 | 当一套解释里出现了无法观察、只能「假定其存在」的东西（某种能力、某种氛围、某种潜力）时使用：把它替换为可由已知要素定义出 |
-| 3 | `cangjie-russell-mind-analysis-dismantle-standard` | 拆解书的标准：看残余，不看体系完整 | 当评价一份以「拆」为主的工作（一份否定性报告、一次审计、一篇批评）时使用：不以「是否给出完整替代方案」为标准，而以两条为 |
-| 4 | `cangjie-russell-mind-analysis-leftover-function-check` | 拆完还得接住：原来的活谁干 | 当取消一个机构、一个岗位、一套说法或一个概念时使用：列出它原来承担的功能（不管它是否合理），逐项指定接手方与接手方式；接 |
-| 5 | `cangjie-russell-mind-analysis-third-term-insertion` | 在两极之间插一项：中间那层是什么 | 当两种东西怎么也对不上（感觉与概念、事实与判断、经验与理论）时使用：不要强行归入一边，试着在两极之间插入一个中间项，说明 |
-| 6 | `cangjie-russell-mind-analysis-mnemic-causation` | 原因不在眼前：去既往痕迹里找 | 当一个人的反应、一个单位的风气或一次事故，用当下刺激解释不通时使用：把原因分成两类——当下刺激（现场有什么）与既往痕迹（ |
-| 7 | `cangjie-russell-mind-analysis-objective-guarantee-gap` | 拆掉实体之后：公共性由谁保证 | 当一套解释把公认的实体（制度、权威、标准、自我）取消之后，用它来协调多方时使用：追问一句——不同人看到的东西还能不能对齐 |
-| 8 | `cangjie-russell-mind-analysis-method-transplant-check` | 方法搬家：换个领域还灵不灵 | 当把一个在A领域成功的方法搬到B领域时使用：先写清该方法在A领域为何有效（依赖什么条件），再逐条核B领域是否具备这些条件 |
-| 9 | `cangjie-russell-mind-analysis-judgment-provenance-label` | 谁说的要标明：转述的判断不是史实 | 当你在材料里引用二手评价（「据说这本书失败了」「业内认为这项改革无效」）时使用：把三类内容分开标——史实（可核）、他人判 |
-| 10 | `cangjie-russell-mind-analysis-balance-trap` | 拆解的爽利：别把取消当成解释完了 | 当一次批评、一次清理或一次否定让你（或团队）感到痛快时使用：停下来问三句——被取消的东西原来解释了什么现象；这些现象现在 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [意识概念拆解](skills/cangjie-russell-analysis-of-mind-1921-consciousness-concept-decomposition/SKILL.md) | 检验意识是否为独立实体 | 第一讲 |
+| 2 | [中立材料分析](skills/cangjie-russell-analysis-of-mind-1921-neutral-monism-pattern-analysis/SKILL.md) | 心理与物理的关系组织 | 序言、第一讲 |
+| 3 | [本能与习惯区分](skills/cangjie-russell-analysis-of-mind-1921-instinct-habit-continuity-test/SKILL.md) | 进化连续性与行为来源 | 第二讲 |
+| 4 | [欲望分析](skills/cangjie-russell-analysis-of-mind-1921-desire-as-behavioural-tendency/SKILL.md) | 行为持续性与满足条件 | 第三讲 |
+| 5 | [既往痕迹因果分析](skills/cangjie-russell-analysis-of-mind-1921-mnemic-causation-history-trace/SKILL.md) | 经验历史对当前行为的影响 | 第四讲 |
+| 6 | [心理与物理因果模型选择](skills/cangjie-russell-analysis-of-mind-1921-psychophysical-causal-model-selection/SKILL.md) | 经验决定因果解释层次 | 第五讲 |
+| 7 | [内省证据校准](skills/cangjie-russell-analysis-of-mind-1921-introspection-evidence-calibration/SKILL.md) | 第一人称报告与外部观察 | 第六讲 |
+| 8 | [知觉结构分析](skills/cangjie-russell-analysis-of-mind-1921-perception-sensation-inference/SKILL.md) | 感觉与对象识别 | 第七讲 |
+| 9 | [感觉、意象与记忆区分](skills/cangjie-russell-analysis-of-mind-1921-sensation-image-memory-distinction/SKILL.md) | 当前刺激与心理表象来源 | 第八、九讲 |
+| 10 | [语言意义分析](skills/cangjie-russell-analysis-of-mind-1921-language-meaning-analysis/SKILL.md) | 词语使用与理解条件 | 第十讲 |
+| 11 | [一般观念形成分析](skills/cangjie-russell-analysis-of-mind-1921-general-ideas-thought-formation/SKILL.md) | 个别经验与抽象概念 | 第十一讲 |
+| 12 | [信念、真理与意志分析](skills/cangjie-russell-analysis-of-mind-1921-belief-truth-emotion-will-analysis/SKILL.md) | 信念、真值、情绪与行动 | 第十二至十五讲 |
+
+## 使用顺序
+
+- 心理概念与本体论：1 → 2。
+- 行为与动机分析：3 → 4 → 5 → 6。
+- 认识过程分析：7 → 8 → 9 → 10 → 11 → 12。
+
+## 使用原则
+
+本书提出的中立一元论、心理因果和行为分析属于1921年理论语境。使用时必须区分作者主张、作者援引的心理学研究和当代操作化方法。
