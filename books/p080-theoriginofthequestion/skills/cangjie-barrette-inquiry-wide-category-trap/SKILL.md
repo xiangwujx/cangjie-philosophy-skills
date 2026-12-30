@@ -4,6 +4,8 @@ description: |
   当你的核心概念被用来解释一切（「本质上是沟通问题」「一切都是动力问题」），而无法据此作出具体判准与预测时使用：为核心概念设三条排除项与一条判准，若做不到即缩减其适用范围；判据是「三条排除项＋一条判准」。适用于理论建构、咨询框架、管理话术自查、评审他人框架。不适用于通用词汇的正常使用（无需设限）。英文触发： an over-wide category explains nothing.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 二 六 范畴过宽；6 审计；7 反方一
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, concept, cangjie]
 related_skills: [cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级批判、归属或边界审查工具，不是已核实的Barrette原著操作方法。其论据来自旧解析稿、外部批评或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
