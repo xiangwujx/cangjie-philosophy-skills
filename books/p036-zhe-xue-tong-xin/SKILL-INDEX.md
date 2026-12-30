@@ -1,17 +1,34 @@
-# 伏尔泰《哲学通信》 · Skill 索引
+# 伏尔泰《哲学通信》· 新蒸馏 Skill 索引
 
-- 源稿：`伏尔泰《哲学通信》Y.md`
-- 卡片数：10
+- 编号：p036
+- 新建卡片：12 个原著方法论 Skill
+- 底本：Lettres philosophiques，1734年法文版（25封信）
+- 原著语言：法语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-voltaire-lettres-mirror-reference-frame` | 镜像参照系：拿一个反差标本照自己 | 当要理解一个陌生系统、或诊断自己所在系统的毛病却说不清时使用：选一个「制度标本」作参照（不是理想范本），固定取样扇面逐面 |
-| 2 | `cangjie-voltaire-lettres-seven-facet-sampling` | 七扇面取样：别只看你最感兴趣那一面 | 当调研一个对象却总在同一处打转时使用：事先定死取样扇面（宗教／治理／经济／方法／文化／人／建制），每面至少一条观察，不许 |
-| 3 | `cangjie-voltaire-lettres-symmetric-disparagement` | 对称贬抑：夸一处，必留一处不好 | 当你要推荐、对标或表扬一个对象，又怕听众起防御或事后翻车时使用：每记一功必留一贬，且贬要具体；这既是可信度校准（完美的对 |
-| 4 | `cangjie-voltaire-lettres-dual-reader-writing` | 双轨写作：话写给一个人，意思给另一群人 | 当你要说一件不宜直说的话，或一份材料要同时对上、对下都交代得过去时使用：明确表层读者与真实读者，每一段都要经得起两层阅读 |
-| 5 | `cangjie-voltaire-lettres-modular-compartment` | 可切割封装：让最险的一段能单独摘掉 | 当一份整体成果里有一段风险最高、可能连累全篇时使用：模块化写作（每节独立成立）＋风险隔离（最险那段做成可删的附录）；判据 |
-| 6 | `cangjie-voltaire-lettres-tolerance-cost-function` | 宽容成本函数：算一算迫害划不划算 | 当判断一处多元共存能不能维持、或某群体为何被容忍时使用：算两项——迫害的成本（反抗、声誉、连带损失）与收益（资源、顺从） |
-| 7 | `cangjie-voltaire-lettres-inoculation-persuasion` | 接种式说服：小剂量实用，胜过一整套真理 | 当要推动一项改变、而对方抗拒道理时使用：不争论原理，先找一个最痛的小问题，用新做法解决它并公示可比的数字；让受益者替你说 |
-| 8 | `cangjie-voltaire-lettres-intellectual-pricing` | 人才定价三问：这地方怎么对待最好的头脑 | 当要判断一个组织（或地区）的真实前途、或决定自己该不该留下时使用：看三个定价——知识人能否与决策者平视说话、成果能否获得 |
-| 9 | `cangjie-voltaire-lettres-interest-is-not-evidence` | 好处不是证据：有利可图推不出它是真的 | 当有人用「信了有好处」「做了有收益」来论证一件事成立时使用：把「利益」与「证据」分开——某事带来好处，不能证明它存在或为 |
-| 10 | `cangjie-voltaire-lettres-idealization-check` | 镜像失真自查：圈地和贿选去哪了 | 当你的对标报告、观察笔记或推荐意见里，对象好得不像真的时使用：回查三类被系统性略去的东西——代价（谁受损）、灰色机制（贿 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [宗教多元共存分析](skills/cangjie-voltaire-1734-religious-pluralism-institutional-design/SKILL.md) | 信仰差异与制度条件 | 第五至七信 |
+| 2 | [政治自由结构分析](skills/cangjie-voltaire-1734-political-liberty-power-balance/SKILL.md) | 权力制衡与参与范围 | 第八、九信 |
+| 3 | [商业信用与社会协作分析](skills/cangjie-voltaire-1734-commerce-cross-group-trust/SKILL.md) | 跨身份交易与共同规则 | 第六信 |
+| 4 | [制度变迁追踪](skills/cangjie-voltaire-1734-institutional-history-power-transition/SKILL.md) | 冲突、妥协与权利扩展 | 第九信 |
+| 5 | [公共卫生政策证据评估](skills/cangjie-voltaire-1734-public-health-evidence-policy/SKILL.md) | 风险、收益与采纳阻力 | 第十一信 |
+| 6 | [实验科学方法定位](skills/cangjie-voltaire-1734-experimental-method-scaffold/SKILL.md) | 研究纲领与验证成果分层 | 第十二信 |
+| 7 | [知识边界审查](skills/cangjie-voltaire-1734-epistemic-humility-boundary/SKILL.md) | 未知、推论与确定判断分层 | 第十三信 |
+| 8 | [科学理论比较](skills/cangjie-voltaire-1734-scientific-theory-comparison/SKILL.md) | 前提、预测与经验检验 | 第十四、十五信 |
+| 9 | [测量依赖性检验](skills/cangjie-voltaire-1734-measurement-dependence-correction/SKILL.md) | 数据精度与理论修正 | 第十五信 |
+| 10 | [规律与原因区分](skills/cangjie-voltaire-1734-explanatory-cause-vs-law/SKILL.md) | 规律、模型与终极机制 | 第十五信 |
+| 11 | [技术与理论边界分析](skills/cangjie-voltaire-1734-scientific-innovation-limits/SKILL.md) | 技术瓶颈与物理约束 | 第十六信 |
+| 12 | [知识生态评估](skills/cangjie-voltaire-1734-cultural-patronage-intellectual-ecosystem/SKILL.md) | 人才、机构与公共传播 | 第十二、二十至二十四信 |
+
+## 使用顺序
+
+- 社会与制度分析：1 → 2 → 3 → 4。
+- 科学与知识论分析：6 → 7 → 8 → 9 → 10 → 11。
+- 公共政策分析：5 → 1 → 2 → 12。
+- 知识组织与人才政策：12 → 6 → 7。
+
+## 使用原则
+
+本书是书信体论战作品，观察、讽刺、比较和历史判断交织。使用时必须区分作者观点、作者转述的他人观点、叙述修辞和可核验史实。原著启发的当代操作化不能冒充伏尔泰原文。
