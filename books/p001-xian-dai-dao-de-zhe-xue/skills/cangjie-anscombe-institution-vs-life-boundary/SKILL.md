@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ## R — 原文 / 原著方法论资源
 
-解析稿将批判对象概括为特定历史形成的道德建制，并区分对该体系的批判与对伦理生活本身的否定。这里的「建制层／生活层」是蒸馏者的分析性重构，不是安斯康姆本文正式提出的术语二分；原著可核依据见 pp. 5–8、14–19。
+原著对特定历史形成的 law conception of ethics 作出批判，并继续讨论行动、德性与正义问题。这里的「建制层／生活层」是蒸馏者的分析性重构，不是安斯康姆本文正式提出的术语二分；原著可核依据见 pp. 5–8、14–19。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ### 使用纪律
 
-- R 段为解析稿所载边界界定的转述。
+- R 段依据原刊论证作分析性重构；“建制层／生活层”是本卡术语，不是作者原词。
 - 分层是分析工具，不构成对任一方立场的背书。
 - 重述须忠于原意，不得柔化批评以换取接受。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。
