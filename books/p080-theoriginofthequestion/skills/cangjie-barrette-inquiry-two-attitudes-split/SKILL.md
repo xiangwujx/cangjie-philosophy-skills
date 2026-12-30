@@ -1,66 +1,77 @@
 ---
 name: cangjie-barrette-inquiry-two-attitudes-split
 description: |
-  当一份研究、一个方案、一场争论只追问对象而从不追问自身提问的合法性时使用：把当前问题改写成一句反身问句（「我这个问法预设了什么」），看它是否仍可回答，并为反身上溯设一个停点；判据是「一句改写＋一句停点理由」。适用于方法反思、评审他人研究、识别学科盲点、复盘决策。不适用于须立即出结论的处置（先处置）。英文触发： natural versus transcendental inquiry.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 论点 B；4 模型 M2
-tags: [barrette, method, cangjie]
-related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-wide-category-trap, cangjie-barrette-inquiry-reconstruct-not-original]
+  当研究需要区分世界内部的自然探究与追问探究来源、视域及其可能条件的先验现象学探究时使用：辨明问题对象、探究态度、自然设定是否被悬置，以及主体与世界的相关结构。适用于现象学研究设计、方法论反思和学科前提分析。不把它简化成日常问题的“反问自己”技巧。英文触发： distinguish natural inquiry from transcendental phenomenological inquiry.
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
+source_chapter: Chapter 2, Toward the Source and Horizon of Acts of Inquiry, pp. 41–73
+method_type: source_derived_conceptual_application
+evidence_level: publisher_chapter_abstract_and_library_toc
+tags: [barrette, phenomenology, transcendental-inquiry, cangjie]
+cross_library_skills: [cangjie-husserl-ideas1-phenomenological-reduction, cangjie-husserl-ideas1-intentional-correlation, cangjie-husserl-historical-back-questioning]
 ---
 
-# 两层追问：问对象，还是问我凭什么这样问
+# 自然探究与先验现象学探究：对象、来源与视域
 
-## R — 原文 / 原著方法论资源
+## R — 可核验的作者论述
 
-两层之别不在对象，而在是否把「追问何以可能」纳入追问：自然探究不考察自身的来源与视域，超越论探究把它们本身置于悬置之下（论点 B）。
+2026年图书第二章正式标题为“Toward the Source and Horizon of Acts of Inquiry”。官方章节摘要明确区分natural inquiry与transcendental phenomenological inquiry：自然探究在世界内部进行，通常不追问探究行为自身的来源与视域；先验现象学探究则通过对任何设定的悬置（epoché），追问立场、对象和世界如何显现为可被设定者。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+KAIST图书馆目录显示，本章还讨论δόξα与ἐπιστήμη、自然问题与先验问题、形而上学与绝对认识的要求、怀疑与探究的比较、先验现象学的直观方法、纯粹自我作为探究来源、自然实践态度，以及相关分析与回溯程序。
+
+**证据限制：** 上述内容来自官方章节摘要和目录，不是第二章全文；下列步骤是基于摘要/目录形成的分析应用，不是作者原文列出的标准程序。
 
 ## I — 方法论骨架
 
-只查对象不查问法，方法上的坑永远看不见。
+自然探究主要在既定世界视域中追问对象；先验现象学探究进一步追问对象、世界和立场如何被给予，以及探究行为如何可能。两者关注层次不同，不应混成同一种问题。
 
-## A1 — 原著中的应用
+## A1 — 章节结构
 
-解析稿把「态度分层」列为模型 M2，并明示失效条件：反身追问不可无限上溯，须设停点；改写方式是设定「到此为止」的实践理由并公开说明（4 模型 M2；表 3）。
+1. 从先验问题的激进化进入探究问题。
+2. 讨论δόξα与ἐπιστήμη同探究的关系。
+3. 区分自然问题与先验问题，并比较怀疑与探究。
+4. 分析先验现象学直观方法中的探究。
+5. 分析世界内部的自然探究及自然实践态度。
+6. 追问纯粹自我作为探究来源、世界作为探究视域。
+7. 以相关分析和回溯程序展开进一步考察。
 
 ## A2 — 触发场景
 
-写方法论一节；评审一份研究报告；复盘一次失败决策；带学生做课题。
+- 研究只讨论对象，却未说明对象如何作为可研究者出现。
+- 方法论讨论把世界存在或对象可知性当作不需说明的前提。
+- 研究者把怀疑、困惑和探究视为同一种心理状态。
+- 需要说明从自然态度的对象问题转向先验条件问题的理由。
 
 ## E — 可执行步骤
 
-1. 写下当前的追问（一句）
-2. 改写为反身问句：此问预设了什么（两三条）
-3. 逐条判：预设是否成立、由谁保证
-4. 标出其中最关键的一条预设
-5. 设停点：反身上溯到哪一层为止，理由是什么
-6. 给结论：自然探究／部分反身／超越论式
+1. 写出当前探究的对象和目标。
+2. 判断该问题是否在既定世界、对象和实践目标内寻求答案。
+3. 若是，标记为自然探究，并说明它默认接受的世界视域与对象设定。
+4. 若问题转向“对象如何显现”“立场如何可能”“世界如何成为探究视域”，标记其先验现象学维度。
+5. 区分怀疑与探究：怀疑可能阻断或动摇某项设定；探究则进一步寻求规定、区分与充实。
+6. 对先验问题说明哪些自然态度设定需要悬置；悬置不等于否认世界。
+7. 分析主体/纯粹自我、意向行为与世界视域之间的相关结构。
+8. 说明所采用的相关分析或回溯程序，以及它能回答和不能回答的问题。
 
-**预期产出**：原问、反身问句、预设清单、关键预设、停点与理由、层次判定。
+**预期产出**：问题对象、自然/先验层次判定、默认设定、悬置范围、主体—世界相关结构与方法边界。
 
-**判停条件**：须立即出结论的处置（险情、投诉、故障），先处置，事后再作反身追问。
+**判停条件**：若任务只是世界内部的事实调查或紧急处置，不必强行提升为先验问题；先验分析应由实际的哲学疑问触发。
 
 ## B — 边界
 
-停点须公开：解析稿明示反身可无限上溯，须给实践理由；故本卡禁止无停点的自我盘问（4 模型 M2）。
+- 自然探究与先验探究是分析层次的区分，不是“浅层问题/深层问题”的价值等级。
+- 先验悬置不等于否定世界、怀疑一切或拒绝事实判断。
+- 怀疑与探究相关但不相同；不能把任何怀疑都称为探究。
+- 旧卡“必须设一个反身追问停点”的规则目前没有官方章节摘要或目录支持；它只能作为项目工作边界，不能归为Barrette原文方法。
 
-### 使用纪律
+## 跨库方法对照
 
-- R 段为解析稿对 论点 B 的转述。
-- 须写关键预设。
-- 须设停点。
+- P064《观念I》现象学还原Skill可帮助核对epoché与自然态度设定；Barrette第二章对探究来源/视域的分析不能直接等同于《观念I》的全部还原程序。
+- P064《观念I》意向相关结构Skill可帮助分析主体与对象如何相关；此处只作方法参照。
+- P062《欧洲科学的危机》历史回问Skill关注科学概念的原初奠基与沉淀，和本章对探究来源/视域的回问有关联，但不是同一个方法。
 
-## 相关 Skills
+## 来源与归属
 
-- `cangjie-barrette-inquiry-three-part-inquiry-check`
-- `cangjie-barrette-inquiry-wide-category-trap`
-- `cangjie-barrette-inquiry-reconstruct-not-original`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
+- Chapter 2 DOI: https://doi.org/10.1007/978-3-032-13569-8_3
+- 章节摘要：Springer/PhilPapers公开章节摘要；目录：KAIST Library书目记录。
+- 当前步骤为摘要级现代应用设计，待完整正文核验。
