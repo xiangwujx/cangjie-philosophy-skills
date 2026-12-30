@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-trigger-to-actual
 description: |
   当一个团队「都知道有问题却没人真去问」，或你自己长期有疑问却迟迟不动时使用：找出把潜伏疑问唤入实际追问的那个断裂（怀疑、异常、意义不足），据此设计一个触发点；判据是「一句断裂定位＋一个触发设计」。适用于课题启动、质量改进、团队议事、个人行动。不适用于无异常的例行工作（按流程）。英文触发： what wakes a latent question.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 7 反方一（门槛未被标出）；7 五 第二问
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, inquiry, cangjie]
 related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-no-falsifier-warning]
 ---
 
+> 归属提醒：本卡为项目级阅读、描述或研究设计工具，不是已核实的Barrette原著方法。R段来自旧LY解析稿或项目设计；该源稿当前不可访问，所有作者归属须待原著正文核验。
+
 # 潜伏的疑问怎么被叫醒：找出那个断裂
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/项目设计记录（非原著核验）
 
 书评指出：从潜伏到实际追问的「门槛」未被标出——并非一切意向活动都隐含追问，须说明何种断裂（怀疑、异常、意义不足）才把追问从潜伏唤入实际（反方一；7 五 第二问）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barr
 
 疑问不遇上断裂，就一直潜伏着。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿把「追问何时被唤起」列为本著不能回答的第二问，并指出它对应一条可接续的研究线（追问的触发机制）（7 五）。
 
