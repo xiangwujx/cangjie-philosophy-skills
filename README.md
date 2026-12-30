@@ -535,3 +535,5 @@
 - **p009《伦理学原理》**：以G. E. Moore 1903年英文原著重新蒸馏14张Skills，独立存放于 `books/p009-lun-li-xue-yuan-li/rebuild-1903-original/`。全文阅读依据作者声明未作实质改动的1922年Cambridge重印本；1903年初版由馆藏记录和扫描件核验。
 
 - **p010《人类知识原理》**：以George Berkeley 1710年英文第一版文本重新蒸馏16张Skills，独立存放于 `books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/`。全文依据University of Oregon Renascence Editions的1710年文本转录，并以Wikisource／Internet Archive第一版扫描核验；1734年第二版未混入。
+
+- **p011《视觉新论》**：以George Berkeley 1709年英文第一版重新蒸馏14张Skills，独立存放于 `books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/`。全文采用以第一版为底本的校勘转录，并由Wellcome Library原版扫描核验；明确区分1709年第二版和1732年版的修订。
