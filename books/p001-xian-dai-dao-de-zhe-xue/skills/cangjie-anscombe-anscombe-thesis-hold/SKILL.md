@@ -3,7 +3,7 @@ name: cangjie-anscombe-anscombe-thesis-hold
 description: |
   当文献反复援引一个未定义、未展开或来源不明的命题时使用：把它列为待核项，不把命题名称误当作已知内容。此卡是通用的认识论防错流程；“Anscombe thesis”并非《现代道德哲学》原文中定义的正式术语。英文触发：hold the unnamed thesis.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第5节、8.2节）
+source_chapter: "通用认识论防错流程；本文未定义正式的 Anscombe thesis"
 tags: [method, citation, epistemics, cangjie]
 related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-position-map]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## A1 — 原著中的应用
 
-解析稿第8.2节把「Anscombe 命题的具体内容」列入「存疑」，理由是该篇未展开。
+本文没有定义一个名为“Anscombe thesis”的正式命题。本卡只处理二手文献中未展开的命题标签；遇到该标签时应追溯其实际出处，而不能以本文为其内容背书。
 
 ## A2 — 触发场景
 
