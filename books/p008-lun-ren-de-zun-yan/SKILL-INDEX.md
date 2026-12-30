@@ -1,3 +1,7 @@
+# Giovanni Pico della Mirandola《论人的尊严》Skill 索引
+
+> 本轮以拉丁文原著为底本，独立新建13张Skills，见[原著重建版索引](rebuild-latin-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # 皮科·德拉·米兰多拉《论人的尊严》 · Skill 索引
 
 - 源稿：`乔万尼·皮科·德拉·米兰多拉《论人的尊严》Y.md`
