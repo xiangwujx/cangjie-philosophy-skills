@@ -37,7 +37,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ## A1 — 原著中的应用
 
-奥卡姆认为记忆、理智与意志不必被设定为三个独立实体能力。不同的认识活动、意愿活动或对象类型，并不自动要求与之对应的多个能力实体。相反，视觉与听觉之所以可以判为不同能力，是因为同一个主体可能在其他条件不变时保有其中一种活动能力而缺失另一种，且不同主体呈现相反的能力组合。
+奥卡姆认为记忆、理智与意志不必被设定为三个独立的灵魂活动原则。不同的认识活动、意愿活动或对象类型，并不自动要求与之对应的多个灵魂能力实体。视觉与听觉则须区分广义和狭义：广义上，它们因所需器官与偶性条件不同而区分；狭义上，发出活动的感觉灵魂原则并不因此分裂为多个实体能力。
 
 ## A2 — 触发场景
 
@@ -85,6 +85,5 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 - **原著文本**：William of Ockham, *Reportatio* II, q.20；*Reportatio* III, q.4。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* V, ed. Gedeon Gál and Rega Wood (1981), p.435。
 - **英译辅助**：Russell L. Friedman and Can Laurens Löwe, trans., “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (Cambridge University Press, 2025), pp.210–231；OTh VI, q.4, pp.130–148提供感觉能力的两种含义及其区别。
-- 
 - **证据等级**：q.20有批判版页码及2025年学术选译；q.4有批判版拉丁文本与页码；本轮未直接回看OTh V扫描页。
 - **重蒸馏日期**：2026-12-30。
