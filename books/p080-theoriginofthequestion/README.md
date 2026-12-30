@@ -1,7 +1,70 @@
-# 安德鲁·巴雷特《追问的起源》 · 仓颉 Skill 项目
+# Andrew D. Barrette — The Origin of the Question: Phenomenological Philosophy after Edmund Husserl
 
-- 源稿：`安德鲁·巴雷特《The Origin of the Question》LY.md`（名著简牍 · 哲学卷）
-- 编号：`p080`
-- 卡片：14 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 项目编号：P080
+- 中文工作名：《追问的起源》（非正式出版译名）
+- 原著语言：English
+- 作者：Andrew D. Barrette
+- 出版社：Springer Nature Switzerland, Cham
+- 系列：Phaenomenologica, vol. 245
+- eBook ISBN：978-3-032-13569-8
+- Hardcover ISBN：978-3-032-13568-1
+- 出版时间：2026-01
+- 页数：XIII + 226
+- DOI：https://doi.org/10.1007/978-3-032-13569-8
+- 官方页面：https://link.springer.com/book/10.1007/978-3-032-13569-8
+- 当前状态：原著来源核验与旧14项Skill审查进行中
+
+## 重要版本区分
+
+本项目目标是2026年Springer图书 *The Origin of the Question: Phenomenological Philosophy after Edmund Husserl*。不得与作者2018年博士论文 *The Origin of the Question: The Structure and Emergence of Questioning in Edmund Husserl's Work* 混同。博士论文公开页面只有摘要，全文仅对SIUC社群开放；它只能作为作者思想发展的早期背景，不能替代2026年图书。
+
+## 原著获取状态
+
+旧项目记录的源稿为“安德鲁·巴雷特《The Origin of the Question》LY.md”，称存于“名著简牍·哲学卷”。本轮在当前可访问的GitHub项目目录和Library文件列表中均未找到该文件；此前上下文检索也没有找到它曾被上传或提供的记录。
+
+Springer官方页面目前可核验书目信息、完整目录和部分章节摘要，但图书主体内容属于订阅/购买内容。本轮尚未取得2026年图书完整章节正文。因此当前工作只能完成书目与结构核验、摘要级思想地图和旧卡证据分层，不能宣称完成全书原文逐章核验。
+
+详细来源审计见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+
+## 正式目录
+
+1. Introduction（pp. 1–8）
+2. The Act and Intentional Essence of Inquiry（pp. 9–39）
+3. Toward the Source and Horizon of Acts of Inquiry（pp. 41–73）
+4. The Genesis of Inquiry（pp. 75–112）
+5. Knowing, Valuing, and Further Reflections on Inquiry and Method（pp. 113–146）
+6. The Generative Roots of Inquiry（pp. 147–187）
+7. Concluding Overview: From Latent to Patent unto Manifest Reason（pp. 189–195）
+8. Back Matter（pp. 197–226；含Husserliana材料译文及胡塞尔档案未刊材料）
+
+## 现有14项Skill状态
+
+当前14项Skill于2026-12-23依据旧LY解析稿建立。卡片R段大量引用“定理式总结”“模型M1—M6”“审计”“反方”等解析稿内部标题，并非2026年Springer图书的正式章节锚点。它们暂时只能视为旧解析稿衍生的候选工具，不能全部认定为Barrette原著方法。
+
+初步对照官方章节摘要发现：
+- 第二章的自然探究/先验现象学探究区分有摘要级依据。
+- 第三章的个体事实性、规定与区分的奋求，以及interest/disinterest区分有摘要级依据。
+- 第五章的生成性线索涉及儿童好奇心、家园世界、神话好奇、哲学惊异、理论科学及现象学对主体—世界相关性的进一步追问。
+- 旧卡“神话式／哲学式／技术式”分类中的“技术式”没有官方章节摘要支持。
+- 旧卡“三件套：未定、要理由、可反问自己”目前没有官方第一章摘要支持。
+- 第四章“认识与价值、意志、Why/Because、方法与规范性”尚未被旧14项充分覆盖。
+
+以上均为摘要级初审，仍须原著正文核验。
+
+## 已调用的相关仓颉Skills
+
+本项目已实际对照哲学库既有Husserl Skills：
+- P062：历史回问与原初奠基。
+- P063：前谓词经验与判断的经验基础。
+- P064：意向相关结构、现象学悬置与还原。
+- P065：意向行为、充实综合与认识明证。
+
+另对照P126 Peirce探究共同体、P163 Dewey实践探究模式，用于区分不同哲学传统的探究概念，不把它们归给Barrette。
+
+## 当前执行纪律
+
+1. 原著正文优先；章节摘要只支持结构级判断，不替代正文。
+2. 2018年博士论文只作思想发展背景，不替代2026年图书。
+3. 旧LY解析稿缺失时，不根据其内部模型编号伪造原著章节出处。
+4. 严格区分Barrette对Husserl的重构、Husserl原文、后世解释和本项目的现代应用工具。
+5. 不追求Skill数量；相近方法合并，项目工具单独标注。
