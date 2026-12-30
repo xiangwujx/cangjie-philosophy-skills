@@ -100,7 +100,7 @@
 | 92 | 大卫·休谟《人类理智研究》 | 5 张（重组后） | `books/p070-ren-lei-li-zhi-yan-jiu/` |
 | 93 | 大卫·休谟《道德原则研究》 | 3 张（重组后） | `books/p071-dao-de-yuan-ze-yan-jiu/` |
 | 94 | 奥卡姆的威廉《逻辑大全》 | 5 张（重组后） | `books/p072-luo-ji-da-quan/` |
-| 95 | 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》 | 7 张（已核验范围） | `books/p073-zhen-yan-shu-zhu/` |
+| 95 | 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》（Ordinatio I 与 Reportatio II） | 8 张（已核验范围） | `books/p073-zhen-yan-shu-zhu/` |
 | 96 | 威廉·文德尔班《哲学史教程》 | 13 张 | `books/p074-zhe-xue-shi-jiao-cheng/` |
 | 97 | 威廉·狄尔泰《人文科学导论》 | 14 张 | `books/p075-ren-wen-ke-xue-dao-lun/` |
 | 98 | 威廉·詹姆斯《实用主义》 | 14 张 | `books/p076-shi-yong-zhu-yi/` |
