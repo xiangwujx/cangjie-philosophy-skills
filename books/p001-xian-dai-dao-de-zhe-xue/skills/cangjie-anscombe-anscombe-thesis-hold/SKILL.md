@@ -1,7 +1,7 @@
 ---
 name: cangjie-anscombe-anscombe-thesis-hold
 description: |
-  当文献反复引「某命题」而你说不出它是什么时使用：把它当作待核项而非已知项——记下引用处、标注未展开、禁止代为补全；做法是四步：摘出全部引用句→标出各自的引用目的（撑腰／划界／溯源）→写出「该命题内容未载」→给出替代说法（只称其名、不释其义）；判据是「引用句清单＋未载声明」。不适用于你确实读过原文并能引证的场合。英文触发：hold the unnamed thesis.
+  当文献反复援引一个未定义、未展开或来源不明的命题时使用：把它列为待核项，不把命题名称误当作已知内容。此卡是通用的认识论防错流程；“Anscombe thesis”并非《现代道德哲学》原文中定义的正式术语。英文触发：hold the unnamed thesis.
 source_book: G.E.M.安斯康姆《现代道德哲学》
 source_chapter: 论文—论题层（解析稿第5节、8.2节）
 tags: [method, citation, epistemics, cangjie]
@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## R — 原文 / 原著方法论资源
 
-解析稿记载「Anscombe 命题」仅以「德性伦理学复兴（Anscombe 命题的学院化）」一处出现，并明确「该篇仅载其被学院化，未展开其内容」，本篇不代拟。
+《现代道德哲学》本文未定义一个名为“Anscombe thesis”的单一正式命题。若其他解析稿使用这一标签，须回到该解析稿或其引用文献核验；不得将标签归于本文。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
