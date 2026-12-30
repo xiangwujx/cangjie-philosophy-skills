@@ -12,7 +12,7 @@
 | 4 | cangjie-ockham-sentences-theology-and-science | 区分自然可知、超自然可知、明证知识、科学、未来偶然与神的确定知识 | Ordinatio I, Prol. qq.1–7; d.38, q. unica; d.39, q.3; d.40, q. unica |
 | 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，并检验即时原因 | Ordinatio I, d.9, q.3; d.42, q. unica; d.45, q. unica; Reportatio II, qq.5, q.10, q.16, q.19; Reportatio III, qq.2, q.7; Reportatio IV, qq.1, 7, 12 |
 | 6 | cangjie-ockham-sentences-will-conformity | 区分对象相同、指令符合、意愿方式符合，以及道德评价与行动者义务 | Ordinatio I, d.48, q. unica; Reportatio II, q.15; Reportatio III, q.5; Reportatio IV, qq.3–5, qq.10–11; q.16（附加争辩文本，作者归属较可信，非核心Reportatio） |
-| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.30, q.1; d.35, q.4; Reportatio II, qq.1–2, q.7, q.18; Reportatio III, q.1; Reportatio IV, qq.4, 6, 8–9 |
+| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.30, q.1; d.35, q.4; Reportatio II, qq.1–2, q.7, q.18; Reportatio III, q.1; Reportatio IV, qq.6, 8–9 |
 | 8 | cangjie-ockham-sentences-faculty-individuation | 区分能力与活动，通过受控反事实比较检验是否必须设定不同能力 | Reportatio II, q.20; Reportatio III, q.4 |
 
 ## 调用纪律
