@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -98,6 +98,20 @@ Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大�
 4. 记录论证属于原始Reportatio核心问次，还是附加争辩问题；不混淆文本身份。
 
 该问的自由意志论证属于神学语境，不能直接当作所有日常选择都不受认知和情境影响的经验定律。
+
+### 补充：受造者对上帝的“权利/债权”依赖已设定的秩序
+
+《Reportatio》第四卷qq.3–5在讨论神圣意志、受造者应得之物及神圣义务时，出现一项重要限定。Nicolás Vaughan引述该组问次的拉丁文：“*Deus nullius est debitor nisi quia sic ordinavit; de potentia tamen absoluta potest facere contrarium cum creatura sua sine omni iniuria*”（OTh VII, p.45, ll.17–19；另见p.55）。其要点是：上帝对受造者并不因受造者自身而负有独立债务；受造者所能主张的应得或义务关系，依赖上帝已经设定的秩序。若讨论上帝的绝对能力，还须区分当前秩序与上帝能够设定的其他可能秩序。
+
+分析规范性主张时：
+
+1. 明确某主体声称享有何种权利、应得或可要求的结果。
+2. 检查该权利/义务是否来自事物本性，还是来自某个意志者已经设定的规则或秩序。
+3. 区分“在当前已设定秩序中应当如此”与“在绝对能力或其他可能秩序下必然如此”。
+4. 不把当前规则下的应得关系直接提升为脱离一切设定秩序的绝对债务。
+5. 同样不得反向推断：某关系依赖设定，并不表示在当前秩序中它没有真实约束力。
+
+证据边界：现有二手研究将该拉丁段落定位于qq.3–5，并引OTh VII p.45及p.55；尚未逐问核实q.3、q.4、q.5各自的完整问题标题和论证分工。因此本补充只提炼该组问次中有明确引文支持的规范秩序区分，不将其扩张为三问各自的完整结论，也不把它写成所有道德规范都可任意改变的主张。
 
 ## A1 — 原著中的应用
 
