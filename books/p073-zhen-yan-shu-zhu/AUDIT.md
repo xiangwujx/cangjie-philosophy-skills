@@ -950,7 +950,7 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 ## 59. OTh V Reportatio II：剩余问次范围登记（未结案）
 
-对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.8–9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
+对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
 
 本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
 
@@ -977,3 +977,11 @@ Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁
 边界：该论证以天使之间的认知和意愿为神学案例，不可未经论证推广为所有人类认知活动的普遍因果模型。其方法价值在于把对象因果贡献与主体认知活动分层。
 
 来源：OTh V, q.6, pp.88–89；Sonja Schierbaum, “Ockham on Awareness of One’s Acts: A Way Out of the Circle,” *Society and Politics* 12/2(24) (2018), p.16, n.39。
+
+## 62. OTh V Reportatio II, q.8：世界是否可能由上帝的能力而永恒存在——附加争辩问题
+
+里昂1495年版Reportatio II, q.8题为“*Utrum mundus potuit fuisse ab aeterno per potentiam divinam*”（世界是否可能凭借神圣能力而自永恒存在）。Boehner比较手稿后指出，该问虽见于七份手稿及至少一份目录，但其文本引用“我们的Reportatio”作为外部来源，且不同手稿在该处引用Ordinatio；因此它不属于原始Reportatio主体。Boehner认为其奥卡姆作者身份不必怀疑，内容也与奥卡姆《预定论》相关，但文本类型更接近附加争辩问题。
+
+方法处置：不纳入P073原始Reportatio核心Skill，不把它当作第二卷q.8的核心问次。若未来研究神圣能力与世界永恒性，可作为奥卡姆名下的附加文本另行研究；须明确区分“作者归属可信”与“属于原始课堂报告”这两个不同判断。
+
+来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–5；其引述里昂版Reportatio II, q.8及手稿异文。
