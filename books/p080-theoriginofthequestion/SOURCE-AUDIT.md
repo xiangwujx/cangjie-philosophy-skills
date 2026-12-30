@@ -1,0 +1,115 @@
+# P080 原著来源核验与旧卡归属审查
+
+## 1. 作品身份：先区分2026年图书与2018年博士论文
+
+**本项目目标作品：**
+
+- Author: Andrew D. Barrette
+- Title: The Origin of the Question: Phenomenological Philosophy after Edmund Husserl
+- Publisher: Springer Nature Switzerland, Cham
+- Series: Phaenomenologica, vol. 245
+- eBook ISBN: 978-3-032-13569-8
+- Hardcover ISBN: 978-3-032-13568-1
+- Publication: eBook 2026-01-16; hardcover 2026-01-17
+- Extent: XIII + 226 pages
+- DOI: https://doi.org/10.1007/978-3-032-13569-8
+- Publisher page: https://link.springer.com/book/10.1007/978-3-032-13569-8
+
+本项目中文名“追问的起源”是工作译名；完整副标题“胡塞尔之后的现象学哲学”不可省略，以免把作品误解为单纯的问题技巧书。
+
+**不得混同的早期作品：**
+
+Andrew Daniel Barrette, The Origin of the Question: The Structure and Emergence of Questioning in Edmund Husserl's Work, PhD dissertation, Southern Illinois University Carbondale, 2018. OpenSIUC页面：https://opensiuc.lib.siu.edu/dissertations/1548/
+
+该博士论文与2026年Springer图书主题连续，但题名、副标题、结构和文本范围均不同。2018年论文的公开页面只有摘要；全文下载仅对SIUC社群开放。不得以2018年论文替代2026年图书，也不得将其五章结构直接当作2026年图书目录。
+
+## 2. 原著获取状态
+
+- 旧README记载的源稿为“安德鲁·巴雷特《The Origin of the Question》LY.md”，标注存于“名著简牍·哲学卷”。
+- 本轮在当前可访问的GitHub项目目录和Library文件列表中均未找到该LY.md；此前个人上下文检索也没有找到该文件曾被上传或提供的记录。
+- Springer官方页面可核验完整书目信息、目录和章节摘要，但明确显示主体内容属于订阅/购买内容；目前未取得2026年图书的完整章节正文。
+- 2018年博士论文公开页面提供摘要，但全文受SIUC访问限制。
+- 因此，当前证据可以支持书目核验、全书结构初步复原及章节摘要级判断；不能支持声称已完成2026年图书逐页原文核验。
+
+## 3. 2026年图书正式目录与可核验内容
+
+| 章节 | 页码 | 官方章节标题 | 当前可核验的论题 |
+|---|---:|---|---|
+| Introduction | 1–8 | Introduction | 全书导入；章节摘要未提供细节 |
+| Chapter 1 | 9–39 | The Act and Intentional Essence of Inquiry | 问句不直接断言事态真假，因而不属于经典逻辑的真值断言形式；问题仍通过思维的意向生活而有意义，表达使意向行为获得表达。 |
+| Chapter 2 | 41–73 | Toward the Source and Horizon of Acts of Inquiry | 纯粹自我作为探究来源，世界作为探究视域；区分自然探究与先验现象学探究，后者通过悬置追问任何立场如何可能。 |
+| Chapter 3 | 75–112 | The Genesis of Inquiry | 探究在个体事实性与意向生活中发生，表现为趋向规定和区分的活动；区分实践兴趣与无兴趣探究。 |
+| Chapter 4 | 113–146 | Knowing, Valuing, and Further Reflections on Inquiry and Method | 认识与价值、价值判断、意志及最佳选择；动机的“Why/Because”关系；方法、规范性与方法之间的关系；现象学伦理学作为实践科学。 |
+| Chapter 5 | 147–187 | The Generative Roots of Inquiry | 探究从儿童好奇心和家园世界中发生；家园/异乡、本能/理性；从神话好奇转向哲学惊异和理论科学；客观化发展使主体—世界相关性未被追问，从而要求现象学探究。 |
+| Concluding Overview | 189–195 | From Latent to Patent unto Manifest Reason | 重构胡塞尔关于理性与探究发展的说明；将现象学探究的出现置于生成性之中，并回问意义、意义性与价值的发生。 |
+| Back Matter | 197–226 | Back Matter | 附录包含Husserliana德文材料译文及胡塞尔档案未刊材料。 |
+
+官方章节摘要不是章节全文。由摘要形成的上述概括只能作为结构地图，不能代替章节原文。
+
+## 4. 2018年博士论文：仅作为思想发展背景
+
+OpenSIUC公开摘要将博士论文分为五章：
+1. 探问作为理性追求真理的一个环节，发生于个体与历史。
+2. 探问的结构是指向可疑经验之充实的意向。
+3. 探问在个体中的时间性发生与充实。
+4. 探问跨代际的发展，尤其从儿童好奇心开始。
+5. 探问在历史中的变化，概括为神话、科学与现象学三个阶段。
+
+这份摘要与2026年图书的章节摘要存在主题连续性，但不能据此把2026年图书第五章的结构简化成“神话式、哲学式、技术式”三类。2026年图书第五章摘要的明确线索是：神话好奇 → 哲学惊异 → 理论科学；随后由于理论科学偏向客观极，主体—世界相关性仍未被追问，现象学探究因此成为必要。旧卡中的“技术式”目前没有官方章节摘要支持。
+
+## 5. 旧有14项Skill的证据审查
+
+当前14项Skill均以LY.md内部标题或解析稿模型为来源锚点，例如“3 定理式总结”“4 模型 M1”“6 审计”“7 反方一”“表3”。这些是解析稿/研究笔记的结构标记，不是Springer图书的正式章节或可核页码。
+
+### 目前可由2026年官方章节摘要部分支持的内容
+
+- interested-disinterested：第三章摘要明确区分interest与disinterest，可保留为章节主题级候选方法；“两问法”和比例测量仍属现代操作化。
+- two-attitudes-split：第二章摘要明确区分natural inquiry与transcendental phenomenological inquiry；反身问句和停点规则是项目工具，不可冒充作者原文步骤。
+- effort-of-questioning：第三章摘要支持探究作为趋向规定与区分的活动；把含糊切成两三个小问是现代应用设计。
+- genesis-of-your-question：第三章的个体事实性与第五章的儿童好奇心支持追问发生史这一主题；“只追溯一次、写一句初心”尚无原著正文依据。
+- generative-position：第五章摘要支持神话好奇、哲学惊异、理论科学及现象学探究的历史生成关系；旧卡的“神话式／哲学式／技术式”分类须纠正。
+- paired-terms-check：第三章individual genesis与第五章generative roots支持个体发生与共同体/历史生成之间存在层次差异；具体术语界说及不可互换条件仍须正文核验。
+
+### 当前更适合作为项目级研究工具或外部批评的内容
+
+- three-part-inquiry-check：官方第一章摘要强调问句的非真值断言性质及其意向意义；“未定、要理由、可反问自己”三项标准目前没有官方摘要支持，不能称为作者提出的三件套。
+- no-falsifier-warning、wide-category-trap：旧卡依据解析稿所转述的书评/批评，不是作者自己的方法。
+- reconstruct-not-original：可作为引用归属与重构边界工具；不能因此把它说成Barrette本人提出的操作方法。
+- fine-description：当前“纯描述段＋解释段”的练习是项目设计，尚无章节正文证据证明这是作者提出的标准练习。
+- trigger-to-actual：旧卡明确依据解析稿对“原书未说明触发门槛”的批评，属于项目提出的研究问题与试验工具。
+- read-as-index：当前“本书是索引，不是替代品”的说法尚未由2026年图书正文核实，不得当作作者原话或作者明确主张。
+- not-automatic：旧卡所引“并非自动、并非无需努力”等表述尚未由可见的2026年章节摘要核实；暂列待原文核验。
+
+### 旧卡尚未覆盖的核心章节内容
+
+第四章“Knowing, Valuing, and Further Reflections on Inquiry and Method”在旧14项中没有得到充分对应。官方摘要明确涉及：
+- 认识与价值之间的关系；
+- 价值判断与意志的 deliberation；
+- “Why/Because”动机关系；
+- 方法、规范性及方法之间的关系；
+- 现象学伦理学作为实践科学。
+
+取得正文后，应优先判断这些内容是否形成可复用的方法结构，而不是机械地把每个术语拆成Skill。
+
+## 6. 已调用的相关仓颉Skills：比较边界
+
+以下现有Skill用于交叉核验概念与方法边界，不得反向归为Barrette原文：
+
+- P062 cangjie-husserl-historical-back-questioning：《欧洲科学的危机》§§9、15的历史回问与原初奠基。可与Barrette对探究发生史的回溯比较，但前者关注科学意义沉淀，后者讨论探究行为及其生成。
+- P064 cangjie-husserl-ideas1-intentional-correlation：意向行为与对象相关结构，可帮助辨析第一章的问题行为、表达和意向意义。
+- P064 cangjie-husserl-ideas1-phenomenological-reduction：自然态度悬置与先验现象学还原，可用于核对第二章自然探究/先验探究之分。
+- P063 cangjie-husserl-prepredicative-experience-grounding：前谓词经验如何奠基判断，可辅助比较第三章个体经验中的探究发生；不能等同于探究行为本身。
+- P065 cangjie-husserl-logical-investigations-intentional-fulfillment：意向与充实、明证结构，可辅助理解问句意义与回答/充实关系；不能把问句直接等同于判断。
+- P126 cangjie-peirce-fixation-of-belief-inquiry-community：皮尔士的探究共同体与意见趋同，可作比较，但不等同于胡塞尔的先验探究或生成性。
+- P163 cangjie-dewey-experience-and-nature-inquiry-pattern：杜威的实践探究模式，可用于区分实践问题解决与Barrette所重构的胡塞尔现象学探究。
+
+## 7. 当前结论与下一步
+
+P080仍为进行中。已完成作品身份纠正、官方目录和章节摘要核验、2018年论文与2026年图书的区分、旧14项Skill的初步证据分层，以及相关Husserl仓颉Skills的调用。
+
+在取得2026年图书正文或LY.md源稿前：
+- 不宣称完成全书原文核验；
+- 不把解析稿中的模型编号当作原书章节锚点；
+- 不把项目应用流程伪称为Barrette的原著方法；
+- 只对官方章节摘要直接支持的内容作有限修正；
+- 保留原有14项为待审查的旧成果，不因数量目标而机械增删。
