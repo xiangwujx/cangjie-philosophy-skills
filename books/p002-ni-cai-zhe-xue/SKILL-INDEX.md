@@ -1,3 +1,7 @@
+# H. L. Mencken《尼采哲学》Skill 索引
+
+> 本轮以1913年第三版为底本，独立新建10张Skills，见[原著重建版索引](rebuild-1913-third-edition/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # H.L.门肯《尼采哲学》 · Skill 索引
 
 - 源稿：`H.L.门肯《尼采哲学》.md`
