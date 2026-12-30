@@ -48,3 +48,5 @@
 - **Daniel C. Dennett《直觉泵与其他思考工具》2013年英文第一版重建（17张）** → [原著重建索引](books/p007-zhi-jue-beng/rebuild-2013-original/SKILL-INDEX.md)
 
 - **Giovanni Pico della Mirandola《论人的尊严》拉丁文原著重建（13张）** → [原著重建索引](books/p008-lun-ren-de-zun-yan/rebuild-latin-original/SKILL-INDEX.md)
+
+- **G. E. Moore《伦理学原理》1903年英文原著重建（14张）** → [原著重建索引](books/p009-lun-li-xue-yuan-li/rebuild-1903-original/SKILL-INDEX.md)
