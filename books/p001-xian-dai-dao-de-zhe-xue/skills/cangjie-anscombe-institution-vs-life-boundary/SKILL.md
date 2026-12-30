@@ -3,7 +3,7 @@ name: cangjie-anscombe-institution-vs-life-boundary
 description: |
   当有人把「批判现代道德哲学」听成「否定道德」时使用：区分两层——建制层（以义务、应当、可归咎性为中枢的历史性道德体系）与生活层（人实际的伦理关系、信任、承诺）；批评前者不等于否定后者；做法是四步：把被批评的话拆成「针对哪一层」→若指建制，具体到哪条规范、哪个机构、哪段历史→若指生活，指出被伤及的具体关系→重述批评句使其只落在目标层；判据是「一句分层重述＋一层证据」。不适用于批评者确实在否定一切伦理约束的场合。英文触发：institution vs ethical life.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.2.2、7.5节）
+source_chapter: "pp. 5–8、14–19（法概念伦理观及伦理生活问题；分析性重构）"
 tags: [ethics, institution, misreading, cangjie]
 related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-virtue-turn-decision]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ## A1 — 原著中的应用
 
-解析稿第7.5节把这一边界列为「最易被误读处」，并记载该批判的对象是「以义务、应当、可归咎性为中枢的历史性道德体系」。
+原著批判特定的 law conception of ethics，并继续讨论行动、德性、正义与人的 flourishing（pp. 5–8、14–19）。本卡将其重构为“建制批判不等于否定伦理生活”，该二分属于分析者的解释工具。
 
 ## A2 — 触发场景
 
