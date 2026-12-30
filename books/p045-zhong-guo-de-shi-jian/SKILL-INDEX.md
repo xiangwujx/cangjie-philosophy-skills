@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：91
+- 当前有效卡片：92
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -99,6 +99,7 @@
 | 89 | `cangjie-p045-2026-attention-reflection-cognitive-bridge` | 注意与反思作为感性材料通向理性判断的中介 | 将观察、表征、记忆、注意、反思和推理组织为由信息接收到理性判断的认知加工链。 |
 | 90 | `cangjie-p045-2026-knowledge-modes-vs-mastery-levels` | 知识类型与知识掌握层级的区分 | 同时区分历史／数学／哲学等知识类型与复述／论证／发现等掌握层级，建立双维评价。 |
 | 91 | `cangjie-p045-2026-definition-precision-completeness` | 定义、命题与解答的清晰性和完整性检验 | 检查概念是否清楚、精确、完整，并通过必要条件、边界和正反例检验其能否支撑推理。 |
+| 92 | `cangjie-p045-2026-universal-access-moral-knowledge` | 道德知识的普遍可及性与神意主义论证审查 | 分析道德知识是否必须依赖特殊启示，区分规范根据、认识条件、主体范围、宗教动机和德性层级。 |
 
 ## 使用约束
 
