@@ -125,3 +125,41 @@ https://archive.org/stream/venerabilisincep0003will/venerabilisincep0003will_djv
 5. 当前可确认OTh III的文本入口与若干辨的论题锚点，但并不等于第四至第十八辨全部逐段审计完成。d.15、d.16、d.18及若干问题仍有证据缺口。
 
 本节是续审记录，不改变现有四张Skill的数量和状态；不得把本节中的候选方法标记为已验收Skill。
+
+
+## 9. 续审补充：d.9与d.17的原典定位
+
+### 9.1 d.9, q.3：先后关系的类型区分
+
+本轮通过JT Paasch对奥卡姆自然先后的专题研究，取得并核对其逐条引用的拉丁批判版位置。该研究明确给出OTh III, d.9, q.3的原文行号：
+
+- OTh III, 298.8–9：时间先后（prius secundum durationem）。
+- OTh III, 298.10–11：自然先后（prius natura），定义为某物能脱离后者存在，而后者不能反向脱离前者存在。
+- OTh III, 298.23–299.2：因果先后（prius causalitate）及生产性先后（prius productivitate）。
+- OTh III, 299.8–28及301.7–18：共同性、逻辑及相关先后秩序。
+- OTh III, 300.1–3：尊位/完善性先后。
+- OTh III, 300.4–6：位置先后。
+- OTh III, 300.13–16：由具有先后关系的对象衍生出的先后秩序。
+- OTh III, 301–305：不同先后关系可同时适用于同一对象组合；不能据一种关系直接推出另一种关系。
+
+自然先后的拉丁定义为：Prius natura est illud quod potest esse sine posteriori sed non e converso。因果先后另行定义为原因相对于其结果的先后。两者判准不同，不能混为一谈。
+
+方法判断：此处存在独立、可迁移的分析方法候选——关系类型辨析。操作时先确定关系词在当前论证中的定义及判准，再分别检验对象是否满足，最后检查是否把一种关系未经论证地推成另一种关系。它不等同于现有四张卡中的共相、认识或神学知识分类方法。但在新增Skill之前，仍须直接回看OTh III扫描页对应段落，确认Paasch引文与上下文无误，并检查本书其他辨是否反复使用该方法。
+
+来源：JT Paasch, “Ockham on Priority and Posteriority,” 对OTh III d.9 q.3的原文逐行引用；研究正文：https://www.scribd.com/document/486297283/06-Paasch-FINAL。该研究属于二手文献，其拉丁引文是原典定位线索，不等同于本项目已经直接检查扫描页。
+
+### 9.2 d.17, q.1：形式不能必然约束上帝的接纳
+
+本轮取得Hubert Schröcker 2003年专著对OTh III d.17 q.1的逐行拉丁引文：OTh III, 455.12–16。关键句为：nulla forma, nec naturalis nec supernaturalis, potest Deum sic necessitare quin non includat contradictionem quod talis forma quaecumque praevia beatitudini sit in anima, et tamen quod Deus numquam velit sibi conferre vitam aeternam。
+
+其论证边界是：无论自然形式还是超自然形式，都不能以不包含矛盾的方式必然约束上帝，使得上帝不能在该形式存在于灵魂中时仍不愿赐予永生。紧接着OTh III, 455.17–18又区分有序能力（de potentia ordinata）与上帝自愿、偶然设定的秩序法则。
+
+因此，分析时必须区分：某形式在既定秩序中是通常条件，某形式是否在一切可能情形中构成绝对必要条件，以及某种结果是否受自由意志或既定秩序规则约束。此处可支持对“条件—必要性—秩序性约束”作层次区分，但其原始论证属于神学语境，不能直接泛化成现代制度或组织规则。
+
+来源：Hubert Schröcker, Das Verhältnis der Allmacht Gottes zum Kontradiktionsprinzip nach Wilhelm von Ockham (2003)，引文定位OTh III 455.12–18。
+
+### 9.3 当前决定
+
+1. d.9的关系类型辨析列为优先候选Skill；尚待扫描页直接复核，不提前创建。
+2. d.17的必要条件与秩序条件区分暂作为神学论证的局部方法，不与d.9合并，也不直接迁移为一般制度分析工具。
+3. 本轮新增的是原典定位与方法判断，不改变现有四张Skill的验收状态。
