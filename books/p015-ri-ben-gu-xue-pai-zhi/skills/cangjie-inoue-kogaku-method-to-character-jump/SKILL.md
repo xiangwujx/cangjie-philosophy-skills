@@ -10,7 +10,7 @@ tags: [inoue, generalization, culture, cangjie]
 related_skills: [cangjie-inoue-kogaku-critic-absorption, cangjie-inoue-kogaku-dual-standard-audit]
 ---
 
-# 从思想谱系到国民道德：历史连接如何服务现代国家叙事
+# 思想谱系与国家道德叙事：自述目的、文本操作与后续用途
 
 ## S — 来源与归属审计（非原著方法）
 
