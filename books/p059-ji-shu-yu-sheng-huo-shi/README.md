@@ -1,7 +1,8 @@
-# 唐·伊德《技术与生活世界》 · 仓颉 Skill 项目
+# 唐·伊德《技术与生活世界》· 仓颉 Skill 项目
 
-- 源稿：`唐·伊德《技术与生活世界》.md`（名著简牍 · 哲学卷）
-- 编号：`p059`
-- 卡片：11 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- **原著**：Don Ihde, *Technology and the Lifeworld: From Garden to Earth*。
+- **版本基准**：Bloomington and Indianapolis: Indiana University Press，1990年英文初版，244页。
+- **项目编号**：P059。
+- **核心 Skills**：4项，见 [Skill 索引](SKILL-INDEX.md)。
+- **重组原则**：按原著三项研究计划和结语结构提炼方法，合并同源卡片，剥离解析稿作者的现代补丁。
+- **原文来源与核验范围**：见 [研究规范](RESEARCH-STANDARDS.md)。
