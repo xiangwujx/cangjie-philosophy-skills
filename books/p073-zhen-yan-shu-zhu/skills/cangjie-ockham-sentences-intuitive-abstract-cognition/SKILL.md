@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, q.16；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -78,6 +78,20 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 这是一种认知来源归属审查：不能只观察内部认知状态，还要检查其因果历史及竞争性解释。它与q.12–13关于个别思维因果来源的讨论相连，但这里更强调观察者能否从认知活动识别其具体对象。
 
+### 补充：意识不是一阶心理活动自带的属性
+
+Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思性活动。奥卡姆把意识理解为对一阶心理活动的高阶认知：一阶活动（例如看、想、爱）与对该活动的反思性认知，是两个不同层次。某个心理活动存在，不足以证明主体已经意识到自己正在实施该活动；意识与无意识状态的差异，取决于该活动是否处于相应的高阶认知关系中，而非一阶活动本身具有某种不同的内在实体性质。
+
+该理论还必须面对无限倒退问题：若每个心理活动一出现就自动被意识到，那么对该意识活动又要有更高阶意识，如此会产生无穷序列。奥卡姆早期文本尝试通过注意或意志活动限制反思性认知的范围；后期文本又发展了不同解释。因此，不能把早期的注意理论与后期的回应混成一个没有变化的定论。
+
+执行时：
+
+1. 区分一阶心理活动与关于该活动的高阶认知。
+2. 不从某活动正在发生，直接推出主体已意识到它。
+3. 检查是否存在对一阶活动的反思性认知，以及何种条件使其发生。
+4. 检查理论是否把每一层意识活动都自动变成下一层意识对象，从而产生无限倒退。
+5. 标记论证属于奥卡姆早期Reportatio还是后期Ordinatio/Quodlibeta，不把不同时期的回应合并。
+
 ## A1 — 原著中的应用
 
 奥卡姆用“苏格拉底是白的”说明两种认识的差异：直觉地认识苏格拉底及其白色，能够支持对这一偶然事实的明证判断；只抽象地认识苏格拉底与白色，则不能据此确定苏格拉底事实上是白的。
@@ -109,7 +123,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、q.16（OTh V, pp.256–276、287、295–296、326–341、363–373）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -121,10 +135,10 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, q.16。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland对因果理论的解释提出不同意见。
+- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Susan Brower-Toland对个别思维因果理论的解释提出不同意见。
 - **重蒸馏日期**：2026-12-30。
