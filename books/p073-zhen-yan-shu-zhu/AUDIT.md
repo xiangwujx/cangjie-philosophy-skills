@@ -618,3 +618,19 @@ Reportatio II, q.20, OTh V, p.435。Russell L. Friedman与Can Laurens Löwe于20
 方法处置：将q.3–4补入will-conformity Skill，与q.15共同构成义务审查程序：先明确行为与行动者，再确定义务及其来源，判断行为是否违背该义务，最后作道德评价。此方法的原始语境是神学伦理和神圣命令，不能将其简化为“凡不合某个组织规则即为道德恶”；必须先证明相关规则对该行动者具有规范约束力。
 
 来源：OTh V, pp.59–61；OTh V, p.353；相关引文见“Powers versus Laws: God and the Order of the World”及“Is To Will It as Bad as To Do It? The Fourteenth Century Debate”。
+
+## 33. OTh V Reportatio II, qq.3–4：能力含义与因果结构的双重补充
+
+### 能力含义
+
+Lydia Deni Gamboa研究引用OTh V, p.58拉丁原文，指出奥卡姆区分“能力”的两种含义：一是指灵魂一侧的活动原则，此意义下活动种类不同不推出能力不同；二是指产生某活动所必需共同具备的因素，其中可以包括身体器官，此意义下不同器官可对应不同能力。该区分为q.20的能力个体化判准补充了概念前提：先明确“能力”指灵魂原则还是完整活动条件，再判断是否存在真正的能力差异。
+
+方法处置：并入faculty-individuation Skill，不新增卡。
+
+### 因果结构
+
+Reportatio II, qq.3–4, OTh V, pp.71–75，讨论受造者是否具有真正因果能力。仅凭火接触可燃物后发生燃烧，不能严格证明火就是该效果的原因，因为上帝也可能设定由其他原因产生同一效果的因果秩序。该问进一步区分部分原因与全部原因：两个部分原因可以共同产生整个效果，但各自单独不足以构成全部原因。OTh V, p.75的拉丁文本明确表示，两者都产生整个效果，然而两者都不是实际的全部原因。
+
+方法处置：并入priority-relations Skill，扩展其因果分析：区分规律性共现与已证明的因果关系；区分因果能力与观察相关；区分部分原因与全部原因；不得把部分原因理解成只产生效果的一部分。该问同时支持q.3–4道德义务方法与q.20能力区分方法，说明同一问次可提供多个不同的论证线索，但不能把它们混成一个方法。
+
+来源：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67；M. Tóth, “William Ockham on Causality and the Divine Concurrence” (2017), pp.191–196；Aurélien Robert, “Causal Explanation in Ockham,” *Quaestio* 2 (2002), 241–265；OTh V, pp.58–59、71–75。
