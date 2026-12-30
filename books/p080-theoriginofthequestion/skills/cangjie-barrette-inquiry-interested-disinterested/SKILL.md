@@ -7,7 +7,7 @@ source_chapter: Chapter 3, The Genesis of Inquiry, pp. 75–112
 method_type: source_derived_conceptual_application
 evidence_level: publisher_chapter_abstract_and_library_toc
 tags: [barrette, motive, inquiry, cangjie]
-related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-paired-terms-check]
+related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-generative-position]
 ---
 
 # 兴趣与无兴趣探究：辨认实践关切如何进入求知
