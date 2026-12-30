@@ -523,3 +523,5 @@
 - **p003《功利主义伦理学体系纲要》**：以 J. J. C. Smart 1973 年修订版（收入 *Utilitarianism: For and Against*）重新蒸馏 10 张 Skills，独立存放于 `books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/`。本组只处理Smart第1—74页论文，不将Bernard Williams的批判篇章混入。
 
 - **p004《论何物存在》**：以 W. V. Quine 1948 年原刊全文（*The Review of Metaphysics* 2(5), pp. 21–38）重新蒸馏 9 张 Skills，独立存放于 `books/p004-lun-he-wu-cun-zai/rebuild-1948-original/`。统一使用1948年原刊页码，1953年重印本页码另行记录。
+
+- **p005《语词与对象》**：以 W. V. Quine 1960 年英文首版全文重新蒸馏 12 张 Skills，独立存放于 `books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/`。覆盖七章56节的核心论证主线；原文副本为非出版社托管扫描件，MIT Press官方书目用于书目信息核验。
