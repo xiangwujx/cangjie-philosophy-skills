@@ -6,7 +6,7 @@ source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Ph
 source_chapter: Chapter 5, The Generative Roots of Inquiry, pp. 147–187
 evidence_level: publisher_chapter_abstract_and_library_toc
 tags: [barrette, inquiry, generativity, phenomenology, cangjie]
-related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-paired-terms-check]
+related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-paired-terms-check]
 ---
 
 # 追问的生成根源：从家园好奇到哲学惊异
