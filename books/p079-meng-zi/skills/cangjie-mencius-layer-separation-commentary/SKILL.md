@@ -6,7 +6,7 @@ source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 万章下·尚友与论其世；全书注疏层级辨析
 method_type: project-source-tool
 tags: [mencius, textual-criticism, commentary, cangjie]
-related_skills: [cangjie-mencius-restore-the-opponent, cangjie-mencius-analogy-slide-check]
+related_skills: [cangjie-mencius-know-speech, cangjie-mencius-rightness-order-not-abolish-profit]
 ---
 
 # 原典、注疏与时代语境分层
