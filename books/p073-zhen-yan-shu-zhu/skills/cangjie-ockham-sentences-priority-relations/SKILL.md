@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10；Opera Theologica III (1977)、IV (1979) 与 V (1981)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Opera Theologica III (1977)、IV (1979) 与 V (1981)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -74,6 +74,23 @@ Reportatio II, q.5（OTh V, p.73）讨论是否能够证明某一效果确由次
 
 该问属于神学上的次级原因与神圣协同争论。它揭示因果归属证据的不足，不提供一套可无条件替代现代实验因果推断的通用理论。
 
+### 补充：因果判准在不同问答中有不同表述
+
+Reportatio II, q.16（OTh V, p.365）给出另一种因果条件：若X被设定时Y可以被设定，而X不被设定时Y不能被设定，则X相对于Y具有原因的性质。该表述与d.42、d.45关于即时原因的判准相连，但不能把不同文本中的“可以/不能”与“实际发生/不发生”不加区分地合并为一个固定定义。每次使用前，必须确认奥卡姆讨论的是自然因果、神学上的上帝直接作用，还是命题之间的因果优先关系。
+
+### 补充：区分行动者、能力来源与偶性
+
+Reportatio II, q.19（OTh V, pp.421–423）讨论物质实体与其偶性何者是有效原因。Daniel J. Simpson的研究指出，奥卡姆区分“行动者”（*quod agit*）与“凭借什么而行动”（*quo agit*），并拒绝简单假定物质实体必须依赖一个与其本质相区别的偶性作为因果能力来源。该研究的解释是：物质实体的因果效能最终由其本质部分，尤其实体形式承担；实体整体可在宽泛意义上称为有能力，但严格的因果作用由实体形式完成。
+
+分析因果能力时补充检查：
+
+1. 明确谁是行动者（*quod agit*），谁是行动者凭借的能力或原则（*quo agit*）。
+2. 不预设能力一定是附着于实体的独立偶性。
+3. 检查相关能力是否由实体的本质构成部分充分说明，还是必须额外假定一个可独立存在的偶性。
+4. 区分实体整体“凭借其部分而有能力”与某一部分本身作为严格因果主体，不混淆 *per se* 与 *per accidens*。
+
+此分析属于奥卡姆的中世纪实体—形式形而上学；现代应用只能借用“行动者/能力来源”的区分，不得把实体形式直接等同现代物理场、机制或工程模块。
+
 ### 补充：时间、运动与测量行为不能混成一个实体
 
 Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡姆否认时间是一个与运动及持存事物完全分离的绝对实体；时间的主要实在基础是运动，但“测量”这一完整含义又涉及灵魂按照先后（before/after）计数，从而确定其他事物持续、运动或静止的长短。由此必须区分：
@@ -119,7 +136,7 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, q.5, q.10；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -132,10 +149,10 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, q.5, q.10。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
-- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.75的部分原因段落。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.73；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16 OTh V, p.365；Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), 102–122，分析q.19 OTh V, pp.421–423。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
