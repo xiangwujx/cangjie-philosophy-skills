@@ -1,17 +1,34 @@
-# 伯特兰·罗素《哲学问题》 · Skill 索引
+# 伯特兰·罗素《哲学问题》· 新蒸馏 Skill 索引
 
-- 源稿：`伯特兰·罗素《哲学问题》.md`
-- 卡片数：10
+- 编号：p038
+- 新建卡片：12 个原著方法论 Skill
+- 原著：The Problems of Philosophy，London: Williams and Norgate, 1912
+- 原著语言：英语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-russell-problems-given-versus-inference-split` | 给予与推论：哪一半是你真看见的 | 当你要下一个判断、写一份材料或听一个汇报，而分不清「我看到的」与「我推出来的」时使用：把陈述拆成两栏——直接经验到的（数 |
-| 2 | `cangjie-russell-problems-anchor-chain-trace` | 追锚点：这话你从哪儿知道的，隔了几个人 | 当一条信息重要却来源模糊（「大家都这么说」「上级要求」「业内普遍认为」）时使用：为每条描述追锚——最终系在什么直接经验上 |
-| 3 | `cangjie-russell-problems-truth-condition-writing` | 写出反例条件：它假的话，世界会有什么不同 | 当一句话听起来对、却无法检验时使用：写出它的真值条件——什么事实使它为真、什么使它为假，正例反例各一；若写不出可观察的反 |
-| 4 | `cangjie-russell-problems-certainty-grading` | 知道、合理相信、只是相信：三档分开说 | 当一场争论里人人都在说「我知道」时使用：把断言分三档——知识（真＋确信＋有权利确信）、或然意见（有理由但不足以称知）、纯 |
-| 5 | `cangjie-russell-problems-self-evidence-tiers` | 自明性三层：别把「习惯了」当成「显然」 | 当有人（包括你自己）用「这不是很显然吗」结束讨论时使用：把「显然」分三层——直接自明（当下给予、逻辑原则）、派生自明（由 |
-| 6 | `cangjie-russell-problems-self-consistent-versus-true` | 自洽不等于真实：那个编得圆的故事 | 当一套说法内部完全自洽、越听越顺、却让你隐隐不安时使用：问一句——一个完全自洽的虚构世界，凭什么不算真？然后去找外部对照 |
-| 7 | `cangjie-russell-problems-structure-versus-nature` | 结构可知，本性难说：模型测的是什么 | 当你要评估一个模型、一套指标能不能代表真实时使用：分开两层——模型刻画的是关系结构（比例、次序、相关），它不刻画对象的内 |
-| 8 | `cangjie-russell-problems-question-decomposition` | 问题分解：哪个词同时干了两件事 | 当一个提问大到无法回答（「这事到底行不行」「人生有什么意义」）时使用：找出句子里同时承担两个功能的词，把它拆成两个可分别 |
-| 9 | `cangjie-russell-problems-doubt-needs-reason` | 怀疑也要给理由：无理由的怀疑与相信等价 | 当有人（或你自己）用「什么都不可信」「万一是假的呢」阻止判断时使用：要求怀疑也给出理由——每一层怀疑必须说明凭什么；给不 |
-| 10 | `cangjie-russell-problems-pure-given-caution` | 所见已被加工：别把「数据」当原始事实 | 当你要把一手材料（数据、汇报、现场见闻）当作绝对可靠的起点时使用：先自问——这份「给予」经过哪些加工（口径、分类、采集者 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [表象与实在分层](skills/cangjie-russell-1912-appearance-reality-layer-separation/SKILL.md) | 直接显现与对象推断 | 第一章 |
+| 2 | [感觉材料与物理对象区分](skills/cangjie-russell-1912-sense-data-object-inference/SKILL.md) | 经验材料与对象假设 | 第一、二章 |
+| 3 | [系统怀疑与确定性底座](skills/cangjie-russell-1912-systematic-doubt-foundation/SKILL.md) | 怀疑与最低经验起点 | 第二章 |
+| 4 | [外部世界推断](skills/cangjie-russell-1912-external-world-best-explanation/SKILL.md) | 竞争假设与解释力 | 第二章 |
+| 5 | [信念系统整理](skills/cangjie-russell-1912-belief-system-hierarchy-coherence/SKILL.md) | 信念层级与整体协调 | 第二章 |
+| 6 | [亲知与描述区分](skills/cangjie-russell-1912-acquaintance-description-distinction/SKILL.md) | 直接知识与间接知识 | 第五章 |
+| 7 | [归纳问题审查](skills/cangjie-russell-1912-induction-problem-audit/SKILL.md) | 经验重复与未来正当性 | 第六章 |
+| 8 | [一般原则检验](skills/cangjie-russell-1912-general-principles-inference-check/SKILL.md) | 隐含推理原则 | 第七章 |
+| 9 | [先验与经验知识分界](skills/cangjie-russell-1912-a-priori-empirical-scope/SKILL.md) | 知识发生与证明根据 | 第七、八章 |
+| 10 | [共相识别](skills/cangjie-russell-1912-universals-and-predication/SKILL.md) | 个别事物、共相与关系 | 第九章 |
+| 11 | [真理与确信校准](skills/cangjie-russell-1912-truth-error-probability-calibration/SKILL.md) | 真值、信念、错误和概率 | 第十二、十三章 |
+| 12 | [哲学限度与价值评估](skills/cangjie-russell-1912-philosophy-limits-and-value/SKILL.md) | 知识边界与哲学价值 | 第十四、十五章 |
+
+## 使用顺序
+
+- 认识论起点：1 → 2 → 3 → 4 → 5。
+- 知识来源与推理：6 → 7 → 8 → 9。
+- 概念和判断：10 → 11。
+- 哲学研究设计：12。
+
+## 使用原则
+
+必须区分原著理论主张与当代知识论立场。罗素的感觉材料、共相、先验知识和真理分析是特定历史阶段的哲学方案，不可当作当前学界无争议结论。
