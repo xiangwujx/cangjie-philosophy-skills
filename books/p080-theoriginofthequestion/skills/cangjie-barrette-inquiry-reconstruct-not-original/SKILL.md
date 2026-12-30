@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-reconstruct-not-original
 description: |
   当你引用一套「某位思想家认为……」的说法，而那其实是后人把零散材料串成的体系时使用：标出哪些是原文、哪些是重构、哪些是自己的改写，并据此调整引用措辞；判据是「一句归属标注＋一句改写措辞」。适用于写论文、做讲义、写综述、汇报理论。不适用于已有定本的原著直引（按版本）。英文触发： reconstruction is not the author's own claim.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 二 承认胡塞尔本人没有这套学说；5 误区二；7 误读二
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, citation, cangjie]
 related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barrette-inquiry-no-falsifier-warning, cangjie-barrette-inquiry-read-as-index]
 ---
 
+> 归属提醒：本卡为项目级批判或引用工具，不是已核实的Barrette原著方法。R段来源于旧LY解析稿或其转述的外部批评；该源稿当前不可访问，所有细节须待原著正文核验。
+
 # 重构不是原文：引用时说清是谁的话
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/外部来源记录（非原著核验）
 
 本书不取单本著作为据，而把早期、中期、晚期文本串成一条线；全书命题的强度是「可辩护的重构」，不是「胡塞尔的原文主张」（二 第三条；5 误区二）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-interested-disinterested, cangjie-barr
 
 把重构说成原文，是最常见也最容易被抓的引用错。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿明示：若在论文中写「胡塞尔认为追问是独立意向行为」，即失实；并指出书中命题多为作者的串联（5 误区二；7 误读二）。
 
