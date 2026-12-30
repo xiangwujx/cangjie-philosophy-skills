@@ -1,66 +1,67 @@
 ---
 name: cangjie-barrette-inquiry-interested-disinterested
 description: |
-  当一项研究的结论可能不利于资助方，或你怀疑自己在「为知」的旗号下其实在谋利时使用：问两句话——若答案无用，我还会问吗；若答案无用，谁还愿意出钱；据答案标出混合比例，只作诊断不作道德评判；判据是「一句动机判定＋一句混合比例」。适用于课题申报、企业研究、政策咨询、自省。不适用于纯商业询价（按合同）。英文触发： inquiry for use or for knowing.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 论点 C；4 模型 M4
-tags: [barrette, motive, cangjie]
-related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-reconstruct-not-original, cangjie-barrette-inquiry-no-falsifier-warning]
+  当研究既受实际用途牵引，又声称追求事物本身时使用：辨认实践兴趣如何影响问题选择、证据取舍和结论表达，并区分实践性探究、暂时悬置直接利害的无兴趣探究，以及两者混合的情形。适用于学术研究、企业委托、政策咨询与研究伦理复盘。不把无兴趣等同于冷漠或道德优越。英文触发： distinguish interested from disinterested inquiry.
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
+source_chapter: Chapter 3, The Genesis of Inquiry, pp. 75–112
+method_type: source_derived_conceptual_application
+evidence_level: publisher_chapter_abstract_and_library_toc
+tags: [barrette, motive, inquiry, cangjie]
+related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-paired-terms-check]
 ---
 
-# 为用还是为知：动机混了要标出来
+# 兴趣与无兴趣探究：辨认实践关切如何进入求知
 
-## R — 原文 / 原著方法论资源
+## R — 可核验的作者论述
 
-第三章引入「感兴趣／无兴趣探究」之分：追问先受实践关切牵引，后可能摆脱直接利害而成为理论探究；「无兴趣」是理想型，不是事实描述（论点 C；4 模型 M4）。
+2026年图书第三章正式标题为“The Genesis of Inquiry”。官方章节摘要明确讨论interest与disinterest的区分：无兴趣探究暂时脱离实践利益和直接关切，力求规定事物本身及其相互关系；这种区分对于理解科学探究，尤其是现象学科学，具有重要意义。KAIST图书馆目录进一步将“Interested and disinterested inquiry and the constitution of inquiring attitudes”列为第三章的小节。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**证据限制：** 以上来自章节摘要与目录。下列问题和步骤是现代研究伦理应用，不是Barrette原文提出的标准测量表。
 
 ## I — 方法论骨架
 
-「我为知而知」这句话，常是另一种利益的说法。
+实践兴趣可以启动探究，但也可能影响问题选择、证据取舍和结论表达。无兴趣探究并非毫无动机或冷漠，而是暂时不让直接用途决定答案，转向对事物本身及其关系的规定。
 
-## A1 — 原著中的应用
+## A1 — 概念区分
 
-解析稿把「兴趣辨识」列为模型 M4，并明示失效条件：多数真实研究是混合动机，二分只作诊断，不作评判；改写方式是只作诊断描述，不作褒贬（4 模型 M4；表 3；红线二）。
+- **实践性兴趣**：探究与行动、利益、需要或具体目的相连。
+- **无兴趣探究**：暂时悬置直接利害，以规定事物本身及其关系为目标。
+- **混合情形**：研究由实践问题启动，但在证据和结论上仍允许出现不利于委托方或研究者预期的结果。
+
+三者是分析探究态度的区分，不是对研究者人格或道德等级的评价。
 
 ## A2 — 触发场景
 
-写课题申请书；接受企业委托研究；做政策咨询；反省自己的写作动机。
+- 企业委托研究可能影响委托方利益。
+- 政策咨询的结论可能与资助方预期冲突。
+- 学术研究有实际用途，但研究者声称只追求真理。
+- 研究问题和证据选择可能被既定立场或绩效指标影响。
 
 ## E — 可执行步骤
 
-1. 写下这项研究的题目与预期结论
-2. 问一：若结论无用，我还会问吗
-3. 问二：若结论无用，谁还愿意资助
-4. 按两答判动机构成（为知／为用／混合）
-5. 写混合比例与哪一部分不可让
-6. 写明一旦结论与资助方预期相反，研究是否继续
+1. 写下研究问题、预期用途和主要利益相关者。
+2. 列出研究启动时的实践关切：要解决什么问题、服务谁、影响哪些决定。
+3. 说明哪些结论必须由证据决定，即使它们不利于委托方或研究者预期。
+4. 检查实践关切是否影响了样本、方法、证据纳入和结果表达。
+5. 判断当前探究属于实践性、无兴趣或混合形态，并说明依据。
+6. 写明利益冲突的处理方式，如数据透明、独立复核、披露资助关系。
+7. 研究结束后检查结论是否因用途压力而被删改或弱化。
 
-**预期产出**：题目与预期、两问答案、动机构成、混合比例、底线声明。
+**预期产出**：实践关切清单、无利益偏向的证据要求、探究态度判断、利益冲突披露与独立性措施。
 
-**判停条件**：纯商业询价与服务采购（按合同交付），按合同办，不作动机诊断。
+**判停条件**：纯商业报价、服务采购和合同履约按合同规则处理；本Skill只用于分析研究态度与证据独立性，不替代合同审查。
 
 ## B — 边界
 
-不作道德评判：解析稿明示二分只作诊断，且「无兴趣」被当道德优越正是红线；故本卡禁止据此贬低应用研究（4 红线二）。
+- 无兴趣探究不是无目的、无情感或没有任何价值取向。
+- 实践性探究并非天然低劣；应用研究也可以在证据和结论上保持独立。
+- 不能以“我愿意研究无用的问题”作为无兴趣的唯一判据。
+- 混合动机很常见；区分的目的在于识别影响机制，不是给研究者贴道德标签。
+- 当前两问法和比例量化属于旧项目设计，不是作者原文方法，故不作为本卡的核心步骤。
 
-### 使用纪律
+## 来源与归属
 
-- R 段为解析稿对 论点 C 的转述。
-- 两问都要答。
-- 不作褒贬。
-
-## 相关 Skills
-
-- `cangjie-barrette-inquiry-effort-of-questioning`
-- `cangjie-barrette-inquiry-reconstruct-not-original`
-- `cangjie-barrette-inquiry-no-falsifier-warning`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
+- Chapter 3 DOI: https://doi.org/10.1007/978-3-032-13569-8_4
+- 章节摘要与目录：Springer/PhilPapers公开摘要；KAIST Library详细目录。
+- 本卡执行步骤属于现代研究伦理应用，待完整正文核验。
