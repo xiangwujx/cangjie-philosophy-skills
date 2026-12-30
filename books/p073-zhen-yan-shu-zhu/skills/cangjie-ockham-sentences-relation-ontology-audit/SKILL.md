@@ -143,7 +143,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, q.4, qq.8–9；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43；OTh VII, pp.63–108、136–140、174–175。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43；OTh VII, pp.63–108、136–140、174–175。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
