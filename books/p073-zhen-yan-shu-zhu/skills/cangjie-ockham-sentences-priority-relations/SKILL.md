@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Opera Theologica III (1977)、IV (1979) 与 V (1981)
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, q.7；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -119,6 +119,20 @@ Reportatio III, q.7（OTh VI, pp.192–219）讨论习性是否是促成行为�
 5. 只有当同一原因在同一方面、同一阶段依赖自身时，才判定为真正的循环解释；跨阶段的相互作用不自动构成逻辑矛盾。
 
 此方法来自奥卡姆对习性与行为的因果分析；现代系统中的反馈回路只能作结构类比，不能直接等同中世纪的部分原因理论。
+
+### 补充：某些身体作用可以跨距离直接发生，不必先作用于媒介
+
+Reportatio IV, q.7（OTh VII, p.119及后续页）讨论身体作用是否必须依靠接触。奥卡姆反驳“作用者与被作用者必须接触”的普遍要求，举出太阳在地面附近造成光亮、而中间某些媒介并未受到同类照明，以及磁石直接吸引远处铁块的例子。他认为，太阳或磁石可以直接作用于远处对象，不必先在整个中间媒介中产生同类效果，也不必假定媒介或铁块中先形成一个独立的动力实体。
+
+分析因果作用时：
+
+1. 明确作用者、被作用者及其间的媒介。
+2. 检查媒介是否实际承受与终端效果同类的作用。
+3. 若终端效果出现而中间媒介没有相应效果，检验是否存在直接远距作用的解释。
+4. 区分作用者作为全部原因，还是与媒介/其他条件共同作为部分原因。
+5. 不把“存在中间空间”直接等同于“因果作用必须逐段传递”。
+
+此论证是中世纪自然哲学中的远距作用分析，不能直接等同现代物理场论或现代力学；其方法价值在于检验“必须接触/必须经由媒介”的未经证明假设。
 
 ### 补充：时间、运动与测量行为不能混成一个实体
 
