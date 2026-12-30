@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：44
+- 当前有效卡片：45
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -52,6 +52,7 @@
 | 42 | `cangjie-p045-2026-sensual-rational-concordance` | 感性欲求与理性意志的协调性完善 | 分析德性成熟时，追踪感性欲求、理性判断、意志选择和内在协调的变化；当前依据研究摘要，待核验原文。 |
 | 43 | `cangjie-p045-2026-virtue-external-fortune` | 德性价值与外在祸福的区分审查 | 评价道德行动时，区分规范正当性、动机品格、外在结果和责任承担；当前依据研究摘要，待核验原文。 |
 | 44 | `cangjie-p045-2026-judgment-dependent-desire` | 欲求依赖善恶判断的动机机制分析 | 分析行动者为何追求或回避某对象时，区分对象实际价值、主体善恶判断、欲求方向和行动结果。 |
+| 45 | `cangjie-p045-2026-action-coherence-common-end` | 多种行动围绕共同目的的生命一致性审查 | 分析个人或组织的多项行动能否围绕可辩护的共同目的协调统一；理论背景来自沃尔夫《Ontologia》§503，不冒充《Oratio》原文。 |
 
 ## 使用约束
 
