@@ -62,6 +62,17 @@ tags: [william-james, pragmatism, practical-consequences, concept-clarification,
 
 William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, Longmans, Green, 1907, Lectures II–III.
 
+## 原著应用验收（1907年初版 Lectures II–III）
+
+**测试对象：** 第二讲“松鼠绕树”争论，检验是否先澄清“绕着”的实际含义，再判断争论是否存在实质差别。第三讲对实体、物质、设计和自由意志的讨论，检验能否把抽象命题转化为其经验和实践后果。
+
+**通过判据：**
+- 能先澄清概念含义，不把语词歧义误判为事实分歧。
+- 能说明不同假设会带来什么经验、行动或解释后果。
+- 不把“实际后果”缩减为即时经济收益或量化指标。
+- 不把暂时无法测量直接判为无意义。
+- 能说明“走廊”是方法比喻，不是冲突调解程序。
+
 ## 使用纪律
 
 - 原著方法：以实际后果澄清概念、解释主张并比较替代假设。
