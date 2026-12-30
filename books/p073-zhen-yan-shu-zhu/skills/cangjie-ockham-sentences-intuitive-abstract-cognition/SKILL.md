@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–13；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, q.16；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -51,6 +51,33 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 4. 若中介实体没有解释任何无法由现有机制解释的现象，就不应仅凭传统理论预设保留它。
 5. 对个别对象的指向，区分概念内容的相似性与认知活动的因果来源；同时标注这一解释的学术争议。
 
+### 补充：直觉活动、对象存在与明证判断必须分开
+
+《Reportatio》第二卷第十四问（OTh V, pp.326–341）讨论天使是否从精神或物质事物获得知识，并涉及对非存在对象的直觉认识。奥卡姆区分自然秩序与上帝绝对能力下的可能性：在自然秩序中，直觉认识以对象的现实存在和相应的因果作用为条件；上帝却可以在对象不存在时保存或产生某种直觉认识活动。但这不意味着主体可以明证地判断“对象现在存在”。明证判断的内容必须与现实情况相符；若对象不存在，明证地断定它存在就会产生矛盾。上帝可以造成一种使主体相信对象存在的信念活动，但这类活动不能因此被称为明证的直觉判断。
+
+执行时必须区分：
+
+1. 认知活动是否存在；
+2. 认知活动是否自然地由对象引起；
+3. 对象是否实际存在或在场；
+4. 主体是否形成了关于对象存在的明证判断；
+5. 该判断是明证知识，还是仅仅相信对象存在。
+
+不能从“有一个直觉活动”直接推出“对象必定在场”，也不能把非明证的信念误称为直觉知识。
+
+### 补充：从认知活动反推对象来源，必须排除竞争原因
+
+《Reportatio》第二卷第十六问（OTh V, pp.363–373）提出天使观察人类心灵活动的思想实验。即使天使直觉地看到某个认知活动，也不能仅凭该活动本身确定它由哪一个个别对象引起：如果多个相似对象同样接近认知主体，天使无法仅从认知活动的相似性判断其具体来源；即使只有一个候选对象，也必须排除该活动可能由上帝单独造成的情形。
+
+因此，认知对象的来源识别至少要检验：
+
+- 是否存在多个同样可能引发该活动的相似对象；
+- 对象与主体之间的因果接近是否足以排除其他候选；
+- 是否可能存在不经该对象、由上帝或其他原因直接造成认知活动的情形；
+- 认知活动本身是否包含足以识别其因果来源的信息。
+
+这是一种认知来源归属审查：不能只观察内部认知状态，还要检查其因果历史及竞争性解释。它与q.12–13关于个别思维因果来源的讨论相连，但这里更强调观察者能否从认知活动识别其具体对象。
+
 ## A1 — 原著中的应用
 
 奥卡姆用“苏格拉底是白的”说明两种认识的差异：直觉地认识苏格拉底及其白色，能够支持对这一偶然事实的明证判断；只抽象地认识苏格拉底与白色，则不能据此确定苏格拉底事实上是白的。
@@ -82,7 +109,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–13（OTh V, pp.256–276、287、295–296）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、q.16（OTh V, pp.256–276、287、295–296、326–341、363–373）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -94,10 +121,10 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–13。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, q.16。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Susan Brower-Toland对因果理论的解释提出不同意见。
+- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland对因果理论的解释提出不同意见。
 - **重蒸馏日期**：2026-12-30。
