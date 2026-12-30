@@ -45,7 +45,8 @@ tags: [windelband, philosophy-history, methodology, cangjie]
 
 - 底本：Wilhelm Windelband, *Geschichte der Philosophie*, Freiburg i.B.: J. C. B. Mohr, 1892.
 - 1891 年序言；正文 §2。
-- 第三版（1903）起书名改为 *Lehrbuch der Geschichte der Philosophie*。后续版本的编辑增补须与1892年初版区分。
+- 第二版（1900）为作者修订扩充本；作者在第二版序言称全书基本结构保持不变，并确认其「综观—批判」方法已得到检验，同时补入重要哲学家简要传记、扩充19世纪哲学并重编索引。
+- 第三版（1903）起书名改为 *Lehrbuch der Geschichte der Philosophie*。后续版本的编辑增补须与作者本人修订区分。
 - 版本核验入口：ETH-Bibliothek Zürich, Rar 43683, DOI: 10.3931/e-rara-103787.
 
 ## 相关 Skills
