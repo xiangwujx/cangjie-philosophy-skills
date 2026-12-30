@@ -84,4 +84,5 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
-- **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。\n- **重蒸馏日期**：2026-12-30。
+- **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
+- **重蒸馏日期**：2026-12-30。
