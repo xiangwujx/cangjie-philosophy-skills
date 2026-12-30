@@ -3,7 +3,7 @@ name: cangjie-anscombe-should-talk-source-check
 description: |
   当一句「你应当」压下来、对方不接受而争执升级时使用：对这句话作三问——依据哪套框架、该框架是否仍在场、若不在场它如今靠什么维持；三问走完，争执常从「谁对」转为「依据何在」；做法是四步：照录原句→三问各答一行→标出最薄弱的一环→把结论改成可讨论的表述；判据是「原句＋三行答案」。不适用于紧急处置中需要立即服从的指令。英文触发：source check of ought-talk.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.2.4节迁移建议）
+source_chapter: "pp. 4–8、12–14（普通 ought 与 moral ought；迁移应用）"
 tags: [ethics, ought, communication, cangjie]
 related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-no-quote-no-claim]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-n
 
 ## A1 — 原著中的应用
 
-解析稿把这一检查列为对该文的三项可操作化建议之一，并注明系迁移建议、非原文。
+原著分析为本卡提供问题来源，但没有给出“三问”流程；本卡将概念谱系分析迁移为日常道德话语检查，属于蒸馏者操作化。
 
 ## A2 — 触发场景
 
