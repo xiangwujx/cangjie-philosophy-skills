@@ -690,3 +690,15 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 边界：不能把这一方法改写成“现实总是采用最少实体”。Ordinatio I, d.14 q.2明确指出，上帝有时会以更多因素完成本可由更少因素完成的事情。简约原则是理论解释中的必要性审查，不是关于现实必定最简的普遍定律。q.18本身属于神学与自然哲学交界的质料论，不能把其具体结论直接迁移为现代物理学的物质同一性理论。
 
 来源：Warren Zev Harvey, “Nissim of Gerona and William of Ockham on Prime Matter,” *Jewish History* 6 (1992), pp.87–98；OTh V, q.18, esp. pp.398–399；Ordinatio I, d.14, q.2, OTh III, pp.430–432。
+
+## 41. OTh V Reportatio II, q.17：反思意识与无限倒退
+
+Reportatio II, q.17, OTh V, pp.382–394。Susan Brower-Toland在“Ockham on the Scope and Limits of Consciousness”引用pp.387–389，指出奥卡姆把意识与无意识状态的差异解释为心理活动与其他心理状态之间的关系差异，而非该活动自身内在性质的差异。意识可以被分析为对一阶心理活动的高阶认知：一阶活动存在，不足以证明主体已经意识到该活动；需要另一个反思性认知活动。
+
+该理论面临无限倒退问题：如果每个心理活动都自动被意识到，那么对高阶意识活动又必须有更高阶意识，如此无穷。Brower-Toland指出，奥卡姆早期Reportatio II q.17尝试通过注意/意志限制反思性认知的范围；后期Ordinatio及Quodlibeta则发展不同的回应。不能将早期与后期的解释压成一个稳定、无变化的立场。
+
+方法处置：并入intuitive-abstract-cognition Skill，要求分开一阶活动、高阶反思认知及其对象关系；检验理论是否把每个活动都假定为自我显明，并检查由此产生的无限倒退。该方法属于意识与自我认知专题，不泛化为所有认知活动都必须依赖注意或意志。
+
+文本顺序说明：Boehner的OTh VI序论指出，Reportatio II qq.17–18在一些手稿中被移至第三卷，但编辑认为它们确实属于原始Reportatio内容。故本项目按OTh V批判版收录位置引用，同时记录手稿传承中的卷次移动，不把卷次差异误判为文本伪作。
+
+来源：Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，尤其pp.203–204；Philotheus Boehner, “Introduction,” OTh VI, pp.16*–18*；OTh V, pp.382–394。
