@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：48
+- 当前有效卡片：49
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -56,6 +56,7 @@
 | 46 | `cangjie-p045-2026-internal-external-good` | 内在善与外在善的层级区分 | 评价幸福与最高善时，区分心灵和德性的内在完善、财富荣誉等外在条件及其工具关系；理论背景来自沃尔夫其他实践哲学著作。 |
 | 47 | `cangjie-p045-2026-obligation-from-perfection` | 从完善概念推导自然义务的论证结构 | 重建沃尔夫如何从完善概念推导自然法、德性和自然义务；明确区分《Oratio》与其后期体系著作。 |
 | 48 | `cangjie-p045-2026-cross-confessional-virtue-recognition` | 跨宗教传统中的德性识别与评价标准分离 | 评价不同宗教和文化群体的道德实践时，区分宗教身份、规范认识、行动动机和实际德性表现。 |
+| 49 | `cangjie-p045-2026-competing-failure-explanations` | 道德实践未达完善的竞争性解释比较 | 分析实践未达目标时，比较自然能力限制、认识方法缺陷、外部条件和动机等不同解释；依据1726年注释研究。 |
 
 ## 使用约束
 
