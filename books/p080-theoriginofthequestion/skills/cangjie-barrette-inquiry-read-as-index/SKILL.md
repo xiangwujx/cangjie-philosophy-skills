@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-read-as-index
 description: |
   当你面对一部难度很高的重构型著作或一套庞大理论，纠结「要不要先读完全部原典」时使用：把它当索引——先读它，按其指引回查原文关键处，标出哪些是它的推断；判据是「一张回查清单＋一句不可替代声明」。适用于读理论专著、带读书会、写文献综述、跨界学习。不适用于须独立判断的一手校勘（按原本）。英文触发： use the book as an index, not a gate.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 8 路线二、纠偏；5 误区一
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, reading, cangjie]
 related_skills: [cangjie-barrette-inquiry-reconstruct-not-original, cangjie-barrette-inquiry-fine-description, cangjie-barrette-inquiry-two-attitudes-split]
 ---
 
+> 归属提醒：本卡为项目级阅读、描述或研究设计工具，不是已核实的Barrette原著方法。R段来自旧LY解析稿或项目设计；该源稿当前不可访问，所有作者归属须待原著正文核验。
+
 # 拿它当索引，不拿它当门槛
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/项目设计记录（非原著核验）
 
 不必先啃全集：更有效的做法是先读本书，再按其所引章次回查原文——以本书为索引，而非以全集为门槛；但须记住：本书是索引，不是替代品（8 纠偏）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-reconstruct-not-original, cangjie-barr
 
 索引能带你进门，但它不能替你读门里的东西。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿给出五条阅读路线（最短、文本、生成现象学、问句逻辑、古典），并明示「本书是索引，不是替代品」；同时把「当导读读」列为误区一（8；5 误区一）。
 
