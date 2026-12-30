@@ -36,7 +36,7 @@ related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogak
 4. 比较三人的方法差异及彼此批评。
 5. 区分实践取向的共同点与具体目标差异；例如，后出版本研究分别强调素行的武士／政治角色实践、仁斋的道德与教育实践、徂徕的制度和公共利益实践。该概括属于1926年版二手研究线索，须回到1902年初版核验。
 6. 评估共同性强度：弱共同点、有限共同纲领、实质共同学派，或仅有后设分类。
-6. 对每条证据标注版本、原文／二手解释及页码。
+7. 对每条证据标注版本、原文／二手解释及页码。
 7. 写明结论依赖的证据范围和反例。
 
 **预期产出**：共同点—差异—关系三层证据表及有条件的分类结论。
@@ -46,6 +46,7 @@ related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogak
 ## B — 边界
 
 共同反对对象不自动等于学派；共同实践立场也不自动等于完整共同纲领。后出版本和二手研究可提供线索，不能替代目标初版。
+
 ## 相关 Skills
 
 - `cangjie-inoue-kogaku-rival-to-heir-surgery`
