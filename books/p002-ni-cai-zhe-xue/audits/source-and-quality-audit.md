@@ -97,3 +97,31 @@
 - 权力意志卡删除无依据的 Heidegger 归属及伪装成 Mencken 原法的不可证伪模型。
 - 自我立法、怨恨识别、命运之爱等应用工具明确归属，不冒充原著。
 - 10 张卡、索引、关系目标复核通过后，方可结案并进入 p003。
+
+
+## 六、本轮整改写回记录（2026-12-30）
+
+- 10/10 张 Skill 已依据 1913 年第三版真实章节和页码重写 RIA++ 正文。
+- 全部卡片明确 Mencken 是 Nietzsche 的二手阐释者；作者解释、Nietzsche 原典、蒸馏者现代应用和后世研究分层标注。
+- genealogical-tracing：收紧为 Mencken 对“道德起源”的解释，不再把 Foucault 写成原著来源。
+- perspectival-switching：改为“多侧面经验校验”，依据“Truth”章；删除将透视主义公式归于本书的做法。
+- life-affirmation-criterion：将力量增长作为评估维度，同时纳入代价、他人影响和底线。
+- ressentiment-detector：改为批评者自检，明确不是心理诊断，不得压制正当申诉。
+- eternal-recurrence-test：纠正“非宇宙论假设”的错误，改为宇宙论主张与生命肯定功能的双层辨析。
+- amor-fati-practice：将日记与行动计划标为现代应用，不归于 Mencken。
+- master-slave-morality-read：标注 Mencken 的历史性解释及其时代偏见，禁止将类型用作现实人群标签。
+- will-to-power-unfalsifiable-guard：删除无依据的 Heidegger 归属，改为概念解释增量审查。
+- ascetic-ideal-paradox：收紧为恐惧、耗竭与主动自我约束的动因辨析，不作临床诊断。
+- self-legislation-design：改名为“价值重估后的自我标准设计”，明确不是康德式自我立法。
+- 已同步更新 p002 的 SKILL-INDEX 和 README 审计入口。
+
+## 七、最终复核记录
+
+- 10/10 张具备 R/I/A1/A2/E/B 六段结构。
+- 10/10 张执行步骤均为 6 步；均含预期产出和判停条件。
+- 书内 related_skills 全部指向 p002 实际存在的 Skill；无自引用、无悬空目标。
+- 10/10 张均标注 1913 年第三版来源与章节页码。
+- 原项目解析稿未包含在当前目录，因此不把其内容作为可独立核验的证据。
+- 1913 年第三版相较 1908 年初版有实质修订；本轮只对第三版完成核验，初版逐页比对未完成。
+- **结案判断：p002 在1913年第三版证据范围内完成来源归属纠偏、方法重写和书内结构／关系复核，可以结案。** 该结论不表示对 1908 年初版完成校勘，也不表示 Mencken 对 Nietzsche 的解释已被 Nietzsche 德文原典全面验证。
+- 下一本按编号顺序进入 p003。
