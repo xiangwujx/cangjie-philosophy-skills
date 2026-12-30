@@ -15,9 +15,9 @@
 | 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 从思想谱系到国民道德：历史连接如何服务现代国家叙事 | 已按第89—90、124—126页二手引文重构问题；仍待扫描页逐字复核 |
 | 6 | `cangjie-inoue-kogaku-critic-absorption` | 批判者在正统叙事中的位置：回应、排斥与吸纳 | 已改为回应／排斥／吸纳／并置四类处理方式审查 |
 | 7 | `cangjie-inoue-kogaku-position-over-argument` | 历史叙述中的位置与论证：评价是否有独立依据 | 已改为一般性位置—评价—论证审查；本书案例待核 |
-| 8 | `cangjie-inoue-kogaku-read-from-fracture` | 从裂缝读进去：先看论战，再看总论 | 现代阅读工具候选；不得归为井上原著方法 |
-| 9 | `cangjie-inoue-kogaku-lineage-three-questions` | 谱系三问：正面主张相同吗、吵过架吗、尽头是谁需要 | 现代综合工具候选；须区分原文依据与重构 |
-| 10 | `cangjie-inoue-kogaku-dual-standard-audit` | 双层标准：以当时看它，以今日用它 | 通用现代审计工具候选；暂无原著归属证据 |
+| 8 | `cangjie-inoue-kogaku-read-from-fracture` | 从裂缝读进去：先看论战，再看总论 | 已独立化为通用阅读工具；不依赖井上原著命题 |
+| 9 | `cangjie-inoue-kogaku-lineage-three-questions` | 谱系三问：正面主张相同吗、吵过架吗、尽头是谁需要 | 已独立化为通用谱系审计工具；不归为井上方法 |
+| 10 | `cangjie-inoue-kogaku-dual-standard-audit` | 双层标准：以当时看它，以今日用它 | 已独立化为通用历史评价工具；不归为井上方法 |
 
 本索引的状态判断是阶段性审计记录，不代表内容验收完成。逐条证据与后续处置规则见 AUDIT-LOG.md。
 
