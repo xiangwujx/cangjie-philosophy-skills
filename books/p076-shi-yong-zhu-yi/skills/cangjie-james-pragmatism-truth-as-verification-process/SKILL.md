@@ -60,6 +60,17 @@ tags: [william-james, truth, verification, humanism, cangjie]
 
 William James, *Pragmatism*, 1907, Lectures VI–VII, especially the discussion of verification and the three parts of reality.
 
+## 原著应用验收（1907年初版 Lectures VI–VII）
+
+**测试对象：** 第六讲将真理说明为验证、确认、佐证和吸收的过程；第七讲进一步分析感受材料、感受关系和既有真理如何约束新判断，并说明人的选择和解释参与真理形成。
+
+**通过判据：**
+- 能把真理理解为观念在经验中的验证过程，而非静止属性。
+- 能说明观念如何引导后续经验，并接受后续经验的确认或修正。
+- 能把新观念与既有真理对照，而非简单推翻过去。
+- 能同时保留现实约束和主体参与。
+- 不把詹姆斯的真理观简化为“有用即真”或短期满意。
+
 ## 使用纪律
 
 - 原著方法：以验证过程说明真理，追踪新观念与经验、既有知识的协调和修正。
