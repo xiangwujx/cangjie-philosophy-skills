@@ -967,3 +967,13 @@ Peter Geach在“Primitive Thisness and Primitive Identity”（*The Journal of 
 方法处置：暂作为q.6/q.7的旧版文本线索，不新增Skill，也不直接并入现有个体化Skill。需进一步核对Geach所引旧版段落与OTh VII q.6–7的对应内容，确认奥卡姆究竟否认何种形式的不可分辨者同一性，以及论证是否涉及空间/时间区分或圣体中的实体/部分关系。
 
 来源：Peter Geach, “Primitive Thisness and Primitive Identity,” *The Journal of Philosophy* 76/1 (1979), p.14, n.17；OTh VI (1982), *Introductio*, pp.13*–14*的审查条目对照表；旧版：*Opera Plurima* (Lyon, 1494–1496), Reportatio IV, q.4N and q.5。
+
+## 61. OTh V Reportatio II, q.6：天使作为他者认知与意愿的部分原因
+
+Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁文：“*angelus non potest aliquid causare nisi volendo et intelligendo. Quia unus potest alium intuitive videre et diligere, igitur angelus visus potest esse causa partialis cognitionis intuitivae et volitionis alterius, sicut obiectum est causa partialis sine aliqua intellectione et volitione praevia*。”其论证指出，一个天使能够直觉认识并爱另一个天使，因此被看见的天使可以成为另一主体直觉认识与意愿活动的部分原因；对象不必先对主体形成认识或意愿活动，才能作为部分原因参与主体活动。
+
+方法处置：并入intuitive-abstract-cognition Skill。分析认知因果关系时，分别识别主体、对象、认知活动、意愿活动及共同原因；区分对象的部分因果贡献与主体自身活动，不把部分原因误称为全部原因，也不擅自增加对象必须先认知主体的中介步骤。
+
+边界：该论证以天使之间的认知和意愿为神学案例，不可未经论证推广为所有人类认知活动的普遍因果模型。其方法价值在于把对象因果贡献与主体认知活动分层。
+
+来源：OTh V, q.6, pp.88–89；Sonja Schierbaum, “Ockham on Awareness of One’s Acts: A Way Out of the Circle,” *Vivarium* 56 (2018), pp.??，引文注39（页码待核）。
