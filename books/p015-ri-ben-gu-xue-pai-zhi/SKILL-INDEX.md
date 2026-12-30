@@ -12,7 +12,7 @@
 | 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古即创新：他回到的那个「本来」是谁定的 | 候选保留；须核实古学定义及其选择性解释 |
 | 3 | `cangjie-inoue-kogaku-empty-practical-binary` | 寂静主义与活动主义框架审查：评价标签是否替代具体论证 | 已删除未经证实的「宋儒＝空、古学＝实」等式；改审术语框架 |
 | 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 思想承传关系核验：影响、继承与论争如何区分 | 已改为中立承传关系核验；原案例未证实 |
-| 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 方法跳到性格：从「重制度」怎么就到了「民族性」 | 研究方向有二手文献支持；仍须核验初版第89—90、124—126页 |
+| 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 从思想谱系到国民道德：历史连接如何服务现代国家叙事 | 已按第89—90、124—126页二手引文重构问题；仍待扫描页逐字复核 |
 | 6 | `cangjie-inoue-kogaku-critic-absorption` | 批判者在正统叙事中的位置：回应、排斥与吸纳 | 已改为回应／排斥／吸纳／并置四类处理方式审查 |
 | 7 | `cangjie-inoue-kogaku-position-over-argument` | 历史叙述中的位置与论证：评价是否有独立依据 | 已改为一般性位置—评价—论证审查；本书案例待核 |
 | 8 | `cangjie-inoue-kogaku-read-from-fracture` | 从裂缝读进去：先看论战，再看总论 | 现代阅读工具候选；不得归为井上原著方法 |
