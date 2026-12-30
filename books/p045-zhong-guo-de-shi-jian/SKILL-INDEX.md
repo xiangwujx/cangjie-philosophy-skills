@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：50
+- 当前有效卡片：51
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -58,6 +58,7 @@
 | 48 | `cangjie-p045-2026-cross-confessional-virtue-recognition` | 跨宗教传统中的德性识别与评价标准分离 | 评价不同宗教和文化群体的道德实践时，区分宗教身份、规范认识、行动动机和实际德性表现。 |
 | 49 | `cangjie-p045-2026-competing-failure-explanations` | 道德实践未达完善的竞争性解释比较 | 分析实践未达目标时，比较自然能力限制、认识方法缺陷、外部条件和动机等不同解释；依据1726年注释研究。 |
 | 50 | `cangjie-p045-2026-exemplar-imitation-limit` | 榜样模仿的概念边界与迁移限制 | 设计榜样教育时，提取行为背后的原则、构成要素和情境条件，检验学习者能否从模仿迁移到自主判断。 |
+| 51 | `cangjie-p045-2026-praxis-habit-empirical-method` | 道德实践中的习惯养成与经验研究方法 | 区分道德义务的理论证明与德性习惯的实践形成，结合行为观察、训练和经验反馈研究德性养成。 |
 
 ## 使用约束
 
