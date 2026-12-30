@@ -4,6 +4,8 @@ description: |
   当你需要把一段经历、一个现象、一次观察写清楚，却一写就滑向评论与归因时使用：只呈现结构（何时、何境、如何变化），不带评价与解释，写完再单列解释；判据是「一段纯描述＋一句解释分立」。适用于田野笔记、访谈记录、事故观察、写作训练。不适用于需要结论的汇报（另写解释段）。英文触发： describe before you explain.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 5 动作二 本质描述；3 四（怀疑之描述）
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, description, cangjie]
 related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-interested-disinterested]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barr
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级阅读、描述或研究设计工具，不是已核实的Barrette原著操作方法。其步骤来自旧解析稿或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
