@@ -4,6 +4,7 @@ description: |
   当已有的亲爱之心需要推及家庭之外的人与更广泛对象时使用：从“老吾老、幼吾幼”出发，检验能否把同一关切推及他人；同时区分亲亲、仁民、爱物的不同关系与责任层次。适用于家庭伦理、公共关怀、社会政策与环境伦理讨论。不适用于把亲疏差等直接转化为歧视或取消公共规则。英文触发： extend care outward without erasing relational distinctions.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 梁惠王上·推恩；尽心上·亲亲而仁民
+method_type: source_derived_application
 tags: [mencius, benevolence, extension, cangjie]
 related_skills: [cangjie-mencius-tip-not-whole, cangjie-mencius-property-then-teaching]
 ---
