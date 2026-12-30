@@ -190,3 +190,29 @@ Rondo Keele, Formal Ontology in the Fourteenth Century（2002）逐段讨论OTh 
 2. d.10：目前只确认神学论题及文本页码；不从研究者的系统重构中提炼奥卡姆Skill。
 3. d.14：更多中介的论证支持对“简约原则”作严格限界；并入审计边界，不另立卡。
 4. d.15、d.16、d.18仍缺少足够的一手文本链，继续标记未完成，不以二手综述补齐。
+
+## 11. 续审记录：文本类型校准与未覆盖辨的检索结果
+
+### 11.1 先区分 Ordinatio 与 Reportatio 的文本性质
+
+本轮取得Eric W. Hagedorn编译的 *William of Ockham: Questions on Virtue, Goodness, and the Will*（Cambridge University Press, 2021）全文预览。其“Note on the Texts”明确说明：第一卷《箴言集》注释经奥卡姆本人修订、扩充学生讲课记录，形成较完整的 *Ordinatio*；第二至第四卷只有学生记录的 *Reportatio*，未形成同类作者修订稿。作者还指出，奥卡姆在第二至第四卷并不总是逐行解释伦巴德文本，而常借题讨论哲学与神学问题。
+
+这项区分影响P073后续蒸馏的证据标准：第一卷以作者修订稿为主要方法来源；第二至第四卷必须把讲课记录的文本性质纳入来源说明，不能无差别地把所有表达都视为同等定稿程度。Hagedorn的说明属于可靠的文本史研究，可用于确定文献性质，不替代各卷原典本身。
+
+### 11.2 第十一至第十三辨：本轮检索结论
+
+本轮分别以OTh III d.11、d.12、d.13及拉丁文、英文译文、页码引文检索，未找到可稳定逐段读取的新增原典全文或足以核验完整论证链的拉丁转录。现有d.12、d.13页码线索仍保留在第8节，不升级为已完成原典核验。另检索到的Ockham *Summa logicae* 文本及其他作品，不属于OTh III相应辨，不能拿来填补这些辨的原文缺口。
+
+### 11.3 第十五、第十六及第十八辨
+
+本轮检索未获得足以建立辨—问—批判版页码—完整原文段落对应关系的可靠材料。继续保持未核验状态；不根据相邻辨的主题推断其内容，也不从二手文献摘要直接创建Skill。
+
+### 11.4 第十七辨的独立英译佐证
+
+Hagedorn 2021年选译本目录明确收录 *Ordinatio* I, d.17, q.1–3，分别涉及受造仁爱形式、无受造仁爱形式时意志行为是否仍可有功德，以及每个有功德行为是否预设受造仁爱。其文本说明亦将该问与其他作品区分。此书可作为第十七辨的英译辅助核对来源，但不能代替OTh III拉丁批判版。
+
+来源：Eric W. Hagedorn (ed. and trans.), *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), “Note on the Texts and Translation”及目录。在线预览：https://api.pageplace.de/preview/DT0400.9781108588102_A45554366/preview-9781108588102_A45554366.pdf
+
+### 11.5 当前结论
+
+本轮没有新增Skill，也没有修改现有四张卡。新增的实质成果是明确了Ordinatio与Reportatio的文本史差异，并把第十一至第十三、十五至十六及第十八辨的检索结果如实标为未取得足够原典证据。下一步继续寻找OTh III扫描页或可核验的拉丁转录，优先补齐上述缺口；在OTh III未完成前不进入OTh IV。
