@@ -398,3 +398,12 @@ negative-coalition-test与retro-as-innovation已同步修订。此举避免将�
 - 1905年《朱子学派》序则强调朱子学作为德川三百年教育主旨，对国民道德发展有重大影响，故有必要开展史的研究。
 
 这组直接引用目标作品序文的二手证据进一步表明，不能把三部作品的作者自述目的合并为一个统一的「国民道德建构」目的。尤其对1902年《古学派》一书，应先尊重其序文所述学术史目的，再从正文具体段落检验是否出现国家认同、国民道德或教育用途。相关Skill已补入三序比较要求。
+
+
+## 32. NDL下一代数字图书馆前端路由与数据来源核实（2026-12-30）
+
+继续检查NDL Lab公开的前端源码仓库 `ndl-lab/tugidigi-web`，确认其图书阅读页由路由参数 `id` 取得PID，并在页面初始化时调用Book API读取书目数据，同时用 `https://www.dl.ndl.go.jp/api/iiif/{PID}/manifest.json` 装载IIIF图像。Book API服务端路径由前端配置拼接为 `/api/book/{PID}`；全文搜索则走Book API search接口。由此确认NDL Next Digital Library的服务结构确实支持以PID定位单书，而不是仅提供一个通用全文搜索入口。
+
+已测试前端图书页 `https://lab.ndl.go.jp/dl/book/754788`、书目API `https://lab.ndl.go.jp/dl/api/book/754788` 和全文API `https://lab.ndl.go.jp/dl/api/book/fulltext-json/754788`，当前web访问工具均返回不可访问。官方文档说明API可在非商业、非持续性使用条件下免申请调用；因此这里是当前工具的网络访问限制，不是NDL账号授权问题。暂未取得该PID的OCR正文或页面坐标。
+
+参考：NDL Lab《次世代デジタルライブラリー》服务说明与API说明；NDL Lab公开前端源码仓库 `ndl-lab/tugidigi-web` 中的book页面和book-service实现。
