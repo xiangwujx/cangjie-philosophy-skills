@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：53
+- 当前有效卡片：54
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -61,6 +61,7 @@
 | 51 | `cangjie-p045-2026-praxis-habit-empirical-method` | 道德实践中的习惯养成与经验研究方法 | 区分道德义务的理论证明与德性习惯的实践形成，结合行为观察、训练和经验反馈研究德性养成。 |
 | 52 | `cangjie-p045-2026-principled-empirical-eclecticism` | 原则论证与经验研究的开放综合方法 | 在理论研究中并行检验原则推演与经验材料，保留未决困难并按证据强度分级结论；理论背景来自沃尔夫后期方法论。 |
 | 53 | `cangjie-p045-2026-influence-vs-corroboration` | 思想影响、结构相似与理论印证的区分 | 研究跨文化思想关系时，区分直接影响、间接传播、结构相似和作者用异文化案例印证自身理论。 |
+| 54 | `cangjie-p045-2026-historical-personification-audit` | 历史人物作为文明整体象征的代称化审计 | 研究某位人物代表整个文明或传统时，区分历史人物、传播形象、文明代称、论证功能和被遮蔽的内部差异。 |
 
 ## 使用约束
 
