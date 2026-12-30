@@ -8,8 +8,6 @@ tags: [criticism, canon, historiography, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-method-to-character-jump]
 ---
 
-批判者在正统叙事中的位置：回应、排斥与吸纳
-
 # 批判者在正统叙事中的位置：回应、排斥与吸纳
 
 ## S — 来源与归属审计（非原著方法）
