@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14；Opera Theologica I (1967), II (1970), IV (1979), V (1981), VI (1982), VII (1984)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -123,21 +123,36 @@ Reportatio IV, q.2（OTh VII, p.23）指出，主体可以通过对某个绝对�
 3. 不把“通过偶性认识主体”误写成“对主体本身有同样方式的直接直觉”。
 4. 区分直接对象、承载主体及由前者引出的后续判断。
 
-### 补充：记忆具有部分对象与整体对象两个层次
+### 补充：记忆的直接对象、完整命题与间接对象必须分层
 
-Reportatio IV, q.14（OTh VII, pp.290–298、310–311）提出记忆活动的双重对象结构。记忆的部分对象是主体先前实施过的活动，可以是理智或感官中的直觉/抽象认知，也可以是意志或感性欲求中的活动；整体对象则是一个关于过去活动的复合命题，例如“我曾在某地看见这个”“我在那一天听见约翰阅读”。
+《Reportatio》第四卷第十四问（OTh VII, pp.290–298、310–312）讨论记忆活动如何指向过去。奥卡姆指出，记忆活动首先涉及主体先前实施过的活动；该活动可以是理智或感官中的直觉/抽象认知，也可以是意志或感性欲求活动。关键原文称，记忆活动“相对于某个先前且过去的活动”（*respectu alicuius actus praecedentis et praeteriti*，OTh VII, p.292）。
 
-奥卡姆还区分两种认识：第一种是记忆性认识，直接指向过去的活动；第二种是由记忆性认识引出的明证认识，进一步确认过去活动的相关对象或事实。记忆并非简单地把过去活动原样重放，而是把过去活动与“它发生在过去”的时间标记结合起来，形成一个复合认知对象。
+奥卡姆进一步区分记忆活动的部分对象与完整对象（OTh VII, pp.295–296）：
 
-执行时：
+- **部分对象**：主体先前实施的行动或认知活动。
+- **完整对象**：一个复合命题，由该过去活动与标记过去时间的词项或时间成分构成，例如“我曾在那里看见这个”“我在那一天听见约翰阅读”。
 
-1. 识别记忆活动所指向的过去活动，即部分对象。
-2. 检查该过去活动是否还指向外部对象；若有，区分直接记忆对象与间接对象。
-3. 将过去活动与时间标记结合，明确整体对象所表达的命题。
-4. 区分直接的记忆性认识与由它引出的后续明证认识。
-5. 不假定所有记忆都必然有两个对象；若过去活动本身没有外部对象，记忆可能只有一个对象。
+因此，记忆不是简单地把过去活动原样重放。当前主体形成的是一个新的记忆活动，并把先前活动标记为已经发生的过去活动。记忆的时间结构与主体归属都必须在分析中明确呈现。
 
-**预期产出**：过去活动（部分对象）—时间标记—整体命题—间接对象—后续明证判断的结构图。
+当先前活动曾指向外部对象时，还须区分**直接对象与间接对象**：当前记忆直接指向主体先前的看见、听见或思考活动；外部对象则因曾是该过去活动的对象而被间接重新把握。Perler将这一结构解释为“双重意向性”。但这不意味着奥卡姆主张所有记忆都必然有两个对象：若被记忆的过去活动本身没有外部对象（例如某种情绪或纯内在活动），记忆可以只有一个对象。
+
+记忆性认识还可能引出后续的明证认识。OTh VII, pp.296–297区分第一种记忆性认识与随后由其引出的明证认识。分析时不要把“记得自己曾听见某事”与“由此确认当时确有该事”压成同一个认知步骤；后者需要检查记忆是否真实可靠及其推论条件。
+
+#### 可执行的记忆结构审查
+
+1. **识别过去活动**：明确主体过去做了什么、感知了什么、思考了什么或意愿了什么。
+2. **识别部分对象**：说明当前记忆直接指向哪一个过去活动。
+3. **重建完整对象**：将过去活动与时间成分组成完整命题，并标明主体归属。
+4. **识别间接对象**：若过去活动曾指向外部对象，说明当前记忆如何通过过去活动间接指向它；若没有外部对象，不强行增加第二对象。
+5. **区分认知层次**：区分记忆性认识与由其引出的后续明证认识，分别说明证据条件。
+6. **检查习性机制**：过去活动产生习性，习性在适当条件下引发新的相似活动；新的活动并非旧活动复活。
+7. **检查结构连续性**：新活动可以保留旧活动的意向内容或结构，但其因果功能已改变；不能把“内容相似”误作“活动完全相同”。
+
+Perler对习性机制的解释强调，习性传递的是意向结构，不是一张储存在心灵中的图像。该解释有助于理解奥卡姆如何以“行动—习性—新行动”的因果链说明记忆，无须另设一个独立的表象实体。此处应区分奥卡姆原文、Perler的“双重意向性”解释，以及本Skill整理出的分析步骤。
+
+**预期产出**：过去活动（部分对象）—过去时间标记—完整命题—间接对象（如有）—后续明证认识的结构图。
+
+**边界**：奥卡姆关于记忆的讨论嵌入灵魂分离与末日审判等神学语境；现代应用只能借用对象分层、时间标记和因果链审查，不得把其灵魂本体论或习性理论直接等同现代认知科学。
 
 ## A1 — 原著中的应用
 
@@ -170,7 +185,7 @@ Reportatio IV, q.14（OTh VII, pp.290–298、310–311）提出记忆活动的�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–311）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–312）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -188,4 +203,4 @@ Reportatio IV, q.14（OTh VII, pp.290–298、310–311）提出记忆活动的�
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
 - **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；J. Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021), 引述Reportatio IV, q.14, OTh VII, pp.295–298及310–311。
-- **重蒸馏日期**：2026-12-30。
+- **记忆理论补充研究**：Dominik Perler, “Ockham on Memory and Double Intentionality,” *Topoi* 41 (2022), pp.133–142，DOI: 10.1007/s11245-020-09728-9；尤其引用OTh VII, pp.292、295–298、310–312。Perler的“双重意向性”是研究者的解释框架，不能直接写成奥卡姆自己的术语。\n- **重蒸馏日期**：2026-12-30。
