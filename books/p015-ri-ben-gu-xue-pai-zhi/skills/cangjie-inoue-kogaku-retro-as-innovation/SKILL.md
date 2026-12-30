@@ -1,9 +1,9 @@
 ---
 name: cangjie-inoue-kogaku-retro-as-innovation
 description: |
-  当思想家或改革者宣称「回到经典」「恢复本来」时使用：区分其引用的古典权威、实际解释方法、对旧传统的改造，以及由此形成的新学说。判据是「经典依据—解释方法—创新内容」三层对照。适用于思想史、经典诠释、制度改革和传统再造。英文触发：return-to-classics and intellectual innovation.
+  当思想家或改革者宣称「回到经典」「恢复本来」时使用：区分其引用的古典权威、实际解释方法、对旧传统的改造，以及由此形成的新学说。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
+source_chapter: 叙论及三篇学说；1902年初版逐人论证未完成
 tags: [inoue, classical-interpretation, intellectual-history, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-dual-standard-audit]
 ---
@@ -62,9 +62,8 @@ related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kog
 
 ## 审计信息
 
-- **V1 来源定位**：旧解析稿章节锚点不可复核；二手研究线索不构成原著逐字证据。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、二手解释与当代迁移。
 - **分析对象**：井上哲次郎《日本古学派之哲学》1902年初版。
-- **方法来源状态**：本 Skill 的操作步骤属于当代重构，不归为井上原著方法。
-- **蒸馏日期**：2026-12-30。
+- **方法来源状态**：本卡为现代分析工具，不归为井上原著方法。
+- **证据状态**：古学／新学概括来自1926年版二手研究；1902年初版待核。
+- **原始解析稿状态**：此前引用的解析稿未在仓库找到；旧章节锚点不作为原著定位。
+- **本轮处理日期**：2026-12-30。
