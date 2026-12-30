@@ -66,7 +66,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 4. 检查主体是否实际实施了违反其义务的行为。
 5. 分别报告倾向、欲望、意志同意与道德责任，不用一个“冲动”概念覆盖所有层次。
 
-此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的* fomes peccati*直接等同某一现代生理或心理机制。
+此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的*fomes peccati*直接等同某一现代生理或心理机制。
 
 ## A1 — 原著中的应用
 
@@ -100,7 +100,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161、352–390及q.12，分别涉及感性倾向、意志控制、道德归属与德性习性形成。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
