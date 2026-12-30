@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -68,6 +68,22 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的*fomes peccati*直接等同某一现代生理或心理机制。
 
+### 补充：道德恶可能是规范身份，不是灵魂中新增的实体
+
+Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大罪（*peccatum mortale*）的定义。奥卡姆指出，大罪只有名义定义（*definitio nominalis*），没有实在定义（*definitio realis*），因为“大罪”并不指称一个单一的实在事物：它既不是新产生的实体，也不是灵魂中的绝对偶性、某种被剥夺的性质或一个额外关系。其名义定义是：某人实施或遗漏了某行为，因此负有遭受永恒惩罚的义务。
+
+这一区分要求把行为、规范身份与灵魂中的实体状态分开。犯罪行为发生后，不必假定灵魂中留下一个新的“罪实体”；道德身份由行动者的行为/遗漏及其所承担的义务共同构成。
+
+执行时：
+
+1. 明确所讨论的是行为本身，还是行为之后形成的规范身份。
+2. 识别行动者实施或遗漏了什么行为。
+3. 确认该行动者是否负有实施相反行为或避免该行为的义务。
+4. 检查所谓“罪”是否真的指称一个新的实体、偶性、剥夺或关系；若没有独立本体证据，不把规范身份实体化。
+5. 区分行为造成的现实变化与规则/神圣命令赋予的惩罚义务。
+
+该分析属于奥卡姆的神学罪论；它可用于审查规范性概念是否被不必要地实体化，但不能把永恒惩罚的神学结论直接迁移到现代法律或组织纪律。
+
 ### 补充：理智呈现终极目标，不会必然决定意志去享受它
 
 《Reportatio》里昂印本第四卷第十六问（OTh VII, pp.340–361）讨论享受（*fruitio*）是否必然由意志引发，还是以偶然方式由意志引发、因而处于意志的能力范围内。奥卡姆认为，即使理智呈现上帝或某对象为终极目标，意志仍能拒绝享受它；理智对对象的认识与意志对对象的享受是不同活动，前者不必然决定后者。
@@ -115,7 +131,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.10–11；q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
