@@ -2,7 +2,7 @@
 name: cangjie-ockham-sentences-theology-and-science
 description: |
   当“不能自然证明”“凭信仰接受”“不是科学知识”被混为同一个判断，或把奥卡姆的认识论界限直接称作怀疑论时使用。依《Ordinatio》序论第一至第七问，区分自然可知的神学真理、超自然可知的信仰真理、明证知识与严格意义的科学。英文触发：distinguish faith, evident knowledge, and scientific demonstration.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第四卷《Reportatio》
 source_chapter: Prologus, quaestiones I–VII；I, distinctiones XXXVIII–XL, quaestiones unicae；I, distinctio XXXIX, quaestio III；Opera Theologica I (1967) 与 IV (1979)
 tags: [ockham, theology, epistemology, science, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition]
@@ -26,6 +26,20 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 4. **严格意义的科学**：必须符合关于明证性、必然性及证明方式的条件。
 
 “不能以某种方式证明”只限制该种证明的范围，不自动推出命题为假；同样，不能证明为假也不构成命题为真的证据。
+
+### 补充：区分神学命题的三种知识根据
+
+Reportatio IV, q.1（OTh VII, p.17）使用一条明确的证据条件：某命题若既不能从《圣经》得知，也不能由经验得知，且不能从自明命题推导出来，就不能声称已经以明证方式知道。该问的语境是神学命题的可知性；《圣经》权威、经验与自明前提所支持的理性论证，是不同类型的根据，不能互相冒充。
+
+分析神学主张时：
+
+1. 明确主张的具体命题，不以“神学上如此”代替论证。
+2. 检查是否有相关《圣经》文本作为权威根据，并辨别文本是否真正支持该命题。
+3. 检查是否存在直接经验；若无经验，不得把经验性知识作为依据。
+4. 检查是否能从自明前提经有效推理推出该命题。
+5. 若三种根据均不成立，应将该命题归类为尚未明证、仅凭信仰接受或证据不足，而不是自然科学意义上的知识。
+
+**边界**：此条件针对神学命题及其证据身份。不能把《圣经》权威当作自然科学实验的替代，也不能因为某命题不是明证知识，就直接推出它为假。
 
 ### 补充：先澄清“能知道更多”究竟在问什么
 
