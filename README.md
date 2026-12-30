@@ -79,7 +79,7 @@
 | 71 | 勒内·笛卡尔《谈谈方法》 | 2 张（重组后） | `books/p049-tan-tan-fang-fa/` |
 | 72 | 卡尔·波普尔《历史决定论的贫困》 | 5 张（重组后） | `books/p050-li-shi-jue-ding-lun-de/` |
 | 73 | 卡尔·波普尔《猜想与反驳》 | 4 张（重组后） | `books/p051-cai-xiang-yu-fan-bo/` |
-| 74 | 卢西亚诺·弗洛里迪《第四次革命》 | 11 张 | `books/p052-di-si-ci-ge-ming/` |
+| 74 | 卢西亚诺·弗洛里迪《第四次革命》 | 2 张（重组后） | `books/p052-di-si-ci-ge-ming/` |
 | 75 | 吉勒·德勒兹《差异与重复》 | 11 张 | `books/p053-cha-yi-yu-chong-fu/` |
 | 76 | 吉奥乔·阿甘本《什么是哲学》 | 11 张 | `books/p054-shen-me-shi-zhe-xue/` |
 | 77 | 君特·菲加尔《不显现性：现象学的空间》 | 12 张 | `books/p055-bu-xian-xian-xing-xian/` |
