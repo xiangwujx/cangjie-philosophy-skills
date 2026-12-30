@@ -38,3 +38,5 @@
 - **H. L. Mencken《尼采哲学》1913年第三版重建版（10张）** → [原著重建索引](books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/SKILL-INDEX.md)
 
 - **J. J. C. Smart《功利主义伦理学体系纲要》1973年修订版重建（10张）** → [原著重建索引](books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/SKILL-INDEX.md)
+
+- **W. V. Quine《论何物存在》1948年原刊重建（9张）** → [原著重建索引](books/p004-lun-he-wu-cun-zai/rebuild-1948-original/SKILL-INDEX.md)
