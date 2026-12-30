@@ -63,7 +63,7 @@
 | 55 | 伊曼努尔·康德《纯粹理性批判》 | 12 张（新蒸馏） | `books/p033-chun-cui-li-xing-pi-pan/` |
 | 56 | 伊曼努尔·康德《道德形而上学》 | 12 张（新蒸馏） | `books/p034-dao-de-xing-er-shang-xue/` |
 | 57 | 伊曼努尔·康德《道德形而上学奠基》 | 12 张（新蒸馏） | `books/p035-dao-de-xing-er-shang-xue-2/` |
-| 58 | 伏尔泰《哲学通信》 | 10 张 | `books/p036-zhe-xue-tong-xin/` |
+| 58 | 伏尔泰《哲学通信》 | 12 张（新蒸馏） | `books/p036-zhe-xue-tong-xin/` |
 | 59 | 伏尔泰《论宽容》 | 10 张 | `books/p037-lun-kuan-rong/` |
 | 60 | 伯特兰·罗素《哲学问题》 | 10 张 | `books/p038-zhe-xue-wen-ti/` |
 | 61 | 伯特兰·罗素《心的分析》 | 10 张 | `books/p039-xin-de-fen-xi/` |
