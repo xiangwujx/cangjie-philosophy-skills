@@ -873,10 +873,12 @@ Reportatio IV, q.14, OTh VII, pp.290–298、310–311。奥卡姆区分记忆�
 
 方法处置：并入intuitive-abstract-cognition Skill，区分过去活动、时间标记、整体命题及间接对象。
 
-### q.16：意志可以拒绝理智判断的终极目标
+### q.16：意志自由论的文本身份尚未确认
 
-Reportatio IV, q.16, OTh VII, pp.345–357。奥卡姆指出，即使理智判断某对象为终极目标，意志仍能拒绝它；意志可以对同一对象实施愿意或不愿意的相反活动。意志不因理智判断某对象为善或终极目标，就必然被决定去追求它。
+里昂印本Reportatio IV, q.16（OTh VII, pp.345–357）包含“受造意志可以符合神圣命令；上帝能够命令受造意志恨祂”等论证。后世研究据此讨论奥卡姆的神命伦理与意志自由。
 
-方法处置：并入will-conformity Skill，要求分开理智的价值判断与意志的实际选择，不把前者直接推成后者的必然决定。该结论属于奥卡姆神学自由意志理论，不能直接推广为所有心理活动的经验定律。
+但Boehner对第四卷手稿传统的核心清单只确认qq.4–14（并认为q.1–14很可能属于原始Reportatio）；q.15–16未进入其确认的核心问次清单。OTh VII序论还指出第四卷末尾存在手稿支持有限的附加疑难（*Dubitationes additae*）。目前尚未找到足以证明q.16属于原始Reportatio主体的手稿证据。
+
+方法处置：本轮撤下q.16在will-conformity Skill中的正式来源地位。其内容保留为“里昂印本附加问题/文本身份待核”研究线索；不得把它当作原始Reportatio IV的确定方法，也不据此扩展P073核心Skill。
 
 来源：OTh VII, q.14, pp.290–298、310–311；Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021)；OTh VII, q.16, pp.345–357；Pasnau, “Teleology and the Will in Ockham”。
