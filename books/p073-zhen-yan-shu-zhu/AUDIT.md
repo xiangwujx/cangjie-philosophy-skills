@@ -335,3 +335,13 @@ d.16的材料提供了一个可能的局部程序：先把一个复合神学表�
 ### 16.3 本轮方法决策
 
 本轮不增加Skill。d.13的虚构对象理论必须保留“依某一意见而言”的限定；d.15的关系论证与d.16的派遣定义分解分别记录，不强行合并。d.16的“复杂表达—必要条件—可见标志”程序作为局部神学语义方法候选，须待拉丁原文复核后再决定是否固化。当前四张正式Skill继续保持原状。
+
+## 17. 版本范围复核：OTh III 的辨次覆盖
+
+本轮再次核对Franciscan Institute官方出版目录与《剑桥奥卡姆指南》的版本说明。官方目录明确列出OTh III为 *Scriptum in Librum Primum Sententiarum (Ordinatio), Distinctiones 4–18*；《剑桥奥卡姆指南》也将OTh III标为I.4.1–18.1，OTh IV为I.19.1–48.1。因此，P073当前第一卷尚未完成的范围确实是OTh III的d.4–d.18，下一卷OTh IV从d.19开始。此前部分书目网页出现OTh III只列d.4–d.8的书目简写，与官方目录及学术指南不一致，不作为范围依据。
+
+另确认Google Books已数字化OTh III（University of Michigan原藏本，2007年数字化），页面提供拉丁原版书目信息和全文索引词，但当前可访问页面未开放可读的逐页正文。因此它能确认版本与数字化记录，不能充当本轮已逐页核验d.18的证据。
+
+本轮结论：没有新增d.18原文，也不把Google Books索引误称为原文访问。继续保留d.18未核验状态。下一阶段继续以OTh III完整d.4–d.18为范围，不误入OTh IV。
+
+来源：Franciscan Institute Publications, *Theological Works of William of Ockham*, Volume III说明； *The Cambridge Companion to Ockham*, “Ockham’s Writings”对OTh I–VII卷册范围的说明；Google Books OTh III书目页（数字化记录）。
