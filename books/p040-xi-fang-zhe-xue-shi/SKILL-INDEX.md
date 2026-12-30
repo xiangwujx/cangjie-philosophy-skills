@@ -1,17 +1,34 @@
-# 伯特兰·罗素《西方哲学史》 · Skill 索引
+# 伯特兰·罗素《西方哲学史》· 新蒸馏 Skill 索引
 
-- 源稿：`伯特兰·罗素《西方哲学史》.md`
-- 卡片数：10
+- 编号：p040
+- 新建卡片：12 个原著方法论 Skill
+- 底本：A History of Western Philosophy, New York: Simon and Schuster, 1945
+- 原著语言：英语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-russell-history-wphil-three-way-markup` | 转述、评价、讽刺：一段话里三样东西 | 当你在读一篇带强烈立场的评论（书评、专家意见、上级批语、咨询报告）时使用：把段落逐句标成三类——转述（对方说了什么）、评 |
-| 2 | `cangjie-russell-history-wphil-unnamed-territory-sort` | 三分定位：这事归科学、归权威，还是归讨论 | 当一场争论各方在不同层面各说各话时使用：把问题切成三块——可被经验证实／否证的（交方法与数据）、由权威或教条规定的（说清 |
-| 3 | `cangjie-russell-history-wphil-cause-and-effect-both-ways` | 既是果也是因：思想与处境的双向账 | 当解释一种风气、一套做法为何流行时使用：两问并行——它回应了什么处境（果：政治、经济、科学条件）；它后来又改变了什么（因 |
-| 4 | `cangjie-russell-history-wphil-historian-stance-mapping` | 先找史家的尺子：他偏爱什么、厌恶什么 | 当你要长期使用一位作者的材料时使用：先做三件事——定位其价值尺度（推崇什么、厌恶什么）、标出态度强度（对谁近乎敌意）、记 |
-| 5 | `cangjie-russell-history-wphil-person-versus-argument` | 我不喜欢他，和他论证有误，是两件事 | 当你要否定一个人（或一套主张）时使用：把两句分开写——「我（或作者）不喜欢这个人／这套主张」与「他的论证在哪一步站不住」 |
-| 6 | `cangjie-russell-history-wphil-framework-reliable-detail-pending` | 框架可靠、细节待核：先给定信息定级 | 当你依赖一份二手材料（通史、综述、报告、老同志回忆）做判断时使用：先判定它的证据类型——框架型（结构、分期、线索可靠）还 |
-| 7 | `cangjie-russell-history-wphil-two-pole-tension` | 两极配比：一个系统里理性与激情各占几分 | 当一个群体（单位、村、家庭）同时表现出严谨与狂热、讲理与讲情两副面孔时使用：不判谁对谁错，而测两极配比——重观察推理的一 |
-| 8 | `cangjie-russell-history-wphil-authority-bound-philosophy` | 结论已定：这时候讨论还能干什么 | 当一个领域的结论由权威先定、讨论空间被限定时使用：不假装还能自由提问，而把力气放在三处——把结论论证得更严密、把体系整合 |
-| 9 | `cangjie-russell-history-wphil-cost-of-the-answer` | 答案的代价：他反对谁，付出了什么 | 当你要理解一个人的主张、或评估一套方案是否值得采纳时使用：写三联——他试图回答的问题、给出的答案、这个答案付出的代价（放 |
-| 10 | `cangjie-russell-history-wphil-map-then-correct` | 先要地图，再校坐标：通史的正确用法 | 当你面对一个陌生领域、需要快速建立整体图景时使用：两阶段——先借一部有影响力的通史／综述建立框架（分期、主线、关键人物与 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [思想与社会双向因果分析](skills/cangjie-russell-hwp-1945-philosophy-society-reciprocal-causation/SKILL.md) | 社会条件与思想的相互塑造 | 序言、导论 |
+| 2 | [哲学价值与历史影响分离](skills/cangjie-russell-hwp-1945-philosophical-merit-vs-historical-influence/SKILL.md) | 理论成就与传播影响分开 | 序言 |
+| 3 | [历史材料取舍](skills/cangjie-russell-hwp-1945-historical-selection-and-depth-rule/SKILL.md) | 少而充分的通史选择 | 序言 |
+| 4 | [哲学家处境重建](skills/cangjie-russell-hwp-1945-historical-context-reconstruction/SKILL.md) | 思想与时代背景联系 | 序言、导论 |
+| 5 | [哲学体系成分分析](skills/cangjie-russell-hwp-1945-philosophy-system-composition-analysis/SKILL.md) | 宗教伦理与科学探究配比 | 导论 |
+| 6 | [科学、神学与哲学边界定位](skills/cangjie-russell-hwp-1945-science-theology-philosophy-boundary/SKILL.md) | 知识确定性与探究方式 | 导论 |
+| 7 | [不确定性行动原则](skills/cangjie-russell-hwp-1945-uncertainty-without-paralysis/SKILL.md) | 未知承认与行动能力 | 导论 |
+| 8 | [思想史分期分析](skills/cangjie-russell-hwp-1945-periodization-and-transition-analysis/SKILL.md) | 制度转换与思想重心变化 | 导论 |
+| 9 | [社会凝聚与个人自由分析](skills/cangjie-russell-hwp-1945-social-cohesion-liberty-tension/SKILL.md) | 共同体秩序与个体自主张力 | 导论 |
+| 10 | [知识制度与权力结构分析](skills/cangjie-russell-hwp-1945-institutional-power-knowledge-analysis/SKILL.md) | 教育、组织与传播资源 | 导论 |
+| 11 | [史家立场审查](skills/cangjie-russell-hwp-1945-historian-interpretive-stance-audit/SKILL.md) | 史实、解释与评价分层 | 序言、全书 |
+| 12 | [综合史写作](skills/cangjie-russell-hwp-1945-historical-synthesis-and-scope-control/SKILL.md) | 跨领域综合与专业边界 | 序言、全书 |
+
+## 使用顺序
+
+- 解释思想兴起：1 → 4 → 5 → 8 → 10。
+- 评价思想家：2 → 11。
+- 编写思想史：3 → 4 → 8 → 12。
+- 分析现代思想冲突：5 → 6 → 7 → 9。
+
+## 使用原则
+
+罗素的通史是具有明确立场的综合解释，不是中立人物辞典。使用时应区分作者的史实叙述、因果解释、哲学评价和修辞判断，并回到原典与专业史学研究核验。
