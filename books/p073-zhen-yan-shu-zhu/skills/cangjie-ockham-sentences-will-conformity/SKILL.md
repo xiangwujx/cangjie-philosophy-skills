@@ -145,7 +145,7 @@ Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.10–11；q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5、qq.10–11；q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制；OTh VII, pp.45、55（qq.3–5组内规范秩序引文）、195–198、208–210、220（qq.10–11），340–361（附加问题q.16）。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
@@ -157,7 +157,7 @@ Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5、qq.10–11；q.16（附加争辩文本）。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
