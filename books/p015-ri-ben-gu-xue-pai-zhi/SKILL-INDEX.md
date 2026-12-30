@@ -8,13 +8,13 @@
 
 | # | Skill | 当前定位 | 本轮状态 |
 |---|---|---|---|
-| 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 共同实践立场来自1926年版二手解释；1902年初版须逐人核验 |
+| 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 共同实践立场及仁斋—徂徕部分共性来自1926年版二手解释；1902年初版须逐人核验 |
 | 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古与创新：回到经典如何形成新学说 | 现代工具；「古学／新学」概括来自1926年版二手研究，1902年初版待核 |
 | 3 | `cangjie-inoue-kogaku-empty-practical-binary` | 寂静主义与活动主义框架审查：评价标签是否替代具体论证 | 已纠正跨版本引用；禁止将标签等同空／实 |
 | 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 思想承传关系核验：影响、继承与论争如何区分 | 通用关系审查；仁斋—徂徕关系案例未证实 |
 | 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 思想谱系与国家道德叙事：自述目的、文本操作与后续用途 | 已纳入1902年序文自述目的与第89—90、124—126页线索；须区分学术史目的和后续政治用途，原页待核 |
 | 6 | `cangjie-inoue-kogaku-critic-absorption` | 批判者在正统叙事中的位置：回应、排斥与吸纳 | 通用叙事审查；本书具体收编命题未证实 |
-| 7 | `cangjie-inoue-kogaku-position-over-argument` | 思想史定位与论证的关系：人物角色标签是否遮蔽差异 | 已删除「先声—中坚—集成」无证断言；初版定位词待核 |
+| 7 | `cangjie-inoue-kogaku-position-over-argument` | 思想史定位与论证的关系：人物角色标签是否遮蔽差异 | 已删除「先声—中坚—集成」无证断言；鼻祖／嚆矢／先鋒的理由来自1926年版二手研究，初版待核 |
 | 8 | `cangjie-inoue-kogaku-read-from-fracture` | 从争议点切入阅读：先核分歧，再检验总论 | 通用阅读工具，不归为井上方法 |
 | 9 | `cangjie-inoue-kogaku-lineage-three-questions` | 谱系叙述三问：共同主张、历史关系与叙事功能 | 通用谱系工具，不归为井上方法 |
 | 10 | `cangjie-inoue-kogaku-dual-standard-audit` | 历史评价双重尺度：语境理解与当代检验 | 通用历史评价工具，不归为井上方法 |
