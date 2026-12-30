@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-theology-and-science
 description: |
   当“不能自然证明”“凭信仰接受”“不是科学知识”被混为同一个判断，或把奥卡姆的认识论界限直接称作怀疑论时使用。依《Ordinatio》序论第一至第七问，区分自然可知的神学真理、超自然可知的信仰真理、明证知识与严格意义的科学。英文触发：distinguish faith, evident knowledge, and scientific demonstration.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: Prologus, quaestiones I–VII；I, distinctio XXXIX, quaestio III；Opera Theologica I (1967) 与 IV (1979)
+source_chapter: Prologus, quaestiones I–VII；I, distinctiones XXXVIII–XL, quaestiones unicae；I, distinctio XXXIX, quaestio III；Opera Theologica I (1967) 与 IV (1979)
 tags: [ockham, theology, epistemology, science, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition]
 ---
@@ -38,6 +38,30 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 两轴交叉后再判断，不能因为“知道了不同内容”就推出“知道的总量增加”，也不能把广义认知与严格意义的知识混为一谈。
 
+### 补充：神对未来偶然事件的确定知识，不等于事件本身必然
+
+奥卡姆在第一卷第三十八辨唯一问中讨论上帝是否对所有未来偶然事件具有确定而必然的知识。他坚持：上帝确定、明证地知道所有未来偶然事件，知道矛盾命题中哪一边为真；但现世理智无法清楚说明这种知识的方式。不能因为上帝的知识不出错，就把未来事件本身改写成必然事件。
+
+这里至少要分开四个层次：
+
+1. **事件的偶然性**：事件是否仍有相反结果的现实能力或可能性。
+2. **命题的确定真值**：关于未来事件的矛盾命题，是否已有一边为真、另一边为假。
+3. **知识的确定性**：上帝是否确定知道哪一边为真。
+4. **命题的必然性**：该命题是否在一切可能情形下都必然为真。
+
+奥卡姆还区分“过去已经发生”与“过去事件原本可以不发生”。过去不能被改成尚未发生，但过去的偶然事件仍可在反事实意义上保持偶然：它曾经发生，并不意味着它在此前就不可能不发生。第三十八辨将此与人的自由能力联系起来：自由是一种能力，使行动者能够在没有外在差异的情况下造成或不造成同一效果；相反行为的能力可以同时具有，彼此相反的实际行为却不能同时实施。
+
+第四十辨唯一问继续处理偶然命题的时间性质：某命题可以不能从真变假、也不能从假变真，却仍不因此成为必然命题。此处必须区分“真值不可逆转”与“命题在模态上必然”。
+
+### 执行步骤：未来偶然与确定知识审查
+
+1. 写出关于未来事件的命题及其矛盾命题，明确时间指向。
+2. 判断争论针对的是事件本身、命题真值，还是某个主体对命题的知识。
+3. 分别检验“已有确定真值”“被确定地知道”“事件必然发生”三项，不允许由前两项直接推出第三项。
+4. 区分过去的不可改变性与事件发生前的偶然性；不能从“现在已成过去”推出“它原本必然发生”。
+5. 若讨论自由，区分能力同时存在与相反行为同时实现；不能把能力的共存误读为行动的同时实现。
+6. 对无法说明知识机制的部分，明确标注解释限度，不以机制尚未说明推翻原著所坚持的命题。
+
 ## A1 — 原著中的应用
 
 在序论第一问中，奥卡姆区分自然可知的神学真理与超自然可知的信仰真理，并分析现世人的认识能力为何不足以对某些神学真理取得明证。序论第七问则进一步讨论神学是否属于严格意义上的科学。由此可见，他讨论的是认识方式、证明条件与神学对象之间的关系，不能把所有神学真理笼统地说成“理性完全不可知”。
@@ -71,7 +95,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus, qq.1–7；I, d.39, q.3（OTh IV, p.589）。
+- 原典锚点：Ordinatio I, Prologus, qq.1–7；I, d.38, q. unica（OTh IV, pp.578–587）；d.39, q.3（p.589）；d.40, q. unica（pp.594–595）。
 - 区分明证知识、严格科学知识与信仰，不以一个词替代三者。
 - 结论必须说明证明方式及其边界。
 
@@ -83,8 +107,8 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus, qq.1–7。
+- **原著文本**：Ordinatio I, Prologus, qq.1–7；I, distinctiones XXXVIII–XL, quaestiones unicae；I, d.39, q.3。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967)；*Opera Theologica* IV (1979), d.39 q.3, p.589。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
-- **补充来源**：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” 对OTh IV, p.589逐项重建；该文明确区分数量增加与所知内容变化，以及广义认知与严格知识。
+- **补充来源**：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” 对OTh IV, p.589逐项重建；John Kilcullen, *Ockham’s Philosophical Theology*, notes 156–157, 187–197，定位d.38 q.un. OTh IV, pp.578–587及d.40 q.un. pp.594–595；Marilyn McCord Adams and Norman Kretzmann, trans., *Predestination, God’s Foreknowledge, and Future Contingents* (1983), pp.80–95。
 - **重蒸馏日期**：2026-12-30。
