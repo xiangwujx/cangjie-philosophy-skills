@@ -2,7 +2,7 @@
 
 - 编号：p073
 - 卡片数：8
-- 已形成Skill的方法范围：Ordinatio I, Prologus qq.1–7；d.2, qq.3–8；d.3, qq.5–8；d.9, q.3；d.27, q.3；d.30, q.1；d.35, q.4；d.38, q. unica；d.39, q.3；d.40, q. unica；d.42, q. unica；d.45, q. unica；d.46, q.1；d.48, q. unica；Reportatio II, qq.12–13, q.15, q.20。
+- 已形成Skill的方法范围：Ordinatio I, Prologus qq.1–7；d.2, qq.3–8；d.3, qq.5–8；d.9, q.3；d.27, q.3；d.30, q.1；d.35, q.4；d.38, q. unica；d.39, q.3；d.40, q. unica；d.42, q. unica；d.45, q. unica；d.46, q.1；d.48, q. unica；Reportatio II, qq.1–2, q.5, q.10, qq.12–13, q.15, q.20。
 
 | # | Skill | 核心方法 | 原著锚点 |
 |---|---|---|---|
