@@ -579,3 +579,8 @@ method-to-character-jump已补入该对照基准，并明确1910—1911年刊本
 3. 该论文相关论述以井上1926年5月版为依据，不能直接证明1902年初版的用语和页码。negative-coalition、rival-to-heir、position-over-argument三张卡已补入这一版本限制，并据此改写旧预设。
 
 本轮结论：不能把「共同反朱子学」简化为纯否定性联盟，也不能把仁斋—徂徕简化为继承或敌对关系；必须逐项区分正面主张、方法相似、学脉关系、承认与批评。
+
+
+## 46. 清理旧卡正文开头的重复标题行（2026-12-30）
+
+在逐卡核读正文时发现，五张旧卡在frontmatter之后先出现一行无Markdown标题标记的重复题名，随后又出现正式H1，造成正文开头重复。已清理negative-coalition、empty-practical-binary、rival-to-heir、critic-absorption、position-over-argument五张卡的重复题名行。现12张卡的正文第一行均为唯一H1标题，索引标题保持一致。
