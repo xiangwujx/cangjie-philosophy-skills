@@ -3,7 +3,7 @@ name: cangjie-dilthey-introduction-historical-systematic-method
 description: |
   当研究一个哲学理论或学科基础时，只做思想年代梳理或只做抽象体系分析，导致历史脉络与理论问题彼此脱节时使用：先追踪理论在历史发展中的生成位置和问题转换，再把历史研究所得转化为系统性认识论问题。适用于哲学史、学科史、理论史和方法论研究。不适用于把作者自己的历史叙述当作无须检验的客观分期。
 source_book: 威廉·狄尔泰《人文科学导论》
-source_chapter: 1883年初版：Vorrede; Zweites Buch, §§1–4及全书历史叙述
+source_chapter: 1883年初版：Vorrede; Zweites Buch, Erster bis Vierter Abschnitt
 tags: [dilthey, historical-method, systematic-method, philosophy-of-history, cangjie]
 ---
 
