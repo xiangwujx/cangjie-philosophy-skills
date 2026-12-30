@@ -8,8 +8,6 @@ tags: [intellectual-succession, influence, historiography, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-position-over-argument]
 ---
 
-思想承传关系核验：影响、继承与论争如何区分
-
 # 思想承传关系核验：影响、继承与论争如何区分
 
 ## S — 来源与归属审计（非原著方法）
