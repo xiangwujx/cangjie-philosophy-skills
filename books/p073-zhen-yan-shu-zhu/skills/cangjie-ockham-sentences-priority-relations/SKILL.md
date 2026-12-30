@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2；Opera Theologica III (1977)、IV (1979) 与 V (1981)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Opera Theologica III (1977)、IV (1979) 与 V (1981)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -104,6 +104,22 @@ Reportatio II, q.19（OTh V, pp.421–423）讨论物质实体与其偶性何者
 
 此分析属于奥卡姆的中世纪实体—形式形而上学；现代应用只能借用“行动者/能力来源”的区分，不得把实体形式直接等同现代物理场、机制或工程模块。
 
+### 补充：反馈循环不必构成同一原因的自我循环
+
+Reportatio III, q.7（OTh VI, pp.192–219）讨论习性是否是促成行为的绝对性质。奥卡姆认为，习性可以由先前活动产生，又成为后来活动的有效原因；后来活动也可以进一步产生新的习性或提高习性的程度。他明确区分：习性所产生的不是造成它的同一个数值活动，活动所产生的也不是先前那个同一习性，而是另一个习性或其新的程度。因此，习性与活动之间可以形成因果循环，但这不等于同一事件在同一时间、同一方面造成自身。
+
+奥卡姆进一步区分部分原因的循环与本质上有序的原因链：部分原因之间可以出现某种循环关系；本质上有序的原因链则不能以同样方式循环。
+
+分析反馈过程时：
+
+1. 给每个原因和结果标记具体阶段或实例，避免把同类事件误认为同一个事件。
+2. 检查前一阶段的活动是否生成后续习性或结构。
+3. 检查后续习性是否影响下一阶段的活动，而非反过来造成最初那一个活动。
+4. 区分部分原因之间的反馈与本质上有序的因果链。
+5. 只有当同一原因在同一方面、同一阶段依赖自身时，才判定为真正的循环解释；跨阶段的相互作用不自动构成逻辑矛盾。
+
+此方法来自奥卡姆对习性与行为的因果分析；现代系统中的反馈回路只能作结构类比，不能直接等同中世纪的部分原因理论。
+
 ### 补充：时间、运动与测量行为不能混成一个实体
 
 Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡姆否认时间是一个与运动及持存事物完全分离的绝对实体；时间的主要实在基础是运动，但“测量”这一完整含义又涉及灵魂按照先后（before/after）计数，从而确定其他事物持续、运动或静止的长短。由此必须区分：
@@ -149,7 +165,7 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -162,10 +178,10 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
-- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.73；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16 OTh V, p.365；Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), 102–122，分析q.19 OTh V, pp.421–423；OTh VI, q.2, pp.93–97区分媒介条件与真正原因及部分原因。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.73；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16 OTh V, p.365；Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), 102–122，分析q.19 OTh V, pp.421–423；OTh VI, q.2, pp.93–97区分媒介条件与真正原因及部分原因；q.7, pp.192–219分析习性与活动之间的阶段性因果循环。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
