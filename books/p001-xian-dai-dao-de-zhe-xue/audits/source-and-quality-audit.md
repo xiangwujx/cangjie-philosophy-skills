@@ -10,7 +10,7 @@
 
 ## 二、总体验收判断
 
-**状态：需整改，暂不结案。**
+**状态：主要整改已写回，待最终复核后结案。**
 
 七张 Skill 均有触发场景、执行步骤和边界，具备基本可执行性；主要风险在来源层级与概念适用范围。尤其需要区分：
 1. 原著明说的哲学论点；
@@ -86,3 +86,25 @@
 
 - Anscombe, G. E. M. (1958). “Modern Moral Philosophy.” *Philosophy*, 33(124), 1–19. DOI: 10.1017/S0031819100037943. Cambridge University Press 原刊 PDF：上述链接。
 - Cambridge Core 卷期目录：https://www.cambridge.org/core/journals/philosophy/issue/0A7B519EFFA4F12ADF90002410A24014
+
+
+## 七、本轮整改写回记录（2026-12-30）
+
+- 已修订 7/7 张 Skill 的原著来源定位与适用边界。
+- 将 source_chapter 从原项目解析稿内部节号改为 1958 年原刊页码及具体议题范围。
+- obligation-genealogy-audit：收紧到特殊道德意义的 obligation / duty / moral ought，区分普通 ought 与现代制度迁移。
+- institution-vs-life-boundary：明确“建制层／生活层”为分析性重构，不冒充作者正式术语。
+- should-talk-source-check：将三问流程明确标为蒸馏者的现代迁移，并限制触发范围。
+- virtue-turn-decision：将规则与德性双轨设计明确标为现代应用，不归于作者原法。
+- genealogy-position-map：将五槽谱系图标为蒸馏者工具，要求后续影响判断另有独立来源。
+- anscombe-thesis-hold：明确本文未定义正式的“Anscombe thesis”，改作通用命题悬置方法。
+- no-quote-no-claim：更新原刊全文已可取得的证据状态，保留无原文时的通用引文纪律。
+- 书目 README 已增加本审计报告入口。
+- 结构回读：7/7 均具备 R/I/A1/A2/E/B 六段；执行步骤均不少于 6 步；书内 related_skills 目标全部存在，无自引用、无悬空目标。
+
+## 八、仍需最终复核的事项
+
+- 重新回读 7 张 Skill 的完整正文，确认本轮替换未留下旧的过度归属语句。
+- 复核 p001 索引与 7 个文件的 slug、数量一致。
+- 原项目解析稿“LY.md”未包含在当前 p001 目录中；凡引用该解析稿的历史记录，均只能视为仓库内既有声明，不能声称本轮独立核验。
+- 哲学库全库 README 与递归文件树存在 85 张 Skill 数量差异；这是全库级问题，单本结案不代表该差异已解决。
