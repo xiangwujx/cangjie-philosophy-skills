@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：13
+- 当前有效卡片：15
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -21,6 +21,8 @@
 | 11 | `cangjie-p045-2026-virtue-knowledge-displacement` | 德性知识的正向占位机制 | 评估积极德性训练如何影响相反行为倾向，同时确保必要的风险、伤害与求助知识没有被排除。 |
 | 12 | `cangjie-p045-2026-sensory-time-horizon-calibration` | 感官即时偏好与远期价值校准 | 决策受即时愉悦或痛苦支配时，比较行动与不行动的跨期后果，并校准对长期状态变化的判断。 |
 | 13 | `cangjie-p045-2026-classical-norm-transmission` | 经典材料提炼与规范传承链 | 处理经典或历史经验时，追踪材料搜集、规范提取、反复推敲、自身检验、教学传递和代际保存。 |
+| 14 | `cangjie-p045-2026-will-perfection-analysis` | 意志完善与行动能力分析 | 精读意志完善章节时，区分判断、欲求、决断和行动环节；当前只完成目录定位，待正文核验。 |
+| 15 | `cangjie-p045-2026-duty-ordering-audit` | 德性实践中的义务次序审计 | 精读义务次序章节时，分析义务类型、规范根据和优先规则；当前只完成目录定位，待正文核验。 |
 
 ## 使用约束
 
