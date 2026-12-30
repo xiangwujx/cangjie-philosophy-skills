@@ -50,3 +50,5 @@
 - **Giovanni Pico della Mirandola《论人的尊严》拉丁文原著重建（13张）** → [原著重建索引](books/p008-lun-ren-de-zun-yan/rebuild-latin-original/SKILL-INDEX.md)
 
 - **G. E. Moore《伦理学原理》1903年英文原著重建（14张）** → [原著重建索引](books/p009-lun-li-xue-yuan-li/rebuild-1903-original/SKILL-INDEX.md)
+
+- **George Berkeley《人类知识原理》1710年英文第一版重建（16张）** → [原著重建索引](books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/SKILL-INDEX.md)
