@@ -20,7 +20,7 @@ related_skills: [cangjie-windelband-history-canon-power-check, cangjie-windelban
 
 「永恒」是一个很方便的修辞，它免掉了追问来源的麻烦。
 
-## A1 — 原著中的应用
+## A1 — 对原著的批判性检视
 
 解析稿把它列为七问之一，并在时代边界中指出其欧洲中心主义也是同一盲区：所谓「永恒哲学问题」的清单是否本身就是欧洲哲学传统的产物（五 问题二；八 时代边界（1））。
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-windelband-history-canon-power-check, cangjie-windelban
 
 ### 使用纪律
 
-- R 段为解析稿对 五 问题二 的转述。
+- R 段呈现的是后世对文德尔班问题史观的批判，不是作者本人的主张。
 - 须举缺席例。
 - 只改表述。
 
