@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：71
+- 当前有效卡片：72
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -79,6 +79,7 @@
 | 69 | `cangjie-p045-2026-virtue-merit-hereditary-status` | 德性选拔与世袭身份等级的制度张力审查 | 检查贤能治理模式是否同时存在出身门槛、教育机会不平等和政治参与限制。 |
 | 70 | `cangjie-p045-2026-capacity-responsive-learning` | 依据能力与生活需要配置学习深度 | 在保障共同学习机会的前提下，根据学习者能力、生活任务和发展潜力动态配置学习深度与支持资源。 |
 | 71 | `cangjie-p045-2026-daily-reason-refinement` | 通过日常反思持续完善理性判断 | 每日从历史或现实案例提取理由、澄清概念、检验反例并将修正判断迁移到新情境。 |
+| 72 | `cangjie-p045-2026-cross-cultural-practical-philosophy-workflow` | 跨文化实践哲学研究的原典—概念—实践工作流 | 统筹来源确认、文本分层、概念重建、证据分类、论证重建、实践机制和批判性比较。 |
 
 ## 使用约束
 
