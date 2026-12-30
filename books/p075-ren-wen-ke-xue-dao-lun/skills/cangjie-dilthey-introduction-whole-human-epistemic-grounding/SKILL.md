@@ -59,6 +59,16 @@ tags: [dilthey, inner-experience, whole-person, epistemology, cangjie]
 
 Wilhelm Dilthey, *Einleitung in die Geisteswissenschaften*, 1883, Vorrede, besonders S. XVI–XIX; Erstes einleitendes Buch, §§2–3 und §19.
 
+## 原著应用验收（1883年初版序言、§§2–3）
+
+**测试对象：** 序言以外部世界、时间、实体和原因等概念为例，要求把抽象科学思维放回完整人性中考察，并结合经验、语言和历史研究追索其关联。§2区分外部感官经验与内在经验，讨论精神事实的独立经验来源。
+
+**通过判据：**
+- 能把认识主体理解为意愿、情感和表象相互关联的完整的人。
+- 能从具体概念出发，追查其经验和历史来源。
+- 明确标注“内在经验是精神科学基础”属于狄尔泰的哲学主张。
+- 不把内在经验解释成不可质疑的自我报告，也不把语言/身体中介理论倒灌为1883年原著结论。
+
 ## 使用纪律
 
 - 原著方法：以完整的人及其意识事实为认识分析的出发点。
