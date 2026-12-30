@@ -112,6 +112,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 - **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
-- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。\n- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。
+- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
