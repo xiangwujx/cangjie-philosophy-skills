@@ -884,7 +884,7 @@ Reportatio IV, q.9, OTh VII, pp.174–175。奥卡姆解释稀疏化为同一物
 
 ### q.14：记忆的双重对象
 
-Reportatio IV, q.14, OTh VII, pp.290–298、310–311。奥卡姆区分记忆活动的部分对象与整体对象：部分对象是主体过去实施的活动；整体对象是一个关于该活动及其过去时间的复合命题，例如“我曾在某地看见这个”。记忆性认识首先指向过去活动，随后可以引出对该活动所涉及外部对象的明证认识。该结构并不意味着所有记忆都必然有两个对象；若过去活动没有外部对象，记忆可以只有一个对象。
+Reportatio IV, q.14, OTh VII, pp.290–298、310–312。奥卡姆首先将记忆活动界定为指向主体先前且已经过去的活动（p.292）；随后区分部分对象与完整对象：部分对象是主体过去实施的活动，完整对象是由该活动与过去时间成分构成的复合命题，例如“我曾在某地看见这个”（pp.295–296）。当过去活动原先指向外部对象时，当前记忆可通过该活动间接把握外部对象；记忆性认识与随后引出的明证认识也须分开（pp.296–297）。该结构不意味着所有记忆必然有两个对象；若过去活动本身没有外部对象，记忆可以只有一个对象。
 
 方法处置：并入intuitive-abstract-cognition Skill，区分过去活动、时间标记、整体命题及间接对象。
 
@@ -898,7 +898,7 @@ Reportatio IV, q.14, OTh VII, pp.290–298、310–311。奥卡姆区分记忆�
 
 
 
-来源：OTh VII, q.14, pp.290–298、310–311；Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021)；OTh VII, q.16, pp.345–357；Pasnau, “Teleology and the Will in Ockham”。
+来源：OTh VII, q.14, pp.290–298、310–312；Dominik Perler, “Ockham on Memory and Double Intentionality,” *Topoi* 41 (2022), pp.133–142, DOI: 10.1007/s11245-020-09728-9；OTh VII, q.16, pp.345–357；Pasnau, “Teleology and the Will in Ockham”。
 
 ## 56. OTh VII Reportatio IV, qq.10–11：大罪的名义定义与规范身份
 
