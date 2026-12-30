@@ -75,7 +75,7 @@
 | 67 | 克里斯蒂安·沃尔夫《中国的实践哲学》 | 7 张（重组后） | `books/p045-zhong-guo-de-shi-jian/` |
 | 68 | 克里斯蒂安·沃尔夫《理性哲学》 | 6 张（重组后） | `books/p046-li-xing-zhe-xue/` |
 | 69 | 冯友兰《中国哲学史》 | 5 张（重组后） | `books/p047-zhong-guo-zhe-xue-shi/` |
-| 70 | 勒内·笛卡尔《第一哲学沉思集》 | 11 张 | `books/p048-di-yi-zhe-xue-chen-si-ji/` |
+| 70 | 勒内·笛卡尔《第一哲学沉思集》 | 6 张（重组后） | `books/p048-di-yi-zhe-xue-chen-si-ji/` |
 | 71 | 勒内·笛卡尔《谈谈方法》 | 10 张 | `books/p049-tan-tan-fang-fa/` |
 | 72 | 卡尔·波普尔《历史决定论的贫困》 | 10 张 | `books/p050-li-shi-jue-ding-lun-de/` |
 | 73 | 卡尔·波普尔《猜想与反驳》 | 12 张 | `books/p051-cai-xiang-yu-fan-bo/` |
