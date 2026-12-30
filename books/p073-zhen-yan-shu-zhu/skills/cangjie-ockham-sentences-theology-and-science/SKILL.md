@@ -86,4 +86,5 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 - **原著文本**：Ordinatio I, Prologus, qq.1–7。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967)；*Opera Theologica* IV (1979), d.39 q.3, p.589。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
-- **补充来源**：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” 对OTh IV, p.589逐项重建；该文明确区分数量增加与所知内容变化，以及广义认知与严格知识。\n- **重蒸馏日期**：2026-12-30。
+- **补充来源**：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” 对OTh IV, p.589逐项重建；该文明确区分数量增加与所知内容变化，以及广义认知与严格知识。
+- **重蒸馏日期**：2026-12-30。
