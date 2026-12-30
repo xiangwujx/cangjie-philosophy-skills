@@ -13,7 +13,7 @@
 | 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止跨类型推论 | Ordinatio I, d.9, q.3; d.42, q. unica; d.45, q. unica |
 | 6 | cangjie-ockham-sentences-will-conformity | 区分对象相同、指令符合与意愿方式符合，并区分实际/习惯性符合 | Ordinatio I, d.48, q. unica |
 
-| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.30, q.1 |
+| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.30, q.1; d.35, q.4 |
 
 ## 调用纪律
 
