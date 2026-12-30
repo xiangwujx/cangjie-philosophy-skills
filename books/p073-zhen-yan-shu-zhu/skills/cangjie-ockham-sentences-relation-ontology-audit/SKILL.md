@@ -2,7 +2,7 @@
 name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系谓词（相似、相等、依赖、相属等）被直接当作额外实体，或有人认为否认关系实体就等于否认关系事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问，区分关系作为独立实体与关系命题所表达的客观事实，并检验关系谓词是否需要额外本体承诺。英文触发：audit the ontology of relations.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
 source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
