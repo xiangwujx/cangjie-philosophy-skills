@@ -519,3 +519,5 @@
 - 当前仓库没有 `catalog.json` 文件；本次以书目 README、SKILL-INDEX 和逐书来源记录维护索引，不创建不完整的全库 catalog。
 
 - **p002《尼采哲学》**：以 H. L. Mencken 1913 年第三版全文重新蒸馏 10 张 Skills，独立存放于 `books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/`。该书是Mencken对Nietzsche的二手解释，卡片均明确区分解释者与被解释者；不得将其直接视为尼采原著结论。
+
+- **p003《功利主义伦理学体系纲要》**：以 J. J. C. Smart 1973 年修订版（收入 *Utilitarianism: For and Against*）重新蒸馏 10 张 Skills，独立存放于 `books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/`。本组只处理Smart第1—74页论文，不将Bernard Williams的批判篇章混入。
