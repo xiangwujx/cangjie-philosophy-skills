@@ -61,7 +61,7 @@ OpenSIUC公开摘要将博士论文分为五章：
 
 原有14项Skill均以LY.md内部标题或解析稿模型为来源锚点，例如“3 定理式总结”“4 模型 M1”“6 审计”“7 反方一”“表3”。这些是解析稿/研究笔记的结构标记，不是Springer图书的正式章节或可核页码。
 
-本轮已将原genesis-of-your-question卡合并进effort-of-questioning，原14项中合并了1项重复卡，并依据Chapter 4摘要新增1项候选卡，当前保留14项。对已修改卡片，R段现明确标注官方摘要/目录级证据，操作步骤仍属现代应用设计。
+本轮已将原genesis-of-your-question卡合并进effort-of-questioning，原14项中合并重复卡，并依据Chapter 4摘要新增候选卡；经过进一步重组，当前保留8项（6项摘要级章节候选方法＋2项项目工具）。对已修改卡片，R段现明确标注官方摘要/目录级证据，操作步骤仍属现代应用设计。
 
 ### 目前可由2026年官方章节摘要部分支持的内容
 
@@ -167,3 +167,17 @@ Chapter 4不是普通的附带章节，而是全书把探究与伦理学连接�
 已新增候选卡：cangjie-barrette-inquiry-knowing-valuing-method。
 
 其内容仅依据Chapter 4官方摘要和KAIST目录：认知与价值、价值判断、意志对最佳可能选择的审议、Why/Because动机关系、方法与规范性、方法与技术、Leitfaden/Leitmotifs，以及现象学伦理学作为实践科学。卡内八步流程明确标记为项目操作化，并非作者原文程序。取得Chapter 4正文后必须重新核验其论证结构和方法边界。
+
+
+## 12. 旧项目工具合并后的当前结构
+
+当前8项Skill由6项章节摘要级候选方法和2项项目级工具组成。旧项目工具的合并关系如下：
+
+- 旧genesis-of-your-question、fine-description、trigger-to-actual合并进effort-of-questioning；细部描述、触发机制均明确为项目应用，而非作者原文步骤。
+- 旧paired-terms-check与not-automatic合并进generative-position；保留Chapter 3/5章节层次区分及反线性决定论边界。
+- 旧no-falsifier-warning与wide-category-trap合并为critical-claim-audit。
+- 旧read-as-index与reconstruct-not-original合并为source-attribution-and-reconstruction。
+- 旧three-part-inquiry-check更名为intentional-question-analysis，撤销没有章节摘要依据的三项测试。
+- 新增knowing-valuing-method，作为Chapter 4摘要级候选方法，未取得正文前不得视为定稿。
+
+当前8项的所有方法步骤仍需在取得2026年图书正文后复核。
