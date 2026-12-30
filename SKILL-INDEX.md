@@ -54,3 +54,5 @@
 - **George Berkeley《人类知识原理》1710年英文第一版重建（16张）** → [原著重建索引](books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/SKILL-INDEX.md)
 
 - **George Berkeley《视觉新论》1709年英文第一版重建（14张）** → [原著重建索引](books/p011-shi-jue-xin-lun/rebuild-1709-first-edition/SKILL-INDEX.md)
+
+- **George H. Mead《十九世纪的思想运动》1936年编辑讲课文本重建（18张）** → [原著重建索引](books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/SKILL-INDEX.md)
