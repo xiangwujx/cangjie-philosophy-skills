@@ -167,3 +167,5 @@
 | 123 | `cangjie-p045-2026-paratext-layout-interpretive-effect-audit` | 出版副文本与版式重组的解释效应审查 | 比较不同版本的标题、段落、注释、附录和出版说明，分析编辑编排如何改变论证结构的可见性与作品接受方式；依据Rohrbasser 2026年版对《Oratio》不同版本的说明。 |
 
 | 124 | `cangjie-p045-2026-philosophical-dispute-reply-genealogy` | 哲学争论的多轮答辩链与论证演化审查 | 追踪批评、回应、再批评和争论文集之间的论点继承关系，检查回应是否真正处理原批评及其前提，区分原始争论与后续体系性争论；依据1723—1737年Wolff—Lange争论文献目录。 |
+
+| 125 | `cangjie-p045-2026-obscure-concept-clear-anchor-conjecture-audit` | 隐晦概念的清晰概念锚定与猜测校验 | 当经典字面无法直接确定概念含义时，以同一文本中较清晰的概念为锚点提出对应假设，再通过跨段落一致性、竞争解释和反例检验；依据Wolff关于模糊概念解释的说明。 |
