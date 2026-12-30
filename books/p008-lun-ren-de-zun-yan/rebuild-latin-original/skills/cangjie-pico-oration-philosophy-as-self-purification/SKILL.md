@@ -2,7 +2,7 @@
 name: cangjie-pico-oration-philosophy-as-self-purification
 description: 哲学作为灵魂净化与内在秩序重建。依据 Giovanni Pico della Mirandola 的拉丁文 Oratio（1486年构思、1496年身后刊行文本）提炼。
 format: RIA++
-source: Giovanni Pico della Mirandola, Oratio (later titled De hominis dignitate), Latin text, editio princeps 1496; Brown University Pico Project digital edition.
+source: Giovanni Pico della Mirandola, Oratio (later titled De hominis dignitate), Latin text; The Latin Library full transcription, cross-referenced with Brown University Pico Project digital edition.
 ---
 
 # 哲学作为灵魂净化与内在秩序重建
@@ -27,7 +27,7 @@ Oratio §§14–20，段落76–119：天梯、灵魂的手足、内在冲突、
 
 ## 来源与归属
 - 原著：Giovanni Pico della Mirandola, *Oratio*，约1486年创作；作者生前未刊，1496年由其侄子Gianfrancesco Pico编入遗著集刊行。
-- 拉丁文本控制来源：Brown University Pico Project，数字校勘文本并提供1496年初版及其他早期印本图像。
-- 全文段落定位另参照The Latin Library拉丁文转录；其章节／段落分段与Brown Pico Project不同，不混用段落编号。
+- 拉丁文全文阅读和段落定位：The Latin Library转录；Brown University Pico Project用于核对早期文本、1496年初版图像及编辑资源。
+- 段落定位采用The Latin Library拉丁文转录的编号；其章节／段落分段与Brown Pico Project不同，不混用段落编号。
 - “Oratio de hominis dignitate／论人的尊严”是后世通行标题；研究者指出作品原始标题并未确定。
 - R部分为原文论证转述；I/E部分为依据原文重建的操作化方法。
