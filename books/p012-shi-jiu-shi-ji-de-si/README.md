@@ -1,7 +1,8 @@
-# 乔治·赫伯特·米德《十九世纪的思想运动》 · 仓颉 Skill 项目
+# George Herbert Mead《十九世纪的思想运动》 · 仓颉 Skill 项目
 
-- 源稿：`乔治·赫伯特·米德《十九世纪的思想运动》LY.md`（名著简牍 · 哲学卷）
 - 编号：`p012`
-- 卡片：8 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 出版文本：George H. Mead, *Movements of Thought in the Nineteenth Century*, edited by Merritt H. Moore, The University of Chicago Press, 1936。
+- **当前原著重建版：18张新建 Skills**，见 [1936年英文讲课文本重建索引](rebuild-1936-edited-lectures/SKILL-INDEX.md)。来源和编辑史说明见 [SOURCE-RECORD](rebuild-1936-edited-lectures/SOURCE-RECORD.md)。
+- **文本性质**：Mead身后出版的讲课记录，不是Mead亲自撰写或编辑的专著。内容基于其1928年“思想史”课程速记记录，由Merritt H. Moore编辑。
+- 原目录下8张旧卡片仅作历史留存，不计入本轮新建成果。
+- 格式：RIA++。
