@@ -161,3 +161,5 @@
 | 120 | `cangjie-p045-2026-retrospective-testimony-reputation-bias-audit` | 回顾性证言的时间距离与声誉滤镜审查 | 使用多年后的传记或回忆重建历史时，检查时间距离、作者处境、声誉变化和后见之明，并与同期材料对照；依据Gottsched 1755年对Wolff 1721年演讲的回顾及Rohrbasser 2026年分析。 |
 
 | 121 | `cangjie-p045-2026-education-curriculum-social-role-reproduction-audit` | 教育课程与政治角色匹配的社会再生产审查 | 分析不同教育层级如何配置知识、服从、自我治理和治理他人的能力，并检查课程分流是否将身份等级固化为权力资格；依据沃尔夫对中国两级学校的描述。 |
+
+| 122 | `cangjie-p045-2026-translator-evaluation-recipient-reinterpretation-audit` | 译者自我评价与接受者重新解释的分歧审查 | 对照译者对经典价值的自我评价与后续接受者的重新解释，检验新解释是否有原文增量，还是把接受者理论预设回投文本；依据Wolff对Noël经典评价的转述与反驳。 |
