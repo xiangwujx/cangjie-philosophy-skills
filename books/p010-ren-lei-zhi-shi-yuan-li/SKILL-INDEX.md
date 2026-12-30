@@ -1,3 +1,7 @@
+# George Berkeley《人类知识原理》Skill 索引
+
+> 本轮以1710年英文第一版为底本，独立新建16张Skills，见[原著重建版索引](rebuild-1710-original/SKILL-INDEX.md)。旧卡片目录仅作历史留存，不计入本轮成果。
+
 # 乔治·贝克莱《人类知识原理》 · Skill 索引
 
 - 源稿：`乔治·贝克莱《人类知识原理》.md`
