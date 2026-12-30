@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：58
+- 当前有效卡片：59
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -66,6 +66,7 @@
 | 56 | `cangjie-p045-2026-virtue-coherence-criterion` | 德性作为判断、意向、欲求、行动与规范的协调检验 | 评价德性时，检查心灵判断、意向、欲求、外在行动与规范之间是否协调一致；依据1726年注释180研究。 |
 | 57 | `cangjie-p045-2026-fallibility-within-natural-virtue` | 自然德性中的可错性与道德失败边界 | 区分道德能力、真实德性、可错性和完善程度，分析一次失败是否推翻德性判断；依据1726年注释研究。 |
 | 58 | `cangjie-p045-2026-conversion-vs-moral-practice` | 宗教皈依与道德实践的过程区分 | 分析宗教信仰转变与自然道德实践时，分别界定目标、前提、知识要求、实践步骤和评价标准。 |
+| 59 | `cangjie-p045-2026-universal-principle-local-custom` | 普遍道德原则与地方习俗形式的区分 | 跨文化比较时，区分规范原则、地方习俗形式、社会功能、替代方案和正当性边界。 |
 
 ## 使用约束
 
