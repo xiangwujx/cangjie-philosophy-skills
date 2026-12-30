@@ -3,7 +3,7 @@ name: cangjie-windelband-history-normative-validity-and-anti-reduction
 description: |
   当伦理、认识或规范主张被直接化约为心理、社会或生物事实时使用：承认经验解释的作用，同时单独检验规范主张的理由与有效性。适用于哲学论证、伦理评议和跨学科研究。不适用于经验机制已经足以回答的问题。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 序言；§2
+source_chapter: 1891 年序言；§§1–3
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 规范有效性与经验解释的边界
