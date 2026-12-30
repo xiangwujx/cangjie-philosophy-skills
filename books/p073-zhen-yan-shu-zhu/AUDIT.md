@@ -611,29 +611,27 @@ Reportatio II, q.20, OTh V, p.435。Russell L. Friedman与Can Laurens Löwe于20
 
 来源：Russell L. Friedman and Can Laurens Löwe, “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (2025), pp.210–231；OTh V, p.435。
 
-## 32. OTh V Reportatio II, qq.3–4：道德恶与义务违反
+## 32. OTh V q.3：附加争辩问题，不属于原始Reportatio主体
 
-研究者引述Reportatio II, qq.3–4, OTh V, p.59：*Malum nihil aliud est quam facere aliquid ad cuius oppositum faciendum aliquis obligatur*，即在此道德语境中，恶可以被分析为实施某行为，而行动者负有实施其相反行为的义务。该句与q.15, OTh V, p.353“道德善恶意涵着行动者有义务实施该行为或其相反行为”相互支持。
+OTh V, p.59载有著名定义：*malum nihil aliud est quam facere aliquid ad cuius oppositum faciendum aliquis obligatur*，即道德恶可被分析为实施某行为，而行动者负有实施其相反行为的义务。
 
-方法处置：将q.3–4补入will-conformity Skill，与q.15共同构成义务审查程序：先明确行为与行动者，再确定义务及其来源，判断行为是否违背该义务，最后作道德评价。此方法的原始语境是神学伦理和神圣命令，不能将其简化为“凡不合某个组织规则即为道德恶”；必须先证明相关规则对该行动者具有规范约束力。
+但Philotheus Boehner对《Reportatio》手稿传统的比较研究指出，第二卷q.3不属于原始Reportatio主体；他认为该问更像一篇独立的争辩问题（*quaestio disputata*），与其他附加问题构成一组。原始Reportatio第二卷主体包括qq.1–2、4–7、9–16、19–24等，q.3不在核心清单内。因此，不能把q.3 p.59的定义标成“Reportatio II原始课堂报告”的可靠方法来源。
 
-来源：OTh V, pp.59–61；OTh V, p.353；相关引文见“Powers versus Laws: God and the Order of the World”及“Is To Will It as Bad as To Do It? The Fourteenth Century Debate”。
+方法处置：不再将q.3的定义并入will-conformity Skill。该定义可作为Ockham名下的附加争辩文本保留研究线索，但必须标明其不属于原始Reportatio核心文本。will-conformity Skill关于道德义务的正式来源仅保留属于原始Reportatio的q.15, OTh V, p.353。
 
-## 33. OTh V Reportatio II, qq.3–4：能力含义与因果结构的双重补充
+## 33. OTh V q.3–5：能力术语与因果论证的文本边界校准
 
-### 能力含义
+### q.3–4：能力两义的引文定位尚不够精确
 
-Lydia Deni Gamboa研究引用OTh V, p.58拉丁原文，指出奥卡姆区分“能力”的两种含义：一是指灵魂一侧的活动原则，此意义下活动种类不同不推出能力不同；二是指产生某活动所必需共同具备的因素，其中可以包括身体器官，此意义下不同器官可对应不同能力。该区分为q.20的能力个体化判准补充了概念前提：先明确“能力”指灵魂原则还是完整活动条件，再判断是否存在真正的能力差异。
+Lydia Deni Gamboa引录“*potentia dupliciter accipitur*”段落，定位Reportatio II, qq.3–4, OTh V, p.58，区分“灵魂一侧的能力原则”与“产生某活动所必需的全部条件”。但该引文跨标qq.3–4，尚未精确到单一问次；而Boehner指出q.3是附加争辩问题，不属于原始Reportatio主体。故该两义区分不能无条件归入原始Reportatio的核心文本。本轮将其从faculty-individuation Skill移除，正式能力个体化方法只依据文本身份较清楚的q.20, OTh V, p.435。
 
-方法处置：并入faculty-individuation Skill，不新增卡。
+### q.4–5：次级原因与因果证明
 
-### 因果结构
+Reportatio II q.5属于Boehner确认的原始Reportatio核心问次。研究者引用q.5 H, OTh V, p.73：奥卡姆指出，不能仅凭某效果出现，就证明它由某个特定次级原因产生；火接近木材后发生燃烧，仍不足以单独确证火就是该效果的原因，因为还存在其他可能的因果解释。该论证具有方法价值，已并入priority-relations Skill，作为“规律性共现不足以完成因果归属”的边界检查。
 
-Reportatio II, qq.3–4, OTh V, pp.71–75，讨论受造者是否具有真正因果能力。仅凭火接触可燃物后发生燃烧，不能严格证明火就是该效果的原因，因为上帝也可能设定由其他原因产生同一效果的因果秩序。该问进一步区分部分原因与全部原因：两个部分原因可以共同产生整个效果，但各自单独不足以构成全部原因。OTh V, p.75的拉丁文本明确表示，两者都产生整个效果，然而两者都不是实际的全部原因。
+另一段“两个部分原因都产生整个效果、但均非全部原因”的引文，被二手研究标为qq.3–4, OTh V, p.75；由于引文跨标问次，且q.3不属于原始Reportatio主体，本轮不将该段作为核心Skill的确定依据。只有在后续获得可区分q.4原文的证据后，才考虑恢复。
 
-方法处置：并入priority-relations Skill，扩展其因果分析：区分规律性共现与已证明的因果关系；区分因果能力与观察相关；区分部分原因与全部原因；不得把部分原因理解成只产生效果的一部分。该问同时支持q.3–4道德义务方法与q.20能力区分方法，说明同一问次可提供多个不同的论证线索，但不能把它们混成一个方法。
-
-来源：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67；M. Tóth, “William Ockham on Causality and the Divine Concurrence” (2017), pp.191–196；Aurélien Robert, “Causal Explanation in Ockham,” *Quaestio* 2 (2002), 241–265；OTh V, pp.58–59、71–75。
+来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67；Zita Veronika Tóth, *Medieval Problems of Causation and Divine Concurrence* (2017), pp.191–196；OTh V, pp.58–59、73、75。
 
 ## 34. OTh V Reportatio II, q.10：时间与心灵计量
 
