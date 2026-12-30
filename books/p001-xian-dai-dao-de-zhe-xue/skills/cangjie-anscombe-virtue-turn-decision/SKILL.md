@@ -3,7 +3,7 @@ name: cangjie-anscombe-virtue-turn-decision
 description: |
   当组织或教育实践考虑如何分配规则约束与德性培养时，且希望借安斯康姆的批判作反思资源时使用：把原著研究议程与现代制度设计分开；双轨安排属于蒸馏者提出的应用方案，不是作者给出的制度模型。
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.1.2、2.2.3节）
+source_chapter: "pp. 14–18（行动、意图、欲望、德性与 flourishing）"
 tags: [ethics, virtue, design, cangjie]
 related_skills: [cangjie-anscombe-institution-vs-life-boundary, cangjie-anscombe-obligation-genealogy-audit]
 ---
