@@ -476,3 +476,29 @@ John Kilcullen定位d.40 q.un. OTh IV, pp.594–595：有些命题不能先真�
 方法处置：d.38与d.40补入“神学与科学”Skill；d.39 q.3原已并入该卡。执行时分开事件偶然性、命题真值、神的知识确定性及命题必然性；不能由知识确定性推出事件必然，也不能由过去不可改变推出事件原本必然发生。逻辑上的时态和模态真值条件仍应调用P072《逻辑大全》的命题分析Skill，不重复建立逻辑卡。
 
 来源：John Kilcullen, *Ockham’s Philosophical Theology*, notes 156–157, 187–197，引用d.38 OTh IV, pp.578–587及d.40 pp.594–595；Marilyn McCord Adams and Norman Kretzmann, trans., *Predestination, God’s Foreknowledge, and Future Contingents* (1983), pp.80–95；Stanford Encyclopedia of Philosophy, “Medieval Theories of Future Contingents”。
+
+## 26. OTh IV d.41–44：恩宠、神圣命令、可能性与更好世界
+
+### d.41 q. unica：恩宠与坚持
+
+John Kilcullen在《Ockham’s Philosophical Theology》注释220–221定位d.41 q.un. OTh IV, p.600及pp.606–607，讨论恩宠、爱德与是否会失去爱德等问题。当前可核证据是二手研究的主题与页码引用，尚未取得完整问文和奥卡姆论证链。故只记录定位，不提炼Skill，不把研究者的伦理体系解释写成奥卡姆原著方法。
+
+### d.42 q. unica：即时原因的判准
+
+本问OTh IV, pp.610–622。相关研究定位OTh IV, pp.617–621，并指出奥卡姆在d.42 q.un.讨论即时原因的判准；d.45 q.un.随后明确援引该讨论。判准是：若某个绝对实在项被设定，效果随之被设定；若该项不被设定、而其他并行原因及相似条件保持，效果不发生，则该项足以被称为即时原因。奥卡姆明确说明这不是对即时原因的一般定义，而是足以识别即时原因的条件。
+
+方法处置：并入priority-relations Skill，与d.45直接/间接原因区分配合使用。应用时必须控制其他并行原因及条件，避免把简单共现误判为因果；不得把该条件夸大为完整的因果形而上学定义。
+
+### d.43 q.1：自然道德理由与神圣积极法
+
+Marilyn McCord Adams在“Powers versus Laws: God and the Order of the World”中多次引用d.43 q.1，OTh IV, pp.632–638，讨论神圣命令、自然理性、正当理性与救恩性价值。她的重建指出，奥卡姆把相关神学规范理解为积极法（positive laws），并讨论上帝的命令是否可能与受造理性主体通常遵循的规范发生冲突；道德行为的自然价值、理性对行为的判断与行为在神圣秩序中的义务/功德地位不能简单等同。
+
+方法处置：这一论题可能形成独立的规范来源区分，但当前依据主要为二手研究摘要与页码链，尚未获得足以复核问答结构的完整拉丁原文。因此不新建Skill，也不把研究者的现代概念框架当成奥卡姆术语。保留为后续可核候选；当前不继续追索以凑卡片。
+
+### d.44 q. unica：比较“更好世界”的维度分解
+
+Hagedorn英译选本收录d.44 q.un.节选，OTh IV, pp.650–655、660–661。奥卡姆先澄清“世界”的不同含义，再区分“更好”的实质/实体善与偶性善；随后分别考察更好世界是否在种类上不同、仅在数目上不同，或只在偶性方面更好。关于种类不同且实质更好的世界，奥卡姆明确保留疑问，并使结论依赖于是否承认受造实体的完善程度存在上限。
+
+方法处置：其程序是先澄清比较对象，再区分评价维度与差异类型，最后分别作出判断；但原著讨论的是神学上的世界创造可能性，且该程序目前仅见于单一专题问答，尚不足以构成独立、可广泛迁移的作者方法。记录为阅读工具，不新建Skill，也不把“更好世界”转化成普遍的社会规划或最优化方法。
+
+来源：John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221；Marilyn McCord Adams, “Powers versus Laws: God and the Order of the World”；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.9, pp.116–123, corresponding to d.44 q.un.; Carlo Altini, *Potenza come potere* (2012), discussion of d.43–44.
