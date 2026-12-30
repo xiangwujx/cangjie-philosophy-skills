@@ -931,10 +931,12 @@ Reportatio IV, q.13, OTh VII, p.275。Marilyn McCord Adams在“Aristotelian Sub
 来源：OTh VII, q.13, p.275；Marilyn McCord Adams, “Aristotelian Substance and Supposits,” pp.18–19；Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham*, pp.295–298。
 
 
-## 58. OTh VII Reportatio IV, qq.3–5：预定、功德与神圣命令的初步定位（未结案）
+## 58. OTh VII Reportatio IV, qq.3–5：规范秩序与神圣债务（组内引文已核，逐问结构未核）
 
-现有研究将Reportatio IV, qq.3–5并列引用，定位OTh VII, pp.45–59附近，涉及上帝对受造者是否负有义务、受造者是否有权利要求永生或免于永罚，以及神圣预定与自由选择的关系。英文版 *Predestination, God’s Foreknowledge, and Future Contingents* 引用q.3，说明“上帝对任何人都不负债，除非因为祂如此设定秩序”；上帝能够在绝对能力下设定不同秩序，而不构成对受造者的不义。该段落与Ordinatio I, d.17及d.41的预定、功德与义务论证互相关联。
+Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Reportatio IV, qq.3–5, OTh VII, p.45, ll.17–19：“*Deus nullius est debitor nisi quia sic ordinavit; de potentia tamen absoluta potest facere contrarium cum creatura sua sine omni iniuria*”；并另定位OTh VII, p.55。该引文表明：上帝对受造者并不因受造者自身而负有独立债务；受造者的应得关系和相应义务依赖上帝已经设定的秩序。讨论绝对能力时，须将当前已设定秩序与上帝能够设定的其他可能秩序区分。
 
-当前证据只足以确认q.3–5这一组问题的主题线索及部分引文，尚不足以准确划分三问各自的完整论证结构、页码边界和最终结论。暂不将现代研究者的系统重建直接归给奥卡姆，也不新建Skill。下一轮须对照OTh VII原文，分别核实q.3、q.4、q.5的题目、页码和论证层次；再决定哪些内容可并入will-conformity Skill，哪些只作为神学文本边界记录。
+方法处置：并入will-conformity Skill。审查权利、应得和义务主张时，先识别其规范来源；区分事物本性所产生的关系与由意志者设定的秩序所建立的关系；再区分当前秩序内的真实约束与绝对能力下的其他可能性。依赖设定不等于在当前秩序内没有约束力，也不能据此推断所有道德规范都可任意改变。
 
-来源：OTh VII, qq.3–5, pp.45–59（页码范围待逐问核定）；Marilyn McCord Adams, *William Ockham* (1987), pp.1263–1265；M. McCord Adams and N. Kretzmann, trans., *Predestination, God’s Foreknowledge, and Future Contingents* (1983), Introduction及q.3相关注释；Nicolas Vaughan, *Ockham’s Logic: An Inferentialist View*, 引用Reportatio IV, qq.3–5, OTh VII, pp.45、55。
+证据边界：目前只核实到qq.3–5这一组问次中的明确引文和页码，尚未取得三问各自的完整题目、分界和论证文本。因此只记录组内有直接引文支持的规范秩序区分，不将该结论拆分归给q.3、q.4或q.5，也不宣称三问已逐问审计完成。
+
+来源：Nicolás Vaughan, *Ockham’s Conception of Logic as a Rational Science: An Inferentialist Interpretation* (D.Phil. thesis, Oxford, 2013), pp.90–91, notes 118–120，引用OTh VII, pp.45, 55；OTh VII, qq.3–5（各问题目和完整文本范围待核）。
