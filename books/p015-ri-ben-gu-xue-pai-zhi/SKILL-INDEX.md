@@ -11,10 +11,10 @@
 | 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 已重写为中立的共同点强度检验；原著页码证据仍待核 |
 | 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古即创新：他回到的那个「本来」是谁定的 | 候选保留；须核实古学定义及其选择性解释 |
 | 3 | `cangjie-inoue-kogaku-empty-practical-binary` | 寂静主义与活动主义框架审查：评价标签是否替代具体论证 | 已删除未经证实的「宋儒＝空、古学＝实」等式；改审术语框架 |
-| 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 论敌写成继承人：相邻两人真的没吵过架吗 | 待核；不得预设徂徕被井上写成仁斋继承人 |
+| 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 思想承传关系核验：影响、继承与论争如何区分 | 已改为中立承传关系核验；原案例未证实 |
 | 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 方法跳到性格：从「重制度」怎么就到了「民族性」 | 研究方向有二手文献支持；仍须核验初版第89—90、124—126页 |
-| 6 | `cangjie-inoue-kogaku-critic-absorption` | 批判者被吸收：是反驳，还是收编为先驱 | 暂缓；尚无证据支持具体「批判者收编」命题 |
-| 7 | `cangjie-inoue-kogaku-position-over-argument` | 位置代论证：一给他排位，就不必再辩了 | 待核；需检验人物排位是否实际替代学理论证 |
+| 6 | `cangjie-inoue-kogaku-critic-absorption` | 批判者在正统叙事中的位置：回应、排斥与吸纳 | 已改为回应／排斥／吸纳／并置四类处理方式审查 |
+| 7 | `cangjie-inoue-kogaku-position-over-argument` | 历史叙述中的位置与论证：评价是否有独立依据 | 已改为一般性位置—评价—论证审查；本书案例待核 |
 | 8 | `cangjie-inoue-kogaku-read-from-fracture` | 从裂缝读进去：先看论战，再看总论 | 现代阅读工具候选；不得归为井上原著方法 |
 | 9 | `cangjie-inoue-kogaku-lineage-three-questions` | 谱系三问：正面主张相同吗、吵过架吗、尽头是谁需要 | 现代综合工具候选；须区分原文依据与重构 |
 | 10 | `cangjie-inoue-kogaku-dual-standard-audit` | 双层标准：以当时看它，以今日用它 | 通用现代审计工具候选；暂无原著归属证据 |
