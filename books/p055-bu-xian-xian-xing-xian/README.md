@@ -1,7 +1,8 @@
-# 君特·菲加尔《不显现性：现象学的空间》 · 仓颉 Skill 项目
+# 君特·菲加尔《不显现性：现象学的空间》· 仓颉 Skill 项目
 
-- 源稿：`君特·菲加尔《不显现性：现象学的空间》LY.md`（名著简牍 · 哲学卷）
-- 编号：`p055`
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- **原著**：Günter Figal, *Unscheinbarkeit. Der Raum der Phänomenologie*。
+- **版本基准**：Tübingen: Mohr Siebeck，2015年德文初版，xii+297页；2016年有未修订学习版。
+- **项目编号**：P055。
+- **核心 Skills**：1项，见 [Skill 索引](SKILL-INDEX.md)。
+- **重组原则**：以德文原著的现象学方法论为依据；将作者理论命题与解析稿的现代应用工具分开。
+- **原文来源与核验范围**：见 [研究规范](RESEARCH-STANDARDS.md)。
