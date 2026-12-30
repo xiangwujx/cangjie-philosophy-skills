@@ -2,7 +2,7 @@
 
 - 编号：`P074`
 - 原著：Wilhelm Windelband, *Geschichte der Philosophie*（1892）
-- 版本说明：第三版（1903）起书名为 *Lehrbuch der Geschichte der Philosophie*
+- 版本说明：1892 年初版题为 *Geschichte der Philosophie*；1900 年第二版为作者修订扩充本，作者称基本结构保持不变并确认「综观—批判」方法；1903 年第三版起改题 *Lehrbuch der Geschichte der Philosophie*
 - 核心 Skill：6 项，见 [Skill 索引](SKILL-INDEX.md)
 - 原著核验：1889-01-28 致出版商 Paul Siebeck 信件（研究者转录稿，原件尚未完成校勘）、1891 年序言、1892 年初版正文§§1–3；已取得 ETH-Bibliothek 全书 OCR（7,939 行），其余历史正文仍需按方法论相关性继续筛查
 - 结构：RIA++（原著依据／方法论骨架／原著应用／触发场景／执行步骤／边界）
