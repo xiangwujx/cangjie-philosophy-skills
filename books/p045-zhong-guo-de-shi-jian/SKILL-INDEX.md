@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：75
+- 当前有效卡片：76
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -83,6 +83,7 @@
 | 73 | `cangjie-p045-2026-glory-vs-ambition` | 荣誉追求与虚荣野心的动机区分 | 评价声誉动机时，区分对行为内在价值的认同、公共认可、榜样效应与地位竞争。 |
 | 74 | `cangjie-p045-2026-puzzling-exemplar-inquiry` | 通过疑难榜样故事激发理由探究与德性模仿 | 先呈现非凡榜样行为激发学生追问，再揭示行动理由并检验原则迁移。 |
 | 75 | `cangjie-p045-2026-truth-discrimination-before-bias-avoidance` | 先培养辨真能力再纠正偏见的认知训练 | 先发展证据识别、概念区分和推理能力，再识别并修正具体偏见，避免只靠命令式纠偏。 |
+| 76 | `cangjie-p045-2026-instruction-practice-habit-loop` | 道德规范讲授、实践训练与习惯形成闭环 | 将规范说明、理由理解、行为练习、反馈修正和稳定习惯连成教育闭环。 |
 
 ## 使用约束
 
