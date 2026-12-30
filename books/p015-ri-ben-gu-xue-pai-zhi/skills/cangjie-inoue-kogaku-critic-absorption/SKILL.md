@@ -3,7 +3,7 @@ name: cangjie-inoue-kogaku-critic-absorption
 description: |
   当正统叙事处理内部批判者时使用：检查具体批判是否被回应、排斥、重新解释或吸纳，避免把「吸纳」预设为压制。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 不适用；通用现代叙事审查工具
+source_chapter: 第三篇「物徂徕及徂徕学派」中徂徕教育评价；具体1902年页码待核；方法为通用现代叙事审查工具
 tags: [criticism, canon, historiography, cangjie]
 related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kogaku-method-to-character-jump]
 ---
