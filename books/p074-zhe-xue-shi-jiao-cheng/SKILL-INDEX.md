@@ -10,7 +10,7 @@
 | # | Skill | 核心能力 | 来源与归属 |
 |---|---|---|---|
 | 1 | `cangjie-windelband-history-history-by-problems-and-scope` | 以问题组织思想史，并审查问题范围 | 原著问题史取向；正典批判为后世延伸 |
-| 2 | `cangjie-windelband-history-historical-research-three-levels` | 事实确认、生成重建、整体评价 | 原著研究任务的操作化整合 |
+| 2 | `cangjie-windelband-history-historical-research-three-levels` | 事实确认、生成重建、整体评价；综观—批判 | 原著三项研究任务；1900年作者自称「综观—批判」方法 |
 | 3 | `cangjie-windelband-history-concept-history-tracing` | 追踪概念的历史生成与语义变化 | 原著历史研究取向的操作化提炼 |
 | 4 | `cangjie-windelband-history-historical-individuality-and-context` | 结合个体独特性与时代文化条件 | 原著§2直接支持；双向影响为解释性提炼 |
 | 5 | `cangjie-windelband-history-historical-continuity-and-rupture` | 识别思想史中的传承、断裂与重启 | 尊重历史事实的要求；断裂标注为操作化延伸 |
