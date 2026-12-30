@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：24
+- 当前有效卡片：25
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -32,6 +32,7 @@
 | 22 | `cangjie-p045-2026-concept-distinctness-audit` | 经验形成的道德概念之清晰性与明晰性审计 | 分析经验与榜样如何形成道德概念时，区分可理解性、清晰性、明晰性、系统性和可传授性。 |
 | 23 | `cangjie-p045-2026-atheism-attribution-audit` | 跨文化宗教思想中的有神论与无神论归类审计 | 研究某一传统是否有神论或无神论时，区分承认某种存在、明确理解其属性、否认存在和概念模糊。 |
 | 24 | `cangjie-p045-2026-institutional-moral-decay-recovery` | 制度性道德衰败与教育性恢复机制分析 | 诊断领导失范、法律失效、教育失灵和社会习惯恶化的联动关系，并区分制度改革与教育性干预的权力边界。 |
+| 25 | `cangjie-p045-2026-theoretical-practical-moral-truth` | 理论道德真理与实践道德真理的区分分析 | 区分对道德原则及其理由的理论认识，与在具体情境中形成、执行和维持德性行动的实践能力。 |
 
 ## 使用约束
 
