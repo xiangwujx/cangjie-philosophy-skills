@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealo
 
 ## R — 原文 / 原著方法论资源
 
-解析稿明确记载：因库内对本文无原文引文，「本篇不列逐字金句，金句条数为 0 条」，并说明不将定位式表述转写为逐字引文。
+原项目解析稿曾因未附原刊全文而将逐字引文数记为 0。现已取得 Cambridge University Press 托管的 1958 年原刊全文（pp. 1–19）；本书可据原刊逐字核引并标注页码。该 Skill 保留为通用条件性方法：没有可核原文时，不得将转述伪装成引文。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealo
 
 ## A1 — 原著中的应用
 
-解析稿〇节设「锚点制度」：核心论点标至论文—论题层级，凡须精确到页者标待核实，无法逐字核验者标转述·推断。
+本轮已取得1958年英文原刊全文，适用时应按原刊页码（pp. 1–19）核验；“解析稿〇节锚点制度”属于项目内部规范，不是安斯康姆的方法。
 
 ## A2 — 触发场景
 
