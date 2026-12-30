@@ -91,7 +91,7 @@
 | 83 | 埃利奥特·索伯《生物哲学（第二版）》 | 7 张（重组后） | `books/p061-sheng-wu-zhe-xue-di-er/` |
 | 84 | 埃德蒙德·胡塞尔《欧洲科学的危机与超越论的现象学》 | 1 张（重组后） | `books/p062-ou-zhou-ke-xue-de-wei-ji/` |
 | 85 | 埃德蒙德·胡塞尔《经验与判断》 | 3 张（重组后） | `books/p063-jing-yan-yu-pan-duan/` |
-| 86 | 埃德蒙德·胡塞尔《观念 I》 | 12 张 | `books/p064-guan-nian-i/` |
+| 86 | 埃德蒙德·胡塞尔《观念 I》 | 5 张（重组后） | `books/p064-guan-nian-i/` |
 | 87 | 埃德蒙德·胡塞尔《逻辑研究》 | 13 张 | `books/p065-luo-ji-yan-jiu/` |
 | 88 | 埃里克·沃格林《秩序与历史》 | 11 张 | `books/p066-zhi-xu-yu-li-shi/` |
 | 89 | 塞克斯都·恩披里柯《皮浪主义纲要》 | 14 张 | `books/p067-pi-lang-zhu-yi-gang-yao/` |
