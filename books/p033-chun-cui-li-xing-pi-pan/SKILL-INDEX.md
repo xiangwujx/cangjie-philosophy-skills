@@ -1,17 +1,34 @@
-# 伊曼努尔·康德《纯粹理性批判》 · Skill 索引
+# 伊曼努尔·康德《纯粹理性批判》· 新蒸馏 Skill 索引
 
-- 源稿：`伊曼努尔·康德《纯粹理性批判》Y.md`
-- 卡片数：10
+- 编号：p033
+- 新建卡片：12 个原著方法论 Skill
+- 原著范围：1781 年初版（A版）与 1787 年第二版（B版）
+- 主要文本：Project Gutenberg 德文两版全文；德国文本档案馆初版记录；柏林-勃兰登堡科学院 Kant-Edition 两版对读项目
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-kant-cpr-material-form-separation` | 材料与形式分离：你的判断里有哪部分是「带来的」 | 当一个论断被当作「纯观察得出」时使用：两栏分查——材料栏（这条判断的感觉材料来自哪次经验、哪个感官），形式栏（它依赖哪些 |
-| 2 | `cangjie-kant-cpr-category-explication` | 范畴显化镜：这个判断偷偷用了哪几组概念 | 当一个判断显得「自明」却推不动时使用：按四组格栅逐项显化——量（单称／特称／全称）、质（肯定／否定／限制）、关系（实体与 |
-| 3 | `cangjie-kant-cpr-objective-validity-check` | 相继不等于因果：这条推断有没有超出联想 | 当有人用「每次都这样」「先后发生」证明因果时使用：三问——这是主观联想还是可公共检验的规则；是否给出了使该相继成为必然的 |
-| 4 | `cangjie-kant-cpr-apperception-unity-check` | 统觉统一检验：这些碎片能不能进同一个脑子 | 当信息越积越多却无法形成判断时使用：问一句——这些材料能否被归到同一个「我」的判断之下；找不出统一线索，说明还只是碎片， |
-| 5 | `cangjie-kant-cpr-synthetic-a-priori-test` | 先天综合检验：既必然又增知，凭什么 | 当一个论断自称「必然如此」同时又「告诉你新东西」时使用：查两件事——它的必然性来自何处（形式／定义／经验归纳）、它的内容 |
-| 6 | `cangjie-kant-cpr-regulative-versus-constitutive` | 调节性与构造性：方向标不是终点站 | 当一个「终极目标」「完美模型」「全面覆盖」被当作已达成或可达成时使用：判它是调节性使用（引导追求系统统一）还是构造性使用 |
-| 7 | `cangjie-kant-cpr-transcendental-illusion-alarm` | 超验警报：凡是解释「一切」的，都越界了 | 当一个理论声称解释「一切的起源」「终极本质」「绝对规律」时使用：触发三问——它涉及的是不是超出可能经验的无条件者；它是否 |
-| 8 | `cangjie-kant-cpr-antinomy-dissolver` | 二律背反消解：双方都对，因为各说一层 | 当一场争论的正反两方都能给出强论证、谁也驳不倒谁时使用：四步——重构双方最强版本；查明双方是否都把「整体」当成了可经验的 |
-| 9 | `cangjie-kant-cpr-two-domain-account` | 两层分账：同一件事，知识与信念各说各的 | 当科学结论与人的自我理解（自由、尊严、责任）看似冲突时使用：把言说分成两层——现象层（可测量、可预测、可证否）与本体／实 |
-| 10 | `cangjie-kant-cpr-boundary-humility` | 划界谦逊：在已知处自信，在未知处敬畏 | 当一个人（或一个组织）在两处同时出错——对能算的事含糊其辞、对算不出的事斩钉截铁——时使用：逐条把主张分到「可证否」与「 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [先验问题界定](skills/cangjie-kant-cpr-critical-question-boundary/SKILL.md) | 界定先天知识的可能性、原则与范围 | 第二版序言、导论 |
+| 2 | [判断类型辨析](skills/cangjie-kant-cpr-analytic-synthetic-classifier/SKILL.md) | 分析／综合与先天／经验分类 | 导论 |
+| 3 | [感性形式识别](skills/cangjie-kant-cpr-intuition-form-test/SKILL.md) | 空间、时间作为感性形式 | 先验感性论 |
+| 4 | [范畴来源推导](skills/cangjie-kant-cpr-judgment-category-derivation/SKILL.md) | 从判断功能推导范畴 | 概念分析论 |
+| 5 | [先验演绎检验](skills/cangjie-kant-cpr-transcendental-deduction/SKILL.md) | 证明范畴的客观效力 | 范畴演绎 |
+| 6 | [图型中介分析](skills/cangjie-kant-cpr-schema-bridge/SKILL.md) | 范畴与感性直观的中介 | 图型论 |
+| 7 | [经验原则检验](skills/cangjie-kant-cpr-principles-experience-test/SKILL.md) | 持存、相继与共存的客观规则 | 原理分析论 |
+| 8 | [现象与物自身界限](skills/cangjie-kant-cpr-phenomena-noumena-limit/SKILL.md) | 范畴的经验使用边界 | 现象与本体；两可附录 |
+| 9 | [理性心理学谬误审查](skills/cangjie-kant-cpr-paralogism-audit/SKILL.md) | 从“我思”推出灵魂实体的推论审查 | 谬误推理 |
+| 10 | [二律背反结构重建](skills/cangjie-kant-cpr-antimony-reconstruction/SKILL.md) | 正反命题及共同前提的批判 | 二律背反 |
+| 11 | [理性理念证明审查](skills/cangjie-kant-cpr-ideal-proof-audit/SKILL.md) | 本体论、宇宙论、物理神学证明批判 | 理性理想 |
+| 12 | [理念调节性使用](skills/cangjie-kant-cpr-regulative-system-method/SKILL.md) | 系统统一的调节性使用与知识建筑术 | 辩证论附录；方法论 |
+
+## 使用顺序
+
+- 知识主张审查：1 → 2 → 3 → 4 → 5 → 6 → 7 → 8。
+- 主体与世界整体问题：8 → 9 → 10。
+- 超验对象与理论统一：10 → 11 → 12。
+- 构建研究纲领：1 → 5 → 7 → 8 → 12。
+
+## 使用原则
+
+单一问题调用对应方法单元；复杂问题按依赖关系组合。原著转述与当代操作化分开标识。A版与B版重要差异不得混写。
