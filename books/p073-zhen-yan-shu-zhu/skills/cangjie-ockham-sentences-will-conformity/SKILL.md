@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -47,6 +47,27 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 **文本限制**：Reportatio II是课堂报告文本，未获作者最终修订。关于“仇恨上帝”等例子的某些措辞只见于里昂印本异文，不能当作所有文本见证一致的原文。相关解释必须核对校勘记与不同见证。
 
+### 补充：敏感欲望的倾向不等于意志同意或道德过错
+
+《Reportatio》第三卷第五问（OTh VI, pp.149–161）讨论“罪的燃料”（*fomes peccati*）。奥卡姆将其界定为一种身体性质，它使感性欲求倾向于产生强度超过正当理性所许可的活动；它本身不等同于感性欲求能力，也不等同于实际实施的罪行。
+
+该性质可以留存在感性部分，而主体仍可能因意志中的稳定习性而不受其支配，不会违背理性判断去实施相应行为。因此，必须分开：
+
+- **身体性倾向**：某种身体性质使感性欲求更容易朝某方向活动；
+- **感性欲求活动**：主体实际产生了某种欲望或情绪反应；
+- **意志同意**：主体是否在意志层面接受、维持或追随该倾向；
+- **道德责任**：主体是否实施了违反其义务或理性判断的行为。
+
+执行时：
+
+1. 先识别生理或情绪倾向，不把它直接称为意志决定。
+2. 检查倾向是否已经形成实际的感性欲求活动。
+3. 检查意志是否同意、维持或阻止该活动。
+4. 检查主体是否实际实施了违反其义务的行为。
+5. 分别报告倾向、欲望、意志同意与道德责任，不用一个“冲动”概念覆盖所有层次。
+
+此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的* fomes peccati*直接等同某一现代生理或心理机制。
+
 ## A1 — 原著中的应用
 
 奥卡姆以“受造意志是否有义务符合神圣意志”为问题背景。初始异议指出，如果把符合仅理解为意愿同一对象，就会出现某人履行对父母的义务、却因上帝并不意愿该对象而被判为不符合的困难。三分法使问题变得精确：对象相同、上位意志对行动者的指令、以及行动者是否以同一方式意愿，是不同判断。
@@ -79,7 +100,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，感性倾向与意志控制见q.5。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
@@ -91,7 +112,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15。
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
