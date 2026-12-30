@@ -7,7 +7,7 @@ source_chapter: Legacy LY analysis reference; not verified as an official book c
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, argument, cangjie]
-related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-wide-category-trap, cangjie-barrette-inquiry-reconstruct-not-original]
+related_skills: [cangjie-barrette-inquiry-intentional-question-analysis, cangjie-barrette-inquiry-wide-category-trap, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
 
 > 归属提醒：本卡为项目级批判或引用工具，不是已核实的Barrette原著方法。R段来源于旧LY解析稿或其转述的外部批评；该源稿当前不可访问，所有细节须待原著正文核验。
@@ -57,7 +57,7 @@ related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barr
 
 ## 相关 Skills
 
-- `cangjie-barrette-inquiry-three-part-inquiry-check`
+- `cangjie-barrette-inquiry-intentional-question-analysis`
 - `cangjie-barrette-inquiry-wide-category-trap`
 - `cangjie-barrette-inquiry-reconstruct-not-original`
 
