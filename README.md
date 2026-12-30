@@ -84,7 +84,7 @@
 | 76 | 吉奥乔·阿甘本《什么是哲学》 | 2 张（重组后） | `books/p054-shen-me-shi-zhe-xue/` |
 | 77 | 君特·菲加尔《不显现性：现象学的空间》 | 1 张（重组后） | `books/p055-bu-xian-xian-xing-xian/` |
 | 78 | 和辻哲郎《孔子》 | 2 张（重组后） | `books/p056-kong-zi/` |
-| 79 | 和辻哲郎《日本伦理思想史》 | 11 张 | `books/p057-ri-ben-lun-li-si-xiang/` |
+| 79 | 和辻哲郎《日本伦理思想史》 | 1 张（重组后） | `books/p057-ri-ben-lun-li-si-xiang/` |
 | 80 | 和辻哲郎《风土》 | 12 张 | `books/p058-feng-tu/` |
 | 81 | 唐·伊德《技术与生活世界》 | 11 张 | `books/p059-ji-shu-yu-sheng-huo-shi/` |
 | 82 | 唐纳德·戴维森《真理与意义》 | 11 张 | `books/p060-zhen-li-yu-yi-yi/` |
