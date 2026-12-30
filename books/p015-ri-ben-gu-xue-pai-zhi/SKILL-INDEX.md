@@ -8,8 +8,8 @@
 
 | # | Skill | 当前定位 | 本轮状态 |
 |---|---|---|---|
-| 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 已纳入版本分级；共同实践立场仍须初版逐人核验 |
-| 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古与创新：回到经典如何形成新学说 | 现代工具；二手研究提出线索，三人各自定义待核 |
+| 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 共同实践立场来自1926年版二手解释；1902年初版须逐人核验 |
+| 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古与创新：回到经典如何形成新学说 | 现代工具；「古学／新学」概括来自1926年版二手研究，1902年初版待核 |
 | 3 | `cangjie-inoue-kogaku-empty-practical-binary` | 寂静主义与活动主义框架审查：评价标签是否替代具体论证 | 已纠正跨版本引用；禁止将标签等同空／实 |
 | 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 思想承传关系核验：影响、继承与论争如何区分 | 通用关系审查；仁斋—徂徕关系案例未证实 |
 | 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 从思想谱系到国民道德：历史连接如何服务现代国家叙事 | 已纳入1902年序文自述目的与第89—90、124—126页线索；须区分学术史目的和后续政治用途，原页待核 |
