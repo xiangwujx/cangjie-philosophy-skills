@@ -1,20 +1,32 @@
-# 威廉·文德尔班《哲学史教程》 · Skill 索引
+# 威廉·文德尔班《哲学史》· 核心 Skill 索引
 
-- 源稿：`威廉·文德尔班《哲学史教程》.md`
-- 卡片数：13
+- 项目编号：P074
+- 原著底本：*Geschichte der Philosophie*（1892 年初版）
+- 第三版（1903）起书名为 *Lehrbuch der Geschichte der Philosophie*
+- 核心 Skill 数：6
+- 重组原则：按可执行的方法论能力整合；不把批判性解释、项目工具或单个观点伪装成作者独立提出的方法。
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 核心能力 | 来源与归属 |
 |---|---|---|---|
-| 1 | `cangjie-windelband-history-problem-not-person-axis` | 按问题编排，不按人编排 | 当你要梳理一个领域的来龙去脉，却发现按人物与年份排下来只是一串互不相干的名字时使用：改以「核心问题群」为轴，把各家的回答 |
-| 2 | `cangjie-windelband-history-validity-vs-genesis` | 出身不等于对错：起源与有效分两轨 | 当一场讨论用「这套说法本来就是某某利益的产物」「这观点是抄来的」来否掉一个主张，或反过来用「他出身正统」来捧它时使用：分 |
-| 3 | `cangjie-windelband-history-three-tasks` | 查证、重建来路、估全局价值：三步评一份成果 | 当你需要评价一份理论成果或一套做法（论文、方案、经验做法、外来经验）时使用：三步走——证实事实（它到底是什么）、重建来源 |
-| 4 | `cangjie-windelband-history-grand-error-priority` | 大错误比小真理更有份量 | 当你（或他人）因为一个想法「不够严谨、有明显毛病」而要弃掉它，或因为一个结论「逻辑上挑不出错但没什么用」而要捧它时使用： |
-| 5 | `cangjie-windelband-history-concept-drift-trace` | 追一个概念的变形：从哪儿来、被改成了什么 | 当一个术语在不同年代、不同部门被用得越来越不一样（如「素质」「治理」「内卷」「赋能」），导致沟通失真时使用：追它三次变形 |
-| 6 | `cangjie-windelband-history-idiographic-not-law` | 要形态，不要规律：理解独特的那一个 | 当你处理的对象是一次性、不可重复的（一个村、一家企业、一位干部的做法、一场事故），却被要求「总结出普遍规律」时使用：先按 |
-| 7 | `cangjie-windelband-history-give-and-take` | 思想与文化：既被塑造，也在塑造 | 当你评估一份文本、一项政策或一位人物的想法，只往「时代背景决定了他」或只往「他超越了他的时代」一个方向讲时使用：双向各写 |
-| 8 | `cangjie-windelband-history-fact-vs-norm-discipline` | 事实归事实，正当性归正当性 | 当一场讨论把「事实上大家都这样」当成「这样就对」，或把「这不合规范」当成「这不存在」时使用：把主张分入事实层与规范层，各 |
-| 9 | `cangjie-windelband-history-eternal-question-is-built` | 所谓「永恒问题」，也是被造出来的 | 当你用「这是人类的永恒问题」「自古以来都这样问」来给一个议题定分量时使用：自查这份问题清单本身来自哪个传统、排除了什么， |
-| 10 | `cangjie-windelband-history-canon-power-check` | 谁进了正典，谁被漏掉：叙事自查 | 当你整理一份「重要人物／经典文献／主流观点」清单时使用：列出被纳入与被排除的两栏，追问纳入机制（谁定的、按什么标准），并 |
-| 11 | `cangjie-windelband-history-system-restarts` | 每一代都像从头开始：别指望直线接力 | 当你要写一条「从 A 到 B 再到 C 的清晰发展线」，而材料显示中间断过、跳过、重来过时使用：先标断点与重启点，再写接 |
-| 12 | `cangjie-windelband-history-anti-reduction` | 别把「应当」的问题化成「其实只是」 | 当有人把伦理、审美或规范争论解释成「不过是心理反应」「不过是社会利益」「不过是激素」时使用：承认这些解释有信息量，但指出 |
-| 13 | `cangjie-windelband-history-dense-text-use-fit` | 书要用对地方：它不适合入门与查料 | 当你打算把一部高密度经典（教材、名著、行业标准汇编）当作入门读物或资料工具书来用时使用：先核它的假设读者与叙述性质（有无 |
+| 1 | `cangjie-windelband-history-history-by-problems-and-scope` | 以问题组织思想史，并审查问题范围 | 原著问题史取向；正典批判为后世延伸 |
+| 2 | `cangjie-windelband-history-historical-research-three-levels` | 事实确认、生成重建、整体评价 | 原著研究任务的操作化整合 |
+| 3 | `cangjie-windelband-history-concept-history-tracing` | 追踪概念的历史生成与语义变化 | 原著历史研究取向的操作化提炼 |
+| 4 | `cangjie-windelband-history-historical-individuality-and-context` | 结合个体独特性与时代文化条件 | 原著§2直接支持；双向影响为解释性提炼 |
+| 5 | `cangjie-windelband-history-historical-continuity-and-rupture` | 识别思想史中的传承、断裂与重启 | 尊重历史事实的要求；断裂标注为操作化延伸 |
+| 6 | `cangjie-windelband-history-normative-validity-and-anti-reduction` | 区分经验形成条件与规范有效性 | 原著§2关于经验心理事实与理性有效根据的区分 |
+
+## 已合并或不再独立保留的旧卡
+
+- 「大错误比小真理更有份量」并入第2项，作为有边界的评价启发，不单独保留。
+- 「起源与有效性分轨」「事实与规范分层」并入第2项；规范有效性与经验还原的边界在第6项展开。
+- 「思想与文化双向作用」「要形态，不要规律」并入第4项。
+- 「所谓永恒问题」「正典权力检查」并入第1项，并明确属于后世批判性审查。
+- 「系统重启」并入第5项。
+- 「书要用对地方」属于项目级阅读用途判断，不作为文德尔班原著方法 Skill 保留。
+
+## 原著核验纪律
+
+1. 原著主底本采用1892年德文初版；译本只作辅助。
+2. 1891年序言与正文§2为本轮方法论核验的核心范围。
+3. 不把后世解释、项目工具和当代操作步骤归为文德尔班原话。
+4. 第三版及后续版本的编辑增补不得倒灌至1892年初版。
