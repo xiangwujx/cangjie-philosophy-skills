@@ -7,7 +7,7 @@ source_chapter: Chapter 3, The Genesis of Inquiry, pp. 75–112; Chapter 5, The 
 method_type: project_concept_audit
 evidence_level: publisher_table_of_contents_and_chapter_abstracts
 tags: [barrette, concept, genesis, generativity, cangjie]
-related_skills: [cangjie-barrette-inquiry-generative-position, cangjie-barrette-inquiry-genesis-of-your-question]
+related_skills: [cangjie-barrette-inquiry-generative-position, cangjie-barrette-inquiry-effort-of-questioning]
 ---
 
 # 区分个体发生与探究的生成性历史
