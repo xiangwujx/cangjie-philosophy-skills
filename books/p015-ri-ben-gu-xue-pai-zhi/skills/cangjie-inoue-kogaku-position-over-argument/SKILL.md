@@ -10,7 +10,7 @@ related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogak
 
 思想史定位与论证的关系：人物角色标签是否遮蔽差异
 
-# 历史叙述中的位置与论证：评价是否有独立依据
+# 思想史定位与论证的关系：人物角色标签是否遮蔽差异
 
 ## S — 来源与归属审计（非原著方法）
 
