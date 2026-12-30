@@ -383,3 +383,8 @@ negative-coalition-test与retro-as-innovation已同步修订。此举避免将�
 ## 29. 更正Hildesheim书目链接的目标平台说明（2026-12-30）
 
 重新点击Hildesheim大学「Japanese Confucian Philosophy and Thought」页面中1902年条目的链接后，确认其实际跳转至NDL数字馆藏 `https://dl.ndl.go.jp/info:ndljp/pid/754788`，并非Internet Archive站点。该页面链接文字标注为「Internet archive」，但目标URL属于日本国立国会图书馆数字馆藏。今后将其作为NDL馆藏入口，不再将它列作独立Internet Archive镜像。
+
+
+## 30. 本轮最新十一卡一致性复检（2026-12-30）
+
+在新增比较式思想史论证候选卡、修正版次归属和调整思想谱系卡标题后，再次按索引逐一读取11张Skill：索引数量为11；11/11标题与索引一致；11/11均含执行步骤、适用边界和唯一审计区块；11/11内部相关Skill引用无断链。结构检查通过。原著逐页验收仍未完成，不能据此关闭p015。
