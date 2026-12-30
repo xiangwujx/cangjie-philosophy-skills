@@ -3,7 +3,7 @@ name: cangjie-anscombe-genealogy-position-map
 description: |
   当需要判断一份批判性文本究竟「开创了什么」时使用：用五个定位槽——源头文本、批判对象、接续者、向后发展、同列谱系——把它放进路线图，而不是孤立评价；做法是四步：填五槽（每槽须有可核出处）→标出空缺槽→对空缺槽不作推断→用一句话写出「它在路线上做了什么」；判据是「五槽表＋一句定位」。不适用于需要评价文本内部论证质量的场合。英文触发：genealogical positioning.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第1节Survey、8.3节）
+source_chapter: "pp. 1–3、8–14（本文直接讨论的哲学家；后续谱系另需来源）"
 tags: [method, genealogy, positioning, cangjie]
 related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-anscombe-thesis-hold]
 ---
