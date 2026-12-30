@@ -1,14 +1,14 @@
 ---
 name: cangjie-inoue-kogaku-position-over-argument
 description: |
-  当史书或总结用「先声、中坚、集大成」等位置标签评价人物时使用：检查位置标签是否有独立的文本和论证依据，是否遮蔽人物自身的命题与差异。适用于学科史、思想史和经验总结。英文触发：historical-position argument audit.
+  当思想史叙述用「鼻祖、嚆矢、先锋」等角色标签评价人物时使用：区分时间先后、学术开创、代表性和理论贡献，检查标签是否遮蔽人物差异。适用于学科史、思想史和理论谱系研究。英文触发：intellectual positioning and argument audit.
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
 source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
 tags: [inoue, historiography, evaluation, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
 
-历史叙述中的位置与论证：评价是否有独立依据
+思想史定位与论证的关系：人物角色标签是否遮蔽差异
 
 # 历史叙述中的位置与论证：评价是否有独立依据
 
