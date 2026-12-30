@@ -5,7 +5,7 @@ description: |
 source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
 source_chapter: Chapter 2, Toward the Source and Horizon of Acts of Inquiry, pp. 41–73
 method_type: source_derived_conceptual_application
-evidence_level: publisher_chapter_abstract_and_library_toc
+evidence_level: publisher_chapter_abstract_and_library_toc_crosschecked
 tags: [barrette, phenomenology, transcendental-inquiry, cangjie]
 cross_library_skills: [cangjie-husserl-ideas1-phenomenological-reduction, cangjie-husserl-ideas1-intentional-correlation, cangjie-husserl-historical-back-questioning]
 ---
@@ -18,7 +18,7 @@ cross_library_skills: [cangjie-husserl-ideas1-phenomenological-reduction, cangji
 
 KAIST图书馆目录显示，本章还讨论δόξα与ἐπιστήμη、自然问题与先验问题、形而上学与绝对认识的要求、怀疑与探究的比较、先验现象学的直观方法、纯粹自我作为探究来源、自然实践态度，以及相关分析与回溯程序。
 
-**证据限制：** 上述内容来自官方章节摘要和目录，不是第二章全文；下列步骤是基于摘要/目录形成的分析应用，不是作者原文列出的标准程序。
+**本轮交叉核验补充：** PhilPapers独立章节摘要确认，作者把自然探究描述为不追问自身来源与视域的世界内探究；先验现象学探究通过epoché悬置任何设定，以理解立场如何可能。摘要还特别指出，作者考察胡塞尔从新的先验立场分析实践探究，并由此开始质疑早期先验现象学探究表述的局限。KAIST目录进一步将“相关分析与回溯程序”列为本章结尾。\n\n**证据限制：** 上述内容来自官方章节摘要、独立章节摘要和目录，不是第二章全文；下列步骤是基于这些材料形成的分析应用，不是作者原文列出的标准程序。
 
 ## I — 方法论骨架
 
@@ -49,8 +49,8 @@ KAIST图书馆目录显示，本章还讨论δόξα与ἐπιστήμη、自�
 4. 若问题转向“对象如何显现”“立场如何可能”“世界如何成为探究视域”，标记其先验现象学维度。
 5. 区分怀疑与探究：怀疑可能阻断或动摇某项设定；探究则进一步寻求规定、区分与充实。
 6. 对先验问题说明哪些自然态度设定需要悬置；悬置不等于否认世界。
-7. 分析主体/纯粹自我、意向行为与世界视域之间的相关结构。
-8. 说明所采用的相关分析或回溯程序，以及它能回答和不能回答的问题。
+7. 分析主体/纯粹自我、意向行为与世界视域之间的相关结构。\n8. 对实践探究作压力测试：检查自然态度中的实践探究是否暴露出早期先验探究方案未能解释的限制；不要预设悬置后的先验分析已经穷尽实践探究。
+9. 说明所采用的相关分析或回溯程序，以及它能回答和不能回答的问题。
 
 **预期产出**：问题对象、自然/先验层次判定、默认设定、悬置范围、主体—世界相关结构与方法边界。
 
@@ -72,6 +72,6 @@ KAIST图书馆目录显示，本章还讨论δόξα与ἐπιστήμη、自�
 ## 来源与归属
 
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
-- Chapter 2 DOI: https://doi.org/10.1007/978-3-032-13569-8_3
+- Chapter 2 DOI: https://doi.org/10.1007/978-3-032-13569-8_3\n- 独立章节摘要：PhilPapers, “Toward the Source and Horizon of Acts of Inquiry”。
 - 章节摘要：Springer/PhilPapers公开章节摘要；目录：KAIST Library书目记录。
 - 当前步骤为摘要级现代应用设计，待完整正文核验。
