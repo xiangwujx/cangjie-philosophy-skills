@@ -448,3 +448,31 @@ Hagedorn选译本收录d.47唯一问，OTh IV, pp.680–685。该问先讨论“
 奥卡姆在该问中没有证明任何关系实体在所有可能语境中都不可能存在；他指出哲学论证不能普遍迫使我们承认额外关系实体，同时保留信仰权威可能确立某些特殊关系的空间。故不得将该卡简化为“所有关系都不存在”。本轮依据批判版页码、拉丁原文引文与学术注释交叉核对，未直接回看OTh IV扫描页，证据等级已在Skill中明示。
 
 来源：John Kilcullen and John Scott, *Philosophical Theology* (British Academy online text), notes 31–34, https://publications.thebritishacademy.ac.uk/pubs/dialogus/PhilTheolTEXT.pdf；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3, https://plato.stanford.edu/entries/ockham/ 。
+
+## 24. OTh IV d.27 q.3：感知错觉与显现对象
+
+奥卡姆在第一卷第二十七辨第三问反驳彼得·奥里奥尔关于 *esse apparens* 的理论。原典范围OTh IV, pp.230–258。Martin Pickavé的研究逐项引述拉丁文：p.244.9–15区分感官实际把握真实或可能真实的运动，与感官活动引发类似真实运动感知的反应；p.244.16以后说明后者不推出存在一个显现运动实体；pp.246–247否认旋转木棒形成的光圈作为某种额外意向实体存在；p.250–251将错觉分析为认知能力及其活动中的判断错误，而非必须增加一个中介对象。
+
+方法处置：不新增独立Skill，补入“直觉与抽象认识”卡，扩展其感知证据审查范围。执行时分开外部对象、感知活动、认知判断；区分“看起来如此”与“感官实际把握了什么”；检查观察者运动、感觉器官残留状态和后续判断；不从表象直接推出额外显现实体。该补充与直觉认识支持偶然事实判断的主题相连，但不是把感觉等同于直觉认识。
+
+来源：Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” in *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200；Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244；相关拉丁引文见OTh IV, pp.244–251。
+
+## 25. OTh IV d.38–40：未来偶然、自由与神的知识
+
+### d.38 q. unica：确定知识不使未来事件成为必然
+
+奥卡姆坚持上帝确定、明证地知道所有未来偶然事件，并知道矛盾命题中哪一边为真；但现世理智无法清楚说明上帝如何知道。OTh IV, pp.583–585的关键表述强调：必须坚持上帝明证地知道所有未来偶然事件，但无法由现世理智清楚说明其知识方式。d.38 pp.578–579另讨论过去不能被改成非过去；p.587说明某些过去事件的命题仍然是偶然真，即使不能由真变假。
+
+该辨还区分能力与实际行为：相反行为的能力可以同时存在，但相反行为本身不能同时实施。OTh IV, pp.580–581将自由说明为一种能力，使行动者能够造成或不造成同一效果，而不要求在能力之外先出现某种差异。
+
+### d.39 q.3：知识数量与内容变化
+
+此前第20节已记录d.39 q.3：区分上帝能否知道数量更多的对象与能否知道不同于现在所知的对象，并区分广义认知与严格知识。该分析与d.38的未来偶然问题相连，但不是同一问。
+
+### d.40 q. unica：真值不可逆转不等于命题必然
+
+John Kilcullen定位d.40 q.un. OTh IV, pp.594–595：有些命题不能先真后假或先假后真，但仍然不是必然命题。此处必须区分命题的时间性真值变化、过去不可改变性与模态必然性。
+
+方法处置：d.38与d.40补入“神学与科学”Skill；d.39 q.3原已并入该卡。执行时分开事件偶然性、命题真值、神的知识确定性及命题必然性；不能由知识确定性推出事件必然，也不能由过去不可改变推出事件原本必然发生。逻辑上的时态和模态真值条件仍应调用P072《逻辑大全》的命题分析Skill，不重复建立逻辑卡。
+
+来源：John Kilcullen, *Ockham’s Philosophical Theology*, notes 156–157, 187–197，引用d.38 OTh IV, pp.578–587及d.40 pp.594–595；Marilyn McCord Adams and Norman Kretzmann, trans., *Predestination, God’s Foreknowledge, and Future Contingents* (1983), pp.80–95；Stanford Encyclopedia of Philosophy, “Medieval Theories of Future Contingents”。
