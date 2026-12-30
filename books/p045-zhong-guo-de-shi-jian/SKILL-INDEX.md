@@ -147,3 +147,5 @@
 | 113 | `cangjie-p045-2026-historical-label-genealogy-anachronism-audit` | 历史学术标签的形成史与时代错置审查 | 追踪术语首见、传播路径、语义演变和指称范围，区分历史原称、同时代他称与现代分析标签，防止把后世概念边界倒置到早期文本；依据连凡2023年对Neo-Confucianism概念史的研究。 |
 
 | 114 | `cangjie-p045-2026-opponent-critique-argument-mapping` | 对手批注与原著论证的双重文本层分离 | 分开处理原作者演讲、作者注释、对手批注和批评附录，重建批评前提与推理链，检验批评针对性和反驳效力；依据Rohrbasser编校2026年版所收Lange批评文本。 |
+
+| 115 | `cangjie-p045-2026-philosophical-controversy-event-causality-audit` | 哲学争议的事件链重建与因果归属审查 | 将思想文本、即时反应、后续论战、制度决策和处分结果分开排序，核验行动者、机制及竞争解释，避免把时间先后直接写成因果关系；依据Rohrbasser编校2026年版的事件结构。 |
