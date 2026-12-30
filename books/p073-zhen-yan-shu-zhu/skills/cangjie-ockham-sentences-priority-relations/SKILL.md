@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctio XLV, quaestio unica；Opera Theologica III (1977) 与 IV (1979)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Opera Theologica III (1977) 与 IV (1979)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -48,6 +48,20 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 3. “第一原因”指完善性、作用范围/能力，还是时间上的先行；
 4. 多个原因是否共同直接参与同一结果，不能把共同参与误写成一条简单的传递链。
 
+### 补充：即时原因的判准必须控制其他并行条件
+
+第四十二辨唯一问（OTh IV, pp.610–622）提出即时原因的判准，第四十五辨唯一问在讨论上帝意志是否为一切受造事物的即时第一原因时再次使用。奥卡姆明确表示，他不打算在此给出即时原因的一般定义，但认为以下条件足以称某物为即时原因：当某个绝对实在项被设定时，效果随之被设定；当该项不被设定、而其他并行原因及相关条件和相似的配置均保持时，效果不发生。
+
+这是一种受控条件比较：不仅要观察“原因出现时效果出现”，还要考察在其他相关条件保持的情况下，移除该候选原因是否使效果不再出现。若没有控制其他并行原因及条件，仅凭共现不足以确立即时因果关系。
+
+执行时补充检查：
+
+1. 明确候选原因X、效果Y及其他并行原因C。
+2. 检查X存在时Y是否随之发生。
+3. 在其他并行原因、条件与配置相同的设定下，检查若X不存在，Y是否不发生。
+4. 区分该判准支持的是即时因果关系，还是仅仅相关、共同出现或原因链中的间接参与。
+5. 牢记奥卡姆在此只说该条件“足以”判定即时原因，并未声称这是所有因果关系的完整一般定义。
+
 ## A1 — 原著中的应用
 
 奥卡姆以三位一体问题为背景，考察圣父与圣子之间的先后关系。他区分生产性先后与时间、自然先后：按生产性而言，圣父先于圣子；但这不意味着圣父在时间或自然意义上先于圣子（OTh III, 299.5–7；301.3–7）。这个例子显示，同一对象组合可以在一种关系中有先后，而在另一种关系中没有。
@@ -82,7 +96,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.45, q. unica；OTh III, pp.292–307；OTh IV, pp.661–669。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；OTh III, pp.292–307；OTh IV, pp.610–622、661–669。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -95,9 +109,9 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio IX, quaestio III；distinctio XLV, quaestio unica。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
-- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669。
+- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。\n- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
