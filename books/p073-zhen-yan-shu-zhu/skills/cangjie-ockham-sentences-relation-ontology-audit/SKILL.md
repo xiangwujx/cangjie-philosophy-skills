@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系谓词（相似、相等、依赖、相属等）被直接当作额外实体，或有人认为否认关系实体就等于否认关系事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问，区分关系作为独立实体与关系命题所表达的客观事实，并检验关系谓词是否需要额外本体承诺。英文触发：audit the ontology of relations.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.18；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -20,6 +20,21 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 2. **事实性用法**：关系词表示心灵之外的绝对项，而这些绝对项不经由理智活动，本身就符合该关系谓词所表达的情形。此意义上可以说关系真实。
 
 他的例子是相似性：苏格拉底是白的，柏拉图也是白的；仅凭两者及其白这一性质，无须再添加一个独立的“相似性实体”，就可以说苏格拉底与柏拉图相似。
+
+### 补充：简约原则是实体承诺审查，不是“越少越真”的定律
+
+Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料。奥卡姆主张，不必为天界与地界另设不同种类的质料；如果同一种质料足以说明相关生成和变化，就没有必要增加另一种质料实体。此处的论证体现一种实体承诺审查：先确定理论需要解释的生成、变化和构成事实，再检验额外实体是否承担了不可替代的解释工作。
+
+但奥卡姆在Ordinatio I, d.14 q.2明确拒绝把“上帝总是用更少的东西行动”当作普遍定律；有时上帝确实以更多因素完成本可用更少因素完成的事情。因此，简约原则只能用于审查某个假设是否有独立必要性，不能预先断定现实必定采用最少实体或最高效率方案。
+
+执行时：
+
+1. 列明理论解释的现象和约束条件。
+2. 列出每个额外实体或假设承担的独立解释任务。
+3. 检查现有实体与机制是否已能解释同一组事实。
+4. 若额外实体没有不可替代的解释贡献，暂不增加该实体。
+5. 若额外实体有独立证据、能解释此前无法解释的差异，或受理论本身的约束要求，则保留它。
+6. 不把“较少实体”直接当成真理标准；简约只能在解释充分、证据相当的方案之间发挥作用。
 
 ## I — 方法论骨架
 
@@ -94,7 +109,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.30, q.1；d.35, q.4；Reportatio II, qq.1–2；OTh IV, pp.281–317、470–473；OTh V, qq.1–2。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.18；OTh IV, pp.281–317、470–473；OTh V, qq.1–2, q.18。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -107,7 +122,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2。
+- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.18。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
 - **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
