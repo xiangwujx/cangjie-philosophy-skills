@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：85
+- 当前有效卡片：86
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -93,6 +93,7 @@
 | 83 | `cangjie-p045-2026-moral-autonomy-vs-secularization` | 道德自主性与伦理世俗化的概念区分 | 研究伦理与宗教关系时，区分规范根据、知识来源、行动动机、德性层级和作者保留的神学前提。 |
 | 84 | `cangjie-p045-2026-three-levels-of-knowledge` | 知识掌握、理由论证与新知发现的三级能力结构 | 将学习能力区分为准确掌握知识、说明成立理由和从已知推导新知，作为从学习走向独立发现的阶梯。 |
 | 85 | `cangjie-p045-2026-symbolic-visualization-of-reasoning` | 通过符号化与可视化外显概念推理过程 | 将概念定义、关系和推理操作转化为可检查的符号与图示，支持错误定位和新知推导。 |
+| 86 | `cangjie-p045-2026-visual-intuition-vs-formal-proof` | 直观示例与形式证明的分工 | 区分图形、案例和模型的直观说明功能与严格形式证明，防止以单一案例替代普遍论证。 |
 
 ## 使用约束
 
