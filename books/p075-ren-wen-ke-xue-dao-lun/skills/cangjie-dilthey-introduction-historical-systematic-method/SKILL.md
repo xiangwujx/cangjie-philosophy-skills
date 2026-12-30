@@ -59,6 +59,17 @@ tags: [dilthey, historical-method, systematic-method, philosophy-of-history, can
 
 Wilhelm Dilthey, *Einleitung in die Geisteswissenschaften*, 1883, Vorrede, besonders S. XIII–XX; Zweites Buch, “Metaphysik als Grundlage der Geisteswissenschaften. Ihre Herrschaft und ihr Verfall”.
 
+## 原著应用验收（1883年初版序言、第二书）
+
+**测试对象：** 序言明确说明本书结合历史方法与系统方法：先追踪哲学寻求知识根据的历史发展，确定理论的历史位置，再为认识论奠基准备系统性问题。第二书以形而上学的兴起、支配与衰落展示这一方法。
+
+**通过判据：**
+- 能说明历史叙述服务于何种系统性问题。
+- 能重建理论在特定历史条件中的位置，而非仅按年代罗列人物。
+- 分别评价理论的历史作用与其当前有效性。
+- 不把作者的欧洲哲学史叙述直接当作普遍历史规律。
+- 不把序言中第二卷的计划内容误写成1883年第一卷已完成的论证。
+
 ## 使用纪律
 
 - 原著方法：历史方法与系统方法相互补充，以历史研究准备认识论奠基。
