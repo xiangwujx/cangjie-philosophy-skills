@@ -4,6 +4,7 @@ description: |
   当引用“民为贵，社稷次之，君为轻”论证政治原则或现代制度时使用：分别说明民众的规范优先地位、政治权力的正当性根据，以及权力如何组织和行使；既不把孟子直接等同现代民主制度，也不把民本思想缩减为统治者单向施惠。适用于政治哲学、制度比较与经典引用。不替代具体制度的法律分析。英文触发： distinguish popular priority from a complete institutional design.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 尽心下·民为贵；梁惠王上·保民而王
+method_type: source_derived_application
 tags: [mencius, politics, legitimacy, cangjie]
 related_skills: [cangjie-mencius-king-versus-hegemon, cangjie-mencius-property-then-teaching]
 ---
