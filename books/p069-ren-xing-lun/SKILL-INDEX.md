@@ -1,21 +1,24 @@
 # 大卫·休谟《人性论》 · Skill 索引
 
-- 源稿：`大卫·休谟《人性论》.md`
-- 卡片数：14
+- 编号：`p069`
+- 原著：*A Treatise of Human Nature*（1739–1740），三卷及附录
+- 重组前：14 张
+- 重组后：6 张
+- 原典与版本审计：[AUDIT.md](AUDIT.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 核心方法 | 主要原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-hume-treatise-impression-tracing` | 印象溯源：这个词的经验根基在哪 | 当一个概念、宏大叙事或术语（本质、必然、绝对、赋能、底层逻辑）被反复使用，而你说不出它指向何种具体经验时使用：追问它的原 |
-| 2 | `cangjie-hume-treatise-constant-conjunction-prudence` | 因果审慎：先看恒常联结，再谈因果 | 当一组数据或经验显示 A 与 B 总是一起出现，有人据此断言「A 导致 B」时使用：先记录联结的频率与条件，再查第三变量 |
-| 3 | `cangjie-hume-treatise-belief-calibration` | 信念校准：让确信的强度跟上证据 | 当你发现自己的判断强度与手上证据不匹配（凭感觉很确定，证据其实很薄；或证据很硬，却仍忐忑）时使用：把信念强度按证据分量重 |
-| 4 | `cangjie-hume-treatise-custom-not-reason` | 习惯在替你做推理：看清它，再决定信多少 | 当你发现自己的某个预期来得极快、极自然（明天太阳会升起、客户还会续约、这条路一定堵），却说不出推理过程时使用：指出这是习 |
-| 5 | `cangjie-hume-treatise-passion-x-ray` | 情感透视：先找驱动，再看理由 | 当一场争论、一个决策或一次道德评判，各方摆出的理由都很体面，却始终谈不拢时使用：先识别驱动判断的情感与利益（恐惧、嫉妒、 |
-| 6 | `cangjie-hume-treatise-fact-value-gap` | 是—应当的缺口：描述推不出规范 | 当一段论证从「事实如此」直接跳到「所以应该如此」时使用：标出缺口，追问中间被略过的价值前提是什么；判据是「一处缺口＋一句 |
-| 7 | `cangjie-hume-treatise-self-as-bundle` | 自我是流动的一束：先别预设那个「我」 | 当你把「我的性格／我的能力／我就是这样的人」当作固定实体来解释行为与限制选择时使用：改为观察一串具体知觉与状态（何时怕、 |
-| 8 | `cangjie-hume-treatise-sympathy-mirror` | 同情是传染：你的情绪从谁那里来 | 当一个群体情绪迅速同步（恐慌、愤怒、亢奋），你想判断这是独立判断还是传染时使用：追踪情绪经由谁、经何想象与类比传到自己， |
-| 9 | `cangjie-hume-treatise-comparison-passion` | 间接情感的比较机制：你的不甘是和谁比出来的 | 当你或他人出现强烈的不甘、嫉妒、优越感，而事情本身并未变坏时使用：找出比较对象与比较维度，判断情绪是否由比较结构而非事实 |
-| 10 | `cangjie-hume-treatise-artificial-virtue` | 人为德性识别：不自然化，也不虚无化 | 当面对一项制度（财产权、合同、考核、编制、货币）时，你或他人要么说「天经地义」，要么说「全是压迫」时使用：判它属自然德性 |
-| 11 | `cangjie-hume-treatise-convention-rational-residue` | 协议怎会达成：把隐含的算计写出来 | 当你用「大家形成共识／约定俗成」解释一项规则的产生，而说不清它如何从各自自利中长出来时使用：还原协议形成的步骤（各自利益 |
-| 12 | `cangjie-hume-treatise-skeptic-naturalist-dialectic` | 书房与饭桌：怀疑留在理论，行动交给自然 | 当你在理论上彻底想不通（这件事的意义、世界的实在、选择的对错），因而无法行动时使用：把怀疑限定在书房时段，行动时按自然信 |
-| 13 | `cangjie-hume-treatise-inductive-humility` | 归纳谦逊：过去的规律不担保明天 | 当你依据历史数据做预测或规划，且已经开始把「必然」写进方案时使用：把预测降为或然，列出会让规律失效的条件，并为反例预留空 |
-| 14 | `cangjie-hume-treatise-impulse-to-dogma` | 怀疑的自反：你这套怀疑凭什么免检 | 当你或他人以「理性靠不住／一切皆有立场」为武器，却对自己的论断毫无怀疑时使用：对这一论断本身施加同等强度的追问；判据是「 |
+| 1 | `cangjie-hume-treatise-experimental-human-nature` | 经验观察的人性研究 | Introduction 0.4–0.10 |
+| 2 | `cangjie-hume-treatise-impression-origin` | 印象溯源与观念分析 | Book I, Part I；Part IV, §6；Appendix |
+| 3 | `cangjie-hume-treatise-causal-belief` | 因果、习惯与信念 | Book I, Part III；Part IV |
+| 4 | `cangjie-hume-treatise-passion-analysis` | 情感结构分析 | Book II |
+| 5 | `cangjie-hume-treatise-moral-sentiment` | 道德情感与规范判断 | Book III, Parts I and III |
+| 6 | `cangjie-hume-treatise-artificial-virtue` | 人为德性与社会惯例 | Book III, Parts II and III |
+
+## 使用边界
+
+- 简单观念复制原则不能扩展为所有复杂观念都必须有一一对应的印象。
+- 因果与习惯分析不是现代统计因果识别方法。
+- 同情不是简单情绪传染；道德情感不是任意私人好恶。
+- 人格同一性理论须连同《附录》的自我修正和未决困难阅读。
+- 人为德性不等于任意约定，惯例不等于显式契约。
