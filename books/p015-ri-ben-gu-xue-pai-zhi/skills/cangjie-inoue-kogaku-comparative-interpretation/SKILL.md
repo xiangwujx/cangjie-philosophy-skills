@@ -3,7 +3,7 @@ name: cangjie-inoue-kogaku-comparative-interpretation
 description: |
   当思想史作者通过同题对照、正反评价和跨文化概念转译来解释某一学派时使用：区分材料复述、作者批评、概念翻译与理论重构，避免把比较标签当成原典本义。适用于思想史、比较哲学、跨文化诠释和经典研究。英文触发：comparative intellectual history and conceptual translation.
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；方法线索来自1926年版二手研究，1902年初版待核）
-source_chapter: 第一篇「山鹿素行」第三「學說」及武士道论、批判相关部分；具体1902年页码待核
+source_chapter: 第一篇「山鹿素行」第三「學說」，第二篇「伊藤仁斋及仁斋学派」，第三篇「物徂徕及徂徕学派」；具体1902年页码待核
 tags: [inoue, comparative-method, conceptual-translation, intellectual-history, cangjie]
 related_skills: [cangjie-inoue-kogaku-empty-practical-binary, cangjie-inoue-kogaku-negative-coalition-test]
 ---
