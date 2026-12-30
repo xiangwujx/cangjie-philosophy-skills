@@ -4,6 +4,7 @@ description: |
   当教化、治理或行为规范难以落实，且对象的基本生计缺乏保障时使用：先检查并改善维持生活的制度条件，再安排伦理教化；不得一边制造生计困境，一边把由此产生的失序全部归罪于个人。适用于公共政策、基层治理、组织管理与教育制度设计。不适用于紧急救助（先行救急）。英文触发： secure the material basis before demanding moral conduct.
 source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 梁惠王上·制民之产；滕文公上·井田与教化
+method_type: source_derived_application
 tags: [mencius, policy, livelihood, cangjie]
 related_skills: [cangjie-mencius-extend-by-order, cangjie-mencius-legitimacy-not-democracy]
 ---
