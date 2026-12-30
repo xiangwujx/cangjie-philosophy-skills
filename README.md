@@ -93,7 +93,7 @@
 | 85 | 埃德蒙德·胡塞尔《经验与判断》 | 3 张（重组后） | `books/p063-jing-yan-yu-pan-duan/` |
 | 86 | 埃德蒙德·胡塞尔《观念 I》 | 5 张（重组后） | `books/p064-guan-nian-i/` |
 | 87 | 埃德蒙德·胡塞尔《逻辑研究》 | 6 张（重组后） | `books/p065-luo-ji-yan-jiu/` |
-| 88 | 埃里克·沃格林《秩序与历史》 | 11 张 | `books/p066-zhi-xu-yu-li-shi/` |
+| 88 | 埃里克·沃格林《秩序与历史》 | 3 张（重组后） | `books/p066-zhi-xu-yu-li-shi/` |
 | 89 | 塞克斯都·恩披里柯《皮浪主义纲要》 | 14 张 | `books/p067-pi-lang-zhu-yi-gang-yao/` |
 | 90 | 墨子《墨子》 | 13 张 | `books/p068-mo-zi/` |
 | 91 | 大卫·休谟《人性论》 | 14 张 | `books/p069-ren-xing-lun/` |
