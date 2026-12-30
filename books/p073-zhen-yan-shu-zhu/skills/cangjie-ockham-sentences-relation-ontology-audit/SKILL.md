@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -41,6 +41,14 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
+
+### 补充：在特定神学关系中，奥卡姆也承认区别于关系项的真实关系
+
+Reportatio III, q.1（OTh VI, pp.1–43）讨论圣子是否独自将人性联合于自身位格。奥卡姆明确指出，基督的人性与圣言的联合是一种真实关系（*respectus realis*），并且真实地区别于关系两端；该关系奠基于人性，而非神性。它不是一个把两端连接起来的第三种“纽带”，而是使两端在形式上和述谓上被称为联合的关系（OTh VI, pp.8–10）。
+
+该问还给出一组反证：如果联合只是一个不增加任何东西的名称，只表示两端的存在，那么凡是同一理性下的其他个体也应以同样方式被联合；但这会推出并非所有人性个体都与圣言联合的错误结论。并且，人性可以在不发生自身形式或位置变化的情况下被解除联合，说明联合不能仅由两端的绝对性质说明。奥卡姆由此承认特定真实关系。
+
+这与d.30 q.1的普通关系分析构成边界互证：一般相似关系不必增加独立实体，但基督论的联合关系在教义前提下被判定为真实且区别于两端。分析时应先检查普通关系是否可由关系项及其性质说明；若特殊论证显示仅靠两端无法解释关系的成立与解除，再检验是否必须承认真实关系。
 
 ## I — 方法论骨架
 
@@ -115,7 +123,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -128,7 +136,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.7, q.18。
+- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
 - **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
