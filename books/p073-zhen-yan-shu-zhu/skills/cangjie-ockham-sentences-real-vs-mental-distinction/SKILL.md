@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-real-vs-mental-distinction
 description: |
   当一个论证把“理智上能够分别理解”直接推成“现实中能够分离”，或把概念区分当作实体区分时使用。依奥卡姆《Ordinatio》第一卷第二辨第三问，区分现实中的构成、理智的分析与现实可分离性。英文触发：distinguish real composition from intellectual division.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio II, quaestio III；I, distinctio XLVI, quaestio I；Opera Theologica II (1970) 与 IV (1979)
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第四卷《Reportatio》
+source_chapter: I, distinctio II, quaestio III；I, distinctio XLVI, quaestio I；IV, quaestio XIII；Opera Theologica II (1970)、IV (1979) 与 VII (1984)
 tags: [ockham, metaphysics, distinction, cangjie]
 related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -38,6 +38,21 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 
 不能从多个表达直接推出对象中存在多个实体、多个能力或多个活动。
 
+### 补充：单向可分离足以支持现实区分，但不意味着两者都能独立存在
+
+Reportatio IV, q.13（OTh VII, p.275）讨论质料与实体形式的区分。奥卡姆的论证属于中世纪实体构成问题：如果质料可以在没有某一形式的情况下存在，或某一形式可以在没有该质料的情况下存在，那么这种单向可分离性足以支持二者现实区分。该论证并不要求双方都能彼此独立存在。
+
+应用时必须明确区分：
+
+1. **单向可分离**：X可以没有Y而存在，但Y未必可以没有X。
+2. **双向可分离**：X和Y各自都可以脱离对方存在。
+3. **理智分别理解**：能够分别思考X与Y，但尚未证明任何现实可分离性。
+4. **现实区分**：需要相应的存在或可分离性论据，不能仅由概念差异推出。
+
+因此，若作者只证明X能脱离Y存在，不应擅自加强为双方都能独立存在；反过来，也不能因为只有单向可分离就否认现实区分。
+
+该判准来自奥卡姆的实体构成论，现代应用只能借用“单向可分离与双向可分离不同”的逻辑结构，不能把现代系统模块的可拆卸性直接等同于中世纪实体形式理论。
+
 ## A1 — 原著中的应用
 
 奥卡姆讨论现实中结合为一的不同构成项时，说明理智能够分别理解其中一项而不同时理解另一项，即使它们在现实存在中不能脱离彼此。由此，他反对把“理智上的分别”直接解释为“现实中的两个独立实体”。
@@ -68,7 +83,7 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, q.3；d.46, q.1；OTh II, pp.84–91；OTh IV, pp.670–676。
+- 原典锚点：Ordinatio I, d.2, q.3；d.46, q.1；Reportatio IV, q.13；OTh II, pp.84–91；OTh IV, pp.670–676；OTh VII, p.275。
 - 不把思想实验的可设想性等同于现实可能性。
 - 结论必须标明属于现实、理智还是模态层面。
 
@@ -80,8 +95,9 @@ related_skills: [cangjie-ockham-sentences-universal-concept, cangjie-ockham-sent
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio II, quaestio III；distinctio XLVI, quaestio I。
-- **底本**：Guillelmi de Ockham, *Opera Theologica* II, ed. Stephanus Brown, 1970。
+- **原著文本**：Ordinatio I, distinctio II, quaestio III；distinctio XLVI, quaestio I；Reportatio IV, q.13。
+- **底本**：Guillelmi de Ockham, *Opera Theologica* II, ed. Stephanus Brown, 1970；IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley, 1979；VII, ed. Rega Wood and Gedeon Gál, 1984。
 - **数字文本**：Internet Archive 扫描本OCR；关键引文须回看扫描页。
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.11, pp.130–134；对应OTh IV, pp.670–676。
+- **补充研究**：Marilyn McCord Adams, “Aristotelian Substance and Supposits,” 引述Reportatio IV, q.13, OTh VII, p.275，并解释奥卡姆以单向可分离论证质料与形式的现实区分。
 - **重蒸馏日期**：2026-12-30。
