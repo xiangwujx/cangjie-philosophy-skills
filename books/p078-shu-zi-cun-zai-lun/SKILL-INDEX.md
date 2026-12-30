@@ -16,6 +16,8 @@
 - 西北大学哲学学院2025年11月17日讲座纪要《人文科学的处境、姿态与方法》：<https://zxxy.nwu.edu.cn/info/1046/2821.htm>
 - 孙周兴《圆性时间与实性空间》（《学术界》2020年第7期）：<https://www.aisixiang.com/data/125806.html>
 - 孙周兴《在自然的或者物理的时间观之外》（《书城》2020年3月号）：<https://www.aisixiang.com/data/125805.html>
+- 华东师范大学2023年12月23日年会报告纪要：<https://www.ecnu.edu.cn/info/1426/65308.htm>
+- 中国社会科学网2023年10月26日会议报道：<https://www.cssn.cn/zx/zx_rdkx/202310/t20231026_5693074.shtml>
 - 广州图书馆馆藏检索结果（显示在馆3册及“快递借书”入口，跨境服务条件未核实）：<https://resource4.gzlib.gov.cn/opac/search?q=%E5%AD%99%E5%91%A8%E5%85%B4%E8%91%97&searchWay=author>
 - 清华大学方塘论坛孙周兴《重新定调：未来预感与未来责任》发言整理稿：<https://fangtang.tsinghua.edu.cn/zh/articles/research/ai-philosophy-and-humanities/future-anticipation-responsibility/>
 - 中国人民大学哲学社会科学预印本平台2025年10月会议回顾：<https://msysj.zsyyb.cn/newsdetail.htm?id=10763>
