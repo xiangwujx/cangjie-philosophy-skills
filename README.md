@@ -61,7 +61,7 @@
 | 53 | 以赛亚·伯林《俄国思想家》 | 10 张 | `books/p031-e-guo-si-xiang-jia/` |
 | 54 | 伊曼努尔·康德《实践理性批判》 | 12 张（新蒸馏） | `books/p032-shi-jian-li-xing-pi-pan/` |
 | 55 | 伊曼努尔·康德《纯粹理性批判》 | 12 张（新蒸馏） | `books/p033-chun-cui-li-xing-pi-pan/` |
-| 56 | 伊曼努尔·康德《道德形而上学》 | 10 张 | `books/p034-dao-de-xing-er-shang-xue/` |
+| 56 | 伊曼努尔·康德《道德形而上学》 | 12 张（新蒸馏） | `books/p034-dao-de-xing-er-shang-xue/` |
 | 57 | 伊曼努尔·康德《道德形而上学奠基》 | 10 张 | `books/p035-dao-de-xing-er-shang-xue-2/` |
 | 58 | 伏尔泰《哲学通信》 | 10 张 | `books/p036-zhe-xue-tong-xin/` |
 | 59 | 伏尔泰《论宽容》 | 10 张 | `books/p037-lun-kuan-rong/` |
