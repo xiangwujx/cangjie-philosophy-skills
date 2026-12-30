@@ -58,3 +58,5 @@
 - **George H. Mead《十九世纪的思想运动》1936年编辑讲课文本重建（18张）** → [原著重建索引](books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/SKILL-INDEX.md)
 
 - **九鬼周造《「粹」的构造》1930年日文原著重建（15张）** → [原著重建索引](books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/SKILL-INDEX.md)
+
+- **九鬼周造著作选编主题：1930年代日文随笔原著重建（8张）** → [原著重建索引](books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/SKILL-INDEX.md)
