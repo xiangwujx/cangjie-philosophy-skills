@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-theology-and-science
 description: |
   当“不能自然证明”“凭信仰接受”“不是科学知识”被混为同一个判断，或把奥卡姆的认识论界限直接称作怀疑论时使用。依《Ordinatio》序论第一至第七问，区分自然可知的神学真理、超自然可知的信仰真理、明证知识与严格意义的科学。英文触发：distinguish faith, evident knowledge, and scientific demonstration.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: Prologus, quaestiones I–VII；Opera Theologica I (1967)
+source_chapter: Prologus, quaestiones I–VII；I, distinctio XXXIX, quaestio III；Opera Theologica I (1967) 与 IV (1979)
 tags: [ockham, theology, epistemology, science, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition]
 ---
@@ -26,6 +26,17 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 4. **严格意义的科学**：必须符合关于明证性、必然性及证明方式的条件。
 
 “不能以某种方式证明”只限制该种证明的范围，不自动推出命题为假；同样，不能证明为假也不构成命题为真的证据。
+
+### 补充：先澄清“能知道更多”究竟在问什么
+
+奥卡姆在第一卷第三十九辨第三问中，先区分两个容易混淆的问题：上帝能否知道比现在数量更多的对象，以及上帝能否知道某个不同于现在所知的对象。前者问的是知识对象数量能否增加，后者问的是所知内容能否改变。随后，他又区分“知道”的广义与狭义：广义等同于认知，可涉及命题与非命题、真与假、可能与不可能；狭义则是认知真实者。该问的关键文本定位为OTh IV, p.589。
+
+因此，分析知识主张时，还要先完成两轴澄清：
+
+1. **数量还是内容变化**：主张是在问知识对象的总量是否增加，还是问对象集合中的具体内容是否改变？
+2. **广义认知还是严格知识**：讨论的是对某对象有所认知，还是对真实命题的认知？
+
+两轴交叉后再判断，不能因为“知道了不同内容”就推出“知道的总量增加”，也不能把广义认知与严格意义的知识混为一谈。
 
 ## A1 — 原著中的应用
 
@@ -60,7 +71,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus, qq.1–7。
+- 原典锚点：Ordinatio I, Prologus, qq.1–7；I, d.39, q.3（OTh IV, p.589）。
 - 区分明证知识、严格科学知识与信仰，不以一个词替代三者。
 - 结论必须说明证明方式及其边界。
 
@@ -73,6 +84,6 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 ## 审计信息
 
 - **原著文本**：Ordinatio I, Prologus, qq.1–7。
-- **底本**：Guillelmi de Ockham, *Opera Theologica* I, ed. Gedeon Gál and Stephanus Brown, 1967。
+- **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967)；*Opera Theologica* IV (1979), d.39 q.3, p.589。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
-- **重蒸馏日期**：2026-12-30。
+- **补充来源**：Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discussions of Propositions,” 对OTh IV, p.589逐项重建；该文明确区分数量增加与所知内容变化，以及广义认知与严格知识。\n- **重蒸馏日期**：2026-12-30。
