@@ -1,17 +1,35 @@
-# 伯纳德·威廉姆斯《伦理学与哲学的限度》 · Skill 索引
+# 伯纳德·威廉姆斯《伦理学与哲学的限度》· 新蒸馏 Skill 索引
 
-- 源稿：`伯纳德·威廉姆斯《伦理学与哲学的限度》Y.md`
-- 卡片数：10
+- 编号：p041
+- 新建卡片：13 个原著方法论 Skill
+- 原著：Bernard Williams, Ethics and the Limits of Philosophy，Fontana Press, 1985
+- 原著语言：英语
+- 结构：RIA++（R 原著资源／I 方法骨架／A1 原著运用／A2 触发场景／E 执行／B 边界）
+- 蒸馏日期：2026-12-30
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-williams-limits-fulcrum-alarm` | 支点警报：他站哪儿说这话 | 当一份伦理论断以全称口吻出现（「本来就应该这样」「任何人都必须」）时使用：先问一句——说话人站在哪个位置，他凭什么占有这 |
-| 2 | `cangjie-williams-limits-motive-reduction` | 动机还原：把「你应该」翻成「你在乎的能导出」 | 当你要劝人做一件事、或被人用「你应该」压着时使用：把该要求翻译成「既然你在乎X，那么做Y可以达到X」；翻得过来，是理由； |
-| 3 | `cangjie-williams-limits-definitional-stop-check` | 停机点检查：他在定义处偷渡了什么 | 当一套论证在关键词处突然停下（「这本身就更好」「这是客观标准」「科学证明更健康」）时使用：定位那个定义性停机点，问它是否 |
-| 4 | `cangjie-williams-limits-thick-concept-audit` | 厚实审计：这个词带着多少地方知识 | 当你要把一个概念（体面、贤惠、能干、有出息、讲规矩）移植到另一个群体或写成制度语言时使用：先判它是厚概念（同时装载描述与 |
-| 5 | `cangjie-williams-limits-distance-measurement` | 距离测量：先量远近，再决定裁判还是倾听 | 当你要评价一个陌生群体、异域做法或历史时代时使用：先测距离——共享多少前提、能否对话、有无共同经验；近距者进入对话与批评 |
-| 6 | `cangjie-williams-limits-thin-rules-decay` | 只有「应当」的规则会失血：给它植入厚词 | 当一套制度、公约或考核只剩「应当／不得／必须」而无人真心遵守时使用：诊断其为纯稀薄规则体系，检查是否缺少厚实概念（体面、 |
-| 7 | `cangjie-williams-limits-reflection-can-destroy` | 反思也会拆房子：提纯还是失血 | 当一次批评、启蒙或改革要把本地一套旧观念（面子、贞洁、人情、辈分）清理掉时使用：先分两种结果——提纯（剥掉其中的压迫成分 |
-| 8 | `cangjie-williams-limits-moral-institution-diagnosis` | 「应当」扩张症：苦役感与伪善从哪来 | 当一个集体里人人喊累、人人怕担责、表面一致背后抱怨时使用：查「应当」的覆盖面——是否把喜好、能力、私生活都压进了义务模态 |
-| 9 | `cangjie-williams-limits-non-aggregation` | 不聚合不等于没对错：分歧为什么不收敛 | 当有人用「这事永远吵不出结果，所以没有对错」结束讨论时使用：区分两件事——分歧不随时间收敛（伦理领域的事实），与因此没有 |
-| 10 | `cangjie-williams-limits-limits-not-denial` | 限度不是取消：哲学该退场，不是该关门 | 当你因为「理论解决不了」而准备放弃思考、或反过来因为「必须有理论」而硬造体系时使用：取第三条路——承认限度，在限度内做事 |
+| # | 新 Skill | 方法单元 | 原著锚点 |
+|---:|---|---|---|
+| 1 | [苏格拉底式生活问题](skills/cangjie-williams-ethics-limits-1985-socratic-whole-life-question/SKILL.md) | 从整个人生出发，先识别问题的范围与预设 | 第一章 |
+| 2 | [伦理与道德制度分层](skills/cangjie-williams-ethics-limits-1985-ethical-morality-category-separation/SKILL.md) | 区分广义伦理生活与特殊道德制度 | 第一章、第十章 |
+| 3 | [阿基米德支点检验](skills/cangjie-williams-ethics-limits-1985-archimedean-foundation-test/SKILL.md) | 检验实践之外的最终奠基立场 | 第二章 |
+| 4 | [福祉奠基检验](skills/cangjie-williams-ethics-limits-1985-wellbeing-human-nature-grounding/SKILL.md) | 审查人性描述如何连接伦理规范 | 第三章 |
+| 5 | [内在理由检验](skills/cangjie-williams-ethics-limits-1985-internal-reasons-deliberation-test/SKILL.md) | 从行动者动机集合重建理由路径 | 第四章 |
+| 6 | [公正立场限度检验](skills/cangjie-williams-ethics-limits-1985-impartiality-motivation-limit/SKILL.md) | 检验抽象理性是否足以推出无偏关怀 | 第四、五章 |
+| 7 | [伦理理论风格比较](skills/cangjie-williams-ethics-limits-1985-ethical-theory-style-comparison/SKILL.md) | 比较理论起点、伦理材料和实践代价 | 第五章 |
+| 8 | [理论与偏见追踪](skills/cangjie-williams-ethics-limits-1985-theory-prejudice-genealogy/SKILL.md) | 追踪理论前提中的社会历史条件 | 第六章 |
+| 9 | [伦理语言社会实践分析](skills/cangjie-williams-ethics-limits-1985-ethical-language-social-practice/SKILL.md) | 从语言使用分析伦理实践及其变化 | 第七章 |
+| 10 | [伦理知识与科学趋同检验](skills/cangjie-williams-ethics-limits-1985-ethical-knowledge-convergence-test/SKILL.md) | 审查客观性与科学知识类比 | 第八章 |
+| 11 | [相对主义与反思边界](skills/cangjie-williams-ethics-limits-1985-relativism-reflection-boundary/SKILL.md) | 区分文化距离、实践冲突与反思 | 第九章 |
+| 12 | [道德制度诊断](skills/cangjie-williams-ethics-limits-1985-morality-institution-diagnosis/SKILL.md) | 识别特殊道德义务制度的结构 | 第十章 |
+| 13 | [古典伦理现代转译](skills/cangjie-williams-ethics-limits-1985-ancient-ethics-modernity-translation/SKILL.md) | 继承古典问题意识而不复刻历史形式 | 序言、后记 |
+
+## 使用顺序
+
+- 伦理问题界定：1 → 2 → 3。
+- 理由与理论基础：4 → 5 → 6 → 7。
+- 伦理知识和社会反思：8 → 9 → 10 → 11。
+- 道德制度批判与思想资源转译：12 → 13。
+
+## 使用原则
+
+本书批判哲学为伦理生活提供完全外部、无条件基础的某些企图，并批判现代morality作为特殊制度的支配地位。不得把这一立场简化为相对主义、反道德或取消责任。必须区分广义ethical与狭义morality，并区分威廉姆斯原文与A. W. Moore后加评论。
