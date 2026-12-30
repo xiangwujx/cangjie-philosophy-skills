@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, q.7；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -119,6 +119,19 @@ Reportatio III, q.7（OTh VI, pp.192–219）讨论习性是否是促成行为�
 5. 只有当同一原因在同一方面、同一阶段依赖自身时，才判定为真正的循环解释；跨阶段的相互作用不自动构成逻辑矛盾。
 
 此方法来自奥卡姆对习性与行为的因果分析；现代系统中的反馈回路只能作结构类比，不能直接等同中世纪的部分原因理论。
+
+### 补充：区分自然生产性原因与制度设定的必要条件
+
+Reportatio IV, q.1（OTh VII, p.17）指出，“原因是某物存在时另一物随之存在”这一说法有两种不同含义：第一种是依事物本性，当X存在时Y自然随之发生；第二种是X存在时Y随之发生，但这种联系不是由事物本性决定，而是由某个意志者设定的制度或规则所建立。奥卡姆以圣事与恩宠为例：圣事并非自然地生产恩宠的有效原因；它们是在上帝意志所设定的秩序中，作为*causa sine qua non*与恩宠相联系。功德行为与奖赏的联系也可以属于第二种意义。
+
+分析因果关系时，必须区分：
+
+1. **自然生产性因果**：X凭自身的因果能力，在事物本性上产生Y。
+2. **制度设定的条件联系**：X出现时Y随之发生，是因为某个意志者或制度设定了这种联系；X本身不必具有生产Y的自然能力。
+3. **必要条件与充分条件**：X缺失时Y不发生，并不自动证明X是自然生产性原因；还须检查其他可能情形及联系的设定来源。
+4. **可撤销性与依赖来源**：制度设定的联系依赖设定者及其规则，不能当作自然规律。
+
+此区分适用于奥卡姆的圣事因果论。现代制度、法律或程序分析可以借用“自然因果/规则设定的条件联系”这一结构，但不得把神学中的圣事与现代制度直接等同。
 
 ### 补充：某些身体作用可以跨距离直接发生，不必先作用于媒介
 
