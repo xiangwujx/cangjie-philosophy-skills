@@ -139,3 +139,5 @@
 | 109 | `cangjie-p045-2026-chronology-historical-continuity-audit` | 编年证据与思想传统历史存在审查 | 使用年表和跨文明纪年定位思想活动时，核验纪年体系、来源链、事件锚定与连续性推论，区分时间先后、传统传承和直接影响；依据Granado对Couplet编年表及Wolff使用方式的分析。 |
 
 | 110 | `cangjie-p045-2026-translation-commentary-dependence-audit` | 译本趋同的共同注释源依赖审查 | 比较多个译本时追踪底本与注释来源，判断解释趋同来自原文约束还是共同注释传统，防止把共享来源重复计为独立印证；依据Igawa对Noël、Couplet及朱熹、张居正注释的比较。 |
+
+| 111 | `cangjie-p045-2026-classical-intertextual-parallelism-audit` | 经典跨文本平行关系与概念统一审查 | 比较不同经典时分别重建篇章语境、注释中介和概念差异，区分局部相似、结构平行与理论同一，避免把跨文本类比误作原典共有体系；依据Igawa对《大学》《中庸》的比较。 |
