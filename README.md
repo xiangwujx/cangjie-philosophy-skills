@@ -87,7 +87,7 @@
 | 79 | 和辻哲郎《日本伦理思想史》 | 1 张（重组后） | `books/p057-ri-ben-lun-li-si-xiang/` |
 | 80 | 和辻哲郎《风土》 | 1 张（重组后） | `books/p058-feng-tu/` |
 | 81 | 唐·伊德《技术与生活世界》 | 4 张（重组后） | `books/p059-ji-shu-yu-sheng-huo-shi/` |
-| 82 | 唐纳德·戴维森《真理与意义》 | 11 张 | `books/p060-zhen-li-yu-yi-yi/` |
+| 82 | 唐纳德·戴维森《真理与意义》 | 3 张（重组后） | `books/p060-zhen-li-yu-yi-yi/` |
 | 83 | 埃利奥特·索伯《生物哲学（第二版）》 | 13 张 | `books/p061-sheng-wu-zhe-xue-di-er/` |
 | 84 | 埃德蒙德·胡塞尔《欧洲科学的危机与超越论的现象学》 | 12 张 | `books/p062-ou-zhou-ke-xue-de-wei-ji/` |
 | 85 | 埃德蒙德·胡塞尔《经验与判断》 | 11 张 | `books/p063-jing-yan-yu-pan-duan/` |
