@@ -1,10 +1,10 @@
 ---
 name: cangjie-inoue-kogaku-negative-coalition-test
 description: |
-  当思想史或组织史把多人归为同一派时使用：分别检验共同反对对象、共同正面命题、实践立场、方法差异及彼此论争；不能仅凭共同反对对象判为「否定性联盟」，也不能仅凭共同实践取向判为同一学派。判据是「共同点—差异—关系」三层证据表。适用于思想流派梳理、理论阵营判断和学术史研究。英文触发：shared-ground strength test.
+  当历史叙述把多个思想家归为同一学派时使用：分别检验共同反对对象、共同正面命题、共同实践立场、方法差异和历史关系，避免仅凭共同反对者推定学派。
 source_book: 井上哲次郎《日本古学派之哲学》（分析对象；非本 Skill 方法来源）
-source_chapter: 待1902年初版逐页核验；旧解析稿章节锚点不作为原著定位
-tags: [inoue, genealogy, method, cangjie]
+source_chapter: 第一篇「山鹿素行」、第二篇「伊藤仁斋及仁斋学派」、第三篇「物徂徕及徂徕学派」；1902年初版逐人核验未完成
+tags: [inoue, school-boundary, comparative-history, cangjie]
 related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogaku-lineage-three-questions]
 ---
 
@@ -54,10 +54,8 @@ related_skills: [cangjie-inoue-kogaku-rival-to-heir-surgery, cangjie-inoue-kogak
 
 ## 审计信息
 
-- **V1 来源定位**：旧解析稿章节锚点不可复核；R/S段相关内容仅为待核假设，不构成原著证据。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **分析对象**：井上哲次郎《日本古学派之哲学》1902年初版。
-- **方法来源状态**：本 Skill 的操作步骤属于当代重构，不能归为井上哲次郎原著方法。
-- **原始分析稿状态**：仓库中缺失此前引用的解析稿文件；旧章节锚点及相关转述暂不可复核。
-- **蒸馏日期**：2026-12-23。
+- **方法来源状态**：本卡为现代分析工具，不归为井上原著方法。
+- **证据状态**：共同实践立场来自1926年版二手解释；1902年初版须逐人核验。
+- **原始解析稿状态**：此前引用的解析稿未在仓库找到；旧章节锚点不作为原著定位。
+- **本轮处理日期**：2026-12-30。
