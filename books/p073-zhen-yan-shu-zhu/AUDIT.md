@@ -929,3 +929,12 @@ Reportatio IV, q.13, OTh VII, p.275。Marilyn McCord Adams在“Aristotelian Sub
 文本身份：Boehner确认第四卷qq.4–14属于原始Reportatio核心问次；q.12、q.13因此均属于核心文本。Boehner还指出第四卷q.1–3虽在一份手稿中缺失，但仍不应视为外来材料；q.15–16则不属于其确认的核心清单。
 
 来源：OTh VII, q.13, p.275；Marilyn McCord Adams, “Aristotelian Substance and Supposits,” pp.18–19；Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham*, pp.295–298。
+
+
+## 58. OTh VII Reportatio IV, qq.3–5：预定、功德与神圣命令的初步定位（未结案）
+
+现有研究将Reportatio IV, qq.3–5并列引用，定位OTh VII, pp.45–59附近，涉及上帝对受造者是否负有义务、受造者是否有权利要求永生或免于永罚，以及神圣预定与自由选择的关系。英文版 *Predestination, God’s Foreknowledge, and Future Contingents* 引用q.3，说明“上帝对任何人都不负债，除非因为祂如此设定秩序”；上帝能够在绝对能力下设定不同秩序，而不构成对受造者的不义。该段落与Ordinatio I, d.17及d.41的预定、功德与义务论证互相关联。
+
+当前证据只足以确认q.3–5这一组问题的主题线索及部分引文，尚不足以准确划分三问各自的完整论证结构、页码边界和最终结论。暂不将现代研究者的系统重建直接归给奥卡姆，也不新建Skill。下一轮须对照OTh VII原文，分别核实q.3、q.4、q.5的题目、页码和论证层次；再决定哪些内容可并入will-conformity Skill，哪些只作为神学文本边界记录。
+
+来源：OTh VII, qq.3–5, pp.45–59（页码范围待逐问核定）；Marilyn McCord Adams, *William Ockham* (1987), pp.1263–1265；M. McCord Adams and N. Kretzmann, trans., *Predestination, God’s Foreknowledge, and Future Contingents* (1983), Introduction及q.3相关注释；Nicolas Vaughan, *Ockham’s Logic: An Inferentialist View*, 引用Reportatio IV, qq.3–5, OTh VII, pp.45、55。
