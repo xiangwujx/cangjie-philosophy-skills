@@ -85,5 +85,6 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 - **原著文本**：William of Ockham, *Reportatio* II, qq.3–4, q.20。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* V, ed. Gedeon Gál and Rega Wood (1981), p.435。
 - **英译辅助**：Russell L. Friedman and Can Laurens Löwe, trans., “William Ockham: Commentary on the Sentences (Reportatio), Book II, q.20,” in *Medieval Philosophical Writings on the Powers of the Soul* (Cambridge University Press, 2025), pp.210–231。
-- **补充研究**：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，引用OTh V, p.58并区分两种能力含义。\n- **证据等级**：qq.3–4有拉丁引文和二手研究页码；q.20有批判版页码及2025年学术选译；本轮未直接回看OTh V扫描页。
+- **补充研究**：Lydia Deni Gamboa, “Ockham’s Theory of Sensitive Cognition and Non-Human Animal Rationality,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，引用OTh V, p.58并区分两种能力含义。
+- **证据等级**：qq.3–4有拉丁引文和二手研究页码；q.20有批判版页码及2025年学术选译；本轮未直接回看OTh V扫描页。
 - **重蒸馏日期**：2026-12-30。
