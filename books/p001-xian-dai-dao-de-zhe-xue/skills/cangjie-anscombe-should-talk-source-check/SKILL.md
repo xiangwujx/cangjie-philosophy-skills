@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-n
 
 ## R — 原文 / 原著方法论资源
 
-解析稿第2.2.4节把本文的批判对象迁移为「义务话语检查」：遇到「你应当」式论断时，追问其所依据的是何种规范框架，以及该框架是否仍在场。
+原著 pp. 4–8 区分普通 should/ought/needs 与特殊道德意义的 moral ought；pp. 12–14 讨论以社会 norms 替代神法立法者的方案。把这一分析转为日常话语检查属于蒸馏者的现代迁移，不是作者提供的操作步骤。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
