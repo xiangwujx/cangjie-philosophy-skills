@@ -541,3 +541,5 @@
 - **p012《十九世纪的思想运动》**：依据Mead 1936年身后出版的英文讲课记录重新蒸馏18张Skills，独立存放于 `books/p012-shi-jiu-shi-ji-de-si/rebuild-1936-edited-lectures/`。文本由Merritt H. Moore编辑，基于1928年课程讲授记录；明确不将其冒称为Mead亲自撰写和定稿的专著。
 
 - **p013《「粹」的构造》**：以九鬼周造1930年日文原著重新蒸馏15张Skills，独立存放于 `books/p013-cui-de-gou-zao/rebuild-1930-japanese-original/`。全文阅读使用青空文库据1979年岩波文库版制作的日文转录，其底本亲本为1930年初版；初版书目由日本国立国会图书馆核验，未冒称取得初版全页影像。
+
+- **p014《九鬼周造著作精粹》**：以在线可读的四篇日文原作「外来語所感」「伝統と進取」「偶然の産んだ駄洒落」「かれいの贈物」重建8张Skills，独立存放于 `books/p014-jiu-gui-zhou-zao-zhu-zuo/rebuild-original-essays-1930s/`。该条目是选编主题，不冒称为作者出版的同名专著。
