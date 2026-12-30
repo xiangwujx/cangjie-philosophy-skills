@@ -1,14 +1,14 @@
 ---
 name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
-  当关系谓词（相似、相等、依赖、相属等）被直接当作额外实体，或有人认为否认关系实体就等于否认关系事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问，区分关系作为独立实体与关系命题所表达的客观事实，并检验关系谓词是否需要额外本体承诺。英文触发：audit the ontology of relations.
+  当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.18；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
 
-# 关系事实不必等于额外的关系实体
+# 关系或过程事实不必等于额外实体
 
 ## R — 原著方法论资源
 
@@ -35,6 +35,12 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 4. 若额外实体没有不可替代的解释贡献，暂不增加该实体。
 5. 若额外实体有独立证据、能解释此前无法解释的差异，或受理论本身的约束要求，则保留它。
 6. 不把“较少实体”直接当成真理标准；简约只能在解释充分、证据相当的方案之间发挥作用。
+
+### 补充：运动事实不必由一个额外的运动实体承担
+
+Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
+
+这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
 
 ## I — 方法论骨架
 
@@ -87,15 +93,15 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ## E — 可执行步骤
 
-1. **写出关系命题**：明确关系项X、Y及关系谓词R，例如“X与Y相似”。
-2. **解析谓词含义**：说明R表示什么条件，区分绝对项的性质与关系词的内涵。
-3. **列出关系项事实**：分别列出X、Y及其相关绝对性质，避免把关系词本身当成证据。
-4. **检验事实充分性**：判断这些对象及性质是否已经足以使“X与Y具有R关系”为真，且该真值是否不依赖理智任意设定。
-5. **检验额外实体论证**：若主张还必须存在一个关系实体，要求其给出不能由关系项及其性质解释的独立理由。
+1. **写出待分析命题**：明确关系项、过程主体及其谓词，例如“X与Y相似”或“物体发生运动”。
+2. **解析谓词含义**：说明关系或过程谓词表示什么条件，区分主体的性质、状态变化与谓词的内涵。
+3. **列出基础事实**：分别列出关系项、运动主体、相关绝对性质、位置或状态，避免把关系词/过程词本身当成证据。
+4. **检验事实充分性**：判断这些对象及性质是否已经足以使关系命题为真，或是否足以说明过程变化；同时检查该事实是否不依赖理智任意设定。
+5. **检验额外实体论证**：若主张还必须存在一个关系/过程实体，要求其给出不能由主体、关系项及其性质解释的独立理由。
 6. **检查特殊语境**：若论证依赖启示、信仰权威或特定神学教义，单独标注其论证来源，不把自然哲学结论扩张到该语境，也不把神学例外推广为所有关系的普遍规律。
 7. **分别报告结论**：关系谓词是否有意义、关系事实是否客观成立、是否需要独立关系实体，三项分别作答。
 
-**预期产出**：关系项—绝对性质—关系事实—额外实体主张四栏分析表。
+**预期产出**：主体/关系项—绝对性质或状态—关系/过程事实—额外实体主张四栏分析表。
 
 **判停条件**：若关系事实已由对象及其绝对性质充分说明，且没有额外实体的独立证据，就停止增加本体项目；若属于特定神学关系，则转入该教义自身的论证，不用一般关系分析代替。
 
@@ -109,7 +115,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.18；OTh IV, pp.281–317、470–473；OTh V, qq.1–2, q.18。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
@@ -122,7 +128,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.18。
+- **原著文本**：Ordinatio I, distinctio XIV, q.2；distinctio XXX, quaestio I；distinctio XXXV, quaestio IV；Reportatio II, qq.1–2, q.7, q.18。
 - **底本**：Guillelmi de Ockham, `Opera Theologica` IV, ed. Girardus I. Etzkorn and Franciscus E. Kelley (1979), pp.281–317。
 - **关键引文**：OTh IV, p.310.1–8（相似性不需额外关系实体）；pp.316–317（理智不制造对象本身的事实）；pp.281–282（问题设定与哲学论证范围）；d.35 q.4, p.473（理智关系在上帝那里仅以客观方式被认识）。
 - **辅助研究**：John Kilcullen and John Scott, *Philosophical Theology* 文本注释，引用并讨论上述原典段落；Stanford Encyclopedia of Philosophy, “William of Ockham,” §4.3。
