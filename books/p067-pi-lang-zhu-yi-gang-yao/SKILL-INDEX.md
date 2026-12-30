@@ -8,7 +8,7 @@
 
 | # | Skill | 核心方法 | 主要原著依据 |
 |---|---|---|---|
-| 1 | `cangjie-sextus-pyrrhonism-equipollence-epochē` | 对立论证与悬隔：称量后决定是否悬隔 | PH I 1–12；参照 I 187–209 |
+| 1 | `cangjie-sextus-pyrrhonism-equipollence-epoche` | 对立论证与悬隔：称量后决定是否悬隔 | PH I 1–12；参照 I 187–209 |
 | 2 | `cangjie-sextus-pyrrhonism-modes-of-suspension` | 悬隔模式：按问题结构组织对立考察 | PH I 31–186 |
 | 3 | `cangjie-sextus-pyrrhonism-phenomenon-guided-life` | 现象引导的非教条生活 | PH I 13–30、187–209、210–241 |
 | 4 | `cangjie-sextus-pyrrhonism-immanent-examination` | 逻辑、物理与伦理学的内在检验 | PH II 1–259；PH III 1–281 |
