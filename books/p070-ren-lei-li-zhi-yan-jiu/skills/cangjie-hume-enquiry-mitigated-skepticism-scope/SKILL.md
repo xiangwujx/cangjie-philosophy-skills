@@ -47,7 +47,7 @@ related_skills: [cangjie-hume-enquiry-reasoning-types-induction, cangjie-hume-en
 ## 来源与版本
 
 - *An Enquiry concerning Human Understanding*, Section XII, “Of the Academical or Sceptical Philosophy,” Parts I–III.
-- 关键文本：E XII.3–8（先行与后天怀疑）；E XII.24–34（缓和怀疑论与哲学方法）；E XII.34–35及末段（知识范围与焚书修辞）。
+- 关键文本：E XII.3–8（先行与后天怀疑）；E XII.4–15（缓和怀疑论与哲学方法）；E XII.15（末段）（知识范围与焚书修辞）。
 - 1777 text: Hume Texts Online, Peter Millican edition; Tom L. Beauchamp, *Clarendon Critical Edition* (2000), copytext based on 1772.
 
 ## 使用纪律
