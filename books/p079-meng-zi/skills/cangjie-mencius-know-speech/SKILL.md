@@ -6,7 +6,7 @@ source_book: 《孟子》（孟轲及其弟子言论汇编）
 source_chapter: 公孙丑上·我知言
 method_type: source_derived_application
 tags: [mencius, rhetoric, argument-analysis, cangjie]
-related_skills: [cangjie-mencius-restore-the-opponent, cangjie-mencius-rightness-order-not-abolish-profit]
+related_skills: [cangjie-mencius-layer-separation-commentary, cangjie-mencius-rightness-order-not-abolish-profit]
 ---
 
 # 知言：复原主张，诊断言辞，追到行动
