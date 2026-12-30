@@ -685,7 +685,7 @@ Reportatio II, q.19, OTh V, pp.421–423，讨论物质实体及其偶性何者�
 
 Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料。Warren Zev Harvey指出，奥卡姆主张天界与地界的质料具有同一性；其论证使用简约理由：如果同一种质料已足以解释生成与转化，就没有必要另设不同种类的质料。该主张挑战了传统亚里士多德天界质料与地界质料相异的体系。
 
-方法处置：并入relation-ontology-audit Skill，作为“实体承诺审查”的跨主题例证：先明确理论需要解释的现象，再检查额外实体是否有独立解释贡献；若现有实体与机制已足够，不因传统分类习惯额外增设实体。
+方法处置：并入relation-ontology-audit Skill，作为量实体化与空间在场的边界案例：先区分数量是否为独立实体，再区分周遍式在场（每一部分占据相应空间部分）与定在式在场（整体在整个空间及其每一部分），不能把两种在场方式混为一谈。
 
 边界：不能把这一方法改写成“现实总是采用最少实体”。Ordinatio I, d.14 q.2明确指出，上帝有时会以更多因素完成本可由更少因素完成的事情。简约原则是理论解释中的必要性审查，不是关于现实必定最简的普遍定律。q.18本身属于神学与自然哲学交界的质料论，不能把其具体结论直接迁移为现代物理学的物质同一性理论。
 
@@ -843,11 +843,11 @@ Reportatio IV, q.2, OTh VII, p.23。奥卡姆指出，可以通过对某个绝�
 
 来源：OTh VII, q.2, p.23；Schierbaum, “Ockham on Memory and Double Intentionality,” note 18。
 
-## 54. OTh VII Reportatio IV, q.4、qq.7–9：量、实体相继与密度/稀疏
+## 54. OTh VII Reportatio IV, qq.6–9：量、圣体空间在场与密度/稀疏
 
-### q.4：量是否为区别于实体与性质的独立实体
+### q.6：量与基督身体在圣体中的空间在场
 
-Reportatio IV, q.4, OTh VII, pp.63–100。奥卡姆主张量不必是区别于实体和性质的独立绝对实体；数量概念可主要指称实体或性质，并意涵其部分与空间部分之间的共存关系。此立场为q.9的稀疏化/密集化解释提供基础。
+Reportatio IV, q.6, OTh VII, pp.63–108。奥卡姆主张量不必是区别于实体和性质的独立绝对实体；数量概念可主要指称实体或性质，并意涵其部分与空间部分之间的共存关系。此立场为q.9的稀疏化/密集化解释提供基础。
 
 ### q.7：身体作用是否必须接触
 
@@ -865,7 +865,7 @@ Reportatio IV, q.9, OTh VII, pp.174–175。奥卡姆解释稀疏化为同一物
 
 方法处置：q.6、q.9并入relation-ontology-audit Skill，作为量和过程实体化审查；q.7作为will-conformity Skill的特殊神学案例；q.8作为实体相继与实体转化的边界记录。
 
-来源：OTh VII, q.4、qq.7–9；Warren Zev Harvey关于质料与量的研究；Cornell博士论文 *The Quantity Debate in Late Medieval and Early Modern Europe*，引述OTh VII, pp.174–175；OTh VII, q.7, pp.123–124。
+来源：OTh VII, qq.6–9；Warren Zev Harvey关于质料与量的研究；Cornell博士论文 *The Quantity Debate in Late Medieval and Early Modern Europe*，引述OTh VII, pp.174–175；OTh VII, q.7, pp.123–124。
 
 ## 55. OTh VII Reportatio IV, qq.14、16：记忆结构与意志自由
 
