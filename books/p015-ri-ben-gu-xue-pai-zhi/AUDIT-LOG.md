@@ -508,3 +508,9 @@ method-to-character-jump已补入该对照基准，并明确1910—1911年刊本
 - NIJL国书数据库已确认1677年传本图像入口和Manifest路径，当前工具不能读取viewer图像。
 
 任何后续审计均按上述层级引用，不得将A2/A3/B1/C3误标为A1。
+
+
+### 23.1 单页全文检索测试入口
+
+- [NDL Page API：在目标PID 754788中检索「山鹿素行」](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%B1%B1%E9%B9%BF%E7%B4%A0%E8%A1%8C)
+- [NDL Page API：在目标PID 754788中检索「武教小学」](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E6%AD%A6%E6%95%99%E5%B0%8F%E5%AD%A6)
