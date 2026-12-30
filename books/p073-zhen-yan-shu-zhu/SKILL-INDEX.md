@@ -2,14 +2,14 @@
 
 - 编号：p073
 - 卡片数：6
-- 已形成Skill的方法范围：Prologus qq.1–7；I, d.2, qq.3–8；I, d.3, qq.5–8；I, d.9, q.3；I, d.48, q. unica。
+- 已形成Skill的方法范围：Prologus qq.1–7；I, d.2, qq.3–8；I, d.3, qq.5–8；I, d.9, q.3；I, d.39, q.3；I, d.48, q. unica。
 
 | # | Skill | 核心方法 | 原著锚点 |
 |---|---|---|---|
 | 1 | cangjie-ockham-sentences-real-vs-mental-distinction | 区分现实构成、理智分别理解与现实可分离性 | Ordinatio I, d.2, q.3 |
 | 2 | cangjie-ockham-sentences-universal-concept | 区分共相的述谓功能、心灵概念与外在实体承诺 | Ordinatio I, d.2, qq.4–8 |
 | 3 | cangjie-ockham-sentences-intuitive-abstract-cognition | 检查直觉认识与抽象认识分别能支持何种判断 | Ordinatio I, Prol. q.1; d.3, qq.5–8 |
-| 4 | cangjie-ockham-sentences-theology-and-science | 区分自然可知、超自然可知、明证知识、科学与信仰 | Ordinatio I, Prol. qq.1–7 |
+| 4 | cangjie-ockham-sentences-theology-and-science | 区分自然可知、超自然可知、明证知识、科学与信仰 | Ordinatio I, Prol. qq.1–7; d.39, q.3 |
 | 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止跨类型推论 | Ordinatio I, d.9, q.3 |
 | 6 | cangjie-ockham-sentences-will-conformity | 区分对象相同、指令符合与意愿方式符合，并区分实际/习惯性符合 | Ordinatio I, d.48, q. unica |
 
