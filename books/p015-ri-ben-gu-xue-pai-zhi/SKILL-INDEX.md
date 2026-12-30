@@ -1,7 +1,7 @@
 # 井上哲次郎《日本古学派之哲学》 · Skill 索引
 
 - 编号：`p015`
-- 当前卡片数：11
+- 当前卡片数：12
 - 状态：**原著逐页验收未完成；十张卡均不得标记为原著方法验收通过**
 - 审计记录：[AUDIT-LOG.md](AUDIT-LOG.md)
 - 目标底本：1902年9月初版，富山房，NDL DOI `10.11501/754788`
@@ -19,6 +19,7 @@
 | 9 | `cangjie-inoue-kogaku-lineage-three-questions` | 谱系叙述三问：共同主张、历史关系与叙事功能 | 通用谱系工具，不归为井上方法 |
 | 10 | `cangjie-inoue-kogaku-dual-standard-audit` | 历史评价双重尺度：语境理解与当代检验 | 通用历史评价工具，不归为井上方法 |
 | 11 | `cangjie-inoue-kogaku-comparative-interpretation` | 比较式思想史论证：同题对照、批评层次与跨文化概念转译 | 1926年版二手研究提出的方法候选；1902年初版待核 |
+| 12 | `cangjie-inoue-kogaku-classification-drift` | 学派分类的标准漂移审查：分类体系如何形成、调整与定型 | 依据1898、1901年文本及后续著作的二手分类史线索形成候选；1902年初版待核 |
 
 ## 证据使用纪律
 
