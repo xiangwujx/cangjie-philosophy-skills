@@ -44,3 +44,5 @@
 - **W. V. Quine《语词与对象》1960年首版重建（12张）** → [原著重建索引](books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/SKILL-INDEX.md)
 
 - **Daniel C. Dennett《意识的解释》1991年英文原著重建（14张）** → [原著重建索引](books/p006-yi-shi-de-jie-shi/rebuild-1991-original/SKILL-INDEX.md)
+
+- **Daniel C. Dennett《直觉泵与其他思考工具》2013年英文第一版重建（17张）** → [原著重建索引](books/p007-zhi-jue-beng/rebuild-2013-original/SKILL-INDEX.md)
