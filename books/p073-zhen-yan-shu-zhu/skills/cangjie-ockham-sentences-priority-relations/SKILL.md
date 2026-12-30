@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio IX, quaestio III；Opera Theologica III (1977), pp. 292–307
+source_chapter: I, distinctio IX, quaestio III；I, distinctio XLV, quaestio unica；Opera Theologica III (1977) 与 IV (1979)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -36,6 +36,17 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 6. **逻辑先后**：关于X的命题是否蕴含关于Y的命题，而反向蕴含不成立？
 
 这些类型不可互换。自然先后不必包含因果联系；因果先后也不能仅凭因果身份推出自然先后。时间先后和位置先后则需要相应的外在序列或测量基准。
+
+### 补充：因果关系还要区分直接原因与原因链
+
+奥卡姆在第四十五辨唯一问中进一步区分“原因”一词的严格与宽泛用法：严格意义上，某物只有在直接造成某结果时，才称为该结果的原因；“原因的原因”不因此自动成为该结果的直接原因。类似地，“第一原因”也有不同判准：完善性上的优先、产生更多效果的能力上的优先，以及持续/时间上的优先，三者不能混为一谈（OTh IV, pp.661–669，尤其Hagedorn选译第20、23段）。
+
+分析因果论证时，除区分自然先后与因果先后外，还应检查：
+
+1. X是否直接造成Z，还是只造成中间项Y；
+2. 若论证把X称为Z的原因，是否采用了“原因”一词的宽泛用法；
+3. “第一原因”指完善性、作用范围/能力，还是时间上的先行；
+4. 多个原因是否共同直接参与同一结果，不能把共同参与误写成一条简单的传递链。
 
 ## A1 — 原著中的应用
 
@@ -71,7 +82,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；OTh III, pp. 292–307。
+- 原典锚点：Ordinatio I, d.9, q.3；d.45, q. unica；OTh III, pp.292–307；OTh IV, pp.661–669。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -84,8 +95,8 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio IX, quaestio III。
+- **原著文本**：Ordinatio I, distinctio IX, quaestio III；distinctio XLV, quaestio unica。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
-- **证据等级**：拉丁原文逐行引证可核；本轮未直接回看批判版扫描页。
+- **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669。\n- **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
