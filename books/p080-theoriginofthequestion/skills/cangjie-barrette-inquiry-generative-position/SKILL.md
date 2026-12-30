@@ -4,10 +4,10 @@ description: |
   当研究一个问题如何从个人经验和家园世界中发生，并在历史交往中转化为哲学与科学探究时使用：追踪儿童好奇、家园/异乡、神话解释、哲学惊异、理论科学及现象学对主体—世界相关性的回问。适用于思想史、知识史和探究发生史分析。不用于把现实争论机械分类为神话式、哲学式、技术式问题。英文触发： trace the generative roots of inquiry.
 source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
 source_chapter: Chapter 5, The Generative Roots of Inquiry, pp. 147–187
-evidence_level: publisher_chapter_abstract_and_library_toc
+evidence_level: publisher_chapter_abstract_toc_and_visible_chapter_notes
 method_type: source_derived_conceptual_application
 tags: [barrette, inquiry, generativity, phenomenology, cangjie]
-related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split, cangjie-barrette-inquiry-generative-position]
+related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-two-attitudes-split]
 ---
 
 # 追问的生成根源：从家园好奇到哲学惊异
@@ -31,6 +31,8 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 3. **异乡/他者世界的相遇可能引发哲学惊异。** 章节摘要把神话世界相遇与希腊哲学惊异联系起来。
 4. **理论科学追求超越单一家园世界的普遍真理。** 但其客观化倾向可能使主体—世界相关性未被追问。
 5. **现象学探究进一步回问相关性。** 它追问对象化、理论化活动本身如何可能，以及主体与世界如何相关。
+
+**本轮章节注释核验补充：** Springer第五章页面的可见注释援引Husserliana关于原初本能、被动性与主动性、能力系统、儿童、模仿、家园/异乡、主体间共同构成和世代传统的材料。注释中引述的胡塞尔观点指出，原初本能不是机械力量，而是能力及能力系统的来源；儿童进入的世界也不是孤立个体从零创造，而与成人、共同体和既有传统相关。以上属于作者注释所引原典的研究线索，尚不能替代第五章正文对这些材料的完整论证。执行第4步时，应进一步检查：追问的发生是否同时依赖原初被动性、本能趋向、模仿及逐渐形成的主动能力；不能把儿童好奇仅写成显意识提问或年龄阶段特征。
 
 **genesis / generativity的章节层次区别：** 第三章“The Genesis of Inquiry”聚焦个体事实性、被动/主动、规范性及个体意向生活中的规定与区分；第五章“The Generative Roots of Inquiry”聚焦历史、家园/异乡、本能/理性、出生与童年、世界视域及神话到哲学的生成。这里的区别是依据章节结构作出的项目级概念审校，不是作者已经核验的完整术语定义；generativity不应简化为“代际传播”，genesis也不等于一般发展心理学。
 
@@ -70,6 +72,12 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 - 这不是每个人必然经历的线性心理发展阶段，也不是所有问题都会自动从神话发展到哲学。
 - Chapter 3的个体发生与Chapter 5的生成性历史相关但不相同；不能将genesis与generativity当作同义词。
 - 本Skill的步骤是依据官方摘要和目录形成的现代分析流程；未取得章节正文前，不把它归为作者明示的操作方法。
+
+## 本轮证据更新
+
+- Springer第五章章节页面及摘要：https://link.springer.com/chapter/10.1007/978-3-032-13569-8_6
+- 页面可见注释涉及Hua VI、XV、XXIX、XXXVII、XXXIX、XLII及Hua Mat VIII等材料；本卡只记录其研究线索，不将注释引文冒充作者正文的完整论证。
+- 正文仍为订阅内容，故本卡保持 `evidence_level` 为摘要、目录与可见注释级，不升级为全文核验。
 
 ## 来源与归属
 
