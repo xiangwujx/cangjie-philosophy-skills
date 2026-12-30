@@ -412,3 +412,19 @@ Susan Brower-Toland, “Can God Know More? A Case Study in Late Medieval Discuss
 去重判断：这些材料与P072《逻辑大全》的词项语义审查、命题结构分析存在明显重叠。其神学语境中的关系实体论问题可作为P073知识背景和边界补充，但现阶段没有足够理由再建一张与P072语义Skill重复的独立卡。d.26的神学结论也不应被改写成普遍关系理论。此处只记录去重决策，不扩充Skill数量。
 
 来源：Alfred J. Freddoso, “Ockham on Faith and Reason”对d.26 q.1的引文；“William of Ockham on the Ontology of Social Objects”对d.35 q.4的拉丁引文；《British Academy》论文对d.30 q.1及关系事实的引述。
+
+## 22. OTh IV d.45–47：因果、意志语义与道德归属的筛选
+
+### d.45 q. unica：直接原因与原因链
+
+Hagedorn选译本收录d.45唯一问，OTh IV, pp.661–669。奥卡姆区分“原因”的严格与宽泛用法：严格意义上，只有直接造成某结果的才称为该结果的原因；“原因的原因”不自动成为该结果的直接原因。对“第一原因”又区分完善性、能力/作用范围以及持续/时间上的先后。此方法与d.9 q.3的先后类型辨析相连，故补入priority-relations Skill，不另建卡。
+
+### d.46 q.1：意志表达的语义多义
+
+Hagedorn选译本收录d.46 q.1，OTh IV, pp.670–676。奥卡姆明确指出，经文中“上帝意愿”有时相当于命令，有时相当于禁止、劝告、许可或完成；这些是不同表达方式，不表示上帝内部存在多个意志实体。先行意志与后继意志也不是上帝内部先后发生的两个意志活动，而是不同名称表达的条件结构。此方法与d.2 q.3“现实构成/理智区分”卡的核心边界相合，故作为语义—本体论补充并入real-vs-mental-distinction，不另建卡。
+
+### d.47 q. unica：多意见文本不抽取单一方法
+
+Hagedorn选译本收录d.47唯一问，OTh IV, pp.680–685。该问先讨论“上帝能否意愿坏事”，再讨论“上帝能否命令坏事”，并呈现不同立场对“坏事”“做坏事”“以坏的方式做事”及命令效力的不同分析。奥卡姆对埃及人取财的初始论证回应为：该行为在该情形下并非坏事，而是善事。由于本问中多种意见与层次化回应并存，当前不把其中某一立场简化成奥卡姆的一般道德方法，也不另建Skill。
+
+来源：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), chs.10–12, pp.124–139；对应OTh IV, pp.661–685。
