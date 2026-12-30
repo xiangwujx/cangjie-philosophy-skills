@@ -546,3 +546,39 @@ OTh IV, pp.152–157。研究指出奥卡姆曾提出“绝对属性”解释，
 d.27 q.3已在第24节完成方法筛选并补入认识论Skill。当前未取得d.28完整问文及足以核对的独立论证链；不从其他作者的同辨内容推断奥卡姆立场，不建卡。
 
 来源：Magali Roques, *Les catégories chez Guillaume d’Ockham*（d.19 q.1）；Jenny Pelletier关于d.22 q.1的研究；Fabrizio Amerini关于助范畴概念的研究；John Kilcullen, *Ockham’s Philosophical Theology*；《British Academy》在线哲学神学研究；相关OTh IV页码均已在本节逐项注明。
+
+## 28. OTh IV d.29–37：语义、关系、神学知识与自然哲学材料筛选
+
+### d.29–30：关系论的扩展与特殊语境
+
+d.30 q.1已在第23节形成独立关系本体论Skill。补查发现：d.30 q.4, OTh IV, pp.366–374及373–374，讨论基督人性与圣言结合所需的真实关系项；学术研究指出，奥卡姆在基督论特殊教义下承认关系实体的必要性。这是d.30 q.1所保留神学例外的直接案例，不构成第二张一般关系Skill。d.30 q.5, OTh IV, pp.374–395（尤其pp.382–388）与心灵能力/理智和意志的区分有关；当前引用材料主要为后续《Reportatio》对该问的回顾，尚不足以重建其完整论证，不提炼新卡。d.29及d.30 q.2–3未取得足够可靠的具体问文证据，不推断内容。
+
+### d.31 q. unica：助范畴词不引入对应实体
+
+Fabrizio Amerini在“Ockham on Mental Syncategoremata”引用d.31 q.un. OTh IV, pp.405–406：若把“每一个”解释为外在的“全体性实体”，把“某一个”解释为“某一性实体”，就会把助范畴词误当成指称独立对象；这种错误源于混淆助范畴词与实词的意义功能。此内容与P072《逻辑大全》的助范畴词和命题结构Skill直接重叠，不在P073另建卡。d.30 q.1 p.317关于“每一个”心灵助范畴概念的拉丁引文，也支持这一去重判断。
+
+### d.32：当前未形成可靠原典定位
+
+本轮未取得可核对的d.32具体问次及论证段落，不根据相邻辨主题推断，不建卡。
+
+### d.33 q.1：三位一体语境中的形式区分与谓述
+
+相关研究定位OTh IV, pp.416、422，讨论形式区分、同一与不同述谓如何在三位一体语境下使用。该论证涉及特殊神学命题及其语义结构，且与P072关于命题谓述、同一性和推论有效性的Skills重叠。当前不在P073另建形式逻辑卡；只将其作为关系本体论Skill的神学边界与P072跨书调用点。
+
+### d.34：当前未形成可靠原典定位
+
+未取得d.34具体问次与原文论证链，保持未核验，不推断主题。
+
+### d.35 q.4：理智关系的客观存在方式
+
+OTh IV, pp.470–473。相关研究逐字引录奥卡姆：上帝心灵中不存在主观意义上的理智关系实体；所谓理智关系只以客观方式存在，即作为被认识的对象。上帝分别认识其他事物，不需要预先设定相对名称或理智关系。该方法与d.30 q.1的“关系事实不等于额外实体”相连，已并入relation-ontology-audit Skill，不另建卡。
+
+### d.36 q.1：善的原因与“上帝是善”的述谓理由
+
+OTh IV, p.543。Jenny Pelletier引录奥卡姆解释“我将向你显示一切善”：上帝向摩西显示的是一切善的原因，以及能够产生一切善所能产生之效果的原因；上帝具有一切善的圆满，不是因为每一种善都在现实上与上帝同一，而是因为上帝是一切善的原因。该问与d.22 q.1的神名述谓问题相连，提醒分析者区分“某物是某属性的原因”与“该属性为何可以述谓该物”。当前材料仍属局部引文，暂不建独立Skill。
+
+### d.37 q. unica：运动与时间的自然哲学论题
+
+OTh IV, pp.564–570。批判版卷VI序论指出，奥卡姆在d.37 q.un.提及“运动者与被运动者同时”的亚里士多德命题，并预告会在第三卷进一步展开；对应论证在后续Reportatio III有更完整讨论。当前不能用第三卷Reportatio替代本卷Ordinatio的实际论证，故只记定位，不提炼P073新Skill。
+
+来源：Fabrizio Amerini, “Ockham on Mental Syncategoremata,” in *The Language of Thought in Late Medieval Philosophy* (2017), pp.149–162；John Kilcullen and John Scott, *Ockham’s Philosophical Theology*；Marilyn McCord Adams, “Relations, Inherence and Subsistence: or, Was Ockham a Nestorian in Christology?”；Jenny Pelletier关于d.22 q.1与d.36 q.1的研究；OTh IV, pp.366–395、405–406、416、422、470–473、543、564–570。
