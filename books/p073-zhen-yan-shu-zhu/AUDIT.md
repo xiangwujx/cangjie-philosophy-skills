@@ -254,3 +254,31 @@ Martin的分析表明，奥卡姆在d.11 q.2中讨论：在设定某些关系或
 此程序与现有“共相概念”Skill中的心灵概念、客观存在及述谓功能有直接关系。当前合理处理是将其作为该Skill的候选补充机制，待回看OTh III pp.401–406确认上下文后再决定是否写入；不另建重复Skill。
 
 来源：Eric W. Hagedorn, “Ockham’s Mental Language in Aristotelian Science”（可读文本引述 *Ordinatio* I, d.12, q.2, OTh III, 401–406，第25段）。
+
+## 14. 续审：第十三辨唯一问的拉丁引文与归属限制
+
+### 14.1 取得可逐字核对的拉丁引文
+
+Pekka Kärkkäinen, “Interpretations of the Psychological Analogy from Aquinas to Biel”直接引述奥卡姆 *Ordinatio* I, d.13, q. unica（唯一问），OTh III, 418.25–419.15及420.8–10。该研究所引拉丁文给出如下过程：
+
+> Est igitur sciendum quod intellectus noster primo intelligit intuitive aliquod singulare realiter existens, quo intellecto potest idem intellectus fingere aliquid consimile prius intellecto. Sed illud sic fictum non poterit habere esse subiectivum, sed tantum esse obiectivum.
+
+其论证次序是：理智先直觉认识一个现实存在的个别对象；随后可以虚构一个与先前所认识对象相似的对象；该虚构对象不具有主体存在（esse subiectivum），只具有客观存在（esse obiectivum）。文本接着用“若理智具有真实生产能力而非虚构能力”的反事实比较，说明这种虚构对象与原对象的相似关系。
+
+### 14.2 必须保留的归属限定
+
+引文在后续明确补充：*Istud de esse ficto dicitur secundum opinionem quae ponit ficta*（关于虚构存在的这一说法，是依照设定虚构对象的那一意见而言）；并提到其他意见可能对理解活动或由理智活动产生的某物作相应说明。这个限定非常关键：不能把“心灵虚构对象只具有客观存在”不加区分地写成奥卡姆在此处无条件确立的最终立场。
+
+因此，本辨可确认奥卡姆讨论了直觉认识、心灵虚构、主体存在与客观存在之间的区分；但对该段究竟是在陈述作者自持理论、转述某一意见，还是为神学类比作条件性说明，必须结合该问完整上下文继续判断。当前证据足以确认引文和文本锚点，不足以将该段独立固化为通用Skill。
+
+### 14.3 与现有Skill的关系
+
+该材料与现有“共相概念”Skill中的心灵概念和客观存在议题相邻，但不能直接并入其核心步骤：此处讨论的是心理类比与三位一体论证中，理智活动如何形成相似对象；且“虚构对象”论述有明确的意见限定。暂将其作为该Skill的边界性补充证据，不改变正式卡片正文。
+
+同一研究还引述d.13唯一问OTh III, 419.16–420.3及421.14–23，区分意志的赠予能力（vis donativa）与理智的相似对象生产/虚构能力。该区分属于奥卡姆在三位一体类比中的局部论证，不宜直接泛化为一般心理学定律。
+
+来源：Pekka Kärkkäinen, “Interpretations of the Psychological Analogy from Aquinas to Biel,” especially notes 34–36; the notes cite *Ordinatio* I, d.13, q. unica, OTh III, 418.18–421.23. 在线文本：https://blogs.helsinki.fi/pakarkka/files/2013/10/K%C3%A4rkk%C3%A4inenInterpretations.pdf
+
+### 14.4 当前结论
+
+第十三辨唯一问已从页码线索提升为含拉丁原文的二手引文核验，但尚未回看OTh III扫描页。现有四张Skill不变；不新建卡，不把有意见限定的虚构理论当作奥卡姆无条件主张。第十五、十六及第十八辨仍待取得同等级文本证据。
