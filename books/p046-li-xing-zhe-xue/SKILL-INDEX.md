@@ -1,18 +1,18 @@
-# 克里斯蒂安·沃尔夫《理性哲学》 · Skill 索引
+# 克里斯蒂安·沃尔夫《理性哲学》· Skill 索引
 
-- 源稿：`克里斯蒂安·沃尔夫《理性哲学》Y.md`
-- 卡片数：11
+**原著**：Christian Wolff, *Philosophia rationalis sive Logica, methodo scientifica pertractata et ad usum scientiarum atque vitae aptata*（Frankfurt & Leipzig: Renger, 1728）。
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-wolff-rational-define-first` | 定义先行：先把含糊的词钉死再用 | 当一场讨论反复打转、各方用的词相同而所指不同时使用：在讨论前对核心概念做一次定义——先拆出它的组成部分，再逐项说清（清楚 |
-| 2 | `cangjie-wolff-rational-axiom-labeling` | 原理标注：这条是不证自明，还是你不愿再证 | 当你的方案、制度或理论有一个「不用解释的前提」，而所有人被要求据此往下推时使用：把该前提显式写出，标清它是预设（约定）还 |
-| 3 | `cangjie-wolff-rational-deductive-tree` | 演绎成网：让每个结论都有它的位置 | 当一堆材料、条目或知识点堆在一起，谁也说不清哪条是主、哪条依赖哪条时使用：把它们排成树——顶层是原则，中层是推论，底层是 |
-| 4 | `cangjie-wolff-rational-induction-fill` | 组织加填充：骨架之外必须有肉 | 当你的框架、体系或方法论已经「很完整」，但用起来和实际对不上时使用：查演绎与归纳的比例——只有从原则往下推（组织）而无从 |
-| 5 | `cangjie-wolff-rational-framework-interface` | 接口重于层级：框架死于翻译，不死于层数 | 当两套语言（业务与技术、上级要求与基层做法、政策与群众语言）各说各话导致方案落不了地时使用：不急着加层级或减层级，先建一 |
-| 6 | `cangjie-wolff-rational-system-death` | 体系的死法：先烂在末梢，不是先错在根部 | 当一套制度、标准或方法论仍在被引用，却已没人真用它做事时使用：别急着找原理错误——体系的死亡通常从应用端开始（末梢被弃用 |
-| 7 | `cangjie-wolff-rational-target-and-foundation` | 靶子就是地基：你反对的那套，正是你站的地方 | 当你要彻底否定一个旧框架、旧方法或前任做法时使用：先查你用来反对它的标准从哪来——若来自它，你就是它的内部革命者而非外部 |
-| 8 | `cangjie-wolff-rational-verbal-not-object` | 语词清楚了，对象未必清楚 | 当一份方案、定义或术语表看起来极严密（处处有定义、层层有推导），却仍说不清实际情况时使用：区分两种清晰——语词的清晰（词 |
-| 9 | `cangjie-wolff-rational-self-evidence-trap` | 「这不证自明」：那是心里的强制，不是逻辑的必然 | 当有人（或你自己）用「这还用证明吗」结束追问，而整个论证靠它支撑时使用：把「自明」拆成两种——心理上无法不信（习惯、教化 |
-| 10 | `cangjie-wolff-rational-teachable-versus-deep` | 好教的东西往往浅：清晰与困难要配比 | 当你要设计一门课、一份说明或一次培训，而它「讲得很清楚、学员也都说听懂了」，实际却用不出来时使用：查难度配比——全程顺滑 |
-| 11 | `cangjie-wolff-rational-method-outlives-content` | 方法比内容活得久：三笔值得投的遗产 | 当你要判断一项投入（学习、建体系、写材料）长期是否值得，或要为自己/团队留遗产时使用：分两栏——会随情况过时的内容，与能 |
+**核心 Skills：6 项。** 本组聚焦原著逻辑学中可辨认的概念、判断、推论、根据与科学方法资源。现代执行步骤均标记为应用化整理，不反向声称为作者原文。
+
+| # | Skill | 核心用途 |
+|---|---|---|
+| 1 | [概念分析与定义](skills/cangjie-wolff-concept-analysis/SKILL.md) | 当一个问题的讨论依赖含混概念时，先辨析概念内容、特征与定义，再进入判断和推理。 |
+| 2 | [概念划分与分类](skills/cangjie-wolff-concept-division/SKILL.md) | 当对象范围复杂、类别混杂时，依据明确标准进行划分，并检查分类是否一致、是否遗漏。 |
+| 3 | [判断表达与命题检验](skills/cangjie-wolff-judgment-proposition/SKILL.md) | 当陈述无法明确判断真伪或推理前提不清时，将其整理为可判定命题，辨析主谓关系、量与模态。 |
+| 4 | [三段论与推论有效性](skills/cangjie-wolff-syllogistic-inference/SKILL.md) | 当结论由多个判断推出时，检查中项、前提关系与推论形式，区分形式有效与前提真实。 |
+| 5 | [证明、经验与或然根据](skills/cangjie-wolff-proof-and-evidence/SKILL.md) | 当主张需要论证时，先判定其根据属于定义、证明、经验还是或然论证，再选择相应的支持强度。 |
+| 6 | [科学方法的次序组织](skills/cangjie-wolff-scientific-method/SKILL.md) | 当研究或说明过程杂乱时，按已知与未知、简单与复杂、原则与结论的依赖关系组织探究步骤。 |
+
+## 不再作为沃尔夫原著 Skill 保留的旧卡
+
+旧版11卡中的“接口重于层级”“体系的死法”“靶子就是地基”“好教的东西往往浅”“方法比内容活得久”等，主要是解析稿作者的现代阐释、批判或迁移工具，无法直接归为1728年原著提出的方法，故从本书作者方法 Skills 中移出。若项目未来需要，可在跨书研究工具库中另行建立，并标明提出者与来源。
