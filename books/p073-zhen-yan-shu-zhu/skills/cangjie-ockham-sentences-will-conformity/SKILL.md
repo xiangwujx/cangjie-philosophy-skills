@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Opera Theologica IV (1979), pp. 686–691
+source_chapter: I, distinctiones XLIII, XLVIII, quaestiones I et unica；Reportatio II, q.15；Opera Theologica IV (1979), pp.686–691；V (1981), pp.343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -31,6 +31,23 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 三者的逻辑要求逐层增加。对象相同，不足以证明A服从了B对A的指令；对象与指令都符合，也不足以证明A以相同方式或动机意愿该对象。
 
 此外，符合可以是实际的，也可以是习惯性的。习惯性符合还要区分直接倾向与经由中间活动产生的间接倾向，不能把“具有某种倾向”直接当成当前已经实施了相应意愿行为。
+
+### 补充：道德评价必须检查行动者承担的义务
+
+《Reportatio》第二卷第十五问讨论上帝能否使一个堕落天使产生某种意愿活动而不因此犯罪。奥卡姆提出一个重要区分：道德善恶并不只由某种绝对活动的类型决定，还涉及行动者是否负有实施该活动或其相反活动的义务。原文概括为：道德善与恶“意涵着行动者有义务实施该行为或其相反行为”（OTh V, p.353）。
+
+因此，同一种绝对活动由不同主体实施，可能具有不同道德地位：受造意志受到神圣命令约束，不能在命令仍有效时以违反该命令的方式意愿；上帝则不处于受造者所承担的同一种义务关系中。评价一个行为时，必须区分行为的绝对存在、行动者的意愿、适用的命令或禁令，以及行动者是否负有相应义务。
+
+执行时补充检查：
+
+1. 先描述行为或意愿活动本身，不预先贴上善恶标签。
+2. 确认行动主体及其所处的规范秩序。
+3. 找出当前有效的命令、禁止、许可或劝告。
+4. 判断主体是否有义务实施该行为，或有义务实施其相反行为。
+5. 再判定该行为对该主体是否构成道德善、恶或义务违反。
+6. 区分“行为类型通常被禁止”与“在特定命令和情境下该主体是否负有相反义务”，不得把具体情境下的结论直接普遍化。
+
+**文本限制**：Reportatio II是课堂报告文本，未获作者最终修订。关于“仇恨上帝”等例子的某些措辞只见于里昂印本异文，不能当作所有文本见证一致的原文。相关解释必须核对校勘记与不同见证。
 
 ## A1 — 原著中的应用
 
@@ -64,7 +81,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；OTh IV, pp.686–691，三分法见p.687。
+- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
@@ -76,7 +93,7 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica。
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
