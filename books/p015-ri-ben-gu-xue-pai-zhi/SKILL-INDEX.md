@@ -9,7 +9,7 @@
 | # | Skill | 名称 | 当前审计状态 |
 |---|---|---|---|
 | 1 | `cangjie-inoue-kogaku-negative-coalition-test` | 共同点强度检验：共享反对对象是否足以构成学派 | 已重写为中立的共同点强度检验；原著页码证据仍待核 |
-| 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古即创新：他回到的那个「本来」是谁定的 | 候选保留；须核实古学定义及其选择性解释 |
+| 2 | `cangjie-inoue-kogaku-retro-as-innovation` | 复古即创新：他回到的那个「本来」是谁定的 | 已按「经典依据—解释方法—创新内容」重构；初版原文待核 |
 | 3 | `cangjie-inoue-kogaku-empty-practical-binary` | 寂静主义与活动主义框架审查：评价标签是否替代具体论证 | 已删除未经证实的「宋儒＝空、古学＝实」等式；改审术语框架 |
 | 4 | `cangjie-inoue-kogaku-rival-to-heir-surgery` | 思想承传关系核验：影响、继承与论争如何区分 | 已改为中立承传关系核验；原案例未证实 |
 | 5 | `cangjie-inoue-kogaku-method-to-character-jump` | 从思想谱系到国民道德：历史连接如何服务现代国家叙事 | 已按第89—90、124—126页二手引文重构问题；仍待扫描页逐字复核 |
