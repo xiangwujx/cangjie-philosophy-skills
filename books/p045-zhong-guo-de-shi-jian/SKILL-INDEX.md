@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：82
+- 当前有效卡片：83
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -90,6 +90,7 @@
 | 80 | `cangjie-p045-2026-fragmented-text-system-reconstruction` | 从分散格言与案例重建隐含思想体系 | 从格言、案例和历史叙述中重建概念联系，同时保留文本差异、竞争解释和反证控制。 |
 | 81 | `cangjie-p045-2026-historical-feasibility-proof` | 以历史案例检验政治理想的实践可行性 | 用历史案例检验政治理想是否曾经实现、在何种条件下运行，并区分历史可能性与规范正当性。 |
 | 82 | `cangjie-p045-2026-conceptual-architecture-router` | 《中国的实践哲学》概念结构与Skill调用路由 | 按知识来源、规范认识、主体形成、教育治理和目的完善五层结构，为P045问题选择最小充分Skill组合。 |
+| 83 | `cangjie-p045-2026-moral-autonomy-vs-secularization` | 道德自主性与伦理世俗化的概念区分 | 研究伦理与宗教关系时，区分规范根据、知识来源、行动动机、德性层级和作者保留的神学前提。 |
 
 ## 使用约束
 
