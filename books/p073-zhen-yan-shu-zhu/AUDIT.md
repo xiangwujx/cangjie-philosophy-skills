@@ -964,6 +964,10 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
 
+q.9的文本传统已有一项明确线索：Boehner指出，手稿H在q.9中省略了从“*Quia omnis respectus subiecti potest manere*”至“*quia sicut tu arguis de affirmationibus*”的一段；旁注称被回应的后续论证并未写在Wilhelm的书中。手稿M则常在奥卡姆答复前补入简短的论证摘要。Boehner推测部分被省略的是司各脱的论证，但明确不把这一解释视为最终结论。该记录说明q.9的异议文本存在抄本差异，不能未经校勘就把所有异议都归为奥卡姆本人；但它尚未揭示q.9完整的哲学主题和最终论证。
+
+q.11的局部内容已取得拉丁引文。Boehner引录q.11 C、E：“*mensura aliquando immo ut saepius est imperfectior mensurato*”，并说明若测量者只在灵魂中具有客观存在，它就是理性存在，完善性低于现实存在者。该区分已并入priority-relations Skill，用于审查测量标准与被测对象的本体地位；但目前尚未找到OTh V批判版的具体页码，也未核验q.11全问，故仍列为未结案。
+
 本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
 
 处置：将q.4、q.9、q.11保留为第二卷未完成范围；q.6已依据OTh V pp.88–89及拉丁引文并入intuitive-abstract-cognition Skill；q.8已依据手稿传统排除出原始Reportatio核心。旧清单qq.21–24暂不作为明确缺失范围，须先与1981年批判版及OTh VI跨卷迁移记录完成对应。后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
