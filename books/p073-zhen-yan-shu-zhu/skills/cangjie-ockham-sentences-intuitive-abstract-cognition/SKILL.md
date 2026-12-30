@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-intuitive-abstract-cognition
 description: |
   当论证把概念理解、抽象表象与对偶然事实的明证混为一谈时使用。依奥卡姆《Ordinatio》序论第一问及第一卷第三辨第五至第八问，检查某个判断是否具有足以支持其真值的直觉认识。英文触发：test whether cognition supports an evident judgment.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
+source_chapter: Prologus, q.1, §§31–80；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14；Opera Theologica I (1967), II (1970), IV (1979), V (1981)
 tags: [ockham, epistemology, cognition, evidence, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -112,6 +112,33 @@ Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思
 
 不能从“感官留下某种变化”直接推出“存在一个代表对象的种象”；也不能把习性、认知活动与对象混为一谈。
 
+### 补充：通过直觉认识事故性质，再认识其承载主体
+
+Reportatio IV, q.2（OTh VII, p.23）指出，主体可以通过对某个绝对偶性的直觉认识，进而认识承载该偶性的主体。例如，先直觉认识某个颜色或其他偶性，再认识“这里有一个承载该偶性的主体”。这要求区分直接认识的对象与由该对象引出的后续认识：认识偶性，不等于已经直接直觉认识实体本身。
+
+执行时：
+
+1. 明确当前直觉认识直接指向的是偶性，还是实体。
+2. 若直接对象是偶性，说明主体知识是否通过该偶性进一步获得。
+3. 不把“通过偶性认识主体”误写成“对主体本身有同样方式的直接直觉”。
+4. 区分直接对象、承载主体及由前者引出的后续判断。
+
+### 补充：记忆具有部分对象与整体对象两个层次
+
+Reportatio IV, q.14（OTh VII, pp.290–298、310–311）提出记忆活动的双重对象结构。记忆的部分对象是主体先前实施过的活动，可以是理智或感官中的直觉/抽象认知，也可以是意志或感性欲求中的活动；整体对象则是一个关于过去活动的复合命题，例如“我曾在某地看见这个”“我在那一天听见约翰阅读”。
+
+奥卡姆还区分两种认识：第一种是记忆性认识，直接指向过去的活动；第二种是由记忆性认识引出的明证认识，进一步确认过去活动的相关对象或事实。记忆并非简单地把过去活动原样重放，而是把过去活动与“它发生在过去”的时间标记结合起来，形成一个复合认知对象。
+
+执行时：
+
+1. 识别记忆活动所指向的过去活动，即部分对象。
+2. 检查该过去活动是否还指向外部对象；若有，区分直接记忆对象与间接对象。
+3. 将过去活动与时间标记结合，明确整体对象所表达的命题。
+4. 区分直接的记忆性认识与由它引出的后续明证认识。
+5. 不假定所有记忆都必然有两个对象；若过去活动本身没有外部对象，记忆可能只有一个对象。
+
+**预期产出**：过去活动（部分对象）—时间标记—整体命题—间接对象—后续明证判断的结构图。
+
 ## A1 — 原著中的应用
 
 奥卡姆用“苏格拉底是白的”说明两种认识的差异：直觉地认识苏格拉底及其白色，能够支持对这一偶然事实的明证判断；只抽象地认识苏格拉底与白色，则不能据此确定苏格拉底事实上是白的。
@@ -143,7 +170,7 @@ Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129）。
+- 原典锚点：Ordinatio I, Prologus q.1, §§31–80；I, d.3, qq.5–8；I, d.27, q.3（OTh IV, pp.230–258）；Reportatio II, qq.12–14、qq.16–17（OTh V, pp.256–276、287、295–296、326–341、363–394）；Reportatio III, qq.2–3（OTh VI, pp.44–129）；Reportatio IV, qq.2, 14（OTh VII, pp.23、290–298、310–311）。
 - 对偶然命题，不得以抽象认识的充分性替代直觉证据。
 - 不把直觉认识与感觉经验、抽象认识与理论判断作简单等同。
 
@@ -155,10 +182,10 @@ Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明。
+- **补充来源**：R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；J. Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021), 引述Reportatio IV, q.14, OTh VII, pp.295–298及310–311。
 - **重蒸馏日期**：2026-12-30。
