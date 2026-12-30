@@ -141,3 +141,5 @@
 | 110 | `cangjie-p045-2026-translation-commentary-dependence-audit` | 译本趋同的共同注释源依赖审查 | 比较多个译本时追踪底本与注释来源，判断解释趋同来自原文约束还是共同注释传统，防止把共享来源重复计为独立印证；依据Igawa对Noël、Couplet及朱熹、张居正注释的比较。 |
 
 | 111 | `cangjie-p045-2026-classical-intertextual-parallelism-audit` | 经典跨文本平行关系与概念统一审查 | 比较不同经典时分别重建篇章语境、注释中介和概念差异，区分局部相似、结构平行与理论同一，避免把跨文本类比误作原典共有体系；依据Igawa对《大学》《中庸》的比较。 |
+
+| 112 | `cangjie-p045-2026-crosslingual-term-semantic-migration-audit` | 核心术语跨语言语义迁移与概念回投审查 | 追踪中文原词、后世注释、拉丁译词与欧洲哲学概念之间的语义变化，区分原典含义、译者解释和接受者重构；依据Igawa对Tian、Li与ratio的比较。 |
