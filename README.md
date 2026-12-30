@@ -70,7 +70,7 @@
 | 62 | 伯特兰·罗素《西方哲学史》 | 12 张（新蒸馏） | `books/p040-xi-fang-zhe-xue-shi/` |
 | 63 | 伯纳德·威廉姆斯《伦理学与哲学的限度》 | 13 张（新蒸馏） | `books/p041-lun-li-xue-yu-zhe-xue-de/` |
 | 64 | 伯纳德·威廉姆斯《道德运气》 | 13 张（新蒸馏；部分原文可得） | `books/p042-dao-de-yun-qi/` |
-| 65 | 佚名《周易》 | 10 张 | `books/p043-zhou-yi/` |
+| 65 | 佚名《周易》 | 12 张（本经与传文分层重蒸馏） | `books/p043-zhou-yi/` |
 | 66 | 倪梁康《自识与反思：近现代西方哲学的基本问题》 | 10 张 | `books/p044-zi-shi-yu-fan-si-jin/` |
 | 67 | 克里斯蒂安·沃尔夫《中国的实践哲学》 | 10 张 | `books/p045-zhong-guo-de-shi-jian/` |
 | 68 | 克里斯蒂安·沃尔夫《理性哲学》 | 11 张 | `books/p046-li-xing-zhe-xue/` |
