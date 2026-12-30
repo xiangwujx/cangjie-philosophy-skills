@@ -529,3 +529,5 @@
 - **p006《意识的解释》**：以 Daniel C. Dennett 1991 年英文原著重新蒸馏 14 张 Skills，独立存放于 `books/p006-yi-shi-de-jie-shi/rebuild-1991-original/`。全文依据为非出版社托管英文文本副本，书目信息由Google Books与图书馆目录交叉核验。
 
 - **p007《直觉泵与其他思考工具》**：以 Daniel C. Dennett 2013 年英文第一版文本重新蒸馏 17 张 Skills，独立存放于 `books/p007-zhi-jue-beng/rebuild-2013-original/`。全文扫描件为2014年平装印本，版权页及版本差异已记录；书目信息由W. W. Norton和日本国立国会图书馆交叉核验。
+
+- **p008《论人的尊严》**：以Pico拉丁文原著重新蒸馏13张Skills，独立存放于 `books/p008-lun-ren-de-zun-yan/rebuild-latin-original/`。全文使用The Latin Library拉丁文转录，Brown University Pico Project及Cambridge学术版用于版本核对；两数字文本分节差异已明确记录。
