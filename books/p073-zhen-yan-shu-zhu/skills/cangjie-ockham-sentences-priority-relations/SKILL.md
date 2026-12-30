@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》与第二卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Opera Theologica III (1977)、IV (1979) 与 V (1981)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2；Opera Theologica III (1977)、IV (1979) 与 V (1981)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -74,6 +74,19 @@ Reportatio II, q.5（OTh V, p.73）讨论是否能够证明某一效果确由次
 
 该问属于神学上的次级原因与神圣协同争论。它揭示因果归属证据的不足，不提供一套可无条件替代现代实验因果推断的通用理论。
 
+### 补充：区分真正原因与必要条件（*causa sine qua non*）
+
+Reportatio III, q.2（OTh VI, pp.44–97，尤其pp.93–94）讨论视觉活动的原因。奥卡姆区分媒介中发生的某种物理效果与真正生产视觉活动的原因：媒介效果可能是视觉发生的先行条件（*causa sine qua non*），但不是视觉活动的真正原因，因为在某些可能情形下，即使没有该媒介效果，颜色对象仍能与视觉能力共同产生视觉活动。对象与视觉能力作为部分原因共同产生效果；镜面视觉中，外部对象与镜面也可共同作为部分原因，而不需要假设镜面中有一个独立的视觉种象。
+
+因果分析时增加以下检查：
+
+1. 某因素是否只是效果发生的先行条件，还是实际生产效果的原因？
+2. 若该因素在可能情形下被移除，其他原因是否仍能产生效果？
+3. 是否有多个部分原因共同产生一个完整效果？
+4. 是否因观察到某种媒介变化，就错误地把该变化实体化为真正原因或代表性中介？
+
+此处是感觉因果的具体论证，不应把*causa sine qua non*的判准机械推广为所有因果关系的完整定义。
+
 ### 补充：因果判准在不同问答中有不同表述
 
 Reportatio II, q.16（OTh V, p.365）给出另一种因果条件：若X被设定时Y可以被设定，而X不被设定时Y不能被设定，则X相对于Y具有原因的性质。该表述与d.42、d.45关于即时原因的判准相连，但不能把不同文本中的“可以/不能”与“实际发生/不发生”不加区分地合并为一个固定定义。每次使用前，必须确认奥卡姆讨论的是自然因果、神学上的上帝直接作用，还是命题之间的因果优先关系。
@@ -136,7 +149,7 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -149,10 +162,10 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, q.2。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
-- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.73；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16 OTh V, p.365；Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), 102–122，分析q.19 OTh V, pp.421–423。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, q.5中共现不足以证明次级因果归属；M. Tóth关于Ockham因果论的研究引用OTh V, p.73；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16 OTh V, p.365；Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), 102–122，分析q.19 OTh V, pp.421–423；OTh VI, q.2, pp.93–97区分媒介条件与真正原因及部分原因。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
