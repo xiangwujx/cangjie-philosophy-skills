@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4；Opera Theologica III (1977)、IV (1979) 与 V (1981)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4, q.10；Opera Theologica III (1977)、IV (1979) 与 V (1981)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -76,6 +76,17 @@ Reportatio II, qq.3–4（OTh V, pp.71–75）讨论受造者是否具有真正�
 
 此问属于神学上的神圣协同与受造因果能力争论。它揭示共现证据的不足，不提供一套可无条件替代现代实验因果推断的通用理论。
 
+### 补充：时间、运动与测量行为不能混成一个实体
+
+Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡姆否认时间是一个与运动及持存事物完全分离的绝对实体；时间的主要实在基础是运动，但“测量”这一完整含义又涉及灵魂按照先后（before/after）计数，从而确定其他事物持续、运动或静止的长短。由此必须区分：
+
+- **被测量的运动**：在灵魂之外发生的真实变化。
+- **时间作为被计数者**：运动中可被区分、计数的先后部分。
+- **计量活动**：灵魂依照先后对运动进行计数和测量。
+- **时间概念的完整含义**：既涉及外在运动，也涉及灵魂的计量活动；不能因此推断外在时间完全依赖心灵。
+
+执行时先说明讨论的是客观变化、变化的持续量，还是主体测量持续量的认知活动；不能因为测量需要心灵，就推出运动与时间只是主观构造，也不能因运动客观存在，就把“时间”再实体化为运动之外的第三种东西。
+
 ## A1 — 原著中的应用
 
 奥卡姆以三位一体问题为背景，考察圣父与圣子之间的先后关系。他区分生产性先后与时间、自然先后：按生产性而言，圣父先于圣子；但这不意味着圣父在时间或自然意义上先于圣子（OTh III, 299.5–7；301.3–7）。这个例子显示，同一对象组合可以在一种关系中有先后，而在另一种关系中没有。
@@ -110,7 +121,7 @@ Reportatio II, qq.3–4（OTh V, pp.71–75）讨论受造者是否具有真正�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.3–4；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, pp.71–75。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.3–4, q.10；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, pp.71–75、185–197、212。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
@@ -123,10 +134,10 @@ Reportatio II, qq.3–4（OTh V, pp.71–75）讨论受造者是否具有真正�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4。
+- **原著文本**：Ordinatio I, distinctiones IX, XLII, XLV, quaestiones unicae；Reportatio II, qq.3–4, q.10。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* III (1977), pp. 292–307。
 - **原文引证载体**：JT Paasch, “Ockham on Priority and Posteriority”，逐行引录拉丁原文及批判版页行号；https://www.academia.edu/30670190/Ockham_on_Priority_and_Posteriority
 - **补充英译**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.10, pp.124–129；对应OTh IV, pp.661–669，其中援引d.42 q.un. pp.610–622。
-- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, qq.3–4中共现不足以证明因果关系；M. Tóth关于Ockham因果论的研究引用OTh V, p.75的部分原因段落。
+- **补充研究**：O. Todisco意大利译本收录d.42 q.un.；相关研究引用即时原因判准，并定位OTh IV, p.610。Aurélien Robert, “Causal Explanation in Ockham,” 讨论Reportatio II, qq.3–4中共现不足以证明因果关系；M. Tóth关于Ockham因果论的研究引用OTh V, p.75的部分原因段落。John Kilcullen and John Scott, *Ockham’s Philosophical Theology*, “Motion, Time and Place,” 引用Reportatio II, q.10, OTh V, pp.185/212、p.197，讨论时间与运动及灵魂测量的关系。
 - **证据等级**：d.9的拉丁原文逐行引证可核；d.45有批判版页码及可靠英译；本轮未直接回看批判版扫描页。
 - **重蒸馏日期**：2026-12-30。
