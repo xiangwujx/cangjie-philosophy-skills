@@ -517,3 +517,5 @@
 - **p001《现代道德哲学》**：已从 Cambridge University Press 1958 年原刊全文重新蒸馏 8 张 RIA++ Skills，位于 `books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/`。本组是独立新建成果，不与旧目录7张卡片合并计数；原文依据、版本范围和归属纪律见该目录的 `SOURCE-RECORD.md`。
 - 旧版 README 规模统计仍按旧目录口径暂存；在逐书重建完成并替换目录口径前，不将新旧卡片简单相加。
 - 当前仓库没有 `catalog.json` 文件；本次以书目 README、SKILL-INDEX 和逐书来源记录维护索引，不创建不完整的全库 catalog。
+
+- **p002《尼采哲学》**：以 H. L. Mencken 1913 年第三版全文重新蒸馏 10 张 Skills，独立存放于 `books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/`。该书是Mencken对Nietzsche的二手解释，卡片均明确区分解释者与被解释者；不得将其直接视为尼采原著结论。
