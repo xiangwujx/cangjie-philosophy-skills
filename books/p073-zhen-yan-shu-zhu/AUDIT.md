@@ -843,11 +843,11 @@ Reportatio IV, q.2, OTh VII, p.23。奥卡姆指出，可以通过对某个绝�
 
 来源：OTh VII, q.2, p.23；Schierbaum, “Ockham on Memory and Double Intentionality,” note 18。
 
-## 54. OTh VII Reportatio IV, qq.6–9：量、实体相继与密度/稀疏
+## 54. OTh VII Reportatio IV, q.4、qq.7–9：量、实体相继与密度/稀疏
 
-### q.6：量是否为区别于实体与性质的独立实体
+### q.4：量是否为区别于实体与性质的独立实体
 
-Reportatio IV, q.6, OTh VII, pp.63–100。奥卡姆主张量不必是区别于实体和性质的独立绝对实体；数量概念可主要指称实体或性质，并意涵其部分与空间部分之间的共存关系。此立场为q.9的稀疏化/密集化解释提供基础。
+Reportatio IV, q.4, OTh VII, pp.63–100。奥卡姆主张量不必是区别于实体和性质的独立绝对实体；数量概念可主要指称实体或性质，并意涵其部分与空间部分之间的共存关系。此立场为q.9的稀疏化/密集化解释提供基础。
 
 ### q.7：基督身体随圣体移动
 
@@ -863,7 +863,7 @@ Reportatio IV, q.9, OTh VII, pp.174–175。奥卡姆解释稀疏化为同一物
 
 方法处置：q.6、q.9并入relation-ontology-audit Skill，作为量和过程实体化审查；q.7作为will-conformity Skill的特殊神学案例；q.8作为实体相继与实体转化的边界记录。
 
-来源：OTh VII, qq.6–9；Warren Zev Harvey关于质料与量的研究；Cornell博士论文 *The Quantity Debate in Late Medieval and Early Modern Europe*，引述OTh VII, pp.174–175；OTh VII, q.7, pp.123–124。
+来源：OTh VII, q.4、qq.7–9；Warren Zev Harvey关于质料与量的研究；Cornell博士论文 *The Quantity Debate in Late Medieval and Early Modern Europe*，引述OTh VII, pp.174–175；OTh VII, q.7, pp.123–124。
 
 ## 55. OTh VII Reportatio IV, qq.14、16：记忆结构与意志自由
 
