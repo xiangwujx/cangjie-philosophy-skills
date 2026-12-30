@@ -3,7 +3,7 @@ name: cangjie-windelband-history-historical-research-three-levels
 description: |
   当你需要研究或评价一套思想、理论或制度时使用：分别查明事实、重建生成条件、评估其系统意义与规范有效性；禁止用来源解释替代有效性判断。适用于思想史研究、理论评审、政策借鉴和学术批评。不适用于只需核对单一事实的任务。
 source_book: 威廉·文德尔班《哲学史》（1892 年初版；第三版起题为《哲学史教程》）
-source_chapter: 1891 年序言；§§1–3
+source_chapter: 1891 年序言；§2
 tags: [windelband, philosophy-history, methodology, cangjie]
 ---
 # 历史研究的三层审查：事实、生成与评价
