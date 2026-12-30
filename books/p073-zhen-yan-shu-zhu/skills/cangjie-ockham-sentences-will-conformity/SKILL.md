@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.7, 16；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.7；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -68,20 +68,6 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的*fomes peccati*直接等同某一现代生理或心理机制。
 
-### 补充：理智判断一个目标为终极善，不会必然决定意志追求它
-
-Reportatio IV, q.16（OTh VII, pp.345–357）讨论意志与终极目标的关系。奥卡姆指出，即使理智判断某对象是终极目标，意志仍能够拒绝它；意志可以对同一对象实施愿意或不愿意的相反活动。意志并非因为理智把某对象判断为善或终极目标，就必然被决定去追求它。
-
-分析行动自主性时：
-
-1. 先记录理智对对象、目的或终极善的判断。
-2. 单独记录意志实际作出的愿意或拒绝活动。
-3. 检查是否存在从“理智判断X为善”到“意志必然追求X”的未经证明的推论。
-4. 区分行动者是否理解某目标为善，与行动者是否愿意追求该目标。
-5. 评价责任时仍须结合有效义务、命令、对象与情境，不把“意志自由”直接等同任意选择或道德正当。
-
-该论证属于奥卡姆的神学自由意志理论；它反对理智判断对意志的必然决定，不等于否认理智在实践判断中的作用。
-
 ### 补充：意志符合不排斥多个意志作为部分原因共同作用
 
 Reportatio IV, q.7（OTh VII, pp.119–125）讨论基督身体是否随圣体移动。奥卡姆认为，基督的人类理智灵魂可以通过意志使身体以非器官性的方式移动；在该特殊神学情形中，人类意志与神圣意志相协调，并作为部分原因共同促成身体的移动。
@@ -141,7 +127,7 @@ Reportatio IV, q.7（OTh VII, pp.119–125）讨论基督身体是否随圣体�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.7, 16。
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.7。
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
