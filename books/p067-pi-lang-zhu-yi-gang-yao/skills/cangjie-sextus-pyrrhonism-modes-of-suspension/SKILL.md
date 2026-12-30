@@ -5,7 +5,7 @@ description: |
 source_book: 塞克斯都·恩披里柯《皮浪主义纲要》
 source_chapter: PH I 31–186；十式 I 35–163，五式 I 164–177，二式 I 178–179，八式 I 180–186
 tags: [sextus, modes, tropes, cangjie]
-related_skills: [cangjie-sextus-pyrrhonism-equipollence-epochē, cangjie-sextus-pyrrhonism-immanent-examination]
+related_skills: [cangjie-sextus-pyrrhonism-equipollence-epoche, cangjie-sextus-pyrrhonism-immanent-examination]
 ---
 
 # 悬隔模式：按问题结构组织对立考察
