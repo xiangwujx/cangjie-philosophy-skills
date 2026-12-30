@@ -2,17 +2,19 @@
 name: cangjie-barrette-inquiry-fine-description
 description: |
   当你需要把一段经历、一个现象、一次观察写清楚，却一写就滑向评论与归因时使用：只呈现结构（何时、何境、如何变化），不带评价与解释，写完再单列解释；判据是「一段纯描述＋一句解释分立」。适用于田野笔记、访谈记录、事故观察、写作训练。不适用于需要结论的汇报（另写解释段）。英文触发： describe before you explain.
-source_book: 安德鲁·巴雷特《追问的起源》
-source_chapter: 5 动作二 本质描述；3 四（怀疑之描述）
+source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026) — context only
+source_chapter: Legacy LY analysis reference; not verified as an official book chapter anchor
 method_type: project_tool
 evidence_level: secondary_analysis_or_project_design
 tags: [barrette, description, cangjie]
-related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-interested-disinterested]
+related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-interested-disinterested]
 ---
+
+> 归属提醒：本卡为项目级阅读、描述或研究设计工具，不是已核实的Barrette原著方法。R段来自旧LY解析稿或项目设计；该源稿当前不可访问，所有作者归属须待原著正文核验。
 
 # 先描述，别急着解释
 
-## R — 原文 / 原著方法论资源
+## R — 旧解析稿/项目设计记录（非原著核验）
 
 本书对具体现象作细部刻画，如把怀疑描述为「信念的样态化」——它打开经验维度，却不急于选边；这类段落是全书可信度的来源（5 动作二；3 四 第8条）。
 
@@ -22,7 +24,7 @@ related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barr
 
 描述里夹了解释，读者就不知道哪些是看见的。
 
-## A1 — 原著中的应用
+## A1 — 项目工具用法（非作者原著步骤）
 
 解析稿把「本质描述」列为本书四种动作之一，并在动作清单中给出练习：找一段细部描述模仿写两百字，要求「描述不含解释，只呈现结构」（5 动作二；表 4 第8项）。
 
@@ -55,7 +57,7 @@ related_skills: [cangjie-barrette-inquiry-genesis-of-your-question, cangjie-barr
 
 ## 相关 Skills
 
-- `cangjie-barrette-inquiry-genesis-of-your-question`
+- `cangjie-barrette-inquiry-effort-of-questioning`
 - `cangjie-barrette-inquiry-effort-of-questioning`
 - `cangjie-barrette-inquiry-interested-disinterested`
 
