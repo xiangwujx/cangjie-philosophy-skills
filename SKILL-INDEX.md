@@ -36,3 +36,5 @@
 - **G. E. M. Anscombe《现代道德哲学》1958原刊重建版（8张）** → [重建索引](books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/SKILL-INDEX.md)
 
 - **H. L. Mencken《尼采哲学》1913年第三版重建版（10张）** → [原著重建索引](books/p002-ni-cai-zhe-xue/rebuild-1913-third-edition/SKILL-INDEX.md)
+
+- **J. J. C. Smart《功利主义伦理学体系纲要》1973年修订版重建（10张）** → [原著重建索引](books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/SKILL-INDEX.md)
