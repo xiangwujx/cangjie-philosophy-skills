@@ -13,7 +13,7 @@
 
 | # | Skill | 当前名称 | 原著锚点 | 当前边界 |
 |---|---|---|---|---|
-| 1 | cangjie-barrette-inquiry-three-part-inquiry-check | 问句不是命题：分析意向行为与回答充实 | Chapter 1, The Act and Intentional Essence of Inquiry | 已撤销旧“三件套”；当前为问句表达、意向行为、对象与充实关系的摘要级应用 |
+| 1 | cangjie-barrette-inquiry-intentional-question-analysis | 问句不是命题：分析意向行为与回答充实 | Chapter 1, The Act and Intentional Essence of Inquiry | 已撤销旧“三件套”；当前为问句表达、意向行为、对象与充实关系的摘要级应用 |
 | 2 | cangjie-barrette-inquiry-two-attitudes-split | 自然探究与先验现象学探究：对象、来源与视域 | Chapter 2, Toward the Source and Horizon of Acts of Inquiry | 自然/先验问题、怀疑/探究、纯粹自我、世界视域与epoché；停点规则不是作者已核方法 |
 | 3 | cangjie-barrette-inquiry-effort-of-questioning | 从被动触发到主动规定：追问的个体发生 | Chapter 3, The Genesis of Inquiry | 合并原genesis-of-your-question；被动/主动、规范性、规定与区分的多层奋求 |
 | 4 | cangjie-barrette-inquiry-interested-disinterested | 兴趣与无兴趣探究：辨认实践关切如何进入求知 | Chapter 3, The Genesis of Inquiry | interest/disinterest有摘要级依据；两问法与比例量化属于现代工具 |
