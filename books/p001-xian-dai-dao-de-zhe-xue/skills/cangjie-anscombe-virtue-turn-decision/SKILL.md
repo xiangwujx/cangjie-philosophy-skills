@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-institution-vs-life-boundary, cangjie-anscombe
 
 ## R — 原文 / 原著方法论资源
 
-解析稿记载本文的终极命题为：以义务为中枢的道德体系是特定历史的产物，框架瓦解后义务话语失据，故重心应移向以德性为中心的概念群；并载其向后发展为「德性伦理学复兴」。
+原著 pp. 14–18 提出：应先研究 action、intention、pleasure、wanting 等概念，之后才可能开始研究 virtue；作者同时指出 human nature、human action、virtue 与 flourishing 的理论基础仍未解决。原著没有给出组织制度中的“义务转德性”决策法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-institution-vs-life-boundary, cangjie-anscombe
 
 ## A1 — 原著中的应用
 
-解析稿第6节把该转向记为其一句话总括的第三段，并注明「代价是：移向德性之后，义务话语所承担的强制性与可归责性，由何种概念来承接」。
+原著第14–18页把德性研究置于行动、意图、快乐、欲望等概念澄清之后，并明确承认 flourishing 等基础问题仍未解决。
 
 ## A2 — 触发场景
 
