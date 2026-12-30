@@ -2,7 +2,8 @@
 
 - 项目编号：P074
 - 原著底本：*Geschichte der Philosophie*（1892 年初版）
-- 第三版（1903）起书名为 *Lehrbuch der Geschichte der Philosophie*
+- 第二版（1900）：作者修订扩充本；序言称全书基本结构保持不变，并明确称其方法为「综观—批判」方法。
+- 第三版（1903）起书名改为 *Lehrbuch der Geschichte der Philosophie*
 - 核心 Skill 数：6
 - 重组原则：按可执行的方法论能力整合；不把批判性解释、项目工具或单个观点伪装成作者独立提出的方法。
 
