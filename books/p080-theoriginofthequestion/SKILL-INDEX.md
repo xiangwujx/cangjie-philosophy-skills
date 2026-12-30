@@ -5,6 +5,7 @@
 - 当前保留：8项（6项摘要级章节候选方法＋2项项目级工具）
 - 当前状态：摘要级重组已完成；原著全文核验仍未完成。
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
+- 整体理论框架：[FRAMEWORK.md](FRAMEWORK.md)
 - 来源审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
 ## 一、章节摘要级候选方法（6项）
