@@ -650,3 +650,33 @@ Marilyn McCord Adams在“Ockham’s Theory of Natural Signification”引录Rep
 方法处置：并入relation-ontology-audit Skill。先判断关系是否由关系项及内在基础充分决定，再检查是否依赖外部条件；随后仍须区分关系事实与额外关系实体。此分类不能被简化为现代形而上学中某一套固定的“内在/外在关系”理论；其定义必须按奥卡姆原文语境使用。
 
 来源：Marilyn McCord Adams, “Ockham’s Theory of Natural Signification,” pp.455–457，引用Reportatio II, q.1、q.2及Ordinatio I, d.30, q.1；OTh V, qq.1–2。
+
+## 37. OTh V Reportatio II, q.14：直觉认识非存在对象的限度
+
+Reportatio II, q.14, OTh V, pp.326–341。Philotheus Boehner发表了该问的批判性文本研究与校勘，题为“The Notitia Intuitiva of Non-existents according to William Ockham”。奥卡姆区分自然秩序与上帝绝对能力：自然直觉认识依赖对象现实存在及其相应因果作用；上帝却可以在对象不存在时保存或产生认知活动。但这不意味着主体可以明证地判断“对象现在存在”。明证判断要求命题所表达的事实在现实中成立；若对象不存在，明证地断定它存在会产生矛盾。可以由上帝造成的信念活动，不因此成为明证的直觉知识。
+
+方法处置：补入intuitive-abstract-cognition Skill，要求分开认知活动、对象存在、自然因果条件与明证判断；不从认知活动存在直接推出对象存在，也不把信念误称为明证知识。
+
+来源：Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham: With a Critical Study of the Text of Ockham’s Reportatio and a Revised Edition of Rep. II, Q.14–15,” *Traditio* 1 (1943), pp.223–275；OTh V, pp.326–341。
+
+## 38. OTh V Reportatio II, q.16：从认知活动识别对象来源
+
+Reportatio II, q.16, OTh V, pp.363–373。Marilyn McCord Adams在“Was Ockham a Humean about Efficient Causality?”引述该问的拉丁段落：即使天使直觉地观察到某个个别认知活动，也不能仅凭该活动判断它究竟由哪个个别对象引起；若有两个同样接近且相似的对象，天使无法从认知活动本身区分其来源。即使只有一个对象，也必须排除认知活动由上帝单独造成的可能，才能确认其具体因果来源。
+
+方法处置：并入intuitive-abstract-cognition Skill。认知来源识别必须检查多个相似候选对象、对象与认知者的因果关系，以及竞争性原因；不能仅凭内部认知状态反推唯一外部对象。
+
+来源：Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” pp.12–14，引用Reportatio II, q.16 G；OTh V, p.365。
+
+## 39. OTh V Reportatio II, q.16与q.19：因果条件和因果能力来源
+
+### q.16：因果关系的条件表述
+
+Reportatio II, q.16, OTh V, p.365还给出因果条件的一种表述：若X被设定时Y可以被设定，而X不被设定时Y不能被设定，则X相对于Y具有原因的性质。该表述与d.42、d.45的即时原因判准相关，但各问讨论的因果语境并不完全相同，不能将它们机械合并为一个无条件的一般定义。此条件已补入priority-relations Skill，并标注其语境边界。
+
+### q.19：行动者与能力来源
+
+Reportatio II, q.19, OTh V, pp.421–423，讨论物质实体及其偶性何者是真正的有效原因。Daniel J. Simpson指出，奥卡姆区分行动者（*quod agit*）与凭借什么而行动（*quo agit*），拒绝简单假定物质实体必须依赖一个与本质相区别的偶性作为因果能力来源。该研究进一步解释，奥卡姆的物质实体因果能力最终依赖实体形式这一本质部分；整体实体可以在宽泛意义上称为有能力，但严格因果作用由其本质部分承担。
+
+方法处置：补入priority-relations Skill，区分行动者与能力来源，检查因果能力是否必须由额外偶性承担，并区分整体实体“凭借其部分而有能力”与本质部分本身的严格因果作用。此为特定中世纪实体—形式理论的分析，现代迁移不得把实体形式直接等同现代物理场或工程模块。
+
+来源：Daniel J. Simpson, “Potens per accidens sine accidentibus: Ockham on Material Substances and Their Essential Powers,” *Vivarium* 59 (2021), pp.102–122；OTh V, pp.421–423。
