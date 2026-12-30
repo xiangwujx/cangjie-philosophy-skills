@@ -32,6 +32,8 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 4. **理论科学追求超越单一家园世界的普遍真理。** 但其客观化倾向可能使主体—世界相关性未被追问。
 5. **现象学探究进一步回问相关性。** 它追问对象化、理论化活动本身如何可能，以及主体与世界如何相关。
 
+**genesis / generativity的章节层次区别：** 第三章“The Genesis of Inquiry”聚焦个体事实性、被动/主动、规范性及个体意向生活中的规定与区分；第五章“The Generative Roots of Inquiry”聚焦历史、家园/异乡、本能/理性、出生与童年、世界视域及神话到哲学的生成。这里的区别是依据章节结构作出的项目级概念审校，不是作者已经核验的完整术语定义；generativity不应简化为“代际传播”，genesis也不等于一般发展心理学。
+
 ## A2 — 触发场景
 
 - 研究一个学科或理论传统的探究方式如何形成。
