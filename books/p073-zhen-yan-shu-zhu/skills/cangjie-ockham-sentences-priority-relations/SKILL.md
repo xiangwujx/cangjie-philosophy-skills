@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7, 12；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -206,7 +206,7 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212；OTh VII, pp.17、119及后续页、248–250。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
