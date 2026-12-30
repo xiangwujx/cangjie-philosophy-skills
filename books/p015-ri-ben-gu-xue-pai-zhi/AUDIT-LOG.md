@@ -514,3 +514,16 @@ method-to-character-jump已补入该对照基准，并明确1910—1911年刊本
 
 - [NDL Page API：在目标PID 754788中检索「山鹿素行」](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%B1%B1%E9%B9%BF%E7%B4%A0%E8%A1%8C)
 - [NDL Page API：在目标PID 754788中检索「武教小学」](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E6%AD%A6%E6%95%99%E5%B0%8F%E5%AD%A6)
+
+
+## 41. NDL API功能边界再次核实（2026-12-30）
+
+根据NDL Lab官方API文档第1.2—1.5节及第2节，明确区分：
+- `/api/book/{PID}` 只返回书目元数据，官方明确说明此接口不能取得OCR全文；
+- `/api/book/fulltext-json/{PID}` 返回该资料全部图像帧的OCR全文及坐标信息；
+- `/api/book/fulltext/{PID}` 提供全文ZIP；
+- `/api/page/search?f-book={PID}&q-contents=...` 可在单书内部全文检索并返回页帧命中片段；
+- `/api/page/{PID}_{frame}` 可取得指定帧的结构化数据；
+- 图像则通过NDL IIIF Image API按PID和R帧号请求。
+
+因此，若目标PID 754788进入下一代数字图书馆全文数据集合，最有效的取证路线是先用Page API定位关键词所在帧，再读取该帧的OCR与坐标，最后调用IIIF图像与1902年印刷页码校对。当前web工具可通过NDL官方文档中的示例链接读取示例API JSON，但无法直接打开为本书构造的API URL；这仍是工具访问限制。官方文档第1.2节明确说明metadata API不含OCR，第1.3节说明fulltext-json包含全部帧的OCR文本与坐标，第2.1—2.2节说明单书全文搜索和页帧读取。
