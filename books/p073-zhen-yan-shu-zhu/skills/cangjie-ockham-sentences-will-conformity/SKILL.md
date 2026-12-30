@@ -2,8 +2,8 @@
 name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
-source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.7；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
+source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -68,21 +68,6 @@ related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-
 
 此方法来自圣母无原罪与罪性倾向的神学讨论。现代应用只能用于区分倾向、行动和责任，不能把中世纪的*fomes peccati*直接等同某一现代生理或心理机制。
 
-### 补充：意志符合不排斥多个意志作为部分原因共同作用
-
-Reportatio IV, q.7（OTh VII, pp.119–125）讨论基督身体是否随圣体移动。奥卡姆认为，基督的人类理智灵魂可以通过意志使身体以非器官性的方式移动；在该特殊神学情形中，人类意志与神圣意志相协调，并作为部分原因共同促成身体的移动。
-
-这一案例提醒分析者区分两个问题：两个意志是否在对象和方式上符合，以及它们是否在同一结果的产生中分别承担因果作用。意志符合并不意味着两个意志是同一个原因，也不排斥它们作为不同的部分原因共同作用。
-
-执行时：
-
-1. 先判定两个意志在对象、指令和意愿方式上是否符合。
-2. 再分别识别各意志是否对结果具有因果贡献。
-3. 区分意志关系上的一致与因果作用上的协同。
-4. 不把“意志一致”直接推成“只有一个原因”，也不把多个部分原因误写成相互竞争的原因。
-
-该案例属于基督论中基督身体运动的特殊神学讨论；现代应用只能借用“规范/意志一致”与“因果贡献”分开分析的结构。
-
 ## A1 — 原著中的应用
 
 奥卡姆以“受造意志是否有义务符合神圣意志”为问题背景。初始异议指出，如果把符合仅理解为意愿同一对象，就会出现某人履行对父母的义务、却因上帝并不意愿该对象而被判为不符合的困难。三分法使问题变得精确：对象相同、上位意志对行动者的指令、以及行动者是否以同一方式意愿，是不同判断。
@@ -127,7 +112,7 @@ Reportatio IV, q.7（OTh VII, pp.119–125）讨论基督身体是否随圣体�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, q.7。
+- **原著文本**：Ordinatio I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；
 - **底本**：Guillelmi de Ockham, *Opera Theologica* IV (1979), pp.686–691。
 - **拉丁原文引证**：Jenny Pelletier, “Ockham on Group Reality and Group Action,” 引录OTh IV, p.687。
 - **英译辅助**：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (Cambridge University Press, 2021), ch.13, pp.140–144。
