@@ -3,7 +3,7 @@ name: cangjie-anscombe-no-quote-no-claim
 description: |
   当整理笔记或做卡片时手上没有可核原文时使用：宁可标「0 条金句」，也不把转述改写成逐字引文；做法是四步：把手上材料分成「可核原文」「转述」「推断」三类→凡转述句一律加标记→凡推断句写明推断依据→在文末写一行「金句条数：N，理由」；判据是「三类标注＋一行说明」。不适用于手上有原文可逐字校对的场合。英文触发：no quote no claim.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第6节金句核验、〇节锚点制度）
+source_chapter: "pp. 1–19（英文原刊全文；通用引文证据规则）"
 tags: [method, evidence, discipline, cangjie]
 related_skills: [cangjie-anscombe-anscombe-thesis-hold, cangjie-anscombe-genealogy-position-map]
 ---
