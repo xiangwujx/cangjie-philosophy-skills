@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：70
+- 当前有效卡片：71
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -78,6 +78,7 @@
 | 68 | `cangjie-p045-2026-self-government-and-voluntary-obedience` | 自我治理与自愿守法的政治能力机制 | 分析规则遵守如何从外部控制转向规范理解、自我治理和自愿行动，并检查统治者命令的公共利益根据。 |
 | 69 | `cangjie-p045-2026-virtue-merit-hereditary-status` | 德性选拔与世袭身份等级的制度张力审查 | 检查贤能治理模式是否同时存在出身门槛、教育机会不平等和政治参与限制。 |
 | 70 | `cangjie-p045-2026-capacity-responsive-learning` | 依据能力与生活需要配置学习深度 | 在保障共同学习机会的前提下，根据学习者能力、生活任务和发展潜力动态配置学习深度与支持资源。 |
+| 71 | `cangjie-p045-2026-daily-reason-refinement` | 通过日常反思持续完善理性判断 | 每日从历史或现实案例提取理由、澄清概念、检验反例并将修正判断迁移到新情境。 |
 
 ## 使用约束
 
