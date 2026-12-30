@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, q.4, qq.8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -143,7 +143,7 @@ Reportatio II, qq.1–2进一步讨论相似、同一、差异以及内在/外�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, q.4, qq.8–9；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43；OTh VII, pp.63–100、136–140、174–175。
+- 原典锚点：Ordinatio I, d.14, q.2；d.30, q.1；d.35, q.4；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, q.4, qq.8–9；OTh IV, pp.281–317、470–473；OTh V, qq.1–2、q.7、q.18；OTh VI, pp.1–43；OTh VII, pp.63–108、136–140、174–175。
 - 不把关系词、关系事实与关系实体混为一谈。
 - 先说明关系命题的真值条件，再决定是否需要增加本体项目。
 - 任何神学例外必须标明教义前提与证据来源。
