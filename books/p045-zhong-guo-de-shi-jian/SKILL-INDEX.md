@@ -3,7 +3,7 @@
 - 源稿：`克里斯蒂安·沃尔夫《中国的实践哲学》Y.md`
 - 原著：Christian Wolff, *Oratio de Sinarum philosophia practica*（1721年哈勒大学演讲；1726年刊行并附作者注释）
 - 校勘对照：Michael Albrecht 编校，Felix Meiner，1985，拉丁文—德文对照版
-- 当前有效卡片：64
+- 当前有效卡片：65
 - 旧版 10 张泛化卡已退役，不计入当前索引。
 
 | # | Skill | 名称 | 何时用 |
@@ -72,6 +72,7 @@
 | 62 | `cangjie-p045-2026-governance-model-transfer` | 跨文化治理模式的可迁移性与制度适配审查 | 借鉴其他文化或历史治理模式时，区分规范目标、制度机制、文化条件、权力约束和迁移成本。 |
 | 63 | `cangjie-p045-2026-memory-reason-intention-maintenance` | 道德意向的记忆—理性维持机制 | 将行动决意的持续执行拆为理由形成、意向确立、记忆保持、情境提醒和行动坚持。 |
 | 64 | `cangjie-p045-2026-higher-lower-faculties` | 心灵高低能力与德性行动机制区分 | 区分感受、想象、感性欲求与知性、理性、自由意志，分析外部监督型习惯与自主德性行动的差别。 |
+| 65 | `cangjie-p045-2026-education-access-selection` | 教育分流中的能力选拔与身份排斥审查 | 评估分层教育时，区分身份门槛、能力标准、准备资源和实际社会流动机会。 |
 
 ## 使用约束
 
