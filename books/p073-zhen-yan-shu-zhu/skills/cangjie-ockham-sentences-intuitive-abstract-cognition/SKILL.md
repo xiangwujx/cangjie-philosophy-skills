@@ -111,7 +111,7 @@ Reportatio II, q.17（OTh V, pp.382–394，特别是pp.387–389）讨论反思
 奥卡姆分析感性记忆时，区分感性直觉认识、第一抽象活动和后续抽象活动：
 
 1. 外部对象与身体感觉器官共同引发感性直觉认识。
-2. 感性直觉认识与想象能力（*potentia phantastica*）作为部分原因，共同产生第一抽象活动。此时外部对象是该活动的间接原因，即“原因的原因”，而不是该第一抽象活动的直接部分原因（OTh VI, p.123）。
+2. 感性直觉认识与想象能力（*potentia phantastica*）是第一抽象活动的两个部分原因，并与上帝共同构成足以产生该活动的原因体系。外部对象在自然秩序中引发感性直觉认识，因此是第一抽象活动的间接原因（“原因的原因”），而不是该第一抽象活动本身的直接部分原因（OTh VI, p.123）。
 3. 第一抽象活动在想象能力中产生习性。
 4. 当外部对象及原先直觉认识不再存在时，习性与想象能力仍可作为部分原因，并与上帝的因果作用共同产生后续抽象活动，使主体再次以该对象为认知对象（OTh VI, pp.120–125）。
 5. 后续抽象活动构成对过去对象的感性记忆；习性不是被回忆的对象，而是使后续活动成为可能的倾向性原因。
@@ -232,10 +232,10 @@ Perler对习性机制的解释强调，习性传递的是意向结构，不是�
 
 ## 审计信息
 
-- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, qq.12–14, qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14。
-- **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967) 与 II (1970)。
+- **原著文本**：Ordinatio I, Prologus q.1；I, distinctio III, qq.5–8；I, distinctio XXVII, q.3；Reportatio II, q.6、qq.12–14、qq.16–17；Reportatio III, qq.2–3；Reportatio IV, qq.2, 14。
+- **底本**：Guillelmi de Ockham, *Opera Theologica* I (1967)、II (1970)、IV (1979)、V (1981)、VI (1982)、VII (1984)。
 - **英译辅助**：Peter L. P. Simpson, *The Ordinatio of the Venerable Inceptor, William of Ockham: Prologue*，2021，2025年修订说明；译者提示仍可能存在错误。
 - **拉丁文本**：OTh II扫描本OCR；关键段落需回看扫描页。
 - **补充英译与研究**：Robert Pasnau, *Theories of Cognition in the Later Middle Ages* (1997), pp.220–244, 对应OTh IV, pp.230–258；Martin Pickavé, “Peter Auriol and William of Ockham on a Medieval Version of the Argument from Illusion,” *The Language of Thought in Late Medieval Philosophy* (2017), pp.183–200，逐项引述OTh IV, pp.244–251的拉丁文。
-- **补充来源**：Lydia Deni Gamboa, “La teoría de Ockham sobre la cognición sensitiva y la racionalidad animal no-humana,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，尤其pp.55–57、64–65，逐段引述Reportatio III, q.3, OTh VI, pp.106–112、120–125、128–129；R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；J. Schierbaum, “Ockham on Memory and Double Intentionality,” *Topoi* 40 (2021), 引述Reportatio IV, q.14, OTh VII, pp.295–298及310–311。
+- **补充来源**：Lydia Deni Gamboa, “La teoría de Ockham sobre la cognición sensitiva y la racionalidad animal no-humana,” *Revista Española de Filosofía Medieval* 26/2 (2019), pp.49–67，尤其pp.55–57、64–65，逐段引述Reportatio III, q.3, OTh VI, pp.106–112、120–125、128–129；Sonja Schierbaum, “Ockham on Awareness of One’s Acts: A Way Out of the Circle,” *Society and Politics* 12/2(24) (2018), pp.15–17，尤其p.16 n.39，引用Reportatio II, q.6, OTh V, pp.88–89；R. J. Kilcullen, “Week 10: Ockham’s Theory of Knowledge,” 对OTh V q.12–13的结构性说明；Peter King关于Ockham个别思维因果理论的研究引述OTh V, pp.287、295–296；Philotheus Boehner, “The Notitia Intuitiva of Non-existents according to William Ockham,” 对Reportatio II, qq.14–15作批判性校勘；Marilyn McCord Adams, “Was Ockham a Humean about Efficient Causality?” 引述q.16的天使观察思想实验；Susan Brower-Toland, “Ockham on the Scope and Limits of Consciousness,” *Vivarium* 52 (2014), pp.197–219，讨论q.17, OTh V, pp.387–389及意识的高阶认知结构；Franciscus E. Kelley and Girardus I. Etzkorn, eds., *Opera Theologica* VI (1982), qq.2–3, pp.44–129；OTh VI序论对三问在第二卷手稿与第三卷批判版之间的卷次迁移作出说明；Dominik Perler, “Ockham on Memory and Double Intentionality,” *Topoi* 41 (2022), pp.133–142，引用Reportatio IV, q.14, OTh VII, pp.292、295–298、310–312。
 - **记忆理论补充研究**：Dominik Perler, “Ockham on Memory and Double Intentionality,” *Topoi* 41 (2022), pp.133–142，DOI: 10.1007/s11245-020-09728-9；尤其引用OTh VII, pp.292、295–298、310–312。Perler的“双重意向性”是研究者的解释框架，不能直接写成奥卡姆自己的术语。\n- **重蒸馏日期**：2026-12-30。
