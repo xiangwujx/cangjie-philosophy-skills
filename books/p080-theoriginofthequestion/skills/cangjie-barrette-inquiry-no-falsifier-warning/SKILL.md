@@ -4,6 +4,8 @@ description: |
   当你提出一个覆盖面很大的命题（「这本质上就是……」「我们这套方法是根本性的」），而无法说出什么情况会推翻它时使用：自设至少两条反证条件，若设不出即缩减命题范围；判据是「两条反证条件＋一句范围缩减」。适用于提出理论、写立项创新点、推销方法论、评估他人主张。不适用于不可反驳的定义性约定（按约定）。英文触发: name what would refute you.
 source_book: 安德鲁·巴雷特《追问的起源》
 source_chapter: 6 三处结构问题；7 一；反方一
+method_type: project_tool
+evidence_level: secondary_analysis_or_project_design
 tags: [barrette, argument, cangjie]
 related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barrette-inquiry-wide-category-trap, cangjie-barrette-inquiry-reconstruct-not-original]
 ---
@@ -64,3 +66,8 @@ related_skills: [cangjie-barrette-inquiry-three-part-inquiry-check, cangjie-barr
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：安德鲁·巴雷特《追问的起源》（解析稿：安德鲁·巴雷特《The Origin of the Question》LY.md）
 - **蒸馏日期**：2026-12-23。
+
+
+## 归属说明
+
+本卡属于项目级批判、归属或边界审查工具，不是已核实的Barrette原著操作方法。其论据来自旧解析稿、外部批评或本项目的现代应用设计；在取得2026年图书正文前，不得将其归为作者原文方法。
