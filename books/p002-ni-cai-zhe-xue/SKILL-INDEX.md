@@ -5,13 +5,13 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-nietzsche-genealogical-tracing` | 道德规范的历史生成分析：环境、群体与持久化 | 当一条规范被说成「天经地义」「自古以来」时使用：先问它的来路与服务对象，再谈它是否成立；三问是——起源于何种生命类型（强 |
-| 2 | `cangjie-nietzsche-perspectival-switching` | 多侧面经验校验：让不同观察相互纠错 | 当讨论陷入「我是对的」的死结时使用：任何判断都出自某个视角，故先换视角再看争点；做法是四步：写出己方视角及其利益位置→强 |
-| 3 | `cangjie-nietzsche-life-affirmation-criterion` | 生命与力量评估：收益、代价和底线 | 当在「对不对」「值不值」之间反复纠结时使用：改用一把问题式尺子——这个选择是增强还是消耗我的力量、拓展还是收缩我的可能； |
-| 4 | `cangjie-nietzsche-ressentiment-detector` | 反应性道德批评自检：区分诉求与报复 | 当批评、义愤或道德优越感来得很顺时使用：区分两种动力——主动肯定自身（我是好的，故你不合我的标准）与反应性否定（你坏，故 |
-| 5 | `cangjie-nietzsche-eternal-recurrence-test` | 永恒轮回双层辨析：宇宙论主张与生命肯定功能 | 当要判断某个选择是否真出于自己的意愿时使用：设想此生（含此选择的一切后果）将原样无限重复，你是否仍然肯定它；这不是宇宙学 |
-| 6 | `cangjie-nietzsche-amor-fati-practice` | 命运之爱：必然性的肯定及其实践边界 | 当遇到不可更改的损失、疾病、失败而反复追问「为什么是我」时使用：不被动接受，也不美化，而是问「这件事要求我成为什么、暴露 |
-| 7 | `cangjie-nietzsche-master-slave-morality-read` | 主人道德与奴隶道德：群体处境与价值重估 | 当要判断一套道德话语的性质时使用：看它的句法顺序——先肯定自身再划出他者（我是好的，故你不合我标准），还是先否定他者再证 |
-| 8 | `cangjie-nietzsche-will-to-power-unfalsifiable-guard` | 权力意志的解释增量审查：概念改名还是机制说明 | 当某个概念开始解释一切（权力、利益、人性、流量）时使用：能解释全部的理论等于没有解释力；做法是四步：列出该词已解释的三类 |
-| 9 | `cangjie-nietzsche-ascetic-ideal-paradox` | 禁欲动因辨析：恐惧、耗竭与自我约束 | 当看到某种「苦行式」做法（严格自律、清规、过度工作）被简单判为好或坏时使用：它可能既是对生命的压抑，也是枯竭者的自我保护 |
-| 10 | `cangjie-nietzsche-self-legislation-design` | 价值重估后的自我标准设计 | 当把旧标准全拆了、却陷入「那该怎么办都行」时使用：解构之后必须补上自我立法，否则只剩相对主义；做法是四步：写下已被你放弃 |
+| 1 | `cangjie-nietzsche-genealogical-tracing` | 道德规范的历史生成分析：环境、群体与持久化 | 当分析道德规范的历史形成条件、群体功能及其权威如何持久化时使用；区分 Mencken 的二手解释与现代历史分析。 |
+| 2 | `cangjie-nietzsche-perspectival-switching` | 多侧面经验校验：让不同观察相互纠错 | 当多源观察相互冲突时使用：从多个侧面观察、比较相近现象，并用独立观察者校正误差；不等同于透视主义。 |
+| 3 | `cangjie-nietzsche-life-affirmation-criterion` | 生命与力量评估：收益、代价和底线 | 当评估选择的能力收益、代价、风险及他人影响时使用；“力量增长”只是一个评估维度，不自动构成道德正当性。 |
+| 4 | `cangjie-nietzsche-ressentiment-detector` | 反应性道德批评自检：区分诉求与报复 | 当检查自己的道德批评是否混入报复或自我抬高时使用；不得用它否定受害者申诉或正当追责。 |
+| 5 | `cangjie-nietzsche-eternal-recurrence-test` | 永恒轮回双层辨析：宇宙论主张与生命肯定功能 | 当解释永恒轮回时使用：区分宇宙循环假说与生命肯定功能；个人决策试炼属于现代应用。 |
+| 6 | `cangjie-nietzsche-amor-fati-practice` | 命运之爱：必然性的肯定及其实践边界 | 当讨论 amor fati 时使用：区分对必然事实的肯定与对苦难的美化；日记和行动练习属于现代应用。 |
+| 7 | `cangjie-nietzsche-master-slave-morality-read` | 主人道德与奴隶道德：群体处境与价值重估 | 当分析 Mencken 对主人道德／奴隶道德的历史解释时使用；核对群体处境与证据，避免将类型当作现实人群标签。 |
+| 8 | `cangjie-nietzsche-will-to-power-unfalsifiable-guard` | 权力意志的解释增量审查：概念改名还是机制说明 | 当检验“权力意志”是否比“意志求生”提供额外解释内容时使用；区分 Mencken 的批评与后世理论。 |
+| 9 | `cangjie-nietzsche-ascetic-ideal-paradox` | 禁欲动因辨析：恐惧、耗竭与自我约束 | 当分析禁欲行为的可能动因时使用：区分恐惧、耗竭与主动自我约束；不作临床诊断。 |
+| 10 | `cangjie-nietzsche-self-legislation-design` | 价值重估后的自我标准设计 | 当旧价值标准失效、需要形成可解释且可复核的个人行动准则时使用；这是现代应用，不是康德式自我立法。 |
