@@ -670,3 +670,23 @@ critic-absorption卡已加入该案例线索，并明确P.585—586属于1926年
 - 关系候选：徂徕虽排斥仁斋，却承认受其启发；不能把批评关系等同于无影响，也不能把影响关系等同于完整继承。
 
 **重要限制**：此矩阵完全基于对1926年版的二手研究归纳，不能作为1902年初版的事实结论。它的用途是建立逐项核验清单；只有找到1902年初版对应段落并核对三位思想家原典后，才可升级为本书结论。
+
+
+## 56. NDL Page API关键术语检索清单（待API可读时执行）
+
+为避免取得全文后再临时设计检索式，先按待核问题准备单书检索入口。所有链接均固定目标PID 754788：
+
+| 检索词 | 主要核验目标 |
+|---|---|
+| [武教小学](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E6%AD%A6%E6%95%99%E5%B0%8F%E5%AD%A6) | 第89页武士道精神定位 |
+| [吉田松陰](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%90%89%E7%94%B0%E6%9D%BE%E9%99%B0) | 素行—松阴谱系及《武教讲录》 |
+| [武教講録](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E6%AD%A6%E6%95%99%E8%AC%9B%E9%8C%B2) | 与《武教小学》的互补关系 |
+| [新渡戸](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E6%96%B0%E6%B8%A1%E6%88%B8) | 第90页对新渡户《武士道》的批评 |
+| [陽明学](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E9%99%BD%E6%98%8E%E5%AD%A6) | 第124—125页排除阳明学的论证 |
+| [王学](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E7%8E%8B%E5%AD%A6) | 第126页与王学比较的术语和上下文 |
+| [仁斎](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E4%BB%81%E6%96%8E) | 第二篇及第三篇中的仁斋—徂徕关系 |
+| [徂徠](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%BE%82%E5%BE%A0) | 第三篇徂徕及其学派的对应段落 |
+| [啓発](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%95%93%E7%99%BA) | 是否存在与1926年版P.527—528相应的影响表述 |
+| [公利公益](https://lab.ndl.go.jp/dl/api/page/search?f-book=754788&q-contents=%E5%85%AC%E5%88%A9%E5%85%AC%E7%9B%8A) | 徂徕政治伦理与公共利益概念 |
+
+这些是待调用的官方API检索链接，当前工具无法读取直接请求结果；链接存在不代表目标PID已被API全文数据集收录。检索命中后仍须核对印刷页码和扫描图像。
