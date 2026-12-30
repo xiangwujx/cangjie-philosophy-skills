@@ -40,3 +40,5 @@
 - **J. J. C. Smart《功利主义伦理学体系纲要》1973年修订版重建（10张）** → [原著重建索引](books/p003-gong-li-zhu-yi-lun-li/rebuild-1973-cambridge-edition/SKILL-INDEX.md)
 
 - **W. V. Quine《论何物存在》1948年原刊重建（9张）** → [原著重建索引](books/p004-lun-he-wu-cun-zai/rebuild-1948-original/SKILL-INDEX.md)
+
+- **W. V. Quine《语词与对象》1960年首版重建（12张）** → [原著重建索引](books/p005-yu-ci-yu-dui-xiang/rebuild-1960-original/SKILL-INDEX.md)
