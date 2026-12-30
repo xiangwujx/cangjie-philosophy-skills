@@ -533,3 +533,5 @@
 - **p008《论人的尊严》**：以Pico拉丁文原著重新蒸馏13张Skills，独立存放于 `books/p008-lun-ren-de-zun-yan/rebuild-latin-original/`。全文使用The Latin Library拉丁文转录，Brown University Pico Project及Cambridge学术版用于版本核对；两数字文本分节差异已明确记录。
 
 - **p009《伦理学原理》**：以G. E. Moore 1903年英文原著重新蒸馏14张Skills，独立存放于 `books/p009-lun-li-xue-yuan-li/rebuild-1903-original/`。全文阅读依据作者声明未作实质改动的1922年Cambridge重印本；1903年初版由馆藏记录和扫描件核验。
+
+- **p010《人类知识原理》**：以George Berkeley 1710年英文第一版文本重新蒸馏16张Skills，独立存放于 `books/p010-ren-lei-zhi-shi-yuan-li/rebuild-1710-original/`。全文依据University of Oregon Renascence Editions的1710年文本转录，并以Wikisource／Internet Archive第一版扫描核验；1734年第二版未混入。
