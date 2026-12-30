@@ -104,7 +104,7 @@
 | 96 | 威廉·文德尔班《哲学史》 | 6 张（整合重组；原著核验与应用验收完成，已结案） | `books/p074-zhe-xue-shi-jiao-cheng/` |
 | 97 | 威廉·狄尔泰《人文科学导论》 | 6 张（原著重蒸馏与应用验收完成，已结案） | `books/p075-ren-wen-ke-xue-dao-lun/` |
 | 98 | 威廉·詹姆斯《实用主义》 | 6 张（原著重蒸馏与应用验收完成，已结案） | `books/p076-shi-yong-zhu-yi/` |
-| 99 | 孔子及其门人《论语》 | 15 张 | `books/p077-lun-yu/` |
+| 99 | 孔子及其门人《论语》 | 6 张（原典重蒸馏，应用验收中） | `books/p077-lun-yu/` |
 | 100 | 孙周兴《数字存在论》 | 14 张 | `books/p078-shu-zi-cun-zai-lun/` |
 | 101 | 孟子《孟子》 | 14 张 | `books/p079-meng-zi/` |
 | 102 | 安德鲁·巴雷特《The Origin of the Question》 | 14 张 | `books/p080-theoriginofthequestion/` |
