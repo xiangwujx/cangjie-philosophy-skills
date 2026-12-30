@@ -50,7 +50,7 @@ related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kog
 
 ### 使用纪律
 
-- R 段为解析稿对结语与第4节的转述。
+- R 段为解析稿对结语与旧解析稿的转述，章节锚点当前不可复核。
 - 三问须逐条答。
 - 强度判定须给理由。
 
@@ -61,7 +61,7 @@ related_skills: [cangjie-inoue-kogaku-negative-coalition-test, cangjie-inoue-kog
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：旧解析稿章节锚点不可复核；R/S段相关内容仅为待核假设，不构成原著证据。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **分析对象**：井上哲次郎《日本古学派之哲学》1902年初版。
