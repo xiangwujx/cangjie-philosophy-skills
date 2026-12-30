@@ -13,6 +13,9 @@
 - 西南大学中希文明互鉴中心2025年12月19日讲座纪要《人文科学的危机与希望》：<https://chinesekelkip.swu.edu.cn/info/1060/1497.htm>
 - 清华大学方塘论坛孙周兴《重新定调：未来预感与未来责任》发言整理稿：<https://fangtang.tsinghua.edu.cn/zh/articles/research/ai-philosophy-and-humanities/future-anticipation-responsibility/>
 - 中国人民大学哲学社会科学预印本平台2025年10月会议回顾：<https://msysj.zsyyb.cn/newsdetail.htm?id=10763>
+- 广州图书馆馆藏检索结果（显示在馆3册及“快递借书”入口，跨境服务条件未核实）：<https://resource4.gzlib.gov.cn/opac/search?q=%E5%AD%99%E5%91%A8%E5%85%B4%E8%91%97&searchWay=author>
+- 清华大学方塘论坛孙周兴《重新定调：未来预感与未来责任》发言整理稿：<https://fangtang.tsinghua.edu.cn/zh/articles/research/ai-philosophy-and-humanities/future-anticipation-responsibility/>
+- 中国人民大学哲学社会科学预印本平台2025年10月会议回顾：<https://msysj.zsyyb.cn/newsdetail.htm?id=10763>
 - 作者较早的概念探索（2024）：<https://www.aisixiang.com/data/153299.html>
 - 原书目录与自序节选：<https://www.megbook.com.hk/mall/detail.jsp?proID=4272502>
 - 核心 Skill：5 项（原有14张重组）
@@ -44,7 +47,7 @@
 |---|---|---|---|
 | 第一章 | 数字存在与形式科学的起源 | 区分数字、数据、信息；追问古希腊形式科学、数字本质与存在确信 | 谱系审查；概念边界 |
 | 第二章 | 从数之学到普遍数学 | 从古代科学到现代科学，检视伽利略、牛顿、笛卡尔及现代技术中数学与实验的共构 | 谱系审查；历史因果 |
-| 第三章 | 数字存在的规定性 | 以时间、思维、数制、逻辑和原子/比特等转变刻画数字存在的规定 | 数字中介影响审计；三级诊断 |
+| 第三章 | 数字存在的规定性 | 以时间、思维、数制、逻辑和原子/比特等转变刻画数字存在的规定；作者方塘论坛发言整理稿进一步解释记忆/预感文明与非线性时间 | 数字存在谱系审查；数字中介影响审计；三级诊断 |
 | 第四章 | 数字存在的意义和效应 | 从普遍算法到超级智能，讨论具身/数字二重性、数据主义与存在离弃状态、生命算法化问题 | 具身—数字解释边界；数字中介影响审计 |
 | 结语 | 数字技术时代，如何保卫个体自由 | 分析自由双重冲击、数字末人、技术集置统治与自由的双重超越 | 三级诊断；影响审计；规范评价 |
 
