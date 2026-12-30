@@ -958,22 +958,12 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Internet Archive, OTh V (1981), item venerabilisincep0005will（馆藏记录标注access-restricted）。
 
-### q.4–5：不可分辨者同一性原则的必然性受到质疑（仅有旧版引文线索）
+### 旧版Reportatio IV, q.4N与q.5：不可分辨者同一性原则的必然性受到质疑（批判版位置需校准）
 
 Peter Geach在“Primitive Thisness and Primitive Identity”（*The Journal of Philosophy* 76/1, 1979, p.14, n.17）指出，奥卡姆否认“不可分辨者同一性”是必然真理，所引出处为里昂1494–1496年《Opera Plurima》中的Reportatio IV, q.4N与q.5。该线索提示：不能仅凭两个个体在全部可述性质上不可分辨，就把数值同一性当作必然结论；还需区分性质不可分辨、空间/时间位置与个体数值同一。
 
-方法处置：暂列为q.4–5的候选辨析问题，不新增Skill，也不直接并入现有个体化Skill。Geach所引的是里昂旧版问次标记“q.4N、q.5”，尚未与OTh VII批判版的具体页码、段落和手稿异文完成对应；在完成对应前，不将其作为OTh VII原文已核实的结论。它与上一节qq.3–5中“神圣债务依赖设定秩序”的引文属于不同论证线索，不能混为一谈。
+但该引文使用里昂旧版编号，不能直接对应为OTh VII的q.4、q.5。OTh VI序论所列阿维尼翁审查条目对照表显示，旧版IV, q.4N被定位到批判版OTh VII, q.6；旧版q.5的对应标记涉及q.7（具体异文标识尚须回看该表和旧版版面确认）。因此，这条线索应回到已审计的OTh VII q.6以及待核的q.7，而不能留在q.4–5名下。
 
-来源：Peter Geach, “Primitive Thisness and Primitive Identity,” *The Journal of Philosophy* 76/1 (1979), p.14, n.17；所引旧版：*Opera Plurima* (Lyon, 1494–1496), Reportatio IV, q.4N and q.5。
+方法处置：暂作为q.6/q.7的旧版文本线索，不新增Skill，也不直接并入现有个体化Skill。需进一步核对Geach所引旧版段落与OTh VII q.6–7的对应内容，确认奥卡姆究竟否认何种形式的不可分辨者同一性，以及论证是否涉及空间/时间区分或圣体中的实体/部分关系。
 
-## 60. OTh VI qq.2–4与OTh V Book II编号：感官认知问题的跨卷迁移
-
-OTh VI（1982）序论“De loco debito trium quaestionum de speciebus sensibilibus et de distinctione potentiarum sensitivarum”明确指出，现编第三卷qq.2、3、4在里昂1495年版中分别被列为第二卷qq.18、17、26；不同手稿又分别编号为qq.26–28、qq.18/17/26、qq.25/24/26或qq.23–25。三问主题依次涉及：可感对象是否在媒介中印入种象；种象是否产生于感性能力或器官；感性能力是否与灵魂及彼此现实有别。
-
-编辑者综合手稿位置、奥卡姆在其他问题中的前后指引及阿维尼翁审查材料，最终将三问编入OTh VI（Reportatio III）qq.2–4。故本项目应以批判版的OTh VI qq.2–4作为正式原典锚点；里昂版及手稿中的第二卷编号只作为文本迁移史记录，不能再把这些内容当作OTh V未处理的qq.17–18、qq.21–24重复审计。
-
-这也解释了为何旧版编号、Boehner早期手稿清单与1981/1982年批判版的卷次编排不能简单一一对应。Boehner 1958年列出的Book II原始问次范围（含qq.21–24）是手稿传统层面的清单；1982年编辑者已对三项感官认知问题作跨卷编排。尚未逐项映射的旧编号不作为当前批判版的缺失问次。
-
-方法处置：已在OTh VI q.3审计的感性记忆、器官印痕与内在习性，以及q.4的感觉能力区分，均保持现有Skill归属；本节不新增Skill，只用于校准文本范围和防止跨卷重复计数。
-
-来源：Guillelmi de Ockham, *Quaestiones in librum tertium Sententiarum (Reportatio)*, OTh VI (1982), *Introductio*, pp.10*–14*，尤其pp.10*–13*；Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6。
+来源：Peter Geach, “Primitive Thisness and Primitive Identity,” *The Journal of Philosophy* 76/1 (1979), p.14, n.17；OTh VI (1982), *Introductio*, pp.13*–14*的审查条目对照表；旧版：*Opera Plurima* (Lyon, 1494–1496), Reportatio IV, q.4N and q.5。
