@@ -1183,3 +1183,31 @@ https://0a2b3c.sakura.ne.jp/takahara-saito.pdf
 - 第8章：pp.341、347–352。
 
 是否可以复制这些页，仍须通过NDL书目页面实际申请流程确认。页码定位不计入原著正文可得页数。
+
+
+## Lauderdale原始文本与Malm论文全文获取（2026-12-31）
+
+### Lauderdale
+
+James Maitland, Earl of Lauderdale, *An Inquiry into the Nature and Origin of Public Wealth, and into the Means and Causes of Its Increase*。
+
+- 1804年第一版，东京大学经济学图书馆数字档案确认馆藏及在线PDF图像入口，索书号1:580/1b，资料ID 5513438373：
+  https://da.dl.itc.u-tokyo.ac.jp/portal/en/assets/2908260e0dc3abda2412b7c3cb2134b3
+- 东京大学档案页面可经“View at Engel”进入原始图像；本轮已确认元数据与在线图像入口，尚未逐页完成原版OCR/校勘。
+- 可全文检索的McMaster文本是1819年第二版（作者序言称距第一版近十四年，且没有认为原有核心学说需改变），不可误标为1804第一版：
+  https://socserv2.mcmaster.ca/~econ/ugcm/3ll3/lauderdale/InquiryNatureOriginPublicWealth.pdf
+
+1819年第二版文本明确区分：
+- public wealth：人们所欲求的有用或令人愉悦之物的丰裕；
+- individual riches：有用/令人愉悦且处于一定稀缺程度、因而具有价值的对象。
+他以水为例：水极有用，但丰裕时可能没有交换价值；人为制造水的稀缺，可能增加个人财富，却损害社会公共财富。
+
+因此Lauderdale悖论不能简化成“私人财富每次增加都必然导致公共财富下降”。更精确的命题是：公共财富与个人财富并非总量或比例上的同一概念；当稀缺性提高可交换价值时，个人财富可能增加，而社会可获得的有用物丰裕程度可能下降。
+
+这一区分为第6章概念审计提供原始理论来源；取得斋藤原书p.251–252及注释后，还需确认他是否直接引用Lauderdale、使用哪个版本、如何解释命题。
+
+### Malm
+
+Andreas Malm, “The Origins of Fossil Capital: From Water to Steam in the British Cotton Industry,” *Historical Materialism* 21(1), 2013, pp.15–68。全文：https://geosci.uchicago.edu/~moyer/GEOS24705/Readings/From_water_to_steam.pdf
+
+本轮已取得全文文本，可核查摘要、正文和脚注。Malm将蒸汽动力兴起与资本对劳动的控制联系起来，反对单纯稀缺驱动论。论文可作为斋藤第6章能源转换论证的外部原始研究来源；未取得斋藤原书相应页和脚注前，不得声称斋藤一定按Malm全文的方式引用。
