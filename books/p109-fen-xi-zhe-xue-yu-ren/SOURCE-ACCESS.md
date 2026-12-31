@@ -1320,3 +1320,34 @@ Boston University Libraries也确认ProQuest Historical Newspapers收录Boston G
 ### 37.4 本轮结论
 
 大阪大学RapidILL是目前已确认的、位于大阪地区且覆盖海外文献请求的具体服务入口。它为Boston Globe原报复制件提供了值得询问的路径，但在馆员确认报纸文章可请求之前，不能标记为已可取得。TLS三篇初刊仍需通过有授权的Gale TLS Historical Archive会话检索；RapidILL不自动解决TLS facsimile访问问题。
+
+
+## 三十八、第3章“After We've Gone”初刊全文及反事实方法归属核验（2026-12-31）
+
+### 38.1 初刊全文已直接取得
+
+- Nagel, “After You've Gone,” *The New York Review of Books*, 2014-01-09。
+- NYRB原文：https://www.nybooks.com/articles/2014/01/09/thomas-nagel-after-youve-gone/
+- OUP 2023收入版：第3章“After We've Gone”，pp.20–30。
+- OUP章节页：https://academic.oup.com/book/46791/chapter-abstract/413411497
+
+NYRB原文可连续读取，明确讨论Samuel Scheffler的 *Death and the Afterlife*，包括集体未来、当下价值、死亡、动机及未来世代的意义。OUP 2023章节摘要与原文主题相符。
+
+### 38.2 反事实思想实验的方法归属
+
+Nagel在文章开头明确指出，Scheffler使用经典哲学反事实思想实验：要理解某事物的重要性，可以设想它缺席，再观察其他哪些方面随之改变。文章以两个情境展开：
+- doomsday scenario：假设个人自然死亡后不久，地球遭灾难毁灭；
+- infertility scenario：假设人类失去生育能力，现存人口自然死亡后不再有新一代。
+
+**归属边界：** Nagel把这一方法明确归给Scheffler。Nagel在本篇中负责介绍、分析并批评Scheffler的论证，不能把反事实思想实验说成Nagel原创方法。新建Skill仅作为“Nagel在文集中介绍并评估的Scheffler方法”收录，元数据明确标注非Nagel原创。
+
+### 38.3 对原有12张Skill的意义
+
+第3章没有为原有12张卡中的某一项提供直接的方法来源，因此不据此提升其作者方法等级。它提供了一项可独立使用的哲学研究方法案例，已另建Skill：
+`cangjie-nagel-analytic-human-life-counterfactual-absence-test`。
+
+该Skill要求保留反事实设定、变化链条、对照情境和有限结论，并明确说明思想实验不自动构成经验预测。
+
+### 38.4 当前原文获取结论
+
+本篇NYRB初刊全文已取得，不需要继续通过日本高校数据库寻找这一篇文章。TLS三篇文章的原刊影像问题仍是另一项独立的访问限制，不影响本篇正文的核验。
