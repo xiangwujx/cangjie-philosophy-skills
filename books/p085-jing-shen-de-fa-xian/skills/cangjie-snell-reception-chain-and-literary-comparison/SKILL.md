@@ -98,3 +98,36 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 此案例把本卡的接受链方法反向应用于现代研究者：原诗词例→斯内尔解释→斯内尔所借用的席勒/浪漫主义美学→后世研究对其证据充分性的检验。不得把Ambühl的批评方法误归给斯内尔，也不得将斯内尔的强解释直接当作卡利马科斯原诗事实。
 
 来源：Bruno Snell, “Über das Spielerische bei Kallimachos,” *Die Entdeckung des Geistes*, 2nd ed. (1948), pp.258–263, esp. p.259 (quoted by Ambühl); 3rd ed. (1955), pp.353–370, esp. p.361 (quoted by Häußler); 4th ed. (1975), pp.244–256, esp. p.249; 9th ed. (2011), ch. XV, pp.244–256; *The Discovery of the Mind*, trans. T. G. Rosenmeyer (1953), ch. XII, pp.264–280 (eNotes excerpt); Häußler 1999, n.94; Ambühl 2007, pp.374–381.
+
+
+## 第十五章与第十六章作者正文证据更新：1953年英译本全文
+
+### 卡利马科斯“游戏性”：第十五章的早期作者正文
+
+1953年Rosenmeyer英译本第十二章“Art and Play in Callimachus”（约pp.264–280）现已通过Internet Archive完整OCR取得全文；后期德文版对应第十五章“Über das Spielerische bei Kallimachos”（2011年第九版pp.244–256）。译本章节编号、页码不可与德文版混用，尚未逐字校勘后期德文原文。
+
+作者正文明确显示：
+- 斯内尔从歌德对品达、阿那克里翁和忒奥克里托斯的理解出发，追查贺拉斯、罗马诗歌及近代巴洛克/洛可可批评传统的中介；
+- 他把希腊化诗歌概括为“后哲学时代”，强调细节、形式和学识，而非以普遍理论掌握世界；
+- 他将卡利马科斯的狭路、纤细诗风、艺术技艺、自我反讽和儿童式认真联系起来；
+- 他指出卡利马科斯表面上以游戏掩饰研究劳动，但其诗歌依赖亚历山大图书馆的学识和对旧材料的重组；
+- 他追踪卡利马科斯的学识诗学经罗马、尤其Ovid，传入文艺复兴人文主义。
+
+这使Ambühl对浪漫主义儿童观投射的批评、Häußler对παίζειν/παίγνιον原诗词例不足的质疑，可以直接对照斯内尔完整早期英译文本。不能因斯内尔确实使用儿童式天真描述，就推断卡利马科斯本人明确提出了“儿童游戏诗学”。
+
+### 阿卡迪亚：第十六章的早期作者正文
+
+1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”（约pp.281–307）也已取得完整OCR。它与后期德文第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊版、1946年收入本书版和后期德文版仍未逐句校勘。
+
+斯内尔正文直接论述：
+- “文学阿卡迪亚”由维吉尔在公元前42/41年前后创造；地理上的阿卡迪亚此前早已存在。
+- 维吉尔从波利比乌斯关于阿卡迪亚人自幼学习歌唱和组织音乐比赛的记载，结合忒奥克里托斯西西里牧歌的对唱、竞赛和牧人场景，把牧歌人物安置到阿卡迪亚。
+- 维吉尔并不追求日常生活写实，而是寻找能容纳Corydon、Alexis、Meliboeus、Tityrus等文学名字和诗意生活的精神空间。
+- 在维吉尔的阿卡迪亚中，神话与经验现实相互渗透：神与当代人物相会，空间既非纯神话也非现实地理。
+- 维吉尔对忒奥克里托斯的改写常将粗粝、戏谑或现实细节转化为柔情、哀愁和自我感伤；斯内尔以大量逐段文本比较说明这种转化。
+- 斯内尔承认现存材料无法完全排除某些主题来自已经佚失的希腊化诗歌；他也承认我们对维吉尔时代希腊文学的了解不足，不能确定维吉尔在诸神寓意化方面的全部来源。
+- 罗马诗人使用希腊神祇和神话名称创造诗意空间；这些名称不再主要作为真实宗教对象，而转为文学传统和精神景观的构成要素。
+
+因此，本卡的阿卡迪亚案例已从“只有1944年论文元数据和片段”升级为“1953年早期英译本完整章节可读”；但1944年原论文和后期德文定型版仍需独立核对，不能宣称各版全文相同。
+
+来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.12, pp.264–280; ch.13, pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mappings: ch. XV, pp.244–256; ch. XVI, pp.257–274 (2011 9th ed.). See SOURCE-AUDIT §§67–68.
