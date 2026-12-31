@@ -154,3 +154,19 @@ https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-014/html
 ### 第12章补充：范例与相似性识别
 
 除disciplinary matrix三个核心要素外，第12章pp.303–307进一步说明，学生可能读懂教科书却仍无法解决新问题，因为尚未学会把新问题看作与既有范例相似；相似性识别在许多情况下先于能够明确陈述判断标准。这是“范例训练”Skill的直接依据。
+
+
+## 6. 全球数字资源补充检索（2026-12-31）
+
+已追加检查Google Books、HathiTrust、JSTOR和Internet Archive：
+
+- Google Books 1977版记录确认作者、出版社、366页及完整目录，但当前检索结果没有提供可连续阅读的全文预览：
+  - https://books.google.com/books?id=ByjNzh2YgMgC
+  - https://books.google.com/books?id=ku6zQgAACAAJ
+- Google Books 2011电子版记录确认电子版ISBN 9780226217239及392页，但当前页面没有显示完整预览：
+  - https://books.google.com/books?id=xvRJCgAAQBAJ
+- HathiTrust和JSTOR按精确书名、作者和年份检索，未发现可公开阅读全文的记录。
+- Internet Archive/Open Library记录存在，但网页工具未能进入该项目的实际借阅界面；尚不能确认受控数字借阅是否可用。
+- University of Chicago Press / De Gruyter仍是可确认的正规数字获取路径；章节正文需要购买或机构授权。
+
+**当前结论：** 尚未找到可确认对公众合法开放、可连续阅读的1977年全书数字全文。出版社Preface公开，其他章节须授权。第三方扫描件虽可读取全书，但版权页标注©1977 University of Chicago Press、All rights reserved，托管方未出示许可证明，故只能作为内部辅助核对材料，不计为合法开放全文。
