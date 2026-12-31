@@ -252,5 +252,5 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 
 ## 第九章与第十七章原始来源状态更新
 
-- **第九章**：原始论文“ H o m e r und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”发表于1952年 *Varia Variorum*，pp.2–12；1955年第三版收入本书时为修订文本，pp.203–217。Liebermann 2025年全文对Snell“神话性过去”概念提出适用范围批评。1952原文和1955修订章全文仍未取得。详见SOURCE-AUDIT第79节。
+- **第九章**：原始论文“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”发表于1952年 *Varia Variorum*，pp.2–12；1955年第三版收入本书时为修订文本，pp.203–217。Liebermann 2025年全文对Snell“神话性过去”概念提出适用范围批评。1952原文和1955修订章全文仍未取得。详见SOURCE-AUDIT第79节。
 - **第十七章**：1951年独立演说的汉堡大学官方PDF端点已定位，但正文未能提取；该演说不能替代本书第十七章。详见SOURCE-AUDIT第80节。
