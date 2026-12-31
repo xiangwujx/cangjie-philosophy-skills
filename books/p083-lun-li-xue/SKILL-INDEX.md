@@ -1,7 +1,9 @@
 # 巴鲁赫·斯宾诺莎《伦理学》 · Skill 索引
 
 - 原典：*Ethica ordine geometrico demonstrata*（1677，拉丁文）
-- 主文本：CNR数字文本，据Gebhardt校勘版；初版影印本作对照
+- 主要批判版：Akkerman–Steenbakkers 2020《Œuvres IV: Ethica/Éthique》；以1677 *Opera Posthuma*为copy text，系统对照荷兰译本与梵蒂冈抄本
+- 检索文本：CNR数字文本，据Gebhardt 1925/1972版，仅作定位与历史对照
+- 初版见证：1677年 *Opera Posthuma* 原本823页，Wolfenbüttel HAB Ac.343；另有Vat. lat.12838（1674/75抄本）
 - 当前Skill数：11
 - 归属：7项原著概念/方法的可操作化，4项项目级解释与批判工具；具体归属以各Skill的method_origin字段为准
 
@@ -29,3 +31,5 @@
 - 原著论证与项目级操作化分开。
 - 外部批判工具不得归为斯宾诺莎本人提出的方法。
 - 相近方法合并，不为凑数保留重复卡。
+
+- 第二轮文本校勘：II P39、III P30 Schol.、IV P9 Schol.、IV P12 Cor. dem.、IV P66五处关键问题已纳入对应Skill边界和来源审计。
