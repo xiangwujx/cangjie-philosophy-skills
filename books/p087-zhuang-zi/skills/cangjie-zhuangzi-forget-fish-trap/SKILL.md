@@ -5,7 +5,7 @@ description: |
 source_book: 庄周《庄子》
 source_chapter: 外物篇；四·概念（得意忘言）；五·Q3
 tags: [zhuangzi, tool, cangjie]
-related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-skill-to-dao, cangjie-zhuangzi-dao-shu-splits]
+related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-carve-at-joints, cangjie-zhuangzi-dao-shu-splits]
 ---
 
 # 工具用完就该放下：给它标个弃用条件
@@ -54,7 +54,7 @@ related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-s
 ## 相关 Skills
 
 - `cangjie-zhuangzi-self-referential-tolerance`
-- `cangjie-zhuangzi-skill-to-dao`
+- `cangjie-zhuangzi-carve-at-joints`
 - `cangjie-zhuangzi-dao-shu-splits`
 
 ## 审计信息
