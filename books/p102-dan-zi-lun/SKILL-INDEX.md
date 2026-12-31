@@ -5,20 +5,20 @@
 - 工作底本：C. I. Gerhardt, *Die philosophischen Schriften von G. W. Leibniz*, vol. VI (1885), pp. 607–623，法文§§1—90。
 - 原著获取与版本边界：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 原著对照审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
-- 作者方法 Skills：6张。
+- 原著方法核心：2张（不可分辨者同一、充足理由与偶然系列）。
+- 理论重建 Skills：4张（本体论区分、内部结构模型、前定和谐模型、神义论论证）。
+- 全部 Skills：6张；不将理论命题或解释模型一概计作莱布尼茨亲自提出的操作方法。
 - 项目级迁移工具与误用边界：7项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法卡。
 - 统一格式：RIA++。
 
-## 作者方法 Skills
+## 原著方法核心与理论重建 Skills
 
-| # | Skill | 名称 | 何时用 |
-|---:|---|---|---|
-| 1 | `cangjie-leibniz-monadology-simple-vs-infinite-divisibility` | 单纯实体与无限可分的物质：区分两个本体论层级 | 分析单子、复合物和自然自动机时，区分非广延的单纯实体与无限可分的物质身体。 |
-| 2 | `cangjie-leibniz-monadology-monad-internal-principle` | 单子的内在原则：知觉、欲求、记忆与理性 | 重建单子如何从内部发生变化，并区分知觉、欲求、记忆和理性反省。 |
-| 3 | `cangjie-leibniz-monadology-identity-of-indiscernibles` | 不可分辨者同一：检验个体差异是否真实 | 讨论两个实体是否真正不同，检查其内在规定和个体化根据。 |
-| 4 | `cangjie-leibniz-monadology-sufficient-reason-regress` | 充分理由与偶然系列：不要把操作性停车线冒充终极解释 | 重建偶然事实、理由链、无限回溯与必然实体之间的论证。 |
-| 5 | `cangjie-leibniz-monadology-preestablished-harmony-models` | 前定和谐：比较心身协调的三种解释模型 | 比较物理影响、偶因论与前定和谐，分析莱布尼茨如何解释心身及单子间的协调。 |
-| 6 | `cangjie-leibniz-monadology-best-world-theodicy` | 最佳可能世界：重建整体完善性与局部恶的神义论论证 | 研究最佳可能世界、局部恶、自然王国与恩典王国之间的神学论证。 |
+| 1 | `cangjie-leibniz-monadology-simple-vs-infinite-divisibility` | 理论重建 | 单纯实体与无限可分的物质：区分两个本体论层级 | 分析单子、复合物和自然自动机时，区分非广延的单纯实体与无限可分的物质身体。 |
+| 2 | `cangjie-leibniz-monadology-monad-internal-principle` | 理论重建 | 单子的内在原则：知觉、欲求、记忆与理性 | 重建单子如何从内部发生变化，并区分知觉、欲求、记忆和理性反省。 |
+| 3 | `cangjie-leibniz-monadology-identity-of-indiscernibles` | 原著方法核心 | 不可分辨者同一：检验个体差异是否真实 | 讨论两个实体是否真正不同，检查其内在规定和个体化根据。 |
+| 4 | `cangjie-leibniz-monadology-sufficient-reason-regress` | 原著方法核心 | 充分理由与偶然系列：不要把操作性停车线冒充终极解释 | 重建偶然事实、理由链、无限回溯与必然实体之间的论证。 |
+| 5 | `cangjie-leibniz-monadology-preestablished-harmony-models` | 理论重建 | 前定和谐：比较心身协调的三种解释模型 | 比较物理影响、偶因论与前定和谐，分析莱布尼茨如何解释心身及单子间的协调。 |
+| 6 | `cangjie-leibniz-monadology-best-world-theodicy` | 理论重建 | 最佳可能世界：重建整体完善性与局部恶的神义论论证 | 研究最佳可能世界、局部恶、自然王国与恩典王国之间的神学论证。 |
 
 ## 项目级迁移工具与误用边界
 
