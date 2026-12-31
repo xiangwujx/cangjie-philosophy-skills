@@ -220,3 +220,58 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 4. 第15、16、17、18章：Kahneman、Greene、Modular Morality、Fictions and Ideals。
 5. 第19、21章：The Core of Mind and Cosmos、Is Metaphysics Possible?
 - 检索到的早期文章必须与OUP 2023样读/章节摘要比对；文章标题相同不等于文本完全相同。
+
+
+## 九、第二轮早期文章追踪结果
+
+### 9.1 第14章：Scanlon on the Reality of Reasons（pp.141–154）
+
+- OUP章节摘要可读，确认讨论Scanlon的规范性理由、Reasons Fundamentalism、表达主义及反思平衡。
+- 书内Acknowledgments确认早期版本发表于 *The New York Review of Books*, 2014-10-09；NYU官方CV确认该日Nagel评论对象为T. M. Scanlon, *Being Realistic about Reasons*。
+- OUP章节摘要：https://academic.oup.com/book/46791/chapter-abstract/413412884
+- NYRB早期版本入口：https://www.nybooks.com/articles/2014/10/09/scanlon-reality-reasons/
+- 尚未取得NYRB全文可确认公开访问。
+
+### 9.2 第17章：Modular Morality（pp.178–190）
+
+- OUP章节摘要可读，确认本章讨论Jonathan Haidt的道德基础理论、进化心理学、群体选择，以及Michael Rosen关于尊严与康德哲学的讨论。
+- 书内Acknowledgments确认早期版本发表于 *The New York Review of Books*, 2012-12-06。
+- OUP章节摘要：https://oup.silverchair-cdn.com/book-minimal/46791/chapter-minimal/413413468
+- 搜索出现Scribd整书镜像包含本章正文，但授权链无法确认，按既定标准排除，不打开、不引用、不将其视为底本。
+- 尚未取得NYRB原文全文可确认公开访问。
+
+### 9.3 第18章：Fictions and Ideals（pp.191–202）
+
+- OUP章节摘要可读，确认讨论Kwame Anthony Appiah的理想化理论、Hans Vaihinger的“虚构”、决策理论、反规范性理想化及移民政策。
+- 书内Acknowledgments确认早期版本发表于 *The New York Review of Books*, 2018-04-05。
+- OUP章节摘要：https://oup.silverchair-cdn.com/book-minimal/46791/chapter-minimal/413413682
+- NYRB早期版本入口：https://www.nybooks.com/articles/2018/04/05/fictions-and-ideals/
+- 尚未取得NYRB全文可确认公开访问。
+
+### 9.4 第19章：The Core of Mind and Cosmos（pp.205–207）
+
+- 书内Acknowledgments确认早期版本发表于 *The New York Times* Opinionator, 2013-08-18。
+- 作者原文早期公开版本可由NYT旧站归档链接定位：https://archive.nytimes.com/opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
+- 搜索结果可见全文开篇；第三方转载页面也保留了署名、日期及完整文章文本，但首选原始NYT归档页面。
+- 本章在2023年书中仅占pp.205–207，早期NYT文章可用于核对其原始论证；仍需与2023年样读PDF/章节版本比对是否有删改。
+
+### 9.5 第21章：Is Metaphysics Possible?（pp.218–227）
+
+- OUP章节摘要可读，确认讨论Barry Stroud关于形而上学可能性的论证，以及因果、必然性、价值、准实在论等问题。
+- 书内Acknowledgments确认早期版本发表于 *Times Literary Supplement*, 2011-08-12。
+- OUP章节摘要：https://academic.oup.com/book/46791/chapter-abstract/413414204
+- NYU官方CV可核验Nagel的书评/评论发表记录；本轮未取得TLS全文可确认公开访问。
+
+### 9.6 第4章：Can We Survive?（pp.31–37）
+
+- OUP章节摘要可读，确认评论Mark Johnston的*Surviving Death*，讨论生物死亡之后的存续、灵魂不朽、身体复活和心理连续性等理论。
+- 书内Acknowledgments确认早期版本发表于 *Times Literary Supplement*, 2010-06-04。
+- OUP章节摘要：https://academic.oup.com/book/46791/chapter-abstract/413411614
+- 尚未取得TLS全文可确认公开访问。
+
+### 9.7 本轮追踪结论
+
+- 已进一步锁定第4、14、17、18、19、21章的初刊出处和主题。
+- 第19章的早期NYT文章是本轮新找到的作者公开文本线索，具备进一步逐段比对价值。
+- 第14、17、18、21、4章目前仍以OUP摘要、初刊书目和二手索引为主。
+- 不明授权整书镜像不纳入原文证据。
