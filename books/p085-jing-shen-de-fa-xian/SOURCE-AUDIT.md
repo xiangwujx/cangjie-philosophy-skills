@@ -533,7 +533,7 @@ Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (Universitätsverlag 
 
 来源：Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer: Beitrag zu einer philosophischen Interpretation* (Heidelberg: Universitätsverlag Winter, 2014), contents pp. 103ff., discussion and notes citing Snell 1955, pp. 258ff., 266–267, and Carroll Moulton 1977, p.16.
 
-## 38. 第十章“劝勉德性”：文本范围确认，论证仍待原文
+## 38. 第十章“劝勉德性”：早期证据快照（已由第53节更新）
 
 第十章德文题名为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”，2011年第九版页151—177。早期目录和书目材料确认该章存在；Loy与Slawisch 2021年同行评审论文进一步概述其论证：从荷马到苏格拉底，重点考察ἀρετή与σωφροσύνη，并联系史诗、抒情诗、戏剧及希腊理性思想发展。该证据属于二级研究概述，尚未取得可核验的本章完整正文或作者逐字引文，不能据此复原具体分析步骤。不同版本章节编号存在变化（1946年初版为第七章，2011年第九版为第十章）。不新增Skill。
 
@@ -664,3 +664,17 @@ Loy与Slawisch 2021年同行评审论文在第10页将《精神的发现》描�
 论证轮廓仍以二级研究概述为限：从荷马到苏格拉底，围绕ἀρετή、σωφροσύνη及史诗—抒情诗—戏剧的历史变化展开。应把斯内尔的文本分析与Loy、Slawisch对斯内尔进步叙事的学术史定位分开；不得把Loy与Slawisch自身的词汇计量方法归给斯内尔。本章完整正文仍未取得，不新增Skill。
 
 来源：Michael Loy and Anja Slawisch, “Shedding light on the matter,” *Journal of Greek Archaeology* 6 (2021), pp.166–199, esp. p.175–176 / PDF pp.9–10; H. C. de Lima Vaz, “Ética e justiça: reflexões filosóficas no seminário CES 23/75,” *Síntese Nova Fase* 23, no.75 (1996), p.452 n.26; *Die Entdeckung des Geistes*, 9th ed. (2011), ch. X, pp.151–177.
+
+
+
+## 53. 第十章“劝勉德性”：取得斯内尔第172–173页的直接原文转引
+
+Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024)第405–406页直接转引斯内尔《劝勉德性》2011年第九版pp.172–173的德文原文，证据比此前Loy与Slawisch的论证概述更具体。斯内尔明确区分θέλειν与βούλεσθαι：θέλειν表示“bereit sein, offen für etwas”（准备好、对某事开放），对应主观的准备/自愿倾向，不必包含明确决断；βούλεσθαι表示把某对象作为值得追求之物放在眼前，接近愿望或计划（与βουλή相关），但也不等于现代意义上主体主动向对象持续趋近的“意志”。斯内尔认为二者均不能直接对应现代“意志”概念，也不能直接对应苏格拉底所讨论的道德决断。随后他借亚里士多德的προαίρεσις（选择，Wahl）说明行动的道德焦点：在两种可能性之间选择善，而非现代意义的“善良意志”。
+
+Mishliborsky还转引斯内尔对苏格拉底的论述：若善就是有用，苏格拉底所说的并非个人眼前利益（那只是表面利益），而是真正利益；将对善的追求集中于选择、清晰的“是/否”，使道德讨论更鲜明，也更具激进性（Snell 2011, pp.172–173）。这些是有明确页码的作者原文转引，不再只是对整章主题的概述。
+
+由此可确认本章一条可复核的语文学论证链：现代概念“意志”作为比较起点→辨析古希腊相关词项的语义和用法→区分准备/开放、对象性愿望或计划、审议与明确选择→以苏格拉底的选择概念标示历史变化。方法价值在于防止把现代心理概念直接投射到古代词汇；但不能从词项差异直接推出古代人缺乏相应心理经验或行动能力。须区分词汇、概念结构、主体经验与历史分期，并检查是否把变化压缩为单线的“意志诞生史”。
+
+本证据仍由Mishliborsky保存和引述斯内尔原文，项目端尚未取得第十章完整正文；因此证据等级提升为“作者原文逐字转引（页码可定位）”，但不标记为整章原著核验完成。不新增Skill；补强现有cangjie-snell-discovery-semantic-field卡的词汇辨析案例。
+
+来源：Bruno Snell, “Mahnung zur Tugend,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.151–177, esp. pp.172–173; Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), pp.405–406 / PDF text lines 4235–4289, DOI 10.17885/heiup.1274.
