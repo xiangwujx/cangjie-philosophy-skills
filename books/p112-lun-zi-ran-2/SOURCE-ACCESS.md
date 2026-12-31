@@ -5,7 +5,9 @@
 Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 
 - 版本：1836年第一版，最初匿名出版；作者归属为Ralph Waldo Emerson。
+- 初刊/出版时间：1836年9月；作为独立长篇论文小册子出版，不是先在期刊连载后结集。
 - 出版社：James Munroe and Company, Boston。
+- 书目状态：第一版内部存在页码状态差异，p.94有误印为92与正确编号两种状态；这是印刷状态问题，不应误判为两个不同作品版本。
 - Wikisource第一版全文（逐页校验并完成转录）：https://en.wikisource.org/wiki/Nature_(1836)
 - 第一版扫描件索引：https://en.wikisource.org/wiki/Index:Nature_(1836).djvu
 - Internet Archive原始馆藏标识：naturemunroe00emerrich
