@@ -5,9 +5,11 @@ description: |
 source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 二·2.4；六·6.1
 method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+evidence_level: project_level_tool_from_secondary_analysis
+text_layer: project_tool
 source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, evaluation, cangjie]
-related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-map-not-judge, cangjie-thilly-historico-critical-method]
+related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-map-not-judge]
 ---
 
 # 新瓶旧酒？给「新理论」做改名测试
