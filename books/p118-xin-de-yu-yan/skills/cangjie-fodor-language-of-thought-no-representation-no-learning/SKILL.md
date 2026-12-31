@@ -1,66 +1,46 @@
 ---
 name: cangjie-fodor-language-of-thought-no-representation-no-learning
 description: |
-  当有人认为「什么都能教出来」「只要训练够就能学会」时使用：查地基——学一个概念要先用已有表征去表征它；若全都要学则无穷倒退；故必有一部分是天赋的底子；判据是「地基清单＋一条不可教项」。适用于课程设计、带教、能力评估、AI 训练预期管理。不适用于须从零训练的技能项（按训练）。英文触发： something must be unlearned.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 论证五；一 层4
-tags: [fodor, learning, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-innate-floor, cangjie-fodor-language-of-thought-mentalese-not-english, cangjie-fodor-language-of-thought-capability-to-architecture]
+  分析概念学习理论时使用：检查学习者是否需要在内部表征中提出候选假设、比较实例并处理错误信息；若理论把这些能力当作既有条件，就必须解释其来源。适用于概念学习和认知发展研究。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 1, First Approximations; Chapter 3, The Structure of the Internal Code: Some Linguistic Evidence
+provenance: author_concept-learning_argument_plus_project_operationalization
+tags: [fodor, concept-learning, representation, innateness, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-innate-floor, cangjie-fodor-language-of-thought-capability-to-architecture]
 ---
 
-# 学不会一切：总得有点是不用学的
+# 概念学习预设可表达的假设空间
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与范围
 
-学习的不可能性：学习一个概念需要动用已有的表征系统去表征待学内容；若一切概念都靠学习获得，则陷入无穷倒退——故至少有一部分表征必须是天赋的（二 论证五）。
+Fodor指出，概念学习理论若没有思想语言就难以自洽。概念学习涉及对刺激进行分类、提出候选假设、处理反馈和错误信号；这些过程本身需要一定的内部表征能力。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+这一论证针对概念学习的理论结构，不能直接扩张成“所有学习都不可能在没有先在表征的情况下发生”。
 
 ## I — 方法论骨架
 
-什么都要教，就什么都教不会。
+解释概念如何被学会时，必须说明学习者如何表征候选概念、如何比较实例以及如何利用反馈；不能把这些内部能力当作无需解释的黑箱。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把该论证列为核心七条之一，并指出它是福多走向「概念天生」这一强硬结论的必由之路（二 论证五；一 层4）。
+1. 明确要解释的概念学习任务。
+2. 说明学习者需要区分哪些实例、属性和类别。
+3. 检查理论是否假定学习者能够提出候选分类或假设。
+4. 说明候选假设如何在内部表征系统中表示。
+5. 解释学习者如何利用正例、反例和错误信号修正判断。
+6. 检查理论是否把待学习的概念本身预先放入了学习者的假设空间；若是，必须说明这一前提如何获得。
 
-## A2 — 触发场景
-
-指望培训解决全部能力问题；认为模型喂够数据就什么都会。
-
-## E — 可执行步骤
-
-1. 写下要教的能力
-2. 列它预设的已有表征（三条）
-3. 逐条问：这些是教来的还是本来就有
-4. 追到一条无法再教的
-5. 把它标为地基，不再安排教学
-6. 据此重排课程顺序
-
-**预期产出**：能力、预设表征、追问、地基项、课程重排。
-
-**判停条件**：须从零训练的操作技能，按训练规程安排。
+**预期产出**：学习任务、候选假设、内部表征、反馈机制和未解释的先决能力。
 
 ## B — 边界
 
-天赋说有争议：解析稿提醒须追问反例群体；故本卡只要求识别地基，不裁定天生范围（二 总体原则；二 论证五）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 论证五 的转述。
-- 须追到一条。
-- 须重排课程。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-innate-floor`
-- `cangjie-fodor-language-of-thought-mentalese-not-english`
-- `cangjie-fodor-language-of-thought-capability-to-architecture`
+- Fodor的论证聚焦概念学习，不应泛化为所有学习活动。
+- “需要表征系统”不等于每个具体概念都已完整地先天存在。
+- 从概念学习困难推导先天结构，需要进一步论证，不能跳过中间步骤。
+- 本卡的六步检查是项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 1 and Chapter 3。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
