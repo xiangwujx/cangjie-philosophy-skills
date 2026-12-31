@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 
 不是不想减，是三根锚拴住了。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）比较既有制度内改革与社会运动推动结构转型的两条路线，并讨论既有权力吸纳风险；这仍不能证明“就业、债务、竞争”三锚是作者提出的固定模型。
 ## A1 — 原著中的应用
 
 本卡将就业、债务、竞争作为评估减量政策可行性的三个项目检查点；当前没有足够日文原文证明这是作者明示的三锚模型。
