@@ -278,3 +278,8 @@ Internet Archive现可读取1953年英译本第十二章“Art and Play in Calli
 ## 第十六章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”完整OCR可读，书内页码约pp.281—307，后期德文版对应第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257—274），尚未逐字校勘。斯内尔直接论述维吉尔如何把波利比乌斯关于阿卡迪亚歌唱传统的记载与忒奥克里托斯西西里牧歌结合，创造文学阿卡迪亚；并分析维吉尔如何将现实细节改写为温柔、感伤和自我反思的田园空间，以及神祇名称如何由宗教对象转化为文学符号。作者也承认佚失希腊化诗歌可能构成中介，现存材料不足以确定全部来源。该发现将项目状态从“阿卡迪亚作者全文未取得”更新为“1953年早期英译整章可读，1944期刊版及后期德文版待校勘”。详见SOURCE-AUDIT第68节。
+
+
+## 第十四章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第十一章“The Discovery of Humanitas, and Our Attitude Toward the Greeks”完整OCR可读，约pp.246—263，对应后期德文第十四章“Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen”（2011年第九版pp.231—243），尚未逐字校勘。全文显示斯内尔如何从古希腊“人/神”对立、悲剧和雅典社会变化，追踪philanthropia、人类尊严和罗马humanitas的形成，再分析西塞罗、彼特拉克、伊拉斯谟、路德、温克尔曼与现代人文主义危机。作者一方面反对把希腊作品当作超历史的永恒标准，另一方面仍将希腊关于真理、美和正义的发现视为欧洲文化遗产。该章为历史进步叙事审查提供了双向证据。详见SOURCE-AUDIT第69节。
