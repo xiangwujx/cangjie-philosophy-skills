@@ -233,3 +233,8 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 
 - 第二章（后期德文第二章）：1953年英译本第二章“The Olympian Gods”（pp.23–42）全文OCR可读；为历史距离校准提供作者正文实例，同时补充审查其跨宗教比较和欧洲起源论。详见SOURCE-AUDIT第74节。
 - 第七章（后期德文第七章）：1953年英译本第六章“Aristophanes and Aesthetic Criticism”（pp.113–135）全文OCR可读；现有文学接受链Skill已补入阿里斯托芬—施莱格尔—尼采的接受过程，以及斯内尔对欧里庇得斯原剧和歌德评价的反向校正。详见SOURCE-AUDIT第75节。
+
+
+## 1953年英译本13章整体覆盖状态
+
+1953年Rosenmeyer英译本13章均已通过Internet Archive完整OCR定位并逐章审读。它以1948年德文第二版为基础，并另收斯内尔提交的“Human Knowledge and Divine Knowledge”手稿。章节对应后期德文第九版I、II、IV、V、VI、VII、VIII、X、XI、XII、XIV、XV、XVI章；后期德文III、IX、XIII、XVII、XVIII章未包含在1953年英译本中。**证据状态：13章早期作者文本可读；1975/2011年德文定型版尚未逐字校勘。**详见SOURCE-AUDIT第76节。
