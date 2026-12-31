@@ -2103,3 +2103,31 @@ Internet Archive现有1953年Blackwell英译本 *The Discovery of the Mind* 的�
 - 三条路径均未改变P085后期德文定型版全文尚未取得的状态；不新增Skill，不改变18张Skill的结构或证据等级。
 
 来源：Bard College, Hannah Arendt Personal Library-Marginalia, item 600 (1955 Snell copy); Google Play Books, 9th edition eBook listing (2011); Hugendubel eBook listing, ISBN 9783647257310; Internet Archive, *The Discovery of the Mind* (Blackwell, 1953).
+
+
+## 92. 三项原始文本的数字化入口复查：检索路径与证据边界
+
+本轮按既定优先级重新追踪1954年Fondation Hardt会议论文、Heitsch 1966年《Hesiod》重印本，以及Snell 1952年《Varia Variorum》论文。新增核验结果主要用于排除看似可用、实际不能提供目标正文的数字化入口；未取得新的Snell连续原文。
+
+### 1. 1954年Fondation Hardt论文集
+
+Fondation Hardt官方出版目录确认第一届Entretiens于1952年举行，论文集《La notion du divin depuis Homère jusqu'à Platon》于1954年出版；该书目录列有Snell的《Die Welt der Götter bei Hesiod》。E-Periodica可检索到《Entretiens sur l'Antiquité classique》系列后期卷册的数字化PDF，其卷末出版目录仅列出第一卷（1954）书名和作者名单，并非第一卷本身的扫描。Persée与日本CiNii/SLUB记录继续确认该书的书目身份和馆藏信息，但没有暴露Snell正文pp.97–117的连续扫描。2004年再版的书目记录确认同一论文集存在后续印本，但未发现可在线读取的电子全文。
+
+因此，E-Periodica系列档案不能误记为1954年第一卷已数字化；目前仍未取得Snell报告正文。
+
+### 2. Heitsch 1966年《Hesiod》重印本
+
+再次核对Google Books后，确认该725页文集有University of California馆藏数字化记录，数字化日期为2008年4月15日，但界面仍为Snippet view；当前检索没有找到Heitsch编本pp.708–725的独立可读扫描或其他馆藏全文。此前Liebermann脚注40、89所给Snell页码对应关系仍是目前最精确的定位依据，不能把书目数字化记录当作目标页已可访问。
+
+### 3. 1952年《Varia Variorum》论文
+
+再次核对Google Books书目记录，确认论文集280页，原始馆藏为University of California，数字化日期为2010年7月9日；目录片段列出其他论文，但没有提供Snell pp.2–12的连续正文。Persée所载Paul Mertens 1953年书评仍是目前可读的同期内容概述：确认Snell论文题名、页码及其从荷马到希罗多德讨论希腊历史感的范围，并指出其强调《伊利亚特》、后荷马史诗、赫西俄德和赫卡泰俄斯。该书评不是作者原文。
+
+### 4. 本轮结论
+
+- 三项目标均未获得新的作者正文页图或连续文本。
+- 新核查排除了将E-Periodica系列卷末目录误当作1954年第一卷扫描的可能；也再次确认两部论文集的Google Books“已数字化”状态不等于目标页可读。
+- 不提升任何章节的原文核验等级，不新增或拆分Skill；18张Skill保持不变。
+- 后续若没有新的馆藏标识、可访问的扫描页或全文授权入口，不再重复上述Google Books、E-Periodica目录和Persée书评路径。P085继续保持未结案状态。
+
+来源：Fondation Hardt, *Les Entretiens sur l’Antiquité classique* publication list; ETH-Bibliothek, E-Periodica, *Entretiens sur l’Antiquité classique*, vol. 18 (1972), back matter; Google Books, *Hesiod* (1966) and *Varia variorum* (1952) catalog records; Paul Mertens, review of *Varia Variorum*, *L’Antiquité Classique* 22.1 (1953), pp.289–290; CiNii and SLUB Dresden catalog records for *La notion du divin depuis Homère jusqu’à Platon*.
