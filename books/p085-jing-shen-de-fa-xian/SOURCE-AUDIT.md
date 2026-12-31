@@ -573,3 +573,20 @@ Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas” (pp. 170–1
 版本页码另有进一步澄清：Oxford Readings in Classical Studies的选编导言称该文1944年发表，1946年收入《精神的发现》，并指出1975年版本重印该文时页码为371–400（第三版1955年页码）；法文书目将1946年收入本书页码列为257–274。该差异表明1946年首版与后续版本的页码必须依据具体版本目录核定，不能继续把2011年第九版pp.257–274直接等同于1946年首版页码。现阶段统一采用可直接确认的1944年期刊页码26–41及2011年第九版第十六章页码257–274，中间版本另列待核。
 
 来源：De Gruyter article record (DOI 10.1515/9783110241143.26), metadata and access notice; *Oxford Readings in Classical Studies* selection, editorial note on Snell 1944/1946/1955 publication history; *Antiquités décentrées* bibliography listing 1946 book pagination.
+
+
+## 43. 第八章独立论文的实际出版史与页码校正
+
+此前将该文简写为“1948年独立论文”容易造成其已于1948年正式出版的误解，现作严格区分。哥廷根大学图书馆档案目录所描述的是1948年为Georg Misch七十寿辰编制的纪念文集校样/手稿（Fahnen-Abzug），其中Snell论文所在校样页码为262–278；该文集当时并未按计划正式出版。后来的书目记录显示，Snell论文随该纪念文集于2005年由Transcript Verlag出版，页码为264–280；2025年Transcript重新编订出版的《Demenz und Partizipation: Georg Misch zum 70. Geburtstag – Festschrift aus dem Jahr 1948》再次收入该文，仍列pp.264–280。故“1948”应标注为原始文集的计划出版/校样年份与文本形成时间，不应写成论文已经在1948年正式刊行。档案校样页码262–278与2005/2025正式出版页码264–280属于不同分页系统。
+
+2025年出版社页面将该章节标注为“Chapter Open Access”，但当前可访问页面仅呈现书目信息和章节目录，PDF正文未能通过本轮网页访问取得。因此仍不能宣称项目端已取得论文全文。第八章（2011年第九版pp.127–138）与该论文的文本谱系关系已得到书目确认，但收入本书时的删改、重组仍待逐段对照。
+
+来源：SUB Göttingen, archival description of *Festschrift Georg Misch* (1948), COD. MS. J. KÖNIG 68; Bruno Snell, “Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern,” in *Eine »Andere« Hermeneutik* (Bielefeld: transcript, 2005), pp.264–280; transcript Verlag, 2025 chapter record, DOI 10.14361/9783839402726-013.
+
+## 44. 英译本章节编号校正：科学思维章节对应德文第十二章
+
+发现现有Skill索引存在章节映射错误：`cangjie-snell-linguistic-conditions-of-abstraction`依据的是1953年英译本“The Origin of Scientific Thought”（在线转录明确标作Chapter 10），但将其归入德文第十章。德文第九版（2011）目录显示，第十章实际为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”（pp.151–177）；“Die naturwissenschaftliche Begriffsbildung im Griechischen”是德文第十二章（pp.205–218）。因此该Skill的原著依据应标记为“1953年英译本第十章，对应德文第十二章”，不得再归入德文第十章。该修正也说明英译本章节序号不能直接映射德文后期版序号。
+
+该英译本第十章在线转录保留了斯内尔关于定冠词类指功能、名词化、不定式与分词、抽象名词形成以及语言形式为科学思维提供表达条件的论述；但转录存在希腊字符缺损和编辑者补注，故证据等级仍是早期英译文本可见、非德文后期定型版逐字核验。第十三章“Das Symbol des Weges”目前仅确认德文第九版目录页码pp.219–230，未取得足以恢复该章论证的独立正文，不从章节题名推断方法。
+
+来源：Bruno Snell, *The Discovery of the Mind* (1953), ch. X, “The Origin of Scientific Thought” (online transcription); *Die Entdeckung des Geistes*, 9th ed. (2011), contents, ch. X pp.151–177, ch. XII pp.205–218, ch. XIII pp.219–230.
