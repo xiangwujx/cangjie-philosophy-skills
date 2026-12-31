@@ -577,3 +577,32 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 
 - 第24章Betsy Dworkin、第26章John Rawls、第28章Donald Davidson、第29章Peter Strawson、第31章John Searle、第32章Ronald Dworkin（1931–2013）、第33章Barry Stroud：本轮尚未确认各章对应的作者原始发表全文。
 - 对这些纪念文，优先沿作者所属机构存档、纪念会议文本、讣告/追思会记录及作者正式发表渠道检索；不以同名人物传记或第三方悼文替代Nagel本人的文本。
+
+
+### 16.5 第28章：Donald Davidson 1917–2003（pp.267–269）
+
+- 已找到一本正式出版的纪念文集 *Donald Davidson: Life and Words*（PagePlace/OUP分销商预览PDF）：
+  https://api.pageplace.de/preview/DT0400.9781135713560_A38997997/preview-9781135713560_A38997997.pdf
+- 该书Acknowledgments明确说明：Thomas Nagel的文章是Marcia Cavell为Donald Davidson纪念文集专门委约的纪念文章，和其他朋友/同事的纪念文一起收入该书。
+- 这提供了第28章很强的来源追踪线索：OUP 2023的短篇悼词可能是该纪念文的节选或改编，但必须比对文本才能确认。
+- 当前取得的是正式出版文集的版权预览及其致谢页，尚未取得Nagel该篇完整正文；不将该文集其他作者的纪念文章误作Nagel文本。
+
+### 16.6 第33章：Barry Stroud 1935–2019（pp.286–288）
+
+- Barry Stroud纪念网站：https://www.barrystroud.com/remembrances
+  - 收录其家人、朋友、学生和同事的纪念文字；目前搜索结果没有直接显示Nagel的纪念文全文。
+- Leiter Reports于2019-11-11记录Barry Stroud纪念会，明确指出发言者包括Thomas Nagel，并链接到纪念活动资料：https://leiterreports.com/2019/11/11/barry-stroud-memorial-service/
+- 该活动是第33章可能的原始发言场景线索，但目前未取得Nagel发言的可读逐字稿或确认其与OUP短文一致。
+- APA 2019 Memorial Minutes及Stroud官网其他纪念文均为他人撰写，不能代替Nagel的悼词。
+
+### 16.7 第31章：John Searle 2009（pp.277–282）
+
+- NYRB正式网站可读Nagel早期文章“The Mind Wins!”（1993），评论Searle的*The Rediscovery of the Mind*；该文不是2009年Searle纪念文，不得混同。
+- 当前未找到OUP第31章对应的作者原始悼词全文。
+- Harvard Gazette 2026年对Nagel的访谈中，记者明确提及Nagel近年收录的悼词/纪念文包括John Searle、P. F. Strawson、Betsy与Ronald Dworkin、John Rawls等；这只是作者作品性质的旁证，不提供原文。
+
+### 16.8 其他纪念篇章的证据边界
+
+- 第24章Betsy Dworkin、第26章John Rawls、第29章Peter Strawson、第32章Ronald Dworkin（1931–2013）：目前未取得对应作者悼词全文。
+- 2026年Harvard Gazette访谈证实Nagel本人将其中若干篇称为eulogies/tributes，但不能代替具体文本的来源核验。
+- 纪念会发言、委约文集、作者机构存档和正式期刊节选可能分别对应不同版本；必须逐篇确认，不能因同一人物/同一事件就合并认定。
