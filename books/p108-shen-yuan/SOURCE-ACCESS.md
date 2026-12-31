@@ -619,3 +619,38 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 新增一份2020年正式哲学书评对第二章逐段页码和五类道德论证的结构审阅。
 - 但新增材料中没有一份满足英文原著连续正文标准；Chapter 2英文原文仍未取得可确认授权的连续公开版本。
 - 当前直接可核验的英文原著连续正文范围仍为Introduction + Chapter 1（书内pp.3–33）。第二章已有作者许可译本、作者演讲转录、学术书评和零散索引，必须分层使用。
+
+
+### 18. 本轮继续检索：Google Books样读、EA无书课程序列与其他线索的证据判定
+
+#### 18.1 Google Books与Google Play样读复核
+
+- Google Books美国版书目：https://books.google.com/books?id=3aSiDwAAQBAJ
+  - 书目页可确认Grand Central Publishing 2020版、480页及目录。
+  - 页面虽显示“Preview this book”，点击后实际只打开封面视图；当前网页可读内容未显示第二章正文，也未提供可定位至pp.35–64的页面预览。
+- Google Play：https://play.google.com/store/books/details?id=3aSiDwAAQBAJ
+  - 搜索结果显示电子书和“Free sample”，但本次网页读取未能确认样读页数或是否覆盖第二章。
+- 结论：两者属于正规出版/销售平台，但不能把“有免费样读入口”写成“第二章可在线阅读”。当前没有证据表明样读覆盖第二章。
+
+#### 18.2 EA Forum“无书阅读”课程序列
+
+- 页面：https://forum.effectivealtruism.org/s/QmvnvAoQhN5p7AFkJ
+- 发布者：Aaron Gertler，2021-03-31。
+- 页面明确提供两种路径：有书者阅读《The Precipice》第2、4章；没有书者可直接阅读该EA Forum课程序列。
+- 该序列可作为公开的二手教学材料，帮助核对概念解释、风险治理主题和研究问题；它不是奥德原著，也不应被误标为作者授权的原著节选。
+- 本次点击“Start reading”未能通过网页读取工具打开具体序列文章；目前只确认课程入口与其“无书阅读”定位，不声称已逐篇审读。
+- 对本项目的用途：可作辅助对照，不能替代英文原著。
+
+#### 18.3 其他新检索结果的排除与分类
+
+- Groups.io页面出现文件通知：saved_chat_2022_07_27_precipice_chap02.txt，上传者为读书小组成员Scott Wakefield，描述为该小组准备阅读《The Precipice》第二章（pp.35–66）。该页面只显示文件通知和讨论安排，未直接呈现文件内容；上传者不是作者或出版社，无法据此确认文件是原文、笔记还是聊天记录，也无法确认授权。故不将其列为原著来源。
+- James Aitchison个人网站的《The Precipice》读书笔记列出第二章若干观点摘要；属于个人二手笔记，不是连续原文。
+- Studylib、Studocu再次出现疑似整章或整书文本。授权链不明，继续排除，不打开、不下载、不引用其正文。
+- Google Books“Common terms and phrases”、书商目录、作者课程Syllabus都只能用于书目或关键词定位，不能作为原文证据。
+
+#### 18.4 本轮结论
+
+- 本轮没有发现新增、可确认授权的第二章英文原著正文。
+- Google Books样读入口目前仅实际显示封面，Google Play样读范围未确认。
+- 新确认一个公开的EA无书课程序列入口，但其性质是二手教学材料。
+- 第二章英文原文的可核验边界不变：仍未取得pp.35–64连续正文；现有授权日译、作者访谈、正式书评及零散引文只能按各自证据等级使用。
