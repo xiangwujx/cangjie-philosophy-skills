@@ -232,3 +232,20 @@ Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most
 - Cambridge, *Homer, Parmenides, and the Road to Demonstration*, “Routes (Part II)”, https://www.cambridge.org/core/books/homer-parmenides-and-the-road-to-demonstration/routes/454CC8D64BFEC56F71E0445A94F6A248
 
 **验收结论**：B8.34–41移置说属于有重要论证支持、但仍存在争论的篇章重构。P082采用“保留传世次序为底本、同时记录Ebert移置方案”的双层处理，不擅自改动原文排列，也不将其视为已解决问题。
+
+
+### 11.6 Laks–Most与Coxon的材料组织差异：Berruecos Frank 2021
+
+已取得并阅读Bernardo Berruecos Frank对Laks–Most Parmenides章节的开放获取专题评述：
+- Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most. Nota crítica de *Early Greek Philosophy*, vol. 5, parte 2, cap. 19”, *Diánoia* 66(87), 2021, pp.153–170, DOI: https://doi.org/10.22201/iifs.18704913e.2021.87.1839 。
+
+该文提供了可用于项目审计的具体比较：
+1. Diels材料分为79个文本单位；Coxon收录221项证言加20项残篇，共241项；Laks–Most选取168项文本单位，其中33项不见于Diels，并按P（人物）、D（学说）、R（接受史）组织。
+2. Laks–Most将B2与B3合并处理，并将B7与B8衔接呈现；其编辑单位是主题化、问题化的文本单元，不能直接替代Coxon以残篇、证言及校勘材料为核心的文本呈现。
+3. Laks–Most的D（Doctrine）部分把若干非逐字引文和古代证言纳入学说重建，使Doxa宇宙论获得更多背景；这对P082有补充价值，但证言仍须与逐字残篇区分。
+4. 主题化切分具有提高检索与比较效率的优点，也可能切断原始传述来源的上下文和论证连续性。引用Laks–Most的R/D/P单元时，应回查其完整古代来源，不能只引用编辑后的片段。
+5. Berruecos指出，Laks–Most的R（Reception）选择标准较窄，主要收录明确提到巴门尼德的材料；Coxon的loci similes和后世文本互文有助于补足未明确点名巴门尼德的接受痕迹。
+
+由此确定两套版本的分工：Coxon 2009用于希腊原文、校勘和逐条传承；Laks–Most 2016用于主题化材料重组、Doxa证言补充和接受史线索；Berruecos Frank 2021用于审查Laks–Most的选材、切分与编排影响。三者互补，不以任何一套编排替代原始文本见证。
+
+来源：https://www.scielo.org.mx/scielo.php?pid=S0185-24502021000200153&script=sci_arttext
