@@ -1753,3 +1753,21 @@ Mishliborsky对Vernant的批评路径作出清楚区分：Vernant承认斯内尔
 - 《精神的发现》相关悲剧章节：1953年英译本第五章全文可读，但后期德文定型版尚未逐字校勘；不能据此宣称1928年论证已由本书完整继承。
 
 来源：Noga Mishliborsky, “L’agir, l’agent, l’action : Bruno Snell et Jean-Pierre Vernant,” *Cahiers « Mondes anciens »* 12 (2019), DOI 10.4000/mondesanciens.2274, esp. §§8–15, 18–27 and n.51; Bruno Snell, *Nachwort 1974*, p.287 (as quoted in Mishliborsky 2019); Snell, *Aischylos und das Handeln im Drama* (1928), as reconstructed by Mishliborsky 2019.
+
+
+## 82. 第三章《赫西俄德的神祇世界》德文重印版本与讨论页码补证
+
+本轮找到一条此前未充分纳入检索路径的德文原文线索，补充第78节关于第三章原始发表文本的记录：
+
+- 斯内尔的论文题为“Die Welt der Götter bei Hesiod”，源自1952年9月8—13日举行的Fondation Hardt首届Entretiens（会议主题为“La notion du divin depuis Homère jusqu'à Platon”）。
+- 论文于1954年收入 *La notion du divin depuis Homère jusqu'à Platon*（Entretiens sur l'antiquité classique, tome I），正文页码97—117；会议讨论另见pp.117—124。1957年书评确认该卷出版信息及研讨会形式；后续书目亦确认Snell论文及页码。
+- 该文后来收入《精神的发现》第三版（Hamburg, 1955），题名仍为“Die Welt der Götter bei Hesiod”，页码65—82。可检索的学术论文书目明确记录这一重印信息。
+- 2011年第九版第三章“Die Welt der Götter bei Hesiod”页码为pp.45—55。1954会议论文、1955年第三版重印和2011年第九版章节属于不同出版形态，页码不可互换；在未逐段校勘前，也不能推定三者正文完全相同。
+
+### 证据与方法边界
+
+目前取得的是可靠的篇章身份、出版顺序、不同版本页码，以及二级研究对Snell若干论点的引述；尚未取得1954年会议论文或1955年第三版第65—82页的完整可逐页核验正文。因此本节只补充原文获取路径和版本映射，不提升第三章的原文证据等级，不新增作者方法Skill。
+
+这一线索优先级高于继续重复检索2011年电子书目录：后续若能取得1955年第三版实体扫描或1954年Entretiens卷，应先对照论文正文、讨论记录及2011年第九版第三章，确认重印时的删改、讨论是否被吸收，以及后期章节的结构变化。
+
+来源：Fondation Hardt, *La notion du divin depuis Homère jusqu'à Platon*, Entretiens sur l'antiquité classique I (Vandœuvres-Genève, 1954), Snell, pp.97–117 and discussion pp.117–124; Jean Audiat, review in *Revue des Études Anciennes* 59 (1957), pp.434–443; Onofrio Vox, “Esiodo fra Beozia e Pieria,” bibliographical note; B. Mikulić, “Čavrljavo srce: Zaziv Muza u arhajskom epu, mit istine i postanak ‘filozofskog’ subjekta,” bibliography citing Snell, 3rd ed. (1955), pp.65–82; 2011 9th-edition contents, chapter III, pp.45–55.
