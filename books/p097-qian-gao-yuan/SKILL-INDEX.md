@@ -2,7 +2,7 @@
 
 **目标版本：** Gilles Deleuze et Félix Guattari, *Mille plateaux. Capitalisme et schizophrénie 2* (Minuit, 1980)。  
 **当前有效Skill：** 4项，依据前言及第一高原可公开核验的法语原文节选重构。  
-**待核候选：** 2项，需完整核验第12、13高原后决定是否建立。  
+**待核候选：** 2项旧卡候选，需完整核验第12、13高原后决定是否建立；另有光滑/条纹空间、微观政治/分节、ritournelle三类原著主题待评估是否具有独立操作价值。  
 **旧卡移出：** 6项，见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。
 
 | # | Skill ID | 对应原著位置 | 当前状态 |
