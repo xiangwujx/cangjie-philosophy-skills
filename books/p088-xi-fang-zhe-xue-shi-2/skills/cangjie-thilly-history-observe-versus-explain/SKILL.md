@@ -2,15 +2,17 @@
 name: cangjie-thilly-history-observe-versus-explain
 description: |
   当你（或团队）把解释当成事实、把推断说得像亲眼所见时使用：左边只写观察到的（时间、数字、原话），右边写你用来解释它的概念，两边不许混；再用一条新观察去检验解释；判据是「两栏分离＋一条可推翻的检验」。适用于复盘、调研、事故分析、舆情判断。不适用于纯记录性文书（按记录规范）。英文触发： separate observation from explanation.
-source_book: 弗兰克·梯利《西方哲学史》
+source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 三·模型三；三·3.1（模型三应用）
+method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, evidence, cangjie]
 related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-version-anchor-audit, cangjie-thilly-history-version-anchor-audit]
 ---
 
 # 观察与解释分两栏写
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据（非Thilly原著方法）
 
 做判断时，把「我观察到了什么」与「我用什么概念解释观察」分开记录，避免把解释当成事实（三·模型三〔应用〕）；理性主义与经验主义的分歧正在于知识根据来自理性结构还是经验材料（三·模型三）。
 
