@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 7.1 二；5.2 第3步；6.3
 tags: [snell, evidence, cangjie]
-related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit]
+related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit]
 ---
 
 # 千分之一的材料，能代表全体吗
@@ -56,7 +56,7 @@ related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-sne
 
 ## 相关 Skills
 
-- `cangjie-snell-discovery-negative-evidence-strength`
+- `cangjie-snell-discovery-word-absence-five-check`
 - `cangjie-snell-discovery-word-absence-five-check`
 - `cangjie-snell-discovery-teleology-audit`
 
