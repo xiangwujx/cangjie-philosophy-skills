@@ -43,4 +43,6 @@ related_skills: [cangjie-zhu-four-books-step-order-no-skip, cangjie-zhu-four-boo
 
 - 工作文本：《大学章句》格物致知补传。
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句
+- 四库本《大学章句》对照：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)/大學
+- 补传归属及双底本核验：SOURCE-ACCESS.md第11—12节。
 - 修订日期：2026-12-31。
