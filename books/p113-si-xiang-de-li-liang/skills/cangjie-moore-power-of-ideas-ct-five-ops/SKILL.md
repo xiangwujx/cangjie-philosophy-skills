@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-ct-five-ops
 description: |
   当有人说「要有批判性思维」，却没人说清怎么做时使用：按五道工序过一遍——识别论证结构、检验前提真值、评估推理有效性、辨析隐含假设、诊断逻辑谬误；判据是「五道工序记录」。适用于审材料、评方案、开会、写评论。不适用于纯事务执行（按指令）。英文触发： five operations of critical thinking.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 4 概念 批判性思维；1 认知贡献
+source_chapter: Chapter 1 Powerful Ideas, pp.9–13
 tags: [moore, thinking, cangjie]
+provenance: author_toolkit_plus_project_workflow
 related_skills: [cangjie-moore-power-of-ideas-argument-map, cangjie-moore-power-of-ideas-valid-vs-true, cangjie-moore-power-of-ideas-conceptual-vaccine]
 ---
 
@@ -12,17 +13,17 @@ related_skills: [cangjie-moore-power-of-ideas-argument-map, cangjie-moore-power-
 
 ## R — 原文 / 原著方法论资源
 
-批判性思维指对信念与行动所依据的前提进行主动、持续与审慎的检验；在本书语境中，它包含识别论证结构、评估证据、检验前提、辨析谬误与识别隐含假设等操作性技能（4 概念 批判性思维）。
+第九版Chapter 1的“A Philosophical Tool Kit”明确列出五项哲学工具：论证（Argument）、苏格拉底方法（The Socratic Method）、思想实验（Thought Experiments）、归谬法（Reductio ad Absurdum）和谬误识别（Fallacies）。作者同时强调，哲学论证需要提出理由、回应反论证、为假设辩护，并预先考虑和反驳批评（Chapter 1, pp.9–13）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+本Skill现有的“识别结论与前提—核验前提—评估推理—辨析隐含假设—诊断谬误”五步流程，是把上述工具和本章论证要求整合成的项目工作流，不是作者原文列出的五道工序。
 
 ## I — 方法论骨架
 
-批判性思维是五道工序，不是一种态度。
+先识别论证任务，再选择五项哲学工具；五步审查流程是项目级的统一记录格式。
 
 ## A1 — 原著中的应用
 
-解析稿把「批判性思维的操作化」列为本书的认知贡献，并把三标准（逻辑有效性、证据充分性、前提一致性）列为其边界（2 认知贡献；4 概念）。
+Chapter 1用关于上帝存在的论证示例说明：仅陈述信念不构成哲学论证；提出理由后，还必须考虑反论证并为关键假设辩护。
 
 ## A2 — 触发场景
 
@@ -47,9 +48,9 @@ related_skills: [cangjie-moore-power-of-ideas-argument-map, cangjie-moore-power-
 
 ### 使用纪律
 
-- R 段为解析稿对 4 概念 的转述。
-- 五道都要过。
-- 须给标准。
+- R段前五项为作者明确列出的工具；后五步工作流为项目级操作化。
+- 根据任务选择工具，不要求每次机械使用全部五项。
+- 若采用五步审查流程，须给出证据与判据。
 
 ## 相关 Skills
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-moore-power-of-ideas-argument-map, cangjie-moore-power-
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed., Chapter 1, pp.9–13。
 - **蒸馏日期**：2026-12-23。
