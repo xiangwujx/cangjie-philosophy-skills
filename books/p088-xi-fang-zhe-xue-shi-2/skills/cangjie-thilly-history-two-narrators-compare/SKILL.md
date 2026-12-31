@@ -2,15 +2,17 @@
 name: cangjie-thilly-history-two-narrators-compare
 description: |
   当你只读了一位作者对某人某事的叙述，想避免被其评价带走时使用：取另一位立场不同的叙述者对读同一对象，逐栏对比——他讲了什么问题、给了什么评价、用了什么证据；再回原始材料核一处；判据是「双栏对比＋一处回核」。适用于读史、看两方报道、评人物、比较两本同类书。不适用于只有单一信源的紧急判断（标信源局限）。英文触发： two narrators, one subject.
-source_book: 弗兰克·梯利《西方哲学史》
+source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 三·3.3 对读一；七·7.3
+method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, reading, cangjie]
 related_skills: [cangjie-thilly-history-missing-voices-audit, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-version-anchor-audit]
 ---
 
 # 同一件事，两位叙述者：把「讲史」与「裁判」分开
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据（非Thilly原著方法）
 
 梯利更适合用来建立系统性问题地图；罗素的叙述则更鲜明地带有作者自身的哲学判断与论战性评价；两书对同一思想家的评价未必一致，差异可用来训练「史料叙述」与「哲学裁判」之间的区分（三·3.3 对读一）。
 
