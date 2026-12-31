@@ -5,6 +5,7 @@
 - 原文：完整德文初版扫描已取得，见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 原著结构：三部分、§§1—31；不是解析稿自设的五节/F1—F6结构。
 - 作者方法Skill：7张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 本轮复核：7张卡均通过RIA++结构和内部引用检查；所有卡均有完成标准与反例。独立外部复核尚未完成，不冒称已通过。
 - 项目级工具：1项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)。
 - 审计记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
 - 格式：RIA++，并补充输入、完成标准、输出、判停条件、边界与反例。
