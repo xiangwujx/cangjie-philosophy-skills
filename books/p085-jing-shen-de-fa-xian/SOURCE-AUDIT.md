@@ -610,3 +610,12 @@ Noga Mishliborsky, *L’agir en Grèce ancienne* (2024), 在分析斯内尔语�
 因此，现有 `cangjie-snell-linguistic-conditions-of-abstraction` 已补入“共时分析校正”和“作者能动性”步骤，并明确区分第十二章英译本证据与斯内尔1969年方法论补充。方法链不新增Skill。
 
 来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), section 2.1.1, pp.181, 190; Bruno Snell, “Die naturwissenschaftliche Begriffsbildung im Griechischen,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.205–218; Bruno Snell, *Tyrtaios und die Sprache des Epos* (Göttingen, 1969), Vorwort, cited by Mishliborsky.
+
+
+## 47. 第十三章“道路的象征”：赫西俄德“两条道路”母题的补充证据
+
+Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (1970), p.8及注释16，引用斯内尔1955年第三版《精神的发现》第十三章“Das Symbol des Weges”pp.320ff.，指出斯内尔援引赫西俄德《工作与时日》287以下关于恶与德的道路：恶的道路平坦、容易且近在咫尺；通往德性的道路则需要诸神先置以汗水。Pestalozzi同一注释还转述，斯内尔将“两条道路”母题与《申命记》11:26–28、耶利米书21:8、箴言1:15–16及《马太福音》7:13–14联系起来。
+
+这为第十三章补充了比“道路是思想象征”更具体的材料链：赫西俄德的伦理选择/艰难道路意象，以及后续犹太—基督教“两条道路”传统之间的母题比较。但当前证据仍来自Pestalozzi对斯内尔的引述和概述，不能确认斯内尔是否主张直接传播、独立发生或更复杂的接受关系；也不能把Pestalozzi对但丁的后续阐释归给斯内尔。与Nuber 2011年直接引述Snell p.322的“道路象征持续生成思想传统”相结合，可以将第十三章暂定理解为：从具体古代文本中的道路意象出发，分析其伦理/认识论功能，并追踪母题在后世传统中的再语境化。整章原文仍未取得，不新增Skill。
+
+来源：Bruno Snell, *Die Entdeckung des Geistes*, 3rd ed. (1955), ch. XIII, pp.320ff.; Hesiod, *Works and Days* 287ff.; Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (Berlin: de Gruyter, 1970), p.8 n.16; Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller* (2011), p.22 n.77.
