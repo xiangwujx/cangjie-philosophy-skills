@@ -4,7 +4,7 @@
 - 编号：P099。
 - 原著全文：已取得可连续阅读的英文PDF/OCR工作文本；版本身份与文本范围见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 原著审计：已完成全书结构核对、12张旧卡的逐卡初审，并按原著重写方法卡；见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
-- 当前作者方法 Skills：9张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 当前作者方法 Skills：10张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
 - 项目级研究工具：2项，单独保存在 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法 Skill 数。
 - 初次蒸馏：2026-12-23。
 - 本轮重蒸馏：2026-12-31。
