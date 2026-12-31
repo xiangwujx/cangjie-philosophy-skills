@@ -2,15 +2,17 @@
 name: cangjie-thilly-history-new-name-test
 description: |
   当一套新说法、新工具、新概念被宣传为突破，而你看不出它到底新在哪时使用：做改名测试——把新术语换回旧词，看主张是否还成立；若只剩措辞变化，判为换语言重述；若有新增解释力，写出它多解释了哪一类现象；判据是「替换后对比＋一句判定」。适用于评估新方法、新概念、咨询方案、流行理论。不适用于已由标准与实验确认的技术更新（按标准）。英文触发： new theory or new words?
-source_book: 弗兰克·梯利《西方哲学史》
+source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 二·2.4；六·6.1
+method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, evaluation, cangjie]
 related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-map-not-judge, cangjie-thilly-historico-critical-method]
 ---
 
 # 新瓶旧酒？给「新理论」做改名测试
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据（非Thilly原著方法）
 
 新理论可能修补旧理论，也可能只是换一种语言重述旧问题（二·2.4）；理论的力量来自解释能力——它能解释此前难以说明的现象，并提出新的概念工具（六·6.1）。
 
