@@ -142,7 +142,7 @@
 | 134 | 拉尔夫·沃尔多·爱默生《论自然》 | 9 张（原12张合并修订） | `books/p112-lun-zi-ran-2/` |
 | 135 | 摩尔、布鲁德《思想的力量》 | 12 张 | `books/p113-si-xiang-de-li-liang/` |
 | 136 | 斋藤幸平《人类世的“资本论”》 | 12 张 | `books/p114-ren-lei-shi-de-zi-ben/` |
-| 137 | 朱熹《四书章句集注》 | 12 张 | `books/p115-si-shu-zhang-ju-ji-zhu/` |
+| 137 | 朱熹《四书章句集注》 | 8 张（原12张合并修订） | `books/p115-si-shu-zhang-ju-ji-zhu/` |
 | 138 | 李德顺《价值论：一种主体性的研究》 | 12 张 | `books/p116-jia-zhi-lun-yi-zhong-zhu/` |
 | 139 | 杰里·福多《心理模块性》 | 12 张 | `books/p117-xin-li-mo-kuai-xing/` |
 | 140 | 杰里·福多《心的语言》 | 12 张 | `books/p118-xin-de-yu-yan/` |
