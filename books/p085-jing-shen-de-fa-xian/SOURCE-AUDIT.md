@@ -2036,3 +2036,33 @@ https://books.google.com/books/about/Hesiod.html?id=lZqGAAAAIAAJ
 - 下一步只沿具体页码pp.724–725、馆藏数字化记录及可能的馆际访问路径追踪。若无新入口，不重复泛搜Google Books或同一篇Liebermann论文。
 
 来源：Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze: Zu Hesiods Rechtfertigung der ‘Werte’,” *Hermes* 109 (1981), pp.385–409, esp. p.409 n.89; Bruno Snell, “Die Welt der Götter bei Hesiod,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.65–82, esp. pp.81–82; reprinted in Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (Darmstadt, 1966), pp.708–725, esp. pp.724–725; Google Books catalog record.
+
+
+## 90. 第九章原始论文：1952年《Varia Variorum》数字化记录与书评内容复核
+
+本轮追踪第九章原始论文“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”。Google Books已找到1952年论文集 *Varia variorum: Festgabe für Karl Reinhardt* 的独立书目记录：Böhlau出版，280页，原始馆藏标示为University of California，数字化日期为2010年7月9日。当前记录仅显示片段预览，未取得Snell论文pp.2–12的连续正文。
+
+### 1. 原始论文身份与页码再次交叉确认
+
+- Snell论文题名及页码：pp.2–12。
+- 论文集：*Varia variorum: Festgabe für Karl Reinhardt von Freunden und Schülern zum 14. Februar 1951*，Münster/Köln: Böhlau, 1952。
+- Paul Mertens 1953年法文书评明确指出，Snell论文讨论希腊人从荷马到希罗多德的历史感，特别强调《伊利亚特》在历史意识萌发中的重要作用，并提及后荷马史诗、赫西俄德和赫卡泰俄斯的贡献。
+- Liebermann 2025年文章再次确认：1955年第三版第九章pp.203–217是该1952年论文的修订版本；其对Snell“mythisch-aitiologisches Denken”的直接引文及批评仍只针对1955年修订章可定位的内容，不能倒推1952年原稿逐字相同。
+
+### 2. 数字化入口及其限制
+
+Google Books书目记录明确标示该论文集于2010年完成数字化，但当前页面未提供可直接读取的完整预览。Persee书评可在线读取，属于当年对整本论文集的书评，不是Snell论文原文。另有学术书目与论文集目录记录重复确认题名和页码。当前没有找到可下载的1952年论文集全文或Snell pp.2–12连续扫描。
+
+可访问入口：
+- Google Books书目：https://books.google.com/books/about/Varia_variorum.html?id=cgw0AQAAIAAJ
+- Mertens 1953年书评：https://www.persee.fr/doc/antiq_0770-2817_1953_num_22_1_3476_t1_0289_0000_2
+
+### 3. 证据边界与执行决定
+
+- 原始论文的作品身份、论文集、出版年份、页码及其研究范围已得到多来源确认。
+- 1952年论文集存在Google Books数字化记录，但Snell论文正文尚不可读；“已数字化”不等于“已取得全文”。
+- Mertens书评可用于确认当时读者所见的论文范围，不可替代Snell论证细节。
+- 1955年修订章与1952年原论文必须作为两个文本版本分别处理；Liebermann所引1955年页码不可自动套用于1952年原稿。
+- 本轮没有新增作者原文段落或足以重建章节方法的证据；不升级第九章原文状态，不新增Skill。后续只在出现新的馆藏/扫描入口时继续追踪，不重复泛搜同一Google Books和Persee记录。
+
+来源：Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in *Varia variorum* (Münster/Köln: Böhlau, 1952), pp.2–12; Paul Mertens, review of *Varia Variorum*, *L’Antiquité Classique* 22.1 (1953), pp.289–290; Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens” (2025; revised version of a 1984 lecture), citing the revised 1955 version; Google Books catalog record.
