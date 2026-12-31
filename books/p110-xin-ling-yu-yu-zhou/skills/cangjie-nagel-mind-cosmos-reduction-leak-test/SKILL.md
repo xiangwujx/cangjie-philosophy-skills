@@ -48,7 +48,7 @@ related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-m
 
 ### 使用纪律
 
-- R 段为解析稿对 五 流程② 的转述。
+- R段区分原著论证依据与项目级操作化；本卡不将项目步骤归为作者方法。
 - 须问当事人。
 - 须重述范围。
 
