@@ -88,7 +88,8 @@ Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 - Nature as signs/symbols of spiritual facts：Chapter IV, pp.32–45。
 - Nature as a discipline of understanding and will：Chapter V, pp.46–58。
 - Idealism and the status of external nature：Chapter VI, pp.59–75。
-- “build your own world”：Chapter VIII, pp.82–95。
+- “create my own world through the purification of my soul”：Chapter VII, pp.76–81；这是精神净化与创造能力的关联。
+- “Every spirit builds itself a house; and beyond its house, a world”及“Build, therefore, your own world”：Chapter VIII, pp.82–95；这是将精神创造展开为生活史反思与世界建构的劝告。两处相关但不可混写为同一句或同一章节。
 
 ## 6. 当前材料缺口
 
@@ -114,4 +115,4 @@ Emerson在本章明确把理想论称为一种“有用的初步假设”，其�
 
 这一区分纠正了原卡将理想论说成“思维体操、用完即拆脚手架”的表述。更准确的提炼是：将理想论作为初步假设揭示自然观的认识论前提，再检验其解释限度，并说明Emerson如何以Spirit继续建构自己的超验主义自然观。
 
-Chapter VIII pp.82–95继续把精神、行动和“build your own world”联系起来；其中还明确建议，在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展。该方法已纳入build-your-own-world Skill。
+Chapter VIII pp.82–95继续把精神、行动和“build your own world”联系起来；其中还明确建议，在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展。该方法已纳入build-your-own-world Skill。需与Chapter VII区分：Chapter VII的“create my own world through the purification of my soul”强调精神净化是创造世界的内在根源；Chapter VIII的“Build, therefore, your own world”则将这一主张推进到人生史、思想发展与生活实践。
