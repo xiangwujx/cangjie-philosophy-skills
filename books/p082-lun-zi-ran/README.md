@@ -1,7 +1,43 @@
-# 巴门尼德《论自然》 · 仓颉 Skill 项目
+# 巴门尼德《论自然》 · P082仓颉Skill项目
 
-- 源稿：`巴门尼德《论自然》Y.md`（名著简牍 · 哲学卷）
-- 编号：`p082`
-- 卡片：14 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+## 原典身份
+
+《论自然》是现代研究对巴门尼德哲学诗的通称；完整原诗没有保存下来，现存约150行残篇由古代作者引述和证言保存。不能把现存残篇拼接成没有文本缺口的完整手稿。
+
+## 主要底本
+
+A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Translation, Ancient Testimonia and Commentary*, revised and expanded edition (2009), edited with new translations by Richard McKirahan, new preface by Malcolm Schofield.
+
+- 希腊语残篇与校勘记：pp.45–98
+- 古代证言：pp.99–268
+- 注释：pp.269–388
+- DK与Coxon编号对照：p.400
+
+该版以希腊原文和批判校勘为核心。后续英译仅作辅助。Coxon编号与DK编号不同，引用必须并列标注。
+
+## 研究文件
+
+- [理论框架](FRAMEWORK.md)：全诗结构、关键概念及Skill重组逻辑。
+- [来源审计](SOURCE-AUDIT.md)：版本、残篇传承、编号对照、旧卡归属审计。
+- [Skill索引](SKILL-INDEX.md)：当前7项Skill。
+
+## 旧源稿状态
+
+旧README记录的“巴门尼德《论自然》Y.md”未在当前GitHub项目目录和Library语义检索中找到。旧14张卡的内部编号不再作为原典锚点；本轮改以Coxon 2009希腊语批判版重新核验。
+
+## 重蒸馏结果
+
+旧14项压缩为7项：
+- 4项原诗论证结构：探究路径、思与存在、必要标志、真理/Doxa。
+- 3项项目级研究工具：诗性结构、残篇传承、后世接受。
+
+## 2026-12-31 第一轮原文重蒸馏
+
+- 找到并读取Coxon 2009希腊语批判版，核对原文、校勘记、古代证言和注释结构。
+- 明确全诗仅存残篇；Simplicius保存约三分之二现存诗行，并是相当一部分诗句的唯一来源。
+- 核实Coxon与DK编号不同，补入关键编号对照。
+- 将旧14项按原文重新分类：合并重复的路径排除、必要性、Doxa意见档案和错误模型卡；将Aristotle/Gorgias相关批评移入后世接受史；修正对B6“第三道路”和B3思与存在的过度断言。
+- 实际读取并对照P024《工具论》与P025《形而上学》相关Skills，明确它们只作后世逻辑辅助。
+- 创建7项新Skill、FRAMEWORK.md与SOURCE-AUDIT.md，更新索引和README。
+
+**当前状态**：已建立希腊原文底本和7项新Skill结构；下一步进行逐项原文案例测试、关键术语校验和交叉引用验收。
