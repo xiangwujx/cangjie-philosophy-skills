@@ -72,4 +72,4 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-
 
 ## 版本与章节编号校正
 
-`cangjie-snell-linguistic-conditions-of-abstraction`依据1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不是德文第十章。德文第十章为“Mahnung zur Tugend”（pp.151–177）。第十三章“Das Symbol des Weges”（pp.219–230）目前仅有目录证据，尚未取得足够正文。
+`cangjie-snell-linguistic-conditions-of-abstraction`依据1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不是德文第十章。德文第十章为“Mahnung zur Tugend”（pp.151–177）。第十三章“Das Symbol des Weges”（pp.219–230）已有二级研究对1955年第三版原文的转引，涉及道路象征及“两条道路”母题；整章正文仍未取得。
