@@ -14,7 +14,7 @@ related_skills: [cangjie-habermas-modernity-concept-history, cangjie-habermas-mo
 
 ## R — 依据与归属
 
-本文原为1980年9月11日阿多诺奖获奖演说，后以德文“Die Moderne – ein unvollendetes Projekt”发表于《时代周报》并收入Habermas的政治文集。Nicholas Walker的英译出版说明明确称其为该演说原始版本的第一份完整英译。本文包含历史分析、社会诊断、文化批判和规范性方向，但没有展开一套完整的制度设计或后续交往理论体系。
+本文原为1980年9月11日阿多诺奖获奖演说，后以德文“Die Moderne – ein unvollendetes Projekt”发表于《时代周报》并收入Habermas的政治文集。Nicholas Walker的英译出版说明称该版本为演说原始版本的完整英译；但1992年Paragon House出版的David Ingram与Julia Simon-Ingram编《Critical Theory: The Essential Readings》也将Shierry Weber Nicholsen的译文宣传为该演说的首份完整英译，Habermas书目学者Luca Corchia亦将其列为完整英译。两项优先权说法冲突，未取得1992年译文全文前不作裁定。本文包含历史分析、社会诊断、文化批判和规范性方向，但没有展开一套完整的制度设计或后续交往理论体系。
 
 ## I — 方法论骨架
 
