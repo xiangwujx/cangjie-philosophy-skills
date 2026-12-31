@@ -352,7 +352,7 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 
 本节最初将“文献搜集只是准备，研究目标是解释；解释由词语和句子推进到作品、整个人与时代精神”的德文段落误归入《精神的发现》1974年后记，并据此建立过一项Skill。该归属后来经Mishliborsky 2024年专著的原始脚注复核，确认不正确。
 
-该段实际出自斯内尔1932年演讲《Klassische Philologie im Deutschland der zwanziger Jahre》，收于 *Der Weg zum Denken und zur Wahrheit*, p. 109。它属于斯内尔的外部方法论文本，不属于P085原著。该段及其解释学价值保留在第24节说明，但不再计入本书方法卡，也不作为1974年后记的引文。
+该段实际出自斯内尔另文《Klassische Philologie im Deutschland der zwanziger Jahre》（Mishliborsky注记为1932年在Amersfoort的演讲），收于 *Der Weg zum Denken und zur Wahrheit*, p. 109。它属于斯内尔的外部方法论文本，不属于P085原著。该段及其解释学价值保留在第24节说明，但不再计入本书方法卡，也不作为1974年后记的引文。
 
 ## 24. 更正：解释从词句推进到历史整体的引文归属
 
@@ -364,7 +364,7 @@ Mishliborsky在其专著第196页（PDF文本行约2020附近的章节页码系�
 1. 删除 `cangjie-snell-interpretation-from-word-to-historical-whole`，不再将外部作品的方法论表述归入P085。
 2. P085 Skill总数由20恢复为19；索引、项目README、框架和哲学库总目录同步修正。
 3. 1974年后记的作者方法论自述已并入第一章历时语义分析卡：精确词义研究可以帮助澄清思想变化和新知识（Snell, Nachwort 1974, pp. 290–291；Mishliborsky 2024直接引述）。
-4. 1932年演讲中的解释学表述保留为作者整体方法的外部参照，不计入本书Skill数量。
+4. 该另文中的解释学表述保留为作者整体方法的外部参照，不计入本书Skill数量。
 
 本次更正不改变P085尚未取得1975年第四版/2011年第九版全文、不能宣称全书逐章核验完成的状态。
 
