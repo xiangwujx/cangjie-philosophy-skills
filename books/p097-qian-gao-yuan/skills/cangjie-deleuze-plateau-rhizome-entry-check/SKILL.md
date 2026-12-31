@@ -1,66 +1,42 @@
 ---
 name: cangjie-deleuze-plateau-rhizome-entry-check
 description: |
-  当你评估一个组织、一套流程、一份文档，怀疑它「必须先有中心才能运转」时使用：查入口数——能否从任意点接入、任意点断开而不改其性质；只有一处入口，就追问这个中心是功能必需还是惯例；判据是「入口清单＋中心必要性判定」。适用于流程改造、组织架构、知识库设计、汇报体系。不适用于必须单一指挥的应急体系（按指挥）。英文触发： how many entry points?
-source_book: 德勒兹·加塔利《千高原》
-source_chapter: 3·2 现实启发①；1 Question
-tags: [deleuze, organization, cangjie]
-related_skills: [cangjie-deleuze-plateau-tree-vs-rhizome-diagnosis, cangjie-deleuze-plateau-decision-without-center, cangjie-deleuze-plateau-config-not-entity]
+  当你分析一个知识、组织或技术网络是否只是树状层级的变体时使用：按连接、异质性、多重性、非意指性断裂、制图和描图六项原则检查关系结构、断裂和再连接。适用于跨学科研究、组织网络和知识系统分析。英文触发： map a rhizomatic multiplicity rather than assume a tree.
+source_book: Gilles Deleuze et Félix Guattari, Mille plateaux. Capitalisme et schizophrénie 2 (Minuit, 1980; 2013 electronic edition)
+source_chapter: Introduction : Rhizome, pp. 9–37
+method_origin: project_level_operationalization_of_the_six_rhizome_principles
+evidence_level: primary_french_excerpt_verified_partial
+text_layer: project_tool
+tags: [deleuze-guattari, rhizome, multiplicity, cangjie]
+related_skills: [cangjie-deleuze-plateau-plateau-not-chapter, cangjie-deleuze-plateau-deterritorialize-reterritorialize, cangjie-deleuze-plateau-config-not-entity]
+source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语节选直接列出Rhizome六原则。本卡已合并原“tree-vs-rhizome-diagnosis”；完整高原尚未取得。
 ---
 
-# 它的入口只有一个吗
+# Rhizome六原则检查
 
-## R — 原文 / 原著方法论资源
+## R
+第一高原“Rhizome”明确列出六项原则：连接（connexion）、异质性（hétérogénéité）、多重性（multiplicité）、非意指性断裂（rupture asignifiante）、制图（cartographie）和描图/转印（décalcomanie）。根茎不能简化为“没有中心的网络”：它涉及异质链条、符号与非符号连接、线、速度、强度、分节、断裂及断裂后的再连接。
 
-凡把组织设为「必须先有中心才能成立」者，皆已预设了树状模型；而一旦承认可在任意点接入、在任意点断开而不改变其性质，则「中心」便不再是组织的必然条件，而是诸种配置中的一种（3·2 认知贡献，分析者压缩）。
+## I
+判断一个系统是否具有根茎式特征，要检查它能否跨异质类别建立连接、能否容纳多重性和变化、断裂后能否形成新的连接，以及它是在绘制开放地图还是复制既有模型。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：第一高原“Introduction : Rhizome”，pp.9–37。Minuit官方法语节选可核验六原则及根茎与树根/树状结构的区别；本卡目前只标记已公开节选覆盖的内容。
 
-## I — 方法论骨架
+## A2
+当一个知识库、组织网络、研究项目或技术平台被要求“必须有唯一中心、统一入口和固定层级”时使用。
 
-入口只有一个，中心就变成了闸门。
+## E
+1. 列出系统中的异质要素：人员、制度、技术、文本、资金、符号和非符号过程。
+2. 按六原则检查要素之间的连接，特别关注跨类别连接，而非只画同类节点。
+3. 判断系统是否只是一个中心向外分叉，还是存在多重路径和多种连接方式。
+4. 标出断裂、阻断和重组位置，检查断裂后是否出现新的连接。
+5. 绘制可修订的关系地图，标注入口、出口、路径和外部连接。
+6. 对照既有模型或标准图谱，判断当前地图是在探索关系，还是仅复制既有结构。
+7. 检查网络中的权力、领土化和再捕获风险。
 
-## A1 — 原著中的应用
-
-解析稿据库内材料提出「根茎检查」：追问入口是否唯一，若只能从一处进入，则其中心是必要的还是惯例的（3·2 现实启发①）。
-
-## A2 — 触发场景
-
-所有请示都要经过一个人；文件只能从头读；报修只有一个窗口；素材只存在一台电脑里。
-
-## E — 可执行步骤
-
-1. 写下该系统或流程
-2. 列现有入口（人、渠道、文件）
-3. 标哪些是唯一通道
-4. 问：去掉该唯一通道，功能是否真会崩
-5. 判：功能必需／惯例使然
-6. 为惯例型加一个平行入口并试运行
-
-**预期产出**：系统、入口清单、唯一通道、崩溃检验、判定、试运行安排。
-
-**判停条件**：应急指挥、安全值守、涉密管理等必须单一指挥的体系，按指挥与保密要求执行。
-
-## B — 边界
-
-根茎不等于网络：解析稿特意提醒勿把根茎读成「互联结构」而忽略其无中心、可任意入口的构成原则（1 Recite 提示）。
-
-### 使用纪律
-
-- R 段为解析稿对 3·2 的转述。
-- 须做崩溃检验。
-- 惯例型才加平行入口。
-
-## 相关 Skills
-
-- `cangjie-deleuze-plateau-tree-vs-rhizome-diagnosis`
-- `cangjie-deleuze-plateau-decision-without-center`
-- `cangjie-deleuze-plateau-config-not-entity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：德勒兹·加塔利《千高原》（解析稿：德勒兹·加塔利《千高原》LY.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 根茎不等于任何网络、扁平组织或去中心化结构。
+- 根茎并非天然民主、平等或解放；它也可能承载权力、控制和破坏性连接。
+- “任意点连接任意点”不能脱离异质性、具体关系和社会条件单独使用。
+- 六原则是哲学分析框架；本卡的组织和技术检查步骤属于项目级操作化。
