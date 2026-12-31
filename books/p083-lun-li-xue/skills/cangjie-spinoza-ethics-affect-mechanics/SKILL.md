@@ -3,7 +3,7 @@ name: cangjie-spinoza-ethics-affect-mechanics
 description: |
   当情感显著影响判断和行动时使用：识别身体感触及其观念，判断自己是该情感的充分原因还是部分原因，再追踪外因、欲望、快乐与痛苦的变化；若要改变受动情感，寻找更强且相反的情感或充分认识。判据是「情感结构＋主动/受动判定＋转化路径」。适用于情绪分析、冲突复盘和行为调节。不适用于替代临床诊断或紧急危机处置。英文触发：analyze an affect as action or passion.
 source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
-source_chapter: Part III, Def. 1–3; Prop. 6–11 Schol.; Prop. 56–59; Affectuum Definitiones; Part IV, Prop. 7, 14
+source_chapter: Part III, Def. 1–3; Prop. 6–11 Schol.; Prop. 30 Schol. (text-critical emendation); Prop. 56–59; Affectuum Definitiones; Part IV, Prop. 7, 14
 method_origin: author_text_derived_with_project_operationalization
 tags: [spinoza, affect, action, passion, cangjie]
 related_skills: [cangjie-spinoza-ethics-adequate-idea-upgrade, cangjie-spinoza-ethics-conatus-audit, cangjie-spinoza-ethics-freedom-in-necessity]
