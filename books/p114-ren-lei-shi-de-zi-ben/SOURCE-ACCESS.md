@@ -1296,3 +1296,49 @@ NDL纸本邮寄复制的普通A4/B4黑白复印单价为每张33日元（含税�
 - pp.347–352：爱尔兰类比、全球南方和结语中的历史判断。
 
 以上页码来自第三方读书报告和学术评论的定位，不等于已经核实的原著正文。75页合计按页码计数；实际申请时要核对各页是否包含在375页正文页码范围、是否存在跨页/附加页及NDL的版权判定。该方案只是供登录后申请时使用的页码清单，尚未提交。
+
+
+## 三十二、德国柏林国家图书馆馆藏及国际馆际互借线索（2026-12-31）
+
+### 32.1 发现海外实体馆藏
+
+CiNii Books目标书目BC02679142（ISBN 9784087211351）馆藏列表中，除日本542所大学图书馆外，还列出：
+- **Staatsbibliothek zu Berlin（柏林国家图书馆）**
+- 馆藏标识/索书号：5 A 261426 20刷
+- 其OPAC入口由CiNii链接提供：https://stabikat.de/DB=1/SET=1/TTL=1/CMD?ACT=SRCHA&IKT=1007&SRT=YOP&TRM=BC02679142
+CiNii书目与馆藏列表：https://ci.nii.ac.jp/ncid/BC02679142
+
+这是一条可核查的德国馆藏线索。当前通过外部检索确认CiNii的馆藏关联，但柏林OPAC在本轮访问中不可读，尚未核实该册当前在架、可外借还是仅限馆内阅览。不得将“有馆藏记录”写成“可借出”。
+
+### 32.2 柏林国家图书馆国际馆际互借
+
+柏林国家图书馆官方说明：
+https://staatsbibliothek-berlin.de/en/interlibrary-loan-for-requesting-institutions
+
+确认：
+- 德国境外图书馆可向该馆申请国际馆际互借；
+- 可通过邮件 international-loan@sbb.spk-berlin.de 或IFLA国际馆际互借申请表提出；
+- 该馆参加IFLA Voucher Scheme，也加入OCLC WorldShare ILL，机构代码S5B；
+- 图书国际馆际互借费用：欧洲以外每册24欧元（3张IFLA voucher，每张8欧元）；
+- 图书借期6周，可申请续借，但若有预约或馆方需要可能不允许续借，甚至召回；
+- 申请主体是图书馆，不是个人直接借阅；用户需向其所在地公共/大学图书馆询问是否能代办国际馆际互借。
+- 该馆另有东亚部Blauer Leihverkehr，但要求所在机构与柏林东亚部签订合作借阅合同，不能假定一般读者可直接使用。
+- 当前SBB通知：2026-12-21至2027-01-06期间，国际馆际互借在线表单从德国境外访问受限；预计2027-01-07恢复。邮件/IFLA申请方式是否受该临时表单限制，应向馆方确认。
+
+官方依据：
+- 国际馆际互借（境外图书馆申请）：https://staatsbibliothek-berlin.de/en/interlibrary-loan-for-requesting-institutions
+- 临时在线申请限制：https://staatsbibliothek-berlin.de/en/usage-notices/interlibrary-loan-orders-restricted
+- 东亚部馆藏及BLV说明：https://staatsbibliothek-berlin.de/en/about-the-library/departments/east-asia-department/access-services
+
+### 32.3 与NDL路线比较
+
+- **NDL远隔复制**：无需馆际互借中介，海外个人正式注册可申请PDF下载；简易注册可申请纸本邮寄复制；复制量受每册不超过二分之一的原则限制。
+- **柏林国际馆际互借**：可尝试整册借阅，但需通过日本当地图书馆发出请求；是否可借取决于柏林该册的具体馆藏状态和外借限制；图书借期6周，费用约24欧元/册。
+- **柏林东亚部BLV**：仅限签约机构成员，不能当作一般公众通道。
+- 当前没有向柏林或NDL提交申请。
+
+### 32.4 当前优先级
+
+1. 先由NDL正式注册用户核验P114书目是否显示PDF远隔复制按钮；若可用，申请首轮75页关键页。
+2. 同时可由用户所在地公共/大学图书馆询问是否能通过IFLA向柏林国家图书馆申请整册馆际互借；书目识别信息：斋藤幸平『人新世の「資本論」』集英社新書1035，2020，ISBN 9784087211351，CiNii NCID BC02679142，SBB馆藏线索5 A 261426 20刷。
+3. 若两条路径均不可行，再联系柏林东亚部确认该册是否可外借或只能阅览。
