@@ -124,3 +124,51 @@ https://library.otemon.ac.jp/guide/public/
 - 该校页面列出总持寺校区一般访问可能有名额限制并需事先联系；安威校区亦须按相应规则办理。不得在未确认书籍所在校区、实时在架和访问许可前直接前往。
 - 因而这是一条可由大阪市立图书馆协助预先联系的实体馆内阅览候选路线；与前述馆际互借不同，当前仅确认访问制度存在，未确认该书能否被安排阅览。
 - 官方来源说明：学外人士可按学术研究目的使用；公共图书馆经由者须由公共图书馆事前联系。若考虑直接申请一般学外者登记，须满足22岁以上及研究目的等条件。
+## 11. 日本以外の海外馆藏与数字借阅路径（2026-12-31新增）
+
+### A. Open Library / Internet Archive：法语增订版数字借阅（优先检查）
+- Open Library法语增订版记录：
+  https://openlibrary.org/books/OL17855616M/Capitalisme_et_schizophr%C3%A9nie_l%27anti-Oedipe
+- 页面将该版列为1975年Éditions de Minuit法语版，版本说明为“Nouvelle ed. augmentée”，并显示Borrow入口；对应Internet Archive标识为 `capitalismeetsch0000dele`。
+- 直接借阅入口：
+  https://openlibrary.org/borrow/ia/capitalismeetsch0000dele
+- Open Library页面说明借阅入口存在，但本轮未登录、未执行借阅，也未核实用户账户是否具备当前借阅资格及排队状态。页面的下载选项不能理解为可无条件下载；必须以登录后实际Borrow/Read in Browser权限为准。
+- 这是当前最值得先检查的合法数字借阅线索：无需赴日或跨国实体馆际互借。若借阅成功，先核对题名页、版权页、目录、附录和末页页码，确认确为1975年法语增订版且正文连续完整。
+
+### B. 美国：Indiana University Bloomington
+- 法语增订版馆藏记录：
+  https://iucat.iu.edu/iue/1919338
+- IUCAT著录：*L'anti-Oedipe*，Nouvelle éd. augmentée，Paris: Éditions de Minuit，[1975]，494页，ISBN 2707300675。
+- 目录页面显示Bloomington校区Herman B Wells Library Research Collections书架有1册，状态为Available，索书号 `RC455 .D42 1972 v.1`。这是可核对的美国实体馆藏状态，但不代表可国际邮寄或对非本校读者开放外借。
+- 同一系统另有英语译本馆藏，不得以英语译本代替本项目法语原文。
+
+### C. 比利时：布鲁塞尔公共图书馆网络
+- 书目及实时状态页面：
+  https://biblio.brussels/notice/51706179
+- 网络著录1973年Minuit法语版，470页；当前页面显示网络中有2册，Ixelles法语公共图书馆1册标记为“Disponible”，可借；Anderlecht一册在储藏区且严重逾期。
+- 这是比利时公共图书馆网络中的实际可借状态，不代表对日本居民开放远程注册、国际邮寄或跨境馆际互借。应将其视为可联系的馆藏机构，不推断可寄往日本。
+
+### D. 法国及瑞士：Bibliothèque Sigmund Freud网络
+- 书目与馆藏状态：
+  https://bsf.spp.asso.fr/index.php?id=71846&lang_sel=fr_FR&lvl=notice_display
+- 该目录列出6册《L'anti-Oedipe》法语馆藏：巴黎Bibliothèque Sigmund Freud两册（其中一册显示可借、另一册仅馆内阅览）、日内瓦CPRS一册可借、里昂GLPRA一册可借、Saint-Étienne BFP两册可借。
+- 目录将版本著录为1972/1973年法语本，470页，ISBN 978-2-7073-0067-6。各馆的会员资格、馆际互借范围及国际邮寄条件尚未核实；“Disponible au prêt”仅表示该网络记录的本地可借状态。
+
+### E. 突尼斯：Institut de Recherche sur le Maghreb Contemporain（IRMC）
+- 馆藏记录：
+  https://www.irmcmaghreb-bib.org/cgi-bin/koha/opac-detail.pl?biblionumber=5794
+- 著录法语增订版“Nouv. éd. augm.”，Minuit，1992年馆藏记录，493页，ISBN 2707300675；状态显示Available，馆藏位置Magasin，索书号M 17748。
+- 该记录提供北非地区的另一实体馆藏线索，但Magasin位置可能需要馆员调取；不代表可国际借出或邮寄。
+
+### F. 其他国际联合目录
+- WorldCat法语增订版记录：
+  https://search.worldcat.org/title/Capitalisme-et-schizophrenie.-1-L%27anti-Oedipe/oclc/489582765
+- WorldCat确认1973年Minuit法语增订版的书目身份；本轮搜索结果未提供足以确认具体馆藏当前在架和跨境借阅条件的信息。
+- BnF书目确认1973年法语增订版书目身份，但目前未确认其可供公众外借或有完整数字全文：
+  https://catalogue.bnf.fr/ark:/12148/cb135437912
+
+### 国际路径优先级与限制
+1. 首先尝试Open Library的法语增订版Borrow入口；这是唯一有明确在线借阅入口的海外路径。
+2. 若数字借阅无法使用，海外实体馆藏中优先联系布鲁塞尔Ixelles公共图书馆、巴黎Bibliothèque Sigmund Freud、日内瓦CPRS、里昂GLPRA及美国Indiana University Bloomington，询问数字文献服务、馆际互借或可否委托复制符合版权限制的部分。
+3. 当前未发现任何已确认可向日本个人读者直接邮寄完整法语原著的海外馆藏。海外目录中的“Available/Disponible”均为当地馆藏状态，不等于跨境借阅许可。
+4. 以上海外路径不改变当前文本状态：完整、连续、可核验的法语增订版尚未实际取得。
