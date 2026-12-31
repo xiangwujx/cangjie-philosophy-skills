@@ -5,6 +5,8 @@ description: |
 source_book: 项目级应用工具；以Schelling《System des transscendentalen Idealismus》实践哲学为参照
 source_chapter: Part IV, System der praktischen Philosophie
 method_origin: project_level_application_from_schelling_practical_philosophy
+evidence_level: project_level_application_from_primary_text
+text_layer: project_tool
 tags: [schelling, freedom, institutions, cangjie]
 related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-opposition-identity-audit, cangjie-schelling-transcendental-version-position]
 ---
