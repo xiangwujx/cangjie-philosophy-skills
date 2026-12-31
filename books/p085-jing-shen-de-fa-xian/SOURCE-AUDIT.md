@@ -522,7 +522,7 @@ Carlos Gustavo Carrasco Meza 2010年论文《La tradición en la teología de Je
 
 可确认的作者研究操作包括：追踪历史/文学来源，辨析地理实体与文学空间，比较前文本和后文本的材料转化，解释同一母题在不同作者那里功能与情感色彩的变化。该方法与现有“文学接受链与跨时代比较”Skill直接相合，应作为该卡的作者原文依据补强，而非新增Skill。仍需继续核对1944年期刊版与1946年收入本书版本、以及2011年第九版的文本差异。
 
-来源：Bruno Snell, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no. 1 (1944), pp. 26–41, DOI: 10.1515/9783110241143.26; De Gruyter全文HTML；Oxford Readings in Classical Studies对文章发表史及1955年版本页码的说明。
+来源：Bruno Snell, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no. 1 (1944), pp. 26–41, DOI: 10.1515/9783110241143.26; De Gruyter出版页元数据及访问状态；Oxford Readings in Classical Studies对文章发表史及1955年版本页码的说明。
 
 
 ## 37. 第十一章“比喻、比较、隐喻与类比”：理论转引及方法论争议
