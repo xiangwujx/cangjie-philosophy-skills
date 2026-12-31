@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 目标写得越全，越要问总量降不降。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）再次批评个人绿色消费可能替代更大胆的结构性行动，并指出企业PR和品牌化可能吸纳环保话语。作者批判方向得到交叉支持；本卡三问与评审流程仍为项目工具。
 ## A1 — 原著中的应用
 
 官方试读直接支持作者对SDGs、绿色消费与绿漂的批判。把批判转成方案评审三问，是项目的应用设计；具体评估时仍需检查方案本身的证据，不能仅凭口号判定。
