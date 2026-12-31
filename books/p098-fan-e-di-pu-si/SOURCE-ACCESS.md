@@ -2,7 +2,7 @@
 
 核验日期：2026-12-31
 
-## 1. 出版社数字版（当前最直接的完整法语文本渠道）
+## 1. 出版社正式书目与授权数字版
 
 Les Éditions de Minuit正式书目页：
 https://leseditionsdeminuit.fr/livre-L%E2%80%99Anti_%C5%92dipe-2013-1-1-0-1.html
@@ -10,13 +10,22 @@ https://leseditionsdeminuit.fr/livre-L%E2%80%99Anti_%C5%92dipe-2013-1-1-0-1.html
 - 纸本书目：1972年，496页，ISBN 9782707300676；页面注明1973年有增订版。
 - PDF：ISBN 9782707327796。
 - ePub：ISBN 9782707327789。
-- 数字版标价：19.99欧元。
-- 出版社不直接在线销售，页面跳转至合作独立书店。
-- 出版社授权的Numilog试读PDF可直接读取：https://excerpts.numilog.com/books/9782707300676.pdf 。PDF末页明确说明该电子版于2013年9月18日由Minuit制作，底本为纸本ISBN 9782707300676。
-- 目前试读可见原书正文第9—24页，以及原书目录第495—500页。正文范围足以初步核验第一章开头的欲望生产、机器连接、无器官身体和社会生产；不能据此声称取得全书。
-- 执行建议：如用户已有法语原版或购买数字版，可上传版权允许范围内的文本供逐章核验；在此之前，不声称已取得完整法语原文。
+- 数字版由合作书店销售；出版社页面提供试读入口。
+- 出版社授权的Numilog试读PDF：https://excerpts.numilog.com/books/9782707300676.pdf 。PDF末页说明该电子版于2013年9月18日由Minuit制作，底本为纸本ISBN 9782707300676。
+- 该授权试读可见原书正文pp.9–24及目录pp.495–500。它能核验第一章开头，不能代表全书。
 
-## 2. 日本馆藏线索（CiNii）
+## 2. 第三方公开扫描件：法语增订版前200页
+
+扫描PDF：
+https://www.arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf
+
+- 扫描件版权页标注：©1972/1973 by Les Éditions de Minuit；题名页标注“Nouvelle édition augmentée”；ISBN 2-7073-0067-5。
+- 可检索正文范围：印刷页码约pp.7–200，涵盖第一章、第二章及第三章前段；文件末端可见印刷页码200。
+- 这份文件不是出版社或授权数字书店提供的文件。网页未显示足以确认上传者获得传播授权的材料；版权页明确提示未经授权不得复制。因此本项目仅将其作为可访问的一手文本扫描件进行有限核验，不将其登记为合法授权获取渠道，不复制或再发布文件。
+- 该扫描件不是完整496页原著；第三章后半、第四章及附录正文仍未取得。
+- 其版本标识为1972/1973增订版，不能与1972年初版或出版社授权试读的纸本底本无条件混同。引用时必须注明版本。
+
+## 3. 日本馆藏线索（CiNii）
 
 CiNii书目：
 https://ci.nii.ac.jp/ncid/BA24926025
@@ -27,7 +36,7 @@ https://ci.nii.ac.jp/ncid/BA24926025
 - 该记录只证明目录馆藏，不证明实时在架、校外开放或可借出。
 - 具体利用规则必须按馆分别核对；不要将《千高原》的馆藏与利用规则套用到本书。
 
-## 3. Open Library / Internet Archive 法语增订版（优先核查）
+## 4. Open Library / Internet Archive 法语增订版
 
 Open Library法语版本记录：
 https://openlibrary.org/books/OL17855616M/Capitalisme_et_schizophr%C3%A9nie_l%27anti-Oedipe
@@ -36,21 +45,21 @@ Internet Archive馆藏记录：
 https://archive.org/details/capitalismeetsch0000dele
 
 - Open Library将其列为1975年Éditions de Minuit法语版，版本说明为“Nouvelle ed. augmentée”（增订版），并显示Borrow入口。
-- Internet Archive馆藏元数据确认：出版者Paris: Éditions de Minuit，语言French，ISBN 2707300675；记录标注Access-restricted-item=true，属于受限借阅，不是公开免费下载。
-- Internet Archive记录将其关联到Open Library edition OL17855616M；馆藏页说明文本扫描件存在，但需通过借阅权限访问。
-- Open Library官方借阅规则说明：注册账号后可借阅；参与馆藏的数字书可由世界各地用户借阅；期限为1小时浏览或14天（取决于该书是否完整借阅）；若已借出可加入等待名单。
-- 本轮仅核实到版本记录和Borrow入口，未登录、未替用户借阅，亦未确认实时可借状态。用户可自行登录后检查该版本的Borrow/Read in Browser状态；若成功借阅，可在借阅期内在线阅读，或按平台授权方式使用受控PDF/ePub。
-- 该版本与Minuit出版社现行数字版纸本ISBN 9782707300676具有书目对应关系，但仍须以借阅版版权页和目录核对其具体印次及文本页码。
+- Internet Archive元数据标注Access-restricted-item=true，属于受限借阅，不是公开免费下载。
+- Open Library规则说明注册账号后可借阅；借期视馆藏授权状态而定，可能为1小时浏览或14天；若已借出可加入等待名单。
+- 本轮未登录、未替用户借阅，也未确认实时可借状态。用户可自行检查Borrow/Read in Browser状态。
+- 该馆藏仍是后续获取完整增订版的重要合法路径，但须以实际借阅版本版权页核对版本和页码。
 
-## 4. 特殊格式数字馆藏
+## 5. 特殊格式数字馆藏
 
-Bibliothèque Numérique Francophone Accessible（BNFA）有《L'Anti-Oedipe》书目，并列出DAISY与PDF格式：
+Bibliothèque Numérique Francophone Accessible（BNFA）书目：
 https://www.bnfa.fr/livre?biblionumber=27175
 
-- 该机构为无障碍数字图书馆；页面将作品标为非公有领域。
-- 这不是面向所有公众的开放下载渠道，使用资格和授权范围须遵守BNFA规则。
-- 不把搜索结果中出现PDF按钮等同于公众可合法自由下载全文。
+- 页面列出DAISY与PDF格式，并将作品标为非公有领域。
+- 该机构为无障碍数字图书馆，不是面向所有公众的开放下载渠道；使用资格和授权范围须遵守BNFA规则。
 
-## 5. 当前结论
+## 6. 当前结论与下一步
 
-已确认三类合法路径：出版社完整法语数字版购买、Open Library受限借阅法语增订版、日本大学馆藏阅览/借阅线索。当前已取得出版社授权试读节选；完整法语原文尚未实际取得。下一步优先核验Open Library借阅入口的实时可用状态；若无法借阅，再按用户所在地可执行的日本馆藏规则推进。
+- 已取得出版社授权节选pp.9–24。
+- 另有第三方扫描件可检索增订版pp.7–200，但传播授权未确认；它只能作为有限的一手文本核验材料，不能替代完整、合法取得的原著。
+- 全书496页完整法语文本尚未取得。下一步优先核验Open Library受限借阅的实时可用状态；若不可借，再按日本馆藏实际开放规则推进。
