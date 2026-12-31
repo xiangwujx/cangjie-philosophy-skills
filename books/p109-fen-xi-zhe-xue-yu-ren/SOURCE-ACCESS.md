@@ -1093,3 +1093,77 @@ Oxford Academic正式章节页确认：第13章标题为“The Illusion of Tax F
 - 页码：132–138。
 
 该官方页面提供摘要而非全文。关于2003年Boston Globe初刊全文的现状仍维持此前证据分级：同期转录副本可供正文核读，但尚未取得Boston Globe原报影像或官方档案全文。出版社收入版可作为文本核验依据，但不能据此宣称已获得初刊报纸原件。
+
+
+## 三十三、TLS初刊原文的新馆藏入口与OUP收入版交叉确认（2026-12-31）
+
+本轮没有取得三篇TLS初刊的原刊扫描件，但找到了此前未记录的日本大学远程访问入口，并通过Oxford Academic官方章节页确认三篇文章的2023年收入版本。应区分“原刊初刊证据”和“作者收入文集的正式文本”：后者可核对文章内容，但不能代替前者的原刊版面、标题和初刊排版。
+
+### 33.1 Gale档案的最新产品范围
+
+Gale日本官方产品页目前将TLS Historical Archive标示为1902–2024年，说明该档案提供全部期号数字化、匿名作者识别，并可通过所属机构访问；页面展示原刊facsimile与OCR阅读器。
+
+- Gale日本官方产品页：https://www.gale.com/jp/product-catalog/primary-sources/the-times-literary-supplement-historical-archive
+- Gale英文产品页（旧产品页仍标1902–2019）：https://gale.com/product-catalog/16581873
+
+各高校馆藏页面仍普遍标注1902–2019，可能是本校订购版本/目录更新时间不同；本项目三篇文章均早于2019年，不影响本次检索。
+
+### 33.2 已核实的日本大学访问入口
+
+**慶應義塾大学**：官方Database NAVI列有TLS Historical Archive，标注全塾、可远程访问；收录1902–2019年，支持按标题、作品名、作者、书评者、全文检索或按日期浏览，并可下载PDF或OCR文本。
+- 数据库导航：https://er.lib.keio.ac.jp/dbnavi/material.php
+- 页面条目位于“Times Literary Supplement Historical Archive”，官方目录注明Remote Access Available。
+
+**東洋大学**：图书馆数据库目录明确列出TLS Historical Archive，校外入口为学校代理登录后进入Gale，标注校内/校外均可使用、全文、无并发限制，但需要登录。
+- 官方条目：https://www.i-repository.net/il/meta_pub/G0000604seachDB_39
+- 校外访问入口：https://toyo.idm.oclc.org/login?url=https://link.gale.com/apps/TLSH?u=jptoyo
+
+**明治大学**：2026-04-01版电子资源目录列出TLS Historical Archive 1902–2019，注明学外VPN/学認访问。
+- 官方资源目录：https://www.meiji.ac.jp/library/search/e-resource.html
+- PDF目录（2026-04-01版）：https://www.meiji.ac.jp/library/search/Online_Resources_Class_20260401.pdf
+- Gale入口：https://go.gale.com/ps/start.do?p=TLSH&u=meiji
+
+**津田塾大学**：图书馆数据库页列出TLS Historical Archive 1902–2019，注明校内/VPN访问。
+- 官方数据库页：https://lib.tsuda.ac.jp/database.html
+
+**関西学院大学**：图书馆数据库目录列出TLS Historical Archive，使用环境明确标注学内/学外访问/远程PC。对位于关西地区的检索者，这是目前发现的地理上较近的可执行机构入口；但仍须具有该校授权账号或经其图书馆允许的使用资格。
+- 官方数据库目录：https://library.kwansei.ac.jp/tool/db/web_database/uweb_database_dlist.cgi
+
+**京都大学与大阪大学**：本轮核对的公开数据库目录中，京都大学Gale Primary Sources订购清单列出The Times Digital Archive等，但未列TLS Historical Archive；大阪大学目录也未发现TLS档案条目。因此不把这两所学校列为当前可用的TLS入口。
+
+以上是馆藏和访问方式的公开证据，不代表本项目已经获得任何学校账号或登录权限，也不代表可绕过机构授权。
+
+### 33.3 三篇TLS文章的OUP正式收入版本交叉确认
+
+Oxford Academic官方书目页确认本书2023年8月24日在线出版。官方章节页确认以下章节题名、作者和页码：
+
+1. **第4章 “Can We Survive?”**，pp.31–37。官方摘要说明该章评论Mark Johnston的《Surviving Death》，讨论自然主义世界观下的死亡后存续、个人同一性和心理连续性。
+   - https://academic.oup.com/book/46791/chapter-abstract/413411614
+   - DOI: https://doi.org/10.1093/oso/9780197681671.003.0004
+
+2. **第8章 “Effective Altruism”**，pp.77–85。官方摘要确认讨论William MacAskill、Peter Singer及有效利他主义运动，重点涉及个人行动、经济不平等和功利主义。
+   - https://academic.oup.com/book/46791/chapter-abstract/413412100
+   - DOI: https://doi.org/10.1093/oso/9780197681671.003.0008
+
+3. **第21章 “Is Metaphysics Possible?”**，pp.218–227。官方摘要确认该章回应Barry Stroud关于形而上学可能性的论证，涉及因果性、必然性、价值、准实在论及其对日常因果信念的解释困难。
+   - https://academic.oup.com/book/46791/chapter-abstract/413414204
+   - DOI: https://doi.org/10.1093/oso/9780197681671.003.0021
+
+OUP官方章节摘要只提供内容简介，不是全文。当前初刊标题异文仍需Gale原刊检索最终裁定：第8章TLS初刊题名在二手目录中出现“Better Ways to Help”/“Ways to Help”异文；第21章TLS初刊题名“Rain, Figaro and Metaphysics”与OUP收入章题名不同。应以Gale原刊页眉、目录记录和版面为准。
+
+### 33.4 当前可执行检索式
+
+进入Gale TLSH后，优先按日期浏览，不先依赖题名异文：
+
+- 2010-06-04：检索 Thomas Nagel / Mark Johnston / Surviving Death / Can We Survive?
+- 2015-11-20：检索 Thomas Nagel / William MacAskill / Peter Singer / Effective Altruism / Better Ways to Help
+- 2011-08-12：检索 Thomas Nagel / Barry Stroud / Rain, Figaro and Metaphysics / Is Metaphysics Possible?
+
+每篇保存两类证据：原刊facsimile（用于核验标题、日期、页码、版面）与OCR全文（用于逐字检索和内容校勘）。若OCR与版面不一致，以原刊图像为准。
+
+### 33.5 本轮结论
+
+- 三篇文章的2023年OUP正式收入版本均已由出版社官方章节页核实，篇名、页码和主题均明确。
+- 三篇TLS初刊原文尚未取得，仍未完成初刊影像级核验。
+- 已新增慶應、東洋、明治、津田塾、関西学院五个公开可核实的机构访问入口；使用仍需各校授权。
+- 目前最短执行路径是使用有权限的Gale TLSH账号按上述日期浏览。公开网页检索已不足以继续替代数据库检索，不再重复相同关键词搜索。
