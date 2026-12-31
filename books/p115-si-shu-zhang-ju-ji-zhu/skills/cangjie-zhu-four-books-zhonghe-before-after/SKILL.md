@@ -45,4 +45,6 @@ related_skills: [cangjie-zhu-four-books-li-two-senses, cangjie-zhu-four-books-st
 
 - 工作文本：《中庸章句序》《中庸章句》首章。
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)
+- 四库本《中庸章句》及《中庸章句序》对照：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)/中庸
+- 首章关键注文的初本/定本差异：SOURCE-ACCESS.md第12节；两篇序文对读：第15节。
 - 修订日期：2026-12-31。
