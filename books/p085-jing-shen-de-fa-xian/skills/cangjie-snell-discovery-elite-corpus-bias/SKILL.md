@@ -4,7 +4,7 @@ description: |
   当你要用少量留存材料（精英文本、成功案例、来开会的那些人）推断整体时使用：估算材料覆盖的人群比例，写出被静默的群体，再把结论限定到材料能支撑的范围；判据是「覆盖率估计＋一句限定」。适用于历史推断、用户研究、基层调研、组织诊断。不适用于样本设计良好的调查（按抽样）。英文触发： whose voices survived?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 7.1 二；5.2 第3步；6.3
+source_analysis_section: 7.1 二；5.2 第3步；6.3
 tags: [snell, evidence, cangjie]
 related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit]
 ---
