@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-myth-rebuild-redlines
 description: |
   当你为了凝聚人心要「造一个叙事」（单位精神、地方传说、品牌起源）时使用：先过三条红线——是否把某个群体写成天生的优越者、是否用故事替代可核事实、是否让代价被隐去；有一条不过就改写法；判据是「三线核查＋改写记录」。适用于文化建设、宣传叙事、地方文旅、企业史撰写。不适用于史实考证（按档案）。英文触发： three red lines before building a myth.
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 7 具名对手与时代边界；5 真问题三
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§20–25；1886《自我批评的尝试》§§6–7；现代接受史（项目级伦理工具）
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_ethics_tool_from_text_and_reception_history
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-myth-stock-inventory, cangjie-nietzsche-tragedy-three-layer-verdict, cangjie-nietzsche-tragedy-antidote-co-reading]
 ---
