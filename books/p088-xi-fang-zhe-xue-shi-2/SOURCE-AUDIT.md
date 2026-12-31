@@ -105,8 +105,8 @@ Thilly在同一引言中一方面要求历史学家客观、警惕自身选择�
 
 - Skill文件数：8，与索引和README一致。
 - 归属：1项作者明确提出的historico-critical method；7项项目级工具。
-- 结构：8项均具备R/I/A1/A2/E/B六部分。
-- 内部引用：related_skills全部指向现存文件，无断链。
+- 结构：8项均具备R/I/A1/A2/E/B六部分；Frontmatter均包含name、description、source_book、source_chapter、evidence_level、method_origin、text_layer、related_skills。
+- 内部引用：related_skills全部指向现存文件，无断链、无重复引用。
 - 来源边界：新作者方法卡锚定1914年版Introduction；其他7项均明确标记为项目级工具。
 
 代表性场景测试：
@@ -123,3 +123,16 @@ Thilly在同一引言中一方面要求历史学家客观、警惕自身选择�
 | 比较Thilly与Russell的哲学史叙述 | two-narrators-compare | 比较选材、结构、评价标准和叙事目标 |
 
 **最终结论**：P088按1914年版引言的可访问原文与版本材料范围结案。未声称对全书612页逐页扫描校勘；历史—批判方法的直接证据来自引言，其他章节可在后续具体哲学家专题中继续补充案例。
+
+
+## 9. 本轮结构复核与结案（2026-12-31）
+
+对8项Skill文件逐一复核后发现，原文件均缺少Frontmatter字段`evidence_level`与`text_layer`；其中3项的`related_skills`存在重复引用。现已逐项补齐证据层级与文本层次，并清理重复引用。
+
+复核结果：
+- 8项均有完整必需Frontmatter字段；
+- 8项均具备R/I/A1/A2/E/B六部分；
+- 关联Skill均指向现存文件，无断链和重复；
+- 1项作者明确提出的历史—批判方法与7项项目级工具的归属区分保持不变。
+
+**P088按1914年H. Holt版本引言的可访问原文、已核实的版本资料及当前8项Skill验收范围结案。** 未声称对全书612页逐页校勘。
