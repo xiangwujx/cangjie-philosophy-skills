@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-quote-provenance-check
 description: |
   当你准备引用一句「某某说过」的名言（讲话稿、文章、课件）时使用：核三处——出自本书还是遗稿/笔记、译者是谁、版本页码；核不到就改为转述；判据是「三处核对＋引用格式」。适用于写材料、讲课、公众号、答辩。不适用于无需署名的俗语（按俗语）。英文触发： is this quote really from that book?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 6 金句表与如实声明；2 纠偏
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §5（审美现象命题）；1888遗稿16[40]（KSA 13, S.500）
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_quote_audit_1872_and_1888
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, citation, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-read-the-retraction, cangjie-nietzsche-tragedy-antidote-co-reading, cangjie-nietzsche-tragedy-three-layer-verdict]
 ---
