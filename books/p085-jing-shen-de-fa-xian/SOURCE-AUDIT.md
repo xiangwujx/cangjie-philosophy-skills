@@ -514,7 +514,7 @@ Carlos Gustavo Carrasco Meza 2010年论文《La tradición en la teología de Je
 
 来源：Irmgard Yu-Gundert, “Kallimachos and Hesiodos,” *Seoul National University* journal article, p. 63 and n. 11; Reinhard Häußler, “Der Frieden des Alkidamas,” *Collectanea Philologica* 3 (1999), pp. 27–83, esp. note 94; Snell, “Über das Spielerische bei Kallimachos,” in *Die Entdeckung des Geistes*, 4th ed. (1975), pp. 244–256 (3rd ed. 1955, pp. 353–370).
 
-## 36. 第十六章“阿卡迪亚”：1944年原始论文全文可得
+## 36. 第十六章“阿卡迪亚”：1944年原始论文书目已定位，全文访问受限
 
 斯内尔“Arkadien, die Entdeckung einer geistigen Landschaft”最初发表于 *Antike und Abendland* 1 (1944), pp. 26–41；De Gruyter出版页确认其书目信息及1946年收入《精神的发现》的出版史，但当前正文访问受限，项目端尚未取得可逐页核验的完整原始论文。此前对出版社页面“全文HTML可得”的表述已在第42节更正。
 
