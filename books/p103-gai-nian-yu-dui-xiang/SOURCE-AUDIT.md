@@ -74,7 +74,7 @@
 | pp.198–202 | 第一阶/第二阶、存在、思想分解 | concept-object-types；logical-form-vs-grammar |
 | pp.201–203 | 属性与标志 | concept-object-types |
 | pp.204–205 | 不饱和性、关系需要论元 | concept-object-types |
-| p.205脚注7 | 不同表达可共享同一思想 | logical-form-vs-grammar |
+| p.196脚注7 | 不同表达可共享同一思想 | logical-form-vs-grammar |
 
 **覆盖判断**：文章pp.192–205及主要脚注均已映射到5张作者方法卡或明确列为边界；没有机械保留12张卡。
 
