@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-climate-justice-lever
 description: |
   当环保议题推不动，你想找一个能撬动的政治支点时使用：找杠杆——定位受损最重且最有动员力的群体，把减排诉求与他们的切身议题绑在一起；判据是「受损者＋诉求绑定＋一处联合行动」。适用于环境维权、社区动员、公益项目、政策倡议。不适用于须保持中立的行政协调（按程序）。英文触发： justice as the lever.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点六；第八章
+source_chapter: 第8章「気候正義という『梃子』」（官方目录证据；正文待核）
 tags: [saito, justice, cangjie]
+provenance: author_climate_justice_argument_plus_project_mobilization_workflow
 related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-saito-anthropocene-capital-transition-mediator, cangjie-saito-anthropocene-capital-externalization-mirror]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-sa
 
 ## R — 原文 / 原著方法论资源
 
-气候正义这根「杠杆」：若正义为杠杆，则南方之争成北方之压——方案的政治动力不在说服强者，而在联合受损者（中译·第八章；论点六 结论）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录明确以“气候正义作为杠杆”为第8章主题，并列出全球南方、地方自治、社会运动和食物主权等议题。作者论点涉及气候正义与政治行动的关系；现卡定位受损群体、绑定诉求、设计联署/共测/共访等步骤，是项目级动员流程，不能归为作者原文方法。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-sa
 
 ## A1 — 原著中的应用
 
-解析稿把「气候正义」列为方案的政治杠杆，并称接受史中有实践一线（一·四 接受史；二 论点六）。
+本卡把第8章气候正义与全球南方的议题转化为项目动员设计。具体动员对象、诉求与行动方式需由当地受影响群体决定，不能从目录标题直接推出统一策略。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-sa
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；目前正文证据范围见SOURCE-ACCESS.md，官方试读仅覆盖前言与第1章开头。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。中文解析稿LY.md未找到；授权全文尚未取得。
 - **蒸馏日期**：2026-12-23。
