@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 本地账面平了，全局账面未必平。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）讨论稀土竞争、生物质土地开发、土地掠夺及全球南方承受的环境代价，可辅助交叉核对外部化与不平等主题；不据此证明书中技术/空间/时间三型的完整正文论证。
 ## A1 — 原著中的应用
 
 官方目录表明作者分别讨论技术、空间、时间三类转嫁；把这三类转化为项目审查清单，是本Skill的应用设计。完整论证仍须以第1章日文正文复核。
