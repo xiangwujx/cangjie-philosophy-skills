@@ -23,7 +23,7 @@
 
 | # | Skill | 暂定用途 | 当前归属 |
 |---|---|---|---|
-| 1 | `cangjie-snell-discovery-word-absence-five-check` | 词语缺席与概念缺席的区分 | 项目级证据审查 |
+| 1 | `cangjie-snell-discovery-word-absence-five-check` | 区分词汇缺席、统摄性概念缺席与经验缺席；审查沉默推论 | 项目级工具；经Crofts 2022对Snell词汇方法的细致重建修订 |
 | 2 | `cangjie-snell-discovery-negative-evidence-strength` | 负证据强度评估 | 项目级证据审查 |
 | 3 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 项目级分析工具；未核实为作者方法 |
 | 4 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
