@@ -619,3 +619,20 @@ Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (1970), p.8及注释16，引
 这为第十三章补充了比“道路是思想象征”更具体的材料链：赫西俄德的伦理选择/艰难道路意象，以及后续犹太—基督教“两条道路”传统之间的母题比较。但当前证据仍来自Pestalozzi对斯内尔的引述和概述，不能确认斯内尔是否主张直接传播、独立发生或更复杂的接受关系；也不能把Pestalozzi对但丁的后续阐释归给斯内尔。与Nuber 2011年直接引述Snell p.322的“道路象征持续生成思想传统”相结合，可以将第十三章暂定理解为：从具体古代文本中的道路意象出发，分析其伦理/认识论功能，并追踪母题在后世传统中的再语境化。整章原文仍未取得，不新增Skill。
 
 来源：Bruno Snell, *Die Entdeckung des Geistes*, 3rd ed. (1955), ch. XIII, pp.320ff.; Hesiod, *Works and Days* 287ff.; Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (Berlin: de Gruyter, 1970), p.8 n.16; Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller* (2011), p.22 n.77.
+
+
+## 48. 第十章“劝勉德性”：从目录确认推进到论证轮廓核验
+
+Loy与Slawisch 2021年发表于 *Journal of Greek Archaeology* 的同行评审论文（vol.6, pp.166–199）第10页，对斯内尔《精神的发现》作了明确的学术史概述：斯内尔将希腊“理性”思想的形成置于史诗、抒情诗、戏剧的历史变化中；其“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”一章从荷马推进到苏格拉底，重点考察ἀρετή与σωφροσύνη两个概念词汇，并将词义变化与思想变化联系起来。该论文进一步指出，斯内尔关于希腊思想在公元前7至4世纪向个人道德和德性观念转变的论点，与Adkins的研究有相通之处。
+
+该证据能支持本章的论证轮廓，却仍然是二级研究的概括，不足以恢复斯内尔逐段分析。重要的是，Loy与Slawisch称其为1946年初版《精神的发现》的第七章；2011年第九版目录则将其列为第十章，页码151–177。另有1996年研究按1948年版本标注第七章pp.146–180。章节序号和页码随版本变化，必须以具体版本标识，不能把“第七章”与2011年第十章混为一谈。
+
+本章当前可确认的研究问题：斯内尔如何通过ἀρετή与σωφροσύνη的语义、语境及历史分布，论证从英雄伦理到反思性德性观念的变化；史诗—抒情诗—戏剧的分期是否真正由文本证据支撑；是否存在把多线变化压缩成通往苏格拉底的单线进步叙事。后两项属于审计问题，不能预先归为斯内尔结论。暂不新增Skill。
+
+来源：Michael Loy and Anja Slawisch, “Shedding light on the matter: Evaluating changing patterns of object dedication in Ionian sanctuaries (7th/6th–5th/4th centuries BC) with lexicometrical analysis,” *Journal of Greek Archaeology* 6 (2021), pp.166–199, esp. p.176 / PDF p.10; H. C. de Lima Vaz, “Ética e justiça: reflexões filosóficas no seminário CES 23/75,” *Síntese Nova Fase* 23, no.75 (1996), note 18; *Die Entdeckung des Geistes*, 9th ed. (2011), ch. X, pp.151–177.
+
+## 49. 第八章独立论文：2025年出版社页面确认开放获取状态
+
+Transcript Verlag / De Gruyter的2025年版本页面将斯内尔“Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern”明确标记为“Chapter Open Access”，并确认作者、书名、编辑者和页码264–280（DOI 10.14361/9783839402726-013）。这比此前仅有书目记录更进一步：正式出版方已将该章列为开放获取章节。当前网页文本解析仅返回书目信息与目录，未返回章节正文；因此项目端仍未实际取得可逐页核验的正文，不能声称完成了全文读取或与2011年第八章的逐段校勘。下一步应通过出版社章节PDF视图或机构仓储取得正文，再比较1948年校样、2005年正式版本、2025年开放获取版本及2011年《精神的发现》第八章。
+
+来源：Transcript Verlag / De Gruyter, Bruno Snell, “Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern,” *Demenz und Partizipation* (2025), pp.264–280, DOI 10.14361/9783839402726-013; SUB Göttingen archival description, *Festschrift Georg Misch* (1948), Fahnen-Abzug, pp.262–278.
