@@ -386,3 +386,16 @@ https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_L_Anti_O
 - 当前网页读取工具返回该Monoskop PDF不可访问；本轮直接下载尝试亦失败。未取得文件字节，无法检查页数、首尾页、目录和附录。
 - 另有公开网页文献引用同一Monoskop URL，或引用cequisecret.net上的同名文件；但这些引用不构成独立文件或完整性证据。cequisecret链接本轮也无法打开。
 - 处理结论：UQAM所列495页PDF仍是目前最有希望的完整扫描本线索，但现阶段只能确认“目录页面宣称存在”，不能确认实际文件可访问、内容完整或传播授权。此前的前200页扫描件不得用来填补该缺口。
+
+
+## 19. Google Books及其他全文索引检索（2026-12-31）
+
+- Google Books法语书目记录：
+  https://books.google.com/books/about/L_anti_Oedipe.html?id=0WUczQEACAAJ
+  - 记录书名、作者、Minuit、1972年、第二版、ISBN 2707300675 / 9782707300676、494页。
+  - 当前页面提供书目信息及封面说明，没有显示可供核验的正文预览或全文阅读入口；因此只作版本身份交叉核验，不计入已取得文本。
+- 另一条Google Books记录：
+  https://books.google.com/books/about/Capitalisme_et_schizophr%C3%A9nie_L_anti_%C5%92d.html?id=o9gUAAAAIAAJ
+  - 同样著录法语第二版/再版、494页、Minuit及相同ISBN；未见可供确认的完整正文访问。
+- 本轮对Internet Archive、Google Books及HathiTrust相关索引进行扩展检索，未发现新的、可确认开放全文的法语单册扫描本。
+- 结论：新增书目身份交叉证据，没有新增全文文本。不得将Google Books书目页或检索摘要误报为可读全文。
