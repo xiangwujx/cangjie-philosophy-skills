@@ -1167,3 +1167,21 @@ OUP官方章节摘要只提供内容简介，不是全文。当前初刊标题�
 - 三篇TLS初刊原文尚未取得，仍未完成初刊影像级核验。
 - 已新增慶應、東洋、明治、津田塾、関西学院五个公开可核实的机构访问入口；使用仍需各校授权。
 - 目前最短执行路径是使用有权限的Gale TLSH账号按上述日期浏览。公开网页检索已不足以继续替代数据库检索，不再重复相同关键词搜索。
+
+
+## 三十四、第13章Boston Globe初刊原报的新增馆藏通道
+
+本轮继续核查2003-01-26《The Illusion of Tax Fairness》初刊报纸的数字馆藏，发现Boston Public Library（BPL）提供Boston Globe 1872–2007年的ProQuest全文档案，覆盖目标日期；官方说明包含整版与单篇 reproductions，且可全文检索。这是目前新增的、与目标日期完全匹配的原报影像数据库入口。
+
+- BPL官方报纸资源页：https://www.bpl.org/resources-types/newspapers/
+- 具体条目：Boston Globe Full Text (1872–2007) via ProQuest，官方目录说明可从1872年首期起检索整版和文章复制件。
+- 访问限制：该页面没有明确承诺全球开放远程访问；实际使用可能需要BPL图书馆卡或在馆访问，须按其登录流程确认。
+
+Boston University Libraries也确认ProQuest Historical Newspapers收录Boston Globe历史版，校方页面给出的覆盖范围为1872–1988（其另一页面为1872–1995，说明数据库包/目录页面存在覆盖期差异）。
+- BU历史报纸说明：https://library.bu.edu/news/historical
+- BU新闻数据库说明：https://www.bu.edu/library/find-access/searching-online/news-newspapers/
+
+大阪大学公开数据库目录列出的ProQuest组合数据库包括ProQuest Central Premium、New York Times和中国报纸合集，但没有单列Boston Globe Historical Newspapers；不能据此认定大阪大学账号可访问1872–2007年Boston Globe整版档案。
+- 大阪大学数据库目录：https://www.library.osaka-u.ac.jp/resource/database/dblist/
+
+**当前最可靠的目标原报路线**：优先通过BPL的ProQuest Boston Globe 1872–2007档案检索2003-01-26，确认Ideas版H1并下载/保存文章页和整版；若远程授权不适用，再通过有ProQuest Historical Newspapers订购的机构图书馆或馆际文献服务请求复制。现有Groups.io同期转录仍是高度可信的正文副本，但不能替代原报版面。
