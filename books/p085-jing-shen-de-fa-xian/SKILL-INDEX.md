@@ -85,3 +85,10 @@
 
 - 第十五章“Über das Spielerische bei Kallimachos”：补充后世对斯内尔诗学判断的证据批评。后续必须区分原诗词例、作者阐释和二级研究质疑；暂不新增Skill。
 - 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：1944年作者原始论文全文可得，补强现有 `cangjie-snell-reception-chain-and-literary-comparison` 卡的原著依据；不另拆Skill。
+
+
+## 第十一章证据更新
+
+- `cangjie-snell-metaphor-and-concept-genesis`：补充Proscurcin 2014年对斯内尔第十一章的系统转述及其对“最早即最简单”假设的批评。应在使用时加入发展论前提审查；该证据仍属二级研究，不提升为完整原文核验。
+- 第十章目前仅确认目录范围，不新增方法卡。
+- 第十六章1944、1946、2011版本页码须分列，避免跨版本错配。
