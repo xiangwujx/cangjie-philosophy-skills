@@ -463,3 +463,44 @@ Springer 2024年出版的 *Values of Love and Ethical Reflection* 是胡塞尔�
 本轮未发现需要立即删除或合并的重复卡。第三章两卡虽同源于一章，但“探究如何在个体意向生活中发生”与“探究者如何从直接实践关切中抽离”属于不同分析问题；第四章的价值—意志—理由结构也不能并入第三章无兴趣态度。第二章自然/先验层次与第三章兴趣/无兴趣态度同样不能因均涉及探究立场而合并。
 
 **验收边界**：本轮只证明文件结构、执行步骤格式、索引覆盖及卡间引用关系通过检查；不证明作者原著方法已全文核验，也不提升任何候选卡的原著证据等级。正文未取得前，8项仍是候选结构。
+
+
+## 29. KAIST详细目录再核验：第三章与第五章的章内结构（第十三轮）
+
+本轮直接复核KAIST图书馆目标书目记录的内容字段，补获并校正第三章、第五章的章内目录。该来源是图书馆编目记录，不是原著正文；可用于确认标题层级和章节顺序，不能代替作者论证。
+
+### 29.1 第三章新增结构
+
+KAIST记录明确列出：
+- Aristotle’s “analyses”：科学中的问题关涉原因与起源；
+- Husserl’s discovery and description of genesis；
+- Passivity and Activity；
+- Normativity as a theme of genetic phenomenology；
+- Inquiry as a multi-layered striving for determination and differentiation；
+- The origin of inquiry in passivity；
+- Intellectus agens: the noetic activity of inquiry；
+- Interested and disinterested inquiry and the constitution of inquiring attitudes；
+- The need for further genetic analysis。
+
+这要求将第三章的结构理解为：古典科学原因/起源问题作为思想入口，转向胡塞尔发生现象学，再分析被动—主动、规范性、多层次规定/区分、noetic活动及探究态度构成。目录没有说明作者如何评价亚里士多德，也没有证明古典原因分析与胡塞尔发生分析等同；这些都必须留待正文。
+
+### 29.2 第五章新增结构
+
+KAIST记录明确列出：历史问题；原则与给予性；生成性主题初步勾勒；home/alien问题；instinct/reason；作为参与世界视域的world-inquiry之生成；出生、童年与本能向探究的发展；本能、模仿与历史的原初Why问题；从神话到哲学的Why问题转变；神话意义/价值相对于homeworld；神话世界相遇与希腊哲学惊异的出现。
+
+据此将第五章结构分为：
+1. 历史与生成性前提：历史问题、原则/给予性、home/alien、本能/理性；
+2. 世界探究的个体—代际生成：出生、童年、本能、模仿、原初Why及世界视域参与；
+3. Why问题的历史转化：神话家园世界的意义/价值结构、异质神话世界相遇、希腊哲学惊异。
+
+理论科学客观化与现象学回问仍由章节摘要支持，不应伪装成KAIST目录明确列出的章内标题。
+
+### 29.3 已落实的GitHub修订
+
+- FRAMEWORK.md第三层补入亚里士多德原因/起源入口、发生现象学规范性和noetic活动；第五层改按KAIST目录顺序组织。
+- 第三章候选Skill补入古典科学原因/起源问题与胡塞尔发生分析之间的比较边界；执行步骤明确要求不预设两者等同。
+- 第三章Skill执行步骤现为1—10连续编号。所有新增步骤均标注为项目级操作化，不归为作者原文程序。
+
+**证据结论**：第三章和第五章从“摘要+目录”推进为“章节摘要+独立摘要+较完整章内目录”的结构级交叉核验；没有取得正文，不能升级为全文证据等级，也不因此新增Skill或结案。
+
+来源：KAIST Library详细目录；PhilPapers第三章摘要；Springer官方书目与章节摘要。
