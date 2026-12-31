@@ -3,19 +3,19 @@ name: cangjie-snell-genre-comparison-of-self-presentation
 description: |
   当研究者试图从史诗、抒情诗、戏剧等文学文本推断作者身份、个体意识或主体性变化时使用：先限定体裁和历史语料，再比较作者署名、自我指称、发言位置、表达对象及文本功能，最后判断这些差异是否构成历史性的自我呈现变化。判据是「体裁限定＋自我呈现标记＋跨体裁对照＋历史解释限度」。适用于文学史、思想史、主体性史和概念史。不适用于仅凭第一人称代词或作者署名就断言心理自我已经形成。英文触发：compare genre-specific forms of self-presentation across historical periods.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on the 1948 German 2nd edition)
-source_chapter: Chapter 3, "The Rise of the Individual in the Early Greek Lyric", p. 44 (Snell passage quoted by Charles David Legere, 2011)
-method_origin: author_text_quoted_in_secondary_source_provisional
+source_chapter: 1953 English ch. 3, "The Rise of the Individual in the Early Greek Lyric", pp. 43–70; later German 9th ed. ch. IV, pp. 56–81
+method_origin: author_text_directly_available_in_early_translation; later_edition_collation_pending
 tags: [snell, genre-comparison, lyric, self-presentation, intellectual-history]
 related_skills: [cangjie-snell-discovery-genre-vs-mind, cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-semantic-field]
 ---
 
 # 跨体裁比较中的自我呈现与个体化线索
 
-## R — 原著依据（经二级文献转引）
+## R — 原著依据（1953年英译本整章可读；后期德文版待校勘）
 
 斯内尔第三章《早期希腊抒情诗中个体的兴起》比较史诗与抒情诗中“作品背后的人”的呈现方式。他指出，两种体裁最显著的差异之一，在于诗人作为个体的出现：荷马的身份问题长期悬而未决，而抒情诗人会报出自己的名字、谈论自己，并逐渐以可辨认的人格形象出现。
 
-这一段由Charles David Legere在2011年加州大学伯克利分校博士论文中直接转引，注明来源为Snell该章第44页。该论文随后概括，Snell把抒情诗与史诗之间的体裁差异解释为个体意识出现的历史变化。此处只把Snell直接引文作为作者证据；二级作者对其进步史叙事的概括不视为Snell原文。
+此前曾以Charles David Legere 2011年博士论文对Snell第44页的直接转引作为主要证据。现已取得1953年Rosenmeyer英译本第三章“The Rise of the Individual in the Early Greek Lyric”完整OCR（pp.43–70），可直接审读作者整章论证。Legere的引文保留为独立二级佐证，不再构成本卡的证据上限。该译本依据1948年德文第二版；后期德文第九版对应第四章（pp.56–81），尚未逐字校勘，不能将两版页码或措辞混用。
 
 ## I — 方法论骨架
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-snell-discovery-genre-vs-mind, cangjie-snell-historical
 
 ## B — 边界
 
-- 当前依据是Snell第44页原文经二级文献直接转引，尚未取得第三章完整正文。
+- 作者正文证据为1953年英译本第三章完整OCR；后期德文第九版第四章尚未逐字校勘。
 - 作者署名、第一人称和自我叙述并不自动证明现代意义上的个体意识或内在自我。
 - 体裁差异可能来自表演、传播、社会角色和文本功能，不能一概归因于心理结构变化。
 - Snell关于个体意识历史兴起的解释应接受语料代表性、反例和非线性历史路径的检验。
