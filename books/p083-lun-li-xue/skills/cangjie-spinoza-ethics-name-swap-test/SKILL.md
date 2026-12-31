@@ -43,7 +43,7 @@ related_skills: [cangjie-spinoza-ethics-geometry-method-check, cangjie-spinoza-e
 ## B — 边界
 
 - 不得把Deus、Natura、Substantia在所有语境中当作完全同义。
-- “Deus sive Natura”作为解释公式，不能代替对实体、属性、样式及自然秩序的具体分析。
+- “Deus sive Natura”是常见的解释性概括，不应不加说明地当作《伦理学》各处的逐字原句；它也不能代替对实体、属性、样式及自然秩序的具体分析。
 - 术语测试只审查文本功能和概念关系，不据此推断作者的私人信仰。
 
 ## 使用纪律
