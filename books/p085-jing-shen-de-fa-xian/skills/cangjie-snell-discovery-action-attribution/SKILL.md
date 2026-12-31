@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 4.1 模型二；3.2 论点二、四
 tags: [snell, language, cangjie]
-related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-genre-vs-mind, cangjie-snell-discovery-same-corpus-two-readings]
+related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-genre-vs-mind, cangjie-snell-discovery-abductive-alternatives]
 ---
 
 # 看谁作主语：是他做的，还是发生在他身上
@@ -58,7 +58,7 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery
 
 - `cangjie-snell-discovery-semantic-field`
 - `cangjie-snell-discovery-genre-vs-mind`
-- `cangjie-snell-discovery-same-corpus-two-readings`
+- `cangjie-snell-discovery-abductive-alternatives`
 
 ## 审计信息
 
