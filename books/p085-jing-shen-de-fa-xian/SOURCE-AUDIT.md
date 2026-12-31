@@ -773,3 +773,14 @@ Harbsmeier把不同文本中的“道路”区分开来：
 新增证据属于“二级研究直接定位斯内尔旧版页码，并以古代原典段落作比较核验”。它比单纯主题概述更具体，但仍未取得斯内尔第十三章完整正文。该材料补充现有项目级道路母题核验矩阵；不新增Skill，也不把Harbsmeier的比较方法冒充斯内尔的方法。
 
 来源：Martin Harbsmeier, “Glaukon am Scheideweg. Zur kritischen Verarbeitung eines literarischen Motivs in Platons Politeia,” in Michael Erler and Jan Erik Heßler (eds.), *Argument und literarische Form in antiker Philosophie* (Berlin/Boston: De Gruyter, 2013), pp.85–106, esp. pp.86–89 and 104–105, DOI 10.1515/9783110338942.85; Bruno Snell, “Das Symbol des Weges,” *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.320–333, esp. pp.322, 325; 9th ed. (2011), pp.219–230; Hesiod, *Works and Days* 287–292; Xenophon, *Memorabilia* 2.1.21–34; Plato, *Republic* 328d–e, 364c5–d3, 619d–e; Theognis 911–914.
+
+
+## 57. 全书原著获取路径复核：第九版PDF商品存在，开放获取正文仍未取得
+
+本轮再次核查第八章独立论文的数字访问入口，并核对全书第九版获取渠道：
+
+1. De Gruyter章节的常规HTML路径（/document/doi/10.14361/9783839402726-013/html）与PDF路径（/document/doi/10.14361/9783839402726-013/pdf）均未能由当前网页读取工具打开；出版社原章节页面仍显示“Chapter Open Access”和“Chapter PDF View”，但项目端没有取得PDF字节或正文文本。状态继续记为“开放获取入口确认，正文未取得”。
+2. Hugendubel列有斯内尔《Die Entdeckung des Geistes》第九版电子PDF商品，标注2011年4月4日出版、334页、19.91 MB、ISBN 9783647257310，并确认第九版与第八版内容相同；页面提供购买/下载商品信息，但并未向项目端开放文件。该记录证明存在合法商业数字版本，不等于已取得原文。
+3. 因而目前可执行的全文获取路径有两类：第八章独立论文的出版社开放获取PDF入口（当前工具无法提取）；全书第九版商业电子PDF（需合法购买或机构授权）。在未取得实际文件前，不得声称完成全书或第八章全文核验。
+
+来源：De Gruyter, DOI 10.14361/9783839402726-013, chapter page and PDF/HTML paths; Hugendubel, Die Entdeckung des Geistes, 9th ed. eBook PDF, ISBN 9783647257310, product page.
