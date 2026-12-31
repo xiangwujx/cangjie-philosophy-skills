@@ -298,3 +298,18 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 据此新增Skill `cangjie-snell-reception-chain-and-literary-comparison`，提炼作者实际使用的“原作—中介传统—后世接受者”链式考察方法。该卡直接依据1953年英译本可见作者正文，证据强于二级文献概述；但英译本底本为1948年第二版，仍不能替代1975年后期定型版复核。
 
 来源：https://www.enotes.com/topics/callimachus/criticism/criticism/bruno-snell-essay-date-1948
+
+
+## 19. 第十三章《Arcadia》部分作者正文
+
+本轮取得eNotes刊载的斯内尔《Arcadia: The Discovery of a Spiritual Landscape》部分正文。页面注明该文原为斯内尔作品的一章，1953年英译本收入；当前网页只重印该章的一部分，不能当作完整章节。
+
+该部分正文直接展示作者的来源链研究：
+- 从波利比乌斯关于阿卡迪亚人自幼习歌、举行歌唱竞赛的记载，追踪维吉尔如何把这一材料理解为阿卡迪亚牧人歌唱传统；
+- 把忒奥克里托斯的西西里牧歌、斯忒西科罗斯的达夫尼斯故事、荷马盾牌上的牧人音乐意象纳入更长的文学谱系；
+- 对读忒奥克里托斯与维吉尔，说明同一牧歌场景如何从带有反讽的现实/文学张力，转化为更庄严、更理想化的田园世界；
+- 追踪神话人物、地名和牧歌母题如何在罗马文学中成为象征性空间，分析神话与现实、经验地理与精神景观之间的转换。
+
+这与第十二章《Art and Play in Callimachus》形成方法上的相互印证：斯内尔持续追踪原作、文学中介、后世接受者之间的文本关系，并结合各自时代的诗学和社会语境解释变形。因此将该证据并入 `cangjie-snell-reception-chain-and-literary-comparison`，不另拆独立Skill。
+
+来源：https://www.enotes.com/topics/eclogues-virgil/criticism/criticism/bruno-snell-essay-date-1953
