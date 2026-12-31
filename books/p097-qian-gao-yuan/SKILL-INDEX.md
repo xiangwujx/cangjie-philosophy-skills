@@ -11,7 +11,7 @@
 | 2 | cangjie-deleuze-plateau-plateau-not-chapter | 前言p.8；高原1 | 已按法语节选及官方定义重构 |
 | 3 | cangjie-deleuze-plateau-deterritorialize-reterritorialize | 高原1：兰花与黄蜂 | 已按法语节选重构；后续高原仍待核 |
 | 4 | cangjie-deleuze-plateau-config-not-entity | 前言；高原1：Agencement | 已按法语节选重构 |
-| 5 | 待核：皇家科学与游牧科学 | 高原12，p.434起 | 见 [PENDING-SKILLS.md](PENDING-SKILLS.md) |
+| 5 | 待核：少数科学与国家思想/游牧学 | 高原12，p.434起 | 见 [PENDING-SKILLS.md](PENDING-SKILLS.md) |
 | 6 | 待核：战争机器与国家装置 | 高原12–13，pp.434–591 | 见 [PENDING-SKILLS.md](PENDING-SKILLS.md) |
 
 ## 归属纪律
