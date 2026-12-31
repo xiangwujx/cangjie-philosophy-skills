@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-teacher-irony-audit
 description: |
   当你提出一套主张、办一场培训、推行一项做法，周围全是赞同声时使用：主动安排一次「反例会」——请最认同的人提三条反对，并当场写下你会修改哪一条；判据是「反例三条＋修改承诺」。适用于宣讲、培训、改革试点、写文章、带团队。不适用于应急指挥与安全执行（须服从）。英文触发： let the believer test the teaching.
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 3·6 模型六；2·10 第四部反讽
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Von der schenkenden Tugend §3；Teil IV: Der höhere Mensch, Das Eselsfest, Das Zeichen
+method_origin: project_level_teacher_feedback_and_irony_audit
+evidence_level: primary_text_verified_via_eKGWB_parts_I_IV
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, feedback, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche-zarathustra-style-parody-detection, cangjie-nietzsche-zarathustra-four-track-audit]
 ---
