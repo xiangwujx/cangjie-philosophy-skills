@@ -308,3 +308,8 @@ Internet Archive 1953年英译本第四章“Pindar's Hymn to Zeus”全文OCR�
 ## 第二章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第二章“The Olympian Gods”全文OCR可读，约pp.23—42，对应后期德文第二章“Der Glaube an die olympischen Götter”（2011年第九版pp.30—44），尚未逐字校勘。斯内尔以现代“信仰/不信仰”概念与荷马宗教的差异为切入，分析神祇的自然性、神人关系、惊异（thaumazein）、奥林匹斯秩序和人的自主性发展，并将其纳入欧洲思想谱系。该章可作为历史距离校准的作者正文实例，但其跨宗教比较和“奥林匹斯诸神造就欧洲人”等强文明史判断必须单独审查。详见SOURCE-AUDIT第74节。
+
+
+## 第七章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第六章“Aristophanes and Aesthetic Criticism”全文OCR可读，约pp.113—135，对应后期德文第七章“Aristophanes und die Ästhetik”（2011年第九版pp.111—126），尚未逐字校勘。斯内尔从《蛙》对欧里庇得斯的批评出发，追踪阿里斯托芬的审美标准如何经施莱格尔传至尼采，并反过来批判他们将局部判断扩大为普遍文化衰败论；他还以《美狄亚》《希波吕托斯》《伊菲革涅亚在奥利斯》分析欧里庇得斯的内在良知、道德禁制和个人道德热情。现有文学接受链Skill据此补强。详见SOURCE-AUDIT第75节。
