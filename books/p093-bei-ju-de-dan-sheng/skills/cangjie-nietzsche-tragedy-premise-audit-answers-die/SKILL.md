@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-premise-audit-answers-die
 description: |
   当你发现一本旧书、一套旧方案的前提已被推翻，却不知它是否还有用时使用：先列五个默认前提，逐条标「仍立/已倒」，再单列其中仍然活着的问题；判据是「前提表＋活问题清单＋一句取舍」。适用于读旧经典、评估过时方法、复盘老方案。不适用于现行法规与技术标准（按现行）。英文触发： answers dead, questions alive?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 7 前提审计；1·1 问题意识限度
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§1、11–18、20–25；1886《自我批评的尝试》§§1–7
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_version_audit_from_1872_and_1886
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, evaluation, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-read-the-retraction, cangjie-nietzsche-tragedy-three-layer-verdict, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
