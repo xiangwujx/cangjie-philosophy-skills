@@ -3,7 +3,7 @@ name: cangjie-frege-concept-object-logical-form-vs-grammar
 description: |
   当同一思想可以用不同句式表达，或语法主语、主动被动形式似乎改变了逻辑关系时使用：区分思想本身与句子的分解方式，比较不同表达是否保留同一思想，再重建逻辑主谓结构；判据是“多种表达—共同思想—逻辑分解—意义差异”。适用于逻辑分析、论文写作和文本解释。
 source_book: Gottlob Frege, "Ueber Begriff und Gegenstand" (1892)
-source_chapter: pp. 197–200; p. 205, footnote 7
+source_chapter: pp. 199–200; p. 196, footnote 7
 tags: [frege, logical-form, grammar, thought, cangjie]
 related_skills: [cangjie-frege-concept-object-is-copula-identity, cangjie-frege-concept-object-concept-object-types]
 ---
