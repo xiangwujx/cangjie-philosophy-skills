@@ -1214,3 +1214,36 @@ Internet Archive 1953年英译本第十二章“Art and Play in Callimachus”�
 1953年英译本第十三章作者正文全文OCR可读（pp.281–307）；OCR存在少量缺字和识别错误。该文本对应早期英译本所据的1948年德文第二版章节体系，后期德文第十六章尚未逐字校勘。1944年期刊原文仍未取得完整扫描或可逐页核验文本。因此现将状态更新为“作者正文完整早期英译可读；1944期刊版及1975/2011后期德文版待校勘”，不能继续笼统标记为“阿卡迪亚作者全文未取得”。
 
 来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.13, “Arcadia: The Discovery of a Spiritual Landscape,” pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVI, pp.257–274. Original article: “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41; full issue text not yet independently collated.
+
+
+## 69. 第十四章取得1953年作者正文全文：The Discovery of Humanitas, and Our Attitude Toward the Greeks
+
+### 1. 文本身份与版本映射
+
+1953年Rosenmeyer英译本第十一章“The Discovery of Humanitas, and Our Attitude Toward the Greeks”完整OCR可读，书内页码约pp.246–263。后期德文版对应第十四章“Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen”（2011年第九版pp.231–243）。两者主题和章节对应明确，尚未逐字校勘1975/2011年德文定型版。
+
+### 2. 斯内尔的论证结构
+
+1. **先拆解现代“人文主义”标签。** 斯内尔指出humanism一词形成很晚（1808年），不能直接用它概括古希腊人的自我理解。古希腊语中“人”首先与神相对，指有死、脆弱的凡人；现代“人文/人道”则常以人区别于野蛮人或非理性动物。
+2. **要求以历史语境解决概念矛盾。** 现代人把古典希腊视为人文主义源头，却又把古希腊人理解为低估人的存在。斯内尔提出必须通过语文学细节和历史视角解释这一矛盾，避免停留在现代口号。
+3. **从神人对立到人的尊严。** 斯内尔将悲剧、欧里庇得斯、女性与奴隶形象，以及公元前五世纪雅典社会变化联系起来，说明“人”作为凡人、受苦者和有尊严者的意义逐步改变。他以约公元前420年后的阿提卡墓碑为材料，指出奴隶女性与女主人并列呈现，显示人的尊严观念进入视觉文化。
+4. **philanthropia成为人道观念的综合表达。** 斯内尔分析色诺芬、伊索克拉底等文本，说明philanthropos/philanthropia从神对人的恩惠、友善情感，逐步进入怜悯、宽恕、仁慈和法律公平等语境；但古代人仍可能把“爱人”理解为对弱者的居高临下施惠。
+5. **人文性并非哲学家首先发现。** 斯内尔认为，希腊人对人类尊严和温和交往的认识主要形成于公元前五、四世纪雅典社会生活，并在米南德新喜剧中达到优雅表达；这与伊索克拉底强调教育、修辞和言说能力的路径不同。
+6. **罗马humanitas融合人道与人文学术。** 斯内尔追踪西塞罗及罗马传统，指出humanitas逐渐结合待人宽厚、优雅风度与古典教育；再经西塞罗、彼特拉克、伊拉斯谟等进入欧洲文化。
+7. **现代欧洲的人文主义危机。** 斯内尔讨论路德对伊拉斯谟的批评、温克尔曼对巴洛克修辞的反拨、两次世界大战之间的新型伦理/政治人文主义，分析现代人如何在古典传统、基督教信仰和政治实践之间重新定位人。
+8. **历史相对性与经典价值的张力。** 斯内尔明确反对把希腊作品当作永恒完美、超越历史的标准；伟大作品恰恰深刻带有其时代精神，艺术、诗歌和语言都保存着现代人感到陌生的历史根源。但他也承认历史主义并未摧毁人们对古典美的欣赏，欧洲文化仍继承希腊关于真、善、美和正义的信念。
+9. **对绝对主义的警惕与人的尊严。** 章末指出，真理和正义等绝对价值可能被人或制度垄断，进而使道德变成破坏性力量；因此即使人不能成为人文主义学者，也应承认每个人拥有尊严和自由，并保持礼貌、宽容和反讽。
+
+### 3. 对历史进步叙事审查的意义
+
+本章为现有项目级目的论审查工具提供了双向证据：
+- 斯内尔明确反对把古典作品视为永恒、无条件的规范，承认作品必须从其时代的宗教、社会和语言根源中理解；这不是一个简单的“希腊文化天然超越历史”的立场。
+- 同时，他仍把希腊关于真理、美和正义的发现描述为欧洲文化持续继承的遗产，并以古希腊社会的人文性发展作为重要源头。这形成历史特殊性与欧洲普遍遗产叙事之间的张力。
+- 他对philanthropia的叙述也包含自身价值选择：把某些雅典社会阶层视为人文性的最高表达，须审查其精英语料和社会代表性，不能直接等同于全体古希腊人的经验。
+- 因此，审查斯内尔不能只指出其欧洲中心倾向，也要呈现他明确反对无历史尺度的古典主义之处；需要区分作者对古代材料的历史化、对欧洲继承链的建构，以及他在现代政治危机中作出的规范性主张。
+
+### 4. 证据等级
+
+1953年英译本第十一章作者正文全文OCR可读（pp.246–263）；后期德文第十四章尚未逐字校勘。OCR个别希腊词和引文存在识别错误，涉及philanthropia、古代原典及墓碑年代时须回看图像或可靠校勘本。
+
+来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.11, “The Discovery of Humanitas, and Our Attitude Toward the Greeks,” pp.246–263; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XIV, pp.231–243.
