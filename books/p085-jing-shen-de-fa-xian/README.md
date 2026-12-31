@@ -254,3 +254,10 @@ Klooster 2009年阿姆斯特丹大学博士论文第八章pp.219—242已取得�
 ## 第八章原著证据重大更新：1953年作者手稿英译全文
 
 Internet Archive已开放1953年Rosenmeyer英译本 The Discovery of the Mind 的完整OCR文本。译者说明（p.v）明确：全书以1948年德文第二版为基础，另将斯内尔本人提交的手稿译为第七章“Human Knowledge and Divine Knowledge Among the Early Greeks”。该章正文pp.136—152已可直接读取。它与后期德文版第八章“VIII. Menschliches und göttliches Wissen”主题对应，但尚未逐字对照1975/2011年德文定型版，因此只能标记为“作者手稿英译全文已取得，后期版待校勘”。本章论证涵盖荷马、赫西俄德、色诺芬、赫卡泰俄斯、希罗多德、赫拉克利特、阿尔克迈翁、巴门尼德、恩培多克勒和苏格拉底，形成神知/人知、传闻/目击、经验/推测、感官/理智等认识结构的历史比较。详见SOURCE-AUDIT第63节。
+
+
+## 第十一章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本完整OCR现已确认第九章“From Myth to Logic: The Role of the Comparison”全文，书内页码约pp.191—225。译者说明记载该文此前发表于1947年《Geistige Welt》。它与后期德文第十一章“Gleichnis, Vergleich, Metapher, Analogie”主题对应，但尚未逐字校勘1975/2011年德文定型版。
+
+全章直接展示斯内尔如何从日常名词分类、形容词和动词比较，推进到荷马明喻、神话范型、萨福/品达比例、梭伦隐含因果、恩培多克勒科学类比、赫拉克利特必要隐喻和柏拉图逻辑分割。它同时强调神话与逻辑并非完全互斥，过渡缓慢且不彻底。现有比较/类比Skill据此补强并修正适用边界，不新增Skill。详见SOURCE-AUDIT第65节。
