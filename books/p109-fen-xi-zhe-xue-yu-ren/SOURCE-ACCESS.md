@@ -1235,3 +1235,42 @@ Boston University Libraries也确认ProQuest Historical Newspapers收录Boston G
 3. 日本部分大学通过RapidILL可尝试调取海外文献，但需用户所属机构账号及馆际合作范围支持。
 4. Boston Globe目标文章正文已有高度可信的2003年同期转录副本；原报影像仍未取得。TLS三篇原刊仍以Gale机构数据库为最短路径。
 5. 本轮没有取得新的原刊全文/影像，也没有改变12张Skill卡片的状态；不将本轮登记为原著核验完成。
+
+
+## 三十六、Gale TLS Historical Archive日本机构入口继续扩展
+
+本轮继续检索日本高校数据库目录，新增确认以下机构持有TLS Historical Archive。它们是授权访问线索，不意味着公众可直接使用。
+
+### 36.1 新增确认的机构入口
+
+1. **中央大学（Chuo University）**
+   - 官方数据库目录明确列出Times Literary Supplement Historical Archive。
+   - 校外访问支持统一认证VPN／学认（GakuNin）。
+   - https://www.chuo-u.ac.jp/library/database/
+   - 这是本轮新增、且访问方式明确的正式入口。
+
+2. **国际基督教大学（ICU）**
+   - ICU图书馆面向校友／访客的数据库清单列有TLS Historical Archive，标注覆盖1902–2014。
+   - https://www-lib-en.info.icu.ac.jp/user-specific-guide/alumni-visitors
+   - 该清单覆盖2010、2011两篇目标初刊，但不覆盖2015-11-20文章；且适用资格和校友服务登录条件需由ICU确认，不能作为三篇文章的完整解决方案。
+
+3. **九州产业大学**
+   - 官方数据库目录列出TLS Historical Archive 1902–2019，说明校内和My Library校外访问。
+   - https://libwww2.kyusan-u.ac.jp/db.html
+   - 访问须有该校My Library账号。
+
+4. **清泉女子大学**
+   - 官方图书馆目录列出TLS Historical Archive，标注学外访问；页面所列覆盖期为1902–2014。
+   - https://www.seisen-u.ac.jp/library/link/english.html
+   - 适用于2010、2011两篇初刊的潜在线索，不覆盖2015年目标文章；具体身份资格仍需确认。
+
+### 36.2 现有入口中对三篇目标文章的覆盖
+
+- 2010-06-04和2011-08-12均早于2014年，理论上可由覆盖1902–2014的ICU、清泉女子大学历史档案查询。
+- 2015-11-20需要覆盖至少至2015年的订阅；应优先考虑已确认1902–2019覆盖范围的慶應、東洋、明治、津田塾、関西学院、中央大学及九州产业大学。
+- 中央大学与关西学院大学均明确列出校外认证访问；慶應也明确列出远程访问。所有访问仍须各校成员身份或授权账号。
+- 当前浏览器没有已登录的Gale会话，因此尚不能直接执行日期浏览和下载。
+
+### 36.3 本轮检索结论
+
+日本可访问TLS Historical Archive的机构名单进一步扩大，且已确认多个机构提供校外VPN／学认访问。检索路径已足够明确；继续扩大名单的边际收益较低。下一步应优先使用具备授权的机构账号实际进入Gale，按日期下载三篇文章的原刊影像与OCR，而不是继续重复搜寻未授权公开网页副本。
