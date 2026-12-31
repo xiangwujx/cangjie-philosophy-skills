@@ -1,66 +1,54 @@
 ---
 name: cangjie-schelling-transcendental-presentation-over-argument
 description: |
-  当一个整体性的东西（氛围、品质、风格、成效）用概念解释越说越散时使用：改用呈现——样板、试点、现场、样片，让人直接看到整体；并配一句「看什么」的指引与判据；判据是「呈现载体＋观看指引＋验收点」。适用于工作汇报、方案说服、审美与风格沟通、乡村建设。不适用于必须以条文为准的合规事项（按条文）。英文触发： show it instead of arguing it.
-source_book: 弗里德里希·威廉·约瑟夫·谢林《先验唯心论体系》
-source_chapter: 2·2 其五；5·1 F5；6·1 论点6
-tags: [schelling, communication, cangjie]
-related_skills: [cangjie-schelling-transcendental-keystone-slot, cangjie-schelling-transcendental-intuition-as-bet, cangjie-schelling-transcendental-non-opposition-recast]
+  当一个整体性概念难以仅靠抽象定义呈现，且需要让人把握其结构时使用：先写清概念论证，再选择模型、样本、作品或现场作为呈现载体，说明该呈现究竟展示了哪种关系，并标出它不能证明的部分。判据是「概念论证＋呈现载体＋观看指引＋证明边界」。适用于哲学教学、艺术阐释、设计汇报和复杂系统说明。不适用于以艺术呈现替代法律条文、实验数据或逻辑证明。英文触发： use presentation to make a conceptual unity perceptible.
+source_book: 项目级应用工具；以Schelling《System des transscendentalen Idealismus》艺术哲学为参照
+source_chapter: Introduction §3; Schluss der Philosophie der Kunst
+method_origin: project_level_presentation_tool_from_schelling_aesthetics
+tags: [schelling, art, presentation, cangjie]
+related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-intuition-system-closure-audit, cangjie-schelling-transcendental-version-position]
 ---
 
-# 讲不清的时候，做出来给人看
+# 艺术呈现与概念论证：让统一获得可感形式
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与项目级应用边界
 
-概念所不能把握的绝对整体，须由直观呈现；艺术是这种呈现的最高形式——因此哲学不能以概念完结自身，而须在艺术中获得完成（6·3 其三；5·1 F5）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+谢林认为艺术作品使有意识与无意识、主观与客观的统一获得客观呈现，并称艺术为哲学的Organon和Dokument。这是艺术在其先验哲学体系中的特殊地位，不等于“展示胜过论证”或“艺术可以替代概念分析”。
 
 ## I — 方法论骨架
 
-整体说不清，就先做一小块给人看。
+概念论证说明关系为何成立；艺术或模型呈现使某种统一获得可感形式。两者承担不同任务，不能互相替代。
 
 ## A1 — 原著中的应用
 
-解析稿把「艺术哲学作为体系封顶」列为五大核心立论之一，并指出本书的对应章为简版原型（2·2 其五；5·1 F5）。
+谢林把艺术作品看作有意识与无意识生产相统一的客观产物；作品使创作主体未必能完全以概念表达的活动关系得到呈现。艺术因此在体系中承担哲学的Organon和Dokument功能。
 
 ## A2 — 触发场景
 
-汇报村庄「气质」；讲装修风格；说明课堂气氛；介绍一种服务体验。
+讲授抽象哲学概念；展示复杂系统结构；汇报设计方案；说明一种艺术风格或服务体验。
 
 ## E — 可执行步骤
 
-1. 写下要传达的整体与讲不清的地方
-2. 选呈现载体（样板段、试点、视频、现场）
-3. 写观看指引：请看这三处
-4. 写判据：什么算做到了
-5. 小范围先看，收集第一反应
-6. 据反应调整后再扩大
+1. 写出需要解释的概念或整体关系。
+2. 先给出必要的概念论证和定义。
+3. 选择作品、模型、样本或现场作为呈现载体。
+4. 给出观看指引：应观察哪些结构关系。
+5. 说明该呈现支持什么理解、不能单独证明什么。
+6. 将观众理解与概念论证对照，修正表达。
 
-**预期产出**：整体描述、载体、观看指引、判据、小范围反馈。
+**预期产出**：概念说明、呈现载体、观看指引、支持范围和证明边界。
 
-**判停条件**：必须以条文、标准或合同条款为准的合规事项，按文本执行，不以呈现替代。
+**判停条件**：必须依靠法律标准、实验数据或逻辑证明的事项，不得用艺术呈现替代。
 
 ## B — 边界
 
-呈现不能替代论证：解析稿指出若拒绝其本体论预设，「艺术器官论」即降为诗意的类比；故本卡要求配判据与验收（5·3 最脆弱环节）。
+- 艺术的Organon地位是谢林体系中的哲学命题。
+- 艺术呈现不等于命题证明。
+- “展示胜过论证”是过度简化，不是谢林原意。
+- 本卡是现代教学/沟通工具，不是原著中的通用流程。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 6·3 其三 的转述。
-- 须写观看指引。
-- 须配判据。
-
-## 相关 Skills
-
-- `cangjie-schelling-transcendental-keystone-slot`
-- `cangjie-schelling-transcendental-intuition-as-bet`
-- `cangjie-schelling-transcendental-non-opposition-recast`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：弗里德里希·威廉·约瑟夫·谢林《先验唯心论体系》（解析稿：弗里德里希·威廉·约瑟夫·谢林《先验唯心论体系》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 先说明概念，再选择呈现。
+- 写清观看指引。
+- 明确呈现的证明边界。
