@@ -3,8 +3,8 @@ name: cangjie-zhu-four-books-reading-six-methods
 description: |
   阅读经典或理论文本时，避免只记住解释和术语：先弄清文字，再追问作者意图，把文本问题转化为自己的问题，并检验它是否改变了判断和行动。适用于经典阅读、研究生训练和自我修养。
 source_book: 朱熹《四书章句集注》
-source_chapter: 《读论语孟子法》（点校本补入；文中所引主要为程子语）
-provenance: Cheng-Yi-advice-quoted-in-text_plus_project-transfer
+source_chapter: 《读论语孟子法》（点校本据清仿宋大字本补；杨海文考证认为系朱熹约1190年辑集的二程语录）
+provenance: Zhu-Xi-compiled-Er-Cheng-sayings_plus_project-transfer
 tags: [zhu-xi, er-cheng, reading, close-reading, source-attribution, project_transfer, cangjie]
 related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-books-gewu-to-penetration]
 ---
@@ -13,7 +13,7 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 ## R — 原著依据与项目级操作化
 
-点校本《读论语孟子法》注明据清仿宋大字本补。该部分九条意见均以“程子曰”标示。杨海文（2025）逐条对读《河南程氏遗书》《河南程氏外书》与《朱子近思录》，指出九条均可找到二程文献来源；其中七条（第1—6、8条）可归于程颐（伊川），第7、9条见《遗书》“二先生语”，不能据现有标记进一步断定为程颢或程颐。八条又见于《朱子近思录》卷三。其内容包括先晓文义再求其意、将弟子之问切己、熟读玩味，以及以《论语》《孟子》为尺度权衡。
+点校本《读论语孟子法》注明据清仿宋大字本补。杨海文（2025）结合朱熹《书临漳所刊四子后》、该篇在《四书章句集注》中的编排及其与《朱子近思录》的关系，考证该篇应为朱熹约1190年亲自辑集，而非后世编者随意附入。该部分九条意见均以“程子曰”标示。杨海文（2025）逐条对读《河南程氏遗书》《河南程氏外书》与《朱子近思录》，指出九条均可找到二程文献来源；其中七条（第1—6、8条）可归于程颐（伊川），第7、9条见《遗书》“二先生语”，不能据现有标记进一步断定为程颢或程颐。八条又见于《朱子近思录》卷三。其内容包括先晓文义再求其意、将弟子之问切己、熟读玩味，以及以《论语》《孟子》为尺度权衡。
 
 **来源纠正**：这些读书意见是朱熹辑录的二程语录，不是朱熹原创的“六种读书法”。“程子曰”不能一律展开为“程颐曰”：九条中七条可进一步归于伊川，两条仅标为“二先生语”，目前不宜强行归属。后世《朱子读书法》所归纳的六项方法也不应直接冒充本书正文。
 
