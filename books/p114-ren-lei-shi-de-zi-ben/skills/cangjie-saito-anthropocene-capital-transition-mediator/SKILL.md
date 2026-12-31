@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-transition-mediator
 description: |
   当你把一套理论直接当成行动方案，跳过「谁来做、怎么过渡」时使用：补中介——写清政治主体（谁推动）、过渡路径（三步）、阻力点（谁反对）；判据是「主体＋三步路径＋阻力清单」。适用于方案设计、改革推进、试点选择、理论落地。不适用于纯理论研究（按其规范）。英文触发： who carries it, and how?
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点六 衔接；六 反思
+source_chapter: 项目级批判性阅读工具；关联第4–8章方案论述，非作者方法
 tags: [saito, transition, cangjie]
+provenance: project_critical_analysis_of_theory_to_practice_transition
 related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-climate-justice-lever, cangjie-saito-anthropocene-capital-three-evidence-layers]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## R — 原文 / 原著方法论资源
 
-全书链条最弱一环在「五」到「六」之间的「文本转方案」：由晚期马克思手稿推今日可行，须补「政治主体」与「过渡路径」的中介，书中以 Z 世代、地方实践、气候正义代之（二 论点六 衔接）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+“从晚期马克思文本到当代去增长方案之间，是否充分说明政治主体与过渡路径”是本项目对作者论证的批判性追问，不是斋藤幸平提出的Skill方法，也不能仅凭解析稿断言这是全书最弱一环。现卡要求补写主体、路径和阻力，是项目级理论—实践审查工具。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## A1 — 原著中的应用
 
-解析稿明确指出该处为全书最弱环，并列出书中代用的三项中介（二 论点六 衔接）。
+本卡用于检验一项理论主张如何转化为可执行的政治与制度方案；它是读者对作者论证的审查框架，不属于作者自我提出的方法。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；目前正文证据范围见SOURCE-ACCESS.md，官方试读仅覆盖前言与第1章开头。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。中文解析稿LY.md未找到；授权全文尚未取得。
 - **蒸馏日期**：2026-12-23。
