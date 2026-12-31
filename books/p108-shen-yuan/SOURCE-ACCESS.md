@@ -293,3 +293,23 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 联系邮箱：book.giveaway@80000hours.org
 
 **当前最优非购买路线更新**：优先通过该官方赠书项目申请纸本，并先邮件确认是否可寄送日本地址。若能寄送，取得全书合法原版后即可继续逐章核验；若日本不在配送范围，再执行东京大学社研图书室实体阅览方案。此渠道仍需用户本人提供邮箱并完成newsletter订阅/收件地址填写，助手不代填个人信息。
+
+
+## 2026-12-31追加核查：Impact Books国际配送FAQ
+
+本轮重新打开80,000 Hours当前赠书页及其物流合作方Impact Books的FAQ，得到以下补充证据：
+
+- 80,000 Hours当前赠书页仍将 *The Precipice* 列为可选免费纸本；订阅newsletter后由Impact Books寄送，已订阅者可直接写信至 book.giveaway@80000hours.org 申请。
+- 官方当前条款说明仅提供纸本、承担邮费，但部分国家无法配送；公开条款没有逐国列出禁运名单。
+- Impact Books当前FAQ说明：英国、欧盟、美国通常7天内；世界其他地区多数约14—21天。其列出的常见超30天配送国家包括中国、韩国、印度、印度尼西亚等，日本不在该名单中。
+- 这只能支持“日本未被列为常见超30天配送地区，若接受订单，可能按一般国际配送时效处理”；不能证明日本一定属于可配送国家。
+- Impact Books FAQ还提示，个别国家可能产生进口税费；通常由Impact Books预付，但海关偶尔仍可能向收件人收费。其FAQ称目前不提供追踪信息。
+- Impact Books联系页面提供在线联系表单，没有在页面中直接列出客服邮箱：https://impactbooks.store/pages/contact
+- 80,000 Hours赠书咨询邮箱仍为 book.giveaway@80000hours.org。
+
+来源：
+- 80,000 Hours当前赠书政策：https://80000hours.org/free-book/
+- Impact Books当前配送FAQ：https://impactbooks.store/community/faq
+- Impact Books联系表单：https://impactbooks.store/pages/contact
+
+**更新后的判断**：日本是值得申请的目的地；公开物流资料没有显示日本属于常见超长时效国家，但是否接单仍须赠书方确认。不能在未收到确认前将“可寄日本”记为已核实。
