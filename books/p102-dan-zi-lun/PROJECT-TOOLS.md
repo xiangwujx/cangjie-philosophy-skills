@@ -25,7 +25,7 @@
 4. 对关键段落回看手稿或可靠影印本。
 5. 在引用中注明版本差异。
 
-**来源与边界**：Monadica将该文本标为“Monadologie (untitled by Leibniz), 1714”，并说明“Monadologie”是1840年法文首次印行时采用的名称；标准§§1—90见Gerhardt 1885文本。不得把通行书名和段落编号无条件说成作者亲定。
+**来源与边界**：莱布尼茨未为现存最终稿亲题通行书名。“Monadologie”由Köhler用于1720年德译本（92节）；1721年拉丁译本题为 *Principia philosophiae*（93节）；Erdmann于1840年刊印法文原文时沿用“Monadologie”，法文最终稿为90节。Gerhardt 1885延续该90节法文文本传统。引用必须注明版本及段落号；跨版本不能仅凭相同数字认定文本对应。
 
 ## 3. “无窗”类比的使用边界（旧 windows-test）
 
