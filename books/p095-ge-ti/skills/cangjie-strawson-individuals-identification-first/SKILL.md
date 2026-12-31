@@ -1,66 +1,42 @@
 ---
 name: cangjie-strawson-individuals-identification-first
 description: |
-  当你分析一个对象（人、地块、岗位、案件、设备）是不是「基本单位」时使用：改问确认方式——要指出「是哪一个」，必须先知道什么；凡须先确认别的东西才能确认它的，就不是最基本的；判据是「确认链＋基本性判定」。适用于台账设计、数据建模、责任划分、案件归口。不适用于已经由编号唯一标识的系统（按编号）。英文触发： how is it identified, before what it is made of?
-source_book: 彼得·F·斯特劳森《个体》
-source_chapter: 2·1 论点三；4 模型一 确认优先
-tags: [strawson, analysis, cangjie]
-related_skills: [cangjie-strawson-individuals-unified-framework-check, cangjie-strawson-individuals-reidentification-check, cangjie-strawson-individuals-describe-or-revise]
+  当你判断某类对象是否属于一个概念体系中的基本殊相时使用：追踪我们如何指出“是哪一个”、如何在不同时间重新识别它，以及其他对象的识别是否依赖它。输出识别方式、依赖链和时空定位条件。适用于数据建模、对象管理、责任划分和哲学分析。英文触发： how are particulars identified and reidentified?
+source_book: P. F. Strawson, Individuals: An Essay in Descriptive Metaphysics (Methuen, 1959; Routledge 2002 reprint preview)
+source_chapter: Part I, Ch. 1 “Bodies”: “The Identification of Particulars” (pp. 15–30), “Reidentification” (pp. 31–37), “Basic Particulars” (pp. 38–58); Ch. 2 “Sounds” (pp. 59–86)
+method_origin: project_level_operationalization_of_author_identification_argument
+evidence_level: primary_text_preview_and_secondary_scholarly_summary_verified
+text_layer: project_tool
+tags: [strawson, identification, particulars, cangjie]
+related_skills: [cangjie-strawson-individuals-removal-test-necessity, cangjie-strawson-individuals-one-thing-two-predicates, cangjie-strawson-individuals-classification-not-reality]
+source_analysis: 旧解析稿未在当前Library检出；Routledge 2002重印预览可核对目录、导言和第一章开头；识别、重新识别和基本殊相论证结合1959年版本书目及权威学术摘要复核。Internet Archive 1959 Methuen本全文受访问限制。
 ---
 
-# 先问「怎么认出它」，再问「它由什么构成」
+# 识别链：基本殊相取决于识别依赖
 
-## R — 原文 / 原著方法论资源
+## R
+斯特劳森讨论殊相如何被识别、重新识别，以及哪些殊相在识别体系中具有基础地位。一个类别之所以是“基本殊相”，关键在于：对其他类别殊相的识别，依赖于对这类基本殊相的识别。第一部《物体》分析指示性识别、描述性识别、重新识别和基本殊相；《声音》则通过假想的纯听觉世界检验识别框架的条件。
 
-物质物体是从确认的角度看的基本殊相：一个东西是不是基本殊相，不取决于它的内部构造，而取决于我们在说话时确认它的方式是否需要先确认别的东西（第一章第三节，英文本第38—40页）。
+## I
+基本性要从识别依赖关系判断，不能只看对象由什么构成。识别还需要一个可共享的时空框架，使不同观察者能够定位和重新识别对象。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文结构：Part I, Ch. 1 “Bodies”依次讨论识别、重新识别和基本殊相；Ch. 2 “Sounds”检验没有视觉/空间经验时，客观殊相识别会遇到什么困难。物质身体是斯特劳森论证中的基本殊相；人也是基本殊相，不能把论点缩减为“只有物体才基本”。
 
-## I — 方法论骨架
+## A2
+当你设计对象台账、数据模型或责任体系，需要判断某类对象的识别是否依赖另一类对象时使用。
 
-基本，是「认出来」意义上的基本。
+## E
+1. 明确要识别的对象类别和具体实例。
+2. 区分直接指认与通过描述进行的识别。
+3. 追踪识别依赖链：识别该对象是否必须先识别其他类别的对象？
+4. 检查它能否放入观察者共享的时空框架，并与其他对象建立位置、时间和关系联系。
+5. 检查同一对象能否在不同时间被重新识别，而非每次都当作新对象。
+6. 根据依赖关系判断其在当前概念体系中的基本性。
+7. 输出识别方式、依赖链、重新识别条件和结论范围。
 
-## A1 — 原著中的应用
-
-解析稿把「确认优先模型」列为模型一，并注明常见误用：把「确认上基本」读成「构造上基本」或「唯一实在」（4 模型一）。
-
-## A2 — 触发场景
-
-人口台账要确认某位村民；报表只写「某块地长势好」；责任划分不清的工单；设备台账重号。
-
-## E — 可执行步骤
-
-1. 写下要分析的对象类别
-2. 问：要指出「是哪一个」，须先知道什么
-3. 列确认链（一级依赖、二级依赖）
-4. 标出链底那一类（不依赖别的东西即可确认）
-5. 判：本对象是否基本
-6. 若需编号替代，注明编号是外加的，不等于时空框架
-
-**预期产出**：对象、确认链、链底项、基本性判定、编号说明。
-
-**判停条件**：已由唯一编号或主键标识的信息系统，按编号规则处理，不作确认链分析。
-
-## B — 边界
-
-「基本」不等于「唯一实在」：解析稿明示此为常见误用；故本卡只判确认次序，不判存在等级（4 模型一 失效）。
-
-### 使用纪律
-
-- R 段为解析稿对 第一章 的转述。
-- 确认链要分级。
-- 须注明编号的地位。
-
-## 相关 Skills
-
-- `cangjie-strawson-individuals-unified-framework-check`
-- `cangjie-strawson-individuals-reidentification-check`
-- `cangjie-strawson-individuals-describe-or-revise`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·F·斯特劳森《个体》（解析稿：彼得·F·斯特劳森《个体》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 这是对我们实际概念体系的分析，不是对所有可能世界的绝对本体论证明。
+- 基本殊相不等于“无需任何关系即可识别”。
+- 行政编号可以辅助识别，但编号本身不等于共享时空框架。
+- 人与物质身体在斯特劳森体系中都具有基础地位。
