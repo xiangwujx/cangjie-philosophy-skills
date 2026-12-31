@@ -260,3 +260,14 @@ Springer官方页面目前可核验书目信息、完整目录和部分章节摘
 - 更新FRAMEWORK.md第15节、SOURCE-AUDIT.md第35节和README.md第十九轮记录。
 
 **状态**：第五章胡塞尔原典引文检索入口显著具体化；P080主体正文及所引原典尚未全部取得。继续P080，不结案，不进入P081。
+
+## 2026-12-31 第二十轮推进记录
+
+- 全文阅读Roberto J. Walton, “Reason and Its Living Horizons in Edmund Husserl’s Phenomenology,” Investigaciones Fenomenológicas, Monográfico 4/II (2013), pp.399–423。
+- 新增并核对关键原典定位：HuaM VIII 75、187；Hua XXXVII 332；Hua VI 53、13、273；Hua XV 420；Hua XXIX 40–41、384n、385f、386；Hua XXXIX 150、192、201、278、418；Hua XXXII 147、241，以及若干未刊手稿。
+- 明确儿童Why问题的生活实践根基：家庭传统、模仿/教导、目的性行动及目的物的生成理解；区分本能意向、兴趣性意向、实践理性与理论理性。
+- 强化非线性边界：较高理性形式建立于被动、本能和实践基础，并持续与其交织；不得写成旧层次被新阶段简单取代。
+- 将未刊手稿引文与已出版Husserliana分开标识；二级研究不替代原典，也不归因于Barrette。
+- 更新FRAMEWORK.md第16节、SOURCE-AUDIT.md第36节和README.md第二十轮记录。
+
+**状态**：第五章“儿童—模仿—家园实践—原初Why—世代历史—理论理性”的胡塞尔二级研究引文链更完整；仍待逐项原典核验及P080主体正文获取。继续P080，不结案，不进入P081。
