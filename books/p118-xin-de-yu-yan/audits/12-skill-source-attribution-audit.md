@@ -120,3 +120,33 @@ Chapter 3讨论Chomsky关于语言结构普遍性及学习复杂性的论证，�
 - Fodor明确提出的核心理论资源：计算模型需要内部表征媒介；内部语言/公共语言之分；概念学习的表征前提；命题态度与内部公式的计算关系；行为倾向还原的局限；语言学习的先天贡献论证。
 - 后来术语或二手概括：systematicity、compositionality、mentalese等词不能不加说明地冒充1975年原文用语。
 - 项目级迁移：AI语言技术评估、组织/软件类比、测试表和执行流程均需标明为项目设计。
+
+
+## 八、修订写回与复验结果（2026-12-31）
+
+### 8.1 保留并修订的9张
+
+1. capability-to-architecture：按Chapter 1七点研究论证重写。
+2. productivity-test：保留命题态度生产性论证，吸收compositionality-check；组合性明确标为后设概括。
+3. mentalese-not-english：保留路径但改为内部语言与公共语言的区分，说明mentalese不是本书原词。
+4. no-representation-no-learning：限定为概念学习的表征前提。
+5. formality-condition：改为认知运算依赖表征的形式结构，说明“formality condition”不是原著命名的流程。
+6. attitude-needs-object：以命题态度与内部公式之间的计算关系重写。
+7. tendency-list-exhaust：改为行为倾向不足以替代表征解释，并保留作者对不可能性证明的谨慎。
+8. innate-floor：保留Chomsky先天论证，但写入Fodor承认的未决问题。
+9. evaluate-language-tech：保留为项目级AI应用，并吸收analogy-limit的类比边界。
+
+### 8.2 删除的3张
+
+- systematicity-test：1975年文本未找到systematicity一词或该独立论证；不能将1988年Fodor与Pylyshyn的系统性论证倒灌进本书。
+- compositionality-check：内容并入productivity-test；组合性作为后设术语说明。
+- analogy-limit：内容并入evaluate-language-tech。
+
+### 8.3 写回复验
+
+- 9张保留卡片均已重写来源章节、原文论据和项目级操作化边界。
+- 3张重复或来源不匹配卡片已删除。
+- SKILL-INDEX、书目README和哲学库根README已同步为9张。
+- 原著完整文本辅助核对副本来自第三方上传，版权授权未确认；未将其标为合法开放全文，也未传播或再发布。
+
+**最终判断：** P118的核心论证来源审计和9张Skill的归属修订已完成。中文源稿LY.md仍未找到，因此未声称与用户原始解析稿逐行对照。
