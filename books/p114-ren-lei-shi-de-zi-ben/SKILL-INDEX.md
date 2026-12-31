@@ -5,16 +5,16 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-saito-anthropocene-capital-externalization-mirror` | 外部化镜：看一处「绿」，先问污去了哪 | 第1章目录明确列出技术、空间、时间三类转嫁；三问台账和转移证据清单是项目工具。 |
-| 2 | `cangjie-saito-anthropocene-capital-decoupling-ruler` | 脱钩尺：先问绝对还是相对 | 第2章讨论相对/绝对脱钩；双栏数据与趋势检查是项目测量工具。 |
-| 3 | `cangjie-saito-anthropocene-capital-efficiency-rebound` | 省下来的那笔钱，又投到哪去了 | 第2章目录列出反弹与杰文斯悖论；节省资源去向追踪是项目操作化。 |
+| 1 | `cangjie-saito-anthropocene-capital-externalization-mirror` | 外部化镜：看一处「绿」，先问污去了哪 | 第1章目录列出技术、空间、时间三类转嫁；当前连续正文尚未覆盖这些小节，三问台账和转移证据清单是项目工具。 |
+| 2 | `cangjie-saito-anthropocene-capital-decoupling-ruler` | 脱钩尺：先问绝对还是相对 | 第2章目录讨论相对/绝对脱钩；双栏数据与趋势检查是项目测量工具，正文条件尚待核验。 |
+| 3 | `cangjie-saito-anthropocene-capital-efficiency-rebound` | 省下来的那笔钱，又投到哪去了 | 第2章目录列出反弹与杰文斯悖论；节省资源去向追踪是项目操作化，正文论证条件尚待核验。 |
 | 4 | `cangjie-saito-anthropocene-capital-institutional-anchor` | 政策能不能减，看三根锚动不动 | 就业、债务、竞争三锚目前仅作为项目假说，尚无足够日文原文证明是作者模型。 |
 | 5 | `cangjie-saito-anthropocene-capital-sdg-opium-test` | 安慰剂检验：这是「延」还是「解」 | 前言对SDGs的批判有官方试读正文依据；三问、退回补正和重评是项目工具。 |
 | 6 | `cangjie-saito-anthropocene-capital-three-evidence-layers` | 分清文本之证、数据之证、方案之断 | 独立项目级审读方法，不归为斋藤幸平原著方法。 |
-| 7 | `cangjie-saito-anthropocene-capital-stagnation-not-degrowth` | 停滞不等于去增长 | 第4章p.139起提出“失去的三十年是否为去增长”等问题；三项政策判据是项目工具。 |
+| 7 | `cangjie-saito-anthropocene-capital-stagnation-not-degrowth` | 停滞不等于去增长 | 第4章目录p.139起提出“失去的三十年是否为去增长”等问题；三项政策判据是项目工具。 |
 | 8 | `cangjie-saito-anthropocene-capital-abundance-not-scarcity` | 丰裕不是东西多，是共有且有闲 | 将第6章共有主题与第7章缩短工时综合为项目公式，不是作者原文定义。 |
 | 9 | `cangjie-saito-anthropocene-capital-commons-handover` | 把水、林、知识、空间交回共同管理 | 共有与共同管理是作者方案主题；成员边界、三规则和监督周期是项目治理设计。 |
-| 10 | `cangjie-saito-anthropocene-capital-shorter-hours` | 缩短工时：既省碳，也生出闲 | 第7章目录明确把缩短工时列为支柱②；减一成和八周试点是项目参数。 |
+| 10 | `cangjie-saito-anthropocene-capital-shorter-hours` | 缩短工时：既省碳，也生出闲 | 第7章目录明确把缩短工时列为支柱②；作者2021年讲演资料也列出缩短工时，但减一成和八周试点仍是项目参数。 |
 | 11 | `cangjie-saito-anthropocene-capital-climate-justice-lever` | 正义是杠杆：谁施压，谁受益 | 第8章以气候正义为主题；受损群体定位和联合行动流程是项目动员工具。 |
 | 12 | `cangjie-saito-anthropocene-capital-transition-mediator` | 从文本到方案，中间缺一个中介 | 对理论到实践过渡的项目级批判性审读工具，不是作者提出的Skill方法。 |
 
@@ -23,5 +23,5 @@
 - 目标底本：2020年日文初版《人新世の「資本論」》，ISBN 978-4-08-721135-1。
 - 2020年日文数字版存在正规购买渠道；已取得集英社官方试读PDF，覆盖前言、第1章开头节选和完整目录。
 - 现有12张Skill已完成首轮来源归属修订，区分作者论点与项目操作化。
-- 第2—8章正文尚未取得，仍未完成全书日文原著论证核验；本轮标记为受限结案。
+- 第2—8章连续正文尚未取得，仍未完成全书日文原著论证核验；另有作者2021年讲演资料可作辅助来源，但不能替代2020年书籍正文。当前标记为受限推进中。
 - 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
