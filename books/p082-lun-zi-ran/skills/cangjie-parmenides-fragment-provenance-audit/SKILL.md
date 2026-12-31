@@ -14,7 +14,7 @@ related_skills: [cangjie-parmenides-poetic-framing, cangjie-parmenides-reception
 
 ## R — 版本依据
 
-Coxon 2009指出，现存诗句约150行；Simplicius引用了其中约三分之二，并且是相当一部分诗句的唯一来源。其他引述者包括Plato、Aristotle、Theophrastus、Eudemus、Plutarch、Sextus Empiricus、Clement、Plotinus、Diogenes Laertius、Proclus等。不同作者可能直接引述、凭记忆引用、转引或转述；中世纪抄本又可能产生异文。Coxon因此重新检查关键手稿并提供校勘记、证言集和编号对照。
+Coxon 2009指出，现存诗句约150行；Simplicius引用了约三分之二的现存诗行，并且是这些引文中约四分之三的唯一来源，也就是现存全部诗行约一半的唯一来源。其他引述者包括Plato、Aristotle、Theophrastus、Eudemus、Plutarch、Sextus Empiricus、Clement、Plotinus、Diogenes Laertius、Proclus等。不同作者可能直接引述、凭记忆引用、转引或转述；中世纪抄本又可能产生异文。Coxon因此重新检查关键手稿并提供校勘记、证言集和编号对照。
 
 ## I — 方法论骨架
 
@@ -28,7 +28,7 @@ Coxon 2009指出，现存诗句约150行；Simplicius引用了其中约三分之
 
 ## E — 可执行步骤
 
-1. 将材料标记为：直接残篇、古代证言（testimonium）、转述、 paraphrase、编辑补字或现代解释。
+1. 将材料标记为：直接残篇、古代证言（testimonium）、转述、释义改写、编辑补字或现代解释。
 2. 对每条残篇记录保存者、作品名、章节/页码和引用语境。
 3. 判断保存者是否可能直接接触原作，还是经由其他作者转引。
 4. 对照同一句在不同古代作者处的引文，记录增删、异文和记忆性改写。
