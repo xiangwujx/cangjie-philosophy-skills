@@ -14,6 +14,5 @@
 | 7 | `cangjie-deleuze-antioedipus-micro-fascism-check` | 法西斯不只在街上，也在你我心里 | 当你把问题全归给外部（上级、资本、坏人），却发现自己也在小范围内渴望被指挥或指挥别人时使用：查三处——我在哪些场合想免于 |
 | 8 | `cangjie-deleuze-antioedipus-two-rulebooks-check` | 单位一套规矩，家里另一套：两套规矩并存吗 | 当一个人（或一个团队）在公开场合主张平等、开放、协商，回到小范围却沿用专制习惯时使用：并置两套规矩，找出落差最大的三条， |
 | 9 | `cangjie-deleuze-antioedipus-experiment-over-interpretation` | 别急着解释，先做一次小实验 | 当你对一个问题已经有三套解释、却仍不知怎么办时使用：把「这意味着什么」换成「试试会怎样」——设计一个两周内可完成的小实验 |
-| 10 | `cangjie-deleuze-antioedipus-immune-axiom-warning` | 对一切反例都免疫的说法，要当心 | 当你听到一套理论把每个反例都解释成「那只是另一种形式」（缺乏只是中断、失败也是成长、反对者也是被洗脑）时使用：做免疫检测 |
 | 11 | `cangjie-deleuze-antioedipus-no-romanticizing-pain` | 别把别人的痛苦说成「革命的过程」 | 当你用宏大的词（觉醒、突破、蜕变、必经之路）描述他人正在承受的痛苦时使用：先分离两件事——他的实际痛苦需要什么支持、我的 |
 | 12 | `cangjie-deleuze-antioedipus-linear-history-caution` | 别把制度史读成单行道 | 当你用「从传统到现代」「从编码到市场」这类单线叙事解释一个地方的变化时使用：查三处断点——有没有回退、有没有并存、有没有 |
