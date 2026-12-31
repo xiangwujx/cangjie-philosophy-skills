@@ -1185,3 +1185,53 @@ Boston University Libraries也确认ProQuest Historical Newspapers收录Boston G
 - 大阪大学数据库目录：https://www.library.osaka-u.ac.jp/resource/database/dblist/
 
 **当前最可靠的目标原报路线**：优先通过BPL的ProQuest Boston Globe 1872–2007档案检索2003-01-26，确认Ideas版H1并下载/保存文章页和整版；若远程授权不适用，再通过有ProQuest Historical Newspapers订购的机构图书馆或馆际文献服务请求复制。现有Groups.io同期转录仍是高度可信的正文副本，但不能替代原报版面。
+
+
+## 三十五、Boston Globe原报远程访问资格与日本境内替代路径复核
+
+本轮进一步核实BPL历史报纸数据库的远程访问资格，修正第34节“可能需要BPL图书馆卡”的不确定表述。
+
+### 35.1 BPL远程数据库访问资格已明确
+
+- BPL研究指南明确说明，其历史报纸数据库（包括Boston Globe 1872–2007 ProQuest）在馆外访问需要Boston Public Library card。
+  - https://guides.bpl.org/filenes/bibliography
+- BPL官方办卡规则明确：eCard面向主要居住在马萨诸塞州、在马萨诸塞州就读并居住、在马萨诸塞州实体工作或在当地拥有房产的人；通常不向马萨诸塞州以外居民发卡。短期访客可在馆内申请研究卡，但该卡仅供馆内使用。
+  - https://www.bpl.org/faq/getting-a-library-card/
+  - https://www.bpl.org/ecard/
+- BPL另提示：人在美国境外时不能提交eCard注册/续期申请，且许多电子资源可能受供应商许可限制而无法在美国境外使用。
+- 因此，若研究者没有符合条件的马萨诸塞州联系或现有BPL卡，BPL ProQuest远程路线当前不具备可执行性。BPL仍可作为馆藏与研究咨询对象，但不能将其视为可直接远程取用的数据库入口。
+
+### 35.2 NDL远程复制服务：服务可跨国，但只复制NDL实际馆藏
+
+- 日本国立国会图书馆（NDL）官方说明，远程复制服务可供海外用户使用；正式注册用户可按规则申请纸本邮寄，符合更高注册条件者可申请PDF下载。
+  - https://www.ndl.go.jp/en/help/remote
+  - https://ndlsearch.ndl.go.jp/en/help/remotecopy
+- 申请必须指定NDL实际收藏的资料及准确复制范围；该服务不能替代向其他机构调取未被NDL收藏的报纸。
+- NDL关于报纸复制的必需信息包括报纸名、出版地、日期、早/晚版、标题或页码。目标资料若不在NDL馆藏，不能通过该服务申请。
+- NDL报纸阅览室收藏主要外国报纸，但本轮没有检索到NDL收藏目标日期《Boston Globe》2003-01-26该期的可靠馆藏记录；故暂不把NDL列为该篇原报的已确认通道。
+- NDL的馆际借阅规则还明确：报纸、期刊等连续出版物一般不通过馆际借阅外借。即使日本机构可通过NDL ILL借阅，也不能据此推定可把该期报纸借到本地。
+
+### 35.3 日本大学馆际文献复制：存在合法路径，但取决于用户所属机构
+
+- 东京外国语大学图书馆公开说明，其馆际复制申请对海外资料可经RapidILL免费尝试；若RapidILL无法取得，图书馆可转向其他国内馆藏渠道（付费）。服务要求通过该校MyLibrary账号申请，故仅适用于该校有权限的成员。
+  - https://www.tufs.ac.jp/library/en/top-2/search/materials-outside/ill/
+- 该例证明日本部分大学存在向海外馆藏发起文献复制请求的系统路径，但不能推定所有大学均订有相同服务，也不能保证目标报纸文章一定可复制。
+- 对本项目而言，若研究者所属机构图书馆提供RapidILL或国际ILL，可将完整书目信息提交馆员，先查询是否能从海外合作馆取得Boston Globe 2003-01-26 Ideas版H1文章复制件。若无法通过系统获得，再询问是否接受指定美国馆藏的文献传递请求。
+- 大阪府立图书馆的公开服务说明主要处理其自身及日本国内合作馆藏的调阅；页面未证明其可直接向美国馆申请ProQuest文章复制，因此不把它写成已确认的海外调取路径。
+  - https://www.library.pref.osaka.jp/site/central/annai11.html
+
+### 35.4 TLS三篇初刊的数据库访问状态
+
+- 本轮查看当前连接浏览器的标签页，没有发现已登录Gale TLS Historical Archive的会话。
+- 公开网页继续确认2015年Nagel评论MacAskill与Singer两书的TLS书目记录；NYU官方CV也确认2015-11-20刊载信息，但没有发现可替代Gale facsimile的完整初刊影像或全文。
+  - https://its.law.nyu.edu/facultyprofiles/index.cfm?fuseaction=profile.full_cv&personid=20156
+  - https://www.effectivealtruism.org/articles/ea-newsletter-november-2015-2
+- 因无机构授权会话，三篇TLS初刊（2010-06-04、2015-11-20、2011-08-12）仍未完成原刊影像核验。慶應、東洋、明治、津田塾、関西学院的Gale入口仍只是已确认的馆藏访问线索，不代表当前项目拥有账号。
+
+### 35.5 本轮结论与下一步
+
+1. Boston Globe 1872–2007 ProQuest馆藏确实覆盖目标日期，但BPL馆外访问需要符合资格的BPL卡；对通常居住在日本的研究者，不能默认可申请或远程使用。
+2. NDL远程复制服务支持海外申请，但只处理NDL实际馆藏；当前未确认NDL持有目标期号。
+3. 日本部分大学通过RapidILL可尝试调取海外文献，但需用户所属机构账号及馆际合作范围支持。
+4. Boston Globe目标文章正文已有高度可信的2003年同期转录副本；原报影像仍未取得。TLS三篇原刊仍以Gale机构数据库为最短路径。
+5. 本轮没有取得新的原刊全文/影像，也没有改变12张Skill卡片的状态；不将本轮登记为原著核验完成。
