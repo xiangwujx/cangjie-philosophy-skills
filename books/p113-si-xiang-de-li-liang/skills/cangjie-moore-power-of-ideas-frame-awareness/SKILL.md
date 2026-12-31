@@ -9,7 +9,7 @@ provenance: project_synthesis_from_contrasting_philosophical_positions
 related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-of-ideas-problem-first-history, cangjie-moore-power-of-ideas-conceptual-vaccine]
 ---
 
-# 你不是直接看世界，是透过一副框架
+# 先说清你在用哪套判断框架
 
 ## R — 原文 / 原著方法论资源
 
