@@ -335,3 +335,8 @@ De Gruyter现有1944年原论文的官方单篇页面，确认作者、原刊卷
 已确认第九章早期独立论文原题为“以荷马为中心的希腊历史意识起源”（“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”），1952年收入 *Varia Variorum. Festgabe für Karl Reinhardt*，pp.2—12；1955年第三版收入《精神的发现》时为修订文本，pp.203—217。1953年英译本未收入该文。Mertens 1953年书评确认论文题名、页码及其从荷马延伸至希罗多德的研究范围。
 
 新增Liebermann 2025年全文批评：Snell“神话性、非历史性过去”概念主要解释荷马歌者与特洛伊传说之间的时间距离，不能自动概括《伊利亚特》内部的时间关系；《伊利亚特》第九卷墨勒阿革洛斯与阿基琉斯故事互相解释，《奥德赛》则更明显呈现个人经历和时间序列。项目据此细化第九章审计矩阵，暂不新增Skill。1952年原论文和1955年修订章全文仍未取得。详见SOURCE-AUDIT第79节。
+
+
+## 第十七章独立演说的PDF入口复核
+
+1951年《Theorie und Praxis im Denken des Abendlandes》现已定位到汉堡大学校长演说在线书目提供的官方PDF端点（32页）；但当前工具未能提取正文，页图请求也失败。SLUB Dresden目录著录该独立演说为34页，页数差异暂不推断为缺页。该演说仍只能作为第十七章的作者立场旁证，不能替代2011年第九版第十七章pp.275—282。详见SOURCE-AUDIT第80节。
