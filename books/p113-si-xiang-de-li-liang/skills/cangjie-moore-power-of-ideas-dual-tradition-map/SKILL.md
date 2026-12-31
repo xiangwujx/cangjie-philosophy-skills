@@ -9,9 +9,7 @@ provenance: project_comparative_synthesis_from_author_chapter_structure
 related_skills: [cangjie-moore-power-of-ideas-problem-first-history, cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-power-of-ideas-text-as-drill]
 ---
 
-# 两套哲学传统：先看地图，别站队
-
-## 三种传统的比较地图：先看差异，再讨论衔接
+# 三种哲学传统：大陆、实用主义与分析哲学
 
 ## R — 原文 / 原著方法论资源
 
