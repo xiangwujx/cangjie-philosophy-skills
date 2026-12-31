@@ -173,3 +173,45 @@ Piet Steenbakkers的文本史研究确认，《伦理学》以1677年《Opera Po
 **未完成且不声称完成**：1677初版影印本逐页校勘；对每一命题及每一现代研究争议的穷尽审查。该限制不影响本轮11项Skill的原典锚定和基本可用性。
 
 P083按当前可访问原典与公开研究证据范围结案。后续若取得初版影印本的可检索高清页或发现具体文本异文，可针对该问题补充，不重复进行全套重蒸馏。
+
+
+## 9. 2020年批判版与五处关键文本问题（第二轮）
+
+### 9.1 2020年批判版身份
+
+Spinoza, *Œuvres IV: Ethica/Éthique*, texte établi par Fokke Akkerman et Piet Steenbakkers, traduction par Pierre-François Moreau, introduction et notes par Pierre-François Moreau et Piet Steenbakkers, avec annexes par Fabrice Audié, André Charrak et Pierre-François Moreau, Paris: PUF, 2020, 696页，ISBN 978-2-13-081149-7。该版为拉丁文与法文对照的现代批判版。
+
+Piet Steenbakkers 2018年论文“Spinoza’s Ethics: A New Edition of the Latin Text”说明了该版的编辑原则、文本史和五处最困难的校勘问题；该论文是出版前说明，2020年出版信息另由PUF、BnF和乌得勒支大学书目记录确认。
+
+### 9.2 文本见证与底本原则
+
+2020年版以1677年 *Opera Posthuma* 为copy text，系统对照：
+- 1677年拉丁文 *Opera Posthuma*；
+- 1677年荷兰文 *De Nagelate Schriften*；
+- Pieter van Gent于1674/1675年抄录、2010年重新发现的梵蒂冈抄本Vat. lat. 12838。
+
+梵蒂冈抄本是作者完成稿的早期抄本，不是作者亲笔本，且有大量抄写者造成的错误。荷兰译本可以反映译者所据拉丁稿的某些异读，但不能当作独立的作者异本。2020年版只在1677年拉丁文本明显损坏、且其他见证提供更优读法时作修订。
+
+### 9.3 五处“thorny readings”及其影响
+
+1. **II P39**：两种拉丁见证的词序严重扭曲；2020年版采纳J. H. Leopold 1902年依据荷兰译文提出的校勘，使“共同且特有、在部分与整体中同样存在”的语法关系可读。影响充分观念与共同概念的解释。
+2. **III P30 Schol.**：两种拉丁见证均两次写作`externa`；2020年版依据情感定义24、30、31及荷兰译文，校为`internae`。这影响赞誉/责备、荣誉/羞耻、自我满足/悔恨的因果定义。
+3. **IV P9 Schol.**：原句中`res imaginata`等形式存在语法混乱；2020年版修正`imaginati simus`，补入`quam`和`praesens`，并结合荷兰译文、梵蒂冈抄本及上下文重建句子，关系到过去/未来事物的想象如何引发类似当前事物的情感。
+4. **IV P12 Corollary Demonstration**：各见证均缺少第二个比较词`quam`；早期编辑者试图在`multum`前加`non`，反而破坏句意。2020年版采用Gebhardt所作的`quam`补入，不采纳`non`。
+5. **IV P66**：两种拉丁见证的传文都无法使论证连贯；2020年版在`malum praesens minus`后补入`prae bono`，使句子表达“依理性选择较小的现在之恶，而不选择导致未来之恶的善”。该短语不见于两种拉丁见证，是依据更大段论证所作的编辑补文。
+
+### 9.4 对现有Skill的针对性修订
+
+- `adequate-idea-upgrade`：增加II P39校勘提示，使用2020版的可读句法，并标注Leopold校勘来源。
+- `affect-mechanics`：增加III P30 Schol.的`externa`→`internae`校勘及其对复杂情感名称的影响。
+- `freedom-in-necessity`：增加IV P9 Schol.、P12 Cor. dem.与P66的文本风险提示，防止把编辑补文当成所有见证一致的原句。
+- `good-evil-relational`：若将分析扩展到IV P66的现在/未来善恶选择，注明`prae bono`是2020版编辑补文。
+- `geometry-method-check`：增加文本见证审查步骤，区分形式推导与所依赖拉丁文本的可靠性。
+
+### 9.5 旧影印本记录纠正
+
+原SOURCE-AUDIT第2.2节曾将122页Wikimedia文件称为1677年初版。Wikimedia页面明确说明该文件来自Gebhardt 1925年版，故已更正。真正的1677年 *Opera Posthuma* 为823页，Wolfenbüttel Herzog August Bibliothek馆藏Ac.343，Wikimedia Commons与SpinozaWeb均提供完整扫描。
+
+### 9.6 证据限制
+
+当前已确认2020年批判版书目、三种文本见证和编辑原则，并阅读Steenbakkers 2018年公开论文中的五处校勘说明；尚未取得2020年版全书正文及其完整校勘装置，也未逐页对照1677年823页影印本和梵蒂冈手稿。因此不宣称完成全书逐行异文校勘。
