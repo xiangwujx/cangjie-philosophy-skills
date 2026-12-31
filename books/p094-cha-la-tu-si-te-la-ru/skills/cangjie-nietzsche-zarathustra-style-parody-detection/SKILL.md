@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-style-parody-detection
 description: |
   当你读（或写）一段用神圣语调讲的话——祝福、誓言、颂歌、动员——却分不清是真诚还是反讽时使用：标出三处语调切换（庄重／反讽／滑稽／自我陶醉），再判这段是在建立权威还是在拆权威；判据是「语调标注图＋一句读法」。适用于读经文式文本、审宣传稿、看直播话术、分辨场面话。不适用于法律文书与合同（按文本）。英文触发： solemn, or mocking the solemn?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 4·3 文体戏仿法；2·10
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Zarathustra’s Vorrede；Teil IV: Der höhere Mensch, Das Eselsfest, Das Zeichen
+method_origin: project_level_style_and_parody_analysis
+evidence_level: primary_text_verified_via_eKGWB_parts_I_IV
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-voice-attribution, cangjie-nietzsche-zarathustra-open-ending-reading, cangjie-nietzsche-zarathustra-symbol-as-relation]
 ---
