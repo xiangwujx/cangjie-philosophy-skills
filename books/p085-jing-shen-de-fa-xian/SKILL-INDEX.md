@@ -290,3 +290,8 @@ Mishliborsky 2024年专著新增多处可定位的Snell德文引文：后记p.28
 ## 第三章《赫西俄德的神祇世界》：1966年重印本末尾页码补证
 
 Liebermann 1981年论文脚注89进一步将Snell 1955年第三版pp.81–82精确对应到Heitsch 1966年重印本pp.724–725；所引论题是《神谱》中“善的争竞”的先声及涅瑞伊得斯Euneike。Google Books确认该725页文集已于2008年数字化，但目标页仍不可访问。该证据只提供精确追踪线索，不构成Snell原文核验；18张Skill不变。详见SOURCE-AUDIT第89节。
+
+
+## 第九章原始论文《Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen》：数字化记录补证
+
+Google Books已确认1952年论文集 *Varia variorum*（Böhlau，280页）存在数字化记录，标示原始馆藏为University of California、数字化日期为2010年7月9日；但Snell论文pp.2–12的连续正文仍不可读。Mertens 1953年书评确认论文讨论荷马至希罗多德的希腊历史感，并强调《伊利亚特》、后荷马史诗、赫西俄德和赫卡泰俄斯。书评不能替代原文，1952年原稿也不能与1955年修订章混同。详见SOURCE-AUDIT第90节。
