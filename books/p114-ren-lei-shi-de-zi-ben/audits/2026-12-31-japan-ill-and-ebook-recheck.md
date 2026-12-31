@@ -299,3 +299,11 @@ subito 2022-08-19版英文操作指南明确：
 - 若subito未开放该书或未提供SBB供书，次选仍为NDL海外正式注册用户PDF复制；75页申请方案尚未提交。
 - BOOK☆WALKER、honto、Sony均存在2020版合法试读入口，但本轮未能从其阅读器取得官方试读PDF之外的新正文。
 - 第2—8章连续正文仍未取得；12张Skill维持现状，不新增、不删除。P114继续受限推进，不结案，不进入P115。
+
+
+## 十五、Google Books公开预览核验
+
+Google Books存在2020年目标版书目记录，出版社、作者、年份及384页信息与集英社版相符；该记录明确标注“No preview available”，未提供可读正文预览。
+https://books.google.com/books?id=8EQ2EAAAQBAJ
+
+因此，Google Books目前只能作为书目校验入口，不能增加原著正文可得页数。2026年增补版Google Books记录单独存在，ISBN 9784087370096，不得与2020年目标版混用。
