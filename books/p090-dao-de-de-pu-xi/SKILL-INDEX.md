@@ -3,7 +3,7 @@
 - 原文：Friedrich Nietzsche, *Zur Genealogie der Moral. Eine Streitschrift* (Leipzig: C. G. Naumann, 1887)
 - 原始解析稿：`弗里德里希·威廉·尼采《道德的谱系》.md`，本轮未在Library检出
 - 校勘资源：Nietzsche Source eKGWB批判版；2025年1887年印刷文献数字版（手稿、校样、初印本）
-- 当前Skill数：7（1项作者谱系方法、3项机制/价值分析工具、3项项目级批判工具）
+- 当前Skill数：7（1项作者谱系方法、2项文本分析工具、4项项目级/批判工具）
 
 ## A. 作者明确提出的方法
 
