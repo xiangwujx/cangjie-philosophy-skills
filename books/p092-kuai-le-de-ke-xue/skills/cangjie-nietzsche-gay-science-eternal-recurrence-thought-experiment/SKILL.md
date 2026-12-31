@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Die fröhliche Wissenschaft (expanded 1887 edition)
 source_chapter: Viertes Buch, §341
 method_origin: project_level_thought_experiment_based_on_nietzsche
+evidence_level: primary_text_verified_1887_expanded_edition_and_eKGWB
+text_layer: text_derived_thought_experiment
 tags: [nietzsche, eternal-recurrence, life-affirmation, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-amor-fati-versus-resignation, cangjie-nietzsche-gay-science-value-crisis-revaluation, cangjie-nietzsche-gay-science-strength-criterion-limit]
 ---
