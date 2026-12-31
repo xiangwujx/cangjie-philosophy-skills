@@ -122,3 +122,8 @@ P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未�
 ### 10.1 “殖民化”术语的作者/编者归属核验
 
 对1996年论文集PDF全文检索“colonization”及“money and power”：相关概括首先出现在Maurizio Passerin d’Entrèves编者导言（PDF行121–131），该导言明确使用“colonization of the lifeworld”并以money/power概括经济与行政系统。Habermas演讲正文（Walker英译pp.42–44，PDF行522–536）确实讨论经济增长、国家行政管理对生活世界沟通基础设施的侵入，并明确列出文化传递、社会整合、社会化和教育等领域；但该正文没有使用“colonization”这一术语。故P081保留作者正文实际支持的生活世界压力和再生产维度，不把编者的“生活世界殖民化”术语当作Habermas在本篇中的原话或完整理论模型。
+
+
+## 11. 证据等级标注精度修正
+
+6项作者文本分析方法的evidence_level统一由`full_primary_text_analysis`修正为`full_primary_text_translation_analysis`。本项目完整通读的是Nicholas Walker对1980年演说的完整英译；德文原文的初刊和重印身份已核实，DIE ZEIT页面已作部分原文交叉核对，但尚未完成德文全文逐页审读。此修正只调整证据标注，不改变方法内容和Skill数量。
