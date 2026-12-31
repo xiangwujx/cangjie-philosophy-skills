@@ -174,3 +174,20 @@ https://www.cp.com.cn/book/a1258192-7.html
 这构成对“历史语境中的词汇分工与历时语义辨析”的直接原文支持。原有semantic-field卡已据此重写：保留词汇领域分析，但删除“穷尽词项—统计空缺—判断由谁占位”这一并非作者原文方法的机械步骤；新增时代限定、词义辨析、语境回证和推论边界。
 
 **证据范围限制**：当前只核验第一章公开可见节选，未取得该英译本全文，也未取得1975年第四版/2011年第九版全文。故该方法标记为“早期版本原文支持”，不升级为后期定型版全书核验通过。
+
+
+## 12. 关于“词汇缺席推断”的二级研究校正
+
+本轮取得Joshua Crofts博士论文全文：*Mind, Emotion, and Responsibility: Studies in Homeric Psychology*（University of St Andrews, 2022，DOI: 10.17630/sta/293），第一章专门重审Snell的《精神的发现》。
+
+Crofts梳理了Williams、Knox、Gaskin、Pelliccia等对Snell词汇方法的批评：从“没有一个描述性词项”直接推出“相应现象不存在”，容易混淆词汇、概念与经验；正面证据与沉默证据的推论强度也不同。
+
+但Crofts同时提醒，不能把Snell的沉默推论简单化为“查不到一个词就断言概念不存在”。他指出，Snell在某些论证中还依赖较大规模的细致文本、某种表达本来应当出现的预期、多个缺口之间的内在关联，以及缺口与正面材料共同构成的系统结构。Crofts并未因此全盘辩护Snell，而是主张准确重建其推论链后再评估。
+
+这对项目级审查工具有直接影响：旧卡“任一替代表达存在即撤销结论”的规则过于粗糙，已经重写为分层审查：
+- 区分专门词、统称词、明确反思性概念和经验/能力；
+- 同时检索替代表达、语法结构、代词、叙事行动及跨体裁材料；
+- 检查语料充分性、预期缺口、多个缺口的相互关联和正面证据；
+- 将结论分级，并明确反证条件。
+
+参考：Joshua Crofts, *Mind, Emotion, and Responsibility: Studies in Homeric Psychology* (PhD thesis, University of St Andrews, 2022), pp. 44–50, DOI: https://doi.org/10.17630/sta/293
