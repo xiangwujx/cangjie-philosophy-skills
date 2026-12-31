@@ -1775,7 +1775,7 @@ Mishliborsky对Vernant的批评路径作出清楚区分：Vernant承认斯内尔
 
 ## 83. 第十七章《理论与实践》原文引证扩充及版本谱系补证
 
-本轮取得Nikolaos Loukidelis对斯内尔第十七章的系统引证文本“ The orie und Praxis beim frühen Habermas”（收于 *Das Fortleben der Klassischen Deutschen Philosophie in der Kritischen Theorie*，该文pp.177–180等处）。该研究明确按斯内尔2011年第九版第十七章pp.275–282引用，并提供多处可定位的原文段落和页码。
+本轮取得Nikolaos Loukidelis对斯内尔第十七章的系统引证文本“Theorie und Praxis beim frühen Habermas”（收于 *Das Fortleben der Klassischen Deutschen Philosophie in der Kritischen Theorie*，该文pp.177–180等处）。该研究明确按斯内尔2011年第九版第十七章pp.275–282引用，并提供多处可定位的原文段落和页码。
 
 ### 可核验的作者论证轮廓
 
