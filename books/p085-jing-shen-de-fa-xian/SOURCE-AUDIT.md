@@ -590,3 +590,12 @@ Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas” (pp. 170–1
 该英译本第十章在线转录保留了斯内尔关于定冠词类指功能、名词化、不定式与分词、抽象名词形成以及语言形式为科学思维提供表达条件的论述；但转录存在希腊字符缺损和编辑者补注，故证据等级仍是早期英译文本可见、非德文后期定型版逐字核验。第十三章“Das Symbol des Weges”目前仅确认德文第九版目录页码pp.219–230，未取得足以恢复该章论证的独立正文，不从章节题名推断方法。
 
 来源：Bruno Snell, *The Discovery of the Mind* (1953), ch. X, “The Origin of Scientific Thought” (online transcription); *Die Entdeckung des Geistes*, 9th ed. (2011), contents, ch. X pp.151–177, ch. XII pp.205–218, ch. XIII pp.219–230.
+
+
+## 45. 第十三章“道路的象征”：1955年原文页码与直接引文线索
+
+德文第九版第十三章“Das Symbol des Weges”页码为219–230。1955年第三版该章页码为320–333，已由Tanja Sabine Nuber 2011年维尔茨堡大学博士论文《Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller》注释75明确标注。Nuber在正文直接转引Snell第三版第322页，称“道路”是一个古老而简单的象征，人们借此以多种方式澄清自身思维；它不断创造思想传统，又不断被新的精神内容充实，因此能够显示精神史中传统及其变形的若干特征。该引文支持将本章核心问题界定为道路意象如何承载思想表达、形成传统并发生历史变形。
+
+目前证据仍是博士论文对Snell原文的直接转引，尚未取得第十三章完整正文，不能据此复原斯内尔对赫西俄德、哲学家或后世文本的完整分析链，也不能把Nuber自己的Schiller研究步骤归给Snell。可暂列为第十三章候选线索：识别道路意象的具体文本语境—辨析其空间/行动含义与思维象征功能—追踪不同时期的复现及变形—检验后世解释是否把现代“方法/发展”观念倒投早期文本。暂不新增Skill。
+
+来源：Bruno Snell, *Die Entdeckung des Geistes*, 3rd ed. (1955), “Das Symbol des Weges,” pp.320–333, esp. p.322 (quoted in Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller*, doctoral dissertation, University of Würzburg, 2011, introductory section and n.75); 9th ed. (2011), ch. XIII, pp.219–230.
