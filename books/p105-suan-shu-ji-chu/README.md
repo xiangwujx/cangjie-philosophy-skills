@@ -1,7 +1,14 @@
 # 戈特洛布·弗雷格《算术基础》 · 仓颉 Skill 项目
 
-- 源稿：`戈特洛布·弗雷格《算术基础》Y.md`（名著简牍 · 哲学卷）
-- 编号：`p105`
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 编号：P105
+- 原著：Gottlob Frege, *Die Grundlagen der Arithmetik*, Breslau: Wilhelm Koebner, 1884。
+- 原文：1884年德文初版扫描及完整转录已取得，见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著结构：导论、五部分、§§1—109。
+- 作者方法Skill：9张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 项目级工具：2项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)。
+- 审计记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 蒸馏日期：2026-12-31
+
+## 当前结论
+
+原有12张卡逐一对照1884年德文原著后，保留并重写6张、合并/重构3张、移出作者方法体系6张，并新增3张原著方法卡，最终形成9张作者方法Skill和2项项目级工具。重点补入§70定义丰产性、§94—95概念实例存在及§74—83自然数序列。独立外部复核尚未完成。
