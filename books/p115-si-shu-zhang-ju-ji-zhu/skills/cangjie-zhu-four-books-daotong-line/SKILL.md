@@ -46,4 +46,6 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 - 原著：《中庸章句序》。
 - 原文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句序
 - 外部原始史料：《元史》卷八十一《选举志》皇庆二年诏及考试程式；1313年下诏、1314年按新制举行乡试。
+- 四库本《中庸章句序》对照：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)/中庸
+- 《孟子序说》两种底本的道统引文及来源层次：SOURCE-ACCESS.md第16节。
 - 修订日期：2026-12-31。
