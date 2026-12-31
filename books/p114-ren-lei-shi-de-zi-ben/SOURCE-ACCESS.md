@@ -412,3 +412,50 @@ Vadén等人综述179篇研究，指出部分CO₂与GDP关系存在绝对影响
 ### 18.8 当前判断
 
 本轮为第4—8章补充了多组具体页码定位，覆盖〈コモン〉、物质代谢、晚期马克思、加速主义、人工稀缺、劳动变革、帝国式生产和气候正义。它显著改善了后续逐页核验效率，但证据仍属于第三方读书摘录与评论。目标书第4—8章连续正文尚未取得，不能据此宣称完成原著核验。
+
+
+## 19. 第4章所涉晚期马克思原始材料：MEGA数字版入口（2026-12-31）
+
+本轮找到德国柏林-勃兰登堡科学院（BBAW）主持的MEGA官方数字版。MEGA是马克思、恩格斯著作、手稿、草稿、书信的历史批判版；第四部分系统收录摘录本、笔记和边注。
+
+### 19.1 可直接访问的MEGA IV/27
+
+- 官方总入口：https://megadigital.bbaw.de/exzerpte/index.xql
+- MEGA IV/27：1879—1882年史前史、土地共同体所有制、人类学/民族学摘录：https://megadigital.bbaw.de/exzerpte/index.xql?volume=IV/27
+- 已打开的马克思《Heft A (1879–1881)》数字文本：https://megadigital.bbaw.de/exzerpte/detail.xql?id=M4847009
+
+官方目录显示，IV/27包含马克思晚年（1879—1882）的摘录和笔记；其中《Heft A》包括：
+- Maksim Kovalevsky, *Obščinnoe zemlevladenie*（1879），涉及共同土地所有制；
+- Robert Sewell, *The Analytical History of India*（1870）；
+- 其他古代社会、罗马法和土地制度研究。
+另有《Heft 1880 bis 1881》，摘录Lewis Henry Morgan, *Ancient Society*（1877）、J. W. B. Money关于爪哇的研究、J. B. Phear关于印度和锡兰村落的研究、Henry Sumner Maine关于制度早期历史的讲座等。
+这些是马克思实际摘录本的历史批判版数字文本，可用于独立核验第4章关于共同体、土地所有制、非西欧社会和晚期马克思研究活动的史料基础。
+
+### 19.2 生态/自然科学笔记的版本边界
+
+- MEGA IV/31：马克思和恩格斯1877年中至1883年初的自然科学摘录和笔记，1999年出版，纸本1055页。官方目录说明其包含生理学、矿物学、地质学、化学、物理学、电学等摘录。
+- MEGA IV/31目前在MEGA官方目录中列为纸本卷，不能将其误写成已全部开放的MEGAdigital全文。
+- MEGA IV/27在线可读，IV/31主要依赖纸本/馆藏获取。两者应分开记录，不能因为同属晚期笔记就混淆数字可得状态。
+
+### 19.3 作者本人对马克思生态笔记的研究
+
+斋藤幸平2014年论文：
+- Kohei Saito, “The Emergence of Marx's Critique of Modern Agriculture: Ecological Insights from His Excerpt Notebooks”, *Monthly Review*, Vol. 66, No. 5, October 2014.
+- https://monthlyreview.org/articles/the-emergence-of-marxs-critique-of-modern-agriculture/
+
+斋藤2016年论文：
+- Kohei Saito, “Marx's Ecological Notebooks”, *Monthly Review*.
+- https://monthlyreview.org/articles/marxs-ecological-notebooks/
+
+这两篇属于作者本人学术研究成果，能够说明他如何使用马克思摘录笔记重构其生态思想发展；属于作者其他作品/辅助一手研究资料，不是2020年《人新世的「资本论」》正文，也不能计入目标书已取得页数。
+
+### 19.4 对第4章Skill审计的意义
+
+- **commons-handover**：MEGA IV/27的Kovalevsky共同土地所有制摘录和Morgan《古代社会》摘录，为作者讨论共同体/共同所有制的史料来源提供了可追踪入口；但不能直接证明现有Skill中的成员边界、治理规则和监督周期来自马克思或斋藤。
+- **abundance-not-scarcity**：IV/27可帮助追踪共同体研究背景，但“共有资源＋闲暇”的项目综合公式仍需区分作者原话与项目解释。
+- **externalization-mirror / climate-justice-lever**：MEGA IV/27包含印度史、爪哇和非西欧共同体相关摘录，可追踪晚期马克思研究的全球视野；不能据此把具体动员流程归于斋藤。
+- **作者研究方法**：斋藤2014/2016年论文展示了以摘录笔记、手稿和阅读来源重建思想发展过程的学术研究路径。这可以作为作者研究方法的证据，但不是面向一般任务的现成Skill操作规程。
+
+### 19.5 当前判断
+
+本轮首次找到与第4章直接相关、可在线阅读的马克思晚期摘录本历史批判版原始材料（MEGA IV/27）。这显著改善了作者思想来源的核验条件；但目标书第4章正文仍未取得，故不能将“核验马克思原始材料”误报为“核验斋藤书中论证全文”。
