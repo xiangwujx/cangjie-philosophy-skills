@@ -2,7 +2,7 @@
 name: cangjie-snell-discovery-semantic-field
 description: |
   当研究古代文本中的概念如何由一组词语表达、且不同时代的同一词形可能具有不同意义时使用：限定时代与语料，区分早期和后期词义，汇集同一意义领域的词项，比较其具体语义、搭配和语境功能，再从词汇分工中提出有限的思想史解释。判据是「时代限定＋词项语义辨析＋语境证据＋受限解释」。适用于古典语文学、概念史和历史思想研究。不适用于仅凭某词有无就断定一种经验或概念存在/不存在。英文触发： trace a concept through historically situated lexical distinctions.
-source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; translator's note describes the German base edition; compare the 2012 Dover reprint)
+source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on Die Entdeckung des Geistes, 2nd ed., 1948, with an added essay; visible extract via 2012 Dover reprint)
 source_chapter: Chapter 1, "Homer's View of Man"
 method_origin: author_text_supported_in_earlier_edition
 tags: [snell, philology, historical-semantics, concept-history]
