@@ -2,15 +2,17 @@
 name: cangjie-thilly-history-missing-voices-audit
 description: |
   当你读一份综述、一个「经典名单」或一套课程体系，想检验它是否被单一视角垄断时使用：列出三类缺席者（群体、地域、问题类型），再问缺席的原因（材料、制度、评价尺度）；判据是「三类缺席＋原因假设＋一条补充动作」。适用于读书单、审教材、看榜单、做培训课程。不适用于必须服从的指定教材与考纲（按考纲）。英文触发： who is missing and why?
-source_book: 弗兰克·梯利《西方哲学史》
+source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 五·5.3 最脆弱；七·7.1；七·7.3
+method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, critique, cangjie]
 related_skills: [cangjie-thilly-history-map-not-judge, cangjie-thilly-history-two-narrators-compare, cangjie-thilly-history-map-not-judge]
 ---
 
 # 以缺席为线索：谁不在场，为什么
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据（非Thilly原著方法）
 
 最脆弱一环：以欧洲经典哲学为主轴，容易弱化女性思想家、非欧洲思想传统、社会经济结构与殖民接触对知识生产的影响；缺席本身也是需要解释的历史事实（五·5.3；七·7.3）。
 
