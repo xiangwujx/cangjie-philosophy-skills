@@ -6,7 +6,7 @@ source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
 source_chapter: Part I, Def. 1, 3, 5; Prop. 28–29; Appendix
 method_origin: author_text_derived
 tags: [spinoza, causality, ontology, cangjie]
-related_skills: [cangjie-spinoza-ethics-no-chance-no-purpose, cangjie-spinoza-ethics-freedom-in-necessity]
+related_skills: [cangjie-spinoza-ethics-freedom-in-necessity]
 ---
 
 # 从样式追到原因：有限事物的因果定位
