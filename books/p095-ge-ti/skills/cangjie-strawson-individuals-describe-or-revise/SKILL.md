@@ -1,66 +1,41 @@
 ---
 name: cangjie-strawson-individuals-describe-or-revise
 description: |
-  当你写方案、做理论、给人做诊断时使用：动手前先一句声明——本次是描述既有结构（照原样说清），还是提出修正结构（要改）；两者混写就会把自己的偏好说成事实；判据是「范围声明＋偏好句清单」。适用于写制度分析、组织诊断、学术写作、家风评述。不适用于必须给出整改方案的督办任务（按整改）。英文触发： describing, or revising?
-source_book: 彼得·F·斯特劳森《个体》
-source_chapter: 2·1 论点一；5 五步流程① 定范围
-tags: [strawson, method, cangjie]
-related_skills: [cangjie-strawson-individuals-scope-and-doubt-flag, cangjie-strawson-individuals-classification-not-reality, cangjie-strawson-individuals-removal-test-necessity]
+  当你分析一套概念、制度或理论，并准备提出改动时使用：先描述它实际如何运作，再说明为什么需要修正；区分描述性形而上学与修正性形而上学，避免把个人偏好冒充事实。适用于理论建构、制度分析、组织诊断和学术写作。英文触发： describe the actual scheme before proposing a better one.
+source_book: P. F. Strawson, Individuals: An Essay in Descriptive Metaphysics (Methuen, 1959; Routledge 2002 reprint preview)
+source_chapter: Introduction, pp. 9–12
+method_origin: project_level_operationalization_of_author_distinction
+evidence_level: primary_text_preview_verified_Introduction_pp9_12
+text_layer: project_tool
+tags: [strawson, metaphysics, method, cangjie]
+related_skills: [cangjie-strawson-individuals-identification-first, cangjie-strawson-individuals-family-resemblance-tolerance, cangjie-strawson-individuals-classification-not-reality, cangjie-strawson-individuals-conclusion-strength-limit]
+source_analysis: 旧解析稿“彼得·F·斯特劳森《个体》.md”未在当前Library检出；Routledge 2002重印预览保留1959年原著文本，导言pp.9–12可直接核验；Internet Archive的1959 Methuen扫描记录全文受访问限制。
 ---
 
-# 先声明：我在描述现状，还是在改造它
+# 先描述，再说明为什么要修正
 
-## R — 原文 / 原著方法论资源
+## R
+斯特劳森区分描述性形而上学与修正性形而上学：前者描述我们关于世界的思想实际具有何种结构；后者试图提出一种更好的结构。他同时指出，修正性形而上学应当服务于描述性形而上学。导言还强调，日常语言的实际用法是可靠向导，但研究不能停留在语言表面。
 
-修正的形而上学要制造一个更好的结构，描述的形而上学满足于描述我们关于世界的思想的实际结构；修正的形而上学为描述的形而上学服务（导言，英文本第9页）。
+## I
+先查明现有概念框架如何运作，再论证它的不足和修正理由。描述不等于赞同；修正也不等于任意偏好。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文依据：Introduction, pp. 9–12。可核验预览保留原著1959年文本，包含描述/修正形而上学的定义，以及“实际用法是向导但不足以完成哲学任务”的说明。
 
-## I — 方法论骨架
+## A2
+当你提出新制度、新理论或组织改革，却还没有说明旧框架实际如何运作时使用。
 
-把偏好写成事实，是诊断最容易犯的错。
+## E
+1. 界定要分析的概念框架或制度。
+2. 收集其真实用法、典型案例和参与者的实际判断。
+3. 描述其中稳定的关系、分类和默认前提。
+4. 指出描述框架无法解释或处理的问题。
+5. 判断当前工作是在描述既有结构，还是提出修正性结构。
+6. 若提出修正，说明修正对象、理由、收益和代价。
+7. 写明新方案保留了哪些既有结构，又在哪些地方超越日常用法。
 
-## A1 — 原著中的应用
-
-解析稿把「定范围」列为五步流程第一步，检查点即「有没有把偏好写成事实」（5 五步流程一）。
-
-## A2 — 触发场景
-
-写一份村情分析；做组织诊断；写论文综述；评一套家规。
-
-## E — 可执行步骤
-
-1. 写下任务目标（一句）
-2. 声明：本次描述既有结构，或提出修正结构
-3. 列出你写下的判断句
-4. 逐句标：事实描述／价值偏好
-5. 把偏好句移到单独一节并标「建议」
-6. 在文首写明适用范围与限度
-
-**预期产出**：目标句、范围声明、判断句标注表、建议节、限度声明。
-
-**判停条件**：上级督办的整改任务，须直接给整改方案与时限，不需先作描述/修正之分。
-
-## B — 边界
-
-两者并非截然分开：解析稿引作者自承，实际思想家多是二者兼有；故本卡只要求声明与标注，不要求纯化（论点一 限制）。
-
-### 使用纪律
-
-- R 段为解析稿对导言 的转述。
-- 须逐句标偏好。
-- 文首须写限度。
-
-## 相关 Skills
-
-- `cangjie-strawson-individuals-scope-and-doubt-flag`
-- `cangjie-strawson-individuals-classification-not-reality`
-- `cangjie-strawson-individuals-removal-test-necessity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·F·斯特劳森《个体》（解析稿：彼得·F·斯特劳森《个体》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 描述性形而上学不等于“事实”，修正性形而上学也不等于“偏好”。
+- 日常语言是向导，不是不可质疑的最终裁判。
+- 修正必须给出理由，不能仅以“更先进”自我证明。
