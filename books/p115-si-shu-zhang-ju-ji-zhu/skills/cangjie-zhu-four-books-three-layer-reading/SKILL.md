@@ -49,4 +49,4 @@ related_skills: [cangjie-zhu-four-books-what-was-added, cangjie-zhu-four-books-r
 - 四库本对照：https://zh.wikisource.org/wiki/四書章句集註_(四庫全書本)
 - 吴英《四书章句附考序》及《四书章句集注定本辨》见SOURCE-ACCESS.md第11节。
 - 初本/定本异文、传写讹误及注家署名异文见SOURCE-ACCESS.md第12—14节。
-- 修订日期：2026-12-31。
+- 修订日期：2027-01-01。
