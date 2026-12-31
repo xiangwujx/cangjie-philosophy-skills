@@ -159,3 +159,8 @@ De Gruyter页面目前只确认1944年论文书目信息，正文显示访问受
 ## 章节编号映射修正
 
 现有抽象概念形成Skill依据的是1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不对应德文第十章“Mahnung zur Tugend”（pp.151–177）。德文第十三章“Das Symbol des Weges”目前只有目录页码确认，尚无充分正文证据。
+
+
+## 第十三章新增核验线索
+
+第十三章“Das Symbol des Weges”（2011年第九版pp.219–230）在1955年第三版对应pp.320–333。Nuber 2011年博士论文直接转引斯内尔第三版p.322，说明“道路”作为古老象征，反复生成思想传统并在精神史中不断变形。此为二级文献保存的原文引句，尚未取得整章正文；暂列候选论证线索，不新增Skill。
