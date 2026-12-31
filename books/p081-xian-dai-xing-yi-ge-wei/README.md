@@ -42,3 +42,5 @@
 - 更新FRAMEWORK与SOURCE-AUDIT，完成8项Skill的原文案例测试及交叉引用复核。
 
 - 证据等级说明：6项作者文本分析方法以完整英译全文为主要核验文本；德文原文已完成书目身份确认和部分交叉核对，未声称完成德文全文逐字核验。
+
+- 版本补充：发现1992年Shierry Weber Nicholsen英译本（*Critical Theory: The Essential Readings*, pp.342–356）。1992年Paragon House和1996年论文集各自的出版说明均称其译本为首份完整英译，Luca Corchia书目亦将1992年译本标为完整。由于尚未取得1992年译文全文，首译优先权暂不裁定；当前逐页分析仍使用已取得的Walker 1996全文。
