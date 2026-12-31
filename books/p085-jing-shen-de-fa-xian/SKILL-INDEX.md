@@ -41,7 +41,7 @@
 
 | # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
-| 1 | `cangjie-snell-reception-chain-and-literary-comparison` | 重建原作—中介传统—后世接受者的传递链，并比较文本与历史语境 | 1953年英译本第十二章“Art and Play in Callimachus”（pp.264–280）及第十三章“Arcadia: The Discovery of a Spiritual Landscape”（pp.281–307）全文OCR可读；对应德文后期第十五、十六章；1944期刊版及1975/2011德文定型版尚未逐字校勘 |
+| 1 | `cangjie-snell-reception-chain-and-literary-comparison` | 重建原作—中介传统—后世接受者的传递链，并比较文本与历史语境 | 1953年英译本第十二章“Art and Play in Callimachus”（pp.264–280）及第十三章“Arcadia: The Discovery of a Spiritual Landscape”（pp.281–309）全文OCR可读；对应德文后期第十五、十六章；1944期刊版及1975/2011德文定型版尚未逐字校勘 |
 
 ## G. 第五章暂定方法（二级文献直接转引原文，待整章复核）
 
@@ -209,7 +209,7 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 第十五、十六章作者正文证据更新（1953年英译本）
 
 - 第十五章“Über das Spielerische bei Kallimachos”：1953年英译本第十二章“Art and Play in Callimachus”全文OCR可读，约pp.264–280；后期德文版第十五章pp.244–256，尚未逐字校勘。斯内尔明确将卡利马科斯的游戏性、儿童式认真、学识劳动、形式技艺、自我反讽和“后哲学时代”联系起来；Ambühl与Häußler的批评可直接对照作者正文。现有文学接受链Skill已补强。详见SOURCE-AUDIT第67节。
-- 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”全文OCR可读，约pp.281–307；后期德文版第十六章pp.257–274，1944期刊版和后期定型版尚未逐字校勘。斯内尔直接分析波利比乌斯、忒奥克里托斯与维吉尔之间的材料传递、体裁转化、空间迁移和情感改写；同时承认佚失希腊化诗歌可能构成中介。详见SOURCE-AUDIT第68节。
+- 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”全文OCR可读，约pp.281–309；后期德文版第十六章pp.257–274，1944期刊版和后期定型版尚未逐字校勘。斯内尔直接分析波利比乌斯、忒奥克里托斯与维吉尔之间的材料传递、体裁转化、空间迁移和情感改写；同时承认佚失希腊化诗歌可能构成中介。详见SOURCE-AUDIT第68节。
 
 
 ## 第十四章作者正文证据更新（1953年英译本）
@@ -238,3 +238,8 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 1953年英译本13章整体覆盖状态
 
 1953年Rosenmeyer英译本13章均已通过Internet Archive完整OCR定位并逐章审读。它以1948年德文第二版为基础，并另收斯内尔提交的“Human Knowledge and Divine Knowledge”手稿。章节对应后期德文第九版I、II、IV、V、VI、VII、VIII、X、XI、XII、XIV、XV、XVI章；后期德文III、IX、XIII、XVII、XVIII章未包含在1953年英译本中。**证据状态：13章早期作者文本可读；1975/2011年德文定型版尚未逐字校勘。**详见SOURCE-AUDIT第76节。
+
+
+## 阿卡迪亚各版本页码与证据状态校正
+
+1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”印刷页码为pp.281–309（此前误记为281–307，已统一更正）。1944年原刊pp.26–41的De Gruyter官方页面已定位，搜索引擎仅索引开篇片段，出版社正文仍不可访问；因此1944年全文仍未取得。详见SOURCE-AUDIT第77节。
