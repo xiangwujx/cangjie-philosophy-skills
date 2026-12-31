@@ -5,6 +5,8 @@ description: |
 source_book: 项目级论证工具；以Schelling《System des transscendentalen Idealismus》为参照
 source_chapter: Einleitung §§1–3
 method_origin: project_level_argument_audit_from_schelling
+evidence_level: project_level_argument_tool_from_primary_text_analysis
+text_layer: project_tool
 tags: [schelling, identity, opposition, cangjie]
 related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-two-direction-consistency-audit, cangjie-schelling-intuition-system-closure-audit]
 ---
