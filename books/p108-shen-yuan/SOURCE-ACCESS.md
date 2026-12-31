@@ -232,3 +232,34 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 | Ord 2024年文章 | 作者后续研究 | 纠正贴现率简化、跟踪观点演变 | 倒写成2020年原著内容 |
 
 **结论**：P108现有材料足以重建少量作者概念和跨文本方法，并纠正解析稿中的关键错误；仍不足以完成Chapter 2—8逐章原著审计。
+
+
+## 2026-12-31新增：海外公共图书馆数字借阅线索
+
+本轮继续核查美国、澳大利亚等地区的OverDrive/Libby馆藏。发现该书确实进入多个机构的数字馆藏，但这些记录不等于对日本普通读者开放：
+
+### 1. 美国公共图书馆电子书馆藏
+
+- New York Public Library 的 OverDrive 目录列有 *The Precipice* 电子书，当前目录显示可预约（Place a hold）：https://nypl.overdrive.com/search/publisherId?query=1919&sortBy=newlyadded
+- Los Angeles Public Library 的 OverDrive 作者目录列有该书电子书，当前显示可预约；有声书亦有记录：https://lapl.overdrive.com/library/neighborhoodreads/search/creatorId?query=1996954&sortBy=newlyadded
+- Chicago Public Library 的目录列有该书电子书记录：https://chipublib.bibliocommons.com/v2/record/S980C4839360
+- OverDrive官方帮助说明，使用其数字借阅服务通常需要参与图书馆的借书证或学校学生身份；因此不能将这些馆藏页面视为无需资格的公开全文：https://help.overdrive.com/en-us/home.htm
+
+### 2. 澳大利亚机构馆藏
+
+- 澳大利亚外交贸易部 H. V. Evatt Library 的 OverDrive目录列有该书电子书，显示可借：https://dfat.overdrive.com/search/publisherId?query=2262&sortBy=newlyadded
+- 该馆属于政府部门机构图书馆。目录中的“Borrow”是对有权限读者的借阅状态，不构成面向公众的开放借阅承诺。
+
+### 3. 数字借阅平台本身
+
+- OverDrive书目页确认电子书版本，ISBN 9780316484916，并提供“Search for a digital library with this title”入口：https://www.overdrive.com/media/4839360/the-precipice
+- Libby另有该书书目页：https://share.libbyapp.com/title/5287568
+- Hoopla也收录该书电子版：https://www.hoopladigital.com/ebook/the-precipice-toby-ord/13772073
+- 以上平台均以合作图书馆或机构授权为基础；没有证据显示可以仅凭普通个人账号从日本直接取得全文。
+
+### 4. 本轮结论
+
+- 新增确认：美国公共图书馆系统和澳大利亚政府机构图书馆确有数字馆藏记录。
+- 未新增确认：任何无需当地借书证、机构身份或馆际服务资格，即可从日本远程读取全书的渠道。
+- 对当前用户而言，东京大学社会科学研究所图书室的学外读者实体阅览路线仍是已核实、可执行的非购买方案；海外数字借阅只能在用户另有相应图书馆资格时使用。
+- 不将目录记录、样章或借阅平台书目页计作已取得原著正文。
