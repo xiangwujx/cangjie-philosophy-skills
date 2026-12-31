@@ -5,7 +5,7 @@ description: |
 source_book: Gottfried Wilhelm Leibniz, Monadologie (1714; French original)
 source_chapter: §§31–45
 tags: [leibniz, sufficient-reason, contingency, regress, cangjie]
-related_skills: [cangjie-leibniz-monadology-identity-of-indiscernibles, cangjie-leibniz-monadology-best-not-happiest]
+related_skills: [cangjie-leibniz-monadology-identity-of-indiscernibles, cangjie-leibniz-monadology-best-world-theodicy]
 ---
 
 # 充分理由与偶然系列：不要把操作性停车线冒充终极解释
