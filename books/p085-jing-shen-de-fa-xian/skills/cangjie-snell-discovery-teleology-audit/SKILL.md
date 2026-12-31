@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-teleology-audit
 description: |
   当一份报告、一段历史叙述或一次复盘被写成「一步步走向今天」的上升线时使用：标出线的最弱中介环节，检查每一步是否真比前一步更接近终点，并写出另一种排法；判据是「最弱环节＋一句改写」。适用于读进步叙事、写发展史、做项目复盘、评「必然如此」的说法。不适用于已由因果机制说明的过程（按机制）。英文触发： who arranged this line?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 3.2 论点八；6.1；6.2 第三处
 tags: [snell, narrative, cangjie]
 related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-discovery-progress-standard-import, cangjie-snell-discovery-gap-in-chain]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-d
 
 # 这条线是材料给的，还是你排的
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 斯内尔的叙述是「从分散到统一、从外到内、从神话到理性」，每一步都更像我们；但顺序是被作者安排的，同样的材料可以按另一条线来写——目的论不是材料给的，是叙述给的（3.2 论点八；6.2 第三处）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-d
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
