@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；以Nietzsche, Die fröhliche Wissenschaft为分析对象
 source_chapter: §§13、283、290、335；与后期“权力意志”文本区分
 method_origin: project_level_critical_tool
+evidence_level: project_level_critical_tool_from_textual_analysis
+text_layer: project_tool
 tags: [nietzsche, evaluation, strength, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-value-crisis-revaluation, cangjie-nietzsche-gay-science-perspective-with-boundary, cangjie-nietzsche-gay-science-eternal-recurrence-thought-experiment]
 ---
