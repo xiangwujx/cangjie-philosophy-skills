@@ -2,7 +2,7 @@
 
 ## 1. 原著身份
 
-Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981。Internet Archive提供1981年版完整OCR文本（全书正文及附录、索引）；当前Library中未找到旧项目记录的“希拉里·普特南《理性、真理和历史》Y.md”。
+Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981。Internet Archive提供1981年版完整OCR文本（全书正文及附录、索引）：https://archive.org/stream/HilaryPutnam/PutnamHilary-ReasonTruthAndHistory_djvu.txt 。文本首页版权页标明Cambridge University Press ©1981，目录覆盖九章、附录和索引；当前Library中未找到旧项目记录的“希拉里·普特南《理性、真理和历史》Y.md”。
 
 本轮已使用完整OCR文本核对九章目录、页码及各Skill关键段落。OCR不是批判校勘版，可能有识别错误；本轮不声称对扫描页逐字校勘，也不复制整书内容。
 
@@ -38,7 +38,7 @@ Chapter 3明确指出内在主义不是“anything goes”。经验输入、操�
 Chapter 4中Putnam说自己仍倾向于把功能主义视为正确的自然主义描述，但它对感觉质感有困难。功能属性可由不同物理材料实现；机器人、hydra-headed robot和国家的案例用于检验意识概念的应用边界。Putnam没有宣称功能主义已解决qualia。
 
 ### 3.5 理性与价值
-Chapter 5不支持固定的单一理性程序，也不支持“任何方法都可以”。Chapter 8区分科学知识的真实进展与把进步观推广到政治、道德和文化的可疑推论。Chapter 9明确指出，概念框架的选择预设价值；真理依赖理性可接受性，而理性可接受性又预设关于善的理解。
+Chapter 5不支持固定的单一理性程序，也不支持“任何方法都可以”；第105页还给出个案判断、低层次准则和整体理论相互修正的规范探究方式。Chapter 8区分科学知识的真实进展与把进步观推广到政治、道德和文化的可疑推论。Chapter 9明确指出，概念框架的选择预设价值；真理依赖理性可接受性，而理性可接受性又预设关于善的理解。
 
 ### 3.6 Rorty与界限概念
 Chapter 9讨论Rorty“只有对话、没有理想终点”的主张。Putnam认为，“不同的理性观”这一说法本身就预设了理想真理的Grenzbegriff（界限概念）。本书没有把这一讨论等同于Habermas的理想言谈情境。
@@ -79,7 +79,7 @@ Chapter 9讨论Rorty“只有对话、没有理想终点”的主张。Putnam认
 7. 事实—价值纠缠与价值判断的认知性。
 8. 相对主义与理想真理的界限概念。
 
-8项均有原著章节锚点；其中步骤是基于作者论证的项目级操作化，不将其冒充Putnam在书中明示的流程。
+8项均有原著章节锚点；其中步骤是基于作者论证的项目级操作化，不将其冒充Putnam在书中明示的流程。理想化理性可接受性Skill已补入第105页“个案判断—准则—理论”往返修正的方法线索。
 
 ## 6. 跨书Skills的实际调用
 
@@ -126,3 +126,19 @@ Chapter 9讨论Rorty“只有对话、没有理想终点”的主张。Putnam认
 ## 9. 当前结案判断
 
 P086按当前可访问证据范围结案。原著完整OCR可得，九章覆盖完成，8项Skill经原文案例测试和结构验收。未声称完成扫描页逐字校勘；若未来取得更清晰的纸本/扫描页，可针对OCR疑点补核，不必重开全书结构审计。
+
+
+## 8. 原文OCR入口与补充方法核验
+
+1981年版Internet Archive OCR入口：
+https://archive.org/stream/HilaryPutnam/PutnamHilary-ReasonTruthAndHistory_djvu.txt
+
+该文本的版权页明确标注Cambridge University Press ©1981，并列出九章、附录和索引。它适合用于章节定位、关键段落检索和分析；OCR可能有识别错误，不替代扫描图像或纸本校勘，也不应复制整书内容。
+
+本轮补核了以下关键点：
+- 序言明确把真理与理性可接受性联系起来，同时坚持两者是不同概念；当前理性标准会变化，但不能因此滑向文化相对主义。
+- 第五章第105页以伦理探究为例，说明个案判断、低层次准则和整体理论之间的往返修正：个案形成准则，准则反过来改变个案判断，理论也会进一步修订两者。
+- 第九章第216页明确讨论Rorty“只有对话、没有理想终点”的主张，并以“不同理性观”仍预设理想真理的界限概念回应。
+- 第四章第97页的hydra-headed robot案例并非证明群体必然有意识，而是揭示功能组织、意识谓词和质感判断之间的标准并不简单。
+
+据此，`cangjie-putnam-idealized-rational-acceptability` 已补入“个案判断—准则—理论”往返修正的规范探究程序，避免把理想化理性可接受性仅处理为抽象的“更充分信息/更少偏见”清单。
