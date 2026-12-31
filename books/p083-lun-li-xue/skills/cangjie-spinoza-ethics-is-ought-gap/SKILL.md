@@ -23,7 +23,7 @@ related_skills: [cangjie-spinoza-ethics-geometry-method-check, cangjie-spinoza-e
 
 ## A1 — 外部原典依据
 
-Hume, A Treatise of Human Nature, Book III, Part I, Section I（T 3.1.1）。该文是本工具的外部理论来源，不属于《伦理学》内容。
+Hume, A Treatise of Human Nature, Book III, Part I, Section I（T 3.1.1）：https://davidhume.org/texts/t/3/1/1 。该文是本工具的外部理论来源，不属于《伦理学》内容。
 
 ## A2 — 触发场景
 
