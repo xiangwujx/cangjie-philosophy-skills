@@ -331,3 +331,18 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 据此新增暂定Skill `cangjie-snell-ritual-to-drama-transition`，操作链为“参与结构—表演者/观众分化—行动再现化—神话/现实边界”。当前依据为第91页原文转引，未取得整章正文；不将单一诗歌材料当作戏剧起源的充分证明。
 
 来源：https://davidholtonline.com/assets/articles/PERSONA_AND_ACTOR.pdf
+
+
+## 22. 1974年后记的方法论自述：知识增长的精细文本证明
+
+本轮取得Noga Mishliborsky, *L’agir en Grèce ancienne. Une étude de cas franco-allemande sur Bruno Snell et Jean-Pierre Vernant* (Heidelberg University Publishing, 2024)开放获取全文。其第386页（PDF文本行3456–3473）直接引述并分析斯内尔1974年后记，引用位置为2011年第九版/1975年第四版后记p. 290。
+
+斯内尔在后记中区分了强调“发现”的两个理由：
+- 实质性理由：认为希腊人发现了对后世乃至当下具有根本意义的东西；
+- 方法论理由：知识的增长可以精确追踪到细微文本层面，从而定位个别诗人或散文作者何时感到既有状态不足，以及如何尝试用新的认识解决问题。
+
+据此新增Skill `cangjie-snell-reconstruct-intellectual-discovery`。其操作链为“既有传统—不足点—新洞见—文本变化—后续承接”。这是本轮获得的最清楚的作者方法论自述之一；方法可以提炼使用，但不能因此接受斯内尔关于希腊发现及文明进步的全部实质判断。
+
+同一研究也提供一项重要方法边界：斯内尔在《理论与实践》中承认，他对印度和中国的比较材料是通过导师Georg Misch间接获得，而非直接阅读相关文本（Mishliborsky 2024, PDF文本行3334–3340，转引Snell《Theorie und Praxis》）。因此，斯内尔关于印度、中国缺少理论/实践二分的判断，证据等级必须低于其希腊语料分析，不可当作充分的跨文明比较结论。
+
+来源：https://heiup.uni-heidelberg.de/catalog/view/1274/2187/111239
