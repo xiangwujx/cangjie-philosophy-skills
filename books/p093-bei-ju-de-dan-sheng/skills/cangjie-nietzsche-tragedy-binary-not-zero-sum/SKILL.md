@@ -12,7 +12,7 @@ tags: [nietzsche, thinking, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-socratic-moment-check]
 ---
 
-# 二元对立不一定零和：找第三种形态
+# 互补张力：分析两种功能如何相互激发
 
 ## R — 原文 / 原著方法论资源
 
