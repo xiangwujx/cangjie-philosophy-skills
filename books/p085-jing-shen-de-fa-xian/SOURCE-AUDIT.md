@@ -1677,3 +1677,18 @@ Liebermann同时提醒，不能把Snell明确称为“非历史性”的“神�
 - 1953年英译本未收入此文，不能以其他英文篇章替代。
 
 来源：Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in *Varia Variorum* (1952), pp.2–12; Snell, “Zur Entstehung des geschichtlichen Bewußtseins,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.203–217; Paul Mertens, review of *Varia Variorum*, *L'Antiquité Classique* 22, no.1 (1953), pp.289–290; Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens” (2025), pp.6–12, DOI 10.11588/propylaeumdok.00006852; 2011 9th-edition contents, ch. IX, pp.139–150.
+
+
+## 80. 第十七章外部文本的正式PDF端点复核：1951年演说可下载入口存在，正文未提取
+
+本轮重新核验1951年独立演说《Theorie und Praxis im Denken des Abendlandes》的官方目录记录，并跟进其PDF链接：
+
+- 汉堡大学校长演说在线书目列出Snell于1951年11月14日发表的演说，书目条目直接提供PDF链接。
+- 点击PDF链接后，网页工具识别到一个32页PDF端点：  
+  https://www.historische-kommission-muenchen-editionen.de/rektoratsreden/pdf/Hamburg_1951_Snell_Theorie_Praxis_im_Denken_Abendlandes.pdf
+- 当前工具未能提取该PDF正文；页面返回无可读文本，页图截图请求亦失败。因此仅确认正式数字文件端点和文件页数，不能声称已读取演说全文。
+- SLUB Dresden目录另确认该演说为Hamburg 1951年出版的 *Hamburger Universitätsreden* 13，34页。32页数字文件与34页书目描述可能涉及扫描时的封面、空白页或编目计数差异，现阶段不据此推断缺页。
+
+文本边界再次明确：1951年演说是理解Snell理论/实践立场的独立旁证；《精神的发现》第十七章是另一份文本。二者不能相互替代。此前Mishliborsky 2024年对1951年演说第5、7、8、30、31页的原文转引仍是目前可定位的正文证据；第十七章后期德文第九版pp.275–282的直接全文仍未取得。
+
+来源：Hamburg University Rectoral Speeches Online Bibliography, Snell entry and PDF endpoint; SLUB Dresden catalogue, *Theorie und Praxis im Denken des Abendlandes* (1951), 34 pp.; Noga Mishliborsky, *L’agir en Grèce ancienne* (2024), pp.35–36, 383.
