@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-camel-lion-child-audit
 description: |
   当你评估一次转变（转行、改革、独立创业、脱离旧关系）是否真的完成时使用：三栏审计——承担（受过什么训练、扛过什么）、反抗（否定了哪条不合理规矩）、创造（做出什么能被检验的新东西）；只有反抗没有作品，判为未完成；判据是「三栏清单＋阶段判定」。适用于职业转型、单位改革、个人成长复盘、带徒弟。不适用于纯执行任务（按交付）。英文触发： carried, resisted, created?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 2·4；3·2 模型二；4·7
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Von den drei Verwandlungen
+method_origin: project_level_staged_transformation_analysis
+evidence_level: primary_text_verified_via_eKGWB_part_I
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, growth, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-identity-as-transition, cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche-zarathustra-double-check-autonomy]
 ---
