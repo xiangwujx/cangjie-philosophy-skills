@@ -60,3 +60,21 @@ related_skills: [cangjie-snell-discovery-genre-vs-mind, cangjie-snell-historical
 - 区分作者、叙述者、角色和合唱群体。
 - 先陈述文本形式变化，再提出心理史解释。
 - 结论必须保留反例和适用边界。
+
+
+## 作者正文整章证据补强：1953年英译本第三章
+
+本卡现已取得1953年Rosenmeyer英译本第三章“The Rise of the Individual in the Early Greek Lyric”完整OCR（约pp.43–70）；后期德文版对应第四章“Das Erwachen der Persönlichkeit in der frühgriechischen Lyrik”（2011年第九版pp.56–81），尚未逐字校勘。
+
+整章显示，斯内尔的论证并非仅以“荷马匿名、抒情诗署名”作为个体意识兴起的证据，而是综合比较：
+- 抒情诗的前文学集体起源（舞蹈歌、祭仪颂歌、劳动歌）及其对荷马史诗的继承；
+- 神话范型、格言如何使当下节庆经验获得持久意义；
+- 阿基洛科斯、萨福、梭伦、品达如何表达个人目标、情感差异、失落、记忆和生活道路；
+- 个体感受与盛衰变化的普遍规律如何并行；
+- 个体意识与城邦法律、政治党派、宗教团体和宴饮社群的共同变化。
+
+**执行步骤补充**：自我呈现分析必须加入个人经验、情感阻滞、记忆关系、行动能力和社会身份；署名与第一人称只是其中一个维度。应明确区分个人情感的表达、独特人格的形成、个人行动能力及现代意义上的主体性。
+
+**关键边界**：斯内尔明确承认抒情诗中的个体感受尚未完全转化为独特人格和个人成就；荷马英雄有个人命运，却常将卓越行动归于神力。因而不能把抒情诗直接等同于现代个人主体的诞生。体裁变化也不能单独证明心理结构变化，须检查表演场景、仪式功能、社会角色和文本传承。
+
+来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.3, pp.43–70; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping provisional pending collation. See SOURCE-AUDIT §71.
