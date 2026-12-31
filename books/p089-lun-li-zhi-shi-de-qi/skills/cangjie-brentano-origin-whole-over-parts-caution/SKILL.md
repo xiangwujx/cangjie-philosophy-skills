@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；以Brentano《Vom Ursprung sittlicher Erkenntnis》最高实践善与总和原则为分析对象
 source_chapter: Vortrag §§29–36
 method_origin: project_level_critical_application
+evidence_level: project_level_critical_tool_based_on_author_claim
+text_layer: project_tool
 tags: [brentano, aggregation, ethics, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-origin-sanction-source-audit, cangjie-brentano-self-evidence-dispute-audit]
 ---
