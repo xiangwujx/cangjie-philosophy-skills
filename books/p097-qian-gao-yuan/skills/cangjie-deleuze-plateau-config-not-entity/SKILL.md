@@ -1,66 +1,42 @@
 ---
 name: cangjie-deleuze-plateau-config-not-entity
 description: |
-  当你反复追问一个对象「本质是什么」（这个村是什么类型、这项目属于哪一类、我是哪种人）却越问越空时使用：改画配置图——列出参与其中的要素、它们如何连接、哪条连接一断整体就变；判据是「配置图＋关键连接」。适用于组织诊断、项目定位、自我认识、跨部门协作。不适用于法定性质认定（按认定）。英文触发： what is it assembled from?
-source_book: 德勒兹·加塔利《千高原》
-source_chapter: 2·1 浏览路线⑤；3·2 学科突破
-tags: [deleuze, analysis, cangjie]
-related_skills: [cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-deterritorialize-reterritorialize, cangjie-deleuze-plateau-two-sciences-check]
+  当你把一个系统理解为固定实体、单一主体或静态结构时使用：把它作为agencement来分析，追踪异质材料、表达、关系、分节线、层、领土性、逃逸线和外部连接如何共同运作。适用于组织、技术系统、知识生产和社会现象分析。英文触发： analyze an assemblage rather than reify an entity.
+source_book: Gilles Deleuze et Félix Guattari, Mille plateaux. Capitalisme et schizophrénie 2 (Minuit, 1980; 2013 electronic edition)
+source_chapter: Avant-propos, p. 8; Introduction : Rhizome, pp. 9–37
+method_origin: project_level_operationalization_of_agencement_analysis
+evidence_level: primary_french_excerpt_verified_partial
+text_layer: project_tool
+tags: [deleuze-guattari, assemblage, agencement, cangjie]
+related_skills: [cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-deterritorialize-reterritorialize, cangjie-deleuze-plateau-plateau-not-chapter]
+source_analysis: Minuit官方法语节选可核验“书没有对象或主体，而由异质材料、日期、速度和线组成”的论述，以及agencement与外部连接。完整的内容/表达、层和抽象机器分析仍需后续高原全文核验。
 ---
 
-# 别看它「是什么」，看它怎么被装配起来
+# 把现象分析为agencement
 
-## R — 原文 / 原著方法论资源
+## R
+第一高原将书本身描述为一种agencement：它没有单一对象或主体，而由不同形式的材料、不同日期和速度、分节线、层、领土性、逃逸线及外部连接构成。多重性会随着连接的增加而改变性质。因而，agencement不是静态实体清单，也不只是节点和连线的网络图。
 
-本书以动态的生产与配置取代静态的结构分析——结构不是静态的差异系统，而是动态的流（3·2 学科突破，引库内对列维-施特劳斯与德勒兹的对照）。
+## I
+分析一个现象时，先追踪异质要素如何共同运作，再判断它们形成了什么关系、边界、表达方式和外部连接。不要预先假定有一个稳定主体统摄全部关系。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Avant-propos, p.8；Introduction : Rhizome, pp.9–37。官方法语节选可核验书本作为agencement、异质材料、多重性和外部连接的论述。
 
-## I — 方法论骨架
+## A2
+当你分析一个组织、平台、社会运动、研究领域或技术系统，却发现“单一主体/单一原因”解释不了其运作时使用。
 
-本质问不出来时，改画连线。
+## E
+1. 界定要分析的现象，但暂不假定它是一个边界固定的实体。
+2. 列出异质要素：物质、技术、语言、制度、人员、符号、情感和资源。
+3. 追踪要素之间实际发生的连接、交换、命令、表达和阻断。
+4. 区分内容与表达、物质操作与集体言说；不要把两者简单等同。
+5. 标出分节线、层、领土性和稳定化机制。
+6. 标出逃逸线、去疆域化过程及其外部连接。
+7. 检查整体关系是否因新连接而改变性质，并记录再组织或捕获风险。
 
-## A1 — 原著中的应用
-
-解析稿把「抽象机器与配置」列为浏览路线节点，并以「动态生产 vs 静态差异」概括本书的学科突破（2·1；3·2）。
-
-## A2 — 触发场景
-
-反复讨论「我们村到底属于哪种类型」；给项目定性吵不完；自我认知卡在「我是内向还是外向」。
-
-## E — 可执行步骤
-
-1. 写下那句关于「本质」的问题
-2. 列参与要素（人、物、规则、场地、资金）
-3. 画连线：谁依赖谁、谁约束谁
-4. 标关键连接：断掉哪一条整体就变
-5. 用一句话描述配置（而非定性）
-6. 为关键连接设一个维护动作
-
-**预期产出**：原问题、要素清单、连线图、关键连接、配置描述、维护动作。
-
-**判停条件**：法定性质认定（单位性质、项目类别、身份认定），按认定标准与文件执行。
-
-## B — 边界
-
-配置不等于没有结构：解析稿强调本书反对的是静态结构观，而非取消结构；故本卡要求画清连接，不主张「什么都流动」（3·2）。
-
-### 使用纪律
-
-- R 段为解析稿对 3·2 的转述。
-- 须标关键连接。
-- 须给维护动作。
-
-## 相关 Skills
-
-- `cangjie-deleuze-plateau-rhizome-entry-check`
-- `cangjie-deleuze-plateau-deterritorialize-reterritorialize`
-- `cangjie-deleuze-plateau-two-sciences-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：德勒兹·加塔利《千高原》（解析稿：德勒兹·加塔利《千高原》LY.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 不是任何要素集合都构成有解释力的agencement。
+- 只画节点和连线不足以完成分析；还要说明运作、表达、权力、领土和外部关系。
+- “没有单一主体”不等于没有行动者、责任或因果关系。
+- 本卡是对agencement概念的项目级分析操作化，不是原文逐条列出的流程。
