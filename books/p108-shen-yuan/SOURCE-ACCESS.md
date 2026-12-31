@@ -869,3 +869,56 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 已确认本章按Duration、Scale、Quality、Choices展开，开放课程还将Quality与Long Reflection联系起来。
 - 现有原著短引文来自书评，不是原著托管；出版社目录PDF仅有宣传文案。
 - 当前连续英文原著可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；第八章没有新增授权连续原文。
+
+
+### 26. 附录A—G在线资料核验：正式索引、授权转载与二手线索分层
+
+#### 26.1 作者官方Syllabus明确指定的附录
+
+作者官方课程大纲：https://theprecipice.com/syllabus
+- Appendix A：Discounting（贴现），与第二章pp.42–57的时间贴现伦理问题配套。
+- Appendix B：Population ethics（人口伦理），与第二章的未来世代价值问题配套。
+- Appendix D：Surprising Effects when Combining Risks（组合风险时的意外效应），与风险量化/比较及pp.173–186配套。
+- 课程大纲说明课程以《The Precipice》为中心文本，并假设参与者能够访问原书；因此它提供作者官方阅读定位，不是附录正文。
+
+#### 26.2 Appendix F：公开转载
+
+- 80,000 Hours页面：https://80000hours.org/2020/04/longtermist-policy-ideas/
+- 发布日期：2020-04-27。
+- 页面明确说明，奥德在《The Precipice》附录中汇集了50多项政策与研究建议，该页面将这些建议转载。
+- 页面实际列出九个主题组：工程化大流行病、未对齐人工智能、小行星与彗星、超级火山喷发、恒星爆炸、核武器、气候、环境破坏、一般性建议。
+- 建议涉及国际条约与组织能力、病原体合成筛查、AI安全与治理、天体撞击偏转、火山冬天建模、核冬天不确定性分析、气候敏感度尾部、未来世代代表、风险因素/安全因素、地平线扫描及极端风险评估工具等。
+- 证据等级：机构明确声明内容来自奥德书中附录并作转载。可作为Appendix F建议清单的高价值公开旁证；但页面没有提供原书页码、版式、全部脚注及版权页，仍标为“机构转载的附录内容”，不标为“原著在线版”。
+
+#### 26.3 Appendix B：人口伦理定位线索
+
+- Pablo Stafforini摘录索引：https://stafforini.com/works/ord-2020-appendix-bpopulation/
+  - 标题为Appendix B: Population ethics and existential risk；摘要涉及Total View、Averaging、person-affecting views及灭绝风险的道德意义。
+  - 页面摘要明确标注为AI-generated abstract，不能作为奥德原文或作者本人总结，仅用于关键词定位。
+- 2021年Shelly Kagan的Yale课程阅读清单：https://forum.effectivealtruism.org/posts/ems4xFQfhdK5xcsJm/shelly-kagan-readings-for-ethics-and-the-future-seminar
+  - 将Appendix B列为人口伦理专题阅读，并标注约6页。属于大学课程阅读清单，不是正文。
+- 作者官方Syllabus也明确列出Appendix B作为人口伦理补充阅读。
+
+#### 26.4 Appendix A、C、D、E、G的定位线索
+
+- Appendix A：作者官方Syllabus将其列为Discounting；James Aitchison个人读书笔记给出公式ρ = mg + δ及其解释，但该页属于二手笔记，不得当作原著逐字文本。
+- Appendix C：Yale伦理与未来课程阅读清单将Appendix C与核风险章节一起指定；但尚未找到作者/出版社公开正文。
+- Appendix D：作者官方Syllabus明确标题为“Surprising Effects when Combining Risks”，对应风险组合及总风险计算。
+- Appendix E：2021年Yale课程阅读清单将Appendix E列入“人类长期未来的基本论证”阅读；Wiley正式学术书评也将保护人类的价值列为附录主题。两者均非附录正文。
+- Appendix G：正规电子书销售目录（Schweitzer Online）列出“Extending the Kardashev Scale”标题；当前未找到作者/出版社公开正文。
+- 七个附录的完整标题序列也出现在来源不明的第三方全书镜像搜索摘要中；本项目不采用该镜像，不以其摘要补齐缺少独立来源支持的标题。
+
+#### 26.5 原著附录的在线可读边界
+
+- Appendix F：找到机构公开转载的建议清单，内容可读，但不是原书版面或完整附录。
+- Appendix A、B、D：作者官方Syllabus提供明确标题与阅读定位；未找到作者/出版社公开的连续附录正文。
+- Appendix C、E、G：有课程、书评或正规书商目录等主题定位线索；未找到作者/出版社公开的连续附录正文。
+- 不明授权的Studylib、Are.na全书/整章镜像继续排除，不打开、不下载、不引用其正文。
+- 目前可确认的英文原著连续正文仍为Introduction + Chapter 1（书内pp.3–33）。Appendix F的机构转载不改变这一范围。
+
+### 27. 本轮结论
+
+- 新增一个可实际阅读、且明确声明转载奥德附录建议的公开页面：80,000 Hours Appendix F转载。
+- 作者官方Syllabus明确确认Appendix A、B、D的标题/主题和阅读位置。
+- 其余附录已有不同强度的课程、书评、书商目录或读书笔记线索；必须逐项标注来源类型，不能拼接成“附录全文”。
+- 对P108方法审计而言，Appendix A（贴现）、B（人口伦理）、D（组合风险）及F（政策与研究建议）具有优先核验价值；附录F的转载建议也不能未经核对就归纳成一套普遍适用的作者方法Skill。
