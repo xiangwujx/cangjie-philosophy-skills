@@ -78,13 +78,13 @@
 
 ## J. 第十七章候选方法线索（不新增Skill）
 
-第十七章“Theorie und Praxis”已有Loukidelis对德文第九版（2011）pp. 275–282的二级文献引文，说明Snell比较理论与实践关系在早期希腊、古典时期、希腊化时期、中世纪和文艺复兴中的变化。该材料足以确认章节论证范围和若干结论，但不足以复原作者完整的研究步骤。暂不新增Skill；候选操作链仅记录于`FRAMEWORK.md`和`SOURCE-AUDIT.md`，不得作为已核验作者方法调用。
+第十七章“Theorie und Praxis”已有Loukidelis对德文第九版（2011）pp. 275–282的二级文献引文，确认其跨时期论述：七贤与泰勒斯、柏拉图、亚里士多德、希腊化哲学、中世纪、文艺复兴。斯内尔关于中国、印度的比较判断明确承认来自Georg Misch二手信息。材料足以确认论述范围和若干结论，但不足以复原完整研究步骤。暂不新增Skill；候选操作链仅记录于`FRAMEWORK.md`和`SOURCE-AUDIT.md`，不得作为已核验作者方法调用。
 
 
 ## 第十五章与第十六章的证据更新
 
 - 第十五章“Über das Spielerische bei Kallimachos”：补充后世对斯内尔诗学判断的证据批评。后续必须区分原诗词例、作者阐释和二级研究质疑；暂不新增Skill。
-- 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：1944年作者原始论文全文可得，补强现有 `cangjie-snell-reception-chain-and-literary-comparison` 卡的原著依据；不另拆Skill。
+- 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：已定位1944年作者原始论文出版页及可检索文本片段，但De Gruyter正文访问受限，尚未取得项目端可逐页核验的完整正文；补强现有 `cangjie-snell-reception-chain-and-literary-comparison` 卡的依据须按此证据等级标注，不另拆Skill。
 
 
 ## 第十一章证据更新
@@ -99,3 +99,12 @@
 - 第十五章“Über das Spielerische bei Kallimachos”：Ambühl 2007系统揭示斯内尔的儿童诗学受浪漫主义审美理论影响，并指出德文与英译措辞差异；Häußler质疑诗学词例的充分性。现有文学接受链Skill可将其作为现代范畴投射审查案例。
 - 第十七章“Theorie und Praxis”：Loukidelis 2011年第九版引文确认斯内尔的历时论述结构，并揭示其中国、印度判断来自Georg Misch二手信息。理论/实践方法卡应附加跨文化材料来源等级。
 - 第十六章《阿卡迪亚》：原始论文出版页已定位，但全文访问受限；不得将索引片段表述为完整正文已取得。
+
+
+## 第十五章补充：现代理论来源反向追踪
+
+现有 `cangjie-snell-reception-chain-and-literary-comparison` 卡新增卡利马科斯“儿童诗学”案例：追踪斯内尔解释所借用的浪漫主义儿童观，并检查英译本与德文原文差异。该案例用于审查现代解释者自身的接受链，不构成新Skill。
+
+## 第十七章跨文化证据等级
+
+Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/实践关系的比较判断来自Georg Misch二手信息。应在`SOURCE-AUDIT.md`第41节查看详情；不新增Skill。
