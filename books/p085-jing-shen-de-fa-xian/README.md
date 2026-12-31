@@ -158,7 +158,7 @@ De Gruyter页面目前只确认1944年论文书目信息，正文显示访问受
 
 ## 章节编号映射修正
 
-现有抽象概念形成Skill依据的是1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不对应德文第十章“Mahnung zur Tugend”（pp.151–177）。德文第十三章“Das Symbol des Weges”目前只有目录页码确认，尚无充分正文证据。
+现有抽象概念形成Skill依据的是1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不对应德文第十章“Mahnung zur Tugend”（pp.151–177）。德文第十三章“Das Symbol des Weges”已有Nuber 2011年和Pestalozzi 1970年对斯内尔1955年第三版的原文转引，涉及道路象征、赫西俄德“两条道路”及圣经母题比较；整章正文仍未取得。
 
 
 ## 第十三章新增核验线索
