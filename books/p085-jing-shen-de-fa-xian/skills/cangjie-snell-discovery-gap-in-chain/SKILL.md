@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-gap-in-chain
 description: |
   当你要把一个早期形态与一个晚期形态连成一条演变线（气息→灵魂、作坊→工厂、旧规→新法）时使用：标出中间的中介环节与文献/证据密度，缺口处写明「此处为推测」，并给出可补证的材料类型；判据是「中介清单＋一句缺口标识」。适用于写演变史、概念史、制度溯源、谱系写作。不适用于有连续档案记录的过程（按档案）。英文触发： what holds the middle of this chain?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 3.2 论点五限制；8.3 选题五；4.4 存疑
 tags: [snell, history, cangjie]
 related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-elite-corpus-bias]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discover
 
 # 跨几百年的连线，中间那段靠什么撑
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 psyche 从气息到不朽灵魂的演变中间有数百年的空白（俄耳甫斯教、毕达哥拉斯学派），斯内尔用一条平滑的线把它们连起来，但中介环节的文献极稀薄——这是全书叙事最需要「补丁」的地方（3.2 论点五限制；4.4）。
 
@@ -62,5 +65,5 @@ psyche 从气息到不朽灵魂的演变中间有数百年的空白（俄耳甫�
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
