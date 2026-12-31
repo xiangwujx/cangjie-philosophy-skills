@@ -1082,3 +1082,14 @@ https://api.pageplace.de/preview/DT0400.9780197681688_A47749555/preview-97801976
 - admit-conceptual-gap：第1章pp.3–4及第19章全文，解释框架限度与理论扩展；不支持泛化的“没有概念”口号。
 - situation-enters-judgment：第1章pp.6–7，主观/客观视角的张力及整合；不支持将岗位偏见清单归为Nagel原法。
 - tech-tool-for-life-questions：第1章开篇及pp.4–8，作者自述将分析哲学应用于人生、伦理、政治、科学等议题；具体迁移步骤仍是项目工具。
+
+
+## 三十二、第13章《The Illusion of Tax Fairness》出版社官方章节信息复核
+
+Oxford Academic正式章节页确认：第13章标题为“The Illusion of Tax Fairness: By Liam Murphy and Thomas Nagel”，收入《Analytic Philosophy and Human Life》，页码132–138，2023年8月24日在线出版。官方摘要明确给出该章中心论点：税收公平不能脱离税后结果及整体政策结构单独判断；现代经济中的财产权利由包含税收制度在内的法律框架界定；税收政策正义的核心问题涉及政府是否应关注社会与经济不平等。
+
+- 官方章节页：https://academic.oup.com/book/46791/chapter-abstract/413412747
+- DOI：https://doi.org/10.1093/oso/9780197681671.003.0013
+- 页码：132–138。
+
+该官方页面提供摘要而非全文。关于2003年Boston Globe初刊全文的现状仍维持此前证据分级：同期转录副本可供正文核读，但尚未取得Boston Globe原报影像或官方档案全文。出版社收入版可作为文本核验依据，但不能据此宣称已获得初刊报纸原件。
