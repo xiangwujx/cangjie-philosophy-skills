@@ -4,7 +4,7 @@ description: |
   当一场争论双方引同样的材料却得出相反结论时使用：不再争材料，改查双方的推论规则——从观察到结论之间那一步各自加了什么；判据是「双方推论链对照＋一句规则差异」。适用于学术争论、内部评审、家庭旧账、公共辩论。不适用于材料本身有伪的情形（先查证）。英文触发： same evidence, different inference rules.
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 7.3 威廉斯；6.3 选择性证据
+source_analysis_section: 7.3 威廉斯；6.3 选择性证据
 tags: [snell, argument, cangjie]
 related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-abductive-alternatives, cangjie-snell-discovery-negative-evidence-strength]
 ---
