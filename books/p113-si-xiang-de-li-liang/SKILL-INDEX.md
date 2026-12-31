@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | `cangjie-moore-power-of-ideas-ct-five-ops` | 批判性思维不是怀疑一切，是五道工序 | 作者在Chapter 1列出五种哲学工具；本Skill把论证审查步骤整合成项目工作流。 |
 | 2 | `cangjie-moore-power-of-ideas-frame-awareness` | 先说清你在用哪套判断框架 | 项目级争议分析工具：比较双方采用的分类、评价标准及其来源，区分事实分歧与价值标准分歧。 |
-| 3 | `cangjie-moore-power-of-ideas-mythos-to-logos` | 别用「向来如此」解释世界，换机制解释 | 依据Chapter 2的前苏格拉底自然解释史作项目迁移；以可检验机制解释现象，尊重文化与信仰语境。 |
+| 3 | `cangjie-moore-power-of-ideas-mythos-to-logos` | 神话与自然解释：先辨层次，不做线性替代 | 区分经验因果、象征叙事、规范表达与社会功能；仅对经验因果主张要求可检验机制。 |
 | 4 | `cangjie-moore-power-of-ideas-argument-map` | 把一段话画成图：前提、结论、连接 | 作者讨论论证、逻辑与反论证；方框、箭头和可攻点是项目设计的可视化工具。 |
 | 5 | `cangjie-moore-power-of-ideas-valid-vs-true` | 推理没错，不等于结论为真 | 依据Chapter 1对论证和逻辑的说明，项目化为两问：推理关系是否成立、前提是否有证据。 |
 | 6 | `cangjie-moore-power-of-ideas-three-ethics-traditions` | 三个尺子量一件事：后果、义务、品格 | 从作者Chapter 10的伦理框架中选择后果、义务、品格三种视角作项目比较，不代表作者完整分类。 |
