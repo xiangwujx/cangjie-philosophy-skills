@@ -524,3 +524,58 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 新增一份正式学术书评中的原著页码短引文（p.58、pp.190–191），以及作者本人关于宏观战略和存在性安全的演讲问答转录。
 - 这些材料增加了第二章后段与第七/八章部分论点的定位能力，但没有新增可确认授权的连续原著正文。
 - 对Chapter 2–8的完整原著审计边界不变：尚未取得连续正文；引用、访谈、演讲、书评和教学大纲必须分层标注。
+
+
+### 14. 2026-12-31继续在线检索：第二章正文搜索索引、授权边界与可用替代一手材料
+
+#### 14.1 第二章正文的搜索索引命中
+
+本轮搜索引擎对Chapter 2部分内容返回较具体的正文片段：
+- 第36页“Understanding Existential Risk”小节：检索片段涉及不可恢复的文明崩溃，以及永久性极权统治作为人类长期潜力被毁灭的情形。
+- 第42–43页“Looking to the Present”小节：检索片段涉及灭绝与非灭绝灾难的差异、灾难对当代人的伤害与对人类未来的永久损失之间的区别。
+- 第60–64页“ Our Neglect of Existential Risks”小节：搜索索引片段涉及风险忽视、范围忽视（scope neglect）、可得性启发式等内容。
+- 这些片段的命中页面包括Studocu用户上传的课程文档，搜索引擎还命中Studylib上的疑似全书镜像。它们均非作者/出版社授权发布；本项目不打开、不下载、不复制其正文，也不将搜索摘要当作已核验原文。只把章节标题、页码和关键词作为后续合法搜索的定位线索。
+
+#### 14.2 作者官方Syllabus逐节确认第二章结构
+
+作者项目官网：https://theprecipice.com/syllabus
+- pp.35–42：Foundations，问题为存在性风险定义、分类及其区别于其他风险的理由。
+- pp.42–57：Ethics of existential risk，问题为存在性风险的道德重要性、非结果论理由和福祉贴现。
+- pp.57–64：Thinking about existential risk，问题为风险为何被忽视，以及低概率高后果风险的独特方法论挑战。
+- 该页明确说明课程假设读者已能访问《The Precipice》，所以Syllabus是作者项目的阅读索引，不是公开原著正文。
+
+#### 14.3 新增作者本人同期公开访谈（Future of Life Institute）
+
+- 页面：https://futureoflife.org/podcast/he-precipice-existential-risk-and-the-future-of-humanity-with-toby-ord/
+- 发布日期：2020-04-01；页面含完整访谈转录。
+- 作者在访谈中解释：
+  - 存在性灾难是人类长期潜力的毁灭，存在性风险是发生这种灾难的风险；
+  - 人类长期潜力可理解为所有可实现未来的巨大可能性空间；灭绝、不可恢复文明崩溃和永久反乌托邦都会大幅压缩这个空间；
+  - 人类技术力量增长迅速，而集体智慧、审慎和协调能力发展缓慢；
+  - 作者区分全球灾难与存在性风险，说明严重死亡事件不必然摧毁文明长期潜力；
+  - 作者解释为什么人类的未来世代、祖先传承、文明德性和宇宙意义构成多种不同的道德理由。
+- 证据等级：作者本人同期公开访谈，且页面注明2020-04-01；可作为原著同期作者解释的可靠旁证。不是原著正文，不能替代Chapter 2页码引用。
+- 该访谈与本书导论/第一章的核心框架相互印证，也可用于校准解析稿是否把“存在性风险”错误等同于“任何全球灾难”。
+
+#### 14.4 在线阅读与合法样读入口复核
+
+- Hachette官方书页：https://www.hachettebookgroup.com/titles/toby-ord/the-precipice/9780316484893/
+  - 确认Hachette Books版书目信息及官方电子书销售入口；页面未提供Chapter 2公开正文。
+- Bloomsbury官方书页：https://www.bloomsbury.com/uk/precipice-9781526600196/
+  - 确认英国版电子书、ISBN 9781526600196、2020年3月5日出版；页面未提供Chapter 2公开正文。
+- Google Play Books：https://play.google.com/store/books/details?id=3aSiDwAAQBAJ
+  - 页面显示Free sample，但当前公开页面未显示样读具体章节范围。
+- OverDrive：https://www.overdrive.com/media/4839360/the-precipice
+  - 页面提供Read a Sample入口，但未确认样读是否覆盖第二章。
+- Open Library书目记录：
+  - https://openlibrary.org/books/OL34103739M/Precipice
+  - 对应Hachette 2020英文版书目，但该记录没有在线借阅/阅读按钮。
+  - 另一Open Library记录为有声书CD，不能作为文本底本。
+- 结论：上述合法平台当前可确认书目或样读入口，但尚未确认任何一个提供Chapter 2可读正文。
+
+#### 14.5 本轮结论
+
+- 第二章已建立更细的三个正文区段和搜索关键词锚点；但未取得新的授权原著正文。
+- 新增可靠作者同期一手材料：Future of Life Institute 2020访谈完整转录。
+- 继续排除Studocu、Studylib等来源不明的用户上传全章/全书文本，不以其搜索索引摘要作为正文证据。
+- 目前可核验原著连续正文范围仍为Introduction + Chapter 1，书内pp.3–33。第二章只具备作者课程索引、作者访谈、学术书评短引文及未授权来源搜索线索；原文审计不能越过这一边界。
