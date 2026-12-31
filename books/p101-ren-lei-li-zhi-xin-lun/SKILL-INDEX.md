@@ -1,19 +1,41 @@
-# 戈特弗里德·莱布尼茨《人类理智新论》 · Skill 索引
+# Gottfried Wilhelm Leibniz, *Nouveaux essais sur l'entendement humain* — Skill 索引
 
-- 源稿：`戈特弗里德·莱布尼茨《人类理智新论》Y.md`
-- 卡片数：12
+- 编号：P101
+- 原著语言：法语；写作约1703—1704年，1765年首次出版。
+- 工作底本：Paul Janet编订的1900年完整校订文本；1765年初版用于版本核对。
+- 原著获取与版本边界：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著对照审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 作者方法 Skills：8张。
+- 项目级研究工具：4项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法卡。
+- 统一格式：RIA++。
+
+## 作者方法 Skills
 
 | # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-leibniz-new-essays-replacement-not-refutation` | 别只证明他错，给一个更强的方案 | 当你在评审、辩论、改革方案中花大量篇幅证明旧做法不行，却始终没说清「那用什么」时使用：把驳倒改成替代——为每个被否的做法 |
-| 2 | `cangjie-leibniz-new-essays-dialogue-in-good-faith` | 把对手的话说到他自己认账 | 当你要批评一个人、一个部门、一种做法，却担心自己打的是稻草人时使用：先复述——把对方主张写成他本人会点头的版本，请他确认 |
-| 3 | `cangjie-leibniz-new-essays-veined-marble` | 不是白板，是有纹理的石头：找既有倾向 | 当你要判断一个人或一个团队能否学会某件事，却只按「教了就懂」设计培训时使用：查倾向——他们原有的经验纹理会把新东西接成什 |
-| 4 | `cangjie-leibniz-new-essays-no-operationalization-cost` | 「他有这个倾向」：怎么才算数 | 当你用「倾向」「天赋」「底子」解释一个人的表现，却发现这种解释无法证伪也无法指导时使用：加判准——写出可观察指标、对照情 |
-| 5 | `cangjie-leibniz-new-essays-induction-no-necessity` | 再多的白天鹅，也担保不了下一只 | 当有人用「历来如此」「过去都这样」推出「必然如此」时使用：分两栏——或然结论（有案例支持）与必然结论（须有非经验依据）； |
-| 6 | `cangjie-leibniz-new-essays-two-kinds-of-truth` | 这句话是「不可能相反」，还是「事实如此」 | 当你和他人争论一句话「能不能被反驳」时使用：分两类——理性真理（反面即矛盾，如数学与逻辑）、事实真理（反面不矛盾，只是没 |
-| 7 | `cangjie-leibniz-new-essays-sufficient-reason-audit` | 「没有理由」常常只是「还没找到」 | 当一件事被说成「偶然」「运气」「说不清」，因而没人再追时使用：做充足理由审计——列出可能的理由类型（结构、激励、时机、人 |
-| 8 | `cangjie-leibniz-new-essays-petites-perceptions` | 整体印象，是无数说不出的小事加起来的 | 当你对一个地方、一个人、一项服务产生整体好恶却说不出原因时使用：拆微知觉——列出那些「没注意到但一直在起作用」的细节（声 |
-| 9 | `cangjie-leibniz-new-essays-word-ambiguity` | 吵了半天，可能你们说的不是同一个词 | 当争论陷入僵局，双方都用同一个词却各指不同东西时使用：做词义分栏——各自写下该词包含的要素、举个正例、举个反例；不一致就 |
-| 10 | `cangjie-leibniz-new-essays-description-norm-slide` | 「人就是这样」：描述怎么滑成了应当 | 当一句话从「事实如此」滑到「所以应该这样」时使用：拆两段——描述段（可核的心理与行为）、规范段（应当如何）；中间补一条理 |
-| 11 | `cangjie-leibniz-new-essays-system-in-the-gaps` | 体系散在缝隙里：读碎片要自己拼 | 当你读一份由回应、批注、会议记录拼成的材料，觉得「没有体系」时使用：做拼合——把散落的判断按主题归堆、找出反复出现的原则 |
-| 12 | `cangjie-leibniz-new-essays-faith-reason-boundary` | 自称「启示」的说法，也要过理性这道关 | 当你遇到「这是天意」「这是祖上传下的规矩」「大师说的」这类不可质疑的说法时使用：查三处——它与已知事实是否冲突、它内部是 |
+|---:|---|---|---|
+| 1 | `cangjie-leibniz-new-essays-dialogic-comparison` | 对话式比较：先重构，再批评，并回核原文 | 比较或批评一位作者时，忠实重构其观点、区分共同点与分歧，再提出修正并核对原著。 |
+| 2 | `cangjie-leibniz-new-essays-veined-marble` | 潜在倾向与明确观念：把先天理解为能力而非现成内容 | 判断知识来自经验内容还是经验激活了潜在认知倾向时，区分显意识命题与能力/ dispositions。 |
+| 3 | `cangjie-leibniz-new-essays-petites-perceptions` | 微小知觉与自觉：追踪意识状态背后的连续过程 | 清晰意识或行为似乎突然出现时，检查微小知觉、累积过程和aperception。 |
+| 4 | `cangjie-leibniz-new-essays-truth-types-proof` | 理性真理与事实真理：按命题性质选择证明标准 | 判断命题是必然真理还是偶然事实，选择演绎证明或经验支持，防止把归纳冒充必然性。 |
+| 5 | `cangjie-leibniz-new-essays-word-ambiguity` | 词语与观念审查：消除歧义和定义混乱 | 关键术语多义、定义滑动或争论陷入词语混乱时，检查观念、定义类型和语境一致性。 |
+| 6 | `cangjie-leibniz-new-essays-faith-reason-boundary` | 信仰与理性边界：区分超理性与反理性 | 主张被称为“超越理性”或“违背理性”时，检查逻辑矛盾、证据不足和有限认知边界。 |
+| 7 | `cangjie-leibniz-new-essays-discovery-teaching` | 区分发现与教学：个例可以启发，但不能代替证明 | 个别案例被当作普遍原理证明，或教学顺序被误认为发现过程时使用。 |
+| 8 | `cangjie-leibniz-new-essays-argument-audit` | 论证类型审查：区分证明、质疑与说服压力 | 争论依靠权威、无知、人身攻击或“体系崩溃”来推进时，识别论证形式及其实际证明力。 |
+
+## 项目级研究工具（不归属于《新论》原著方法）
+
+见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)：
+
+1. 潜在能力主张的可检验性审查。
+2. 充分理由追问（来自莱布尼茨更广泛哲学，不归入本书原著方法）。
+3. 描述、解释与规范判断分层。
+4. 对话文本的概念网络重建。
+
+## 使用纪律
+
+- 本书的法文原文优先于英译本；1900年版为校订工作底本，关键段落应与1765年初版核对。
+- “天赋观念”不是出生时清楚呈现的现成命题；必须区分能力、倾向、虚拟结构与实际意识内容。
+- 微小知觉与现代心理学的无意识概念不能直接等同。
+- 充分理由原则属于莱布尼茨整体哲学的重要原则，但不能把项目级审查清单冒充本书原文方法。
+- 对话中的Philalèthe不是洛克本人；应回核洛克《人类理解论》原文。
+- 任何项目级流程均不得反向归因于莱布尼茨原文。
