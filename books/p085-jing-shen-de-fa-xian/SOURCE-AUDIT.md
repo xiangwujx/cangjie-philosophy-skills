@@ -2131,3 +2131,33 @@ Fondation Hardt官方出版目录确认第一届Entretiens于1952年举行，论
 - 后续若没有新的馆藏标识、可访问的扫描页或全文授权入口，不再重复上述Google Books、E-Periodica目录和Persée书评路径。P085继续保持未结案状态。
 
 来源：Fondation Hardt, *Les Entretiens sur l’Antiquité classique* publication list; ETH-Bibliothek, E-Periodica, *Entretiens sur l’Antiquité classique*, vol. 18 (1972), back matter; Google Books, *Hesiod* (1966) and *Varia variorum* (1952) catalog records; Paul Mertens, review of *Varia Variorum*, *L’Antiquité Classique* 22.1 (1953), pp.289–290; CiNii and SLUB Dresden catalog records for *La notion du divin depuis Homère jusqu’à Platon*.
+
+
+## 93. Snell语义研究方法的外部学术史旁证：Bühler讣文与1954年会议论文集书评
+
+本轮发现两项此前未纳入记录、可用于校验方法归属和文本传播史的二级材料。它们均不是Snell作者正文，故只作旁证，不提升任何章节的原文核验等级。
+
+### 1. Winfried Bühler的Snell讣文：语境化词义解释的学术史概括
+
+Bayerische Akademie der Wissenschaften公开的Bruno Snell讣文（Winfried Bühler撰）在回顾Snell 1924年出版的博士论文时指出：Snell从Wilhelm von Humboldt关于语言形式与民族精神特性的关联出发，试图通过关键词语的发展史把握其思想内容；研究前柏拉图哲学中“知识”概念的词语，使他认识到这些词最初与实践行动或感官知觉关系密切。讣文随后概括Snell的基本思路：思想在语言中形成表达，因此可以从具体语境中审慎解释出来的词义，读出精神过程的发展。讣文还指出，Snell在1928年《Aischylos und das Handeln im Drama》中明确联系其博士论文的方法，继续以词语历史解释“Drama”的含义。
+
+这是一项有价值的学术史旁证：它支持将“历时词义研究＋具体语境解释”视为Snell长期研究取向，但它是Bühler的回顾性概括，不能替代Snell在博士论文、1928年专著或《精神的发现》中的原文自述。它也不能证明所有章节都严格执行同一套程序。
+
+来源：Winfried Bühler, “Bruno Snell (1896–1986),” *Jahrbuch der Bayerischen Akademie der Wissenschaften* / Bayerische Akademie der Wissenschaften online obituary, esp. lines 11–19. 在线PDF：https://badw.de/fileadmin/nachrufe/Snell%20Bruno.pdf
+
+### 2. Jean Audiat 1957年书评：1954年会议卷的出版与讨论结构
+
+Persée收录Jean Audiat对1954年 *La notion du divin depuis Homère jusqu'à Platon* 的书评，书评发表于 *Revue des Études Anciennes* 59 (1957), pp.434–443。书评开篇确认该卷为308页，并说明Fondation Hardt于1952年9月8日启动“Entretiens”系列：参与者围绕古典学主题各自作报告，每篇报告后接讨论。此信息有助于解释该书的“exposés et discussions”结构，也再次确认它是1952年会议的成果。
+
+当前Persée页面可见书评书目信息和开篇说明，但网页文本提取未呈现完整十页内容；页面提供图像浏览入口。即使取得完整书评，它仍是评论者对论文集的二级评述，不可替代Snell报告pp.97–117及讨论pp.117–124的作者原文。
+
+来源：Jean Audiat, review of *La notion du divin depuis Homère jusqu'à Platon*, *Revue des Études Anciennes* 59 (1957), pp.434–443, Persée: https://www.persee.fr/doc/rea_0035-2004_1957_num_59_3_3574_t1_0434_0000_2
+
+### 3. 对现有Skill与原文状态的影响
+
+- Bühler讣文可作为语义分析Skill的外部学术史旁证，但方法的作者归属仍以Snell第一章正文和1974年后记的可定位直接引文为主。
+- Audiat书评补充1954年会议卷的出版/讨论背景，不提供Snell报告的可核验正文段落。
+- 两项材料均不支持新建独立作者方法Skill，也不改变18张Skill的结构。
+- 1954年会议报告、1966年重印本及1952年《Varia Variorum》论文的连续作者原文仍未取得；P085继续未结案。
+
+本节为二级材料的来源归属与证据边界记录，不作原著全文核验结论。
