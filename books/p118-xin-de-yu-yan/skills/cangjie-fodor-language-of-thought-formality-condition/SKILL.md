@@ -1,66 +1,45 @@
 ---
 name: cangjie-fodor-language-of-thought-formality-condition
 description: |
-  当你要让一套机制可自动运行（审核、匹配、评分、流程），又想保住内容判断时使用：分清两层——形式层可机械处理，内容层需人来判；判据是「形式层规则＋内容层兜底」。适用于系统规则设计、自动审核、指标考核、合同条款。不适用于纯人工研判事项（按人工）。英文触发： machines see form, not meaning.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 论证六；一 层2
-tags: [fodor, mechanism, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-evaluate-language-tech, cangjie-fodor-language-of-thought-capability-to-architecture, cangjie-fodor-language-of-thought-compositionality-check]
+  解释认知计算如何作用于内部表征时使用：明确符号形式、结构规则和计算操作，检查心理过程如何依据可识别的形式属性发生因果转变。适用于认知模型和符号计算理论分析。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 1, First Approximations; Chapter 3–4, The Structure of the Internal Code
+provenance: author_formal-computation_argument_plus_project_operationalization
+tags: [fodor, formal-structure, computation, syntax, representation, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-productivity-test, cangjie-fodor-language-of-thought-attitude-needs-object]
 ---
 
-# 机器只认形式：这既省事，也漏事
+# 认知运算依赖表征的形式结构
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与术语边界
 
-形式条件：若心理因果依赖表征的语义内容，就需说明内容如何引起结果；若只依赖句法形式，则可用机械计算解释——福多选择后者以求可解释性（二 论证六）。
+Fodor把认知过程理解为计算，并要求计算发生在一个内部表征系统中。计算操作需要可识别的符号和结构；心理过程的因果转变必须能够通过对表征形式的操作来说明。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**术语边界**：本书讨论形式系统、内部公式和计算关系，但未将“formality condition”作为一个独立命名的固定流程。本卡把作者的形式计算思路提炼成分析步骤。
 
 ## I — 方法论骨架
 
-只认形式好办事，但形式之外的事它看不见。
+说明认知过程如何对内部表征进行形式操作，并解释这些操作如何与心理状态和行为结果建立因果关系。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把形式条件列为七条论证之一，并列入必掌概念（二 论证六；一 层2）。
+1. 明确模型中的内部表征单位是什么。
+2. 指出这些单位如何组成有结构的公式或符号串。
+3. 说明系统能够执行哪些形式操作。
+4. 检查操作是否依据符号的结构属性进行，而不是把语义内容直接当作因果操作规则。
+5. 说明计算结果如何影响信念、判断、选择或行为。
+6. 检查形式规则是否足以解释模型声称解释的认知现象。
 
-## A2 — 触发场景
-
-关键词命中就判违规；字数达标就判合格。
-
-## E — 可执行步骤
-
-1. 写下要自动处理的任务
-2. 拆形式层规则（可数、可比对）
-3. 拆内容层判断（需理解）
-4. 为内容层设人工兜底与抽查
-5. 跑一周，统计误判
-6. 按误判调规则或加兜底
-
-**预期产出**：任务、形式规则、内容判断、兜底、误判统计、调整。
-
-**判停条件**：纯人工研判与个案裁量事项，按人工程序办。
+**预期产出**：表征单位、结构规则、计算操作、因果路径和未解释环节。
 
 ## B — 边界
 
-形式化是选择：解析稿指出福多选它是为可解释性，代价是漏内容；故本卡要求写清代价（二 论证六）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 论证六 的转述。
-- 须分层。
-- 须统计误判。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-evaluate-language-tech`
-- `cangjie-fodor-language-of-thought-capability-to-architecture`
-- `cangjie-fodor-language-of-thought-compositionality-check`
+- 形式操作的说明不能单独解决表征如何获得语义的问题。
+- 不应把“形式属性”误解为任何任意符号排列都能解释认知。
+- 本卡的步骤是对作者理论的分析性提取，不是Fodor命名的“形式条件流程”。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 1 and Chapter 3–4。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
