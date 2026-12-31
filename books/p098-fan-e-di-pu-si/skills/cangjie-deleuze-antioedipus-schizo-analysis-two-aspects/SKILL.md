@@ -3,7 +3,7 @@ name: cangjie-deleuze-antioedipus-schizo-analysis-two-aspects
 description: |
   当分析被家庭化、心理化或纯符号化解释封闭时使用：先拆解把无意识固定为表达性表象的解释，再追踪欲望对历史—社会场域的无意识投资；判据是「被拆解的表达框架＋社会投资关系图」。适用于理论文本、组织与社会现象的结构分析；不用于个人临床诊断或治疗。英文触发： schizoanalysis, two aspects.
 source_book: 德勒兹·加塔利《反俄狄浦斯》
-source_chapter: Chapitre IV, Introduction à la schizo-analyse; Chapitre III, pp.196–200
+source_chapter: Chapitre III, « Sauvages, barbares, civilisés », pp.196–200; Chapitre I, pp.129–130
 tags: [deleuze, schizoanalysis, social-investment, cangjie]
 related_skills: [cangjie-deleuze-antioedipus-desire-as-production, cangjie-deleuze-antioedipus-factory-not-theatre, cangjie-deleuze-antioedipus-reduction-formula-check]
 ---
