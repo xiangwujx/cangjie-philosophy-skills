@@ -4,6 +4,7 @@ description: |
   当一段关系（亲情、合作、师徒）靠彼此消耗维持，你想判断该救还是该放时使用：先判处境——是「泉涸」（外部困境，须互助）还是「本可各自成事」（内部消耗）；再定是短期相濡还是体面相忘；判据是「处境判定＋一句关系处置」。适用于亲子放手、合伙散伙、师徒出师、救助式关系。不适用于法定扶养与照护责任（须履行）。英文触发： help in the dry pond, or forget in the rivers?
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《大宗师》（内篇第六）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
