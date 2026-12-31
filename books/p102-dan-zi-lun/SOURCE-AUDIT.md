@@ -120,3 +120,28 @@
 **P102已取得完整法文原文工作文本；原有12张卡已完成第一轮原著对照重蒸馏，当前保留6张Skills（原著原则与论证核心2张、理论重建工具4张）和7项项目级迁移/误用边界说明。书名与段落编号史已作校正。关键异文的逐段校勘仍未完成。
 
 仍需完成最后一轮结构、内部链接和GitHub目录验收。关键异文须与手稿影像或Boutroux校订本核对。
+
+
+## 十、关键异文对照：Gerhardt 1885与Boutroux 1892（2026-12-31）
+
+本轮取得Boutroux 1892年第三版的数字化正文及BnF影印本入口。该版注明原始出版于1881年；与UQAM基于1978年重印本的电子转录相比，1892年影印本更适合用于核对编者正文及注释。以下结论限定于可见版本文本，不冒称已直接校勘手稿原叶。
+
+| 位置 | Gerhardt 1885 | Boutroux 1892 | 审计判断 |
+|---|---|---|---|
+| §42之后 | 将 *Cette imperfection originale des creatures se remarque dans l'inertie naturelle des corps* 记在§42脚注，说明其见于莱布尼茨修订的第一份抄本 | 将该句收入§42正文；第45号注释说明第一份抄本有、第二份没有，并论证应纳入定本 | 两版对同一早期稿本异文采取不同编辑策略；不得把它无说明地混入Gerhardt正文 |
+| §54之后 | 脚注记录 *Ainsi il n'y a rien d'arbitraire entierement*，称其为第一份经修订抄本的附加句 | §54正文未收入该句，直接接续§55 | 目前只能确认Gerhardt记录此异文、Boutroux 1892未采纳；其最终稿地位仍未由手稿影像独立裁定 |
+
+### 解释边界
+
+1. Boutroux对§42补文的采纳，是编者基于两份抄本先后关系作出的校勘判断。其理由值得保留，但不能直接等同于已经由完整手稿影像证明的作者最终定稿事实。
+2. §54补文在Gerhardt脚注中出现，不代表它属于Gerhardt的§54正文；Boutroux 1892未收入正文，也不能单独证明莱布尼茨最终放弃了它。
+3. 两处异文不改变本项目以Gerhardt 1885法文§§1—90为统一工作底本的决定；引用或解释涉及这两句时，须附版本及“正文/脚注/早期抄本异文”状态。
+4. 本轮没有取得GWLB LH IV,1,1a整份手稿逐页影像，故异文结论是版本校勘层面的，不是对原始手稿叶片的独立复核。
+
+### 本轮新增核验来源
+
+- Boutroux, *La Monadologie*, 1892年第三版正文（原版初刊1881），Wikisource/BnF影印本：https://fr.wikisource.org/wiki/Monadologie_%28Boutroux%2C_1892%29/La_Monadologie
+- Boutroux影印本书目页：https://fr.wikisource.org/wiki/Livre:Boutroux_-_La_Monadologie.djvu
+- Gerhardt 1885法文文本及§42、§54脚注的逐页转录说明：https://kotenshobou.org/genten/leibniz-monadorojii-genten
+- UQAM Boutroux数字版的版本来源说明：https://classiques.uqam.ca/classiques/Leibniz/La_Monadologie/La_Monadologie.html
+- 汉诺威LH IV,1目录及相邻1b数字化记录：https://www.gottfried-wilhelm-leibniz-gesellschaft.de/leibniz-digital-resources/3-handschriften/handschriftenmanuscripts-lh-4-1.html
