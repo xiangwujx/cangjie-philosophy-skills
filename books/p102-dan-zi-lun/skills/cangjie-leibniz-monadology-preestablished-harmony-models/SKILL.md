@@ -5,7 +5,7 @@ description: |
 source_book: Gottfried Wilhelm Leibniz, Monadologie (1714; French original)
 source_chapter: §§7; §§49–52; §§78–81
 tags: [leibniz, pre-established-harmony, mind-body, cangjie]
-related_skills: [cangjie-leibniz-monadology-monad-internal-principle, cangjie-leibniz-monadology-best-not-happiest]
+related_skills: [cangjie-leibniz-monadology-monad-internal-principle, cangjie-leibniz-monadology-best-world-theodicy]
 ---
 
 # 前定和谐：比较心身协调的三种解释模型
