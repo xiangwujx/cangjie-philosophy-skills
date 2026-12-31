@@ -40,7 +40,7 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 - 实际读取并对照P024《工具论》与P025《形而上学》相关Skills，明确它们只作后世逻辑辅助。
 - 创建7项新Skill、FRAMEWORK.md与SOURCE-AUDIT.md，更新索引和README。
 
-**当前状态**：已建立希腊语批判版底本；旧14项已重组为7项，7项均完成原文案例测试、步骤编号、证据等级、边界和内部引用验收。关键文本争议仍保留，不将解释性结论冒充原诗定论。
+**当前状态**：已建立Coxon 2009希腊语批判版底本，并以Laks–Most 2016及2021年文本批评作交叉核验；旧14项已重组为7项，7项均完成原文案例测试、步骤编号、证据等级、边界和内部引用验收。关键文本争议仍保留，不将解释性结论冒充原诗定论。
 
 
 ## 2026-12-31 第一轮验收记录
@@ -56,3 +56,12 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 ## 交叉核验版本
 
 André Laks与Glenn W. Most编译的 *Early Greek Philosophy*, Volume V: Western Greek Thinkers, Part 2（Harvard University Press, 2016），巴门尼德章节pp.1–151，采用P/D/R主题组织。Berruecos Frank 2021年对该版与DK、Coxon的文本单位、证言和编辑切分作了专门比较。当前仍以Coxon 2009作为主要希腊语批判底本，Laks–Most用于补充Doxa证言和接受史核验。
+
+
+## 2026-12-31 第二轮文本传承复核
+
+- 补入Laks–Most 2016《Early Greek Philosophy》卷五巴门尼德章节，核对其P/D/R主题编排及其与DK、Coxon的文本单位差异。
+- 依据Berruecos Frank 2021年专门书评，修订残篇传承卡：古代证言虽不能冒充原诗原句，但可以为失传的Doxa宇宙论提供重要学说内容；引用时仍须标明证言身份。
+- 修订Doxa卡：完整宇宙论重建须结合Aetius、Plutarch、Cicero等证言；不能只依赖字面残篇。
+- 记录Coxon约150行与Laks–Most 161行的统计差异，暂不自行调和。
+- 更新FRAMEWORK、SOURCE-AUDIT、Skill卡，维持7项总量。
