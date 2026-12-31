@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-stagnation-not-degrowth
 description: |
   当本地经济增速下滑，有人称之为「已经在减量发展」时使用：做性质判定——停滞是仍以增长为纲而未达标的失败，去增长是以减量为策的自觉安排；判据是「纲领判据＋三项安排」。适用于地方经济分析、转型叙事、汇报口径、政策辩论。不适用于纯统计数据描述（按统计）。英文触发： stagnation is not degrowth.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点四；第三章
+source_chapter: 第3章「資本主義システムでの脱成長を撃つ」（官方目录证据；正文待核）
 tags: [saito, policy, cangjie]
+provenance: project_conceptual_distinction_based_on_author_chapter
 related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-saito-anthropocene-capital-shorter-hours]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## R — 原文 / 原著方法论资源
 
-「失去的三十年」算去增长吗——不算：停滞非去增长，以其仍以增长为纲而未以减为策（中译·第三章；论点四 推理）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录在第3章提出“失われた三〇年は脱成長なのか”以及“脱成長の意味を問い直す”等问题，支持作者确实讨论停滞与去增长的区别。现卡进一步用总量目标、工时和公共服务三项安排判定是否为主动去增长，是项目级操作化，不能归为作者的三项标准。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## A1 — 原著中的应用
 
-解析稿把该节的设问列为论点四的推理环节，用以区分「停滞」与「去增长」（二 论点四）。
+本卡将作者提出的概念问题转化为政策审查：区分被动停滞与主动减量安排。三项判据是项目设计，须在日文正文核验后再确定是否需要调整。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。授权全文尚未取得；目前直接原文证据范围见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
