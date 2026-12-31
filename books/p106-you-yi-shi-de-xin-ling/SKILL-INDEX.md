@@ -1,19 +1,24 @@
 # 戴维·查尔默斯《有意识的心灵》 · Skill 索引
 
-- 源稿：`戴维·查尔默斯《有意识的心灵》Y.md`
-- 卡片数：12
+- 原著：David J. Chalmers, *The Conscious Mind: In Search of a Fundamental Theory*, Oxford University Press, 1996
+- 原文与版权边界：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 原著审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 作者方法Skill：6张
+- 项目级理论重建工具：5项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-chalmers-conscious-mind-hard-vs-easy` | 先判你答的是「功能」还是「体验」 | 当一场讨论宣称「这个问题已经解决了」，而你觉得被解决的不是你问的那个时使用：给问题定级——功能与机制类（难但可解）、体验 |
-| 2 | `cangjie-chalmers-conscious-mind-two-columns-split` | 一句话拆两栏：行为描述与体验描述 | 当你要写一份关于人（群众、患者、学生、用户）的材料，却全是行为与数据时使用：把每句拆两栏——行为／功能描述（可观察、可测 |
-| 3 | `cangjie-chalmers-conscious-mind-four-requirements` | 「已经解释了」：先过四道要件 | 当有人（或你自己）宣布某个复杂现象「机制已查明」时使用：逐项核四要件——功能分析、桥接原则、依赖关系、以及为何必然如此； |
-| 4 | `cangjie-chalmers-conscious-mind-zombie-stress-test` | 造一个「一切相同，只是核心缺席」的反例 | 当你要检验一个解释是否真的说到了要害时使用：构造反例——设想一个在全部可观察功能上与原型完全一致、却缺了那个关键内在状态 |
-| 5 | `cangjie-chalmers-conscious-mind-conceivability-limit` | 「我能想象」不是「它可能」 | 当有人用「我想不出有什么不可能」「我能设想这种情况」当论证依据时使用：加一道关——可设想只反映我们的概念与知识边界，须另 |
-| 6 | `cangjie-chalmers-conscious-mind-supervenience-ladder` | 依赖关系分三档：逻辑的、自然的、形而上的 | 当你说「A 依赖 B」却说不清依赖得多紧时使用：分档标注——换掉 B 就一定没有 A（逻辑档）、在现实世界中 A 总是跟 |
-| 7 | `cangjie-chalmers-conscious-mind-organization-invariance` | 功能组织一样，结果就该一样：渐变替换检验 | 当有人主张「必须是某种材料／某种人／某个地方才行」时使用：做组织不变性检验——设想把关键部件逐个换成等价物，功能保持；若 |
-| 8 | `cangjie-chalmers-conscious-mind-type-map-positioning` | 先把立场放进选项地图，再接受批评 | 当讨论陷入两方对骂（「你就是还原论」「你就是玄学」）时使用：画选项地图——列出可能的立场类型（全还原、部分还原、非还原但 |
-| 9 | `cangjie-chalmers-conscious-mind-epiphenomenal-risk` | 解释完了，它还有用吗：查副现象 | 当你的理论或方案里某个要素「被解释了」却对结果毫无作用时使用：查副现象风险——该要素若变动，结果会变吗？不会变，就是装饰 |
-| 10 | `cangjie-chalmers-conscious-mind-behavior-vs-inside` | 会说出来，不等于里面有人 | 当你面对一个表现很像人的系统（聊天机器人、数字人、模拟账号）并要判断其内部状态时使用：分开两层——可观察的行为表现、可推 |
-| 11 | `cangjie-chalmers-conscious-mind-boundary-revision` | 框架不合用，改边界，别急着推翻整个框架 | 当新情况不断突破你原有的分类与理论，而有人主张「全盘作废」时使用：做边界修订——保留框架主干，把新情况列为基本项并补一条 |
-| 12 | `cangjie-chalmers-conscious-mind-new-law-needs-test` | 提出新规律，就得给出怎么发现、怎么排除 | 当你的方案要引入一条「新规律」「新机制」来解释现有框架解释不了的现象时使用：配程序——怎么发现它、怎么检验它、怎么排除伪 |
+| # | Skill | 方法 | 原著锚点 | 何时用 |
+|---|---|---|---|---|
+| 1 | `cangjie-chalmers-conscious-mind-hard-vs-easy` | 区分心理/功能问题与现象体验问题 | 导论；Ch.1 §§1–2 | 机制解释被误当成体验解释 |
+| 2 | `cangjie-chalmers-conscious-mind-supervenience-ladder` | 逻辑随附性与自然随附性分析 | Ch.2 §1 | 依赖关系没有标明模态强度 |
+| 3 | `cangjie-chalmers-conscious-mind-logical-supervenience-methods` | 检验逻辑随附性的三条路径 | Ch.2 §3 | 需要建立或反驳逻辑随附性主张 |
+| 4 | `cangjie-chalmers-conscious-mind-zombie-stress-test` | 僵尸思想实验 | Ch.3 §1 | 检验物理事实是否逻辑决定意识 |
+| 5 | `cangjie-chalmers-conscious-mind-organization-invariance` | 组织不变性论证 | Ch.7 §§1–6 | 检验功能组织同构与体验是否相关 |
+| 6 | `cangjie-chalmers-conscious-mind-coherence-principles` | 结构协调原则与经验研究 | Ch.6 §§1–5 | 从认知/神经数据推断体验结构 |
+
+## 重蒸馏纪律
+
+- 6张Skill均标注1996年英文原著章节与页码；作者论证、理论重建和当代操作化分开。
+- 旧“行为/体验双栏”并入问题区分与项目记录工具；“四要件”因原著无此清单而删除。
+- “可设想性不等于可能性”旧卡改为原著明确提出的三条逻辑随附性论证路径；后续批评另列为外部研究，不冒称作者原法。
+- 组织不变性严格限定于细粒度功能组织同构的意识论证。
+- 本书版权受保护，仓库不保存或重新发布全文。
