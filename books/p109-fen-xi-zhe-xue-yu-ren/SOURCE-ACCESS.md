@@ -639,3 +639,50 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 第16章对现有Skill ethics-not-neuroscience、rights-vs-total 具有直接原文支撑：Nagel明确区分经验解释与规范论证，并反对将个体权利及特殊责任简单消融为总量最大化。
 但“脑科学解释道德感不等于取消道德”属于对作者论证的概括；卡片中的两栏检查、识别跳步、补充规范依据等步骤属于项目级操作化，不能声称是Nagel在原文中明文给出的流程。
 第13章可进一步检验institutions-over-virtue等卡片是否被错误地泛化；税制文章的核心是财产权与税收制度的相互构成关系，不能仅因提及制度就归纳成“制度优于德性”的普遍治理方法。
+
+
+## 十八、第三轮补充检索：第8、19、21章的来源等级进一步厘清
+
+### 18.1 第8章：Better Ways to Help
+
+- William MacAskill个人官网的Media Coverage目录将Thomas Nagel的“Better Ways to Help”列为*Times Literary Supplement*评论，日期2015-11-18。
+- 官网记录：https://www.williammacaskill.com/media-coverage
+- 2016年学术论文的参考文献也引用TLS正式文章入口：http://www.the-tls.co.uk/tls/public/article1634311.ece
+- OUP书内致谢页将该文对应本书第8章，列出2015-11-20；MacAskill官网日期为2015-11-18。两日期分别保留，可能涉及网页发布时间和纸本刊期差异，当前无版权页证据，不擅自统一。
+- TLS正式站点旧文章URL在本轮检索工具中无法打开；尚未取得可直接读取的全文。当前证据为作者/被评论者官网书目记录、学术文献引用和OUP版权文本致谢映射。
+
+### 18.2 第19章：The Core of Mind and Cosmos
+
+- 本轮再次检索NYT旧站原始页面及archive.nytimes.com入口，仍未能通过原站页面直接读取。
+- 但第三方保存页（2013-09-12）展示了从Nagel署名、NYT日期、作者引言到结尾作者简介的连续完整文本；正文中保留了作者第一人称表述，且与多处同期引用的原文开篇相吻合。
+- 可读文本：https://anthologio.wordpress.com/2013/09/12/the-core-of-mind-and-cosmos/
+- 同期另一转载页面亦保存了文章全文片段：https://3quarksdaily.com/3quarksdaily/2013/08/the-core-of-mind-and-cosmos.html
+- 严格结论：第19章早期作者文章的完整转载文本可读，原始NYT站点全文访问仍未恢复。可用于校勘候选文本，但在来源等级上低于NYT原站、作者官网或正式出版社版本。
+- 2023年OUP版仅pp.205–207，需与转载全文逐段比较，确认是否为节选或压缩改编。
+
+### 18.3 第21章：Rain, Figaro and Metaphysics 日期差异
+
+- OUP 2023版致谢页列出的初刊日期为2011-08-12（见本书SOURCE-ACCESS前述记录）。
+- 2018年《Klesis》学术论文注释明确写作：“T. Nagel, ‘Rain, Figaro and Metaphysics’, in Times Literary Supplement, 23 août 2011”，即2011-08-23。
+- 论文PDF：https://revue-klesis.org/pdf/Klesis-41-Nagel-13-Olivier-Waymel-pensee-metaphysique-Thomas-Nagel-lecture-l-esprit-et-le-cosmos.pdf
+- 目前不能判断哪个日期对应纸本期号、哪个对应网页上线/转载时间；二者均保留，需找到TLS原始文章页或刊期目录后才能裁决。
+- TLS文章入口：https://www.the-tls.co.uk/articles/rain-figaro-and-metaphysics/
+- 原文正文尚未取得。
+
+### 18.4 第4章：Can We Survive?
+
+- OUP章节摘要仍是目前可直接读取的章节内容来源；其论题与Mark Johnston的*Surviving Death*对应。
+- TLS正式初刊入口尚未找到可直接读取的正文页面。继续尝试的候选查询与路径未带来新原文，故本轮不重复扩大无效检索。
+- 章节摘要：https://academic.oup.com/book/46791/chapter-abstract/413411614
+
+### 18.5 第13章：Tax Travesties
+
+- NYU Law 2004官方刊物书目PDF再次确认原始文章作者、题名、刊物、纸本日期和H1版页码：https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
+- Boston Globe原始页面全文本轮仍未取得；同期转载仍只作为辅助文本，不纳入作者原始初刊全文计数。
+
+### 18.6 本轮结论与计数校正
+
+- 作者正式初刊全文/出版社连续正文目前确认18篇：第1、2、3、5、6、7、9、10、11、12、14、15、16、17、18、20、22、23章。
+- 第19章为完整第三方转载文本，不能计入正式原站全文。
+- 第4、8、13、21章仍缺可直接读取的正式初刊全文。
+- 以上状态仅指早期作者文本/连续正文的可读性，不等于2023年OUP书本版逐字校勘完成。
