@@ -211,3 +211,29 @@ https://openlibrary.org/books/OL17404068M/L%27_anti-Oedipe
 - Open Library的Borrow入口是真实存在的受限借阅线索，但关联的Internet Archive条目明确存在《反俄狄浦斯》与《千高原》两卷合并描述，且受访问限制。当前不能确认用户账户可借，也不能确认其可单独提供P098所需的完整法语文本。
 - 法国EESI及Montfavet新增实体馆藏记录增加了可联系对象，但没有证据表明它们提供跨境借阅或全文扫描服务。
 - 因此，完整、连续、可核验的《反俄狄浦斯》法语增订版仍未实际取得；本书审计状态不变。下一步若继续突破数字借阅，关键是用户本人登录Open Library后查看该条目是否允许Borrow，并核对阅读器中的两卷边界。若无法借阅，不应把反复打开同一受限入口当作新进展。
+
+
+## 13. 法语无障碍数字馆藏BNFA / Éole路线核验（2026-12-31）
+
+### 13.1 BNFA存在两条不同书目记录
+
+- 旧记录（ISBN 2707300675，494页）：https://www.bnfa.fr/livre?biblionumber=27175 。目录列出Daisy texte与PDF，标注非公有领域；版本著录为Minuit法语版，原书494页。
+- 新记录（ISBN 9782707327789，2013年Minuit数字版）：https://www.bnfa.fr/livre?biblionumber=74211 。目录列出Daisy合成语音、Daisy文本和PDF，描述原书506页，目录包含四章及附录“Bilan-programme pour machines désirantes”。该ISBN与出版社数字版ePub ISBN线索一致。
+- 新记录显示的是无障碍适配格式，不等于面向公众开放的普通电子书下载；该馆藏页面标注非公有领域。
+
+### 13.2 BNFA关闭及迁移
+
+- BNFA首页公告称网站于2026年12月31日关闭，馆藏转移至Association Valentin Haüy的Éole平台；自2025年6月1日起停止接受新注册，既有注册用户可在关闭前继续使用。
+- BNFA公告：https://www.bnfa.fr/
+- Éole新平台：https://eole.avh.asso.fr/
+- Éole官方注册规则说明，服务仅面向因残障或认知障碍而存在阅读障碍的人士，须提交相应证明；适用对象包括视力、运动、智力及认知障碍等。适配作品只能由符合条件的个人用于个人阅读。
+- Éole注册条件：https://eole.avh.asso.fr/aide/comment-sinscrire-sur-%C3%A9ole/
+- Éole馆藏使用及版权例外说明：https://eole.avh.asso.fr/mentions-l%C3%A9gales-et-rgpd/conditions-d%E2%80%99utilisation-de-nos-collections
+- 因此，这是一条合法的特殊格式获取路径，但只适用于依法符合资格的读者；不得将其当作普通公众的数字借阅渠道，也不应要求用户披露个人健康信息来验证资格。
+- 本轮未登录BNFA或Éole账户，未下载文件，也未确认该具体书目在迁移后的Éole目录中是否保留。
+
+### 13.3 本轮判断
+
+- 2013年数字版ISBN 9782707327789提供了一个比第三方扫描件更清晰的正式数字版本锚点；BNFA记录说明曾存在PDF/Daisy适配文件。
+- 由于BNFA于2026-12-31关闭，且Éole访问受法定资格限制，此路线不能作为一般公众的解决方案。只有本来就符合资格的读者才能按平台规则申请；否则应继续寻找普通图书馆合法借阅或出版社授权数字版本。
+- 当前仍未实际取得完整法语文本，P098不结案。
