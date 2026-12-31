@@ -1,19 +1,22 @@
-# 彼得·辛格《你能拯救的生命》 · Skill 索引
+# P096《你能拯救的生命》Skill索引
 
-- 源稿：`彼得·辛格《你能拯救的生命》.md`
-- 卡片数：12
+**目标版本：** Peter Singer, *The Life You Can Save: How to Do Your Part to End World Poverty*, 10th Anniversary Edition (2019; first edition 2009)。  
+**有效Skill：** 6项。原12项中6项因主题重叠合并，详见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill ID | 原文锚点 | 工具用途 |
 |---|---|---|---|
-| 1 | `cangjie-singer-life-save-pool-side-translation` | 把远方数字翻译成池边场景 | 当一条统计性灾难消息被你一眼扫过、心里没起波澜时使用：做一次翻译——把数字改成「此刻身边的一个具体人+我要不要绕过去」， |
-| 2 | `cangjie-singer-life-save-equal-weight-scale` | 「同等重要」秤：什么配进秤，什么不配 | 当你以「我也有家要养」为由拒绝一切付出，或以「救人要紧」要求自己牺牲一切时使用：把两样东西放上秤，问牺牲的那一项是否「近 |
-| 3 | `cangjie-singer-life-save-relation-priority-check` | 先顾家人，什么时候不算失德 | 当你因「先照顾自己人」而被指责冷漠，或因只顾自己人而心虚时使用：查两件——照顾家人是否妨碍了你能做的防止极坏之事（不妨碍 |
-| 4 | `cangjie-singer-life-save-effect-audit-three` | 公益尽调三问：有证据吗、边际用途清吗、失败史公开吗 | 当你准备捐钱、投放资源、支持一个公益项目，或评估一项「送温暖」投入时使用：过三问——有没有对照证据、追加的钱具体买什么、 |
-| 5 | `cangjie-singer-life-save-marginal-use-check` | 这一笔，还能去哪儿：问边际用途 | 当你已经决定给某个方向投入，但说不清「多这一笔会多买到什么」时使用：做边际对照——同额资金在两个候选用途上各能多产出什么 |
-| 6 | `cangjie-singer-life-save-recognizable-face-design` | 募捐先给一张脸，别先给一百万 | 当你要写募捐文案、做公益动员、汇报帮扶成效，读者反应冷淡时使用：按三件套改写——一个有名有姓的具体人、一个「你这一份」的 |
-| 7 | `cangjie-singer-life-save-anti-self-satisfaction` | 「我已经是个好人」：提前结账的自满 | 当你（或一个团队）用「我们一直在做」「比大多数人强」来结束一次关于付出的讨论时使用：做一次结账核查——列出今年实际投入（ |
-| 8 | `cangjie-singer-life-save-minimal-viable-giving` | 最小可行善行：从 1% 起步，别等完美 | 当你因为「做不到理想程度」而干脆一点不做（捐款、锻炼、帮扶、写作）时使用：设一个最小可行量——按收入的 1% 起步、定时 |
-| 9 | `cangjie-singer-life-save-default-billing` | 把善行账单化：自动、公开、有人看见 | 当你靠意志力维持一件好事（捐款、帮扶、锻炼、读书）却总是断掉时使用：把四件套装上——公开签署、阶梯比例、自动执行、社群见 |
-| 10 | `cangjie-singer-life-save-aid-skepticism-ledger` | 三条冷漠许可证：逐条查，别整句信 | 当你听到（或自己说）「援助会被贪掉」「援助养懒人」「救活人口更爆炸」而因此不行动时使用：把三条当待检验命题，各配一条可查 |
-| 11 | `cangjie-singer-life-save-goodness-not-immunity` | 好心办坏事：感动归你，账归孩子 | 当一个项目、一次捐赠、一场「献爱心」活动以「出发点是好的」收场，不谈效果时使用：把评价从动机转到结果——写清投入、实际产 |
-| 12 | `cangjie-singer-life-save-duty-when-state-absent` | 政府没接手的地方，义务回到个人 | 当你以「这是政府的事」推掉一件本可做的好事，或反过来把一切推给个人时使用：查一句——这件事有没有明确的承接主体在办；若无 |
+| 1 | cangjie-singer-life-save-pool-side-translation | Ch.1 “Saving a Child,” pp.3–16 | 将远方苦难转成池边救援的道德比较 |
+| 2 | cangjie-singer-life-save-equal-weight-scale | Ch.2 pp.17–26; Chs.8–9 pp.171–197 | 比较可防止的伤害与近乎同等重要的牺牲，纳入家庭义务 |
+| 3 | cangjie-singer-life-save-effect-audit-three | Chs.6–7 pp.113–168 | 公益项目证据、完整成本、边际资金与失败学习审计 |
+| 4 | cangjie-singer-life-save-recognizable-face-design | Ch.4 pp.63–80 | 个体故事与总体数据并置，控制可识别受害者效应 |
+| 5 | cangjie-singer-life-save-minimal-viable-giving | Ch.5 pp.81–110; Ch.10 pp.198–212; Appendix pp.218–222 | 将捐赠意愿转成可持续承诺 |
+| 6 | cangjie-singer-life-save-aid-skepticism-ledger | Ch.3 pp.27–60; Ch.7 pp.137–168 | 把援助质疑拆成可检验主张 |
+
+## 归属纪律
+
+- 池边救援、可比牺牲原则、心理因素和Giving Scale有明确原文依据。
+- 具体尽调步骤、传播设计、自动转账和年度复核属于项目级操作化，不冒充作者逐字提出的流程。
+- 第4章列出五种心理因素：可识别受害者、地域/群体偏狭、徒劳感、责任分散、公平感。
+- 家庭义务与陌生人救助存在真实张力；不能简化为“家人永远优先”或“必须牺牲一切”。
+- Giving Scale使用美国2016年AGI数据，采用累进式边际比例，不可直接移植到其他国家。
+- 政府援助与个人捐赠有不同功能，不能简单互相替代。
