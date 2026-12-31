@@ -1187,7 +1187,7 @@ Internet Archive 1953年英译本第十二章“Art and Play in Callimachus”�
 
 ### 1. 文本身份和版本关系
 
-1953年Rosenmeyer英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”完整OCR可读，书内页码约pp.281–307。该章与后期德文版第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊论文“Arkadien, die Entdeckung einer geistigen Landschaft”（*Antike und Abendland* 1, no.1, pp.26–41）、1946年收入本书版和1953年英译本之间尚未逐句校勘，不能认定各版文字完全相同。
+1953年Rosenmeyer英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”完整OCR可读，书内页码约pp.281–309。该章与后期德文版第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊论文“Arkadien, die Entdeckung einer geistigen Landschaft”（*Antike und Abendland* 1, no.1, pp.26–41）、1946年收入本书版和1953年英译本之间尚未逐句校勘，不能认定各版文字完全相同。
 
 ### 2. 斯内尔的作者论证
 
@@ -1211,9 +1211,9 @@ Internet Archive 1953年英译本第十二章“Art and Play in Callimachus”�
 
 ### 4. 证据等级
 
-1953年英译本第十三章作者正文全文OCR可读（pp.281–307）；OCR存在少量缺字和识别错误。该文本对应早期英译本所据的1948年德文第二版章节体系，后期德文第十六章尚未逐字校勘。1944年期刊原文仍未取得完整扫描或可逐页核验文本。因此现将状态更新为“作者正文完整早期英译可读；1944期刊版及1975/2011后期德文版待校勘”，不能继续笼统标记为“阿卡迪亚作者全文未取得”。
+1953年英译本第十三章作者正文全文OCR可读（pp.281–309）；OCR存在少量缺字和识别错误。该文本对应早期英译本所据的1948年德文第二版章节体系，后期德文第十六章尚未逐字校勘。1944年期刊原文仍未取得完整扫描或可逐页核验文本。因此现将状态更新为“作者正文完整早期英译可读；1944期刊版及1975/2011后期德文版待校勘”，不能继续笼统标记为“阿卡迪亚作者全文未取得”。
 
-来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.13, “Arcadia: The Discovery of a Spiritual Landscape,” pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVI, pp.257–274. Original article: “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41; full issue text not yet independently collated.
+来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.13, “Arcadia: The Discovery of a Spiritual Landscape,” pp.281–309; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVI, pp.257–274. Original article: “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41; full issue text not yet independently collated.
 
 
 ## 69. 第十四章取得1953年作者正文全文：The Discovery of Humanitas, and Our Attitude Toward the Greeks
@@ -1538,7 +1538,7 @@ Internet Archive馆藏 discoveryofmindg00sneluoft 提供1953年T. G. Rosenmeyer�
 | Ch.10 The Origin of Scientific Thought | pp.226–245 | XII. Die naturwissenschaftliche Begriffsbildung im Griechischen | 早期正文可读，后期版待逐字校勘 |
 | Ch.11 The Discovery of Humanitas, and Our Attitude Toward the Greeks | pp.246–263 | XIV. Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen | 早期正文可读，后期版待逐字校勘 |
 | Ch.12 Art and Play in Callimachus | pp.264–280 | XV. Über das Spielerische bei Kallimachos | 早期正文可读，后期版待逐字校勘 |
-| Ch.13 Arcadia: The Discovery of a Spiritual Landscape | pp.281–307 | XVI. Arkadien. Die Entdeckung einer geistigen Landschaft | 早期正文可读，后期版待逐字校勘 |
+| Ch.13 Arcadia: The Discovery of a Spiritual Landscape | pp.281–309 | XVI. Arkadien. Die Entdeckung einer geistigen Landschaft | 早期正文可读，后期版待逐字校勘 |
 
 ### 3. 1953年英译本未包含的后期德文篇章
 
@@ -1559,3 +1559,30 @@ Internet Archive馆藏 discoveryofmindg00sneluoft 提供1953年T. G. Rosenmeyer�
 - 后续工作重点从“寻找1953年早期译文”转为：取得1975/2011年德文定型版或2025年中文全译本，逐项比对新增章节、增删内容、术语和论证变化；优先补齐德文III、IX、XIII、XVII、XVIII。
 
 来源：Bruno Snell, *The Discovery of the Mind: The Greek Origins of European Thought*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), translator’s note p.v, contents and chs.1–13; Internet Archive item discoveryofmindg00sneluoft, full scan/OCR. Later German chapter mapping from *Die Entdeckung des Geistes*, 9th ed. (2011), contents and individual chapter page ranges.
+
+
+## 77. 1944年《阿卡迪亚》原论文的出版社全文入口复核：仅开放书目和索引片段
+
+### 1. 官方记录
+
+本轮重新检索发现De Gruyter现有1944年《Antike und Abendland》第一卷第一期的单篇文章页面，题为“Arkadien, die Entdeckung einer geistigen Landschaft”，作者Bruno Snell，原刊pp.26–41，印刷日期1944年12月31日，在线元数据页面于2010年上线。出版社页面确认这是原始期刊论文的正式数字记录，并提供DOI 10.1515/9783110241143.26。
+
+### 2. 实际可得范围
+
+- 搜索引擎索引了文章开篇若干段落，可直接看到“文学阿卡迪亚于公元前42或41年被发现”的原文开头，以及波利比乌斯、忒奥克里托斯和维吉尔之间的材料链。
+- 进入出版社单篇文章页面后，页面明确显示“当前无法访问此内容”；没有取得完整HTML正文或PDF文件。
+- 因此原论文全文仍未取得。不能把搜索引擎显示的开篇片段写成全文可读，也不能据此声称已完成1944年版本逐页核验。
+
+### 3. 与1953年英译本的关系
+
+1953年英译本第十三章全文OCR可读，印刷页码经本轮校正为pp.281–309；其开篇与1944年出版社索引片段在核心叙述顺序和内容上吻合，说明1953年英译本确实保留了该论文的核心开篇。但这只验证开篇对应，不证明1944年原文与1946年、1953年、1975/2011年版本逐字相同。
+
+### 4. 当前结论
+
+阿卡迪亚材料的证据状态应准确写为：
+1. 1944年原刊：官方元数据、DOI、页码和开篇索引片段可得；全文访问受限；
+2. 1953年英译本：作者正文整章全文OCR可读，pp.281–309；
+3. 1975/2011年德文定型版：章节可定位，正文尚未取得逐字比对；
+4. 各版本之间的修订关系：尚未完成逐句校勘。
+
+来源：De Gruyter, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41, DOI 10.1515/9783110241143.26; publisher article page; Internet Archive, 1953 English translation, ch.13, pp.281–309.
