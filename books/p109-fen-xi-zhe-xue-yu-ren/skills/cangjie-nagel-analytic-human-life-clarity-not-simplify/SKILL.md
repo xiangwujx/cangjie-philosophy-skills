@@ -1,66 +1,54 @@
 ---
 name: cangjie-nagel-analytic-human-life-clarity-not-simplify
 description: |
-  当你要把专业内容写给非专业读者，或被人要求「讲简单点」时使用：分两步——自己先把复杂性处理完（术语、条件、例外），再把结论写成一句可检验的话；判据是「内部复杂清单＋对外一句话」。适用于政策解读、科普、汇报、群众宣讲。不适用于必须保留全部限定条件的法律文书（按文书）。英文触发： clarity, not simplification.
-source_book: 托马斯·内格尔《分析哲学与人类生活》
-source_chapter: 一（三）核心问题；二（一）一句话
-tags: [nagel, writing, cangjie]
-related_skills: [cangjie-nagel-analytic-human-life-short-format-forces-claim, cangjie-nagel-analytic-human-life-extract-position, cangjie-nagel-analytic-human-life-quote-with-argument]
+  写作或解释复杂问题时使用：通过定义、论证和反论证澄清概念，同时保留必要的条件、例外和复杂性。适用于学术写作、政策解释和跨专业沟通；不适用于为了通俗而删去决定结论成立与否的限定条件。
+source_book: Thomas Nagel, Analytic Philosophy and Human Life
+source_chapter: 第1章 Analytic Philosophy and Human Life, pp.1–3
+provenance: author_argument_plus_project_transfer
+tags: [nagel, clarity, argumentation, project_transfer, cangjie]
+related_skills: [cangjie-nagel-analytic-human-life-short-format-forces-claim, cangjie-nagel-analytic-human-life-quote-with-argument]
 ---
 
-# 清晰不等于简化：复杂留给自己，清楚交给读者
+# 清晰不能以牺牲概念复杂性为代价
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-内格尔的回答带条件：公共写作可行，前提是把复杂留给自己、把清晰交给读者；哲学写作面向公众时，清晰是否等于简化是核心问题之一（一（三）；二（一））。
+**原著依据**：第1章指出，分析哲学重视语言和概念清晰，并要求哲学假说经由论证与反论证谨慎检验；对日常语言细节的精确关注，也使哲学家警惕人工术语带来的理论过度简化（pp.1–3）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：“复杂留给自己、清楚交给读者”是本项目对上述要求的传播性概括，不是Nagel的原话或明示写作口号。内部复杂清单、白话备注、追问答法和误读回收均属项目流程。
 
-## I — 方法论骨架
+## I — 方法骨架
 
-对外一句话，背后得有一整页条件。
+先澄清概念和论证条件，再决定如何表达；表达可以简洁，但不能删除决定结论是否成立的条件。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把「把复杂留给自己、把清晰交给读者」列为全书四条前提之一（一（三））。
+Nagel以分析哲学的语言关注、概念区分和论证检验说明其哲学训练背景，并讨论分析哲学如何进入形而上学、伦理学等领域（第1章，pp.1–8）。
 
 ## A2 — 触发场景
 
-给村民讲新政策只念文件；给上级汇报只讲结论不讲条件。
+专业表达被要求“讲简单点”；写作者发现一句话能表达立场，却无法说明其成立条件和反例。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下要传达的结论
-2. 列内部复杂项（术语、条件、例外）
-3. 把每项处理成一句白话备注
-4. 对外只给一句结论＋一个例子
-5. 准备三个追问的答法
-6. 讲后回收听众的误读
+1. 写出核心判断及其讨论对象。
+2. 定义关键概念，区分相近但不同的概念。
+3. 列出判断依赖的前提、条件和例外。
+4. 主动提出最强反论证，检查是否需要修正原判断。
+5. 面向目标读者改写表达，但保留必要限定。
+6. 用反例或读者复述检查是否产生误解。
 
-**预期产出**：结论、复杂清单、白话备注、对外句、追问答法、误读回收。
-
-**判停条件**：法律文书与合同条款，须保留全部限定条件，不作简化。
+**预期产出**：核心判断、概念表、前提与限定、反论证、读者版表达、误解检查。
 
 ## B — 边界
 
-清晰有代价：解析稿指出短格式会压缩论证；故本卡要求备好追问答法（一（三）；二（二）限度）。
-
-### 使用纪律
-
-- R 段为解析稿对 一（三） 的转述。
-- 须留内部清单。
-- 须备追问答法。
-
-## 相关 Skills
-
-- `cangjie-nagel-analytic-human-life-short-format-forces-claim`
-- `cangjie-nagel-analytic-human-life-extract-position`
-- `cangjie-nagel-analytic-human-life-quote-with-argument`
+- 清晰不等于删去复杂性；复杂性也不等于堆砌术语。
+- 不能把所有专业限定都转化成白话，否则可能改变命题。
+- Nagel支持概念清晰和论证检验；本卡的传播流程是项目级迁移。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《分析哲学与人类生活》（解析稿：托马斯·内格尔《分析哲学与人类生活》SY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Thomas Nagel, *Analytic Philosophy and Human Life*, ch.1, pp.1–3。
+- OUP章节页：https://academic.oup.com/book/46791/chapter-abstract/413411323
+- 归属：作者论证原则＋项目表达流程。
+- 修订日期：2026-12-31。
