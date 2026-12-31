@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-myth-stock-inventory
 description: |
   当一个组织、地区或个人反复输出信息与观点，却做不出让人记住、愿意转述的「故事」时使用：盘四栏——现有故事、被新闻式内容占掉的位置、缺口、可补的一个源头故事；判据是「四栏盘点＋一个补源动作」。适用于单位文化建设、地方文旅叙事、个人表达、课堂导入。不适用于突发舆情处置（按流程）。英文触发： any myth left in stock?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 1·6 神话框架；5 五步流程④；8 模型④
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §23（神话作为文化共同视野与统一力量）
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_cultural_analysis_from_1872_section_23
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, culture, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-myth-rebuild-redlines, cangjie-nietzsche-tragedy-consolation-type-audit, cangjie-nietzsche-tragedy-socratic-moment-check]
 ---
