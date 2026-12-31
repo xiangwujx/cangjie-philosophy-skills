@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-type-not-caste
 description: |
   当团队或社会里有人把「上进/不上进」「精英/普通人」当成人的类别来评判时使用：把分类改写为状态描述——此刻在哪些事上求舒适、在哪些事上求超越，并列出各自的条件与代价；判据是「状态表＋一句边界声明」。适用于干部评价、教育分层、团队管理、自我评价。不适用于岗位职责与考核标准（按制度）。英文触发： a type of value, not a class of people.
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 2·3；2·11 政治风险；5·2
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Zarathustra’s Vorrede §§4–5, Von den tausend und Einem Ziele；Teil II: Von den Taranteln；Teil IV: Der höhere Mensch
+method_origin: project_level_interpretive_boundary_tool
+evidence_level: primary_text_verified_via_eKGWB_parts_I_II_IV
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-double-check-autonomy, cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsche-zarathustra-open-ending-reading]
 ---
