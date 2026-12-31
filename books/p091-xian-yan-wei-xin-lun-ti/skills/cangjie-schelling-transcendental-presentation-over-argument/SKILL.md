@@ -5,6 +5,8 @@ description: |
 source_book: 项目级应用工具；以Schelling《System des transscendentalen Idealismus》艺术哲学为参照
 source_chapter: Introduction §3; Schluss der Philosophie der Kunst
 method_origin: project_level_presentation_tool_from_schelling_aesthetics
+evidence_level: project_level_application_from_primary_text
+text_layer: project_tool
 tags: [schelling, art, presentation, cangjie]
 related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-intuition-system-closure-audit, cangjie-schelling-transcendental-version-position]
 ---
