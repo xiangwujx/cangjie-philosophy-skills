@@ -1,19 +1,36 @@
-# 德里克·帕菲特《理与人》 · Skill 索引
+# Derek Parfit, *Reasons and Persons* — Skill 索引
 
-- 源稿：`德里克·帕菲特《理与人》Y.md`
-- 卡片数：12
+- 编号：P099
+- 原著底本：1984年 Clarendon Press 英文版；可读全文及版本核验见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著对照审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 作者方法 Skill：9张。
+- 项目级研究工具：2项，单列于 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法卡。
+- 统一格式：RIA++。
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-parfit-reasons-self-defeat-test` | 人人照办，会不会反噬它自己的目标 | 当你评估一套规则、一种策略、一个口号能否推广时使用：做自败检验——设想人人照办（或自己长期照办），看它原本要达到的目标是 |
-| 2 | `cangjie-parfit-reasons-marginal-ledger` | 「我这一份无关紧要」：把账合起来看看 | 当集体恶果没有人认账（每个人都只做了一点点）时使用：做边际审计——写清我的单次贡献、机制如何累积、合成后的总损害，再判责 |
-| 3 | `cangjie-parfit-reasons-separateness-symmetry` | 「人要分开算」这把刀，也会砍到你自己 | 当有人用「人是分开的，不能把大家的苦乐加总」反对某项方案时使用：做对称检验——这条原则若成立，它对你的方案提出什么同样严 |
-| 4 | `cangjie-parfit-reasons-self-interest-self-defeat` | 人人都精算自己，为什么反而更差 | 当你（或团队）陷入「谁先让步谁吃亏」的僵局，人人自保导致共同损失时使用：找出囚徒结构——列出各方的自利选择、共同结果、以 |
-| 5 | `cangjie-parfit-reasons-time-neutrality-check` | 为什么未来的事可以少算一点 | 当你（或一项政策）默认「以后的事以后再说」「远期收益打折」时使用：要求证成——写清折减的理由（不确定性、贴现、紧迫性）， |
-| 6 | `cangjie-parfit-reasons-continuum-not-same` | 别问「还是不是我」，问「连着多少」 | 当你在争论一个人（或一个组织）在变化之后「还是不是原来那个」时使用：改成连续度量——列出心理与制度上的连接（记忆、承诺、 |
-| 7 | `cangjie-parfit-reasons-identity-unbind` | 「伤了我」和「让更糟的人存在」：两种账要分开 | 当一项决策的影响对象在决策前并不存在（或尚未确定是谁）时使用：分清两种叙事——损害了一个已存在者，还是使某个更糟的状况成 |
-| 8 | `cangjie-parfit-reasons-no-victim-not-no-wrong` | 没人能指着说「他害了我」，还要不要负责 | 当有人以「又没人受害」为由为一件事开脱（排污、透支、遗产消耗、制度遗害）时使用：查三处——是否有可指认的现存受害者、损害 |
-| 9 | `cangjie-parfit-reasons-repugnant-conclusion-warning` | 算出来「人多更好」：反直觉结论的报警器 | 当一套评价标准推出明显荒谬的结论（人口越多越好、极苦也算好、总量压过个体）时使用：做反直觉回测——把结论写成一句话读给自 |
-| 10 | `cangjie-parfit-reasons-axiom-backtest` | 给你的判断配一条能被打的原则 | 当你做出一个具体判断（该罚、该停、该给）却只凭直觉时使用：做公理回测——写出支撑它的可普遍化原则，再主动找人反驳；接不住 |
-| 11 | `cangjie-parfit-reasons-prentice-hard-edge` | 理论上都连着，法律上还得画硬线 | 当你接受「边界是程度问题」，却仍要面对「谁签字、谁坐牢、谁继承」这类必须黑白分明的场合时使用：分两层处理——前庭（实践界 |
-| 12 | `cangjie-parfit-reasons-intuition-stability-test` | 拿边缘案例试试：你的直觉稳不稳 | 当你依赖一个道德或管理直觉（该救谁、该罚谁、该先做哪件）时使用：做稳定性测试——把情形改为渐变（一点点改变条件），看判断 |
+## 作者方法 Skills
+
+| # | Skill | 名称 | 触发条件与核心操作 |
+|---:|---|---|---|
+| 1 | `cangjie-parfit-reasons-self-defeat-test` | 自败理论诊断：理论如何在自身目标上失灵 | 理性或道德理论被质疑“按它行事反而导致更坏结果”时，区分直接自败、间接自败与自隐，并追踪因果链。 |
+| 2 | `cangjie-parfit-reasons-self-interest-self-defeat` | 囚徒困境与集体行动：从个体选择到合作机制 | 个体理性选择导致集体困境时，分析困境类型及联合协议、反搭便车、充分利他或制度安排。 |
+| 3 | `cangjie-parfit-reasons-marginal-ledger` | 道德数学审计：别把小贡献算成零 | 集体后果被解释为“我这一份太小”时，检查行为集合、概率、不可察觉影响和过度决定。 |
+| 4 | `cangjie-parfit-reasons-time-neutrality-check` | 时间折减审查：把时间偏好与风险折减分开 | 过去或未来的利益仅因时间位置而被折减时，区分纯时间偏好、不确定性、因果预测与资源约束。 |
+| 5 | `cangjie-parfit-reasons-continuum-not-same` | 把数值同一性与心理连续性分开 | 讨论个人跨时间同一性时，区分数值同一性、心理关联、心理连续性及Relation R，并检查分支情形。 |
+| 6 | `cangjie-parfit-reasons-separateness-symmetry` | 人的分离性与分配正义：分别审查范围和权重 | 分析身份观与公平分配时，分别检验分配原则的适用范围和权重。 |
+| 7 | `cangjie-parfit-reasons-blameless-wrongdoing` | 无责的错误行为：把行为评价与行为者责难分开 | 行为可能造成更坏结果、但源于值得保留的动机时，区分行为错误性与行为者可责性。 |
+| 8 | `cangjie-parfit-reasons-identity-unbind` | 非同一性问题：先判断选择改变了谁 | 政策改变未来人口身份或数量时，区分同一人、同人数和不同人数选择，再检查原则适用性。 |
+| 9 | `cangjie-parfit-reasons-repugnant-conclusion-warning` | 人口伦理原则审查：数量、质量与总量的冲突 | 比较人口结果时，检查总量原则、平均原则、单纯增加悖论及Theory X的理论缺口。 |
+
+## 项目级研究工具（不归属于帕菲特）
+
+见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)：
+
+1. 公理回测（Axiom Backtest）。
+2. 理论软边界与实践硬接口（Practical Hard Edge）。
+
+## 使用纪律
+
+- 原著论证与操作化步骤必须区分；操作流程不自动归属于作者。
+- 需要正式引用时，回看1984年原版页面，不能只引用OCR文本。
+- 对身份、时间、责任、非同一性及人口伦理问题，优先读取相应章节的完整论证，不以卡片摘要替代原著。
+- 本索引的9张卡已按原著进行第一轮重写；最终验收仍须完成逐卡逻辑复核、相互重复检查及全书覆盖检查。
