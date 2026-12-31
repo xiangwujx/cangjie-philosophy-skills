@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-slogan-misattribution
 description: |
   当你要引用一句流行概括（「从神话到逻各斯」「某人之说」）来代表一本书或一个人时使用：先查这句口号的出处与归属，再核它是否窄化了原著主张；判据是「出处核查＋一句窄化说明」。适用于写论文、做讲义、转述观点、答辩。不适用于口号已无归属争议的常识表述（按通行）。英文触发： whose slogan is this?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 6.1 框架四纠偏；12 合规说明
 tags: [snell, citation, cangjie]
 related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-same-corpus-two-readings]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discove
 
 # 这句口号，真是他说的吗
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 「从神话到逻各斯」是内斯特勒 1940 年著作的书名，不是斯内尔的；斯内尔的实际主张更窄：不是神话被理性取代，而是表述人的词汇从具体走向抽象（6.1 框架四；12）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discove
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
