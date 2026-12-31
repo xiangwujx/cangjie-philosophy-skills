@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-open-ending-reading
 description: |
   当你读一本以宣言、纲领、预言收场的书或文件，想把它读成「完整体系」时使用：找出三处自我拆解（反讽、残缺人物、未完成结尾），据此判定它是开放文本还是教条文本，并据此改写你的引用方式；判据是「三处证据＋文本性质判定」。适用于读宣言体著作、读纲领性文件、评估一套理论。不适用于正式发布的制度文本（按文本效力）。英文触发： open text or closed doctrine?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 2·10；3·6；5·4
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil IV: Der höhere Mensch, Das Eselsfest, Das Nachtwandler-Lied, Das Zeichen；1885年私印及1891/1892年公开出版史
+method_origin: project_level_narrative_ending_analysis
+evidence_level: primary_text_and_publication_history_verified
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-teacher-irony-audit, cangjie-nietzsche-zarathustra-type-not-caste, cangjie-nietzsche-zarathustra-voice-attribution]
 ---
