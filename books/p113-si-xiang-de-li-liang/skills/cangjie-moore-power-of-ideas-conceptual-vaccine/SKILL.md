@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-conceptual-vaccine
 description: |
   当你读到一篇煽动性极强、读完只想转发不想追问的材料时使用：查三信号——情绪词密度、无来源的权威、把复杂事压成单一原因；命中两条即暂停转发，先核来源；判据是「三信号检查＋来源核实」。适用于网络信息、宣讲材料、销售话术、舆情应对。不适用于已核实的官方通报（按通报）。英文触发： a conceptual vaccine.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 2 现实价值；3 第一环
+source_chapter: Chapter 1 Powerful Ideas, pp.9–13 (inspiration only; no direct author method)
 tags: [moore, media, cangjie]
+provenance: independent_project_tool_inspired_by_author_critical_reasoning
 related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-power-of-ideas-valid-vs-true]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## R — 原文 / 原著方法论资源
 
-在「后真相」与「信息茧房」的时代，本书提供概念防毒系统——训练读者识别修辞操纵、虚假论证与意识形态包装（2 现实价值）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版Chapter 1讨论论证、反论证、假设辩护和谬误识别，为审查煽动性表达提供一般性的理性判断资源。但作者没有提出“概念防毒系统”，也没有使用“后真相”“信息茧房”作为本Skill所述框架。情绪词密度、无来源权威、单因解释三项信号及暂停转发阈值，均为本项目独立设计的媒介信息检查工具。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## A1 — 原著中的应用
 
-解析稿把「概念防毒系统」列为本书的现实价值之一（2）。
+Chapter 1要求读者检查论证理由、回应反论证并识别谬误。把这些要求迁移到网络信息核验，是本项目的应用，不是作者在教材中提出的三信号模型。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## B — 边界
 
-防毒不是冷漠：解析稿强调有标准的评估；故本卡只要求核实而非一概不信（2；4 概念）。
+本卡三信号只是初筛，不足以单独判定信息真假；必须回到原始来源、完整上下文和独立证据。
 
 ### 使用纪律
 
-- R 段为解析稿对 2 现实价值 的转述。
-- 须核来源。
-- 三信号须逐查。
+- 本卡是项目工具，不归为Moore与Bruder提出的方法。
+- 三信号仅作初筛，须核对原始来源。
+- 已核实的官方信息也应保留来源和时间。
 
 ## 相关 Skills
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed.（授权连续全文尚未取得；原文定位范围见SOURCE-ACCESS.md）。
 - **蒸馏日期**：2026-12-23。
