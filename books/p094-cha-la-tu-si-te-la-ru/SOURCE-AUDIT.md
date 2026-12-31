@@ -18,8 +18,6 @@
 
 ## 2. 原文底本与版本边界
 
-出版史交叉核对：前三部1886年以三部本形式重印；第四部1885年私印，1891年首次公开印行；四部完整本于1892年出版。1892年版本还涉及第四部文本与《酒神颂》的附录编排，引用时须注明具体版本。
-
 本轮使用Nietzsche Source的数字批判版eKGWB作为四部原文定位和文本核对入口。各部页面保留了初版题名页、出版地、出版社和年份信息：
 
 - 第一部（1883）：https://www.nietzschesource.org/eKGWB/Za-I
@@ -28,6 +26,11 @@
 - 第四部（1885私印）：https://www.nietzschesource.org/eKGWB/Za-IV
 
 eKGWB是数字批判版文本，不等同于逐页扫描影像；本轮利用其校勘文本和各部出版信息核对原文节名及关键段落。未声称对四部实体初版逐页进行全部异文校勘。
+
+出版史交叉来源：
+- Graham Parkes, “Introduction to Nietzsche’s Thus Spoke Zarathustra”（说明1886年三部本及1885年第四部私印）：https://www.grahamparkes.net/wp-content/uploads/2023/04/N21-Parkes-Introduction_to_Nietzsches_ThusSpoke_Zarathustra.pdf#page=20
+- 第四部1891年首次公开印行及1885年私人印本印数记录（不同目录对40/45册有差异）：https://www.ketterer-rarebooks.de/result.php?anr=526&limit_von_details=1&objsei=1&shw=1&verfasserform=Nietzsche%2C+Friedrich
+- 1892年四部完整本及前三部1883/1884、第四部1885的出版信息：https://content.penguinrandomhouse.de/content/edition/excerpts_extended/Leseprobe_978-3-938484-21-0.pdf#page=4
 
 ## 3. 关键原文锚点
 
