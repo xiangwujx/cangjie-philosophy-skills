@@ -50,7 +50,7 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 - 旧14项已从GitHub实际删除，7项新Skill已写入；P082索引、框架、来源审计和仓库总README同步为7项。
 - Coxon/DK编号差异、Doxa的认识地位、B6“第三道路”、思与存在的句法、B8形容词和球体意象等争议已明确标注。
 
-**当前状态**：P082仍在进行。主底本Coxon 2009已确认；7项Skill的原文案例测试、结构与边界验收已完成。本轮已补做Laks–Most 2016编排与材料切分参照、Berruecos Frank 2021专题评述、B3/B8.34–36术语研究交叉核验，并发现B8.34–41传世位置与Ebert移置说的结构争议；已同步修正Skill 2、Skill 3、Skill 4、Skill 6、理论框架、索引和来源审计；另核对Doxa残篇的语言与传承形态，标明F16为孤立词语、F19为拉丁文传承。尚未取得Laks–Most巴门尼德条目的完整希腊文本逐行对读，也未完成与其他希腊语批判版的全面异文校勘；因此不将P082标记为多版本校勘结案。
+**当前状态**：P082本轮按当前可访问公开证据范围结案。主底本Coxon 2009已确认；7项Skill的原文案例测试、结构与边界验收已完成。本轮补做Laks–Most 2016编排与材料切分参照、Berruecos Frank 2021专题评述、B3/B8.34–36术语研究交叉核验，并审查B8.34–41传世位置与Ebert移置说；已修正Skill 2、Skill 3、Skill 4、Skill 6、理论框架、索引和来源审计；另标明F16为孤立词语、F19为拉丁文传承。结案不代表完成全面多版本校勘：当前可访问的Coxon公开PDF未覆盖Commentary pp.269–388全文，Laks–Most希腊文本亦未逐行取得。未取得部分已明确记录，不伪称全文审读。
 
 
 ## 交叉核验版本
