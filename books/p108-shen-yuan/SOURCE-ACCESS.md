@@ -112,3 +112,63 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 4. **可执行的非购买路线：东京大学社会科学研究所图书室允许学外读者提前申请到馆阅览完整精装本。**
 
 因此，P108的全文获取障碍已经从“没有可行渠道”缩小为“尚未获得远程访问权限；可通过东京大学社研图书室到馆阅览”。当前仍未取得完整数字文本，不能据此开始宣称完成全书研读。
+
+
+## 2026-12-31新增：用户提供解析稿
+
+- 文件：用户上传《托比·奥德〈深渊〉C.md》。
+- 文件信息：736行，约30,267字；标记为C级解析成果。
+- 该文件自述未取得全书英文原文，依据包括授权中文摘编、目录、出版社/作者介绍和少量英文原句。
+- 用途：检查解析稿自身的结构、概念、数字和Skill归属；不得作为《深渊》原著全文，也不得据此伪造原著页码。
+- 该稿存在自然风险数字口径不一、风险类别压缩、贴现率过度简化等问题，已在SOURCE-AUDIT.md记录。
+
+## 2026-12-31新增：奥德本人及合作者的一手相关文本
+
+### 1. 奥德署名的存在性风险定义
+
+- Toby Ord, “Existential Risks to Humanity,” *Human Development Report 2020*, Spotlight 1.3, pp.106–109.
+- PDF：https://hdr.undp.org/system/files/documents/hdr2020.pdf
+- 文中定义：存在性灾难是人类长期潜力的毁灭；存在性风险是威胁造成这种毁灭的风险。
+- 文中区分灭绝、不可恢复的文明崩溃、不可恢复的反乌托邦。
+- 文中自然灭绝风险估计：几乎肯定低于每世纪1/300，更可能为每世纪1/2,000或更低；按不同物种存续时间估计，数值范围不同。不能简化成一个精确基线。
+- 文中亦说明人为风险缺少足够历史样本，不能照搬自然风险的历史频率推断。
+
+### 2. 奥德本人对“1/6”及临界点的解释
+
+- 80,000 Hours访谈：https://80000hours.org/podcast/episodes/toby-ord-the-precipice-existential-risk-future-humanity/
+- 访谈中奥德将“1/6”称为自己的best guess，指本世纪人类未能保全长期潜力的风险；不是他认为所有读者都应从书中证据推导出的客观频率。
+- 访谈区分事件发生与“point of no return”：真正构成存在性灾难的时点，是长期潜力已经失去挽回可能的时点。
+- Future of Life Institute访谈：https://futureoflife.org/podcast/he-precipice-existential-risk-and-the-future-of-humanity-with-toby-ord/
+- 奥德明确概括：存在性灾难是人类长期潜力的毁灭；存在性风险是发生这种灾难的风险。
+
+### 3. 低概率高后果风险的方法论论文
+
+- Toby Ord, Rafaela Hillerbrand and Anders Sandberg, “Probing the Improbable: Methodological Challenges for Risks with Low Probabilities and High Stakes” (2008).
+- arXiv：https://arxiv.org/abs/0810.5515
+- 论文讨论：专家概率估计通常以其理论、模型和计算论证正确为条件；如果论证本身出错的概率大于估计的事件概率，则极低概率估计可能不可靠。
+- 论文区分模型不确定性与参数不确定性。此方法属于作者跨文本研究资源，不应声称是《深渊》独有方法。
+
+### 4. 奥德后续贴现研究
+
+- Toby Ord, “Robust Longterm Comparisons” (2024)，作者写作页：https://www.tobyord.com/writing
+- 文章区分纯时间偏好、未来收入增长/边际效用变化和灾难率，并讨论在长期比较中贴现方法如何影响结论。
+- 这是《深渊》出版后的作者后续研究，只能作为跨文本补充和旧卡纠错依据，不得回填为2020年原著原文。
+
+### 5. 后续风险景观更新
+
+- Toby Ord, “The Precipice Revisited” (2024)：https://www.tobyord.com/writing/the-precipice-revisited
+- 文章回顾气候、核风险、大流行病与AI风险的变化，明确区分风险因果变化与新证据导致的估计变化。
+- 该文是2024年更新，不代表2020年原著正文。
+
+## 更新后的材料等级
+
+| 材料 | 性质 | 可支持的工作 | 不能支持的工作 |
+|---|---|---|---|
+| 用户上传C级解析稿 | 二手解析成果 | 检查内部结构、发现矛盾、提出待核问题 | 代替原著全文 |
+| 导论与Chapter 1公开节选 | 原著节选 | 核验导论和第一章 | 推断Chapter 2—8具体论证 |
+| UNDP 2020专题文章（Ord署名） | 作者一手相关文本 | 核验存在性灾难定义、自然风险估计口径 | 代替整本书章节 |
+| 80,000 Hours / FLI作者访谈 | 作者本人解释 | 核验“1/6”性质、临界点、作者概念 | 当作书中逐字原文 |
+| Ord等人2008年论文 | 作者合著研究论文 | 核验模型不确定性方法 | 归为《深渊》独有方法 |
+| Ord 2024年文章 | 作者后续研究 | 纠正贴现率简化、跟踪观点演变 | 倒写成2020年原著内容 |
+
+**结论**：P108现有材料足以重建少量作者概念和跨文本方法，并纠正解析稿中的关键错误；仍不足以完成Chapter 2—8逐章原著审计。
