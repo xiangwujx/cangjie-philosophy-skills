@@ -4,7 +4,7 @@ description: |
   当改革试图通过取消专业领域边界来解决文化与生活脱节时，检查这种“强制融合”是否反而摧毁了各领域积累的知识和标准，并寻找保留自主性、恢复实践联系的路径。英文触发：avoid false sublation of cultural domains.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “The False Sublation of Culture” and “Alternatives to the False Sublation of Culture”, English complete translation, pp. 49–52
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_critical_analysis
 tags: [habermas, culture, critique, cangjie]
 related_skills: [cangjie-habermas-modernity-lifeworld-reconnection, cangjie-habermas-modernity-three-validity-spheres]
