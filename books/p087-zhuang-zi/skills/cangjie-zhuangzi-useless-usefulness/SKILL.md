@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-useless-usefulness
 description: |
   当有人（包括自己）以「这个没用」「不掺和最好」为由退出，而你分不清是智慧还是逃避时使用：按情境判——乱世保身、恶意内卷、非本职之争属保护；该担当、有他人受损、职责所在则属逃避；判据是「情境归类＋一句去留」。适用于拒绝任务、避争、职场韬晦、家庭责任。不适用于法定职责与安全责任（须承担）。英文触发： protective uselessness or escape?
-source_book: 庄周《庄子》
-source_chapter: 山木篇；人间世篇；五·Q2；七·纠偏
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《人间世》（内篇第四）；《山木》（外篇第二十）
+text_layer: multiple
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, judgement, cangjie]
 related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-dao-shu-splits]
 ---
 
 # 无用是保护，还是逃避？看情境
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 山中大木以不材终其天年——无用之用的生存悖论；「材与不材之间」（山木篇）；但解析稿指出：无用之用是乱世处方而非治世纲领，荀子「蔽于天而不知人」正批此处（五·Q2）。
 
