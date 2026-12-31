@@ -5,6 +5,8 @@ description: |
 source_book: 项目级工具；受Thilly《西方哲学史》历史—批判方法启发
 source_chapter: Introduction, pp. 1–2；旧解析稿一·1.4、二·2.4、三·3.2
 method_origin: project_level_historical_interpretation_tool
+evidence_level: project_level_operationalization_from_primary_method
+text_layer: project_tool
 tags: [thilly, historical-context, source-criticism, cangjie]
 related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-version-anchor-audit, cangjie-thilly-history-two-narrators-compare, cangjie-thilly-history-missing-voices-audit]
 ---
