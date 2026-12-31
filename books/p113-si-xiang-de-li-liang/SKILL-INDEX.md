@@ -21,6 +21,6 @@
 ## 原著核验状态
 
 - 目标底本第九版（2013年出版、版权页©2014）及ISBN 978-0-07-803835-8已确认。
-- 第九版授权连续全文尚未取得；中文解析稿Y.md也未找到。当前审计以可核验的第九版版权页、目录、序言及可检索正文为依据。
+- 第九版授权连续全文尚未取得；中文解析稿Y.md也未找到。当前12张Skill已完成可访问证据范围内的来源归属修订，标记为受限结案。
 - Chapter 1五种哲学工具与现有五步流程已区分；Chapter 10正式目录为五种伦理框架；Chapter 17正式标题为Four Philosophical Problems。
 - 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
