@@ -3,26 +3,27 @@ name: cangjie-nagel-mind-cosmos-self-reflexive-audit
 description: |
   当你遇到一个解释一切的全局理论（进化论、经济学、算法决定论）时使用：做自反审计——该理论若成立，它自身的可信度是否还在；若它把产生它的能力也解释成副产品，理论就自伤；判据是「自反一问＋结论调整」。适用于方法论争论、学术评审、技术信任、宣讲反驳。不适用于局部技术方案（按方案评估）。英文触发： does it explain itself away?
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 二 立论②；三 审计；五 流程③
-tags: [nagel, argument, cangjie]
+source_chapter: 第2章《Antireductionism and the Natural Order》，pp.27–29；第4章《Cognition》，pp.83–89
+tags: [nagel, argument, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-borrow-opponent-argument, cangjie-nagel-mind-cosmos-reduction-leak-test, cangjie-nagel-mind-cosmos-long-run-scoreboard]
 ---
 
 # 这套说法，能不能也解释它自己
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-理性的自反危机：如果认知能力是自然选择塑造的适应器，其设计目标是真值还是适应度？若为后者，我们凭什么信任包括进化论在内的一切理性产物（二 立论②；三 审计）。
+**原著论证依据**：Nagel讨论进化自然主义如何解释认知能力，以及适应性来源是否足以支撑我们对理论推理的信赖。他援引Plantinga的相关论证，并讨论进化解释可能削弱对某些认知能力的信心（第2章，pp.27–29；第4章，pp.83–89）。这是一项关于认知可靠性与自然主义自我理解的哲学论证。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：把这一论证迁移为“理论能否说明自身认知根据”的自反审计步骤，属于本项目的通用化设计，不是Nagel提出的普遍审计流程。
 
 ## I — 方法论骨架
 
 能解释一切的理论，先问它能不能解释自己凭什么被信。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿称自反论证是全书力量最强的部分，并指出任何全局理论都无法豁免自反审计（三 审计；五 流程③）。
+Nagel要求进化自然主义面对认知可靠性问题，但并未主张任何全局理论必然自我击败；他区分了感知、理论推理和规范判断的不同问题。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nagel-mind-cosmos-borrow-opponent-argument, cangjie-nag
 
 ## B — 边界
 
-自反不等于推翻：解析稿记录丹尼特式回应（真与适应可能相关）；故本卡只要求审计与调整（五 Q1 失效处）。
+自反质疑不自动构成反证。必须说明理论对哪种认知能力、哪种可靠性提出了什么解释，以及该解释为何削弱信赖；不得把局部困难扩展成所有认知均不可信。
 
 ### 使用纪律
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-nagel-mind-cosmos-borrow-opponent-argument, cangjie-nag
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
