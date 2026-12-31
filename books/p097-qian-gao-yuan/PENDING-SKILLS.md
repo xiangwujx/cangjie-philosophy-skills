@@ -4,7 +4,7 @@
 
 ## 1. 皇家科学与游牧科学
 - 原旧卡：`cangjie-deleuze-plateau-two-sciences-check`
-- 原文位置：第12高原“1227 – Traité de nomadologie : la machine de guerre”，起始p.434；重点核验“Mineur et majeur : les sciences mineures”“La pensée, l’État et la nomadologie”。
+- 原文位置：第12高原“1227 – Traité de nomadologie : la machine de guerre”，pp.434–527；目录列出“Les deux pôles de l’État”“Irréductibilité et extériorité de la machine de guerre”“Mineur et majeur : les sciences mineures”“La pensée, l’État et la nomadologie”“machine de guerre et espace nomade”“espace lisse, espace strié, espace troué”。
 - 核验重点：
   - 区分科学模式与国家装置的关系，不能简化成“理论/实践”或“中心/地方”。
   - 游牧科学不能被等同于民间经验、反理论或天然正确。
@@ -13,7 +13,7 @@
 
 ## 2. 战争机器与国家装置
 - 原旧卡：`cangjie-deleuze-plateau-decision-without-center`
-- 原文位置：第12高原“Traité de nomadologie : la machine de guerre”，pp.434–527；第13高原“Appareil de capture”，pp.528–591。
+- 原文位置：第12高原“Traité de nomadologie : la machine de guerre”，pp.434–527；第13高原“Appareil de capture”，pp.528–591。第13高原目录涉及国家、城市、交换与库存、土地所有权/租金、税收、公共工程/利润、资本主义与国家、服从与奴役、公理系统。
 - 核验重点：
   - 战争机器的外在性不能简单等同于去中心化决策或民主组织。
   - 分析战争机器与国家装置的复杂关系、国家捕获机制、游牧空间和战争本身之间的张力。
@@ -24,16 +24,19 @@
 
 ### 3. 光滑空间与条纹空间
 - 原文位置：第14高原“1440 – Le lisse et le strié”，p.592起；第12高原也列出光滑、条纹和孔洞空间。
+- 原文目录：第14高原pp.592–625，分别从纺织、音乐、海洋、数学、物理和游牧艺术模型讨论。
 - 评估重点：空间如何被路线、点位、测量、速度、材料和移动方式组织；避免简化为“灵活/僵化”或“自由/控制”二分。
 - 可能用途：工程空间、物流、组织流程和数字平台的空间组织分析。
 
 ### 4. 微观政治与分节
 - 原文位置：第9高原“1933 – Micropolitique et segmentarité”，p.253起。
+- 原文目录：第9高原pp.253–283，涉及分子/分子群、法西斯主义、线与流、权力中心、三条线及其危险。
 - 评估重点：分子/分子群、三条线、权力中心、微观法西斯主义及每条线的危险。
 - 可能用途：识别组织和群体中的微观权力、分节与风险；不得把“分子”简化为小规模或个人层面。
 
 ### 5. 节奏与领土（ritournelle）
 - 原文位置：第11高原“1837 – De la ritournelle”，p.381起。
+- 原文目录：第11高原pp.381–433，涉及环境与节奏、标记与领土、表达与风格、领土性、组装与互组装、音乐。
 - 评估重点：节奏、环境、领土标记、表达和组装关系；分析重复如何建立领土，也如何打开通向外部的路径。
 - 可能用途：习惯、仪式、音乐、团队节律和空间秩序分析；是否形成独立Skill待原文判断。
 
