@@ -1,7 +1,7 @@
 ---
 name: cangjie-nietzsche-zarathustra-teacher-irony-audit
 description: |
-  当你提出一套主张、办一场培训、推行一项做法，周围全是赞同声时使用：主动安排一次「反例会」——请最认同的人提三条反对，并当场写下你会修改哪一条；判据是「反例三条＋修改承诺」。适用于宣讲、培训、改革试点、写文章、带团队。不适用于应急指挥与安全执行（须服从）。英文触发： let the believer test the teaching.
+  当教师、管理者或意见领袖周围只剩赞美和追随时使用：检查追随者能否质疑、独立行动，领导者能否识别崇拜和自我神化。适用于教学、团队和社群治理；不适用于必须遵守指挥链的紧急行动。英文触发: can the teacher be challenged without retaliation?
 source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
 source_chapter: Teil I: Von der schenkenden Tugend §3；Teil IV: Der höhere Mensch, Das Eselsfest, Das Zeichen
 method_origin: project_level_teacher_feedback_and_irony_audit
@@ -16,17 +16,17 @@ related_skills: [cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche
 
 ## R — 原文 / 原著方法论资源
 
-一个思想是否成熟，不只看它能否吸引追随者，还看它能否承受追随者的误解、崇拜和残缺实践；第四部让高人进入洞穴，迫使查拉图斯特拉面对自己的教导可能产生的新依赖与表演——反讽成为体系自我审查的形式（3·6）。
+第四部《高人》《驴节》写出高人聚集于查拉图斯特拉洞穴、仍然寻求崇拜对象并举行驴节的情形；《征兆》中查拉图斯特拉判断他们还不是自己的真正同伴，随后离开洞穴。把这些情节转为教师权威审计，是项目级教育工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-没人反对，可能是没人敢。
+追随关系是否健康，要看异议能否安全表达，教师是否允许学习者独立。
 
 ## A1 — 原著中的应用
 
-解析稿在应用栏要求「定期让最认同自己的人提出反例，观察理念是否允许被修正」，并注明反讽不是免错机制（3·6）。
+第四部高人群像和驴节为权威崇拜、追随者依赖提供叙事案例；反例邀请与回应记录是项目级反馈工具。
 
 ## A2 — 触发场景
 
@@ -34,12 +34,12 @@ related_skills: [cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche
 
 ## E — 可执行步骤
 
-1. 写下你的主张（一句）
-2. 选三位最认同的人
-3. 请他们各提一条反例或失败情形
-4. 记录三条反例，不辩解
-5. 选一条作出修改并公开说明
-6. 三周后回看：修改是否被执行
+1. 列出团队/课堂最近的赞美、服从和异议场景。
+2. 邀请成员提出有证据的反例、替代解释或不同方案。
+3. 记录领导者的回应：追问证据、修正观点，还是惩罚异议？
+4. 检查制度是否保护合理质疑者，是否存在报复风险。
+5. 公开说明哪些意见改变了决策，哪些未采纳及其理由。
+6. 定期复测：成员是否能在不受惩罚的情况下提出不同意见。
 
 **预期产出**：主张、反例三条、修改承诺、回看记录。
 
@@ -47,13 +47,13 @@ related_skills: [cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche
 
 ## B — 边界
 
-反讽不是免错机制：解析稿明示仍需明确的伦理与事实判断（3·6 边界）。
+不能强迫成员公开反对领导者，也不能把批评活动变成忠诚测试。须提供安全渠道，并对异议作实质回应。
 
 ### 使用纪律
 
-- R 段为解析稿对 3·6 的转述。
-- 反例须由认同者提。
-- 须公开修改。
+- R段依据第四部《高人》《驴节》《征兆》；教师审计流程为项目级工具。
+- 不把戏剧人物直接等同现实教师或管理者。
+- 异议渠道必须安全，不能变成忠诚测试。
 
 ## 相关 Skills
 
@@ -63,8 +63,8 @@ related_skills: [cangjie-nietzsche-zarathustra-gift-not-hoard, cangjie-nietzsche
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：弗里德里希·尼采《查拉图斯特拉如是说》（解析稿：弗里德里希·尼采《查拉图斯特拉如是说》Y.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：第四部《高人》《驴节》《征兆》。
+- **V2 可执行性**：含异议收集、回应记录、规则复核。
+- **V3 边界审查**：项目级反馈工具；异议渠道须安全。
+- **底本**：Nietzsche Source eKGWB Za-IV。
+- **蒸馏日期**：2026-12-31。
