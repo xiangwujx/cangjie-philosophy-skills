@@ -3,26 +3,27 @@ name: cangjie-nagel-mind-cosmos-borrow-opponent-argument
 description: |
   当你要检验自己阵营的立场，却只听到同温层的赞同声时使用：借论证——把对立阵营最强的论证拿来做自检（结构相同即可），看自己这边能不能过；判据是「借来的论证＋自检结论」。适用于学术写作、辩论准备、方案压力测试、组织自查。不适用于必须统一口径的对外宣传（按口径）。英文触发： borrow the enemy's best argument.
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 三 审计；五 Q1
-tags: [nagel, argument, cangjie]
+source_chapter: 第2章《Antireductionism and the Natural Order》，pp.27–29；Plantinga相关论证见p.27注
+tags: [nagel, argument, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-mind-cosmos-long-run-scoreboard, cangjie-nagel-mind-cosmos-not-anti-science]
 ---
 
 # 借对手最强的论证，来查自己这一边
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-这个论证与普兰丁格的「进化反自然主义论证」结构相同而阵营相反——无神论版本的神学论证，敌方阵营的自爆装置（三 审计；二 立论②）。
+**原著论证依据**：Nagel明确讨论Plantinga关于进化解释与认知信赖的论证，并表示在一定范围内赞同其担忧；他随后分析进化自然主义对理论理性和规范能力的影响（第2章，pp.27–29）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：把对手的强论证改写为针对自身立场的压力测试，是本项目设计的论证审查工具。Nagel引用和讨论Plantinga，并不等于他提出了“借对手最强论证”的通用方法。
 
 ## I — 方法论骨架
 
 对手的火力，用来试自己的墙最有效。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿以此说明该论证的力量：任何全局理论都无法豁免自反审计（三 审计）。
+原著提供了Nagel对Plantinga论证的引用、讨论和部分认同这一实例；它不能证明卡片中的六步对抗性自检流程出自Nagel。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-m
 
 ## B — 边界
 
-借来的论证未必适用：解析稿指两者结构同而阵营反；故本卡要求改写后再用（三 审计）。
+借用对手论证前，必须检查其前提、论域和结论是否适用于当前问题。Nagel与Plantinga的关系是具体哲学论证中的讨论，不应泛化成任何对手论证都可直接移植。
 
 ### 使用纪律
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-m
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
