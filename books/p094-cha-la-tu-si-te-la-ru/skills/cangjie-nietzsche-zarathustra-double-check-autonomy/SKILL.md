@@ -7,7 +7,7 @@ source_chapter: Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Kant: 
 method_origin: project_level_cross_author_synthesis_Nietzsche_and_Kant
 evidence_level: primary_text_verified_via_Nietzsche_and_Kant_original_texts
 text_layer: project_tool
-source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
+source_analysis: 旧解析稿未在当前Library检出；尼采部分依据Nietzsche Source eKGWB第二部原文，康德部分依据《道德形而上学奠基》Akademie-Ausgabe AA IV, 421–424、429；双检为项目级跨作者综合。
 tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsche-zarathustra-past-three-sentences, cangjie-nietzsche-zarathustra-type-not-caste]
 ---
