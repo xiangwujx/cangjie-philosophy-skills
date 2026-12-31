@@ -469,3 +469,30 @@ Mishliborsky进一步提出批判：斯内尔在强调希腊历史特殊性的�
 目前证据支持把第十四章作为项目级“历史进步叙事与评价尺度审查”的关键案例：区分作者对现代人文主义危机的历史描述、对希腊传统价值的辩护，以及关于欧洲思想起源的实质主张。该章没有提供一套可独立提炼的操作步骤，因此不新增作者方法Skill；相关批判工具继续标注为项目级工具。
 
 来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), pp. 69–70, esp. notes 203–206; quoting Bruno Snell, “Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen,” in *Die Entdeckung des Geistes*, pp. 231–243, esp. pp. 238–239. Open-access PDF: https://unglueit-files.s3.amazonaws.com/ebf/1be7359158394862a759a15342cd540d.pdf
+
+
+## 31. 第八章“人类知识与神的知识”：章节来源与原始发表史核验
+
+已核实德文第九版（2011）第八章题为“Menschliches und göttliches Wissen”，页码127–138。该章并非仅为本书编排时临时写成：PhilPapers书目记录显示，斯内尔另有同题研究“Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern”，收入Georg Misch七十寿辰纪念文集（1948年原始文集，后于2005年重新出版），页264–280。哥廷根州立与大学图书馆关于该纪念文集的档案目录进一步确认，斯内尔该文在1948年文集手稿/印本中的位置为第262–278页。由此可确认第八章与斯内尔1948年独立论文存在直接文本谱系关系；后续应将1948年论文与2011年第九版第八章逐段对照，检查收入本书时是否有修订、删节或增补。
+
+目前可定位的材料还不足以恢复第八章的完整论证。其核心问题可谨慎界定为早期希腊诗人与思想家如何区分人类知识和神的知识，但不能仅凭章名或后世对《伊利亚特》缪斯祈请段的解释，就把“知识以亲历/在场为基础”等观点全部归于斯内尔本章。暂不提炼新Skill，不将一般希腊认识论讨论混同于作者原文。
+
+来源：Bruno Snell, “Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern,” in *Eine »Andere« Hermeneutik: Georg Misch zum 70. Geburtstag—Festschrift aus dem Jahr 1948*, ed. Michael Weingarten (Bielefeld: transcript, 2005), pp. 264–280; SUB Göttingen, archival description of the 1948 Festschrift manuscript, listing Snell’s contribution at pp. 262–278. Chapter in *Die Entdeckung des Geistes*, 9th ed. (2011), pp. 127–138.
+
+## 32. 第九章“历史意识的产生”：原文引句与神话过去/历史过去的区分
+
+已找到对斯内尔第九章“Zur Entstehung des geschichtlichen Bewußtseins”（2011年第九版pp. 139–150）的多项可定位引文。Mishliborsky 2024年研究的书目及正文确认该章页码范围，并把它放入斯内尔关于早期希腊自我意识、文学语言和历史意识生成的整体研究中。另有关于赫西俄德历史观的学术研究直接引用斯内尔1955年第三版第204、214页：斯内尔指出，荷马叙述的过去与歌者当下之间保持“神话性而非历史性”的关系；过去英雄与事件作为理解当下行动的典范，而非用于解释歌者自身所处的历史情境。赫西俄德开始尝试统摄过去与未来，但其叙述仍因过去与当下之间的关系方式而属于神话。
+
+### 可确认的论证方向
+
+斯内尔此处不是简单以“是否记载真实事件”区分神话与历史，而是考察过去如何与叙述者/听众的当下发生关系：过去是否被视为与当下相隔、具有自身光辉的典范世界，还是被纳入对现实处境的因果解释与时间定位。赫西俄德对时间序列的统摄显示转变正在发生，却不能仅因出现过去—现在—未来的次序就断言成熟历史意识已经形成。
+
+### 方法归属与证据边界
+
+“区分过去叙事与当下的关系方式，并结合时间结构、解释功能和文本语境判断历史意识”可作为第九章的候选分析线索；目前尚未直接取得该章完整正文，且核心引文由后世研究者转引自1955年第三版，故不新增作者方法Skill，也不将本项目整理出的步骤冒充斯内尔明示的方法。后续应优先取得2011年第九版第139–150页或早期版本对应文本，核对上述引文在第九章中的上下文及论证推进。
+
+来源：Bruno Snell, “Zur Entstehung des geschichtlichen Bewußtseins,” in *Die Entdeckung des Geistes*, 3rd ed. (Hamburg, 1955), pp. 139–150, esp. pp. 204, 214 (as quoted in secondary study on Hesiod and cyclical time); Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), bibliography and discussion; chapter pagination confirmed by 9th-edition contents (2011), pp. 139–150.
+
+## 33. 版本编号与译本章节编号的校正
+
+P085后续审计统一以德文第九版（2011）目录的十八章编号为主。英文1953年译本的章节编排、标题和章节数量与德文后期版本并不完全对应；例如德文第八章“人类知识与神的知识”和第九章“历史意识的产生”，在英文译本目录中并不保持相同章号。此前若依据英文译本目录称“第八/第九章”，必须回到德文目录核对，不可仅按英文译本序号映射。当前继续处理的第八、九章，均指德文第九版的第八、九章。
