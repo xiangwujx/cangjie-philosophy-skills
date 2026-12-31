@@ -1,7 +1,7 @@
 ---
 name: cangjie-barrette-inquiry-interested-disinterested
 description: |
-  当研究既受实际用途牵引，又声称追求事物本身时使用：辨认实践兴趣如何影响问题选择、证据取舍和结论表达，并区分实践性探究、暂时悬置直接利害的无兴趣探究，以及两者混合的情形。适用于学术研究、企业委托、政策咨询与研究伦理复盘。不把无兴趣等同于冷漠或道德优越。英文触发： distinguish interested from disinterested inquiry.
+  当研究既受实际用途牵引，又声称追求事物本身时使用：辨认实践兴趣如何影响问题选择、证据取舍和结论表达，并区分实践性探究、从直接实践利益和关切中抽离的无兴趣探究，以及两者交织的情形。适用于学术研究、企业委托、政策咨询与研究伦理复盘。不把无兴趣等同于冷漠或道德优越。英文触发： distinguish interested from disinterested inquiry.
 source_book: Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl (2026)
 source_chapter: Chapter 3, The Genesis of Inquiry, pp. 75–112
 method_type: source_derived_conceptual_application
@@ -22,7 +22,7 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 
 ## I — 方法论骨架
 
-实践兴趣可以启动探究，但也可能影响问题选择、证据取舍和结论表达。无兴趣探究并非毫无动机或冷漠，而是暂时不让直接用途决定答案，转向对事物本身及其关系的规定。
+实践兴趣可以启动探究，但也可能影响问题选择、证据取舍和结论表达。无兴趣探究并非毫无动机或冷漠，而是在探究态度上从直接实践利益和关切中抽离，转向对事物本身及其关系的规定。
 
 ## A1 — 概念区分
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 
 1. 写下研究问题、预期用途和主要利益相关者。
 2. 列出研究启动时的实践关切：要解决什么问题、服务谁、影响哪些决定。
-3. 区分“实践利益暂时退出”与“研究者没有任何动机”：说明研究者是否把直接用途从当前规定任务中悬置。
+3. 区分“从直接实践利益和关切中抽离”与“研究者没有任何动机”：说明研究者在当前探究中如何处理直接用途要求。此处“悬置”是项目级操作化，不将其说成作者摘要给出的标准程序。
 4. 说明哪些结论必须由证据决定，即使它们不利于委托方或研究者预期。
 5. 检查实践关切是否影响了样本、方法、证据纳入和结果表达。
 6. 判断当前探究属于实践性、无兴趣或混合形态，并说明依据。
@@ -56,7 +56,7 @@ related_skills: [cangjie-barrette-inquiry-effort-of-questioning, cangjie-barrett
 
 ## B — 边界
 
-- 无兴趣探究不是无目的、无情感或没有任何价值取向。
+- 无兴趣探究不是无目的、无情感或没有任何价值取向；作者摘要支持的是从实践利益和直接关切中抽离，不宜未经正文核验便额外加上固定的时间限定。
 - 实践性探究并非天然低劣；应用研究也可以在证据和结论上保持独立。
 - 不能以“我愿意研究无用的问题”作为无兴趣的唯一判据。
 - 混合动机很常见；区分的目的在于识别影响机制，不是给研究者贴道德标签。
