@@ -1514,3 +1514,48 @@ Skill应把“作者身份/署名”降为自我呈现的一个指标，加入�
 1953年英译本第六章作者正文全文OCR可读（pp.113–135）；后期德文第七章尚未逐字校勘。涉及古希腊剧作、引文和词义时，须回看扫描页图像和可靠校勘本。
 
 来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.6, “Aristophanes and Aesthetic Criticism,” pp.113–135; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. VII, pp.111–126.
+
+
+## 76. 1953年英译本全文范围审计：13章作者文本均可读取，后期德文增补章节仍缺
+
+### 1. 文本身份
+
+Internet Archive馆藏 discoveryofmindg00sneluoft 提供1953年T. G. Rosenmeyer英译本 *The Discovery of the Mind: The Greek Origins of European Thought* 的完整扫描和OCR文本。译者说明指出，译本以1948年德文第二版为基础，并额外收入斯内尔本人提交的“Human Knowledge and Divine Knowledge”手稿作为英译本第七章。该馆藏文本现已对全书13章完成章节定位和逐章内容核验。
+
+### 2. 1953年英译本与后期德文版的章节映射
+
+| 1953年英译本 | 书内页码 | 后期德文版（2011年第九版） | 对照状态 |
+|---|---:|---|---|
+| Ch.1 Homer's View of Man | pp.1–22 | I. Die Auffassung des Menschen bei Homer | 早期正文可读，后期版待逐字校勘 |
+| Ch.2 The Olympian Gods | pp.23–42 | II. Der Glaube an die olympischen Götter | 早期正文可读，后期版待逐字校勘 |
+| Ch.3 The Rise of the Individual in the Early Greek Lyric | pp.43–70 | IV. Das Erwachen der Persönlichkeit in der frühgriechischen Lyrik | 早期正文可读，后期版待逐字校勘 |
+| Ch.4 Pindar's Hymn to Zeus | pp.71–90 | V. Pindars Hymnos auf Zeus | 早期正文可读，后期版待逐字校勘 |
+| Ch.5 Myth and Reality in Greek Tragedy | pp.91–112 | VI. Mythos und Wirklichkeit in der griechischen Tragödie | 早期正文可读，后期版待逐字校勘 |
+| Ch.6 Aristophanes and Aesthetic Criticism | pp.113–135 | VII. Aristophanes und die Ästhetik | 早期正文可读，后期版待逐字校勘 |
+| Ch.7 Human Knowledge and Divine Knowledge Among the Early Greeks | pp.136–152 | VIII. Menschliches und göttliches Wissen | 斯内尔提交手稿的早期英译全文可读，后期版待逐字校勘 |
+| Ch.8 The Call to Virtue: A Brief Chapter from Greek Ethics | pp.153–190 | X. Mahnung zur Tugend | 早期正文可读，后期版待逐字校勘 |
+| Ch.9 From Myth to Logic: The Role of the Comparison | pp.191–225 | XI. Gleichnis, Vergleich, Metapher, Analogie | 早期正文可读，后期版待逐字校勘 |
+| Ch.10 The Origin of Scientific Thought | pp.226–245 | XII. Die naturwissenschaftliche Begriffsbildung im Griechischen | 早期正文可读，后期版待逐字校勘 |
+| Ch.11 The Discovery of Humanitas, and Our Attitude Toward the Greeks | pp.246–263 | XIV. Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen | 早期正文可读，后期版待逐字校勘 |
+| Ch.12 Art and Play in Callimachus | pp.264–280 | XV. Über das Spielerische bei Kallimachos | 早期正文可读，后期版待逐字校勘 |
+| Ch.13 Arcadia: The Discovery of a Spiritual Landscape | pp.281–307 | XVI. Arkadien. Die Entdeckung einer geistigen Landschaft | 早期正文可读，后期版待逐字校勘 |
+
+### 3. 1953年英译本未包含的后期德文篇章
+
+2011年第九版目录还包含1953年英译本没有对应章节的内容：
+- III. Die Welt der Götter bei Hesiod；
+- IX. Zur Entstehung des geschichtlichen Bewußtseins；
+- XIII. Das Symbol des Weges；
+- XVII. Theorie und Praxis；
+- XVIII. Nachwort 1974。
+
+这些章节不能从1953年译本中假定已被覆盖；必须另找相应德文独立论文、演说、后记或后期版原文。部分内容已有独立作者文本或二级引文（如1951年理论与实践演说、1974年后记），但不等于已取得后期书中对应章节全文。
+
+### 4. 当前整体证据结论
+
+- 1953年英译本的13章作者文本均已通过Internet Archive完整OCR定位和逐章审读；其中第七章译者说明明确确认来自斯内尔亲自提交的手稿，其余章节按1948年第二版基础译出。
+- 1953年英译本是早期文本证据，不是1975年第四版或2011年第九版的替代品；1953与后期德文的章节编号、页码和措辞均不可混用。
+- 当前可以完成13个对应章节的作者论证审计，并以作者原文修订已有Skill；但尚不能宣称后期定型版全文核验完成。
+- 后续工作重点从“寻找1953年早期译文”转为：取得1975/2011年德文定型版或2025年中文全译本，逐项比对新增章节、增删内容、术语和论证变化；优先补齐德文III、IX、XIII、XVII、XVIII。
+
+来源：Bruno Snell, *The Discovery of the Mind: The Greek Origins of European Thought*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), translator’s note p.v, contents and chs.1–13; Internet Archive item discoveryofmindg00sneluoft, full scan/OCR. Later German chapter mapping from *Die Entdeckung des Geistes*, 9th ed. (2011), contents and individual chapter page ranges.
