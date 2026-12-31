@@ -106,7 +106,7 @@ Mishliborsky 2024年专著直接引述第十四章第238–239页，确认斯内
 
 ## 第八章新增核验线索
 
-第八章“Menschliches und göttliches Wissen”（2011年第九版pp. 127–138）可追溯至斯内尔1948年独立论文“Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern”，该文收入Georg Misch七十寿辰纪念文集。哥廷根大学图书馆档案目录确认其在1948年文集中的位置。下一步应对照1948年论文与2011年本书章节，检查修订与删节；当前尚不足以恢复完整论证，不新增Skill。
+第八章“Menschliches und göttliches Wissen”（2011年第九版pp.127–138）可追溯至斯内尔同题论文。该文原属1948年Georg Misch七十寿辰纪念文集校样（未于1948年正式出版），档案校样页码262–278；2005年随纪念文集正式出版，页码264–280，2025年再版仍列pp.264–280。2011年本书章节与该论文尚未逐段校勘。
 
 ## 第九章新增核验线索
 
@@ -123,7 +123,7 @@ Carrasco Meza 2010年论文直接引用斯内尔1955年第三版第八章相关�
 
 ## 第十六章原始论文全文取得
 
-斯内尔“Arkadien, die Entdeckung einer geistigen Landschaft”1944年原始论文（*Antike und Abendland* 1, pp. 26–41）已找到De Gruyter全文HTML。作者追踪波利比乌斯、忒奥克里托斯与维吉尔之间的材料转化，区分地理阿卡迪亚与文学建构的精神景观。此证据补强现有“文学接受链与跨时代比较”Skill，不新增卡片。
+斯内尔“Arkadien, die Entdeckung einer geistigen Landschaft”1944年原始论文的出版页及可检索片段已定位，但De Gruyter正文访问受限，项目端尚未取得完整可校验正文。此前对全文可得性的表述以第十六章“原始论文访问状态更正”为准。
 
 
 ## 第十一章补充：比喻理论及其发展论前提
