@@ -267,3 +267,18 @@ Crofts梳理了Williams、Knox、Gaskin、Pelliccia等对Snell词汇方法的批
 因此，当前采用更有力的版本判断：**1953年英译本以1948年第二版为底本，并有增收文章；不能再称它依据1946年首版。** 陈郁忠2026年论文注释中的首版说法作为一处文献误差保留记录，不继续并列为等强度选项。
 
 本次核验进一步确认：第一章公开节选可用于直接提炼1948年第二版中作者的语文学方法，但仍不能代表1975年第四版/2011年第九版的完整章节与增补内容。
+
+
+## 17. 第三章“早期希腊抒情诗中个体的兴起”原文转引
+
+本轮取得Charles David Legere博士论文 *Reading Close Reading: Twentieth-Century Criticism, Twenty-First-Century Poetry*（UC Berkeley, 2011）全文。其第71页（PDF文本行3645–3653）直接转引Snell第三章第44页，讨论史诗与抒情诗中“作品背后的人”的呈现差异：
+
+- 荷马的身份问题持续存在；
+- 抒情诗人报出自己的名字；
+- 抒情诗人谈论自己，并逐渐成为可辨认的人格形象。
+
+Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异承载了个体意识出现的历史变化。此处必须区分Snell的直接引文与Legere的二级概括；不能把Legere对Snell历史叙事的批评性重述当成作者原话。
+
+据此新增暂定Skill `cangjie-snell-genre-comparison-of-self-presentation`，操作链为“体裁限定—自我呈现标记—跨体裁对照—历史条件—心理史推论限度”。其证据等级为“原文转引”，尚未取得第三章全文，暂不视为后期定型版方法核验通过。
+
+参考：Charles David Legere, *Reading Close Reading: Twentieth-Century Criticism, Twenty-First-Century Poetry* (PhD diss., University of California, Berkeley, 2011), p. 71 (PDF text lines 3645–3653), https://escholarship.org/content/qt43d0f8dp/qt43d0f8dp.pdf
