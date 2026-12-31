@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 3.2 论点五限制；8.3 选题五；4.4 存疑
 tags: [snell, history, cangjie]
-related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-elite-corpus-bias]
+related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-elite-corpus-bias]
 ---
 
 # 跨几百年的连线，中间那段靠什么撑
@@ -57,7 +57,7 @@ psyche 从气息到不朽灵魂的演变中间有数百年的空白（俄耳甫�
 ## 相关 Skills
 
 - `cangjie-snell-discovery-teleology-audit`
-- `cangjie-snell-discovery-negative-evidence-strength`
+- `cangjie-snell-discovery-word-absence-five-check`
 - `cangjie-snell-discovery-elite-corpus-bias`
 
 ## 审计信息
