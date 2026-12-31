@@ -722,3 +722,62 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 12张卡均有一定实用价值，但不能因此都归类为“Thomas Nagel作者方法Skill”。
 - 当前较稳妥的做法是：将A类保留为“作者论证支撑的项目操作化Skill”；B类视后续逐章原文核验结果决定是否保留为“受Nagel启发的项目工具”；C类原则上从作者方法Skill中移出，改归P109阅读/研究/写作项目工具。
 - 这属于来源归属重分类建议，尚未写回或删除任何卡片。待SY.md原始解析稿取得、与2023年OUP章节和作者初刊逐段比对后，再完成最终改写。
+
+
+## 二十、2026-12-31继续核验：原文直接证据与12卡归属修订
+
+### 20.1 新确认的一手文本
+
+1. 再次直接读取PagePlace分销商提供的OUP版权样读PDF，确认其版权页、OUP 2023 DOI、致谢页及第一章连续正文pp.1–8。可直接核验：
+   - pp.1–2：分析哲学对语言的关注、精确分析、概念清晰、论证与反论证，以及避免理论过度简化；
+   - pp.2–4：反科学主义，物理科学解释的适用范围，以及主观经验不能被行为或神经系统功能描述穷尽；
+   - pp.5–7：个人视角与客观视角、agent-neutral与agent-relative理由、个人特殊责任；
+   - p.7：公共制度与个人道德的分工，Nagel明确说公共制度在承认人人平等重要性方面应承担更大角色，而个人道德应允许人们在不伤害他人的前提下追求自己的生活道路；
+   - p.8：哲学进步是深化问题理解，不一定是最终解决问题。
+   - 正文入口：https://api.pageplace.de/preview/DT0400.9780197681688_A47749555/preview-9780197681688_A47749555.pdf
+2. 第16章早期初刊已直接读取《The New Republic》正式页面全文。页面显示日期2013-11-02；OUP致谢页和Nagel NYU CV均记2013-11-11。保留网页日期与书目日期两条记录，不擅自统一。
+   - https://newrepublic.com/article/115279/joshua-greenes-moral-tribes-reviewed-thomas-nagel
+3. Nagel NYU官方CV再次确认：
+   - 第4章对应TLS 2010-06-04，评论Mark Johnston, *Surviving Death*；
+   - 第21章对应TLS 2011-08-12，评论Barry Stroud, *Engagement and Metaphysical Dissatisfaction*；
+   - 第13章对应Nagel与Liam Murphy合著的Boston Globe文章“Tax Travesties”，2003-01-26；
+   - 第8章对应评论William MacAskill与Peter Singer著作的TLS书评。
+   - https://its.law.nyu.edu/facultyprofiles/index.cfm?fuseaction=profile.full_cv&personid=20156
+4. 第8章TLS文章题名由William MacAskill官网确认是“Better Ways to Help”，官网记2015-11-18；OUP致谢列2015-11-20。两日期分别保留。
+   - https://www.williammacaskill.com/media-coverage
+5. 第21章TLS文章题名由2018年《Klesis》学术论文确认是“Rain, Figaro and Metaphysics”，论文注释列2011-08-23；OUP致谢和Nagel CV列2011-08-12。两日期尚无法解释。
+   - https://revue-klesis.org/pdf/Klesis-41-Nagel-13-Olivier-Waymel-pensee-metaphysique-Thomas-Nagel-lecture-l-esprit-et-le-cosmos.pdf
+6. 第13章Boston Globe文章的作者、标题、日期和H1版页码由NYU Law官方刊物再次确认；同期邮件列表和博客保存了较长正文，但原报全文仍未取得。
+   - https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
+   - https://groups.io/g/waylanddems/topics?after=1046258361000000000&page=826
+   - https://brothersjuddblog.com/archives/2003/01/
+
+### 20.2 五章原文追踪状态更新
+
+| 书内章 | 结果 |
+|---|---|
+| 第4章 Can We Survive? | 初刊身份和评论对象已确认；TLS正式全文未取得。 |
+| 第8章 Effective Altruism | 初刊题名“Better Ways to Help”已确认；TLS正式全文未取得。 |
+| 第13章 The Illusion of Tax Fairness | 初刊题名“Tax Travesties”、两位作者和H1版信息已确认；同期转载正文可读，Boston Globe原报全文未取得。 |
+| 第19章 The Core of Mind and Cosmos | NYT原站全文仍未直接读取；完整转载文本可读，不能计为原站全文。 |
+| 第21章 Is Metaphysics Possible? | 初刊题名“Rain, Figaro and Metaphysics”已确认；TLS正式全文未取得，日期差异待核。 |
+
+### 20.3 12张Skill逐项归属审计补充
+
+第一章直接正文与第16章初刊全文支持以下进一步区分：
+
+- rights-vs-total：Nagel的核心哲学论证有直接依据；三栏清单、触碰项处置和补偿步骤是项目工具。
+- ethics-not-neuroscience：第16章直接支持经验道德心理学不能代替规范伦理判断；两栏拆分和识别推理跳步是项目工具。
+- institutions-over-virtue：第一章p.7支持公共制度与个人道德的分工，但不能支持“制度普遍优于德性”或“防集体之恶不靠好人”的普遍命题；必须收窄。
+- admit-conceptual-gap：第一章pp.3–4支持心身问题尚无充分理论解释、需要长期研究；当前尚未找到Nagel提出“承认我们目前没有概念”的原句。
+- clarity-not-simplify：第一章pp.1–2支持概念清晰、精确分析和反对过度简化；“复杂留给自己、清楚交给读者”的操作流程不是Nagel明示方法。
+- tech-tool-for-life-questions：第一章支持分析哲学方法可用于人生、伦理、政治与生死问题；跨专业迁移步骤属于项目工具。
+- 其余六张卡仍按上一轮暂定分类处理；尤其review-five-steps、extract-position、short-format-forces-claim、essays-need-companion、quote-with-argument、situation-enters-judgment，不得在没有新增原文证据时归为Nagel作者方法。
+
+详细逐卡记录见：books/p109-fen-xi-zhe-xue-yu-ren/audits/12-skill-source-attribution-audit.md
+
+### 20.4 执行状态
+
+- 本次只增加来源与归属审计记录，没有删除、迁移或改写12张Skill卡。
+- 五章原文追踪未完成，不能结案。
+- 12张卡逐张核验仍在进行；本节为阶段性证据增补，不替代逐张最终裁决。
