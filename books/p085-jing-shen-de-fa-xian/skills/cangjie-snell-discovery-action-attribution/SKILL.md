@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-action-attribution
 description: |
   当你要判断一段描述背后把责任放在谁身上（复盘报告、新闻、判决书、自传、孩子的说法）时使用：看句子的主语与动词——人作主语（主动）、情感或外力作主语（发生）、被动式与使役式各占多少；判据是「主语统计＋一句归责结构判定」。适用于读材料、审复盘、辨话术、分析叙事。不适用于纯技术记录（按事实）。英文触发： who is the subject of the sentence?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 4.1 模型二；3.2 论点二、四
 tags: [snell, language, cangjie]
 related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-genre-vs-mind, cangjie-snell-discovery-same-corpus-two-readings]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery
 
 # 看谁作主语：是他做的，还是发生在他身上
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 荷马不说「我很愤怒」，而说「愤怒抓住了我」或「神把勇气吹进我的胸膛」；情感词常作主语，支配「抓住」「充满」「吹入」——句法即归责结构（3.2 论点二；4.1 模型二）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
