@@ -3,7 +3,7 @@ name: cangjie-deleuze-antioedipus-schizo-analysis-two-aspects
 description: |
   当分析被家庭化、心理化或纯符号化解释封闭时使用：先拆解把无意识固定为表达性表象的解释，再追踪欲望对历史—社会场域的无意识投资；判据是「被拆解的表达框架＋社会投资关系图」。适用于理论文本、组织与社会现象的结构分析；不用于个人临床诊断或治疗。英文触发： schizoanalysis, two aspects.
 source_book: 德勒兹·加塔利《反俄狄浦斯》
-source_chapter: Chapitre III, « Sauvages, barbares, civilisés », pp.196–200; Chapitre I, pp.129–130
+source_chapter: Chapitre III, « Sauvages, barbares, civilisés », pp.196–200; Chapitre I, pp.129–130, 134
 tags: [deleuze, schizoanalysis, social-investment, cangjie]
 related_skills: [cangjie-deleuze-antioedipus-desire-as-production, cangjie-deleuze-antioedipus-factory-not-theatre, cangjie-deleuze-antioedipus-reduction-formula-check]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-deleuze-antioedipus-desire-as-production, cangjie-deleu
 
 ## R — 原著方法论资源
 
-作者明确把分裂分析界定为两个方面：一是破坏无意识的伪表达形式；二是发现欲望对社会场域的无意识投资（法语底本p.196）。第四章前文又强调，分析无意识时应从意义追问转向使用与运作问题：机器如何连接、断开、结合，如何与社会机器发生关系（pp.129–130）。
+作者明确把分裂分析界定为两个方面：一是破坏无意识的伪表达形式；二是发现欲望对社会场域的无意识投资（法语底本p.196）。第一章还强调，分析无意识时应从意义追问转向使用与运作问题：机器如何连接、断开、结合，如何与社会机器发生关系（pp.129–130）。作者另在p.134区分“分裂化作为过程”与“精神分裂症患者作为临床实体”，这构成本卡临床边界的重要原文依据。
 
 以上为对法语原文的中文转述，不是逐字引文。
 
@@ -45,7 +45,7 @@ related_skills: [cangjie-deleuze-antioedipus-desire-as-production, cangjie-deleu
 
 ## B — 边界
 
-- “双重任务”是作者明示的分裂分析定义；六步流程、关系图和证据清单属于项目级操作化。
+- “双重任务”是作者明示的分裂分析定义；六步流程、关系图和证据清单属于项目级操作化。p.134关于过程与临床实体的区分只用于限定概念，不构成临床治疗建议。
 - Ndembu案例是作者论证中的具体材料，不可直接移植为跨文化诊疗标准。
 - 本卡不主张家庭因素无关，也不把社会结构作为万能解释。
 
