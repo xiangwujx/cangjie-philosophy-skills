@@ -38,7 +38,9 @@ eKGWB是数字批判版文本，不等同于逐页扫描影像；本轮利用其
 |---|---|---|
 | 第一部《查拉图斯特拉序言》§§1–10 | 先知角色、群众、门徒、超人与末人、桥梁/绳索意象 | voice-attribution；identity-as-transition；type-not-caste |
 | 第一部《三种变形》 | 骆驼、狮子、孩子；承担、否定、创造 | camel-lion-child-audit；symbol-as-relation |
+| 第一部《重力之灵》 | 重力、负担和价值压力的意象关系 | symbol-as-relation |
 | 第一部《赠予的德性》§3 | 教师要求弟子离开、反对和寻找自己；“永远只做学生”是对老师的坏报答 | gift-not-hoard；teacher-irony-audit |
+| 第四部《蜂蜜祭》 | 查拉图斯特拉的赠予/献出意象，作为赠予主题的叙事补充 | gift-not-hoard |
 | 第一部《千个目标》 | 价值设定及其历史性 | four-track-audit；type-not-caste |
 | 第二部《蜘蛛》 | 怨恨、平等话语和复仇心理 | double-check-autonomy；four-track-audit |
 | 第二部《自我克服》 | 价值创造、生命的服从与自我克服 | double-check-autonomy；four-track-audit |
