@@ -4,7 +4,8 @@ description: |
   当讨论被压成两个选项（要么全禁、要么全放；要么科学、要么迷信）时使用：查穷尽性——列出 A、B 各自定义，问是否存在既非 A 又非 B 的第三类；先搜第三道路再站队；判据是「二分表＋第三类候选」。适用于政策选项、路线争论、方案取舍、家庭决策。不适用于法定二选一的程序性表决（按程序）。英文触发： is the dichotomy exhaustive?
 source_book: 托马斯·内格尔《心灵与宇宙》
 source_chapter: 第2章《Antireductionism and the Natural Order》，pp.22–24；第3章《Consciousness》，pp.64–70
-tags: [nagel, decision, cangjie, project_transfer]
+tags: [nagel, decision, cangjie, project_transfer, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-not-anti-science, cangjie-nagel-mind-cosmos-missing-interface, cangjie-nagel-mind-cosmos-honesty-vs-delivery]
 ---
