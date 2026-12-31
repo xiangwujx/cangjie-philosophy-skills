@@ -3,7 +3,7 @@ name: cangjie-parfit-reasons-self-defeat-test
 description: |
   当一套理性或道德理论被质疑“按它行事反而导致更坏结果”时使用：先区分直接自败、间接自败与自隐，再查坏结果究竟来自理论所要求的行动，还是来自理论之外的事实；判据是“理论目标—遵循机制—结果因果链—分类结论”。适用于理论评估、规则设计和制度激励分析。不把一般的“人人照做”口号测试当作完整的帕菲特自败论证。
 source_book: Derek Parfit, Reasons and Persons (1984)
-source_chapter: Part I, Ch. 1 §§2–9, §10; Ch. 4 §§36–40; Ch. 5
+source_chapter: Part I, Ch. 1 §§2–10; Ch. 2 §§21–22; Ch. 4 §§36–40
 tags: [parfit, rationality, moral-theory, cangjie]
 related_skills: [cangjie-parfit-reasons-self-interest-self-defeat, cangjie-parfit-reasons-marginal-ledger]
 ---
