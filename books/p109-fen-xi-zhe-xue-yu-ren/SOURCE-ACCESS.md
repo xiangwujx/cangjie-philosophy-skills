@@ -1017,3 +1017,33 @@ https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
 ## 二十九、第4章全文搜索命中第三方上传副本的处理
 
 搜索索引命中Scribd用户上传的OUP 2023电子书副本，页面包含第4章pp.31–37 OCR文本。由于该文件为用户上传、非出版社或授权馆藏来源，不能作为正式原文底本，也不能以此证明已合法取得全文。本项目不将其纳入原文证据链。它仅提示第4章的内容检索词和页码线索；正式核验仍以OUP订阅版或TLS历史档案初刊影像为准。
+
+
+## 三十、第16章与第6章初刊全文的直接复核结果
+
+### 第16章：脑科学与道德判断
+
+正式初刊全文：
+- Thomas Nagel, “You Can't Learn About Morality from Brain Scans: The problem with moral psychology,” *The New Republic*, 2013-11-02。
+- https://newrepublic.com/article/115279/joshua-greenes-moral-tribes-reviewed-thomas-nagel
+- OUP 2023收入版改题为“The Cortex and the Trolley Problem”，pp.167–177。
+
+初刊正文直接区分经验心理学/神经科学关于道德判断成因的事实性解释，与伦理理论对规范问题的一阶探究；Nagel质疑Greene从进化和脑机制解释直接推导道德直觉没有客观规范权威，并追问功利主义自身的规范权威如何得到证明。
+
+此文可直接用于Skill 4的核心论证核验，也可用于Skill 5中“个体权利、特殊义务与功利主义总量最大化之间存在规范冲突”的核验。但“道德真理实在论”和完整的道德多元论仍需结合Nagel其他原文及OUP全书导论，不能把全部理论立场都压到这一篇书评上。
+
+### 第6章：个人德性与制度保障
+
+正式初刊全文：
+- Thomas Nagel, “A Gruesome Ghost Dance,” *The New York Review of Books*, 2017-09-28。
+- https://www.nybooks.com/articles/2017/09/28/theresienstadt-gruesome-ghost-dance/
+
+文章末尾直接论证：个人内在道德资源无法独自解决制度化集体权力的风险；正当法律程序等制度本身能够体现道德；自由民主制度及个人权利保障是抵御集体权力之恶的重要保护。
+
+这篇文章支持Skill 6的核心，但不支持“制度取代德性”或“任何情境下制度都优于个人德性”的普遍口号。Skill 6最终改写时须把个人道德与制度保障写成互补关系，并限定政治制度、公共权力和权利保障的适用场景。
+
+### 第16章标题异文
+
+- 2013初刊：You Can't Learn About Morality from Brain Scans: The problem with moral psychology。
+- 2023收入版：The Cortex and the Trolley Problem。
+- 两者为同一篇文章的不同版本标题，引用时按实际使用版本标注。
