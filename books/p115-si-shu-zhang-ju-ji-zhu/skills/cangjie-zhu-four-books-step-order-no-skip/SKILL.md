@@ -35,6 +35,7 @@ related_skills: [cangjie-zhu-four-books-gewu-to-penetration, cangjie-zhu-four-bo
 ## B — 边界
 
 - 八条目是《大学》的修养与治理论述结构，不是所有组织项目的通用流程。
+- 四书之间的阅读次第（《大学》→《论语》→《孟子》→《中庸》）见《朱子语类》卷十四《大学一·纲领》，属于跨书阅读安排，不等于本卡所说的《大学》八条目内部次序。
 - 不能把齐家、治国和平天下简单等同于现代行政层级。
 - 不能将先后关系理解为每个阶段完全结束后才可进入下一阶段；实践中可能反复往返。
 - 本卡的阶段检查表属于项目级操作化。
@@ -45,4 +46,5 @@ related_skills: [cangjie-zhu-four-books-gewu-to-penetration, cangjie-zhu-four-bo
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句
 - 四库本《大学章句》对照：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)/大學
 - 经传分章与补传版本边界：SOURCE-ACCESS.md第11—12节。
+- 四书跨书阅读次第另见《朱子语类》卷十四《大学一·纲领》：https://www.shidianguji.com/book/SK1308/chapter/1kg1sqp0rp82i
 - 修订日期：2026-12-31。
