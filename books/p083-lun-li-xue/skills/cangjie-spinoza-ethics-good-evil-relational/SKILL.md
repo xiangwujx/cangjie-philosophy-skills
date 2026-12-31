@@ -3,7 +3,7 @@ name: cangjie-spinoza-ethics-good-evil-relational
 description: |
   当某事被绝对地贴上“善”或“恶”的标签时使用：先说明评价所依据的人类自然范型，再判断该事对人的现实有用性、行动能力和理性共同生活产生什么影响；判据是「评价标准＋有用性证据＋条件化结论」。适用于伦理评价、政策分析和行为判断。不适用于把善恶化约为个人偏好或忽视他人利益。英文触发：evaluate good and evil through human usefulness and nature.
 source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
-source_chapter: Part IV, Preface; Def. 1–2; Prop. 8, 35–37
+source_chapter: Part IV, Preface; Def. 1–2; Prop. 8, 35–37, 66 (textual crux)
 method_origin: author_text_derived_with_project_operationalization
 tags: [spinoza, good, evil, ethics, cangjie]
 related_skills: [cangjie-spinoza-ethics-virtue-as-power, cangjie-spinoza-ethics-is-ought-gap]
