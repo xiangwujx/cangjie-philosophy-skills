@@ -4,7 +4,7 @@ description: |
   当社会病症被简单归咎于文化堕落或个人价值变化时，区分文化现代化与社会现代化，追查经济和行政系统的结构性压力是否被错误投射到文化领域。英文触发：distinguish cultural modernity from societal modernization.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “Cultural Modernity and Social Modernization”, English complete translation, pp. 42–44
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_social_diagnosis
 tags: [habermas, social-theory, diagnosis, cangjie]
 related_skills: [cangjie-habermas-modernity-three-validity-spheres, cangjie-habermas-modernity-lifeworld-reconnection]
