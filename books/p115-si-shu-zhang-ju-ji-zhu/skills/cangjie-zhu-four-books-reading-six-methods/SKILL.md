@@ -48,4 +48,4 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/讀論語孟子法
 - 朱熹一手依据：《晦庵先生朱文公文集》卷八十二《书临漳所刊四子后》，https://wk.100.ke/zh-hans/晦庵先生朱文公文集_(四部丛刊本)/卷第八十二 。
 - 归属复核：杨海文《朱熹〈读论语孟子法〉溯源》，2025-10-24。
-- 修订日期：2026-12-31。
+- 修订日期：2027-01-01。
