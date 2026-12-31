@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Zur Genealogie der Moral (C. G. Naumann, 1887)
 source_chapter: Vorrede §§4–7; Erste Abhandlung §§4–11; Zweite Abhandlung §§1–3, 12
 method_origin: author_explicit_genealogical_method_with_project_level_operationalization
+evidence_level: primary_text_directly_verified_1887_and_critical_edition
+text_layer: author_original_method
 tags: [nietzsche, genealogy, history-of-values, cangjie]
 related_skills: [cangjie-nietzsche-value-grammar, cangjie-nietzsche-debt-guilt-internalization, cangjie-nietzsche-genealogist-self-audit]
 ---
