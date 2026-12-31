@@ -37,6 +37,7 @@
 | identity-unbind | **重写保留** | 以同一人、同人数、不同人数三类选择为起点，明确Q与Theory X的范围及未完成状态。 |
 | no-victim-not-no-wrong | **退役并重构主题** | 原卡混合了集体行为、无受害者和非同一性问题，缺乏清楚的原著方法边界。删除原卡，另据第一部分第一章§§13–16提炼“无责的错误行为”（blameless wrongdoing）。 |
 | repugnant-conclusion-warning | **重写保留** | 从单一“极值报警器”改为人口伦理原则审查，覆盖总量原则、平均原则、单纯增加悖论、荒谬结论和Theory X缺口。 |
+| argument-types（新增） | **新增保留** | 据结论章§151，提炼理论自败、遗漏事实、完整描述理论假设、结构缺陷与形而上学推论等论证类型；这是作者明确回顾的论证方法分类。 |
 | axiom-backtest | **移出作者方法库** | 作为项目级论证工具保留于 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不归因于帕菲特。 |
 | prentice-hard-edge | **移出作者方法库** | 作为项目级制度接口工具保留于 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不归因于帕菲特。 |
 | intuition-stability-test | **合并** | 将连续谱系/边缘案例测试并入个人同一性卡；不再单列独立Skill，避免与身份分析卡重复。 |
