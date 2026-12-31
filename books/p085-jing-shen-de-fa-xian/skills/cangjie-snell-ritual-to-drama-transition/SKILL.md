@@ -3,21 +3,21 @@ name: cangjie-snell-ritual-to-drama-transition
 description: |
   当研究仪式、戏剧、节庆表演或群体叙事如何从共同参与转为面向观众的再现时使用：先重建仪式中的参与者、行动和神话对象，再检查表演者与旁观者是否分化、行动是否转为对某个独特事件的叙述或再现，最后判断神话与现实的关系如何改变。判据是「参与结构＋表演/观众分化＋行动的再现化＋神话/现实边界」。适用于戏剧起源、仪式研究、表演史和集体记忆研究。不适用于把现代舞台/观众结构直接投射到古代仪式。英文触发：trace the transition from participatory ritual to dramatic representation.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on the 1948 German 2nd edition)
-source_chapter: "Myth and Reality in Greek Tragedy", p. 91 (Snell passage quoted by David Holt, Persona and Actor)
-method_origin: author_text_quoted_in_secondary_source_provisional
+source_chapter: 1953 English ch. 5, "Myth and Reality in Greek Tragedy", pp. 91–112; later German 9th ed. ch. VI, pp. 95–110
+method_origin: author_text_directly_available_in_early_translation; later_edition_collation_pending
 tags: [snell, ritual, drama, chorus, performance-history, myth]
 related_skills: [cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-abductive-alternatives]
 ---
 
 # 从共同仪式到戏剧再现：追踪参与结构的变化
 
-## R — 原著依据（经二级文献转引）
+## R — 原著依据（1953年英译本整章可读；后期德文版待校勘）
 
 斯内尔在《希腊悲剧中的神话与现实》中分析巴克基利德斯一首关于忒修斯返回提洛岛的合唱诗。David Holt在其论文 *Persona and Actor* 中转引斯内尔第91页的论述：合唱者最初与神话中的青年男女形成认同，随后转为以当下城市居民身份进行表演；神话歌唱因此成为实际表演者的歌唱。斯内尔把这一变化视为戏剧和角色扮演萌生的线索。
 
 斯内尔进一步指出，合唱表演中叙事性成分的进入改变了神话的功能：仪式不再通过重复共同参与来重新实现神话事件，而开始把神话固定为一个独特、可讲述的过去事件。神话与现实由此出现分化，仪式行动开始“指向”另一个层次的现实，而不再与该现实完全重合。
 
-本卡依据二级文献对斯内尔第91页的直接转引；未取得该章完整正文。
+Holt对第91页的转引是本卡最初的证据入口。现已取得1953年Rosenmeyer英译本第五章“Myth and Reality in Greek Tragedy”完整OCR（约pp.91–112），可直接审读斯内尔对仪式参与、合唱叙事、角色扮演、神话/现实分化及悲剧心理动机的整章论证。证据不再仅限于Holt的单段转引。该章对应后期德文第九版第六章（pp.95–110）；后期定型版尚未逐字校勘。
 
 ## I — 方法论骨架
 
@@ -52,7 +52,7 @@ related_skills: [cangjie-snell-discovery-genre-comparison-of-self-presentation, 
 
 ## B — 边界
 
-- 当前证据是斯内尔第91页经David Holt直接转引，尚未取得整章原文。
+- 作者正文证据为1953年英译本第五章完整OCR；后期德文第九版第六章尚未逐字校勘。
 - 单一合唱诗不能独立证明戏剧起源的完整历史过程。
 - 参与者与观众的分化可能是渐进、局部和不均衡的，不应预设单线阶段模型。
 - “神话—现实”不是所有文化中完全相同的二分结构，须以具体历史语境解释。
