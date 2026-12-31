@@ -647,3 +647,20 @@ Friedrich进一步援引斯内尔第220、225、226页，说明道路图式既�
 本章审计由此可建立更具体的核验矩阵：①文本载体与体裁；②道路类型（劳动之路、漂泊/归返、分岔选择、上升阶梯、迷宫）；③道路的目标结构与行动主体；④象征在文本中的认知、伦理或叙事功能；⑤该图式是否被诗歌/戏剧反讽、复杂化或失效。此矩阵是项目的比较审计工具，不等同于斯内尔自述的方法，也不新增Skill。它能防止把赫西俄德的艰难德性道路、奥德修斯的漂泊、柏拉图的灵魂旅程和悲剧十字路口压缩成同一种“人生道路”寓意。
 
 来源：Udo Friedrich, “Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher,” *Zeitschrift für Literaturwissenschaft und Linguistik* 55 (2025), pp.117–133, esp. section 2 and notes 21, 27, 30–31, DOI 10.1007/s41244-025-00366-5; Bruno Snell, “Das Symbol des Weges,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.219–230; Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (1970), p.8 n.16; Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller* (2011), p.22 n.77.
+
+
+## 51. 第八章开放获取入口复核：章节PDF视图存在，但正文仍未提取
+
+重新打开De Gruyter 2025年斯内尔独立论文页面（DOI 10.14361/9783839402726-013），确认页面标记“Chapter Open Access”，并在页面中明确提供“Chapter PDF View”入口；书目信息确认正文页码264–280。由此应将访问状态精确表述为：出版社开放获取章节页面及PDF视图入口均已确认，但本轮网页读取只呈现元数据和目录，未能取得PDF正文文本。不能把“有PDF视图入口”误写成“项目已下载/读取全文”，也不应再笼统说出版社没有提供正文入口。1948年档案校样仍为pp.262–278；2025年正式数字版为pp.264–280，页码不可混用。
+
+此外，Omar D. Álvarez Salas关于赫西俄德与色诺芬“神圣智慧与人类知识”的研究（UNAM出版论文，2010）将斯内尔1975年版第八章pp.127–138列为其讨论依据，并比较《神谱》、荷马史诗及色诺芬残篇中神知与人类认知的差异；其注释进一步指出，斯内尔第八章注释曾讨论色诺芬“νοῦν φρενί”表达，解释为借助较少身体化的“器官”概念说明神的认知活动。该文是独立二级研究，可用于界定第八章的关键材料群，但不能代替斯内尔正文。此线索与既有Carrasco Meza 2010年的转引相互印证，提示本章核验至少应分开：荷马传统中的神知、人类诗人对神意的依赖、赫西俄德对缪斯知识权威的呈现，以及色诺芬对神之认知的重新表述。当前仍未取得第八章完整正文。
+
+来源：De Gruyter / transcript Verlag, Bruno Snell, “Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern,” *Demenz und Partizipation* (2025), pp.264–280, DOI 10.14361/9783839402726-013; SUB Göttingen, *Festschrift Georg Misch* (1948), Fahnen-Abzug, pp.262–278; Omar D. Álvarez Salas, “Sabiduría divina vs. conocimiento humano en Hesíodo y Jenófanes,” UNAM, 2010, esp. discussion citing Snell 1975, pp.127–138.
+
+## 52. 第十章“劝勉德性”：版本章节编号与研究史证据再核对
+
+Loy与Slawisch 2021年同行评审论文在第10页将《精神的发现》描述为1946年初版，并称“Mahnung zur Tugend”是第七章，论述从荷马延伸至苏格拉底，集中考察ἀρετή与σωφροσύνη；同页还指出随后两章讨论诗歌与科学词汇的发展。H. C. de Lima Vaz 1996年论文脚注则按其所用版本将该文列为1948年版第七章，页码146–180。2011年第九版目录则将其列为第十章，pp.151–177。现阶段可确定早期版第七章与后期版第十章的章节映射，但1946、1948两个早期书目记录的具体版本关系尚须依据实体版本版权页/目录确认，不能把1996年引注中的1948年直接当作初版年份。
+
+论证轮廓仍以二级研究概述为限：从荷马到苏格拉底，围绕ἀρετή、σωφροσύνη及史诗—抒情诗—戏剧的历史变化展开。应把斯内尔的文本分析与Loy、Slawisch对斯内尔进步叙事的学术史定位分开；不得把Loy与Slawisch自身的词汇计量方法归给斯内尔。本章完整正文仍未取得，不新增Skill。
+
+来源：Michael Loy and Anja Slawisch, “Shedding light on the matter,” *Journal of Greek Archaeology* 6 (2021), pp.166–199, esp. p.175–176 / PDF pp.9–10; H. C. de Lima Vaz, “Ética e justiça: reflexões filosóficas no seminário CES 23/75,” *Síntese Nova Fase* 23, no.75 (1996), p.452 n.26; *Die Entdeckung des Geistes*, 9th ed. (2011), ch. X, pp.151–177.
