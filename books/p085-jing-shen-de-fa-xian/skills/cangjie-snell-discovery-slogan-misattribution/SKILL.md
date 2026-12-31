@@ -4,7 +4,7 @@ description: |
   当你要引用一句流行概括（「从神话到逻各斯」「某人之说」）来代表一本书或一个人时使用：先查这句口号的出处与归属，再核它是否窄化了原著主张；判据是「出处核查＋一句窄化说明」。适用于写论文、做讲义、转述观点、答辩。不适用于口号已无归属争议的常识表述（按通行）。英文触发： whose slogan is this?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 6.1 框架四纠偏；12 合规说明
+source_analysis_section: 6.1 框架四纠偏；12 合规说明
 tags: [snell, citation, cangjie]
 related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-same-corpus-two-readings]
 ---
