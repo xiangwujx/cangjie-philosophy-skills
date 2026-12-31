@@ -63,3 +63,24 @@ related_skills: [cangjie-snell-metaphor-and-concept-genesis, cangjie-snell-lingu
 - 优先分析动词和关系，不只看名词相似。
 - 必须呈现比较双方的相互解释。
 - 明确标出具体性、普遍性和必然性之间的层级差异。
+
+
+## 作者正文整章证据补强：1953年英译本第九章
+
+本卡现已由原先的单段二级文献转引，升级为1953年Rosenmeyer英译本第九章“From Myth to Logic: The Role of the Comparison”全文OCR支持（书内页码约pp.191–225）。该文此前发表于1947年《Geistige Welt》，后期德文版对应第十一章“Gleichnis, Vergleich, Metapher, Analogie”（2011年第九版pp.178–204）；两版尚未逐字校勘。
+
+整章表明，斯内尔的比较分析至少包含不同层级：
+1. 具体名词的分类、属种与差异；
+2. 形容词比较对性质程度、强度和价值等级的表达；
+3. 动词和行动比较对活动、心理状态的形象化；
+4. 神话范型对行动、动机和命运的综合解释；
+5. 哲学/科学类比对因果、机制和普遍关系的探求；
+6. 柏拉图通过定义、分类和diaeresis把比较与区分转化为明确逻辑程序。
+
+斯内尔以荷马“驱策thymos/menos”的表达及猎犬追逐野兽的明喻说明，动作谓词可触发比较；比较双方的意义会相互照亮。但他同时指出，神话范型并非主要用于道德教育，明喻也可能服务于行动辩护、劝告、安慰、情绪表达或人物刻画。故本卡不能将每个诗性比喻都提升为逻辑推理。
+
+全章还分析萨福和品达的比例比较、梭伦并置句中的隐含因果、恩培多克勒的工艺类比、赫拉克利特的河流与弓/竖琴意象，以及柏拉图的逻辑分割。斯内尔明确承认神话与逻辑并非完全互斥，过渡缓慢且永不彻底。
+
+**执行步骤补充**：在判断比较的功能前，先辨别它属于分类、性质程度、行动关系、神话范型、科学机制类比还是哲学逻辑分割；然后才判断其抽象层级和普遍性。若文本只提供修辞强化或情绪表达，不得把它升级为逻辑推理。
+
+来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.9, pp.191–225; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping is provisional pending line-by-line collation. See SOURCE-AUDIT §65.
