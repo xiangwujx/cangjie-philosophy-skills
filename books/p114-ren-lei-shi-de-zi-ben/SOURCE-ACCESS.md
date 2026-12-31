@@ -1211,3 +1211,21 @@ James Maitland, Earl of Lauderdale, *An Inquiry into the Nature and Origin of Pu
 Andreas Malm, “The Origins of Fossil Capital: From Water to Steam in the British Cotton Industry,” *Historical Materialism* 21(1), 2013, pp.15–68。全文：https://geosci.uchicago.edu/~moyer/GEOS24705/Readings/From_water_to_steam.pdf
 
 本轮已取得全文文本，可核查摘要、正文和脚注。Malm将蒸汽动力兴起与资本对劳动的控制联系起来，反对单纯稀缺驱动论。论文可作为斋藤第6章能源转换论证的外部原始研究来源；未取得斋藤原书相应页和脚注前，不得声称斋藤一定按Malm全文的方式引用。
+
+
+## NDL海外申请规则核实（2026-12-31）
+
+NDL官方英文页面确认：海外用户也可申请远隔複写。邮寄复制件可使用国际EMS，收到后20日内以日元信用卡或银行转账付款；银行转账可能产生额外费用。官方说明：
+- 海外用户：https://www.ndl.go.jp/en/copy/remote/overseas
+- 用户注册：https://www.ndl.go.jp/en/registration
+- 简易注册：https://www.ndl.go.jp/en/registration/individuals_simple
+- 邮寄复制申请帮助：https://ndlsearch.ndl.go.jp/en/help/remotecopy
+
+关键区别：
+1. **简易个人注册**：可申请邮寄/快递远隔複写，不能申请PDF下载；官方简易注册说明允许填写海外现住地址，并要求填写国家名及邮编（如有）。未注册者可请提供馆际服务的当地公共/大学图书馆代申请。
+2. **正式个人注册**：须提交能核验姓名、现住地址和出生日期的身份证明；可使用NDL的远程复制服务。PDF下载复制服务另要求正式注册个人用户并登记有效邮箱。不要把“个人数字化资料送信服务仅限日本居住者”与“远隔複写PDF下载”混为一谈；这是不同服务。
+3. **本书是否可复制**：NDL书目已确认纸本馆藏，索书号DA24-M36。仍需登录书目页检查“Request a copy without coming to the library / 来館せずコピーを依頼”按钮及具体复制资格。未登录、未提交前不能声称本书已获准复制。
+4. **复制范围**：必须明确指定书名及具体页码或可从目录定位的章节；NDL只复制指定页，受版权、保存状况和服务规则限制。不可申请整本扫描。
+5. **国际寄送**：NDL邮寄申请表允许填写国家名和邮编，并列出EMS海外寄送选项；具体邮寄方式可能依国家限制。
+
+这条路线现已从“理论上可远隔复制”推进为“海外简易注册可申请纸本邮寄复制”的官方规则确认。建议优先核对NDL书目页是否出现申请按钮，再按版权允许范围申请关键页。当前没有替用户注册或提交申请。
