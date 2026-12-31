@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 5.1方法四、5.3第4步、6.2推理引擎；7.3威廉斯、6.3选择性证据
 tags: [snell, inference, abduction, argument-analysis]
-related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-genre-vs-mind]
+related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-genre-vs-mind]
 ---
 
 # 竞争解释与推论规则对照
