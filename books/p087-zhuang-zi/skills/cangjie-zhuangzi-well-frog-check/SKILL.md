@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-well-frog-check
 description: |
   当你费力向一个对象讲一件他无法接受的事（跨专业、跨代、跨处境）时使用：先判三个边界——空间（他的经验范围）、时间（他的阶段）、语言（他有的概念），据此决定讲什么、讲到哪、换谁去讲；判据是「三边界判定＋一句讲法」。适用于宣讲、科普、带新人、说服长辈。不适用于紧急告知（须直说）。英文触发： can this listener even hear it?
-source_book: 庄周《庄子》
-source_chapter: 秋水篇；四·概念；八·模型②
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《秋水》（外篇第十七）
+text_layer: outer
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, communication, cangjie]
 related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-no-winner-debate, cangjie-zhuangzi-heart-fasting]
 ---
 
 # 井蛙与夏虫：先判「他能不能听」
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 井蛙不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也（秋水篇）——视角决定可知性；濠梁之辩则以「我知之濠上也」收束。
 
