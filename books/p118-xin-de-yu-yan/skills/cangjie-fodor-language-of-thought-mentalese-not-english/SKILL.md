@@ -1,66 +1,47 @@
 ---
 name: cangjie-fodor-language-of-thought-mentalese-not-english
 description: |
-  当你以为「不会说就不会想」或「想不清是因为词不够」时使用：分开两层——思维的表征系统与自然语言不是一回事；可用「无词之感」「跨语言同义」自省验证；判据是「两例＋一句分辨」。适用于教学、翻译、写作卡壳、跨语言沟通。不适用于语言规范化工作（按规范）。英文触发： thought is not your mother tongue.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 结论；一 层2
-tags: [fodor, language, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-compositionality-check, cangjie-fodor-language-of-thought-innate-floor, cangjie-fodor-language-of-thought-analogy-limit]
+  分析思想的内部表征与公共自然语言之间的关系时使用：区分内部表征系统、自然语言表达和公共交流规则，避免把思想语言直接等同于英语或中文，也避免把“内部”误解为完全不可检验。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 2, Private Language, Public Languages; Chapter 3, The Structure of the Internal Code
+provenance: author_argument_plus_project_operationalization
+tags: [fodor, private-language, public-language, mental-representation, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-attitude-needs-object, cangjie-fodor-language-of-thought-capability-to-architecture]
 ---
 
-# 想事用的不是母语
+# 区分内部语言与公共语言：私有不等于不可检验
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与术语边界
 
-这个系统即「心语」，它不等于任何自然语言——心理学若要解释思维，必须假定一个表征系统（二 结论；一 层2）。
+Fodor讨论内部表征系统是否构成一种“私人语言”，并分析它与公共语言的关系。内部语言是认知计算所使用的表征系统，不等于英语、中文等自然语言，也不必承担人与人之间的交流功能。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+Fodor还指出，内部语言的“私有”不能简单理解为认识上完全不可接近；私人语言论证并未自动推翻他所主张的内部表征系统。
+
+**术语边界**：“mentalese”不是本书中使用的核心原词。本卡使用“内部语言/思想语言”对应Fodor的language of thought与internal representational system。
 
 ## I — 方法论骨架
 
-说不出，不等于想不到。
+先区分思想的内部表征媒介与对外交流的公共语言，再检查内部表征的正确使用是否具有可说明的规则和证据条件。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把「心语不是英语这一点为何重要」列为主动回忆题，并要求说明心语与自然语言的区别（三 主动回忆题；一 层2）。
+1. 明确讨论的是内部认知表征，还是公共语言表达。
+2. 检查该系统是否承担交流功能；若不承担，不要因此否认其语言结构。
+3. 区分内部表征的私有性与认识上的不可检验性。
+4. 说明内部符号如何获得稳定使用条件，以及如何与公共证据和行为表现建立联系。
+5. 检查当前解释是否把英语或中文的语法直接投射到思想结构上。
 
-## A2 — 触发场景
-
-认为方言区的人思维简单；写不出就说自己「没文化」。
-
-## E — 可执行步骤
-
-1. 找一次「有话说不出」的经历
-2. 描述那个未成句的意思
-3. 找一个能表达它的词或手势
-4. 观察跨语言同义现象一例
-5. 写一句分辨：思维系统≠语言系统
-6. 用它解释一次卡壳
-
-**预期产出**：经历、未成句之意、替代表达、跨语言例、分辨句、解释。
-
-**判停条件**：语言文字规范化与推广工作，按规范执行。
+**预期产出**：内部/公共语言区分表、表征规则、可检验条件和语言类比边界。
 
 ## B — 边界
 
-语言也塑形：解析稿未否认语言影响思维；故本卡只要求分辨两者（二 结论）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 结论、一 层2 的转述。
-- 须两例。
-- 须写分辨句。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-compositionality-check`
-- `cangjie-fodor-language-of-thought-innate-floor`
-- `cangjie-fodor-language-of-thought-analogy-limit`
+- Fodor没有主张内部语言就是某种自然语言的缩小版本。
+- “私有语言”不等于只能由主体本人知道、外部永远无法检验。
+- 本书讨论的是内部表征假说及私人语言论证，不是完整的自然语言习得理论。
+- 本卡的区分表属于项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 2 and Chapter 3。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
