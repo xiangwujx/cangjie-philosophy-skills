@@ -4,7 +4,7 @@ description: |
   当你要把一个早期形态与一个晚期形态连成一条演变线（气息→灵魂、作坊→工厂、旧规→新法）时使用：标出中间的中介环节与文献/证据密度，缺口处写明「此处为推测」，并给出可补证的材料类型；判据是「中介清单＋一句缺口标识」。适用于写演变史、概念史、制度溯源、谱系写作。不适用于有连续档案记录的过程（按档案）。英文触发： what holds the middle of this chain?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 3.2 论点五限制；8.3 选题五；4.4 存疑
+source_analysis_section: 3.2 论点五限制；8.3 选题五；4.4 存疑
 tags: [snell, history, cangjie]
 related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-elite-corpus-bias]
 ---
