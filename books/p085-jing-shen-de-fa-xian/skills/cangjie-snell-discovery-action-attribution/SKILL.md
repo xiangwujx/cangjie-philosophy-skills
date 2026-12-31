@@ -4,7 +4,7 @@ description: |
   当你要判断一段描述背后把责任放在谁身上（复盘报告、新闻、判决书、自传、孩子的说法）时使用：看句子的主语与动词——人作主语（主动）、情感或外力作主语（发生）、被动式与使役式各占多少；判据是「主语统计＋一句归责结构判定」。适用于读材料、审复盘、辨话术、分析叙事。不适用于纯技术记录（按事实）。英文触发： who is the subject of the sentence?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 4.1 模型二；3.2 论点二、四
+source_analysis_section: 4.1 模型二；3.2 论点二、四
 tags: [snell, language, cangjie]
 related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-genre-vs-mind, cangjie-snell-discovery-same-corpus-two-readings]
 ---
