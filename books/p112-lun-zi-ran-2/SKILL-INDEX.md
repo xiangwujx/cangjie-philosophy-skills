@@ -1,19 +1,40 @@
 # 拉尔夫·沃尔多·爱默生《论自然》 · Skill 索引
 
-- 源稿：`拉尔夫·沃尔多·爱默生《论自然》Y.md`
-- 卡片数：12
+- 原著：Ralph Waldo Emerson, *Nature* (Boston: James Munroe and Company, 1836)
+- 编号：P112
+- 当前卡片：9张
+- 原著访问与版本记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项原有Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 来源定位与身份 |
 |---|---|---|---|
-| 1 | `cangjie-emerson-nature-original-relation` | 把「别人怎么说」改写成「我怎么看」 | 当你写材料或做判断，通篇是引权威、抄二手，自己一句话都没有时使用：做第一人称改写——把每个传统判断翻成「我看到／我遇到的 |
-| 2 | `cangjie-emerson-nature-use-then-transcend` | 先承认它有用，再问它还能是什么 | 当你评价一片山林、一门手艺、一个项目只算「值多少钱」时使用：两级提问——先承认物用（供给、收益），再问它的第二层价值（美 |
-| 3 | `cangjie-emerson-nature-beauty-three` | 美有三层：好看、动心、动手 | 当你负责一处景观、一个空间或一场活动，只做到「好看」时使用：三层推进——形式愉悦（一眼好）、心灵冲动（让人想做点什么）、 |
-| 4 | `cangjie-emerson-nature-nature-as-hieroglyph` | 自然是象形文字，不是仓库 | 当你对一处地方、一件事只会问「有什么用」时使用：换问法——它像什么、它在说什么；用物象去说抽象的话（水、火、种子、路）， |
-| 5 | `cangjie-emerson-nature-correspondence-table` | 拉一张对应表：物象—精神 | 当你要长期做表达类工作（宣讲、写作、教学），希望不临时想比喻时使用：建对应表——左列自然物象，右列精神含义，中间写一个亲 |
-| 6 | `cangjie-emerson-nature-train-by-field` | 书本要定期让位给现场 | 当培训、学习、调研全在会议室与材料里完成时使用：配比现场——把空间、时间、因果、数量这些基本观念放回实地去学（量地、看水 |
-| 7 | `cangjie-emerson-nature-intuition-check` | 直觉不是猜：分清「照面」与「推测」 | 当有人说「我凭直觉」或你要求下属「凭感觉判断」时使用：分两类——直觉（长期经验积累下的直接把握，能立刻指出看的是什么）、 |
-| 8 | `cangjie-emerson-nature-idealism-as-gymnastics` | 哲学怀疑当思维体操，用完就拆 | 当你用一套理论（解构、相对主义、系统论）打开思路之后，却一直住在里面不办事时使用：工具化使用——明确这套怀疑要松动的是什 |
-| 9 | `cangjie-emerson-nature-transparent-eyeball` | 「透明的眼球」：看见一切的人不见了 | 当你在观察中把自己完全抽离（只做记录者、只做评审者）时使用：查代价——抽离让你看得清楚，也让你不在场、不负责；据需要决定 |
-| 10 | `cangjie-emerson-nature-adult-blindness` | 成人看太阳，却看不见太阳 | 当你对身边熟悉的东西完全失去感知（村里的老树、家门口的河、常见的问题）时使用：做知觉复位——选一样熟悉之物，用孩子的问法 |
-| 11 | `cangjie-emerson-nature-build-your-own-world` | 走完自然这一程，终点是建造你自己 | 当一份调研、一次学习、一趟考察结束，却只剩观感没有产出时使用：做交付——把所见转成一件自己要建的东西（一份方案、一套规程 |
-| 12 | `cangjie-emerson-nature-manifest-needs-experiment` | 宣言之后，得有人去做两年实验 | 当一份理念性方案（新教育法、新治理模式）发布后无人落实时使用：配对实验——把宣言拆成可做的一条，找一个人、一处地方、一段 |
+| 1 | `cangjie-emerson-nature-original-relation` | 从继承他人的判断转向与对象建立原创关系 | Introduction p.5作者主张；写作步骤是项目迁移 |
+| 2 | `cangjie-emerson-nature-use-then-transcend` | 先识别自然的物用，再看它的其他价值 | Chapter II与V作者价值框架；评估清单是项目迁移 |
+| 3 | `cangjie-emerson-nature-beauty-three` | 从形式之美、德性之美到智性与艺术之美 | Chapter III明确三重面向；评价表是项目迁移 |
+| 4 | `cangjie-emerson-nature-natural-symbolic-correspondence` | 从自然事实中理解精神象征与表达关系 | Chapter IV作者象征框架；对应表是项目迁移 |
+| 5 | `cangjie-emerson-nature-train-by-field` | 让自然经验训练理解力与意志 | Chapter V作者论证；现场教学流程是项目迁移 |
+| 6 | `cangjie-emerson-nature-idealism-as-gymnastics` | 用理想论假设检验自然与心灵的关系 | Chapter VI作者哲学讨论；分析流程是项目迁移 |
+| 7 | `cangjie-emerson-nature-transparent-eyeball` | 暂时松开自我中心，体验人与自然的关联 | Chapter I作者精神经验；体验流程是项目设计 |
+| 8 | `cangjie-emerson-nature-adult-blindness` | 重新看见熟悉的自然 | Chapter I作者观察；知觉复位流程是项目迁移 |
+| 9 | `cangjie-emerson-nature-build-your-own-world` | 把自然经验转化为自己要建造的生活 | Chapter VIII作者劝告；行动设计是项目迁移 |
+
+## 本轮合并与更正
+
+原有12张卡片合并/修订为9张：
+
+- `nature-as-hieroglyph` 与 `correspondence-table` 合并为 `natural-symbolic-correspondence`；保留作者三层象征结构，删除机械的一物一义。
+- `intuition-check` 删除：1836年第一版全文未出现“intuition”，原卡所述直觉/猜测两分法无原著依据。
+- `manifest-needs-experiment` 删除：其内容来自对Thoreau《瓦尔登湖》的后世接受史解释，不是Emerson《论自然》提出的方法。
+- `beauty-three` 改为三种审美面向，不再写成线性阶段。
+- `idealism-as-gymnastics` 改为第六章的自然存在与心灵关系问题；撤销“脚手架用完即拆”的错误归属。
+- `transparent-eyeball` 改正为自我中心消退、与普遍存在相通的经验，不再解释为观察者中立或责任缺失。
+- `train-by-field` 改为自然经验训练理解力与意志；删除固定30%现场课时比例。
+- 所有卡片均区分Emerson原文思想与项目级操作步骤。
+
+## 使用纪律
+
+- 原著底本统一为1836年第一版；1849年版只作版本比较。
+- 不将后世对Thoreau的解释倒灌为Emerson原文。
+- 不将象征关系写成固定词典或一物一义编码。
+- 不将自然体验、精神合一和客观观察者中立混为一谈。
+- 项目流程、量化指标和期限均标记为项目级操作化。
