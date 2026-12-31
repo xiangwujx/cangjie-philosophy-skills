@@ -2,7 +2,7 @@
 
 ## 1. 目标版本判定
 
-当前最可能的底本是：
+目标底本已确认：
 
 Brooke Noel Moore and Kenneth Bruder, *Philosophy: The Power of Ideas*, Ninth Edition. New York: McGraw-Hill Higher Education, 2013 (copyright page ©2014).
 
@@ -12,7 +12,7 @@ Brooke Noel Moore and Kenneth Bruder, *Philosophy: The Power of Ideas*, Ninth Ed
 - McGraw-Hill商品/课程平台：Connect / McGraw-Hill Education。
 - 第九版书目页确认作者、出版社、2013年出版信息和ISBN；Google Books页面明确显示“电子书不可用”、无可读预览。
 
-**版本判定仍为暂定：** 当前P113的12张Skill引用了Chapter 1、10、11、17等结构；这与第九版的17章目录吻合。中文《思想的力量》2017年版ISBN 9787550294714的书目记录也标为第九版译本。但仓库README所称中文解析稿Y.md当前不在GitHub目录或Library中，因此尚不能直接确认解析稿使用的具体版次。后续如取得该源稿，应再核对版权页和目录。
+**版本边界：** P113本轮目标底本已由第九版实际版权页、ISBN和Google Books书目交叉确认。中文解析稿Y.md当前不在GitHub目录或Library中，因此无法判断旧解析稿是否严格依据第九版；本轮Skill修订统一按第九版原文重新定位，不继承旧解析稿的内部页码编号。
 
 ## 2. 第九版书目与章节结构
 
@@ -104,7 +104,7 @@ Preface还说明第九版更新了Chapter 1，新增关于Trayvon Martin的讨�
 
 ### 4.5 Chapter 17: Four Philosophical Problems
 
-正式标题为“Four Philosophical Problems”，包含自由意志、意识、赠与的伦理问题、艺术与美学问题。该章以未决哲学问题组织材料，不能直接推出“所有问题分为可解决/不可解决”的作者方法。
+正式标题为“Four Philosophical Problems”，包含自由意志、意识、赠与的伦理问题、艺术与美学问题。该章组织四类哲学问题的讨论，并不意味着作者断言这些问题都没有答案，也不能直接推出“所有问题分为可解决/不可解决”的作者方法。
 
 ## 5. 本轮工作原则
 
