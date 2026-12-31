@@ -63,6 +63,7 @@ Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 - 该版包含Introduction和八章，目录页码与1836年版不同。
 - Gutenberg明确标注其文本在美国属于公有领域。
 - 用途：用于与1836年第一版交叉比对措辞和后期修订，不得将1849年版页码误作1836年版页码。
+- 本轮对关键Skill锚点作了定点比较：Chapter VII中“useful introductory hypothesis”及“create my own world through the purification of my soul”在1849年版仍保留；Chapter VIII中“Every spirit builds itself a house”及“Build, therefore, your own world”也仍保留。1849年版对Chapter VII个别措辞有修订，例如1836年版“the great organ”在1849年版变为“the organ”，并有句法与标点调整。此处仅完成关键锚点比较，不宣称完成全书逐字校勘。
 
 ## 4. 第一版文本结构与核心论证
 
