@@ -108,8 +108,8 @@
 
 - Skill文件数：8，与README和SKILL-INDEX一致。
 - 归属：本书没有明示的通用操作方法；8项均为文本概念的项目级应用、阅读工具或批判工具。
-- 结构：8项均具备R/I/A1/A2/E/B六部分。
-- 内部引用：related_skills全部指向现存文件，无断链。
+- 结构：8项均具备R/I/A1/A2/E/B六部分；Frontmatter均包含name、description、source_book、source_chapter、evidence_level、method_origin、text_layer、related_skills。
+- 内部引用：related_skills全部指向现存文件，无断链、无重复引用。
 - 版本边界：引用第五卷§§343、374时必须使用1887年扩充版。
 
 代表性场景测试：
@@ -126,3 +126,12 @@
 | “更强所以更好”的评价 | strength-criterion-limit | 明确对象、时限、代价和其他标准 |
 
 **最终结论**：P092按1887年扩充版和Nietzsche Source可访问文本范围结案；不将1882年四卷版当作包含第五卷的完整底本。
+
+
+## 8. 元数据复核与结案（2026-12-31）
+
+本轮复核发现8项Skill原文件均缺少Frontmatter字段`evidence_level`与`text_layer`。现已逐项补齐，并按文本概念应用、思想实验、阅读工具或批判工具区分层次。
+
+复核结果：8项均具备必需Frontmatter字段和R/I/A1/A2/E/B六部分；内部引用无断链、无重复。
+
+**P092按1887年扩充版及Nietzsche Source可访问文本范围结案。** 1882年四卷版仅作版本比较，不作为包含第五卷的目标底本。
