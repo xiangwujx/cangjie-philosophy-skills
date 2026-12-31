@@ -1,7 +1,8 @@
 # P095《个体》Skill索引
 
 **目标版本：** P. F. Strawson, *Individuals: An Essay in Descriptive Metaphysics* (Methuen, 1959)。  
-**有效Skill：** 7项。原12项中5项因重复或不属于独立作者方法而合并，详见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。
+**有效Skill：** 7项。原12项中5项因重复或不属于独立作者方法而合并，详见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。  
+**结构验收：** 7项Frontmatter必需字段齐全，RIA++结构完整，关联引用无重复、无断链（2026-12-31）。
 
 | # | Skill ID | 原文锚点 | 工具用途 |
 |---|---|---|---|
