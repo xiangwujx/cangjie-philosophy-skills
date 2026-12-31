@@ -12,7 +12,7 @@ tags: [nietzsche, aesthetics, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-consolation-type-audit, cangjie-nietzsche-tragedy-concept-downgrade-check, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
 
-# 先分型：它在造幻象，还是在破幻象
+# 日神与酒神：分析两种艺术冲动的张力
 
 ## R — 原文 / 原著方法论资源
 
