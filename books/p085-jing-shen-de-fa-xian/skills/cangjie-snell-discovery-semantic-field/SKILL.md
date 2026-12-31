@@ -2,9 +2,9 @@
 name: cangjie-snell-discovery-semantic-field
 description: |
   当研究古代文本中的概念如何由一组词语表达、且不同时代的同一词形可能具有不同意义时使用：限定时代与语料，区分早期和后期词义，汇集同一意义领域的词项，比较其具体语义、搭配和语境功能，再从词汇分工中提出有限的思想史解释。判据是「时代限定＋词项语义辨析＋语境证据＋受限解释」。适用于古典语文学、概念史和历史思想研究。不适用于仅凭某词有无就断定一种经验或概念存在/不存在。英文触发： trace a concept through historically situated lexical distinctions.
-source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on Die Entdeckung des Geistes, 2nd ed., 1948, with an added essay; visible extract via 2012 Dover reprint)
-source_chapter: Chapter 1, "Homer's View of Man"
-method_origin: author_text_supported_in_earlier_edition
+source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on Die Entdeckung des Geistes, 2nd ed., 1948, with an added essay; visible extract via 2012 Dover reprint); Nachwort 1974 in Die Entdeckung des Geistes (2011 9th ed., pp. 290–291, quoted by Mishliborsky 2024)
+source_chapter: Chapter 1, "Homer's View of Man"; Nachwort 1974
+method_origin: author_text_supported_in_earlier_edition_and_explicitly_reflected_in_postscript_via_secondary_quote
 tags: [snell, philology, historical-semantics, concept-history]
 related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-word-absence-five-check]
 ---
@@ -19,9 +19,11 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 这表明作者实际采用的是**历时语义辨析＋语境化词汇分析**。它可以合理操作化为语义领域分析，但不应将解析稿后来设计的六步空缺审计程序倒归给斯内尔。
 
+1974年后记进一步给出方法论自述：如果词义的发展能够揭示思想变化和新知识，那么通过精确的问题，也许可以对这些变化作出审慎、可检验的贡献（Snell, *Nachwort 1974*, pp. 290–291；由Mishliborsky 2024年专著直接引述）。这不是另一套独立方法，而是对本卡历时词义研究之思想史目标的明确说明：词义变化可以成为追踪思想变化的证据，但必须以具体语境和可核验文本为基础。
+
 ## I — 方法论骨架
 
-先把词放回它所属的时代，再分析词与词之间的意义差别；从词汇分工和具体语境推断思想表达的历史变化。
+先把词放回它所属的时代，再分析词与词之间的意义差别；从词汇分工和具体语境推断思想表达的历史变化；将作者在1974年后记中提出的“精确词义研究可以澄清思想变化”作为方法论依据。
 
 ## A1 — 原著中的应用
 
@@ -48,7 +50,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 ## B — 边界
 
-- 当前直接核验的是1953年英译本第一章；该译本译者说明涉及其德文底本版本，尚不能据此替代1975年后期定型版的全书核验。
+- 第一章直接核验依据是1953年英译本（底本为1948年德文第二版）；后记方法论自述则依据Mishliborsky 2024年专著对Snell 1974年后记pp. 290–291的直接引述。两者均不能替代1975年后期定型版的全书核验。
 - 词汇分工可以提示思想表达的差异，但不能单独证明某种心理经验或概念完全不存在。
 - 不得把作者对古希腊思想变化的历史解释，改写为跨文化研究中“查词—列词—查空缺”的普适机械程序。
 - 语义分析必须结合文本体裁、语境、传承状况和其他历史材料。
