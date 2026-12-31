@@ -576,3 +576,9 @@ Szeftel对Hua VI §15的分析强调，胡塞尔的历史考察不同于外部�
 - 在跨世代分析中检查意义的原初设立、沉淀、再设立及批判性重新承担。
 - 不把Szeftel的层次模型和Nachstiftung分析直接归为Barrette；仅用作审查P080结构的外部框架。
 
+
+## 19. Hua XV, 420原典获取审查与版本纪律
+
+已确认Hua XV的正式书目信息：Edmund Husserl, *Zur Phänomenologie der Intersubjektivität. Texte aus dem Nachlass. Dritter Teil: 1929–1935*, ed. Iso Kern, Husserliana XV, Martinus Nijhoff, 1973，约742页。Springer官方页面可确认卷册身份与出版信息，但当前页面未提供可读取的完整正文。科隆大学胡塞尔档案的版本说明指出，Husserliana研究手稿版会进行文本批判性编辑、标注胡塞尔本人修改，并区分编者介入；因此未来取得原文时还需同时检查正文、编者说明和文本批判装置。
+
+本轮已查到可公开读取的二级研究对Hua XV, 420的转引（Walton 2012、2013；Szeftel 2015），并可交叉核对引文大意；但尚未取得Hua XV德文第420页本身。当前证据等级应标记为“二级引文交叉核验”，不能写成“原典已独立核验”。Hua XV, 420所述儿童在家园实践中理解目的性行动和目的物生成史、由此形成原初Why问题，是目前最稳固的引文线索，但其上下文、段落标题、编辑归属和前后论证仍待原卷核查。
