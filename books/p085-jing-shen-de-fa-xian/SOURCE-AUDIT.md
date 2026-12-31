@@ -535,7 +535,7 @@ Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (Universitätsverlag 
 
 ## 38. 第十章“劝勉德性”：文本范围确认，论证仍待原文
 
-第十章德文题名为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”，2011年第九版页151—177。1955年第三版目录和2011年第九版目录均确认该章存在；目前检索到的书目索引将其归为希腊伦理学短章，但尚未找到可核验的本章完整正文或足以复原其具体论证的直接引文。因此，不从章名推断其作者方法，不新增Skill，也不把一般希腊德性伦理学文献代替斯内尔本章。后续仅在发现可定位的作者文本或可靠逐字转引时继续推进。
+第十章德文题名为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”，2011年第九版页151—177。早期目录和书目材料确认该章存在；Loy与Slawisch 2021年同行评审论文进一步概述其论证：从荷马到苏格拉底，重点考察ἀρετή与σωφροσύνη，并联系史诗、抒情诗、戏剧及希腊理性思想发展。该证据属于二级研究概述，尚未取得可核验的本章完整正文或作者逐字引文，不能据此复原具体分析步骤。不同版本章节编号存在变化（1946年初版为第七章，2011年第九版为第十章）。不新增Skill。
 
 ## 39. 第十六章《阿卡迪亚》版本页码校正
 
@@ -587,7 +587,7 @@ Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas” (pp. 170–1
 
 发现现有Skill索引存在章节映射错误：`cangjie-snell-linguistic-conditions-of-abstraction`依据的是1953年英译本“The Origin of Scientific Thought”（在线转录明确标作Chapter 10），但将其归入德文第十章。德文第九版（2011）目录显示，第十章实际为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”（pp.151–177）；“Die naturwissenschaftliche Begriffsbildung im Griechischen”是德文第十二章（pp.205–218）。因此该Skill的原著依据应标记为“1953年英译本第十章，对应德文第十二章”，不得再归入德文第十章。该修正也说明英译本章节序号不能直接映射德文后期版序号。
 
-该英译本第十章在线转录保留了斯内尔关于定冠词类指功能、名词化、不定式与分词、抽象名词形成以及语言形式为科学思维提供表达条件的论述；但转录存在希腊字符缺损和编辑者补注，故证据等级仍是早期英译文本可见、非德文后期定型版逐字核验。第十三章“Das Symbol des Weges”目前仅确认德文第九版目录页码pp.219–230，未取得足以恢复该章论证的独立正文，不从章节题名推断方法。
+该英译本第十章在线转录保留了斯内尔关于定冠词类指功能、名词化、不定式与分词、抽象名词形成以及语言形式为科学思维提供表达条件的论述；但转录存在希腊字符缺损和编辑者补注，故证据等级仍是早期英译文本可见、非德文后期定型版逐字核验。第十三章“Das Symbol des Weges”（2011年第九版pp.219–230）已有Nuber 2011年和Pestalozzi 1970年对斯内尔1955年第三版原文的转引，涉及道路象征、赫西俄德“两条道路”及圣经母题比较；整章正文仍未取得，不能据此重建作者完整论证。
 
 来源：Bruno Snell, *The Discovery of the Mind* (1953), ch. X, “The Origin of Scientific Thought” (online transcription); *Die Entdeckung des Geistes*, 9th ed. (2011), contents, ch. X pp.151–177, ch. XII pp.205–218, ch. XIII pp.219–230.
 
