@@ -172,3 +172,42 @@ https://library.otemon.ac.jp/guide/public/
 2. 若数字借阅无法使用，海外实体馆藏中优先联系布鲁塞尔Ixelles公共图书馆、巴黎Bibliothèque Sigmund Freud、日内瓦CPRS、里昂GLPRA及美国Indiana University Bloomington，询问数字文献服务、馆际互借或可否委托复制符合版权限制的部分。
 3. 当前未发现任何已确认可向日本个人读者直接邮寄完整法语原著的海外馆藏。海外目录中的“Available/Disponible”均为当地馆藏状态，不等于跨境借阅许可。
 4. 以上海外路径不改变当前文本状态：完整、连续、可核验的法语增订版尚未实际取得。
+
+## 12. Internet Archive / Open Library数字馆藏范围再核验（2026-12-31）
+
+### 12.1 受限馆藏的实际内容范围
+
+Internet Archive条目：
+https://archive.org/details/capitalismeetsch0000dele
+
+- 已打开并核对条目元数据。条目不是仅有《反俄狄浦斯》的单册扫描：馆藏说明明确写有“t. 1. L'Anti-Oedipe.--[t. 2]. Mille plateaux”，即同一条目描述同时涉及《反俄狄浦斯》和《千高原》两卷。
+- 元数据页数为654，语言French，出版者Éditions de Minuit，ISBN 2-7073-0067-5，Open Library Edition为OL17855616M。元数据还列有两种受限文件标识：LCPDF与EPUB。
+- 条目标记`Access-restricted-item=true`，下载区显示“No suitable files to display here”；页面有915项预览记录，但这不证明公众可下载，也不证明预览覆盖单册全部正文。
+- 因为条目将两卷合并描述，654页不能直接当作《反俄狄浦斯》单册494页的扫描页数。即使用户登录后成功借阅，也必须在阅读器内分别确认两卷的题名页、版权页、目录、正文终页和附录边界，不能把《千高原》内容误算为P098原文。
+- 本轮网页工具可以读取条目元数据，但不能访问登录后的Borrow页面或受限文件。没有代用户登录、借阅或下载。
+
+### 12.2 Open Library另一条法语增订版记录
+
+https://openlibrary.org/books/OL17404068M/L%27_anti-Oedipe
+
+- 另有Open Library记录OL17404068M，题名为`L' anti-Oedipe`，版本说明“Nouvelle édition augmentée”，出版者Les Éditions de Minuit，1975年，语言法语。
+- 该记录与OL17855616M并非同一个书目记录；前者来源标注Talis record，后者明确关联Internet Archive标识`capitalismeetsch0000dele`。
+- OL17404068M页面未显示可供确认的独立数字借阅文件或下载权限。它可用于版本交叉核验，但目前不能作为已取得全文的证据。
+
+### 12.3 新增法国实体馆藏线索
+
+- 法国EESI图书馆目录：
+  https://bibliotheque.eesi.eu/opac_css/index.php?dcote=PHI&id=41&lcote=0&location=1&lvl=section_see&main=0&nb_per_page_custom=100&nbr_lignes=246&nc=0&page=3&plettreaut=&ssub=1
+  - 记录法语1975年Minuit版，494页，ISBN 2-7073-0067-5，馆藏状态“Disponible”，索书号PHI DEL。
+  - 这是法国实体馆藏在架记录；尚未查明其对海外个人开放、远程扫描或国际馆际互借政策。
+- 法国Montfavet文献中心目录：
+  https://documentation.ch-montfavet.fr/index.php?id=102211&lvl=notice_display
+  - 记录1975年Minuit版，496页，馆藏状态“Disponible”，位置为Centre de documentation / Archives documentation。
+  - 馆藏地点及读者资格尚待核实，不代表可跨境借阅。
+- 法国Marseille心理分析机构目录另列1975年494页版本，馆藏地Marseille；当前结果未给出可供日本读者使用的数字服务信息。
+
+### 12.4 本轮结论
+
+- Open Library的Borrow入口是真实存在的受限借阅线索，但关联的Internet Archive条目明确存在《反俄狄浦斯》与《千高原》两卷合并描述，且受访问限制。当前不能确认用户账户可借，也不能确认其可单独提供P098所需的完整法语文本。
+- 法国EESI及Montfavet新增实体馆藏记录增加了可联系对象，但没有证据表明它们提供跨境借阅或全文扫描服务。
+- 因此，完整、连续、可核验的《反俄狄浦斯》法语增订版仍未实际取得；本书审计状态不变。下一步若继续突破数字借阅，关键是用户本人登录Open Library后查看该条目是否允许Borrow，并核对阅读器中的两卷边界。若无法借阅，不应把反复打开同一受限入口当作新进展。
