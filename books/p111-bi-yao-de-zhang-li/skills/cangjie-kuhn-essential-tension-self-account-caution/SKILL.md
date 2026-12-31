@@ -1,66 +1,56 @@
 ---
 name: cangjie-kuhn-essential-tension-self-account-caution
 description: |
-  当你要用访谈、自述、回忆录解释一件事的起因时使用：降级处理——自述是事后整理，带有为材料编线索的功能；须与其他证据（时间线、文件、他人回忆）对照；判据是「自述＋两类旁证」。适用于写材料、做人物报道、整理单位沿革、口述史。不适用于法定事实认定（按证据）。英文触发： self-account is a later tidy-up.
-source_book: 托马斯·塞缪尔·库恩《必要的张力》
-source_chapter: 一（一）1947 年自述的提醒
-tags: [kuhn, evidence, cangjie]
-related_skills: [cangjie-kuhn-essential-tension-priority-contribution, cangjie-kuhn-essential-tension-norm-case-crosscheck, cangjie-kuhn-essential-tension-training-shapes-sight]
+  使用作者自述、回忆录或事后访谈解释思想和研究历程时使用：把自述视为重要的一手回顾材料，但区分当事人的事后理解、同时期文本和可独立核验的历史记录。适用于思想史、口述史和组织沿革；不把自述一概视为不可靠。
+source_book: Thomas S. Kuhn, The Essential Tension
+source_chapter: Preface, pp.ix–xxiv，尤其pp.x–xiii、xviii–xix
+provenance: author_reflection_plus_project_transfer
+tags: [kuhn, historiography, autobiography, project_transfer, cangjie]
+related_skills: [cangjie-kuhn-essential-tension-discovery-as-process, cangjie-kuhn-essential-tension-history-philosophy-dialogue]
 ---
 
-# 作者回忆自己的来路，别当唯一源头
+# 用自述理解思想发展，但不把它当作完整历史
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-前言中的自述是事后的整理，带有为论文集「编出一条线索」的功能；把「1947 年读亚里士多德」当成理论的唯一源头，会低估此后十五年的论战对本书的塑造（一（一）提醒）。
+**原著论证依据**：Kuhn说明本书Preface带有自传性质，是他回顾各篇论文与《科学革命的结构》之间关系后形成的解释性安排。他也指出，完成的历史叙述容易掩盖产生它的研究过程；回顾性叙述因此需要结合同时期论文和历史材料理解（Preface, pp.ix–xxiv）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：将自述与同时期文本、档案和他人记录互证，是本项目的史料审查流程。Kuhn没有提出“必须两类旁证”的固定规则，也没有否定自述作为一手材料的价值。
 
 ## I — 方法论骨架
 
-人回忆自己的来路，总会顺手理成一条线。
+作者的回忆既是思想史证据，也是作者事后组织自身经历的解释；应同时保留其自我理解和可独立核验的历史过程。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿明确标注这一段为「作者解释，非史实因果」（一（一））。
+Kuhn在Preface回顾范式概念从标准问题解法逐步扩展为科学共同体共享承诺的过程，并解释不同文章如何记录其思想的形成、发展和修正（pp.xviii–xix）。
 
 ## A2 — 触发场景
 
-只凭老干部回忆写村史；只凭创始人自述写企业沿革。
+研究者只凭作者晚年回忆解释某一理论的起源；或把事后整理的思想发展叙事当作未经选择的完整时间线。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 抄下自述中的关键因果句
-2. 找旁证一：当时的文件或时间线
-3. 找旁证二：他人的回忆或记录
-4. 标出不一致处
-5. 改写为「据其自述……另据……」
-6. 把未获旁证的部分标为待核
+1. 记录自述的具体文本、写作时间和叙述对象。
+2. 区分作者回忆的事件、作者对事件的解释和作者对自身思想变化的评价。
+3. 对照同时期论文、书信、课程记录和出版时间线。
+4. 检查作者是否因后来的理论框架重新解释早期经历。
+5. 标注获得旁证的事实、只有自述支持的内容和仍有争议的解释。
+6. 在结论中明确使用“作者回忆称”“同时期文本显示”或“研究者推断”等不同表述。
 
-**预期产出**：因果句、两类旁证、不一致、改写、待核项。
-
-**判停条件**：法定事实认定与司法取证，按证据规则办。
+**预期产出**：自述记录、同时期材料、时间线、互证结果、未决问题和分层叙述。
 
 ## B — 边界
 
-自述仍是一手材料：解析稿并未否定其价值；故本卡要求对照而非弃用（一（一））。
-
-### 使用纪律
-
-- R 段为解析稿对 一（一） 的转述。
-- 须两类旁证。
-- 不一致须写。
-
-## 相关 Skills
-
-- `cangjie-kuhn-essential-tension-priority-contribution`
-- `cangjie-kuhn-essential-tension-norm-case-crosscheck`
-- `cangjie-kuhn-essential-tension-training-shapes-sight`
+- 自述不是天然不可靠；它能提供外部档案未必记录的思想动机和自我理解。
+- 同时期文本也不自动优于自述；两类材料回答的问题可能不同。
+- 不能把作者的回顾性解释当作唯一因果链，也不能因其回顾性就全部弃用。
+- “两类旁证”只是某些研究任务的建议，不是固定证据规则。
+- 本卡的互证流程属于项目级史料方法。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·塞缪尔·库恩《必要的张力》（解析稿：托马斯·塞缪尔·库恩《必要的张力》.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Thomas S. Kuhn, *The Essential Tension*, Preface, pp.ix–xxiv。
+- De Gruyter公开Preface页：https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-001/html
+- 辅助核验全文授权状态未确认；详见SOURCE-ACCESS.md。
+- 修订日期：2026-12-31。
