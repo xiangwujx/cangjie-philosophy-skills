@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-double-check-autonomy
 description: |
   当你要按自己的判断做一件「我认为对」的事（辞职、处罚、拒绝、立规矩）时使用：过两道检——我是否愿长期承担其后果、它若成为普遍做法是否把别人只当工具；两检都过才执行；判据是「双检记录＋执行或改法」。适用于个人重大决定、制定规矩、管理处罚、家庭约定。不适用于法定必须履行的义务（按法定）。英文触发： will I bear it, and could all do it?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 3·8 对读二 康德；2·5 权力意志边界
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (1883–1885)；Immanuel Kant, Grundlegung zur Metaphysik der Sitten (1785)；项目级跨作者综合
+source_chapter: Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Kant: Grundlegung zur Metaphysik der Sitten, AA IV, 421–424
+method_origin: project_level_cross_author_synthesis_Nietzsche_and_Kant
+evidence_level: primary_text_verified_via_Nietzsche_and_Kant_original_texts
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsche-zarathustra-past-three-sentences, cangjie-nietzsche-zarathustra-type-not-caste]
 ---
