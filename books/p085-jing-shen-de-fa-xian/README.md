@@ -323,3 +323,8 @@ Internet Archive 1953年英译本第六章“Aristophanes and Aesthetic Criticis
 ## 1944年阿卡迪亚原论文的访问状态补记
 
 De Gruyter现有1944年原论文的官方单篇页面，确认作者、原刊卷期、页码26—41和DOI 10.1515/9783110241143.26；搜索引擎可索引开篇若干段落，但出版社页面明确显示当前无法访问正文。故1944年原论文全文仍未取得。1953年英译本第十三章完整OCR的正确印刷页码为pp.281—309；其开篇与1944年索引片段吻合，但不足以证明各版逐字相同。详见SOURCE-AUDIT第77节。
+
+
+## 第三章原始发表与数字获取路径补记
+
+后期德文第三章“Die Welt der Götter bei Hesiod”原为斯内尔1952年9月在Fondation Hardt首届研讨会的报告，1954年收入 *La notion du divin depuis Homère jusqu'à Platon*（Entretiens, tome I），篇章页码97—117；2011年第九版列为第三章pp.45—55。Fondation Hardt官网确认该系列已由瑞士国家图书馆数字化，可经e-periodica和E-Helvetica Access访问；当前检索工具无法打开1954年卷的具体扫描，E-Helvetica返回访问拒绝，故正文尚未取得。另发现Willem den Boer 1980年对该报告的批评，指出Snell可能以“神话到逻各斯”的理性进步框架弱化赫西俄德《工作与时日》的魔法性实践和乡村禁忌。详见SOURCE-AUDIT第78节。
