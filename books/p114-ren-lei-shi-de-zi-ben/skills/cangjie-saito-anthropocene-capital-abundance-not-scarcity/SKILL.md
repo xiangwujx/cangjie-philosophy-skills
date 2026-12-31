@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-sa
 
 东西买得再多，时间不是你的也不叫丰裕。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）把丰裕问题联系到家庭时间、兴趣活动、公共服务、劳动时间缩短及摆脱竞争压力。这强化替代性丰裕观的作者归属，但“共有资源＋可支配时间”仍是项目综合公式。
 ## A1 — 原著中的应用
 
 本卡将共有资源与闲暇时间并置，作为评估生活质量的项目视角。它是跨章节综合，不能直接引为作者对“丰裕”的定义。
