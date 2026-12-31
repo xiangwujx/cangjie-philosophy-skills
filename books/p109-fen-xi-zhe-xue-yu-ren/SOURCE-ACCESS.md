@@ -1047,3 +1047,38 @@ https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
 - 2013初刊：You Can't Learn About Morality from Brain Scans: The problem with moral psychology。
 - 2023收入版：The Cortex and the Trolley Problem。
 - 两者为同一篇文章的不同版本标题，引用时按实际使用版本标注。
+
+
+## 三十一、第1章OUP正式版权样读与第19章NYT全文转载的重新核验
+
+### 31.1 第1章：正式版权样读连续正文
+
+本轮重新打开OUP版权样读PDF，确认其版权页标注Oxford University Press 2023，并可连续读取第1章书内pp.1–8。链接：
+https://api.pageplace.de/preview/DT0400.9780197681688_A47749555/preview-9780197681688_A47749555.pdf
+
+可直接核验的内容：
+- pp.1–3：Nagel自述分析哲学传统对其思考和写作的影响；语言关注带来概念清晰标准，以及通过论证和反论证检验哲学假设的要求；反对过度简化的一般理论。
+- pp.3–4：主体经验不能仅凭行为和神经系统功能理解；客观化描述会留下主观经验的重要方面；心身问题属于未来研究，进步可能需要多代人的思想工作。
+- pp.6–7：个人视角与客观视角之间的张力；客观视角提供普遍道德理由，但不能完全替代个人视角；个人目标、计划、需要和依恋必须与客观平等价值整合。
+- pp.7：公共制度与个人道德的“道德分工”；公共制度应承担更大责任来承认所有人的平等重要性，同时给个人保留相当自由。
+- p.8：哲学进步未必是最终解决问题，而是深化我们对问题的理解。
+
+这份样读可作为第一章方法论和思想归属的直接底本，但不能推定它覆盖全书其他章节。
+
+### 31.2 第19章：NYT转载全文可直接读取
+
+本轮重新打开2013年9月12日的Anthologio转载页面，正文从作者自述、物理科学的解释边界、四种抵抗方案，到Nagel对扩展自然观的结论连续完整。页面明确署名Thomas Nagel、注明原载The New York Times 2013-08-18，并链接NYT原始博客。
+
+- 转载全文：https://anthologio.wordpress.com/2013/09/12/the-core-of-mind-and-cosmos/
+- NYT原始URL：https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
+
+正文的直接论证是：物理科学可以描述有机体的客观时空结构和行为，却不能仅凭这种描述穷尽主体经验及其视角；若科学希望更完整地理解自然，需要扩展理论框架，使其能够解释心灵现象，同时仍保持科学性。它并未把问题简化成“我们没有概念”，也没有主张转向神学干预。
+
+当前证据等级仍为“高可信完整转载，NYT原站未直接取得”。可用于论证内容分析和与OUP收入版的初步校勘，不能作为NYT原站直接读取的证明。
+
+### 31.3 对应Skill核验的页码锚点
+
+- clarity-not-simplify：第1章pp.2–3，概念清晰、论证/反论证、反过度简化。
+- admit-conceptual-gap：第1章pp.3–4及第19章全文，解释框架限度与理论扩展；不支持泛化的“没有概念”口号。
+- situation-enters-judgment：第1章pp.6–7，主观/客观视角的张力及整合；不支持将岗位偏见清单归为Nagel原法。
+- tech-tool-for-life-questions：第1章开篇及pp.4–8，作者自述将分析哲学应用于人生、伦理、政治、科学等议题；具体迁移步骤仍是项目工具。
