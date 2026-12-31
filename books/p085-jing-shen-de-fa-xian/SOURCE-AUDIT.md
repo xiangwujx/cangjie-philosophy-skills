@@ -2002,3 +2002,37 @@ Drewermann 2015年 *Grenzgänger* 引用Snell《Die Welt der Götter bei Hesiod�
 1966年重印本将第三章的原文获取路径从“1954会议论文/1955书中版本”扩展到可检索的学术文集重印本，且已有精确页码及跨研究者引文。但Google Books目前仅提供书目与片段索引，未能访问目标章节连续正文；本轮仍未取得足以逐页审读的作者全文。下一轮优先追踪Heitsch 1966重印本pp.708–725的馆藏数字化入口或具体页图；若仍无可用全文，不再重复同一Google Books检索路径。
 
 本节不升级为原著全文核验，不新增Skill。来源：Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (1966), pp.708–725; Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze?,” *Hermes* 109 (1981), pp.385–409, esp. citation to Snell p.712; Eugen Drewermann, *Grenzgänger* (2015), citing Snell, pp.714–715; Heidelberg University library catalog and Google Books catalog record.
+
+
+
+## 89. 第三章《赫西俄德的神祇世界》：1966年重印本末尾两页的精确定位
+
+本轮重新检查Wolf-Lüder Liebermann发表于 *Hermes* 109 (1981), pp.385–409的论文“Die Hälfte mehr als das Ganze”。其末尾脚注89给出此前未记录的精确对应关系：Snell 1955年第三版《Die Welt der Götter bei Hesiod》pp.81–82，对应Heitsch编 *Hesiod* (1966), pp.724–725。由此，1966年重印本不仅可定位p.712，也可定位章节末尾pp.724–725。
+
+### 1. 引文所指的具体论题
+
+Liebermann脚注89的上下文讨论赫西俄德《神谱》中“善的争竞”（guter Streit）的先声，并将例子具体指向涅瑞伊得斯Euneike。该脚注并非对Snell整章作概括，而是将Snell 1955年版p.81以下作为这一局部解释的依据。Heitsch重印本pp.724–725因此可作为追查Snell如何解释Euneike及“善的争竞”关系的首要页图目标。
+
+应严格区分三个层次：
+- Hesiod《神谱》中的Euneike是涅瑞伊得斯名录中的人物；
+- Liebermann将Snell pp.81–82用于说明“善的争竞”在《神谱》中的先声；
+- Snell对该人物及其命名/谱系意义的具体解释，仍须取得pp.724–725原文及上下文后才能确认，不能仅凭脚注扩写。
+
+### 2. 对数字化获取路径的判断
+
+Google Books书目记录确认Heitsch 1966年版共725页，原始馆藏为University of California，数字化日期为2008年4月15日，当前界面标注为“Snippet view”。这意味着该卷确有数字化记录，但本轮打开Google Books页面仍失败，未取得目标页图或连续文本。此前从书目记录推断“可能存在数字化副本”现可提升为“Google Books记录明确标示已数字化”，但不能提升为“目标页可访问”。
+
+Liebermann 1981年论文PDF可在线读取，其脚注89的原文及位置见该文末页（期刊页码409）。可访问入口：
+https://archiv.ub.uni-heidelberg.de/propylaeumdok/3830/1/Liebermann_Die_Haelfte_mehr_als_das_1981.pdf
+Google Books书目：
+https://books.google.com/books/about/Hesiod.html?id=lZqGAAAAIAAJ
+
+### 3. 本轮结论与下一步边界
+
+- 1966年重印本已确认两个精确位置：p.712（对应1955年版p.69）及pp.724–725（对应1955年版pp.81–82）。
+- pp.724–725的二级引文定位到“善的争竞”与涅瑞伊得斯Euneike这一具体论题，较第88节增加了可执行的页图追踪目标。
+- Google Books数字化记录已确认，但目标页仍不可访问；Heitsch 1966年版连续正文依然未取得。
+- 不把Liebermann的论题提示写成Snell原文，不提升第三章全文证据等级，不新增Skill；18张Skill保持不变。
+- 下一步只沿具体页码pp.724–725、馆藏数字化记录及可能的馆际访问路径追踪。若无新入口，不重复泛搜Google Books或同一篇Liebermann论文。
+
+来源：Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze: Zu Hesiods Rechtfertigung der ‘Werte’,” *Hermes* 109 (1981), pp.385–409, esp. p.409 n.89; Bruno Snell, “Die Welt der Götter bei Hesiod,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.65–82, esp. pp.81–82; reprinted in Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (Darmstadt, 1966), pp.708–725, esp. pp.724–725; Google Books catalog record.
