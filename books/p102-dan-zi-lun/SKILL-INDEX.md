@@ -13,6 +13,8 @@
 
 ## 原著方法核心与理论重建 Skills
 
+| # | Skill | 性质 | 名称 | 何时用 |
+|---:|---|---|---|---|
 | 1 | `cangjie-leibniz-monadology-simple-vs-infinite-divisibility` | 理论重建 | 单纯实体与无限可分的物质：区分两个本体论层级 | 分析单子、复合物和自然自动机时，区分非广延的单纯实体与无限可分的物质身体。 |
 | 2 | `cangjie-leibniz-monadology-monad-internal-principle` | 理论重建 | 单子的内在原则：知觉、欲求、记忆与理性 | 重建单子如何从内部发生变化，并区分知觉、欲求、记忆和理性反省。 |
 | 3 | `cangjie-leibniz-monadology-identity-of-indiscernibles` | 原著方法核心 | 不可分辨者同一：检验个体差异是否真实 | 讨论两个实体是否真正不同，检查其内在规定和个体化根据。 |
