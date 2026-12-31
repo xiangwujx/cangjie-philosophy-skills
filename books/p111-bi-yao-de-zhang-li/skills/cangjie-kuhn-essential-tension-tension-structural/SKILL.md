@@ -1,66 +1,56 @@
 ---
 name: cangjie-kuhn-essential-tension-tension-structural
 description: |
-  当你组建团队或安排分工，发现要么全是执行者、要么全是挑刺者时使用：按张力配人——收敛型（在既有做法里把难题做出来）与发散型（敢让做法本身受质疑）都要有，并给出各自的位置与出口；判据是「两类角色清单＋一人一格」。适用于团队组建、项目组、专班、家庭分工。不适用于单一应急任务（按指令）。英文触发： both kinds of mind, by design.
-source_book: 托马斯·塞缪尔·库恩《必要的张力》
-source_chapter: 二（一）主张一；一（四）
-tags: [kuhn, team, cangjie]
-related_skills: [cangjie-kuhn-essential-tension-convergent-divergent, cangjie-kuhn-essential-tension-tension-not-defect, cangjie-kuhn-essential-tension-exemplar-training]
+  当研究团队或个人需要同时维持既有专业规范与探索新解释，却把二者当成只能择一时使用：识别收敛性工作与发散性工作的不同功能，判断两者如何在个人和共同体中共存。适用于科学研究、研发、专业训练和复杂创新；不把它泛化为所有组织冲突都值得保留。
+source_book: Thomas S. Kuhn, The Essential Tension
+source_chapter: 第9章 The Essential Tension: Tradition and Innovation in Scientific Research, pp.225–239
+provenance: author_argument_plus_project_transfer
+tags: [kuhn, essential-tension, convergent-thinking, divergent-thinking, project_transfer, cangjie]
+related_skills: [cangjie-kuhn-essential-tension-discovery-as-process, cangjie-kuhn-essential-tension-anomaly-ledger, cangjie-kuhn-essential-tension-exemplar-training]
 ---
 
-# 守框架的和拆框架的，都得有
+# 在收敛与发散之间维持必要张力
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-张力是结构性的，不是可消除的缺陷：科学教育必须把人训练成「收敛性思维者」，而科学进步又依赖「发散性思维」；只有前者会在环境变化时僵死，只有后者则无法积累任何可靠知识（二（一）主张一）。
+**原著论证依据**：Kuhn认为，科学研究既需要发散性思维，也需要收敛性思维。常规研究依托专业教育和共同体共识，长期收敛工作为少数革命性转变提供必要准备；与此同时，科学家必须能够在必要时质疑并重组既有承诺。成功的科学家可能同时表现为传统主义者和破坏偶像者（第9章，pp.225–239）。作者强调，这两种模式之间的张力可能很强，却是高水平科学研究的重要条件。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：把两种思维要求转化为任务清单、团队配置、评审环节或分阶段讨论，是项目设计。Kuhn没有提出“按人格把人分成两类”“一人一格”或“必须先收敛会议、再发散会议”的通用管理流程。
 
 ## I — 方法论骨架
 
-一屋子只会干活的人，遇变就僵；一屋子只会挑刺的人，什么都攒不下。
+在既有框架内积累可靠知识，同时保留质疑和重组框架的能力；两种活动相互制约，不能由一方永久取代另一方。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把「张力模型」列为本书纲领篇的核心，并指出全书目标是把革命从例外事件改写为常规结构的必然产物（二（一）；一（四））。
+Kuhn以科学教育、常规研究和科学革命的关系说明：没有严格的收敛性训练，专业知识难以积累；没有发散性探索，异常和新可能性又无法推动概念重组（第9章，pp.225–239）。
 
 ## A2 — 触发场景
 
-专班全是听话的执行者；另一头全是评论家，没人落地。
+研究团队只奖励按既有规则完成任务，逐渐失去发现框架缺陷的能力；或团队只强调创新，缺乏共同标准和持续积累。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下团队要完成的事
-2. 标两类角色：守框架／拆框架
-3. 查现有人员属哪类（逐人标）
-4. 缺哪类补哪类（人或外部顾问）
-5. 给拆框架者一个正式出口（评审、试点）
-6. 一个月后看两类是否都在起作用
+1. 明确当前任务及其知识基础。
+2. 列出需要收敛完成的工作：复现、解题、测量、验证和专业规范。
+3. 列出需要发散探索的问题：异常、未解释现象、替代假设和框架限制。
+4. 判断两种工作在当前任务中如何安排：并行、分阶段、交叉评审或由不同小组承担。
+5. 检查是否有一方压制另一方，并记录压制造成的知识损失。
+6. 定期复核两种工作是否都产生了可检验结果。
 
-**预期产出**：任务、角色标注、缺口、补充、出口、回看。
-
-**判停条件**：单一应急任务与执行性指令，按指令分工。
+**预期产出**：任务分解、收敛/发散问题清单、工作安排、压制风险和复核记录。
 
 ## B — 边界
 
-两类不是两种人格：解析稿强调这是同一结构的两面；故本卡要求给位置而非贴标签（二（一））。
-
-### 使用纪律
-
-- R 段为解析稿对 二（一）主张一 的转述。
-- 须逐人标。
-- 须给出口。
-
-## 相关 Skills
-
-- `cangjie-kuhn-essential-tension-convergent-divergent`
-- `cangjie-kuhn-essential-tension-tension-not-defect`
-- `cangjie-kuhn-essential-tension-exemplar-training`
+- 收敛与发散是研究活动的不同要求，不是固定人格类型。
+- 原著强调科学家可能同时具有传统主义者与破坏偶像者的特征；不能据此给每个人贴单一标签。
+- 两种模式并不要求固定先后顺序；会议分场只是可选的项目操作。
+- 不是所有摩擦都属于“必要张力”；违法、安全和权责冲突仍须按规则处理。
+- 本卡的执行流程属于项目级迁移。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·塞缪尔·库恩《必要的张力》（解析稿：托马斯·塞缪尔·库恩《必要的张力》.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Thomas S. Kuhn, *The Essential Tension*, ch.9, pp.225–239。
+- 初刊：*The Third (1959) University of Utah Research Conference on the Identification of Scientific Talent*, pp.162–174。
+- 辅助核验全文授权状态未确认；详见SOURCE-ACCESS.md。
+- 修订日期：2026-12-31。
