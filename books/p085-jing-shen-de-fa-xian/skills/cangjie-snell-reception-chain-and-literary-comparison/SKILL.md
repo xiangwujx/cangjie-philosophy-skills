@@ -131,3 +131,18 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 因此，本卡的阿卡迪亚案例已从“只有1944年论文元数据和片段”升级为“1953年早期英译本完整章节可读”；但1944年原论文和后期德文定型版仍需独立核对，不能宣称各版全文相同。
 
 来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.12, pp.264–280; ch.13, pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mappings: ch. XV, pp.244–256; ch. XVI, pp.257–274 (2011 9th ed.). See SOURCE-AUDIT §§67–68.
+
+
+## 第七章作者正文补证：阿里斯托芬—施莱格尔—尼采的审美接受链
+
+1953年英译本第六章“Aristophanes and Aesthetic Criticism”（pp.113–135）现已取得完整OCR；后期德文版对应第七章“Aristophanes und die Ästhetik”（2011年第九版pp.111–126），尚未逐字校勘。
+
+斯内尔在本章重建一条接受链：
+1. 阿里斯托芬《蛙》对埃斯库罗斯崇高、庄严和神话整体性的肯定，以及对欧里庇得斯纤细语言、心理化人物和苏格拉底理性分析的批评；
+2. 施莱格尔直接借用《蛙》，将欧里庇得斯视为悲剧衰败和英雄时代精神消退的标志；
+3. 尼采进一步把这种判断提升为神话、艺术和生命力量与苏格拉底理性主义之间的普遍文化冲突；
+4. 斯内尔反向回到欧里庇得斯原剧，指出《美狄亚》《希波吕托斯》《伊菲革涅亚在奥利斯》呈现内在良知、激情冲突、道德禁制和个人道德热情；并引用歌德对欧里庇得斯的肯定，纠正施莱格尔/尼采的单向衰败叙事。
+
+**执行步骤补充**：每次追踪接受链时，区分直接引用、结构相似、共同传统和后世理论扩张；再回到原作核验后世论断是否保留了原语境。还要检查后来的批评者是否把局部审美判断转化为普遍文明规律。
+
+**边界**：斯内尔承认无法完全确定《蛙》中哪些观点属于阿里斯托芬个人、哪些属于时代共识；他对阿里斯托芬“浪漫反动者”的评价也属于现代价值判断，应接受审查。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.6, pp.113–135; Internet Archive full OCR, item discoveryofmindg00sneluoft. See SOURCE-AUDIT §75.
