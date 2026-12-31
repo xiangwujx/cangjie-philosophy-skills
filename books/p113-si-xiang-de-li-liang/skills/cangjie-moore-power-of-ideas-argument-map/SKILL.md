@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-argument-map
 description: |
   当一段讲话或材料听不出重点、也驳不倒时使用：画论证图——方框写结论，箭头写「因为」，并列写「而且」，标出哪些是例子、哪些是重复；判据是「一张图＋三处可攻点」。适用于听汇报、读文件、写评论、备课。不适用于纯叙述与叙事文本（按文体）。英文触发： map the argument.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 3 第一环；4 第1章
+source_chapter: Chapter 1 Powerful Ideas, pp.9–10
 tags: [moore, argument, cangjie]
+provenance: project_visualization_tool_based_on_author_argument_analysis
 related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-of-ideas-valid-vs-true, cangjie-moore-power-of-ideas-text-as-drill]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## R — 原文 / 原著方法论资源
 
-哲学的方法论工具是证明与逻辑；读者的位置不是被动的知识接收者，而是主动的哲学论证参与者（3 第一环；4 第1章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版Chapter 1说明，提出立场并给出理由才构成论证；逻辑考察理由是否真正支持结论，良好的哲学论证还要面对反论证并为假设辩护（pp.9–10）。作者没有在该处提出方框、箭头式的论证图。本卡的图示符号、节点结构和“可攻点”记录属于项目可视化工具。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## A1 — 原著中的应用
 
-解析稿把「证明与逻辑」列为第一环的核心论证工具（3 第一环）。
+Chapter 1以“宇宙不可能自我造成”等论证示例说明理由与结论的关系，并要求回应对关键假设的反驳。把论证拆成图形，是本项目为便于审阅而增加的表示方式。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## B — 边界
 
-图会失真：解析稿指出论证常有隐含环节；故本卡要求标出「此处有跳步」（2 认知贡献）。
+图示可能遗漏语境、隐含前提或修辞作用；图形只是辅助，不替代完整文本阅读。
 
 ### 使用纪律
 
-- R 段为解析稿对 3 第一环 的转述。
-- 须画箭头。
-- 须标跳步。
+- 作者依据是论证、逻辑和反论证的说明；图示格式属于项目工具。
+- 须画出理由与结论关系。
+- 须标记隐含前提和推理跳步。
 
 ## 相关 Skills
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed.（授权连续全文尚未取得；原文定位范围见SOURCE-ACCESS.md）。
 - **蒸馏日期**：2026-12-23。
