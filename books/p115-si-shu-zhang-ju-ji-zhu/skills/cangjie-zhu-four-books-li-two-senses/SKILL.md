@@ -3,7 +3,7 @@ name: cangjie-zhu-four-books-li-two-senses
 description: |
   解释朱熹文本中的理、性、情概念时使用：辨析“理”在具体语境中承担的解释性和规范性功能，再检查性与情的关系，避免把不同文本中的术语公式拼接成一个未经论证的体系。
 source_book: 朱熹《四书章句集注》
-source_chapter: 《中庸章句》首章及相关章句
+source_chapter: 《中庸章句》首章及相关章句；《孟子集注》卷十三《尽心章句上》
 provenance: author_concepts_plus_project_analysis
 tags: [zhu-xi, li, nature, emotion, conceptual-analysis, project_transfer, cangjie]
 related_skills: [cangjie-zhu-four-books-zhonghe-before-after, cangjie-zhu-four-books-three-layer-reading]
@@ -42,5 +42,6 @@ related_skills: [cangjie-zhu-four-books-zhonghe-before-after, cangjie-zhu-four-b
 ## 审计信息
 
 - 工作文本：《中庸章句》首章及相关章句。
-- 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)
+- 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句
+- 《孟子集注》卷十三：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/孟子集注卷十三
 - 修订日期：2026-12-31。
