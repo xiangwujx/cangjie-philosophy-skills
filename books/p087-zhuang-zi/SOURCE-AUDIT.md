@@ -99,3 +99,15 @@
 - 传世三十三篇结构与郭象整理本相关；关于早期五十二篇本与郭象删定过程，应以版本史文献为据，避免把传统叙述写成无争议的单一事实。
 - 用户书稿“内七篇”列表漏列《德充符》，已在本审计记录；本轮未擅自修改书稿文件。
 - “坐忘”归属只标注为传世《大宗师》篇的修养境界，不以传统内篇归属直接推定庄周亲笔。
+
+
+## 9. 作者归属研究的可复核参考
+
+- Stanford Encyclopedia of Philosophy, “Zhuangzi” (substantive revision 2024)：将《庄子》明确描述为庄周及其他作者的文本汇编，并专门讨论文本演变和不同解释叙事。
+  https://plato.stanford.edu/entries/zhuangzi/
+- Internet Encyclopedia of Philosophy, “Zhuangzi”：说明传统上将前七篇归于庄周，同时指出《庄子》是包含多个道家思想脉络的选集，郭象整理了五十二篇本为三十三篇本；并记录近年来对庄周是否亲著任何篇章的怀疑意见。
+  https://iep.utm.edu/zhuangzi-chuang-tzu-chinese-philosopher/
+- A. C. Graham, “How Much of the Chuang-tzu Did Chuang-tzu Write?”（收入其《Chuang-tzu: The Inner Chapters》相关研究）；用于说明篇章分组与作者归属问题长期存在学术讨论。
+- 刘笑敢：《庄子哲学及其演变》，中国社会科学出版社；其分篇与思想群研究可作为中国学界的一种重要方案，但不应视为唯一分类。
+
+以上参考支持“文本层累、内篇传统归属、作者归属有争议”的审慎表述；不支持将任何单一分篇方案宣布为最终定论。
