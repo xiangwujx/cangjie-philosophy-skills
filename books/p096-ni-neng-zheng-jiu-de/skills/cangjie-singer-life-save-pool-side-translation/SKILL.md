@@ -1,66 +1,41 @@
 ---
 name: cangjie-singer-life-save-pool-side-translation
 description: |
-  当一条统计性灾难消息被你一眼扫过、心里没起波澜时使用：做一次翻译——把数字改成「此刻身边的一个具体人+我要不要绕过去」，并写下你绕行的理由；判据是「翻译句＋绕行理由核查」。适用于读灾情通报、看公益新闻、写募捐文案、自省冷漠。不适用于需要专业研判的应急处置（按预案）。英文触发： translate the statistic into a poolside scene.
-source_book: 彼得·辛格《你能拯救的生命》
-source_chapter: 1·2 立论一；应用启示
-tags: [singer, ethics, cangjie]
-related_skills: [cangjie-singer-life-save-equal-weight-scale, cangjie-singer-life-save-recognizable-face-design, cangjie-singer-life-save-duty-when-state-absent]
+  当你看到远方的贫困或灾难数据，却因距离和规模而无动于衷时使用：把抽象信息转成“池边救孩子”的近距离情境，再检查距离、人数和可见性是否构成真正相关的道德差异。适用于伦理讨论、公益决策和个人捐赠复盘。英文触发： translate distant suffering into the drowning-child case.
+source_book: Peter Singer, The Life You Can Save: How to Do Your Part to End World Poverty, 10th Anniversary Edition (2019; first edition 2009)
+source_chapter: Ch. 1 “Saving a Child,” pp. 3–16; Singer, “Famine, Affluence and Morality” (1972)
+method_origin: project_level_moral_imagination_tool_from_Singer_drowning_child_argument
+evidence_level: full_primary_text_verified_2019_edition
+text_layer: project_tool
+tags: [singer, moral-duty, poverty, cangjie]
+related_skills: [cangjie-singer-life-save-equal-weight-scale, cangjie-singer-life-save-recognizable-face-design, cangjie-singer-life-save-aid-skepticism-ledger]
+source_analysis: 旧解析稿“彼得·辛格《你能拯救的生命》.md”未在当前Library检出；改用作者/项目官网公开的2019十周年修订版完整PDF核验。版权页确认初版2009、修订版2019；本卡锚定2019版第1章，并注明池边思想实验最初发表于1972年论文。
 ---
 
 # 把远方数字翻译成池边场景
 
-## R — 原文 / 原著方法论资源
+## R
+第一章以浅池中即将溺水的孩子为思想实验：救人只需付出弄脏衣服、损坏鞋子和迟到等有限代价，大多数人都会认为应当救人。辛格把这一判断用于远方极端贫困：距离、国籍和受助者数量本身，并不自动降低每个生命的道德重要性。该思想实验最初发表于1972年的《饥荒、富裕与道德》。
 
-路过浅池见儿童溺水，任何人都会涉水救之，哪怕弄湿贵鞋；若不会以「我不认识她」「溺死儿童很多」为由走开，就不该以同样理由对远方儿童袖手——距离不构成道德差异，数量不构成冷漠许可证（1·2 立论一）。
+## I
+把远方苦难转成近距离案例，检查哪些差异真正影响义务，哪些只是降低情绪反应的心理距离。再把情绪判断交给可行性和效果证据校验。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：2019版第1章“Saving a Child”，pp.3–16。辛格还援引佛山王悦事件，并把可预防的儿童死亡与池边救援进行比较。
 
-## I — 方法论骨架
+## A2
+当你看到“数百万儿童缺乏基本医疗”“某地区灾害造成大量伤亡”等统计信息，却很快滑过时使用。
 
-距离替你开了脱，翻译能把它拆掉。
+## E
+1. 写下一个具体、可预防的伤害及其受害者。
+2. 将情境改写为：一个你看得见、能安全帮助的人正处于同类危险中。
+3. 列出远方案例与池边案例的差异。
+4. 逐项判断差异是否具有道德相关性：距离、国籍、人数、是否亲眼看见，通常不能单独构成免责理由。
+5. 估算自己能够提供的帮助及其真实代价。
+6. 查明是否存在有效、可信且能触达受助者的干预方式。
+7. 选择一项与自身能力相称的行动，并复核其实际效果。
 
-## A1 — 原著中的应用
-
-解析稿给出的应用程序是：把每条统计灾难改写为「池边场景」，如「27名儿童因腹泻死亡」＝「今天池边有27个孩子，我路过27次」（1·2 应用启示）。
-
-## A2 — 触发场景
-
-读到某地儿童死亡统计；看到灾害通报；刷到重病求助；写募捐推文。
-
-## E — 可执行步骤
-
-1. 抄下那条统计消息
-2. 翻译成池边场景（时间、人物、你的位置）
-3. 问：我会走过去吗
-4. 写下我实际的绕行理由（一句）
-5. 核：这理由若放在池边是否成立
-6. 给一个不绕道的具体动作（金额、转发、报名）
-
-**预期产出**：原消息、翻译句、绕行理由、理由核查、具体动作。
-
-**判停条件**：需要专业研判与统一调度的应急处置（救援、防疫），按预案执行，不作个人道德翻译。
-
-## B — 边界
-
-翻译不是煽情：解析稿强调距离造成的冷漠是「装置」不是「立场」，故本卡用于拆装置，不用于制造愧疚（1·2）。
-
-### 使用纪律
-
-- R 段为解析稿对 1·2 立论一 的转述。
-- 须核绕行理由。
-- 须落到一个动作。
-
-## 相关 Skills
-
-- `cangjie-singer-life-save-equal-weight-scale`
-- `cangjie-singer-life-save-recognizable-face-design`
-- `cangjie-singer-life-save-duty-when-state-absent`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·辛格《你能拯救的生命》（解析稿：彼得·辛格《你能拯救的生命》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 思想实验建立道德比较，不证明每笔捐款都能直接挽救一条生命。
+- 远方贫困的因果结构、干预方式和长期效果需要单独调查。
+- 不得用情绪冲击替代对组织能力、成本和证据的核查。
