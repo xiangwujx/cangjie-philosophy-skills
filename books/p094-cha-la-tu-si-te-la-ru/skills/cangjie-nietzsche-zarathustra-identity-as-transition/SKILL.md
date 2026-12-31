@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-identity-as-transition
 description: |
   当一个人（或一个单位）在身份问题上僵住——反复追问「我到底是谁、我适合什么」——时使用：改问三件——正在从什么走向什么、需要放弃什么、要带走什么；判据是「一句过渡句＋放弃清单」。适用于职业转换、机构转型、退休适应、青年择业。不适用于法定身份认定（按程序）。英文触发： from what, to what, giving up what?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 3·3 模型三 绳索与桥
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Zarathustra’s Vorrede §4；Von den drei Verwandlungen
+method_origin: project_level_transition_and_identity_reflection
+evidence_level: primary_text_verified_via_eKGWB_part_I
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, identity, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-camel-lion-child-audit, cangjie-nietzsche-zarathustra-past-three-sentences, cangjie-nietzsche-zarathustra-gift-not-hoard]
 ---
