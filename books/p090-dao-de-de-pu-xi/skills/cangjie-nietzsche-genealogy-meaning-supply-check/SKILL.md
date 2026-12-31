@@ -5,6 +5,8 @@ description: |
 source_book: 项目级分析工具；以Nietzsche《Zur Genealogie der Moral》第三篇§28为理论参照
 source_chapter: Dritte Abhandlung §§23–28
 method_origin: project_level_tool_from_nietzsche_ascetic_ideal_analysis
+evidence_level: project_level_tool_from_textual_analysis
+text_layer: project_tool
 tags: [nietzsche, ascetic-ideal, suffering, cangjie]
 related_skills: [cangjie-nietzsche-debt-guilt-internalization, cangjie-nietzsche-genealogy-cost-ledger, cangjie-nietzsche-genealogist-self-audit]
 ---
