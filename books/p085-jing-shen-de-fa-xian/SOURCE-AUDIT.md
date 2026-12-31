@@ -456,3 +456,16 @@ Nikolaos Loukidelis在“Theorie und Praxis beim frühen Habermas”中，明确
 **暂定候选分析链**：界定具体时期中的理论活动与实践活动 → 识别承担者及其社会角色 → 比较知识目标、行动目标和制度条件 → 追踪二者关系的变化 → 检查跨文化比较中的可比性与材料缺口。此链条是本项目为审计而提出的工作假设，尚未证实为Snell明确自述的方法。
 
 来源：Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” pp. 177–179, esp. pp. 177–178 and notes 32–40; citing Bruno Snell, *Die Entdeckung des Geistes*, 9th ed. (Göttingen, 2011), pp. 275–282. https://www.academia.edu/143717747/Theorie_und_Praxis_beim_fr%C3%BChen_Habermas
+
+
+## 30. 第十四章“人性的发现以及我们对希腊人的态度”：原文引文与历史叙事批判
+
+Noga Mishliborsky 2024年专著直接引述斯内尔第十四章《Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen》（《人性的发现以及我们对希腊人的态度》）第238–239页。引文中斯内尔回顾一战后欧洲人对传统人文主义是否已经过时的疑问，并提出“希腊人对我们意味着什么？”（“Was bedeuten uns die Griechen?”）。该引文可确认第十四章不只讨论古希腊文本内部的思想史，也反思现代欧洲与希腊古典传统之间的关系。
+
+Mishliborsky进一步提出批判：斯内尔在强调希腊历史特殊性的同时，有时仍把现代欧洲概念（例如认识主体与被认识对象的二分）投射回古希腊，并把希腊视为欧洲思想的起源。这形成一个重要张力：历史化解释与欧洲谱系叙事并存。该批判需要与斯内尔《导言》中“证明希腊成就的历史性而非无时间的人性”的自我表述并读，不能简单判为作者毫无历史意识；真正需要检验的是，历史差异是否最终又被组织成通向现代欧洲主体的单线进步史。
+
+### 方法归属判断
+
+目前证据支持把第十四章作为项目级“历史进步叙事与评价尺度审查”的关键案例：区分作者对现代人文主义危机的历史描述、对希腊传统价值的辩护，以及关于欧洲思想起源的实质主张。该章没有提供一套可独立提炼的操作步骤，因此不新增作者方法Skill；相关批判工具继续标注为项目级工具。
+
+来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), pp. 69–70, esp. notes 203–206; quoting Bruno Snell, “Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen,” in *Die Entdeckung des Geistes*, pp. 231–243, esp. pp. 238–239. Open-access PDF: https://unglueit-files.s3.amazonaws.com/ebf/1be7359158394862a759a15342cd540d.pdf
