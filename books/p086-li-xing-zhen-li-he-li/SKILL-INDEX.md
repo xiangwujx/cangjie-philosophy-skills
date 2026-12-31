@@ -1,20 +1,25 @@
-# 希拉里·普特南《理性、真理和历史》 · Skill 索引
+# 希拉里·普特南《理性、真理和历史》· Skill索引
 
-- 源稿：`希拉里·普特南《理性、真理和历史》Y.md`
-- 卡片数：13
+- 原著：Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981
+- 文本：Internet Archive 1981年版完整OCR；九章及附录页码已核验
+- 当前Skill数：8（原13项候选合并重蒸馏）
+- 证据层级：完整书本OCR与关键段落核验；未逐页校对纸本/扫描图像
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-putnam-reason-god-eye-check` | 这个「绝对标准」真能用吗 | 当有人用「客观事实就是这样」「站在全局看」「不以人的意志为转移」压住异议时使用：追问这个标准能否被实际操作——谁站到世界 |
-| 2 | `cangjie-putnam-reason-self-refutation-disinfect` | 这句话套回自己会怎样 | 当一种说法以全称否定出现（「一切皆阴谋」「没有真相」「所有专家都被收买」「谁都不可信」）时使用：把该说法套回自身，看它是 |
-| 3 | `cangjie-putnam-reason-better-concept-check` | 说「更好」，就已经借了一把尺 | 当有人一边说「没有高下之分、各有各的道理」，一边又在批评、比较、劝人改进时使用：指出他已在使用「更好／更差」，请他交代这 |
-| 4 | `cangjie-putnam-reason-idealized-acceptability` | 现在对，不等于永远对；但也不能随便对 | 当你需要给一个判断定「真」的份量（写进报告、作为依据、对外发布）时使用：按双限定表述——它可以超出此刻的证明（承认当下有 |
-| 5 | `cangjie-putnam-reason-operationalize-or-suspend` | 「理想状态」谁来判定：要么制度化，要么承认悬空 | 当讨论中出现「按理说应该」「理想情况下」「最佳状态」并据此要求别人时使用：追问判定者与判定程序；能给制度形式就给（谁评、 |
-| 6 | `cangjie-putnam-reason-no-neutral-facts` | 没有「纯事实」：指标里已经选了价值 | 当一份报告、算法或评估声称「只看数据、价值中立」时使用：追查指标怎么选的、什么被计入了什么被漏掉、口径由谁定，指出价值已 |
-| 7 | `cangjie-putnam-reason-reference-causal` | 这词指的是什么：看它跟什么接触过 | 当你怀疑一个词在被空用（二手转述里的术语、AI 生成的段落、道听途说的地名与人名）时使用：查这个词的指称是靠什么链条固定 |
-| 8 | `cangjie-putnam-reason-two-vantage` | 「不否认它存在」，但「独立于一切视角」说不出口 | 当你被指责「你说没有客观世界」而其实你只是想限制说法的范围时使用：把两件事分开——世界独立存在（不否认）与「世界独立于一 |
-| 9 | `cangjie-putnam-reason-weak-skepticism-limit` | 消毒只杀强版：剩下那个弱版怎么办 | 当你用一个漂亮的反驳结束了一场怀疑（「这不可能是假的，否则话都说不通」）却发现对方仍在不安时使用：区分强陈述（「我确实是 |
-| 10 | `cangjie-putnam-reason-shared-yardstick-presupposition` | 说「他们也在进步」，就假定了一把共同的尺 | 当你要比较两个差异极大的体系（不同学派、不同文化、两代人的做法）并判断谁更进步时使用：先查双方是否共享同一把尺（同一问题 |
-| 11 | `cangjie-putnam-reason-progress-yardstick` | 「进步」这把尺，是谁造的 | 当你用「先进／落后」「发达／欠发达」给一个群体、地区或做法排序时使用：查尺子的来源（哪套现代标准、谁定的指标）、被排低者 |
-| 12 | `cangjie-putnam-reason-consensus-not-truth` | 大家都同意，不等于就是对的 | 当一项判断的依据是「会上一致同意」「行业都这么说」「大家都认为」时使用：把共识与正确分开——共识可能错，检查它是否经过反 |
-| 13 | `cangjie-putnam-reason-conversation-vs-constraint` | 光有对话不够：还得有约束 | 当一个组织或圈子以「多沟通、多对话」为名，却始终没有判准与纠错时使用：检查对话是否带约束——有无共同标准、是否允许说「这 |
+| # | Skill | 名称 | 原著锚点 | 何时用 |
+|---|---|---|---|---|
+| 1 | `cangjie-putnam-biv-transcendental-reference-test` | 缸中之脑假设的语义自我挫败检验 | Ch.1, pp.1–21 | 检查全局BIV假设是否能按原意指称真实大脑和容器 |
+| 2 | `cangjie-putnam-reference-and-causal-chain-audit` | 指称与因果链审计 | Ch.1–3, pp.1–74 | 分析语言入口/出口、社会联系、相似性和因果链 |
+| 3 | `cangjie-putnam-internal-realism-viewpoint-audit` | 内在实在论与上帝视角审查 | Ch.3, pp.49–74 | 区分世界约束与脱离概念框架的唯一描述 |
+| 4 | `cangjie-putnam-mind-body-functional-role-audit` | 心身关系：功能角色与质感审查 | Ch.4, pp.75–102 | 分析功能主义、多重实现、qualia和意识归属 |
+| 5 | `cangjie-putnam-idealized-rational-acceptability` | 理想化的理性可接受性分析 | Ch.3 & 5, pp.49–74, 103–126 | 区分当前共识、理由与理想化真理 |
+| 6 | `cangjie-putnam-historical-rationality-progress` | 理性历史性与进步主张审查 | Ch.7–8, pp.150–200 | 检查科学进步是否被不当推广到政治、道德和文化 |
+| 7 | `cangjie-putnam-fact-value-cognitive-entanglement` | 事实—价值纠缠与价值判断的认知性 | Ch.6 & 9, pp.127–149, 201–216 | 分析事实、经验、价值和理由的关系 |
+| 8 | `cangjie-putnam-relativism-limit-concept` | 相对主义与理想真理的界限概念 | Ch.5 & 9, pp.103–126, 201–216 | 检查“只有对话/只有共识”的立场是否仍预设客观正确性 |
+
+## 使用纪律
+
+- Putnam原文论证与项目级执行步骤分开。
+- BIV论证仅针对“始终在缸中”的特定全局假设。
+- Putnam批判因果链作为唯一指称机制，不得误写成单一因果外在论。
+- 内在实在论不等于主观主义；功能主义不等于已解决qualia。
+- 不把Habermas理想言谈情境或Williams之辩归入本书。
