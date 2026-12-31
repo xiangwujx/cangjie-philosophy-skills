@@ -3,7 +3,7 @@ name: cangjie-saito-anthropocene-capital-stagnation-not-degrowth
 description: |
   当本地经济增速下滑，有人称之为「已经在减量发展」时使用：做性质判定——停滞是仍以增长为纲而未达标的失败，去增长是以减量为策的自觉安排；判据是「纲领判据＋三项安排」。适用于地方经济分析、转型叙事、汇报口径、政策辩论。不适用于纯统计数据描述（按统计）。英文触发： stagnation is not degrowth.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 第3章「資本主義システムでの脱成長を撃つ」（官方目录证据；正文待核）
+source_chapter: 第4章「『人新世』のマルクス」（官方目录证据；正文待核）
 tags: [saito, policy, cangjie]
 provenance: project_conceptual_distinction_based_on_author_chapter
 related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-saito-anthropocene-capital-shorter-hours]
@@ -13,7 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 ## R — 原文 / 原著方法论资源
 
-官方目录在第3章提出“失われた三〇年は脱成長なのか”以及“脱成長の意味を問い直す”等问题，支持作者确实讨论停滞与去增长的区别。现卡进一步用总量目标、工时和公共服务三项安排判定是否为主动去增长，是项目级操作化，不能归为作者的三项标准。
+官方目录在第4章「『人新世』のマルクス」中提出“失われた三〇年は脱成長なのか”以及“脱成長の意味を問い直す”等问题，支持作者确实讨论停滞与去增长的区别。现卡进一步用总量目标、工时和公共服务三项安排判定是否为主动去增长，是项目级操作化，不能归为作者的三项标准。
 
 ## I — 方法论骨架
 
