@@ -21,7 +21,15 @@
 - 文本质量：网站说明其底本为图书馆扫描件OCR，并经人工校正；个别脚注和异文仍需回看页图像。
 - 优点：法文全文可连续阅读，段落编号完整，并附英文对照和文本说明。
 
-### 2. Harvard Leibniz Online / Gerhardt French
+### 2. Hannover / Gottfried Wilhelm Leibniz Bibliothek 手稿档案定位
+
+- 官方机构资料给出的手稿签名：**GWLB: LH IV, 1, 1a, Bl. 1r**。
+- 证据入口：[Hannover官方介绍PDF（英文）](https://www.hannover.de/content/download/654487/file/Leibniz_englisch.pdf)，第11页；德文版同页亦列出该签名。
+- [Leibniz Edition Catalogue](https://leibniz-katalog.bbaw.de/en)说明其目录覆盖七万余条莱布尼茨文献，并链接已知数字化手稿，包括汉诺威图书馆LH与LBr全宗。
+- [LH IV, 1手稿目录页](https://www.gottfried-wilhelm-leibniz-gesellschaft.de/leibniz-digital-resources/3-handschriften/handschriftenmanuscripts-lh-4-1.html)提供该档案组的目录入口。
+- **当前证据边界**：已确认档案签名和官方目录入口；尚未取得可直接核验的整份《单子论》手稿逐页影像，也未确认目录中的数字化链接是否覆盖该卷全部叶片。不得把档案定位等同于已取得完整手稿扫描件。
+
+### 3. Harvard Leibniz Online / Gerhardt French
 
 - 文本入口：https://leibniz-search.digitalhumanities.fas.harvard.edu/entries/gerhardt6_21/
 - 页面标注：Die sog. “Monadologie”；Gerhardt French。
@@ -29,7 +37,7 @@
 - 手稿第一页图像：https://leibniz-search.digitalhumanities.fas.harvard.edu/images/monadologie-1.jpg
 - 页面可用于核对Gerhardt法文文本与手稿形态。
 
-### 3. 其他校订本与手稿来源
+### 4. 其他校订本与手稿来源
 
 - Émile Boutroux的1881年校订本：*La Monadologie d'après les trois manuscrits*，以三份手稿为基础；可作为异文对照。UQAM数字版说明其所据文本来自Boutroux版的1978年Delagrave重印本。
 - 1886年Bertrand版：完整法文文本，可作辅助校对。
