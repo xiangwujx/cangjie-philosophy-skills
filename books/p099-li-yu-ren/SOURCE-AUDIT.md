@@ -71,7 +71,7 @@
 | Part I, Chs. 4–5 | 常识道德的直接集体自败、特殊义务与理论修订 | self-defeat-test；self-interest-self-defeat |
 | Part II, Chs. 6–7 | 自利理论与现时目标理论的冲突；Critical Present-aim Theory | critical-present-aim；argument-types |
 | Part II, Ch. 8 | 时间中立、理由的时间相对性及理论结构问题 | time-neutrality-check；critical-present-aim；argument-types |
-| Part II, Ch. 9 | 对自利理论的总结及不同自利标准的比较 | critical-present-aim（并参照Appendix I） |
+| Part II, Ch. 9 | 以事后悔意、Proximus案例与不一致性论证反驳自利理论 | critical-present-aim；time-neutrality-check；argument-types |
 | Part III, Chs. 10–13 | 还原论、心理关联/连续性、Relation R、何者重要 | continuum-not-same |
 | Part III, Chs. 14–15 | 责任、承诺、人的分离性与分配正义 | continuum-not-same；separateness-scope-weight |
 | Part IV, Ch. 16 | 未来世代、社会贴现率、非同一性问题 | time-neutrality-check；identity-unbind |
