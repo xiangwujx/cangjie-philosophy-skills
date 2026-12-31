@@ -1,6 +1,7 @@
 ---
 name: cangjie-zhuangzi-voice-vs-echo
-当你阅读一部多层累、多注疏或多人参与形成的经典，需要判断某个论点来自正文、后世注释、编纂层还是现代研究时使用：先标版本和篇章，再区分正文与注疏，最后按证据强弱标注作者归属置信度。适用于先秦诸子、经典注疏和多人编纂材料。英文触发： audit textual layers and authorship claims.
+description: |
+  当你阅读一部多层累、多注疏或多人参与形成的经典，需要判断某个论点来自正文、后世注释、编纂层还是现代研究时使用：先标版本和篇章，再区分正文与注疏，最后按证据强弱标注作者归属置信度。适用于先秦诸子、经典注疏和多人编纂材料。英文触发： audit textual layers and authorship claims.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 今本三十三篇、郭象整理史及内外杂篇作者归属研究
 evidence_level: key_passages_crosschecked_ctext_wikisource
