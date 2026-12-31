@@ -1,49 +1,59 @@
 # P097《千高原》全书结构框架（法语原版）
 
 ## 版本
-Gilles Deleuze et Félix Guattari, *Mille plateaux. Capitalisme et schizophrénie 2*, Les Éditions de Minuit, 1980, 648页。官方2013电子版652页。
+Gilles Deleuze et Félix Guattari, *Mille plateaux. Capitalisme et schizophrénie 2*, Les Éditions de Minuit, 1980，648页。官方2013电子版652页。
 
-## 全书15个高原
+## 一、全书15个高原
 
-| # | 法语标题 | 起始页 | 主题 |
+| # | 法语标题 | 页码 | 原文目录提示的核心内容 |
 |---|---|---:|---|
-| Avant-propos | 前言 | 8 | 高原结构与阅读方式 |
-| 1 | Introduction : Rhizome | 9 | 根茎、树根、连接、异质性、多重性、断裂、制图 |
-| 2 | 1914 – Un seul ou plusieurs loups ? | 38 | 多重性、狼群、分子/分子群体 |
-| 3 | 10000 av. J.-C. – La Géologie de la morale | 53 | 层、双重 articulation、内容与表达、抽象机器与组装 |
-| 4 | 20 novembre 1923 – Postulats de la linguistique | 95 | 语言学公设、言语行为、命令词、内容/表达、少数/多数 |
-| 5 | 587 av. J.-C.–70 ap. – Sur quelques régimes de signes | 140 | 符号体制、主体化、去疆域化 |
-| 6 | 28 novembre 1947 – Comment se faire un corps sans organes ? | 185 | 无器官身体、强度、层、谨慎艺术 |
-| 7 | Année zéro – Visagéité | 205 | 面孔性、白墙/黑洞、社会功能 |
-| 8 | 1874 – Trois nouvelles, ou « Qu’est-ce qui s’est passé ? » | 235 | 秘密、三条线、断裂 |
-| 9 | 1933 – Micropolitique et segmentarité | 253 | 分节、分子/分子群、微观政治、法西斯主义 |
-| 10 | 1730 – Devenir-intense, devenir-animal, devenir-imperceptible… | 284 | 生成、强度、动物生成、少数生成 |
-| 11 | 1837 – De la ritournelle | 381 | 节奏、环境、领土、音乐与组装 |
-| 12 | 1227 – Traité de nomadologie : la machine de guerre | 434 | 国家两极、战争机器、游牧空间、少数科学 |
-| 13 | 7000 av. J.-C. – Appareil de capture | 528 | 捕获装置、国家与经济机制 |
-| 14 | 1440 – Le lisse et le strié | 592 | 光滑空间与条纹空间 |
-| 15 | Conclusion : Règles concrètes et machines abstraites | 626 | 具体规则与抽象机器 |
+| Avant-propos | 前言 | 8 | 高原结构、作者共同写作、阅读方式 |
+| 1 | Introduction : Rhizome | 9–37 | 根茎、根/树、书的问题、根茎原则、地图/描图、高原 |
+| 2 | 1914 – Un seul ou plusieurs loups ? | 38–52 | 神经症/精神病、多重性、狼群、无意识与分子 |
+| 3 | 10000 av. J.-C. – La Géologie de la morale | 53–94 | 层、双重分节、环境、形式/物质、内容/表达、分子/分子群、抽象机器与组装 |
+| 4 | 20 novembre 1923 – Postulats de la linguistique | 95–139 | 命令词、间接言说、言语行为、非身体性转化、内容/表达、常量/变量、连续变化、主流/少数语言 |
+| 5 | 587 av. J.-C.–70 ap. – Sur quelques régimes de signes | 140–184 | 符号体制、主体化、欲望与激情、逃逸线、去疆域化 |
+| 6 | 28 novembre 1947 – Comment se faire un corps sans organes ? | 185–204 | 无器官身体、波与强度、层、谨慎艺术、欲望与选择 |
+| 7 | Année zéro – Visagéité | 205–234 | 白墙/黑洞、面孔性机器、脸与景观、面孔的社会功能 |
+| 8 | 1874 – Trois nouvelles, ou « Qu’est-ce qui s’est passé ? » | 235–252 | 秘密、三条线、切断、裂缝与断裂 |
+| 9 | 1933 – Micropolitique et segmentarité | 253–283 | 分节、分子/分子群、法西斯主义、权力中心、三条线及其危险 |
+| 10 | 1730 – Devenir-intense, devenir-animal, devenir-imperceptible… | 284–380 | 生成、异常者、多重性、经纬度、动物生成、少数生成、不可感知、音乐与生成 |
+| 11 | 1837 – De la ritournelle | 381–433 | 环境与节奏、标记与领土、表达与风格、领土性、组装与互组装、音乐 |
+| 12 | 1227 – Traité de nomadologie : la machine de guerre | 434–527 | 国家两极、战争机器的外在性、少数科学、国家思想与游牧学、游牧空间、光滑/条纹/孔洞空间 |
+| 13 | 7000 av. J.-C. – Appareil de capture | 528–591 | 国家、城市、交换与库存、土地租金、税收、公共工程利润、资本主义与国家、公理系统 |
+| 14 | 1440 – Le lisse et le strié | 592–625 | 纺织、音乐、海洋、数学、物理和游牧艺术模型 |
+| 15 | Conclusion : Règles concrètes et machines abstraites | 626–642 | 具体规则与抽象机器 |
 
-## 当前已直接核验的第一高原
+## 二、目前由法语原文节选直接支持的第一高原方法
 
-第一高原法语节选明确列出六项Rhizome原则：
-- connexion
-- hétérogénéité
-- multiplicité
-- rupture asignifiante
-- cartographie
-- décalcomanie
+### 1. Rhizome
+六项原则：连接、异质性、多重性、非意指性断裂、制图、描图。多重性按n−1构成；连接增加会改变多重性的性质；断裂后可能重新连接，也可能重新分层。
 
-导论还将书描述为agencement：由异质材料、日期、速度、分节线、层、领土性、逃逸线和外部连接构成。作者主张从功能与连接理解文本：它与什么机器连接、传递什么强度、引入并改变哪些多重性。去疆域化与再疆域化相互关联，逃逸线可能被重新组织或捕获。
+### 2. Plateau
+前言说明全书由高原构成，可在一定程度上独立阅读，结论除外。Minuit官方书目将高原说明为连续强度区域。不能简化为普通章节或随意拆装的模块。
 
-## 全书方法论候选
+### 3. Agencement与功能性阅读
+书本身被描述为由异质材料、日期、速度、分节线、层、领土性和逃逸线构成的组装。阅读时不只问“它意味着什么”，还要问“它与什么连接、传递什么强度、改变哪些多重性”。
 
-- Rhizome与树根/树状结构的差异。
-- Plateau作为连续强度区域。
-- Agencement的异质构成与外部连接。
-- 去疆域化/再疆域化及逃逸线的双重风险。
-- 皇家科学/游牧科学。
-- 战争机器与国家装置。
-- 光滑空间/条纹空间。
+### 4. 去疆域化/再疆域化
+兰花与黄蜂形成异质的共同根茎：不是简单模仿，而是代码捕获、代码增值、相互生成、去疆域化与再疆域化交织。逃逸线可能重新被组织、分层或捕获。
 
-这些候选必须逐高原回到法语原文核验，不以英译或二手解释替代。
+## 三、完整原文取得后重点评估的候选方法
+
+| 高原 | 候选概念 | 需要判断的实际操作价值 |
+|---|---|---|
+| 3 | 层、双重分节、内容/表达 | 是否能形成可靠的结构分析流程 |
+| 4 | 命令词、言语行为、主流/少数语言 | 是否能用于分析语言与制度权力 |
+| 9 | 微观政治、分节、三条线 | 是否能用于识别微观权力和风险 |
+| 11 | ritournelle、节奏与领土 | 是否能用于分析习惯、节律和空间组织 |
+| 12 | 战争机器、少数科学、国家思维、游牧空间 | 是否能形成不简化为去中心化的分析工具 |
+| 13 | 捕获装置、租金/税收/利润、资本主义公理系统 | 是否能用于分析制度和经济捕获机制 |
+| 14 | 光滑/条纹空间 | 是否能用于分析路线、度量、材料和移动机制 |
+
+## 四、方法提炼纪律
+
+- 不按15个高原机械拆成15张Skill。
+- 不把哲学概念直接改写成管理口号。
+- 先区分作者原文论证、概念解释、项目级操作化和后世研究。
+- 每项Skill必须有明确触发条件、执行步骤、适用边界和原文锚点。
+- 完整法语原文未取得的后续高原，不提前验收。
