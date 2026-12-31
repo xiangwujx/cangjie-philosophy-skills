@@ -191,3 +191,25 @@ Crofts梳理了Williams、Knox、Gaskin、Pelliccia等对Snell词汇方法的批
 - 将结论分级，并明确反证条件。
 
 参考：Joshua Crofts, *Mind, Emotion, and Responsibility: Studies in Homeric Psychology* (PhD thesis, University of St Andrews, 2022), pp. 44–50, DOI: https://doi.org/10.17630/sta/293
+
+
+## 13. 第十章“科学思想的起源”方法线索
+
+本轮找到第十章“The Origin of Scientific Thought”的英文在线转录。转录页面包含作者正文，但同时混入网页编辑者补注，且希腊语字符存在缺损，因此只把作者正文部分作为初步文本证据，不把编辑者总结当作Snell原文。
+
+可直接辨认的作者论证包括：
+- 语言史研究者应追问日常言语中哪些因素促进科学思维形成，以及前科学语言中有哪些可发展为科学术语的“种子”。
+- 定冠词由指示用法向特指、类指用法发展，使形容词或动词可以名词化，成为抽象思维中相对稳定的对象。
+- 不定式、分词等动词名词化形式，使行动、功能和结果可以被指称与讨论。
+- 系词、介词、连词等形式，使原先依赖语境的逻辑关系逐步获得明确表达。
+- 作者以荷马、赫西俄德、悲剧、赫拉克利特和柏拉图的语言材料作历时比较，重建抽象表达和理论思维的生成。
+
+学术交叉参照：
+- De Gruyter开放章节“Linguistic structure of Greek science”讨论Snell关于定冠词和抽象名词的论点，同时指出其把希腊语预设为科学思想天然载体的说法受到批评，并强调希腊科学语言还依赖术语定义、词汇扩展、句法清晰等其他条件。
+  https://www.degruyterbrill.com/document/doi/10.1515/9783110745832-025/pdf
+- 同书相关章节进一步承认Snell注意到希腊语的复合构词、冠词名词短语及派生词能力，同时反对把科学发展归结为单一语言特征。
+  https://www.degruyterbrill.com/document/doi/10.1515/9783110745832-025/pdf
+
+据此新增暂定Skill `cangjie-snell-linguistic-conditions-of-abstraction`，把作者研究路径提炼为“日常语言资源—语法机制—概念操作—历时变化”的追踪方法；同时明确不接受“希腊语独有地决定科学诞生”的强因果/文明等级结论。
+
+**证据边界**：目前可见第十章转录，不等同于取得1953年英译本完整扫描或德文后期定型版正文。该方法先标为早期英译转录支持，待后期版原文复核。
