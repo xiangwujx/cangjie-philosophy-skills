@@ -27,7 +27,22 @@ https://ci.nii.ac.jp/ncid/BA24926025
 - 该记录只证明目录馆藏，不证明实时在架、校外开放或可借出。
 - 具体利用规则必须按馆分别核对；不要将《千高原》的馆藏与利用规则套用到本书。
 
-## 3. 特殊格式数字馆藏
+## 3. Open Library / Internet Archive 法语增订版（优先核查）
+
+Open Library法语版本记录：
+https://openlibrary.org/books/OL17855616M/Capitalisme_et_schizophr%C3%A9nie_l%27anti-Oedipe
+
+Internet Archive馆藏记录：
+https://archive.org/details/capitalismeetsch0000dele
+
+- Open Library将其列为1975年Éditions de Minuit法语版，版本说明为“Nouvelle ed. augmentée”（增订版），并显示Borrow入口。
+- Internet Archive馆藏元数据确认：出版者Paris: Éditions de Minuit，语言French，ISBN 2707300675；记录标注Access-restricted-item=true，属于受限借阅，不是公开免费下载。
+- Internet Archive记录将其关联到Open Library edition OL17855616M；馆藏页说明文本扫描件存在，但需通过借阅权限访问。
+- Open Library官方借阅规则说明：注册账号后可借阅；参与馆藏的数字书可由世界各地用户借阅；期限为1小时浏览或14天（取决于该书是否完整借阅）；若已借出可加入等待名单。
+- 本轮仅核实到版本记录和Borrow入口，未登录、未替用户借阅，亦未确认实时可借状态。用户可自行登录后检查该版本的Borrow/Read in Browser状态；若成功借阅，可在借阅期内在线阅读，或按平台授权方式使用受控PDF/ePub。
+- 该版本与Minuit出版社现行数字版纸本ISBN 9782707300676具有书目对应关系，但仍须以借阅版版权页和目录核对其具体印次及文本页码。
+
+## 4. 特殊格式数字馆藏
 
 Bibliothèque Numérique Francophone Accessible（BNFA）有《L'Anti-Oedipe》书目，并列出DAISY与PDF格式：
 https://www.bnfa.fr/livre?biblionumber=27175
@@ -36,6 +51,6 @@ https://www.bnfa.fr/livre?biblionumber=27175
 - 这不是面向所有公众的开放下载渠道，使用资格和授权范围须遵守BNFA规则。
 - 不把搜索结果中出现PDF按钮等同于公众可合法自由下载全文。
 
-## 4. 当前结论
+## 5. 当前结论
 
-已确认存在合法的出版社完整法语数字版购买渠道，以及日本大学馆藏线索。已取得合法公开试读节选，但尚未取得完整原文文件；也未确认任何日本馆藏的实时状态或校外借阅资格。后续优先处理出版社数字版/试读文本核验与具体馆藏利用规则，不重复进行无目标的泛搜。
+已确认三类合法路径：出版社完整法语数字版购买、Open Library受限借阅法语增订版、日本大学馆藏阅览/借阅线索。当前已取得出版社授权试读节选；完整法语原文尚未实际取得。下一步优先核验Open Library借阅入口的实时可用状态；若无法借阅，再按用户所在地可执行的日本馆藏规则推进。
