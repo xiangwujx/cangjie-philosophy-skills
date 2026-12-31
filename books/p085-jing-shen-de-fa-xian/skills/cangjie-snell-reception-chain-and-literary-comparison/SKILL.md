@@ -3,7 +3,7 @@ name: cangjie-snell-reception-chain-and-literary-comparison
 description: |
   当某位作者、作品或风格被后世以固定标签理解，或现代作品与古代作品看似相似时使用：先找到具体接受文本，再逐层追踪中介来源、引用/改写关系和批评惯例，比较原作与接受文本的形式及语境，最后区分直接继承、经由中介形成的传统和独立相似。判据是「原作—中介—接受者链条＋文本对应＋语境差异＋继承判断」。适用于文学接受史、思想史、艺术史和概念传播研究。不适用于仅凭主题相似就断定直接影响。英文触发：trace reception chains and distinguish direct influence from mediated tradition.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on the 1948 German 2nd edition)
-source_chapter: Chapter 12, "Art and Play in Callimachus", pp. 264–280 (1953 English edition); German chapter XVI, "Arkadien. Die Entdeckung einer geistigen Landschaft", pp. 257–274 (2011 9th ed.; based on 1944 author article, pp. 26–41)
+source_chapter: 1953 English translation, Chapter XII, "Art and Play in Callimachus", pp. 264–280 (based on German 2nd ed., 1948; currently visible as an excerpt); German 9th ed. (2011), Chapter XV, "Über das Spielerische bei Kallimachos", pp. 244–256; separate comparison case: German 9th ed. Chapter XVI, "Arkadien. Die Entdeckung einer geistigen Landschaft", pp. 257–274 (1944 article metadata and searchable fragments located, full text not obtained)
 method_origin: author_text_directly_available_earlier_edition
 tags: [snell, reception-history, intertextuality, literary-comparison, historical-context]
 related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-discovery-abductive-alternatives]
@@ -17,7 +17,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 作者没有仅凭两位诗人的表面相似就判断直接影响，而是重建“古代作品—罗马接受—近代文学惯例—歌德”的传递链，并比较各阶段的文学观念、形式偏好和历史处境。
 
-本卡依据1953年英译本第十二章可见作者正文，以及第十三章《Arcadia: The Discovery of a Spiritual Landscape》的作者正文。另已取得斯内尔1944年德文原始论文《Arkadien, die Entdeckung einer geistigen Landschaft》全文（*Antike und Abendland* 1, no. 1, pp. 26–41）；该文于1946年收入《精神的发现》，对应德文第九版第十六章（pp. 257–274）。在该文中，斯内尔追踪波利比乌斯关于阿卡迪亚音乐训练的记载、忒奥克里托斯的西西里牧歌传统与维吉尔诗歌之间的材料转化，解释维吉尔如何把历史地理和文学传统重新组合为远离日常现实的诗性精神景观。此处已有1944年作者原始论文全文，证据等级高于此前仅有节选的记录；但1944年期刊版与1946年收入本书版、以及1975年后期定型版仍未逐句校勘。
+本卡的卡利马科斯案例依据1953年英译本第十二章“Art and Play in Callimachus”的可见作者文本节选（网页标注为节选，来源页码pp.264–280），并结合Ambühl、Häußler对斯内尔德文原文的有页码引述和对卡利马科斯原诗的核验。该英译本章节编号不得与德文第九版第十五章混用。关于阿卡迪亚案例，已定位斯内尔1944年德文原始论文《Arkadien, die Entdeckung einer geistigen Landschaft》的出版社书目记录和可检索文本片段（*Antike und Abendland* 1, no. 1, pp. 26–41）；出版社页面显示正文访问受限，项目端尚未取得完整、可逐页校验的论文全文。该文于1946年收入《精神的发现》，2011年第九版列为第十六章（pp.257–274）。现有片段和二级研究可支持对维吉尔如何重组阿卡迪亚文学传统的初步分析，但不能标记为原始论文全文核验完成；1944年期刊版、1946年收入本书版及后期定型版仍未逐句校勘。
 
 ## I — 方法论骨架
 
@@ -67,7 +67,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 ### 第十六章的作者原文补证：阿卡迪亚的文学空间生成
 
-1944年原始论文全文明确显示，斯内尔从维吉尔的阿卡迪亚表述逆向追踪来源：波利比乌斯关于阿卡迪亚人自幼学习歌唱及音乐竞赛的记载，如何与忒奥克里托斯的西西里牧歌范型结合，最终被维吉尔重构为远离现实生活、具有理想化和文学距离的牧歌空间。比较时还需区分忒奥克里托斯较现实、带反讽的牧人形象与维吉尔将其提升、净化后的诗性形象。该案例进一步验证本卡的核心步骤：追踪来源—识别中介—比较文本转化—解释接受者时代中的新功能。
+现有可检索片段与二级研究将斯内尔的阿卡迪亚论证概括为：从维吉尔的文学景观逆向追踪波利比乌斯关于阿卡迪亚音乐传统的记载及忒奥克里托斯牧歌范型，分析维吉尔如何重组古代材料，形成具有文学距离的理想化空间。由于1944年原始论文全文尚未取得，这一案例目前只能作为接受链方法的有限补充，不得表述为已逐页核验的作者全文。
 
 来源：Bruno Snell, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no. 1 (1944), pp. 26–41, DOI: 10.1515/9783110241143.26; reprinted in *Die Entdeckung des Geistes* (1946), German 9th ed. (2011), ch. XVI, pp. 257–274.
 
@@ -84,3 +84,17 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 5. 对强结论检查词例数量、上下文和竞争性解释。
 
 来源：Annemarie Ambühl, “Children as Poets – Poets as Children?” (2007), pp. 374–376; Reinhard Häußler, “Der Frieden des Alkidamas” (1999), n.94.
+
+
+### 第十五章作者解释的反向接受链审查：卡利马科斯的“儿童诗学”
+
+斯内尔将παῖς、παίζειν、παίγνιον等词联系起来，解释为卡利马科斯对自身诗歌的儿童性/游戏性描述，并以“新知性的天真”概括其诗风。这个判断必须回到原诗语境核验：
+
+- Häußler 1999年注释94指出，παίζειν与παίγνιον缺少卡利马科斯诗学语境中的原诗词例；唯一较直接的支撑是《起因》序诗fr.1.6的παῖς ἅτε。
+- Ambühl 2007年pp.379–381指出，fr.1.1–6中的儿童形象首先由特尔基涅斯作为贬抑性责难提出；fr.1.5残缺，不能确定具体比喻。fr.1.21–28的阿波罗训诫更突出诗歌技艺、纤细风格和避开旧有车辙的选择，不支持把儿童自发性当作创作理想。
+- Ambühl将斯内尔“新知性的天真”追溯到席勒及浪漫主义儿童观，认为现代美学范畴可能被反向投射到希腊化诗歌；《阿耳忒弥斯颂》中的儿童女神则承担解释成年女神身份起源的病因叙事功能。
+- Ambühl注释8还指出，1953年英译本某处关于“童年时代”与“希腊文化”的对照在1948年德文原文中不存在，必须逐句校对译本。
+
+此案例把本卡的接受链方法反向应用于现代研究者：原诗词例→斯内尔解释→斯内尔所借用的席勒/浪漫主义美学→后世研究对其证据充分性的检验。不得把Ambühl的批评方法误归给斯内尔，也不得将斯内尔的强解释直接当作卡利马科斯原诗事实。
+
+来源：Bruno Snell, “Über das Spielerische bei Kallimachos,” *Die Entdeckung des Geistes*, 2nd ed. (1948), pp.258–263, esp. p.259 (quoted by Ambühl); 3rd ed. (1955), pp.353–370, esp. p.361 (quoted by Häußler); 4th ed. (1975), pp.244–256, esp. p.249; 9th ed. (2011), ch. XV, pp.244–256; *The Discovery of the Mind*, trans. T. G. Rosenmeyer (1953), ch. XII, pp.264–280 (eNotes excerpt); Häußler 1999, n.94; Ambühl 2007, pp.374–381.
