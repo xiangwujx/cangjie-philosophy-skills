@@ -1,66 +1,41 @@
 ---
 name: cangjie-strawson-individuals-family-resemblance-tolerance
 description: |
-  当你为一个词（治理、参与、公平、社区）找定义，越找越僵、各方越吵时使用：改为列用法家族——三到五个典型用例、各自的关键特征、彼此重叠处；给出「工作定义」而非「唯一正解」；判据是「家族表＋工作定义＋不适用声明」。适用于政策起草、概念澄清会、跨部门对齐、教学。不适用于法律定义与标准术语（按法定）。英文触发： family of uses, not one essence.
-source_book: 彼得·F·斯特劳森《个体》
-source_chapter: 2·2 认知贡献；5 方法三
-tags: [strawson, language, cangjie]
+  当一个概念的实际用法复杂多样，单一必要充分条件无法合理覆盖时使用：以典型案例为中心，整理用法之间的重叠、相似和差异，再给出有范围的工作定义。适用于概念澄清、政策语言、跨学科讨论和教学。英文触发： map a family of uses without forcing one essence.
+source_book: P. F. Strawson, Individuals: An Essay in Descriptive Metaphysics (Methuen, 1959; Routledge 2002 reprint preview); Ludwig Wittgenstein, Philosophical Investigations, §§65–71 (source of the family-resemblance analogy)
+source_chapter: Strawson, Introduction, p. 11; Wittgenstein, Philosophical Investigations, §§65–71
+method_origin: project_level_operationalization_of_Strawson_adopted_Wittgenstein_tolerance_principle
+evidence_level: primary_text_preview_verified_Introduction_p11
+text_layer: project_tool
+tags: [strawson, wittgenstein, concepts, cangjie]
 related_skills: [cangjie-strawson-individuals-classification-not-reality, cangjie-strawson-individuals-describe-or-revise, cangjie-strawson-individuals-conclusion-strength-limit]
+source_analysis: 旧解析稿未在当前Library检出；Routledge 2002重印预览的1959年原著导言p.11明确借用维特根斯坦的家族相似比喻，并将宽容原则用于一般逻辑和语法结构。
 ---
 
-# 别追唯一正解：看它属于哪个用法家族
+# 用家族关系理解开放概念
 
-## R — 原文 / 原著方法论资源
+## R
+斯特劳森在导言中借用维特根斯坦的“家族相似”比喻，说明理解某些概念时，可以考察围绕典型范例形成的用法家族，以及成员之间的相似、重叠和逻辑联系，而不必预设一个覆盖所有用例的单一共同本质。他把这种宽容原则用于一般逻辑和语法结构的考察。
 
-作者采用维特根斯坦的家族相似比喻，对一般逻辑结构与语法结构采取宽容的原则，不以寻找充分必要条件为目标（导言，英文本第11页；5 方法三）。
+## I
+当概念用法确实呈现多中心、重叠和边界案例时，先描述用法网络，再提出有范围的工作定义。宽容不是放弃区分，而是避免过早强求单一本质。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Introduction, p. 11。斯特劳森明确提到维特根斯坦的家族相似比喻及宽容原则；比喻的源头应归于维特根斯坦《哲学研究》§§65–71，斯特劳森是在自己的论证中加以采用。
 
-## I — 方法论骨架
+## A2
+当“公平”“参与”“治理”“社区”等词在不同语境中有多个相关用法，争论却卡在唯一标准定义上时使用。
 
-找不出唯一标准，不代表这词没用。
+## E
+1. 写下争议概念及其使用场景。
+2. 收集3—5个真实、典型的用例，避免只收集支持自己立场的例子。
+3. 识别最具代表性的中心范例。
+4. 标注各用例之间的相似、重叠、差异和逻辑联系。
+5. 标出边缘案例及其为何处于边界。
+6. 给出有范围的工作定义，并说明它覆盖哪些用法、排除哪些用法。
+7. 若法律、技术或统计任务要求精确口径，另行制定可操作的正式定义。
 
-## A1 — 原著中的应用
-
-解析稿把「家族相似式的理解」列为方法三，并说明其认知贡献：不找充分必要条件，而看词在什么框架中被使用（2·2；5 方法三）。
-
-## A2 — 触发场景
-
-会上争「什么叫乡村振兴」；文件里「群众参与」各说各话；团队对「完成」理解不同。
-
-## E — 可执行步骤
-
-1. 写下争议词
-2. 列三到五个典型用例（真实场景）
-3. 提取每个用例的关键特征
-4. 标出重叠处与边缘例
-5. 写一条工作定义（够用即可）
-6. 附不适用声明，避免泛化
-
-**预期产出**：词、用例表、特征、重叠处、工作定义、不适用声明。
-
-**判停条件**：法律定义、国家标准术语、合同条款用语，按法定或约定含义执行。
-
-## B — 边界
-
-宽容不等于含糊：解析稿强调本书仍要求细密论证；故本卡要求给工作定义而非停止讨论（2·2）。
-
-### 使用纪律
-
-- R 段为解析稿对 5 方法三 的转述。
-- 用例须真实。
-- 须给工作定义。
-
-## 相关 Skills
-
-- `cangjie-strawson-individuals-classification-not-reality`
-- `cangjie-strawson-individuals-describe-or-revise`
-- `cangjie-strawson-individuals-conclusion-strength-limit`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·F·斯特劳森《个体》（解析稿：彼得·F·斯特劳森《个体》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 家族相似不意味着任何用法都可以接受。
+- 不是所有概念都缺少必要充分条件；适用前要证明用法确实具有开放结构。
+- 法律定义、工程标准和统计指标不能以宽容原则取代明确口径。
