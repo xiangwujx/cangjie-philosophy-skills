@@ -51,3 +51,8 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 - Coxon/DK编号差异、Doxa的认识地位、B6“第三道路”、思与存在的句法、B8形容词和球体意象等争议已明确标注。
 
 **当前状态**：P082仍在进行。主底本Coxon 2009已确认；7项Skill的原文案例测试、结构与边界验收已完成。本轮已补做Laks–Most 2016编排参照及B3/B8.34–36术语研究交叉核验，并写入SOURCE-AUDIT.md。尚未取得Laks–Most巴门尼德条目的完整希腊文本逐行对读，也未完成与其他希腊语批判版的全面异文校勘；因此不将P082标记为多版本校勘结案。
+
+
+## 交叉核验版本
+
+André Laks与Glenn W. Most编译的 *Early Greek Philosophy*, Volume V: Western Greek Thinkers, Part 2（Harvard University Press, 2016），巴门尼德章节pp.1–151，采用P/D/R主题组织。Berruecos Frank 2021年对该版与DK、Coxon的文本单位、证言和编辑切分作了专门比较。当前仍以Coxon 2009作为主要希腊语批判底本，Laks–Most用于补充Doxa证言和接受史核验。
