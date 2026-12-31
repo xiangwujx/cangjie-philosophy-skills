@@ -3,7 +3,7 @@ name: cangjie-nietzsche-zarathustra-symbol-as-relation
 description: |
   当你读到一个反复出现的比喻（桥、深渊、正午、舞蹈、重力）就想给它定一个固定含义时使用：改贴标签为画关系——记它的对立面、运动方向、身体感受，再看它在本篇里推动什么；判据是「三栏关系图＋一句作用」。适用于读诗与寓言、做品牌符号、设计宣传视觉、解梦式分析。不适用于标准图例与地图符号（按规范）。英文触发： image as relation, not cipher.
 source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
-source_chapter: Teil I: Von den drei Verwandlungen, Vom Geist der Schwere；Teil III: Von Gesicht und Räthsel；Teil IV: Das Zeichen
+source_chapter: Teil I: Von den drei Verwandlungen, Vom Geiste der Schwere；Teil III: Von Gesicht und Räthsel；Teil IV: Das Zeichen
 method_origin: project_level_symbolic_relation_analysis
 evidence_level: primary_text_verified_via_eKGWB_parts_I_III_IV
 text_layer: project_tool
