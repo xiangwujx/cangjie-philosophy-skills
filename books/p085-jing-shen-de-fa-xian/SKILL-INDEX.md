@@ -243,3 +243,8 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 阿卡迪亚各版本页码与证据状态校正
 
 1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”印刷页码为pp.281–309（此前误记为281–307，已统一更正）。1944年原刊pp.26–41的De Gruyter官方页面已定位，搜索引擎仅索引开篇片段，出版社正文仍不可访问；因此1944年全文仍未取得。详见SOURCE-AUDIT第77节。
+
+
+## 第三章原始文本来源已定位，正文待获取
+
+后期德文第三章“Die Welt der Götter bei Hesiod”原为斯内尔1952年Fondation Hardt首届研讨会报告，1954年收入 *La notion du divin depuis Homère jusqu'à Platon*（Entretiens I），pp.97–117；Fondation Hardt官网确认该系列已数字化并可通过e-periodica/E-Helvetica访问，但当前工具无法提取1954年卷正文。Willem den Boer 1980年对Snell以“神话到逻各斯”解释赫西俄德提出批评，可作后续反证。**状态：原始发表和正式数字馆藏路径已确认，全文未取得。**详见SOURCE-AUDIT第78节。
