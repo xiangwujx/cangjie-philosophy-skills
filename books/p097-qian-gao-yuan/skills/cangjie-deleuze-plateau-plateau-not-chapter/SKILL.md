@@ -1,66 +1,42 @@
 ---
 name: cangjie-deleuze-plateau-plateau-not-chapter
 description: |
-  当你设计一场长会、一门课、一份长文档，习惯性安排「铺垫—高潮—总结」却让人疲惫时使用：改成高原式推进——每一段自成一个可独立进入的强度平台，不靠层层加压到高潮；判据是「平台清单＋任取一段可独立读懂」。适用于课程设计、长文写作、系列宣讲、连续会议。不适用于必须递进铺垫的论证文（按论证）。英文触发： plateau, not climax.
-source_book: 德勒兹·加塔利《千高原》
-source_chapter: 1 Recite 提示；2·1 浏览路线②
-tags: [deleuze, design, cangjie]
-related_skills: [cangjie-deleuze-plateau-maze-entry-reading, cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-plural-voice-writing]
+  当你把“高原”误解为普通章节、独立模块或会议单元时使用：检查它是否构成持续的强度区域、内部节奏和横向连接，并区分可独立进入与完全不依赖上下文。适用于阅读复杂理论、课程设计和长期项目结构分析。英文触发： treat a plateau as a sustained region of intensity, not a chapter.
+source_book: Gilles Deleuze et Félix Guattari, Mille plateaux. Capitalisme et schizophrénie 2 (Minuit, 1980; 2013 electronic edition)
+source_chapter: Avant-propos, p. 8; Introduction : Rhizome, pp. 9–37
+method_origin: project_level_reading_and_design_tool_from_the_authors_plateau_form
+evidence_level: primary_french_excerpt_and_official_publisher_description_verified
+text_layer: project_tool
+tags: [deleuze-guattari, plateau, intensity, cangjie]
+related_skills: [cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-config-not-entity]
+source_analysis: Minuit官方节选前言说明本书由高原构成，除结论外可在一定程度上独立阅读；官方书目说明高原是连续强度区域。本卡合并原“maze-entry-reading”，并纠正“任意顺序阅读”及“模块化章节”的过度简化。
 ---
 
-# 「高原」不是章节，是不增不减的平台
+# 高原：连续强度区域，而非普通章节
 
-## R — 原文 / 原著方法论资源
+## R
+前言说明，本书由“高原”而非普通章节构成；除结论外，各高原在一定程度上可以独立阅读。Minuit官方书目将高原说明为连续的强度区域。因而，plateau既不是普通章节的同义词，也不只是可以随意拆装的模块；它强调强度、持续、内部变化和与其他高原的连接。
 
-解析稿特意提示：「高原」一词易被当作「章节」的雅称，而忽略其「强度不增不减的平台」之义（1 Recite 最易复述失败处）。
+## I
+阅读或设计一个高原时，重点检查某种强度如何持续、变化和连接，而不是预设线性铺垫—高潮—结尾结构。可以选择不同入口，但仍要记录概念依赖和跨高原联系。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Avant-propos, p.8；Introduction : Rhizome, pp.9–37。前言支持有限的独立阅读；官方书目说明“连续强度区域”的定义。
 
-## I — 方法论骨架
+## A2
+当复杂著作、课程或项目被强行设计成从第一步线性推进到唯一高潮，或把每一节都当成彼此无关的模块时使用。
 
-不必每段都为高潮服务。
+## E
+1. 界定正在形成的主题或问题区域。
+2. 标出其中持续起作用的强度、节奏、重复和变化。
+3. 找出该区域内部的阈值、转折和连接，而非只寻找高潮。
+4. 识别它与其他区域的近距离和远距离连接。
+5. 选择一个可理解的入口，同时记录阅读所需的先行概念。
+6. 允许不同路径进入，但保留整体地图和结论所依赖的关系。
+7. 检查该区域是否真正形成持续强度，还是仅被命名为“高原”。
 
-## A1 — 原著中的应用
-
-解析稿把「高原」的误读列为两处最易复述失败之一，明确其义为强度不增不减的平台（1 Recite）。
-
-## A2 — 触发场景
-
-设计五天的培训；写一份三万字的材料；做十二期系列宣讲；连开四小时会。
-
-## E — 可执行步骤
-
-1. 列出现有段落与各自强度
-2. 标出为「高潮」服务的铺垫段
-3. 把每段改为可独立成立的一节（自带问题与结论）
-4. 删掉只为铺垫而存在的过渡
-5. 任取一节给外人读，看能否独立读懂
-6. 调整顺序，使任意入口都可进入
-
-**预期产出**：段落清单、强度标注、独立化改写、独立阅读测试、新顺序。
-
-**判停条件**：需要严格递进论证的论文与答辩材料，按论证顺序组织，不作平台化。
-
-## B — 边界
-
-平台不等于平淡：解析稿强调强度不增不减而非无强度；故本卡要求每段自带强度，不要求削平（1 Recite）。
-
-### 使用纪律
-
-- R 段为解析稿对 1 Recite 的转述。
-- 每段须可独立。
-- 须做外人测试。
-
-## 相关 Skills
-
-- `cangjie-deleuze-plateau-maze-entry-reading`
-- `cangjie-deleuze-plateau-rhizome-entry-check`
-- `cangjie-deleuze-plateau-plural-voice-writing`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：德勒兹·加塔利《千高原》（解析稿：德勒兹·加塔利《千高原》LY.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 高原不是“任意独立模块”；作者只说可在一定程度上独立阅读。
+- 不是所有会议、课程单元或章节都适合用plateau解释。
+- “没有高潮”不能成为内容缺乏推进、论证松散或结构失控的借口。
+- 将高原用于课程或项目设计属于项目级类比，不是作者提供的通用管理流程。
