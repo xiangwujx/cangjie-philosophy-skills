@@ -1,7 +1,8 @@
 # P096《你能拯救的生命》Skill索引
 
 **目标版本：** Peter Singer, *The Life You Can Save: How to Do Your Part to End World Poverty*, 10th Anniversary Edition (2019; first edition 2009)。  
-**有效Skill：** 6项。原12项中6项因主题重叠合并，详见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。
+**有效Skill：** 6项。原12项中6项因主题重叠合并，详见 [RETIRED-SKILLS.md](RETIRED-SKILLS.md)。  
+**结构验收：** 6项Frontmatter必需字段齐全，RIA++结构完整，关联引用无重复、无断链（2026-12-31）。
 
 | # | Skill ID | 原文锚点 | 工具用途 |
 |---|---|---|---|
