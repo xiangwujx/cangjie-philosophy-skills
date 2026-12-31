@@ -1,68 +1,48 @@
-# P113《思想的力量》12项Skill来源归属审计
+# P113《思想的力量》12张Skill原著来源审计
 
-> 状态：受原著授权全文访问限制，当前为初步来源审计；不得标记为最终验收。
+> 状态：2026-12-31初轮审计进行中。目标版本为Brooke Noel Moore、Kenneth Bruder, *Philosophy: The Power of Ideas*, Ninth Edition, McGraw-Hill, 2013（版权页©2014），ISBN 978-0-07-803835-8。来源访问边界见SOURCE-ACCESS.md。
 
-## 一、底本版本判定
+## 一、原著核验基准
 
-暂定目标为 Brooke Noel Moore and Kenneth Bruder, *Philosophy: The Power of Ideas*, Ninth Edition, McGraw-Hill Higher Education, 2013 (©2014), ISBN 9780078038358 / eBook ISBN 9780077521882。
+- 第九版实际版权页、目录、序言已核验。
+- 第九版有17章；Chapter 1 *Powerful Ideas*；Chapter 2 *The Pre-Socratics*；Chapter 8 *The Continental Tradition*；Chapter 9 *The Pragmatic and Analytic Traditions*；Chapter 10 *Moral Philosophy*；Chapter 11 *Political Philosophy*；Chapter 17 *Four Philosophical Problems*。
+- Chapter 1的“A Philosophical Tool Kit”明确列出五项工具：Argument、The Socratic Method、Thought Experiments、Reductio ad Absurdum、Fallacies（印刷页码pp.9–13）。
+- Chapter 10目录明确设有“The Five Main Ethical Frameworks”（p.238）。现有Skill只取后果、义务、品格三类，不能冒充作者的完整五框架。
+- Chapter 17正式标题为“Four Philosophical Problems”，四个问题领域为自由意志、意识、赠与伦理、艺术与美学（pp.547–578）。
+- 现有12张卡片大量使用中文解析稿内部编号（如“3 第一环”“4 概念”）；源稿Y.md目前未找到。内部编号不能代替原著章名和印刷页码。
+- 目前没有找到可公开合法连续阅读的第九版全文；第三方扫描件版权状态不明，只作为内部定位辅助，不能称为授权开放文本。
 
-判定依据：
-- 当前12张Skill使用Chapter 1、2、8/9、10、11、17等结构。
-- 第九版正式目录为17章，Chapter 17正式标题是“Four Philosophical Problems”。
-- 2017年中文译本书目记录标注为第九版。
-- 仓库所称中文解析稿Y.md未在本书GitHub目录或Library中找到，故版次仍是暂定，不声称已与源稿版权页逐项核对。
+## 二、现有12张Skill初审
 
-## 二、原著访问状态
-
-- 官方Google Books第九版书目可确认作者、出版社、年份、ISBN及目录，但无可读预览/电子书。
-- McGraw-Hill当前公开页面提供第十一版，不是本项目第九版。
-- McGraw-Hill Connect是正规数字平台，但本轮未取得第九版完整电子文本或机构授权。
-- Open Library/Internet Archive可检索到较早的第六版，不是第九版。
-- HathiTrust、JSTOR及Google Books按第九版ISBN检索，未发现公众可连续阅读的第九版全文。
-- 第三方网站有第九版完整PDF，版权页标明©2014 McGraw-Hill、All rights reserved，托管方未提供许可证明。该扫描只能作为内部辅助定位，不能称为合法开放全文。
-- 目前无法据此完成全部12张Skill的正式原著逐章核验。
-
-## 三、现有12张Skill的初步来源审计
-
-| # | Skill | 当前来源主张 | 初步判断 |
+| # | Skill | 当前声称来源 | 首轮判断 |
 |---|---|---|---|
-| 1 | ct-five-ops | Chapter 1，五步批判性思维 | 第九版Chapter 1的正式哲学工具箱明确列出五项：Argument、Socratic Method、Thought Experiments、Reductio ad Absurdum、Fallacies。当前卡片的“澄清问题—识别假设—分析论证—反例检验—修订结论”是项目自建五步流程，不能冒充作者列出的五种工具。需取得授权正文后重写。 |
-| 2 | frame-awareness | Chapter 1，框架意识 | 目前没有足够正文证据证明作者提出“所有观察都被继承框架中介”的系统方法。可以作为项目级反思工具保留，但须撤销未经核实的作者方法归属。 |
-| 3 | mythos-to-logos | Chapter 2，神话到理性 | 第2章讨论前苏格拉底哲学家如何提出自然解释，替代部分神话叙事；“mythos-to-logos”是后世概括，不是本书明确列出的通用操作方法。应避免写成“所有神话都应被机制解释取代”。 |
-| 4 | argument-map | Chapter 1，论证图 | 作者明确讨论argument、premise和conclusion，但“论证图/可视化映射”是项目级工具，不应说成作者提出的专门方法。可并入哲学工具箱中的论证分析模块。 |
-| 5 | valid-vs-true | Chapter 1，真与有效 | 第1章明确把逻辑界定为研究有效推理与证明标准的领域；但“真值与有效性分离”的具体操作卡仍须核对正式正文。它可作为基础逻辑工具，不应扩写成作者提出的完整审计流程。 |
-| 6 | three-ethics-traditions | Chapter 10，三种伦理传统 | 第九版目录明确有“The Five Main Ethical Frameworks”，且另有Egoism、Hedonism章节。当前“三传统”分类可能是项目选取的三类，不是作者的完整分类；须取得第10章正文后确认五种框架具体名称与边界。 |
-| 7 | legitimacy-source | Chapter 11，政治合法性来源 | 第九版目录包括Natural Law Theory and Contractarian Theory、分权、自然权利、宪法理论等；当前“同意、传统、效能、强制”四来源尚无作者分类证据，应标为项目级分析表。 |
-| 8 | problem-first-history | 多章，问题先于人物 | 第九版结构按哲学史与主题分章，不能声称作者主张历史教学一律“问题先于人物”。当前流程属于项目级课程/研究设计。 |
-| 9 | text-as-drill | 原典阅读训练 | 本书包含多篇原典选读、Checklist和Questions for Discussion and Review；但“每段原文转成一个问题、一个论证图”等步骤是项目级教学迁移，不是作者明确提出的方法。 |
-| 10 | conceptual-vaccine | Chapter 1，概念免疫 | “情绪词、无来源权威、单因解释”三项信号未发现作者原文依据；属于项目级批判性思维工具，不能标为Moore/Bruder方法。 |
-| 11 | dual-tradition-map | Chapter 8/9，大陆与分析传统 | 目录显示第8章Continental Tradition、第9章Pragmatic and Analytic Traditions；这并非简单的“大陆＝历史/权力、分析＝逻辑/清晰”二分。当前卡片的两栏对照过度简化，须基于两章正文修正。 |
-| 12 | open-questions | Chapter 17，未决问题 | 第九版正式标题是“Four Philosophical Problems”，包括Free Will、Consciousness、The Ethics of Generosity/The Problem of the Gift、Art and Related Problems in Aesthetics。当前卡片若使用“三个问题”或“可解决/永远开放”二分，均须更正；该章是否提出通用问题分类法尚无证据。 |
+| 1 | ct-five-ops | 4 概念批判性思维；1 认知贡献 | 第九版Chapter 1确有五项哲学工具箱，但不是现卡所列的五道批判性思维工序。现卡步骤属于项目整合工具。应在R段准确列出作者五工具，并将五步工作流标为项目级操作化。 |
+| 2 | frame-awareness | 2 认知贡献；4 概念思想的力量 | “框架自觉”可作为本书多个哲学立场与前提辨析的项目归纳；尚未找到作者提出的统一“框架意识方法”。保留需降级为项目工具，补充具体章节证据。 |
+| 3 | mythos-to-logos | Chapter 2 Pre-Socratics | 前苏格拉底哲学家以自然原则解释世界可作为历史内容依据；“mythos-to-logos”是否为作者明示术语尚未证实。先标为项目级历史解释框架，不归为作者提出的方法。 |
+| 4 | argument-map | 3 第一环；4 Chapter 1 | Chapter 1 pp.9–10确实讨论论证、理由、反驳与反论证；但“方框、箭头、并列节点、三处可攻点”是项目制作的图示工具，不是作者原方法。删除无法映射的“3 第一环”作为原著页码。 |
+| 5 | valid-vs-true | 4 概念批判性思维边界；2 认知贡献 | Chapter 1强调论证、逻辑、前提辩护和反驳；“有效性/前提真值两问”属于标准逻辑区分的项目操作化，需找到第九版对应段落后再决定作者归属。 |
+| 6 | three-ethics-traditions | Chapter 10 Moral Philosophy | 第九版Chapter 10明确列出“五种主要伦理框架”。现卡只取后果、义务、品格三种，属于选择性比较工具，不能写成作者的完整三分法。须核对五框架的准确名称和边界，再决定是否保留三框架应用卡或改为五框架卡。 |
+| 7 | legitimacy-source | Chapter 11 Political Philosophy | Chapter 11覆盖自然法、社会契约、宪政理论、自由主义、马克思主义等政治哲学内容；“同意、传统、成效、强制”四类合法性来源尚未证实为作者分类。可保留为项目分析工具，但须撤销作者分类归属。 |
+| 8 | problem-first-history | 2 学科突破；3 闭环结构 | 第九版的实际目录按哲学家、历史时期和传统组织各章；序言说明其提供多个哲学分支的历史概述。现卡声称作者突破年代顺序、以问题为纲，至少表述过度，需改为项目级阅读策略，不得称为作者的编排方法。 |
+| 9 | text-as-drill | 2 理论革新；教材体例 | 教材确实在章节中安排原著选读，体现教学设计；“两页原文、六步分析、百字输出”是项目级训练流程，不是作者规定的练习方法。可保留为教材结构启发的项目工具。 |
+| 10 | conceptual-vaccine | 2 现实价值；3 第一环 | 情绪词密度、无来源权威、单因解释、命中两条暂停转发等规则，当前未找到作者原文依据。明显属于现代信息辨识项目工具，需撤销作者方法归属；若保留须独立说明依据和边界。 |
+| 11 | dual-tradition-map | 2 理论革新；4 Chapters 8–9 | 第九版分别设Chapter 8 *The Continental Tradition*与Chapter 9 *The Pragmatic and Analytic Traditions*。现卡压缩成“分析哲学与大陆哲学两套传统”，遗漏实用主义，且“内在关联与相互批判”需重新核对。建议改为三种传统对照，不宣称二分或融合。 |
+| 12 | open-questions | Chapter 17 Four Philosophical Problems | 现卡列出的自我同一性、实在本质、知识确定性并非第17章四个主题；第九版实际讨论自由意志、意识、赠与伦理、艺术与美学。现卡“永恒问题没有终极答案”也不是已核实的作者结论。必须重写来源与内容。 |
 
-## 四、当前已能确认的作者工具与问题
+## 三、首轮明确的高优先级修正
 
-### 4.1 Chapter 1的五种哲学工具
+1. **ct-five-ops**：纠正“作者五道工序”错配；作者五项工具箱与项目五步流程分开。
+2. **three-ethics-traditions**：核实五种伦理框架；三栏比较只能标为项目选择。
+3. **dual-tradition-map**：从两种传统修正为大陆、实用主义、分析哲学三种传统。
+4. **open-questions**：用第17章四个实际问题替换错误问题清单。
+5. **problem-first-history**：撤销“作者突破编年顺序”的归属；本书采用历史与问题结合的导论结构，现卡的操作步骤属于项目方法。
+6. **conceptual-vaccine / legitimacy-source / argument-map / text-as-drill**：将项目操作步骤与作者原文分开，禁止把项目自创清单、图示和训练时限写成作者方法。
 
-第九版Chapter 1目录和正文可确认作者列出五项哲学工具：
-1. Argument
-2. The Socratic Method
-3. Thought Experiments
-4. Reductio ad Absurdum
-5. Fallacies
+## 四、后续待完成
 
-Socratic Method的示例是提出暂定定义、通过反例暴露缺陷、修订定义并继续接受追问；其目标是更准确地分析概念，而非为了辩论而辩论。
+- 继续核验Chapter 2、10、11、17的可访问原文和页码，尤其是伦理五框架及第17章四个问题的实际展开。
+- 逐张核验其余卡片的原著依据，查明中文解析稿内部编号的来源映射；未取得Y.md前，不声称完成对Y.md的逐行核验。
+- 对每张卡片决定保留、合并、重写、降级为项目工具或删除；不追求维持12张数量。
+- 修订后同步Skill正文、索引、README和来源审计，再逐文件回读验收。
 
-这与当前Skill 1的五步流程不同。后续若修订，应将作者五项工具作为原著框架，将论证图、问题澄清、反例清单等作为项目操作化。
-
-### 4.2 Chapter 10与Chapter 17的结构更正
-
-- Chapter 10目录明确写有“The Five Main Ethical Frameworks”，不能未经核对将三种伦理理论说成作者的完整分类。
-- Chapter 17正式标题为“Four Philosophical Problems”，当前索引和Skill需以第九版正式标题为准。
-
-## 五、当前处理决定
-
-1. 不把第三方完整PDF认定为合法开放原著。
-2. 暂不对依赖Chapter 10、11、17的卡片做作者方法归属修订，以免只凭目录和二手摘要改写正文。
-3. Chapter 1相关卡片已发现实质错位，但在取得授权正文或可靠正式文本前，先记录问题，不伪称全部核验。
-4. 保留现有12张卡片的入口，暂不删除；待取得正式原著正文后再决定合并或降级。
-5. 若没有新的合法数字文本线索，记录访问边界并暂停P113，不重复追索同一第三方PDF。
+**当前结论：** P113原著版次与主要章节结构已确认；12张Skill仅完成首轮来源审计，尚未重蒸馏或结案。
