@@ -322,3 +322,9 @@ three-layer-reading中的“经文—朱熹注释—前儒引文—朱熹自按�
 - 郭矩铭：《〈四书章句集注〉的“○”标识问题》，2025-04-08，https://www.mzyjy.cn/index.php/cms/item-view-id-3754.shtml
 - 北京大学《儒藏》中心：《〈儒藏〉精华编第110册介绍：〈四书章句集注〉〈四书或问〉》，2019-07-15，https://ruzang.pku.edu.cn/info/1053/2008.htm
 - 书格：《四书章句集注》，https://www.shuge.org/view/si_shu_zhang_ju_ji_zhu/
+
+
+### 12.4 删除卡片引用复查与脚本文件状态
+
+- 对原删除的四个Skill ID（xing-ji-li、jujing-attention、ladder-to-wall、exam-standard-effect）在仓库进行精确代码搜索，均无结果；当前索引仍列8张保留卡片。
+- 当前会话运行环境中已确认本地辅助脚本 /mnt/data/P115_download_originals.ps1 存在，大小4,775字节。脚本包含七个Archive PDF下载入口、PDF头校验、SHA256和归档清单生成；但没有PowerShell运行环境，未能执行验证，下载URL也未逐一实测。用户本机运行成功前，原著归档仍为未完成。
