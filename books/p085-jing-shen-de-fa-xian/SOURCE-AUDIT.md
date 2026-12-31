@@ -2161,3 +2161,29 @@ Persée收录Jean Audiat对1954年 *La notion du divin depuis Homère jusqu'à P
 - 1954年会议报告、1966年重印本及1952年《Varia Variorum》论文的连续作者原文仍未取得；P085继续未结案。
 
 本节为二级材料的来源归属与证据边界记录，不作原著全文核验结论。
+
+
+## 94. 1954年第三章原始抽印本的馆藏定位：UCLA Paul Friedländer Papers
+
+本轮找到一条此前未纳入审计、可实际申请调阅的原始文献路径。UCLA Library Special Collections的 *Finding Aid for the Paul Friedländer Papers, 1848–1976*（collection no. 1551）在“Offprints, Pamphlets, Periodicals and Prospectuses Chiefly from the Library of Paul Friedländer”部分，明确著录：
+
+- **作者/题名**：Bruno Snell, “Die Welt der Götter bei Hesiod”
+- **载体**：*La notion du divin depuis Homère jusqu'à Platon*（Fondation Hardt）独立抽印本
+- **页码**：pp.97–124
+- **馆藏位置**：Box 40, Item 2051
+- **物理说明**：Offprint, annotated（抽印本，带批注）
+
+这是目标论文自身的独立抽印本记录，覆盖正文及后续讨论页（此前会议论文集正文定位为pp.97–117，讨论为pp.117–124）。它比论文集书目、二级引文或Google Books片段记录更接近可直接核验的作者文本。抽印本带批注，但现有著录没有说明批注者身份，不得推定为Snell本人。
+
+**访问限制**：馆藏目录说明该批材料由UCLA Library Special Collections保存，物理位置为SRLF异地存储，需提前申请调阅；目录明确标示“No online items”。因此本项目当前只确认了实物馆藏、精确箱号/件号和页码，尚未取得扫描或阅读原件。第三章原文全文核验状态不变。
+
+官方馆藏目录入口：UCLA / Online Archive of California, *Finding Aid for the Paul Friedländer Papers, 1848–1976*, collection no. 1551: https://oac.cdlib.org/findaid/ark:/13030/c8pk0gw1/ 。本轮可读到的镜像文本对应该官方Finding Aid第191页；关键著录为Box 40, Item 2051。馆藏联系信息和调阅限制见Finding Aid描述摘要。
+
+### 对P085工作的影响
+
+1. 第三章新增一条明确的实物调阅路径：UCLA Box 40, Item 2051。后续如可安排馆际复制或现场调阅，应优先申请该独立抽印本，而不是继续重复搜索整本文集。
+2. 不将“馆藏目录已定位”写成“原文已取得”；不提升原文核验等级。
+3. 该抽印本可能保留文本之外的批注信息，但在未看到原件前，不对批注内容、批注者或批注意义作任何推断。
+4. 18张Skill保持不变；本发现只补强原文获取路径，不构成新方法Skill的证据。
+
+来源：UCLA Library Special Collections, *Finding Aid for the Paul Friedländer Papers, 1848–1976*, Collection 1551, Box 40, Item 2051; OAC record states “No online items” and identifies the physical location as SRLF/off-site storage.
