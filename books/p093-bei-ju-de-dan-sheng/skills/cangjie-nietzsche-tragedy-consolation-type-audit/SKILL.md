@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-consolation-type-audit
 description: |
   当一个产品、一场仪式、一套说法在安抚人，而你说不清它靠什么起作用时使用：审计安慰类型——美的外观（好看、体面）、合一体验（同频、归属）、还是解释（讲通了）；再问这份安慰有没有代价；判据是「安慰类型＋代价栏＋一句判断」。适用于意义感分析、活动设计、思想工作、个人困境。不适用于临床心理治疗（按诊疗）。英文触发： which consolation does it sell?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 1·2 形而上慰藉；5 五步流程②
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §18；1886《自我批评的尝试》§7
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_analysis_from_1872_18_and_1886_7
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, diagnosis, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-myth-stock-inventory, cangjie-nietzsche-tragedy-concept-downgrade-check]
 ---
