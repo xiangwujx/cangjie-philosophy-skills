@@ -1,0 +1,51 @@
+---
+name: cangjie-parmenides-fragment-provenance-audit
+description: |
+  研究残篇哲学家时，追踪每句原文由谁保存、以何种形式引用、是否经过转述或改写，并区分残篇、古代证言和现代重构。英文触发：audit fragment provenance and textual witnesses.
+source_book: Project-level tool based on A. H. Coxon, The Fragments of Parmenides (2009)
+source_chapter: Introduction §1 “The Textual Tradition”, Greek text and critical apparatus, pp.1–6, 45–98; testimonia pp.99–268
+evidence_level: project_tool_grounded_in_critical_edition
+method_type: project_level_philological_audit
+tags: [parmenides, fragments, textual-criticism, cangjie]
+related_skills: [cangjie-parmenides-poetic-framing, cangjie-parmenides-reception-critique-audit]
+---
+
+# 残篇传承与证据来源审计
+
+## R — 版本依据
+
+Coxon 2009指出，现存诗句约150行；Simplicius引用了其中约三分之二，并且是相当一部分诗句的唯一来源。其他引述者包括Plato、Aristotle、Theophrastus、Eudemus、Plutarch、Sextus Empiricus、Clement、Plotinus、Diogenes Laertius、Proclus等。不同作者可能直接引述、凭记忆引用、转引或转述；中世纪抄本又可能产生异文。Coxon因此重新检查关键手稿并提供校勘记、证言集和编号对照。
+
+## I — 方法论骨架
+
+任何残篇都必须连同其保存者、引用语境、手稿传统和编辑处理一起阅读；不能把后世作者的解释当作原作者的逐字原文。
+
+## A — 触发场景
+
+- 研究前苏格拉底哲学家或其他仅存残篇的作者。
+- 引文来自古代注释家、传记作者或后世哲学家的转述。
+- 不同版本对同一句话有不同希腊文读法或编号。
+
+## E — 可执行步骤
+
+1. 将材料标记为：直接残篇、古代证言（testimonium）、转述、 paraphrase、编辑补字或现代解释。
+2. 对每条残篇记录保存者、作品名、章节/页码和引用语境。
+3. 判断保存者是否可能直接接触原作，还是经由其他作者转引。
+4. 对照同一句在不同古代作者处的引文，记录增删、异文和记忆性改写。
+5. 查阅批判版校勘记，区分抄本异文、编辑校改和推测性补字。
+6. 同时记录DK编号与Coxon 2009编号；不得把两套编号当作相同。
+7. 对古代证言单独评估其时代、目的和哲学立场，不把证言内容直接写成原诗。
+8. 在引用中注明证据等级和未决读法。
+
+**预期产出**：残篇/证言清单、传承链、异文表、编号对照和可引用证据等级。
+
+## B — 边界
+
+- Coxon估计Simplicius是相当一部分现存诗句的唯一来源，不等于所有残篇都来自Simplicius。
+- 古代证言可能提供重要哲学信息，但不能自动当作原诗原句。
+- Coxon 2009是权威批判版之一，不意味着所有解释争议已经解决。
+- 本卡是项目级文献学工具，不是巴门尼德自己的哲学方法。
+
+## 来源
+
+A. H. Coxon, *The Fragments of Parmenides*, revised and expanded ed. (2009), Introduction §1, pp.1–6; Greek text pp.45–98; testimonia pp.99–268; commentary pp.269–388; concordance p.400。
