@@ -4,7 +4,7 @@
 
 目标版本严格限定为：Gilles Deleuze & Félix Guattari, *Mille plateaux : capitalisme et schizophrénie 2*, Éditions de Minuit, 1980，法语原版，NCID **BA00879747**。
 
-CiNii Books该书目记录列出日本**125家大学图书馆**馆藏。此数字是书目馆藏记录数，不代表125家均可向普通个人开放，也不代表当前在架。书目入口：
+CiNii Books该书目记录的馆藏机构数量会随目录更新而变化；本轮打开页面显示**123家大学图书馆**。该数字是书目馆藏记录数，不代表这些馆均可向普通个人开放，也不代表当前在架。书目入口：
 - https://ci.nii.ac.jp/ncid/BA00879747
 - https://ci.nii.ac.jp/ncid/BA00879747?l=ja
 
