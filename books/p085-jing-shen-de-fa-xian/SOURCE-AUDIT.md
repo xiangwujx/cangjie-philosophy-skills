@@ -435,3 +435,24 @@ Snell把该诗重建为《宙斯颂》，但这不是学界无争议的定论：
 证据为Winkler对Snell德文原文的直接引述和英译，属于**二级文献保存的原文转引**，并非本项目直接取得德文第九版或1975年第四版正文。该证据增强第二章方法归属判断，但不能替代后期定型版全章核验，也不新增Skill卡；并入现有“historical-distance-calibration”。
 
 来源：Martin M. Winkler, “Troy and the Cinematic Afterlife of Homeric Gods,” in *Return to Troy: New Essays on the Hollywood Epic* (Leiden: Brill, 2015), pp. 108–164, esp. p. 123; quoting Snell, *Die Entdeckung des Geistes*, 4th ed. (1975), pp. 35–36. Searchable reproduction: https://dokumen.pub/return-to-troy-new-essays-on-the-hollywood-epic-9789004292765-9004292764-9789004296084-9004296085.html
+
+
+## 28. 第四章抒情诗研究：作者原文引句的独立交叉核验与批判性补证
+
+Bernardo Berruecos Frank在UNAM出版的 *Poesía arcaica griega (siglos VII–V a. C.), Tomo I*（2018）导论中，直接引述Snell 1946年《精神的发现》第四章“Das Erwachen der Persönlichkeit in der frühgriechischen Lyrik”第56页原文。引文为：“Der auffallendste Unterschied zwischen den alten Epikern und den sie ablösenden Lyrikern ist, dass in der Lyrik zuerst Dichter als Persönlichkeiten hervortreten. Wie problematisch dagegen ist der Name Homers! Die Lyriker nennen ihre Namen, sprechen von sich selbst, geben sich als Einzelmenschen zu erkennen.”该段与此前Legere 2011年对Snell第44页的直接转引相互印证，支持现有“跨体裁比较中的自我呈现与个体化线索”卡确实有Snell原文依据。该引文来自1946年首版文本，不证明后期定型版内容逐字未变；目前仍未取得第四章完整正文。
+
+### 必须同步保留的批判证据
+
+Berruecos并未仅作赞同式转述。他指出Snell的论证存在年代顺序、体裁史和表演语境方面的问题：不能假定史诗—抒情诗—戏剧构成简单的线性先后；第一人称可能属于诗中角色、表演者或观众可认同的集体声音；尤其合唱诗中的“我”可能是集体声音。其讨论还援引Budelmann关于performance的研究。由此，现有Skill把“作者/叙述者/角色/合唱群体”区分、把表演语境纳入分析、拒绝从第一人称直接推断内在自我，是必要的项目级纠偏步骤，不能误称为Snell本人已经充分处理的限制。
+
+来源：Bernardo Berruecos Frank, *Poesía arcaica griega (siglos VII–V a. C.), Tomo I: Poesía parenética* (México: UNAM, 2018), “Estudio preliminar,” pp. XXIX–XXX; citing Bruno Snell, *Die Entdeckung des Geistes* (1946), p. 56. UNAM公开PDF：https://www.humanidades.unam.mx/bibliotheca/poesia-arcaica-griega.pdf
+
+## 29. 第十七章“Theorie und Praxis”：后期定型版章节的二级文献引文核验
+
+Nikolaos Loukidelis在“Theorie und Praxis beim frühen Habermas”中，明确以Snell《精神的发现》第十七章“Theorie und Praxis”作为检验Habermas古希腊理论观的关键文献。该研究注明其引用的是德文第九版（2011），该版重现第五版文本，而第五版基本为1975年第四版的重印；章节页码为pp. 275–282（第三版对应pp. 401–411）。因此，本条提供了**后期定型版章节内容的可定位二级引文**，比早期1953年英译本的证据更接近当前目标版本，但仍不是本项目直接取得的原著正文。
+
+现有引文显示，Snell将理论与实践的历史关系放入跨时期、跨文化比较中：从早期希腊“七贤”的政治实践角色与客观知识兴趣，到柏拉图那里实践利益与理论活动的交织，再到亚里士多德时期专业化导致联系变薄、希腊化哲学重新突出实践目标；继而比较中世纪观察者与行动者对象的分离，以及文艺复兴对二者关系的重新联结。该章可作为“历史化比较理论/实践关系”的候选方法线索，但当前二级文献主要转引其论证结论，并未完整呈现Snell如何组织全部材料、如何论证跨文化比较，故暂不新增独立Skill，也不把这组摘要当作完整方法程序。
+
+**暂定候选分析链**：界定具体时期中的理论活动与实践活动 → 识别承担者及其社会角色 → 比较知识目标、行动目标和制度条件 → 追踪二者关系的变化 → 检查跨文化比较中的可比性与材料缺口。此链条是本项目为审计而提出的工作假设，尚未证实为Snell明确自述的方法。
+
+来源：Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” pp. 177–179, esp. pp. 177–178 and notes 32–40; citing Bruno Snell, *Die Entdeckung des Geistes*, 9th ed. (Göttingen, 2011), pp. 275–282. https://www.academia.edu/143717747/Theorie_und_Praxis_beim_fr%C3%BChen_Habermas
