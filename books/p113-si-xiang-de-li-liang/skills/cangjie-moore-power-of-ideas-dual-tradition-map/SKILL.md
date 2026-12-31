@@ -1,28 +1,29 @@
 ---
 name: cangjie-moore-power-of-ideas-dual-tradition-map
 description: |
-  当你听到「分析哲学」与「大陆哲学」互相贬低时使用：画分工图——一边重概念精确与论证，一边重历史语境与权力批判；各写能解决什么、解决不了什么；判据是「两栏能力表」。适用于学术写作、跨学科合作、方法论选择、读书选路。不适用于必须选定一种方法的课题（按要求）。英文触发： map the two traditions.
+  当你需要比较20世纪哲学取向时使用：分别梳理大陆哲学、实用主义、分析哲学的主要问题、方法和内部差异；判据是「三栏比较表」。适用于学术写作、跨学科合作、方法论选择、读书选路。不适用于必须选定一种方法的课题（按要求）。英文触发： compare continental, pragmatic, and analytic traditions.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 2 理论革新；4 第8、9章
+source_chapter: Chapter 8 The Continental Tradition, pp.145–189; Chapter 9 The Pragmatic and Analytic Traditions, pp.190–232
 tags: [moore, method, cangjie]
+provenance: project_comparative_synthesis_from_author_chapter_structure
 related_skills: [cangjie-moore-power-of-ideas-problem-first-history, cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-power-of-ideas-text-as-drill]
 ---
 
 # 两套哲学传统：先看地图，别站队
 
+## 三种传统的比较地图：先看差异，再讨论衔接
+
 ## R — 原文 / 原著方法论资源
 
-不同于多数导论将分析哲学与大陆哲学作为互不干涉的平行宇宙，本书呈现了二者的内在关联与相互批判，为学生提供理解 20 世纪哲学分裂的完整地图（2 理论革新）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版将大陆传统单列为Chapter 8，将实用主义与分析哲学合列为Chapter 9。教材目录据此呈现三种哲学取向，但并未把它们定义为穷尽性的二分，也没有提出一套统一的三传统比较法。本卡的三栏地图、方法配给和衔接分析属于项目级比较工具。
 
 ## I — 方法论骨架
 
-先看两边各能干什么，再决定用哪把刀。
+先区分三种传统各自的问题意识与方法，再判断它们在具体课题中能否互补；不得预设三者可以完全融合。
 
 ## A1 — 原著中的应用
 
-解析稿把「分析传统与大陆传统的对话性并置」列为本书的理论革新之一（2）。
+Chapter 8集中介绍大陆哲学传统，Chapter 9分别讨论实用主义与分析哲学；两章的并置为跨传统比较提供材料，但比较表本身由项目设计。
 
 ## A2 — 触发场景
 
@@ -30,26 +31,26 @@ related_skills: [cangjie-moore-power-of-ideas-problem-first-history, cangjie-moo
 
 ## E — 可执行步骤
 
-1. 写下你的题目
-2. 栏一：需要精确与论证的部分
-3. 栏二：需要语境与权力分析的部分
-4. 各配一种方法
-5. 标方法交界处（如何衔接）
-6. 写一段方法说明
+1. 写下你的研究题目
+2. 栏一：大陆传统关注的历史处境、存在经验与权力/文化问题
+3. 栏二：实用主义关注的实践后果、经验与行动
+4. 栏三：分析哲学关注的概念清晰、语言与论证
+5. 比较三者对同一问题的处理差异
+6. 只在有依据时写出可衔接处，并说明不能互换的部分
 
-**预期产出**：题目、两栏、方法配给、衔接、方法说明。
+**预期产出**：题目、三栏、方法差异、可衔接处与不可互换处。
 
 **判停条件**：课题明确要求单一方法的，按要求执行。
 
 ## B — 边界
 
-并置不等于融合：解析稿指出两传统仍在相互批判；故本卡要求写衔接而非宣称统一（2）。
+三章内容的并置不等于作者提出了统一理论；三种传统内部也各有差异。
 
 ### 使用纪律
 
-- R 段为解析稿对 2 理论革新 的转述。
-- 两栏都要写。
-- 须写衔接。
+- 三种传统均需交代，不可遗漏实用主义。
+- 不将章节结构误写为作者的统一方法论。
+- 只有在论证充分时才写衔接，不强行融合。
 
 ## 相关 Skills
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-moore-power-of-ideas-problem-first-history, cangjie-moo
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed., Chapters 8–9。
 - **蒸馏日期**：2026-12-23。
