@@ -103,3 +103,13 @@ https://www.oml.city.osaka.lg.jp/page/441.html
 - 因此，若采用大阪市立图书馆路径，最早应在2027年1月5日联系或提交申请；此前不能把1月4日写作其恢复开放日。此日期与大阪大学外国学图书馆的开放日历不同，两个机构不得混淆。
 - 官方公告：https://www.oml.city.osaka.lg.jp/key/2026/1020_2026112301.html
 - 馆际互借休馆期间处理说明：https://www.oml.city.osaka.lg.jp/page/477.html
+## 9. Internet Archive馆藏记录补充核验（2026-12-31）
+
+Internet Archive条目：
+https://archive.org/details/capitalismeetsch0000dele
+
+- 条目题名为 *Capitalisme et schizophrénie*，语言法语，出版者Éditions de Minuit，出版年著录1972，ISBN 2-7073-0067-5（与《反俄狄浦斯》增订版ISBN线索相符）。
+- 条目元数据标记 `Access-restricted-item=true`，下载区显示“No suitable files to display here”，不能视为公开可下载全文。
+- 元数据页数为654，馆藏说明同时列出“t. 1. L'Anti-Oedipe.--[t. 2]. Mille plateaux”；因此该条目书目描述存在多卷/合订范围歧义，不能仅凭条目标题和页数断言其内容等同于《反俄狄浦斯》单册完整增订版。
+- 页面可见“915 Previews”，但未确认这些预览是否覆盖本书所需全部正文，也未确认当前账号借阅权限或实时可借状态。
+- 结论：该条目仍是受限数字借阅线索。只有登录后实际出现可借阅入口、借阅成功并核验题名页、版权页、目录和末页后，才可将其升级为已取得原文；目前不计入已取得文本。
