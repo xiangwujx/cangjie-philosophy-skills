@@ -1586,3 +1586,35 @@ Internet Archive馆藏 discoveryofmindg00sneluoft 提供1953年T. G. Rosenmeyer�
 4. 各版本之间的修订关系：尚未完成逐句校勘。
 
 来源：De Gruyter, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41, DOI 10.1515/9783110241143.26; publisher article page; Internet Archive, 1953 English translation, ch.13, pp.281–309.
+
+
+## 78. 第三章《Die Welt der Götter bei Hesiod》独立原始发表身份与数字获取路径确认
+
+### 1. 原始发表身份
+
+缺失的后期德文第三章“Die Welt der Götter bei Hesiod”并非无出处的新增章节。书目资料确认，斯内尔在1952年9月8–13日于日内瓦Vandœuvres举行的Fondation Hardt首届古典学研讨会上发表该报告，后收入：
+H. J. Rose et al. (eds.), *La notion du divin depuis Homère jusqu'à Platon*（Entretiens sur l'antiquité classique, tome I, Genève: Fondation Hardt, 1954），Snell篇章pp.97–117。后期《精神的发现》2011年第九版将其列为第三章，pp.45–55。
+
+### 2. 正式数字获取路径
+
+Fondation Hardt官方网站明确说明：其1952年起的Entretiens系列已与瑞士国家图书馆合作数字化，可通过e-periodica.ch和E-Helvetica Access在线访问；官方网站将1954年第一卷列为系列首卷。该路径理论上覆盖Snell 1954年报告。
+- e-periodica对应期刊系列标识为oac-001，但当前网页检索工具无法打开1954年第1卷的具体扫描页或PDF端点；
+- E-Helvetica Access当前返回访问拒绝页面；
+- 当前尚未取得Snell pp.97–117的正文PDF或可逐页核验文本。
+
+因此该章状态应记为“原始发表及正式数字馆藏路径已确认，当前访问工具无法提取正文”，不能记为全文已取得。
+
+### 3. 新增二级批评材料
+
+Willem den Boer 1980年在 *Entretiens sur l'Antiquité classique* 第26卷发表的论文“Les historiens des religions et leurs dogmes”回顾首届Entretiens，直接讨论Snell的《Die Welt der Götter bei Hesiod》。Den Boer指出，Snell将赫西俄德放在“神话走向逻各斯”的清晰思想史框架中，因而弱化或省略《工作与时日》中的农事指令、魔法性实践和乡村禁忌；他认为Snell对乌拉诺斯/克洛诺斯神话的解释受到理性进步叙事影响。该批评为第三章审计提供了具体反证问题，但不能替代Snell原文。
+
+### 4. 后续核验问题
+
+取得1954年原文后，重点核对：
+1. Snell如何区分赫西俄德《神谱》与《工作与时日》的知识结构；
+2. 是否有意将赫西俄德的神话材料组织成由混乱到秩序、由神话到清晰思维的叙事；
+3. 是否处理《工作与时日》中的魔法、农事禁忌和民间实践；
+4. 对赫西俄德的“系统化”判断是文本结构分析，还是现代理性观念的回投；
+5. Willem den Boer的批评是否准确描述了Snell的选择性材料和解释前提。
+
+来源：Fondation Hardt official page, “Les Entretiens” (series digitization and access); H. J. Rose et al. (eds.), *La notion du divin depuis Homère jusqu'à Platon* (1954), Snell, “Die Welt der Götter bei Hesiod,” pp.97–117; Willem den Boer, “Les historiens des religions et leurs dogmes,” *Entretiens sur l'Antiquité classique* 26 (1980), relevant discussion of the first Entretiens and Snell; 2011 9th ed. *Die Entdeckung des Geistes*, ch. III, pp.45–55.
