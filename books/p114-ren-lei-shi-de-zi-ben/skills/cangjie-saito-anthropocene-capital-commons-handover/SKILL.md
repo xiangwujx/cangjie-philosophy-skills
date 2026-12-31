@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-commons-handover
 description: |
   当一项公共资源被外包、被私人占用或长期无人管时使用：做交还设计——列资源、定共同体范围、立三条使用规则、设一个监督口径；判据是「资源＋共同体＋三规则＋监督」。适用于村集体资源、社区空间、开源知识、公共设施。不适用于法定权属已明确的资源处置（按法定）。英文触发： hand the commons back.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点六；第七章
+source_chapter: 第6–7章（官方目录证据；正文待核）
 tags: [saito, commons, cangjie]
+provenance: author_commons_theme_plus_project_governance_design
 related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cangjie-saito-anthropocene-capital-climate-justice-lever, cangjie-saito-anthropocene-capital-institutional-anchor]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## R — 原文 / 原著方法论资源
 
-去增长共产主义以「共有财富」为核：水、林、知识、城市空间由共同管理，则少生产亦足生活（中译·第六至七章；论点六）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录显示第6章讨论Common、共有地解体及资本积累，第7章讨论共同管理、合作社和生产过程民主化。共有与共同管理属于作者方案主题；共同体边界、三条使用规则、公示、监督周期和三个月复核，是项目级治理设计，不能归为作者原文步骤。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## A1 — 原著中的应用
 
-解析稿把「共有财富」列为方案四件套之一，并称其为核心（二 论点六 结论）。
+本卡把作者关于Common和共同管理的主张转成资源治理清单。规则数量、成员边界与监督周期需要根据具体资源和法律权属设计，不是作者统一规定。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；目前正文证据范围见SOURCE-ACCESS.md，官方试读仅覆盖前言与第1章开头。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。中文解析稿LY.md未找到；授权全文尚未取得。
 - **蒸馏日期**：2026-12-23。
