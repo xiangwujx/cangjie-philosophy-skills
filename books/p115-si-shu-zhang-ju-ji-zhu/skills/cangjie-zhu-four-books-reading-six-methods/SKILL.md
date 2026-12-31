@@ -5,7 +5,7 @@ description: |
 source_book: 朱熹《四书章句集注》
 source_chapter: 《读论语孟子法》（点校本补入；文中所引主要为程子语）
 provenance: Cheng-Yi-advice-quoted-in-text_plus_project-transfer
-tags: [zhu-xi, cheng-yi, reading, close-reading, project_transfer, cangjie]
+tags: [zhu-xi, er-cheng, reading, close-reading, source-attribution, project_transfer, cangjie]
 related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-books-gewu-to-penetration]
 ---
 
@@ -13,9 +13,9 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 ## R — 原著依据与项目级操作化
 
-点校本《读论语孟子法》注明据清仿宋大字本补。该部分多处以“程子曰”标示，强调先晓文义再求其意；将《论语》中弟子所问当作自己的问题，将圣人回答当作当下亲闻；熟读玩味，使圣贤言语切己，不作空谈；并将《论语》《孟子》比作尺度、权衡，用来衡量事物。
+点校本《读论语孟子法》注明据清仿宋大字本补。该部分九条意见均以“程子曰”标示。杨海文（2025）逐条对读《河南程氏遗书》《河南程氏外书》与《朱子近思录》，指出九条均可找到二程文献来源；其中七条（第1—6、8条）可归于程颐（伊川），第7、9条见《遗书》“二先生语”，不能据现有标记进一步断定为程颢或程颐。八条又见于《朱子近思录》卷三。其内容包括先晓文义再求其意、将弟子之问切己、熟读玩味，以及以《论语》《孟子》为尺度权衡。
 
-**来源纠正**：这些读书意见在文本中明确归于程子，不能称为朱熹提出的“六种读书法”。后世《朱子读书法》所归纳的六项方法不应直接冒充本书正文。
+**来源纠正**：这些读书意见是朱熹辑录的二程语录，不是朱熹原创的“六种读书法”。“程子曰”不能一律展开为“程颐曰”：九条中七条可进一步归于伊川，两条仅标为“二先生语”，目前不宜强行归属。后世《朱子读书法》所归纳的六项方法也不应直接冒充本书正文。
 
 **项目级操作化**：把这些意见转化为可执行的精读步骤和读后检验，是本项目的阅读训练设计。
 
@@ -36,7 +36,7 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 ## B — 边界
 
-- 本卡依据的是《读论语孟子法》中所引程子语，不是朱熹六法。
+- 本卡依据的是朱熹辑录的二程语录；七条可归程颐，两条仍应保留“二先生语”的不确定性，不是朱熹原创六法。
 - “切己”不等于把古代语境直接等同于现代生活；必须说明类比条件。
 - 阅读后的变化不能作为文本解释正确的唯一标准。
 - 本卡的六步流程属于项目级操作化。
@@ -45,4 +45,5 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 - 工作文本：《读论语孟子法》。
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/讀論語孟子法
+- 归属复核：杨海文《朱熹〈读论语孟子法〉溯源》，2025-10-24。
 - 修订日期：2026-12-31。
