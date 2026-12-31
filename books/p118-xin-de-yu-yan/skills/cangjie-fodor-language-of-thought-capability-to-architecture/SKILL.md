@@ -1,66 +1,55 @@
 ---
 name: cangjie-fodor-language-of-thought-capability-to-architecture
 description: |
-  当你只看得见结果、看不见内部机制，却要给机制下判断时使用：先验论证——先列能力的结构特征（能连带什么、有无上限），再反推实现所必需的条件；判据是「能力特征＋必要条件＋可反驳点」。适用于系统选型、人才评估、黑箱诊断、理论写作。不适用于可直接拆机检测的对象（按检测）。英文触发： infer the architecture from the capacity.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 方法革新；一 层3
-tags: [fodor, method, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-systematicity-test, cangjie-fodor-language-of-thought-productivity-test, cangjie-fodor-language-of-thought-analogy-limit]
+  当心理学理论解释认知过程时，检查它是否隐含计算过程和内部表征媒介，并据此反推需要怎样的表征系统。适用于认知理论评估、心理学研究设计和计算认知模型分析。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 1, First Approximations
+provenance: author_explicit_research_argument_plus_project_operationalization
+tags: [fodor, language-of-thought, computation, representation, cognitive-architecture, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-productivity-test, cangjie-fodor-language-of-thought-formality-condition]
 ---
 
-# 从「能做什么」反推「里面长什么样」
+# 从认知理论反推内部表征系统
 
-## R — 原文 / 原著方法论资源
+## R — 原著明确提出的七点论证
 
-以「能力结构」作论证起点：不从脑机制出发，而从「我们能够思考什么、这种能力有何结构特征」出发，反推实现的必要条件——一种「从能力到架构」的先验论证法（二 方法革新）。
+在Chapter 1“First Approximations”中，Fodor明确列出七点研究路线：
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+1. 看起来可信的认知心理学模型，将认知过程理解为计算。
+2. 计算需要计算媒介，即表征系统。
+3. 有可信理论胜过没有理论。
+4. 因而，只要我们承认认知过程并认真对待现有心理学理论，就暂时承诺有机体具有某种表征系统。
+5. 描述这一系统是合理的研究目标。
+6. 可以从较可信的心理学理论细节中，反推出该表征系统的性质。
+7. 这种策略可能有效；可以展示若干具有初步说服力的推论实例。
+
+这不是从某项能力直接推出某种脑区，而是从认知理论的计算结构推导其所需的表征媒介。
 
 ## I — 方法论骨架
 
-看不见里面，就从它「能做到什么」倒推。
+先检验认知理论是否具有解释力，再追问其计算过程需要什么表征媒介，最后从具体理论和经验研究中反推表征系统的结构。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把这一方法判为本书的方法革新，并指出它后来成为心智哲学的标准手段（二 方法革新）。
+1. 选择一个有解释力的认知心理学模型。
+2. 说明该模型把哪些心理过程描述为计算。
+3. 明确这些计算操作需要什么输入、符号或表征媒介。
+4. 检查理论是否隐含一个内部表征系统。
+5. 把刻画该系统作为明确研究目标，而非预先假定其具体结构。
+6. 从可信理论的具体机制和经验结果反推表征系统的属性。
+7. 区分逻辑上的暂时承诺、经验支持和仍待验证的假设。
 
-## A2 — 触发场景
-
-只凭输出猜系统；凭几件事给一个人定性。
-
-## E — 可执行步骤
-
-1. 写下观察到的能力（三条）
-2. 标能力之间的连带（能做A是否必能做B）
-3. 找一条上限（能不能无限生成）
-4. 反推必要条件（至少要有 X）
-5. 写一句可被反驳的话
-6. 用新证据检验
-
-**预期产出**：能力、连带、上限、必要条件、可反驳句、检验。
-
-**判停条件**：可直接拆机检测或查看源码的对象，按检测与审计办。
+**预期产出**：认知模型、计算过程、表征媒介、系统属性假设、经验依据和未决问题。
 
 ## B — 边界
 
-先验论证不保证唯一：解析稿提醒须标出哪步最易被攻击；故本卡要求写可反驳句（一 层3）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 方法革新 的转述。
-- 须写连带。
-- 须可反驳。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-systematicity-test`
-- `cangjie-fodor-language-of-thought-productivity-test`
-- `cangjie-fodor-language-of-thought-analogy-limit`
+- Fodor称这种承诺为暂时承诺，依赖于我们接受认知过程及当时可信的心理学理论。
+- 七点路线是研究论证，不是已经证明人类所有认知都由同一种内部语言完成。
+- 不能把内部表征系统直接等同于某种具体神经结构。
+- 本卡的七步核查表是对作者论证的项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 1, “First Approximations”。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认；详见SOURCE-ACCESS.md。
+- 修订日期：2026-12-31。
