@@ -1,66 +1,48 @@
 ---
 name: cangjie-fodor-language-of-thought-innate-floor
 description: |
-  当你要设计一套培训或教材，却把最基础的东西也当成课程内容时使用：找地板——哪些能力是所有教学的前提（分辨同异、追因果、数数、认面孔），标出来不再安排教学，只安排运用；判据是「地板清单＋三条运用练习」。适用于课程设计、带教方案、教材编写、AI 提示设计。不适用于须从头训练的操作规程（按规程）。英文触发： find the innate floor.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 论证五；一 层5
-tags: [fodor, curriculum, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-no-representation-no-learning, cangjie-fodor-language-of-thought-mentalese-not-english, cangjie-fodor-language-of-thought-capability-to-architecture]
+  评估语言学习和概念形成中的先天贡献时使用：区分先天语言信息、先天学习能力和后天经验输入，检查普遍性与学习复杂性提供了什么证据，并保留尚未解决的问题。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 3, The Structure of the Internal Code: Some Linguistic Evidence
+provenance: author_discussion_of_Chomsky_argument_plus_project_audit
+tags: [fodor, innateness, language-learning, representation, evidence, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-no-representation-no-learning, cangjie-fodor-language-of-thought-mentalese-not-english]
 ---
 
-# 认出一条「教不了」的底线
+# 谨慎评估语言学习的先天表征贡献
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与项目级操作化
 
-结论：心理学若要解释思维，必须假定一个表征系统；至少有一部分表征必须是天赋的——否则学习陷入无穷倒退（二 论证五、结论）。
+Fodor讨论Chomsky关于语言结构普遍性和儿童必须掌握的信息复杂性的论证，并认为该论证有说服力；同时明确指出，仍有若干问题待解决，包括哪些语言特征真正普遍，以及先天贡献具体包含哪些内容。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+因此，原著支持讨论语言学习中的先天表征贡献，但不支持把所有概念、所有语言知识或完整内部语言都不加区分地视为先天。
+
+**项目级操作化**：将先天信息、学习机制和经验输入分开审查，是本项目建立的证据检查框架。
 
 ## I — 方法论骨架
 
-地基不用教，只用得上。
+评估先天论时，分别检查学习对象的普遍性、输入材料的复杂性、学习者必须具备的表征能力，以及作者承认的未决问题。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把「概念天生」判为福多不得不走的强硬结论，并把它列为第四层须掌握的方法边界（一 层4；二 论证五）。
+1. 明确要解释的是哪一种语言知识或表征能力。
+2. 检查该特征是否在不同语言和群体中具有稳定普遍性。
+3. 分析儿童实际接触的输入信息及其复杂程度。
+4. 区分先天的语言信息、先天的学习机制和后天习得内容。
+5. 说明哪些证据支持先天贡献，哪些只是理论假设。
+6. 单独记录原著承认的未决问题。
 
-## A2 — 触发场景
-
-给成人培训「什么是因果」；给已识字者讲「怎么认字」。
-
-## E — 可执行步骤
-
-1. 列课程的全部前置能力
-2. 标哪些几乎人人已有
-3. 取三条作地板
-4. 把地板项从「讲授」改为「运用练习」
-5. 观察练习中是否仍有人卡
-6. 卡者单独补，不占全课时
-
-**预期产出**：前置清单、地板三条、练习设计、卡点、单独补。
-
-**判停条件**：须从零训练的操作规程与安全技能，按规程授课。
+**预期产出**：先天主张、普遍性证据、输入复杂性、学习机制、经验材料和未决问题。
 
 ## B — 边界
 
-地板因群体而异：解析稿提醒须查儿童等反例群体；故本卡要求按对象重估（二 总体原则）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 论证五、结论 的转述。
-- 须三条地板。
-- 须按对象重估。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-no-representation-no-learning`
-- `cangjie-fodor-language-of-thought-mentalese-not-english`
-- `cangjie-fodor-language-of-thought-capability-to-architecture`
+- Fodor对Chomsky论证的肯定带有明确保留。
+- 不能由语言学习的先天贡献直接推导所有概念都先天。
+- 不能把先天学习机制与先天知识内容混为一谈。
+- 本卡的六步证据审查属于项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 3。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
