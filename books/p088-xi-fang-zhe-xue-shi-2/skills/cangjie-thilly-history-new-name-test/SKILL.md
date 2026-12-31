@@ -5,7 +5,7 @@ description: |
 source_book: 弗兰克·梯利《西方哲学史》
 source_chapter: 二·2.4；六·6.1
 tags: [thilly, evaluation, cangjie]
-related_skills: [cangjie-thilly-history-problem-response-chain, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-build-then-critique]
+related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-map-not-judge, cangjie-thilly-historico-critical-method]
 ---
 
 # 新瓶旧酒？给「新理论」做改名测试
@@ -53,9 +53,9 @@ related_skills: [cangjie-thilly-history-problem-response-chain, cangjie-thilly-h
 
 ## 相关 Skills
 
-- `cangjie-thilly-history-problem-response-chain`
+- `cangjie-thilly-historico-critical-method`
 - `cangjie-thilly-history-map-not-judge`
-- `cangjie-thilly-history-build-then-critique`
+- `cangjie-thilly-historico-critical-method`
 
 ## 审计信息
 
