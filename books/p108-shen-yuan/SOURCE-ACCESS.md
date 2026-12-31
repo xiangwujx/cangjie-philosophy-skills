@@ -750,3 +750,51 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 第四章与第五章的官方目录结构和页码已进一步核实；第五章课程资源还将其拆分为生物风险、未对齐AI、反乌托邦/未知风险三个阅读单元。
 - 第四章存在原著p.119的书评短引文和地球工程脚注92的读者引文线索；第五章存在p.148、p.162及外星文明风险等段落级引文线索。这些均属局部引文或二手定位材料，不是连续正文。
 - 目前可核验的英文原著连续正文范围仍为Introduction + Chapter 1（书内pp.3–33）。Chapter 2–5均未取得新的授权连续英文正文。
+
+
+### 23. 第六章《风险图景》（pp.165–186）在线核验
+
+#### 23.1 作者官方与开放课程索引
+
+- 作者官方Syllabus：https://theprecipice.com/syllabus
+  - 将风险量化与比较主题列入作者课程第3单元，原著指定范围pp.173–186及Appendix D；第六章总范围由目录确认是pp.165–186。
+- x-Risk Course公开课：https://course-on-existential-risk.github.io/learn/13-1-the-risk-landscape/index.html
+  - 明确将该课定位为《The Precipice》第六章导读，覆盖pp.165–186。
+  - 分段阅读索引：Quantifying the Risk（pp.165–170）；Combining and Comparing Risks（pp.171–175）；Risk Factors（pp.175–179）；后续优先级讨论延伸至pp.180–186。
+  - 课程导读不是原著正文，但提供了章节内部结构和阅读问题。
+- 书商目录进一步确认小节：Quantifying the Risks（p.165）、Combining and Comparing Risks（p.173）、Risk Factors（p.175）、Which Risks?（p.180）。
+
+#### 23.2 可确认的原著局部正文
+
+- 80,000 Hours托管的作者许可节选PDF（此前已确认版权页及Introduction + Chapter 1正文范围）搜索索引延伸到PDF末尾，返回第六章p.165附近的一段正文：
+  - 作者说明，面对前所未有、后果重大的事件，不能只从极低先验概率出发、等待大量硬证据才上调；应先形成总体判断，再结合科学证据修正。
+  - 该段与作者2020年公开访谈中对AI专家时间估计及累积概率曲线的解释方向一致。
+  - 但本轮没有取得该PDF第六章页面的直接可读/授权确认；搜索结果仅显示了搜索索引片段。不能据此扩张此前已确认的连续原文范围（Introduction + Chapter 1，pp.3–33）。
+- 作者原著第六章p.165关于风险量化必要性的短引文，另见2021年Increments Podcast节目说明所列引文；这是节目整理的原著引文，不是原著正文托管。
+- SuperSummary列出原著pp.166–168及p.185的短引文；属于二手引文汇编，不是原文底本。
+
+#### 23.3 第六章正式批评性审阅
+
+- Sarah Weiler、Vlad Andreessen、Javier Prieto、Geoffrey Verhauwen，2022-06-26：
+  https://forum.effectivealtruism.org/posts/faW24r7ocbcPisgCH/a-critique-of-the-precipice-chapter-6-the-risk-landscape-red
+- 该文专门审查第六章，确认作者提出的分析框架包括：
+  1. Importance × Tractability × Neglectedness（重要性×可行性×被忽视程度）；
+  2. 灭绝风险的起源—全球扩散—终局结构；
+  3. 不同风险之间的相关性；
+  4. 存在性风险因素与安全因素；
+  5. Soon, Sudden, Sharp（临近性、突发性、陡峭性）。
+- 评论者认可作者对多风险组合的数学处理，以及区分直接风险与风险/安全因素的贡献；同时提出五类主要质疑：
+  - ITN框架中可行性维度未被充分估计或解释；
+  - 多套优先级框架缺乏明确整合规则；
+  - 缺少对“投入风险缓解”与“投入风险图景研究”之间资源配置的元优先级分析；
+  - 对专家概率判断的依赖可能过强，尤其前所未有风险缺乏长期反馈校准；
+  - 应进一步考虑广泛韧性建设作为针对具体风险排序的补充。
+- 证据等级：完整公开的第三方批评性审阅，不是奥德原著。可用于反向审计章节的论证缺口和适用边界，不能将评论者提出的批评或韧性方案归为奥德原话。
+- 审计提醒：作者的ITN、风险起源/扩散/终局、相关性、风险/安全因素及Soon-Sudden-Sharp等框架，必须逐一追溯原著页码与上下文；评论文章提供的框架清单是二手结构化解释，尚不能单独替代原著核验。
+
+#### 23.4 本轮结论
+
+- 第六章尚未取得新的、可确认授权的连续英文原著正文。
+- 已确认完整的章节阅读结构、公开课程索引，以及一篇逐项批评该章框架的完整审阅。
+- 80,000 Hours PDF的搜索索引出现第六章p.165附近的原著段落，但未确认其属于PDF实际公开页面范围；不扩张连续原文证据边界。
+- 当前连续英文原著可核验范围仍为Introduction + Chapter 1（书内pp.3–33）。第六章目前属于结构索引、局部引文和二手审阅层级。
