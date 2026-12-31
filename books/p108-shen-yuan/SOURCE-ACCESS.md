@@ -833,3 +833,39 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 未发现作者或出版社公开发布第七章连续英文正文。
 - 已确认章节结构和部分原著页码引文；作者演讲、书评和课程资源只能辅助核对，不得代替正文。
 - 当前英文原著连续正文可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；第七章仍无新的授权连续原文。
+
+
+### 25. 第八章《人类的潜力》（pp.217–242）在线核验
+
+#### 25.1 作者项目课程与目录索引
+
+- x-Risk Course公开课：https://course-on-existential-risk.github.io/learn/14-2-our-potential/index.html
+  - 明确对应《The Precipice》第八章pp.217–242。
+  - Duration（pp.217–226）：人类未来可能持续的时间尺度；
+  - Scale（pp.226–234）：人类向宇宙扩展的空间尺度；
+  - Quality and the Long Reflection（pp.234–242）：未来生活质量、价值和长期反思。
+  - 课程导读是二手教学材料，不是原著正文。
+- 书商目录索引：https://www.kriso.lt/precipice-existential-risk-future-humanity-db-9780316484923.html
+  - 第八章总起p.217；Duration p.218；Scale p.226；Quality p.235；Choices p.239。
+- Bloomsbury 2020年上半年出版目录PDF：https://www.bloomsbury.com/media/xybg5cso/adult-jan-june-2020.pdf
+  - 可确认出版社对本书的正式宣传文案、作者身份与出版定位；不是第八章正文或样章。
+
+#### 25.2 原著局部引文与二手材料
+
+- Words and Dirt书评：https://www.words-and-dirt.com/words/review-toby-ords-the-precipice/
+  - 引用第八章p.222关于人类可能延长地球复杂生命存续时间的段落，以及pp.235–238关于未来体验质量和人类潜力的论述。
+  - 书评同时表达评论者自己的赞同、疑虑和价值判断，必须与作者原文分开。
+- Professional Security Magazine书评：https://professionalsecurity.co.uk/reviews/the-precipice/
+  - 概括第八章关于未来持续时间、宇宙规模和生活质量的三条维度，并引用pp.235–236的短句；属于二手书评。
+- James Aitchison个人读书笔记：https://jamesaitchison.co.uk/toby-ord-the-precipice-existential-risk-and-the-future-of-humanity-2010/
+  - 提供第八章开篇“potential, not prophecy”的摘要及人类未来潜力相关要点；属于个人笔记。
+- Ben Munoz个人读书笔记：https://www.benmunoz.com/the-precipice-by-toby-ord/
+  - 按Duration、Scale、Quality等标题归纳本章主题；属于二手笔记。
+- 2024年后续讨论“Strong Longtermism”的批评文献可作为外部哲学争论背景，但不能据此代替或改写2020年原著。
+
+#### 25.3 本轮结论
+
+- 未发现作者或出版社公开发布第八章连续英文正文。
+- 已确认本章按Duration、Scale、Quality、Choices展开，开放课程还将Quality与Long Reflection联系起来。
+- 现有原著短引文来自书评，不是原著托管；出版社目录PDF仅有宣传文案。
+- 当前连续英文原著可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；第八章没有新增授权连续原文。
