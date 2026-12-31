@@ -7,7 +7,7 @@
 - 德文题名：**Die Moderne – ein unvollendetes Projekt**
 - 1980年9月19日发表于 *DIE ZEIT*, Nr.39。
 - 1981年收入 *Kleine Politische Schriften I–IV*, pp.444–464。
-- Nicholas Walker的完整英文译本收入Maurizio Passerin d’Entrèves与Seyla Benhabib编 *Habermas and the Unfinished Project of Modernity*（1996），Chapter 1, pp.38–55。编者出版说明称这是该演说原始版本的第一份完整英译。
+- Nicholas Walker英译本收入Maurizio Passerin d’Entrèves与Seyla Benhabib编 *Habermas and the Unfinished Project of Modernity*（1996），Chapter 1, pp.38–55。编者出版说明称这是该演说原始版本的第一份完整英译。
 
 **体裁纪律**：这是获奖演说/纲领性理论短文，不是《现代性的哲学话语》（*Der philosophische Diskurs der Moderne*, 1985）那部十二讲专著，也不是《交往行为理论》（1981）的替代品。它提出问题、作出诊断并指明规范方向，但没有完成后续著作中的系统理论。
 
