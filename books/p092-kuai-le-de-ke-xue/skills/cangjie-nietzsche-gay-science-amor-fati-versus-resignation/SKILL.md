@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Die fröhliche Wissenschaft (1882; retained in expanded 1887 edition)
 source_chapter: Viertes Buch, §276; compare §341
 method_origin: project_level_life_affirmation_application
+evidence_level: primary_text_verified_1887_expanded_edition_and_eKGWB
+text_layer: text_derived_application
 tags: [nietzsche, amor-fati, life-affirmation, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-eternal-recurrence-thought-experiment, cangjie-nietzsche-gay-science-recovery-posture, cangjie-nietzsche-gay-science-value-crisis-revaluation]
 ---
