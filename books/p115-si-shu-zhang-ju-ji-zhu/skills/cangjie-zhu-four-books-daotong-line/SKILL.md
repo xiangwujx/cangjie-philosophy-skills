@@ -45,5 +45,5 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 - 原著：《中庸章句序》。
 - 原文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/中庸章句序
-- 外部史料：《通制条格》卷五《学令·科举》；元仁宗皇庆二年（1313）科举诏。
+- 外部原始史料：《元史》卷八十一《选举志》皇庆二年诏及考试程式；1313年下诏、1314年按新制举行乡试。
 - 修订日期：2026-12-31。
