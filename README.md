@@ -107,7 +107,7 @@
 | 99 | 孔子及其门人《论语》 | 6 张（原典重蒸馏与应用验收完成，已结案） | `books/p077-lun-yu/` |
 | 100 | 孙周兴《数字存在论》 | 5 张（项目工具重组与公开作者材料测试完成；原书全文待核，未结案） | `books/p078-shu-zi-cun-zai-lun/` |
 | 101 | 孟子《孟子》 | 14 张 | `books/p079-meng-zi/` |
-| 102 | 安德鲁·巴雷特《The Origin of the Question》 | 14 张 | `books/p080-theoriginofthequestion/` |
+| 102 | 安德鲁·巴雷特《The Origin of the Question》 | 8 张（重组后；摘要级候选与项目工具） | `books/p080-theoriginofthequestion/` |
 | 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 14 张 | `books/p081-xian-dai-xing-yi-ge-wei/` |
 | 104 | 巴门尼德《论自然》 | 14 张 | `books/p082-lun-zi-ran/` |
 | 105 | 巴鲁赫·斯宾诺莎《伦理学》 | 15 张 | `books/p083-lun-li-xue/` |
