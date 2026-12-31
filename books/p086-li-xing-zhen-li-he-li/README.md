@@ -5,7 +5,7 @@
 Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981.
 
 - 正文九章，pp.1–216；附录pp.217–218；索引pp.219–222。
-- 本轮使用Internet Archive提供的1981年版完整OCR文本进行章节和关键段落核验。
+- 本轮使用Internet Archive提供的1981年版完整OCR文本进行章节和关键段落核验：https://archive.org/stream/HilaryPutnam/PutnamHilary-ReasonTruthAndHistory_djvu.txt 。
 - OCR文本可用于研究和定位，但可能有识别错误；未逐页校对纸本或扫描图像。
 - 旧项目源稿“希拉里·普特南《理性、真理和历史》Y.md”未在当前Library中找到。
 
@@ -49,3 +49,8 @@ Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981.
 - 8项Skill均区分作者论证、概念框架和项目操作化。
 
 **结案范围**：1981年版完整OCR文本及关键段落已核验；未逐页校对扫描图像或纸本。
+
+
+## 方法步骤补充
+
+理想化的理性可接受性Skill已补入第五章第105页的规范探究结构：个案判断—低层次准则—整体理论相互修正。该方法线索与Putnam原文中的伦理探究例子相对应，不将其直接归名为Rawls式反思平衡。
