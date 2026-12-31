@@ -422,3 +422,16 @@ Snell把该诗重建为《宙斯颂》，但这不是学界无争议的定论：
 - Paola Angeli Bernardini, “L’inno primo di Pindaro e la sua destinazione cultuale,” *Paideia* 64 (2009), pp. 73–89.
 - G. B. D’Alessio, “Re-constructing Pindar’s First Hymn: The Theban ‘Theogony’ and the Birth of Apollo,” in *Apolline Politics and Poetics* (2009), pp. 129–147.
 - Maria Serena Mirto, 2018 research discussion, https://innt.it/innt/article/download/716/652/897
+
+
+## 27. 第二章“奥林匹斯诸神信仰”：历史距离校准的新增原文转引
+
+本轮找到Martin M. Winkler在 *Return to Troy: New Essays on the Hollywood Epic*（Brill, 2015）第五章“Troy and the Cinematic Afterlife of Homeric Gods”中的直接引文。Winkler指出，Snell在《精神的发现》第二章“Der Glaube an die olympischen Götter”中分析《伊利亚特》开篇阿基琉斯与阿伽门农冲突：诗人并不需要额外的“诸神装置”来解释阿基琉斯克制自己；从现代读者角度看，雅典娜的介入反而可能扰乱行动动机的心理解释。Snell原文德语引句为：“Der Dichter bedurfte an dieser Stelle keines ‘Götterapparates’: Achill bezwingt sich einfach … das Eingreifen der Athena stört für uns eher die Motivation, als daß es sie plausibel macht.” Winkler同时给出英译，并明确标注来源为Snell 1953年英译本第二章、对应德文原著pp. 35–36。
+
+### 方法意义与证据边界
+
+该例为“历史距离校准”补充了比《导言》原则陈述更具体的章节应用：解释古代叙事时，不能先把行动原因改写成现代心理学式的内部动机，再据此把神祇介入视为多余；应先重建荷马叙事中神、人行动关系的表达方式，再说明现代读者为何产生不同的动机判断。这也说明句法/叙事行动归属可以作为项目级审查工具，但目前不足以将“discovery-action-attribution”升格为斯内尔独立提出的操作方法。
+
+证据为Winkler对Snell德文原文的直接引述和英译，属于**二级文献保存的原文转引**，并非本项目直接取得德文第九版或1975年第四版正文。该证据增强第二章方法归属判断，但不能替代后期定型版全章核验，也不新增Skill卡；并入现有“historical-distance-calibration”。
+
+来源：Martin M. Winkler, “Troy and the Cinematic Afterlife of Homeric Gods,” in *Return to Troy: New Essays on the Hollywood Epic* (Leiden: Brill, 2015), pp. 108–164, esp. p. 123; quoting Snell, *Die Entdeckung des Geistes*, 4th ed. (1975), pp. 35–36. Searchable reproduction: https://dokumen.pub/return-to-troy-new-essays-on-the-hollywood-epic-9789004292765-9004292764-9789004296084-9004296085.html
