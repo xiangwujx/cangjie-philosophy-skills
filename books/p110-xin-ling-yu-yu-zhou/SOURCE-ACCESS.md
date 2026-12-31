@@ -111,3 +111,17 @@ CiNii Books记录显示，2012年英文原版（ISBN 9780199919758）在日本�
 3. 若希望通过大阪大学馆藏获取，先请公共图书馆联系大阪大学确认该册当前存放位置及是否接受馆际申请。
 
 截至本次核查，仍未取得全书正文，也未完成任何实体阅览预约。下一阶段的关键阻断点已从“是否存在馆藏”收敛为“京都大学馆方确认具体册当前可用并完成个人预约”。
+
+
+### 公开数字预览平台复核
+
+- Open Library该版书目页：<https://openlibrary.org/books/OL25170597M/Mind_and_cosmos>
+  - 页面将该版标为“Preview Only”，不是可在线借阅或下载的完整电子书。
+  - 页面虽关联Internet Archive的馆藏记录，但当前公开页面没有提供可确认的完整借阅权限；不能将其作为已取得全文的渠道。
+- Google Books：
+  - <https://books.google.com/books?id=XYaJg8GZc98C>
+  - <https://books.google.com/books?id=sFRpAgAAQBAJ>
+  - 可见书目、目录和少量选页/索引信息，未显示全书连续正文。
+- Google Play与商业电子书平台提供付费电子版或样章，不属于免费开放全文；可作为合法购买渠道，但本轮没有购买或取得全文。
+
+结论：本轮新增数字平台核查没有发现可公开合法获取的完整全文。Open Library与Google Books均只能作为书目/预览辅助来源，不能替代原著正文。
