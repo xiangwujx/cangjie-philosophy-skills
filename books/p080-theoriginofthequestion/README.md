@@ -316,3 +316,13 @@ Springer官方页面目前可核验书目信息、完整目录和部分章节摘
 - 更新FRAMEWORK.md第20节、SOURCE-AUDIT.md第40节及README.md第二十四轮记录。
 
 **状态**：Hua XV, 420与HuaMat VIII, 75获得官方档案叶码定位；原典出版文本和对应手稿图像仍待直接读取。P080继续，不结案，不进入P081。
+
+
+## 2026-12-31 第二十五轮推进记录
+
+- 阅读Daniel R. Sobota 2018年公开专著相关章节，核对其对Husserl, Hua XV, 420的德文原句转引：“Die Frage des Warum ist ursprünglich Frage nach der »Geschichte«.”并与Walton 2013关于儿童目的性行动、目的物生成史及原初Why问题的引文相互比对。
+- 新增页码辨析：Walton所引HuaMat VIII, 75指儿童早期本能意向性先于兴趣意向性；另一研究所引HuaMat VIII, 74则涉及对象构成与兴趣构成的关系。两页相邻但命题不同，不得混引。
+- 将“本能意向性—兴趣形成—对象化—明确提问”列为待原典核查的区分，不把二级研究推论写成胡塞尔原典已经证实的连续阶段模型。
+- 更新FRAMEWORK.md第21节、SOURCE-AUDIT.md第41节及README.md第二十五轮记录。
+
+**状态**：Hua XV, 420获得德文原句的二级转引核查；HuaMat VIII, 74/75引文对象已区分。原典出版页和手稿图像仍未直接读取。P080继续，不结案，不进入P081。
