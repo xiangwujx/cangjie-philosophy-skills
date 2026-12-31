@@ -830,3 +830,16 @@ https://www.chuo-u.ac.jp/library/database/?did=8_189
 - 这篇文章直接支持institutions-over-virtue的核心论点，纠正了第一轮只依据第1章而产生的保留判断。现将该卡归属修正为A/C：核心思想有作者直接论证；风险识别、权限分配、独立复核和否决机制等执行步骤仍是项目操作化。
 - 适用边界：不能将Nagel对自由民主制度和个人权利保障的论证泛化成“任何制度规则都优于个人德性”，也不能说制度在所有伦理情境中都具有无条件优先性。
 - 现有卡片未删除、未改写；只修正审计记录中的归属判断。
+
+
+## 二十二、第21章TLS文章的二手论证分析补证
+
+- 读取Olivier Waymel发表于《Klesis》2018年第41期的论文《La question de la réalité du point de vue externe : Nagel critique de Wittgenstein》全文。
+- 论文第55–56页直接讨论Nagel对Barry Stroud的回应，并明确指向Nagel的TLS文章“Rain, Figaro and Metaphysics”，同时给出TLS链接与日期2011-08-23。
+- 论文概括的论证方法是：讨论第一原则时，不能总从对方已接受的原则出发进行内部反驳；应考察不可避免的直觉及其后果，遇到矛盾时修正或放弃部分直觉，以提高整体直觉系统的融贯性。
+- 该内容是研究者对Nagel的二手解释，不得标为Nagel原文。它为第21章TLS原文提供了可检验的内容线索，也为review-five-steps的可能改写提供候选方法，但必须在取得TLS原文后核对。
+- 论文第50–54页还讨论经验主体受生物、文化、历史条件影响。这可作为situation-enters-judgment的理论背景，但不能据此声称Nagel提出了自我偏向审计步骤。
+- 论文PDF：https://www.revue-klesis.org/pdf/Klesis-41-Nagel-03-Olivier-Waymel-realite-point-de-vue-externe-Nagel-critique-Wittgenstein.pdf
+- 论文脚注109及参考文献再次确认TLS文章题名“Rain, Figaro and Metaphysics”、日期2011-08-23和官方URL。Nagel NYU CV及OUP致谢仍列2011-08-12，日期冲突未解决。
+
+本轮没有取得TLS原文全文；二手论文只用于形成检索关键词、方法假设和后续核验目标，不替代初刊原文。
