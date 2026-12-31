@@ -12,7 +12,7 @@ tags: [nietzsche, diagnosis, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-myth-stock-inventory, cangjie-nietzsche-tragedy-concept-downgrade-check]
 ---
 
-# 它给的是哪种安慰：美、合一，还是解释
+# 它提供哪种生命幻象：求知、美与形而上慰藉
 
 ## R — 原文 / 原著方法论资源
 
