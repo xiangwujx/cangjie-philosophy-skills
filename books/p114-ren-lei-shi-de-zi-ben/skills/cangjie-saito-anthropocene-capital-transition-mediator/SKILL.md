@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 理论说得通，不等于有人去干。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）比较既有制度内改革与社会运动改变权力关系两种路线，说明作者公开讨论过转型路径问题。本卡对政治主体、制度中介和执行阻力的检查仍是项目级审查工具，不归为作者Skill方法。
 ## A1 — 原著中的应用
 
 本卡用于检验一项理论主张如何转化为可执行的政治与制度方案；它是读者对作者论证的审查框架，不属于作者自我提出的方法。
