@@ -16,7 +16,7 @@
 | 3 | `cangjie-parfit-reasons-marginal-ledger` | 道德数学审计：别把小贡献算成零 | 集体后果被解释为“我这一份太小”时，检查行为集合、概率、不可察觉影响和过度决定。 |
 | 4 | `cangjie-parfit-reasons-time-neutrality-check` | 时间折减审查：把时间偏好与风险折减分开 | 过去或未来的利益仅因时间位置而被折减时，区分纯时间偏好、不确定性、因果预测与资源约束。 |
 | 5 | `cangjie-parfit-reasons-continuum-not-same` | 把数值同一性与心理连续性分开 | 讨论个人跨时间同一性时，区分数值同一性、心理关联、心理连续性及Relation R，并检查分支情形。 |
-| 6 | `cangjie-parfit-reasons-separateness-symmetry` | 人的分离性与分配正义：分别审查范围和权重 | 分析身份观与公平分配时，分别检验分配原则的适用范围和权重。 |
+| 6 | `cangjie-parfit-reasons-separateness-scope-weight` | 人的分离性与分配正义：分别审查范围和权重 | 分析身份观与公平分配时，分别检验分配原则的适用范围和权重。 |
 | 7 | `cangjie-parfit-reasons-blameless-wrongdoing` | 无责的错误行为：把行为评价与行为者责难分开 | 行为可能造成更坏结果、但源于值得保留的动机时，区分行为错误性与行为者可责性。 |
 | 8 | `cangjie-parfit-reasons-identity-unbind` | 非同一性问题：先判断选择改变了谁 | 政策改变未来人口身份或数量时，区分同一人、同人数和不同人数选择，再检查原则适用性。 |
 | 9 | `cangjie-parfit-reasons-repugnant-conclusion-warning` | 人口伦理原则审查：数量、质量与总量的冲突 | 比较人口结果时，检查总量原则、平均原则、单纯增加悖论及Theory X的理论缺口。 |
