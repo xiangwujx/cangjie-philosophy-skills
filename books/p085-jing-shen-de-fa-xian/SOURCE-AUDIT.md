@@ -1618,3 +1618,62 @@ Willem den Boer 1980年在 *Entretiens sur l'Antiquité classique* 第26卷发�
 5. Willem den Boer的批评是否准确描述了Snell的选择性材料和解释前提。
 
 来源：Fondation Hardt official page, “Les Entretiens” (series digitization and access); H. J. Rose et al. (eds.), *La notion du divin depuis Homère jusqu'à Platon* (1954), Snell, “Die Welt der Götter bei Hesiod,” pp.97–117; Willem den Boer, “Les historiens des religions et leurs dogmes,” *Entretiens sur l'Antiquité classique* 26 (1980), relevant discussion of the first Entretiens and Snell; 2011 9th ed. *Die Entdeckung des Geistes*, ch. III, pp.45–55.
+
+
+## 79. 第九章原始论文身份确认及“神话性过去”概念的二级批评
+
+### 1. 原始发表与版本关系
+
+第九章“Zur Entstehung des geschichtlichen Bewußtseins”有独立的早期发表文本，原题为：
+
+Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in *Varia Variorum. Festgabe für Karl Reinhardt*, Münster/Köln: Böhlau, 1952, pp.2–12。
+
+1953年英译本没有收录这篇文章。它后来以修订形式收入《Die Entdeckung des Geistes》：
+- 1955年第三版：相关章节为pp.203–217；
+- 2011年第九版目录：第九章“Zur Entstehung des geschichtlichen Bewußtseins”，pp.139–150。
+
+Wolf-Lüder Liebermann 2025年论文在注释中明确说明，1955年第三版该章是1952年Festgabe论文的修订版本。Mertens 1953年对Festgabe的书评也独立确认Snell论文题名、页码2–12及其讨论范围——从荷马到希罗多德的希腊历史感，并指出Snell强调《伊利亚特》在历史意识萌发中的重要作用，同时涉及后荷马史诗、赫西俄德和赫卡泰奥斯。
+
+### 2. 关键文本问题：过去与当下如何关联
+
+Snell在该文中区分神话性过去与历史性过去。1955年第三版pp.204、214的二级转引表明：
+- 荷马歌者所叙述的英雄时代与歌者当下之间存在距离；
+- 过去并非主要用于解释歌者自身的历史处境，而是作为典范，使听众理解当下行动并据此调整自己的追求；
+- 赫西俄德虽试图统摄过去与未来，并把宇宙和人类世代组织为时间序列，但过去与当下的关系仍然主要是神话性的。
+
+这里的判断不能简化为“荷马没有时间意识”。需要区分时间先后、过去与当下的关系、叙事者是否标示历史距离、过去是否承担因果解释功能，以及听众如何把过去转化为行动典范。
+
+### 3. Liebermann 2025年的批评：Snell模型的适用范围
+
+Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens”（Propylaeum-DOK, Heidelberg University Library, 2025, DOI 10.11588/propylaeumdok.00006852）直接讨论Snell的“神话性、非历史性过去”概念，并认为其解释力有限。
+
+其主要质疑包括：
+1. Snell主要用该概念说明特洛伊传说时代与荷马歌者当下之间的时间距离；它不能自动解释《伊利亚特》内部复杂的时间关系。
+2. 过去与当下未必只有“神话典范”或“历史因果解释”两种关系。文本还可能呈现连续性与断裂性并存的结构。
+3. 《伊利亚特》第九卷中，凤凰讲述墨勒阿革洛斯故事以劝说阿基琉斯；两个故事彼此解释，不能简单视为一个遥远过去对当下的单向范型。
+4. 《奥德赛》比《伊利亚特》更明显地呈现前后时间、个人经历和生命历程，说明早期史诗内部存在差异，不能把“荷马史诗”处理为单一时间模式。
+5. 对《伊利亚特》过去与当下的关系，读者必须结合预示、回忆、人物心理和叙事结构自行建立联系；不能只凭作者是否明确标注历史距离来判断历史意识。
+
+Liebermann同时提醒，不能把Snell明确称为“非历史性”的“神话—因果思维”直接改写成希腊历史书写的根本原则；后来的研究者若把Snell概念扩张为普遍的历史意识理论，可能发生概念误用。
+
+### 4. 审计矩阵更新
+
+后续核验第九章及其二级批评时，分开检查：
+- **时间层次**：文本是否区分事件先后、世代差异和遥远过去；
+- **过去—当下关系**：过去是典范、起源解释、因果链条，还是与当下相互映照；
+- **叙事机制**：预示、回忆、人物讲述、嵌套故事和时间倒置如何运作；
+- **接受机制**：听众如何把过去用于理解当下；
+- **文本内部差异**：《伊利亚特》《奥德赛》、赫西俄德、抒情诗和历史散文不能合并为同一种时间意识；
+- **概念边界**：神话性过去不等于无时间性，出现时间序列也不等于成熟历史意识。
+
+该矩阵是项目级审计工具，不冒充Snell明确提出的完整步骤，也不据此新增Skill。
+
+### 5. 当前证据等级与页码说明
+
+- 1952年原始论文：题名、出版物身份、页码pp.2–12已由书目及同期书评确认；尚未取得全文。
+- 1955年第三版修订文本：页码pp.203–217及部分关键句可由二级研究定位和转引；尚未取得整章。
+- 2011年第九版：目录确认第九章pp.139–150；该页码与1955年第三版不可混用。
+- Liebermann 2025：全文已从海德堡大学图书馆Propylaeum-DOK读取，可作为对Snell概念的完整二级批评文本。
+- 1953年英译本未收入此文，不能以其他英文篇章替代。
+
+来源：Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in *Varia Variorum* (1952), pp.2–12; Snell, “Zur Entstehung des geschichtlichen Bewußtseins,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.203–217; Paul Mertens, review of *Varia Variorum*, *L'Antiquité Classique* 22, no.1 (1953), pp.289–290; Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens” (2025), pp.6–12, DOI 10.11588/propylaeumdok.00006852; 2011 9th-edition contents, ch. IX, pp.139–150.
