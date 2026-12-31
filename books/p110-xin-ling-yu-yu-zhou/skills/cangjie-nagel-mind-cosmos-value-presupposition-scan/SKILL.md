@@ -48,7 +48,7 @@ related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mi
 
 ### 使用纪律
 
-- R 段为解析稿对 五 流程④ 的转述。
+- R段区分原著论证依据与项目级操作化；本卡不将项目步骤归为作者方法。
 - 须写隐含应当。
 - 须注立场。
 
