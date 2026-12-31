@@ -156,3 +156,7 @@ P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未�
 ## 14. 德文初刊的页面级交叉核验
 
 DIE ZEIT原文页面的搜索索引已返回第4/8页，标题为“Kulturelle Moderne und gesellschaftliche Modernisierung”，可见段落与Walker英译pp.42–44所处理的论点相符。这确认德文初刊页面确实保留了该节的原始标题和术语。当前仍只有部分分页面的可读文本，不能据此声称已完成德文全文逐页核验。
+
+### 12.1 1992年Nicholsen译本的馆藏入口
+
+CiNii Books记录 *Critical Theory: The Essential Readings*（Paragon House, 1992）在日本两所大学图书馆有馆藏：熊本学园大学图书馆和宫崎学园相关图书馆。该记录可作为取得Nicholsen译文、解决首译优先权冲突的馆际文献路径；当前未确认可借状态，也未代为发起馆际借阅。
