@@ -151,3 +151,8 @@ P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未�
 - 当前工具无法进入Open Library的受限预览/借阅文本，因此尚未完成该版本正文的逐页读取；不把“可借阅”目录状态写成已经获得文本。
 - 2026年Reclam另推出Oliver Jahraus编的单篇演说及评论本，正文原演说约pp.5–33，整书154页；出版社有Leseprobe入口，但当前访问工具无法读取样章。
 - 后续若能从Open Library或2026年Reclam样章取得德文正文，应以德文文本复核Walker英译的关键术语，尤其是Aufhebung、Moderne/Modernität、Kultur/Sociale Modernisierung、Lebenswelt和三种保守主义名称。
+
+
+## 14. 德文初刊的页面级交叉核验
+
+DIE ZEIT原文页面的搜索索引已返回第4/8页，标题为“Kulturelle Moderne und gesellschaftliche Modernisierung”，可见段落与Walker英译pp.42–44所处理的论点相符。这确认德文初刊页面确实保留了该节的原始标题和术语。当前仍只有部分分页面的可读文本，不能据此声称已完成德文全文逐页核验。
