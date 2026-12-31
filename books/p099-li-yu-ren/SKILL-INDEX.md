@@ -3,7 +3,7 @@
 - 编号：P099
 - 原著底本：1984年 Clarendon Press 英文版；可读全文及版本核验见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 原著对照审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
-- 作者方法 Skill：9张。
+- 作者方法 Skill：10张。
 - 项目级研究工具：2项，单列于 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法卡。
 - 统一格式：RIA++。
 
@@ -20,6 +20,7 @@
 | 7 | `cangjie-parfit-reasons-blameless-wrongdoing` | 无责的错误行为：把行为评价与行为者责难分开 | 行为可能造成更坏结果、但源于值得保留的动机时，区分行为错误性与行为者可责性。 |
 | 8 | `cangjie-parfit-reasons-identity-unbind` | 非同一性问题：先判断选择改变了谁 | 政策改变未来人口身份或数量时，区分同一人、同人数和不同人数选择，再检查原则适用性。 |
 | 9 | `cangjie-parfit-reasons-repugnant-conclusion-warning` | 人口伦理原则审查：数量、质量与总量的冲突 | 比较人口结果时，检查总量原则、平均原则、单纯增加悖论及Theory X的理论缺口。 |
+| 10 | `cangjie-parfit-reasons-argument-types` | 伦理论证类型选择：不要只在直觉与元伦理之间二选一 | 伦理理论争论停留在直觉或元伦理立场对立时，识别理论自败、遗漏事实、隐含前提、结构缺陷和形而上学推论等论证路线。 |
 
 ## 项目级研究工具（不归属于帕菲特）
 
