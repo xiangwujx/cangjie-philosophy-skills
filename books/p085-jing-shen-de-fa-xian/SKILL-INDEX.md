@@ -198,3 +198,9 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 项目级负面证据工具的原文依据更新
 
 斯内尔1953年英译本《导言》pp.ix–x直接说明其使用ex silentio的条件：荷马长篇语料、按理论预期应出现却缺席的表达、多个同类缺口，以及缺口与正面材料形成一致模式。现有 cangjie-snell-discovery-word-absence-five-check 仍属项目级审查工具，但已增加对作者自述条件是否在具体论证中真正满足的检查。详见SOURCE-AUDIT第64节。
+
+
+## 第九章和第十章作者正文全文证据更新
+
+- 比较/类比Skill：1953年英译本第九章“From Myth to Logic: The Role of the Comparison”全文OCR可读，pp.191–225；后期德文第十一章对应，仍待逐字校勘。已将比较结构区分为名词分类、性质程度、行动关系、神话范型、科学机制类比和哲学逻辑分割，并保留神话/逻辑非互斥的作者结论。详见SOURCE-AUDIT第65节。
+- 抽象概念形成Skill：1953年英译本第十章“The Origin of Scientific Thought”全文OCR可读，pp.226–245；后期德文第十二章对应，仍待逐字校勘。新增作者关于定冠词、名词化、神话专名、功能隐喻、-sis抽象名词、逻辑关系显明化及希腊语唯一性主张的原文证据。详见SOURCE-AUDIT第66节。
