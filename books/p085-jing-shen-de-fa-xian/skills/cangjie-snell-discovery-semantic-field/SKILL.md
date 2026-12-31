@@ -72,3 +72,22 @@ Mishliborsky 2024年专著第405–406页（PDF文本行4235–4289）直接转�
 **证据边界：** 这里是Mishliborsky对Snell第172–173页的逐字转引和分析，不是项目端取得《劝勉德性》完整正文。该材料直接支持本卡“历史语境中的词汇分工与概念边界”方法，但不证明斯内尔关于古希腊人缺乏现代意志概念的宏观历史论断已被充分证成。尤其要将词义证据与心理能力/经验是否存在分开审查。
 
 来源：Bruno Snell, “Mahnung zur Tugend,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.151–177, esp. pp.172–173; Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), PDF pp.405–406.
+
+
+## 第十章作者正文整章证据补强：德性词汇与伦理动机谱系
+
+1953年Rosenmeyer英译本第八章“The Call to Virtue: A Brief Chapter from Greek Ethics”（pp.153–190）现已取得完整OCR；后期德文版对应第十章“Mahnung zur Tugend”（2011年第九版pp.151–177），尚未逐字校勘。
+
+斯内尔在开篇明确说明其研究设计：以苏格拉底的道德思想为起点，向前追溯其中的伦理动机，辨认它们在早期希腊文学中的来源，建立一条道德动机谱系。全文显示词汇分工和伦理概念变化如何与社会结构、价值目标及行动主体相关：
+- 荷马语境中的arete/agathos主要指实现自身能力和功能的完善；
+- Tyrtaeus将军事勇敢和城邦共同利益确立为最高标准；
+- Solon承认多种职业与能力并存，并将正义报偿用于组织人生不确定性；
+- Mimnermus强调短暂生命和当下幸福；
+- Xenophanes强调智慧对城邦公共秩序的贡献；
+- Socrates将外在劝诫转为行动者审议、真实利益、善的选择和自我认识。
+
+全章还分析sophrosyne、aidos、dikaiosyne、朋友/敌人伦理、诚实、惩罚和philanthropia等概念。执行本卡时，必须同时标注词项的时代、体裁、社会关系和行动功能，不将现代“美德”“意志”等概念直接投射到古代词语。
+
+**证据边界**：斯内尔的“三类伦理动机”（利益、幸福、荣誉/成就）是作者的分析分类，不是古希腊人的原生分类；从荷马到苏格拉底的伦理动机谱系也不等于完整社会道德史。Mishliborsky 2024对2011年版pp.172–173的直接引述可辅助校验θέλειν、βούλεσθαι、προαίρεσις，但1953年英译本与后期德文版仍需逐字比对。
+
+来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.8, pp.153–190; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: ch. X, pp.151–177. See SOURCE-AUDIT §70.
