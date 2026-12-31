@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-voice-vs-echo
 description: |
   当你读一部多人成篇的经典或一套多人共写的材料，需要判断哪句可代表作者、哪句只是学派展开时使用：按三层读——本人自著层、后学展开层、编纂增补层，各标证据（语言风格、概念密度、互见矛盾），结论只用前一层；判据是「三层归属＋一句引用限度」。适用于读先秦诸子、读合集、审多人报告、整理长辈口述。不适用于单一作者的现代著作（按全书）。英文触发： whose voice is this?
-source_book: 庄周《庄子》
-source_chapter: 一·写作的具体处境；三·次脆弱的一环；七·纠偏
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 传世本三十三篇及作者归属研究
+text_layer: whole_text
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, reading, cangjie]
 related_skills: [cangjie-zhuangzi-dao-shu-splits, cangjie-zhuangzi-forget-fish-trap, cangjie-zhuangzi-well-frog-check]
 ---
 
 # 这是本人之声，还是学派的回声
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 今本三十三篇为西晋郭象删定；内篇七为庄子自作已成大体共识（刘笑敢以语言统计论证内篇早出），外杂篇为弟子与后学之作；读《庄子》须时时分辨庄周之声与庄学之响（一·写作处境；三·次脆弱）。
 
