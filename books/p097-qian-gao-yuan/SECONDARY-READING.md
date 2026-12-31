@@ -36,7 +36,17 @@
 - 辅助价值：Zourabichvili将ritournelle解释为三种同时发生、相互牵连的动力：寻找/抵达领土、描画并居住领土、离开领土并去疆域化；引用《千高原》pp.368、382–383及《对话》pp.200–201。
 - 核验提醒：不能把ritournelle缩减成重复习惯或音乐副歌；须核验第11高原对环境、节奏、领土、表达和组装的完整关系。
 
-## 5. 光滑空间与条纹空间
+## 5. 制图、根茎地图与地理哲学
+
+### Isabelle Ost, “Du regard cartographique. Approche géophilosophique des rapports entre littérature et cartographie”
+- 期刊：*Épistémocritique*, 28, 2026。
+- DOI：https://doi.org/10.58335/epistemocritique.1305
+- 入口：https://preo.ube.fr/epistemocritique/index.php?id=1305
+- 开放许可：正文CC BY 4.0。
+- 辅助价值：讨论《千高原》中根茎地图的非模仿性、去疆域化和生成能力；引用原书p.20的地图论述，可用于核对制图与描图的差异。
+- 核验提醒：这是文学/地理哲学研究对地图概念的应用，不应把作者的生态制图方案写成德勒兹、加塔利的原文步骤。
+
+## 6. 光滑空间与条纹空间
 
 ### Henry Somers-Hall, “The Smooth and the Striated”
 - 收录：*A Thousand Plateaus and Philosophy*, Edinburgh University Press, 2018, pp.242–259；2026年1月27日上线。
@@ -44,7 +54,7 @@
 - 辅助价值：指出光滑与条纹空间在现实中以混合形态出现，可以在分析上区分，但不能把它们当成互斥的纯类型。
 - 核验提醒：第14高原从纺织、音乐、海洋、数学、物理和游牧艺术等模型展开；不能简化成“灵活/僵化”或“自由/控制”。
 
-## 6. 全书概念地图
+## 7. 全书概念地图
 
 ### Dorothea E. Olkowski, review of Brent Adkins, *Deleuze and Guattari’s A Thousand Plateaus: A Critical Introduction and Guide*
 - 出版：Notre Dame Philosophical Reviews, 2016-01-13。
