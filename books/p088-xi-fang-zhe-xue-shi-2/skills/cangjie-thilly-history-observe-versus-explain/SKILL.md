@@ -5,7 +5,7 @@ description: |
 source_book: 弗兰克·梯利《西方哲学史》
 source_chapter: 三·模型三；三·3.1（模型三应用）
 tags: [thilly, evidence, cangjie]
-related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-quote-three-checks, cangjie-thilly-history-version-anchor-audit]
+related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-version-anchor-audit, cangjie-thilly-history-version-anchor-audit]
 ---
 
 # 观察与解释分两栏写
@@ -54,7 +54,7 @@ related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-hist
 ## 相关 Skills
 
 - `cangjie-thilly-history-problem-layer-check`
-- `cangjie-thilly-history-quote-three-checks`
+- `cangjie-thilly-history-version-anchor-audit`
 - `cangjie-thilly-history-version-anchor-audit`
 
 ## 审计信息
