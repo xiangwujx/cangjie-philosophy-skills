@@ -402,3 +402,47 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 第19章：NYT Opinionator作者早期文章线索，原始页面未能直接打开，暂不计入已核验全文。
 
 这些早期版本都经OUP 2023年版权文本致谢页映射到本书章节，但必须保留“早期初刊全文已取得、2023收入本书版本待校”的状态。不得将初刊全文未经版本比对直接等同于2023版。
+
+
+## 十二、继续取得LRB正式初刊全文：第5、10、11章
+
+### 12.1 第5章：Assistance in Dying（pp.38–45）
+
+- 初刊：*London Review of Books*, 2011-10-06。
+- 正式标题：“In whose interest? Euthanasia”。
+- 正文可读：https://www.lrb.co.uk/the-paper/v33/n19/thomas-nagel/in-whose-interest
+- 作者专页及文章页确认署名Thomas Nagel、期号Vol.33 No.19、日期2011-10-06。
+- 评论对象：L. W. Sumner, *Assisted Death: A Study in Ethics and Law*。
+- 正文讨论安乐死/协助死亡、患者自主、福祉、身体完整权利、消极义务与积极义务等。与OUP第5章主题和书内致谢日期吻合。
+
+### 12.2 第10章：Regret and Its Limits（pp.96–104）
+
+- 初刊：*London Review of Books*, 2014-04-03。
+- 正式标题：“An Invitation to Hand-Wringing: The Limits of Regret”。
+- 正文可读：https://www.lrb.co.uk/the-paper/v36/n07/thomas-nagel/an-invitation-to-hand-wringing
+- 作者署名Thomas Nagel，Vol.36 No.7，日期2014-04-03。
+- 评论对象：R. Jay Wallace, *The View from Here: On Affirmation, Attachment and the Limits of Regret*。
+- 与OUP第10章主题、初刊日期及评论对象吻合。
+
+### 12.3 第11章：Four Women（pp.105–120）
+
+- 初刊：*London Review of Books*, 2022-02-10。
+- 正式标题：“What is rude? Midgley, Murdoch, Anscombe, Foot”。
+- 正文可读：https://www.lrb.co.uk/the-paper/v44/n03/thomas-nagel/what-is-rude
+- 作者署名Thomas Nagel，Vol.44 No.3，日期2022-02-10。
+- 评论对象：Benjamin J. B. Lipscomb, *The Women Are up to Something*；Clare Mac Cumhaill与Rachael Wiseman, *Metaphysical Animals*。
+- 与OUP第11章标题、初刊日期及主题吻合。
+
+### 12.4 第16章：The Cortex and the Trolley Problem（pp.167–177）
+
+- 初刊：*The New Republic*, 2013-11-11（OUP致谢页日期）。
+- 文章在New Republic网页版本标题为“You Can’t Learn About Morality from Brain Scans: The Problem with Moral Psychology”；搜索索引/二手文献确认该文是Nagel对Joshua Greene《Moral Tribes》的评论。
+- 可读线索：https://newrepublic.com/article/115279/joshua-greenes-moral-tribes-reviewed-thomas-nagel
+- Leiter Reports记录Nagel本人后来澄清：网络标题并非由他选择，且标题未能准确反映其评论的审慎立场；这一点提醒后续版本校勘必须以正文论证为准，不能从标题推断作者立场。
+- 本轮尚未直接读取New Republic原文全文，因此暂列“作者原始文章定位已确认、全文访问待核”，不计入全文已取得清单。
+
+### 12.5 证据边界
+
+- 第5、10、11章已取得期刊正式网页的作者全文，可作为早期初刊原文核验。
+- 第16章只确认原文入口和文章身份，暂不计作已取得全文。
+- LRB与NYRB的正式初刊全文可用于重建原始论证，但OUP 2023版本仍须逐段比对，确认是否存在删节、改写、更新或编辑处理。
