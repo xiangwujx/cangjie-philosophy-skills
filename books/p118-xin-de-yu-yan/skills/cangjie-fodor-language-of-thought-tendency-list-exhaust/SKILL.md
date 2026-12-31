@@ -1,66 +1,47 @@
 ---
 name: cangjie-fodor-language-of-thought-tendency-list-exhaust
 description: |
-  当有人用一串行为表现来定义一个人的状态（「他焦虑就是会反复看手机、迟到、抱怨」）时使用：做反倾向论检查——同一状态可引出无穷行为，故不能用行为清单定义；改用「表征＋态度」描述；判据是「两处清单外行为＋改用表征描述」。适用于人事评价、心理观察、用户研究、绩效考核。不适用于行为规范与纪律条款（按条款）。英文触发： the list of behaviours never ends.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 论证七；一 层2
-tags: [fodor, behaviour, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-attitude-needs-object, cangjie-fodor-language-of-thought-formality-condition, cangjie-fodor-language-of-thought-innate-floor]
+  评估行为主义或倾向论是否足以解释理解和心理状态时使用：检查行为表现是否受信念、欲望、记忆、注意等多种变量影响，并判断仅凭行为倾向能否解释内部认知过程。适用于心理解释和语义理论评估。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Introduction, Two Kinds of Reductionism; Chapter 1, First Approximations
+provenance: author_critique_plus_project_operationalization
+tags: [fodor, behaviorism, reductionism, dispositions, representation, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-capability-to-architecture, cangjie-fodor-language-of-thought-attitude-needs-object]
 ---
 
-# 行为清单永远列不完
+# 行为倾向不足以替代表征解释
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与项目级操作化
 
-反倾向论：心理状态不能还原为行为倾向，因为同一信念可导致无穷多种行为，倾向清单不可穷尽（二 论证七）。
+Fodor批评把理解或心理状态还原为行为及行为倾向。他指出，行为和行为倾向由多种心理变量共同决定，包括主体相信什么、想要什么、记得什么以及正在注意什么。因此，理解一个词或句子不能简单等同于某种行为或行为倾向。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+作者同时承认，自己不能证明任何倾向论框架都绝对不可能；他的批评是，尚未有人说明这种框架如何保留计算心理学理论的解释力。
+
+**项目级操作化**：检查某种解释是否遗漏内部表征和计算过程，是本项目对该批评的应用。
 
 ## I — 方法论骨架
 
-同一份心思，能演出一百种行为。
+当一个理论用行为表现解释心理状态时，检查行为背后是否存在多个相互作用的心理变量，以及理论是否说明这些变量如何产生行为。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把反倾向论列为七条论证之一，并指出其对手是赖尔式倾向论与工具主义（二 论证七；三 1 写作处境）。
+1. 明确待解释的心理状态或理解能力。
+2. 列出与之相关的行为表现。
+3. 检查信念、欲望、记忆、注意和情境等变量如何共同影响这些表现。
+4. 判断行为倾向描述是否只是概括结果，还是解释了内部过程。
+5. 检查理论能否解释反事实情境、新颖表达和不同心理状态产生相似行为的情况。
+6. 若行为解释不足，进一步说明需要什么表征或计算机制。
 
-## A2 — 触发场景
-
-用「经常加班」定义「有责任心」；用「爱发言」定义「积极」。
-
-## E — 可执行步骤
-
-1. 抄下那份行为清单
-2. 举两例同状态但清单外的行为
-3. 说明清单无法穷尽
-4. 改用「他相信 X，且看重 Y」描述
-5. 检验这一描述能否解释更多行为
-6. 据此调整评价方式
-
-**预期产出**：清单、两例、说明、表征式描述、解释力、调整。
-
-**判停条件**：行为规范与纪律条款，按条款认定与执行。
+**预期产出**：行为表现表、影响变量、未解释的内部过程和候选认知机制。
 
 ## B — 边界
 
-行为仍是最可靠入口：解析稿未否认观察行为；故本卡要求以行为推表征，不弃行为（二 论证七）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 论证七 的转述。
-- 须举清单外两例。
-- 须改描述。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-attitude-needs-object`
-- `cangjie-fodor-language-of-thought-formality-condition`
-- `cangjie-fodor-language-of-thought-innate-floor`
+- Fodor没有证明所有行为倾向理论在逻辑上都不可能。
+- 行为证据仍然重要；问题在于行为倾向能否独立承担心理解释。
+- “列举全部倾向”的审查流程属于项目工具，不是作者明确提出的操作法。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Introduction and Chapter 1。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
