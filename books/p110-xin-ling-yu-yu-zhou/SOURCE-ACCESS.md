@@ -180,3 +180,39 @@ CiNii Books记录显示，2012年英文原版（ISBN 9780199919758）在日本�
 - 官方摘要内容：意识是仅依靠物理科学资源的全面自然主义最明显的障碍；讨论概念行为主义如何尝试将心理纳入物理世界图景、心灵哲学中还原论的失败、宇宙的基本可理解性、对标准进化解释的若干补充、构成性问题中的涌现式回答与还原式回答，以及意识经验对物理的不可还原性。
 
 证据等级：这是OUP正式出版者的章节摘要，能可靠确认章节论题和论证主题；仍不是第3章正文，不能据此作逐段论证核验或给Skill卡片标注原文引句。
+
+
+## 全球数字原著检索补充（2026-12-31；本节优先于前述日本馆藏路径）
+
+### 1. Internet Archive：确认存在扫描馆藏，但访问受限
+
+- 书目/扫描馆藏条目：<https://archive.org/details/mindcosmoswhymat0000nage>
+- 条目元数据与原版对应：作者 Thomas Nagel；OUP 2012；x, 130 pages；ISBN 9780199919758 / 9780199919765；LCCN 2011051647；扫描文件约250.8 MB。
+- 条目明确标注 `Access-restricted-item: true`，所属集合含 `printdisabled`，下载区显示“No suitable files to display here”。元数据列有受限LCPDF和EPUB标识，但这不等于普通用户可自由下载。
+- 判断：这是确实存在的数字扫描馆藏，不是公开下载全文。可能受Internet Archive受控数字借阅及印刷障碍访问规则限制；当前未能从公开页面确认普通账户是否有借阅资格或是否可排队借阅。不得将其记为已取得全文。
+- 条目：<https://archive.org/details/mindcosmoswhymat0000nage>
+
+### 2. Information Philosopher：可检索到连续正文，但目前只核实到第2章前段
+
+- PDF：<https://www.informationphilosopher.com/solutions/philosophers/nagelt/Mind_Cosmos.pdf>
+- 已核对其正文版式、纸本页码及文本内容：可见第1章（Introduction）及第2章开头，连续页码从纸本第3页延伸至第32页附近；第2章在纸本第13页开始。
+- 页面检索目前没有返回第3、4、5、6章标题或正文证据；因此不能把此PDF认定为全书。现阶段只可作为第1章及第2章前段的辅助核验文本。
+- 该站并非OUP出版者页面，未发现其取得OUP授权的说明；版权状态未确认。可以用于文本定位和与正式预览交叉核对，不作为合法授权全文来源，也不作为唯一底本。
+- 已核实的关键内容包括：Nagel区分具体科学研究与从科学成果外推的完整物质主义世界图景；把指出科学方法的原则性边界界定为哲学任务；并明确指出，反还原论的任务不止于否定，还需要寻找能将心灵纳入自然秩序的替代性理解。对应纸本页码约3–32。
+
+### 3. 合法数字购买渠道
+
+- Google Play列有OUP电子书及免费样章：<https://play.google.com/store/books/details/Thomas_Nagel_Mind_and_Cosmos?id=XYaJg8GZc98C>
+- VitalSource列有OUP电子教材版本，提供限期或永久授权选项：<https://www.vitalsource.com/products/mind-and-cosmos-thomas-nagel-v9780199977192>
+- 这些是合法商业获取线索；本轮未购买，因此未取得其完整电子正文。购买后仍需核对其文本页码与2012纸本版是否一致。
+
+### 4. 本轮全球检索结论与后续优先级调整
+
+本轮已检索并核对：Internet Archive、Open Library、Google Books、Google Play、OUP/Oxford Academic、Information Philosopher、VitalSource，以及作者/大学资料线索。新增的实质发现是：
+1. Internet Archive确有与OUP 2012版对应的扫描馆藏，但标注访问受限，普通公开下载不可用；
+2. Information Philosopher的PDF可检索到第1章和第2章前段，现有证据只覆盖纸本约第3–32页，且授权状态不明；
+3. Google Play与VitalSource提供合法付费电子版或样章，是目前可确认的商业数字获取路径。
+
+**执行方向修正：从本节起，全球合法数字资源优先；日本大学馆藏仅保留为历史备用线索，不再作为当前检索主线，也不再重复追查此前已确认受限/暂停的日本馆藏路径。** 旧章节中关于京都大学、大阪大学、关西学院大学的申请流程仅作历史记录，不构成当前行动建议。
+
+当前仍未取得完整、连续且可确认合法授权的英文原著全文。下一步只追查Internet Archive受控借阅资格/排队状态、作者或出版社可访问的合法全文，以及可实际购买并读取的电子版；若无法取得，应以已核验的OUP授权预览和明确标注授权不明的局部文本分别建立证据边界，不再重复无效路径。
