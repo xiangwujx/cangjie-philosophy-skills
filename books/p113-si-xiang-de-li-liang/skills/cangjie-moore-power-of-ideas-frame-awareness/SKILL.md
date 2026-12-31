@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-frame-awareness
 description: |
   当你与人对同一件事得出完全不同的判断时使用：把框架说出来——各自用的是哪套分类、哪套评价标准、来自哪里；框架不同则事实相同结论也异；判据是「两套框架说明＋分歧点」。适用于争议调解、跨部门讨论、宣讲、教学。不适用于纯事实核对（按事实）。英文触发： name the frame you are using.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 2 认知贡献；4 概念 思想的力量
+source_chapter: Chapter 1 Powerful Ideas, pp.2–16; Chapters 10–12 (comparative examples)
 tags: [moore, frame, cangjie]
+provenance: project_synthesis_from_contrasting_philosophical_positions
 related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-of-ideas-problem-first-history, cangjie-moore-power-of-ideas-conceptual-vaccine]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## R — 原文 / 原著方法论资源
 
-概念框架的自觉化：我们并非直接感知世界，而是通过继承的概念框架（形而上学的、伦理的、政治的）来组织经验；哲学的作用在于使这些框架成为反思的对象（2 认知贡献）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版并未提出一套名为“框架自觉”的统一方法。Chapter 1展示同一公共事件中事实判断、法律判断与哲学判断的不同层次，并强调哲学立场需要理由支持；后续道德与政治哲学章节则并列呈现不同的价值标准和制度理论。本Skill据此设计“说出双方采用的分类与评价标准”的项目工具，属于跨章节综合，不是作者原文命名的方法。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## A1 — 原著中的应用
 
-解析稿把「框架效应」的自觉化列为本书的认知贡献，并称思想的力量是话语的结构性效应（2；4 概念）。
+教材通过相互竞争的哲学立场展示前提和评价标准如何影响结论。把这一结构迁移为争议调解中的框架识别步骤，是本项目的应用设计。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## B — 边界
 
-框架不可全弃：解析稿指出它既是牢笼也是工具；故本卡要求显形而非废弃（4 概念 思想的力量 边界）。
+框架识别是项目分析工具，不意味着事实可以任意相对化；事实争议仍须回到证据，价值标准差异则须单独说明。
 
 ### 使用纪律
 
-- R 段为解析稿对 2 认知贡献 的转述。
-- 须写来源。
-- 须收敛到一条。
+- 不把“框架自觉”称为作者明示的方法。
+- 须写清标准来源。
+- 须区分事实分歧与价值标准分歧。
 
 ## 相关 Skills
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-o
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed.（授权连续全文尚未取得；原文定位范围见SOURCE-ACCESS.md）。
 - **蒸馏日期**：2026-12-23。
