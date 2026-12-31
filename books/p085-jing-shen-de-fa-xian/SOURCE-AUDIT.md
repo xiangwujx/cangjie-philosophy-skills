@@ -1181,3 +1181,36 @@ Internet Archive 1953年英译本第十二章“Art and Play in Callimachus”�
 1953年英译本第十二章作者正文全文OCR可读（约pp.264–280）；该文本属于1948年德文第二版所对应的早期章节体系。后期德文第十五章（1975/2011）尚未逐字校勘；现存希腊语原诗仍须以校勘本复核。证据等级为“作者正文完整早期英译可读，后期定型版待校勘”。
 
 来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.12, “Art and Play in Callimachus,” pp.264–280; notes pp.322–323; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XV, pp.244–256. Compare Häußler 1999 n.94 and Ambühl 2007, pp.374–381.
+
+
+## 68. 第十六章取得1953年作者正文全文：Arcadia: The Discovery of a Spiritual Landscape
+
+### 1. 文本身份和版本关系
+
+1953年Rosenmeyer英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”完整OCR可读，书内页码约pp.281–307。该章与后期德文版第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊论文“Arkadien, die Entdeckung einer geistigen Landschaft”（*Antike und Abendland* 1, no.1, pp.26–41）、1946年收入本书版和1953年英译本之间尚未逐句校勘，不能认定各版文字完全相同。
+
+### 2. 斯内尔的作者论证
+
+1. **地理空间与文学空间分离。** 斯内尔以“文学阿卡迪亚”在公元前42/41年前后由维吉尔发现作为开篇论点，强调地理上的阿卡迪亚早已存在；后来广为人知的牧人、爱情、诗歌和田园生活空间是文学创造。
+2. **波利比乌斯提供历史触发材料。** 维吉尔读到波利比乌斯关于阿卡迪亚人自幼学习歌唱、热衷音乐比赛的记载，将其与潘神、牧人和牧笛联系起来，把文学牧人和诗歌竞赛安置在阿卡迪亚。
+3. **忒奥克里托斯提供体裁和形式范型。** 忒奥克里托斯的牧歌描写西西里牧人、对唱和竞赛；维吉尔借用这些形式，但逐渐将场景从西西里转移到阿卡迪亚，使地名、神祇和牧人名字共同形成新的文学空间。
+4. **诗意空间并非现实主义再现。** 维吉尔并不追求真实描绘牧人的日常生活，而是寻找一个能容纳Corydon、Alexis、Meliboeus、Tityrus等诗意名字、爱情和音乐的合适世界。
+5. **神话与现实混合。** 第十牧歌中Gallus与Silvanus、Apollo、Pan等神祇相遇；斯内尔指出，这种当代人物与神话人物相会的场景，在维吉尔的阿卡迪亚中成为可能。该空间既不是纯粹神话，也不是经验地理，而是介于二者之间的诗意世界。
+6. **维吉尔对忒奥克里托斯的情感改写。** 斯内尔通过逐段对读指出，维吉尔把忒奥克里托斯的粗粝、戏谑或现实细节转化为温柔、哀愁、感伤和自我反思。例如，牧人忘记照看羊群被重新写成黄金时代的幸福；动物在炎热时躲荫的日常细节被改写为恋人不幸的抒情场景。
+7. **Gallus与自我感伤。** 斯内尔将Gallus对自身痛苦、未来声名和他人哀悼的想象，与希腊悲剧英雄公开呈现苦难的方式区分，认为阿卡迪亚为一种内向、柔弱、感伤的自我体验提供避世空间。
+8. **接受史的延展。** 维吉尔的阿卡迪亚成为欧洲文学中的精神和诗歌之地；后世诗人继承的不只是古代地理名称，而是经维吉尔改造后的文学空间和情感风格。
+9. **神祇名称从宗教现实转为文学符号。** 斯内尔认为，罗马诗人使用希腊神祇和神话名称来构成阿卡迪亚；这些名称不再主要指向活生生的宗教信仰，而成为文学传统、理想化生活和诗意空间的构成元素。
+10. **作者承认材料边界。** 斯内尔承认某些维吉尔主题可能来自现已佚失的晚期希腊化诗歌；他也明确指出，我们对维吉尔时代希腊文学了解不足，无法判断维吉尔将神祇寓意化的全部来源。因此他没有把每个相似处都断言为直接借用。
+
+### 3. 对接受链Skill的补强
+
+本章提供一条清晰的文学空间生成链：
+波利比乌斯的阿卡迪亚人歌唱习俗 → 忒奥克里托斯的西西里牧歌形式与牧人场景 → 维吉尔对材料的选择、迁移和情感改写 → 罗马文学中的阿卡迪亚精神景观 → 欧洲后世田园文学的接受。
+
+研究时必须把“材料来源”“体裁范型”“空间迁移”“情感改写”和“后世接受”分开。地名相同或主题相似不自动证明直接影响；维吉尔本人承认的中介、斯内尔提出的推断及佚失文献的可能性须分别标注。
+
+### 4. 证据等级
+
+1953年英译本第十三章作者正文全文OCR可读（pp.281–307）；OCR存在少量缺字和识别错误。该文本对应早期英译本所据的1948年德文第二版章节体系，后期德文第十六章尚未逐字校勘。1944年期刊原文仍未取得完整扫描或可逐页核验文本。因此现将状态更新为“作者正文完整早期英译可读；1944期刊版及1975/2011后期德文版待校勘”，不能继续笼统标记为“阿卡迪亚作者全文未取得”。
+
+来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.13, “Arcadia: The Discovery of a Spiritual Landscape,” pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping: *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVI, pp.257–274. Original article: “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no.1 (1944), pp.26–41; full issue text not yet independently collated.
