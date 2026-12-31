@@ -49,7 +49,7 @@ related_skills: [cangjie-nagel-mind-cosmos-title-vs-build-strength, cangjie-nage
 
 ### 使用纪律
 
-- R 段为解析稿对 三 的转述。
+- R段区分原著论证依据与项目级操作化；本卡不将项目步骤归为作者方法。
 - 替代须可运行。
 - 须并行试跑。
 
