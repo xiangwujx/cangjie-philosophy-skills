@@ -384,3 +384,41 @@ Mishliborsky在其专著第196页（PDF文本行约2020附近的章节页码系�
 这一处理遵循本项目的蒸馏标准：方法数量由独立操作价值和原文证据决定，不为保留卡片数量而拆分相近方法。
 
 来源：Noga Mishliborsky, *L’agir en Grèce ancienne*, section 3, pp. 349–351 (official open-access PDF); Snell, *Nachwort 1974*, pp. 290–291.
+
+
+## 26. 第四章“品达的《宙斯颂》”：佚失文本重建及竞争解释
+
+本轮取得两项可公开核验的学术材料，对第四章提供了新的二级证据，但仍未取得Snell该章完整正文。
+
+### Snell的重建对象与证据链
+
+- 1953年英译本第四章题为“Pindar's Hymn to Zeus”，页码71–89；Google Books目录可核验章节题名和起始页。
+- T. K. Gkourogiannis, *Pindaric Quotations in Aelius Aristides*（University of London博士论文，1999）第63–89页专门研究阿里斯提德对品达佚失《宙斯颂》的引文。论文第63–64页直接转述Snell 1953年版第73页：Snell依据阿里斯提德转引的品达残篇32，推断阿波罗与缪斯在卡德摩斯婚礼上讲述诸神和人类的起源；并讨论宙斯婚姻、神谱内容和残篇的编排。论文第80页注45又转述Snell第73–74页关于阿波罗在诗歌中担任缪斯歌舞领袖的解释。
+- 该材料说明Snell确实对一首佚失颂歌进行重建，主要依赖后世引文、残篇、神话语境及其他古代文本之间的互证。但目前能直接核验的是二级研究对Snell论证的转述，不能把Gkourogiannis自己的重建步骤全部归为Snell的方法。
+
+### 竞争解释与争论状态
+
+Snell把该诗重建为《宙斯颂》，但这不是学界无争议的定论：
+- Paola Angeli Bernardini 2009年论文《L’inno primo di Pindaro e la sua destinazione cultuale》（*Paideia* 64, pp. 73–89）继续为宙斯颂假说辩护。
+- G. B. D’Alessio 2007/2009年研究提出该诗应识别为《阿波罗颂》，重点重建底比斯神谱及阿波罗诞生叙事。
+- John Andrew Wein, *The Machine and its Parts: Political and Aesthetic Value in Early Greek Epic*（UC Berkeley博士论文，2022）p.128 n.7明确指出，Snell 1953, pp. 71–89把它重建为宙斯颂，而作者本人认为D’Alessio 2009将其识别为阿波罗颂的论证更有说服力。
+- Maria Serena Mirto 2018年的研究综述也并列记录了Bernardini的宙斯颂解释与D’Alessio的阿波罗颂解释。
+
+因此，当前至少存在两种有学术依据的竞争解释：**宙斯颂假说**与**阿波罗颂假说**。必须区分“残篇中出现宙斯/阿波罗及神谱材料”与“整首诗究竟献给哪位神、服务于何种仪式场合”；前者不能自动决定后者。
+
+### 方法审查结论
+
+本轮实际调用项目级工具 `cangjie-snell-discovery-abductive-alternatives` 对这一争论进行检查：
+1. 固定共同事实：Snell章节确实重建佚失颂歌；阿里斯提德保存多处引文和转述；现存证据具有片段性。
+2. 并列竞争解释：宙斯颂、阿波罗颂；另保留“材料足以重建部分叙事主题，但不足以确定单一献祭对象/整首诗功能”的谨慎解释。
+3. 对照推论规则：比较各方如何使用残篇编号、引文上下文、神话内容、仪式场景和古代文献中的题名/编排。
+4. 标出判别材料：更可靠的原始残篇、纸草文献、古代引文的独立传承、仪式地点和献祭对象证据。
+
+**不新增作者方法Skill。** “从间接引文重建佚失作品”目前可作为第四章的候选方法线索，但完整操作步骤尚未通过Snell原文核验；且重建结论存在实质争议。待取得该章正文后，再判断它是否构成可独立蒸馏的方法，或仅是本章的一次具体语文学实践。
+
+来源：
+- UCL record and thesis: T. K. Gkourogiannis, *Pindaric Quotations in Aelius Aristides* (1999), https://discovery.ucl.ac.uk/id/eprint/1348741/
+- John Andrew Wein, *The Machine and its Parts* (UC Berkeley, 2022), p. 128 n. 7, https://escholarship.org/content/qt6w78j9tr/qt6w78j9tr_noSplash_e92fd7452b4cefb5ef366e7e0848309e.pdf
+- Paola Angeli Bernardini, “L’inno primo di Pindaro e la sua destinazione cultuale,” *Paideia* 64 (2009), pp. 73–89.
+- G. B. D’Alessio, “Re-constructing Pindar’s First Hymn: The Theban ‘Theogony’ and the Birth of Apollo,” in *Apolline Politics and Poetics* (2009), pp. 129–147.
+- Maria Serena Mirto, 2018 research discussion, https://innt.it/innt/article/download/716/652/897
