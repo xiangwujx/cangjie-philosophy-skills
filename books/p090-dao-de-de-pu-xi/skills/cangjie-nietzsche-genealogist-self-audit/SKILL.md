@@ -6,7 +6,7 @@ source_book: Friedrich Nietzsche, Zur Genealogie der Moral (1887)
 source_chapter: Vorrede §§4–7; Dritte Abhandlung §§24–28
 method_origin: project_level_reflexive_tool_from_nietzsche
 tags: [nietzsche, reflexivity, evidence-audit, cangjie]
-related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-value-grammar, cangjie-nietzsche-psychologizing-as-attack]
+related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-value-grammar, cangjie-nietzsche-genealogy-psychologizing-as-attack]
 ---
 
 # 谱系学家的自我审查：把解释者也放进谱系
