@@ -73,3 +73,21 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-
 ## 版本与章节编号校正
 
 `cangjie-snell-linguistic-conditions-of-abstraction`依据1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218），不是德文第十章。德文第十章为“Mahnung zur Tugend”（pp.151–177）。第十三章“Das Symbol des Weges”（pp.219–230）已有二级研究对1955年第三版原文的转引，涉及道路象征及“两条道路”母题；整章正文仍未取得。
+
+
+## 跨文本方法论校准：斯内尔《语言的结构》（1952）
+
+除本卡所依据的《精神的发现》1953年英译本第十章外，斯内尔在独立著作 *Der Aufbau der Sprache*（1952年第二版）第一章“Morphologie der Sprache”（pp.9–16）明确说明了语言史研究的限制和系统分析的必要性：
+
+- 纯历时研究能够发现某个动机何时出现、如何成为另一个动机的前提，却不能单独说明这些变化是否具有可理解的秩序；须把历史研究中显现的系统关系单独揭示。
+- “原初/基本”首先指意义结构上的基本形式，不等同于时间上最早的形式；不能将语义上的基本性直接转换为文明或思维发展的年代阶段。
+- 基本形式必须从成熟语言的整体结构中理解；分析要在部分与整体之间往返，建立合理可信的结构关系，而不能假装形态学解释具有历史考证式的精确证明力。
+- 语言形式的意义应联系其表达功能和系统关系分析。斯内尔在该书中区分动词、名词、形容词的谓述形式，并进一步区分言说的呈现、表达和作用功能。
+
+**证据归属必须分开：**
+1. 《精神的发现》第十二章的抽象概念形成论证，依据1953年英译本第十章（后期德文第九版第十二章），仍属早期译本支持、待定型版复核。
+2. 1952年《语言的结构》提供作者独立方法论文本的直接自述，可校准本卡的历时—系统互补、基本性判断和部分—整体分析；它不是《精神的发现》的一章，不能替代本卡的章节证据。
+
+因此，执行步骤中的共时/系统校正现有二级引述依据之外，现已增加作者1952年直接自述。操作时须避免把语义基本性误判为时间最早，也不得将历史先后关系直接当作概念发生的充分因果解释。
+
+来源：Bruno Snell, *Der Aufbau der Sprache*, 2., durchgesehene und erweiterte Auflage (Hamburg: Claassen Verlag, 1952), pp.9–16. Full text available in the Institut für Deutsche Sprache / Claas-Sen-Verlag digital PDF. See SOURCE-AUDIT §59.
