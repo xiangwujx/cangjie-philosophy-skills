@@ -293,3 +293,8 @@ Internet Archive 1953年英译本第八章“The Call to Virtue: A Brief Chapter
 ## 第四章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第三章“The Rise of the Individual in the Early Greek Lyric”全文OCR可读，约pp.43—70，对应后期德文第四章“Das Erwachen der Persönlichkeit in der frühgriechischen Lyrik”（2011年第九版pp.56—81），尚未逐字校勘。斯内尔从抒情诗的仪式/集体起源、对荷马的继承、神话和格言的功能，分析阿基洛科斯、萨福、梭伦、品达如何呈现个人目标、情感、记忆和社会身份的差异；同时强调个体感受出现并不等于个人行动能力和独特人格已经完全形成。现有跨体裁自我呈现Skill据此补强。详见SOURCE-AUDIT第71节。
+
+
+## 第六章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第五章“Myth and Reality in Greek Tragedy”全文OCR可读，约pp.91—112，对应后期德文第六章（2011年第九版pp.95—110），尚未逐字校勘。斯内尔从巴克基利德斯合唱诗和萨福婚歌分析神话与节庆现实的关系，继而重建狄俄尼索斯仪式、合唱扮演和戏剧角色之间的变化；后半章讨论埃斯库罗斯对阿喀琉斯自由决断的塑造，以及欧里庇得斯对心理动机的强调。现有仪式—戏剧Skill据此升级为完整早期英译文本支持，并增加仪式参与、合唱叙述、角色扮演、虚构情境和心理化的区分。详见SOURCE-AUDIT第72节。
