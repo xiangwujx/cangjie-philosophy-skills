@@ -6,7 +6,7 @@ source_book: 项目级文本史工具；以Schelling《System des transscendenta
 source_chapter: 1800年版；与1801年身份哲学及后期全集文本比较
 method_origin: project_level_version_history_tool
 tags: [schelling, version-history, intellectual-development, cangjie]
-related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-intuition-system-closure-audit, cangjie-schelling-presentation-over-argument]
+related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-intuition-system-closure-audit, cangjie-schelling-transcendental-presentation-over-argument]
 ---
 
 # 版本定位：理解1800年体系，不用后期术语回填
