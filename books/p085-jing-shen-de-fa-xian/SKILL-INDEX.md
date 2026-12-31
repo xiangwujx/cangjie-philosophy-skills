@@ -19,11 +19,11 @@
 |---|---|---|---|
 | 1 | `cangjie-snell-discovery-semantic-field` | 历史语境中的词汇分工与历时语义辨析；1974年后记进一步说明精确词义研究可追踪思想变化 | 1953年英译本第一章（依据1948年德文第二版）；1974年后记pp. 290–291由Mishliborsky 2024年专著直接引述；非1975年定型版全书核验 |
 
-## C. 第十章暂定方法（早期英译文本支持，待后期定型版复核）
+## C. 第十二章暂定方法（早期英译文本支持，待后期定型版复核）
 
 | # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
-| 1 | `cangjie-snell-linguistic-conditions-of-abstraction` | 追踪冠词、名词化、系词等语言形式如何为抽象概念和逻辑表达提供条件 | 第十章在线英译转录；二级文献交叉参照；尚未完成定型版校勘 |
+| 1 | `cangjie-snell-linguistic-conditions-of-abstraction` | 追踪冠词、名词化、系词等语言形式如何为抽象概念和逻辑表达提供条件 | 1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章；二级文献交叉参照；尚未完成定型版校勘 |
 
 ## D. 第九章暂定方法（二级文献转引原文，待原著正文复核）
 
@@ -108,3 +108,10 @@
 ## 第十七章跨文化证据等级
 
 Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/实践关系的比较判断来自Georg Misch二手信息。应在`SOURCE-AUDIT.md`第41节查看详情；不新增Skill。
+
+
+## C. 第十二章暂定方法（英译本章节编号与德文版映射已校正）
+
+| # | Skill | 方法 | 证据范围 |
+|---|---|---|---|
+| 1 | `cangjie-snell-linguistic-conditions-of-abstraction` | 追踪冠词、名词化、系词等语言形式如何为抽象概念和逻辑表达提供条件 | 1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011，pp.205–218）；英译转录有字符缺损和编辑补注，尚未完成后期定型版校勘 |
