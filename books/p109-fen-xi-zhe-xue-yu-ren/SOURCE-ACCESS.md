@@ -781,3 +781,40 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 本次只增加来源与归属审计记录，没有删除、迁移或改写12张Skill卡。
 - 五章原文追踪未完成，不能结案。
 - 12张卡逐张核验仍在进行；本节为阶段性证据增补，不替代逐张最终裁决。
+
+
+### 20.5 新发现的合法馆藏全文通道
+
+本轮找到比继续反复尝试TLS官网旧链接更有效的路线：Gale的 **Times Literary Supplement Historical Archive (1902–2019)**。该数据库提供TLS创刊至2019年的全文检索，可按文章标题、书名、作者/评论者或日期检索，并可查看PDF纸面影像或OCR文本。
+
+已核实的日本高校图书馆订阅实例：
+- 慶應義塾大学：TLS Historical Archive 1902–2019，页面标示全校使用及远程访问。
+  https://er.lib.keio.ac.jp/dbnavi/material.php
+- 明治大学：TLS Historical Archive 1902–2019，页面标示校外VPN/学认访问。
+  https://www.meiji.ac.jp/library/search/e-resource.html
+- 東洋大学：TLS Historical Archive 1902–2019，校内/校外访问。
+  https://www.i-repository.net/il/meta_pub/G0000604seachDB_39
+- 関西学院大学：TLS Historical Archive，支持校内及校外/远程访问。
+  https://library.kwansei.ac.jp/tool/db/web_database/uweb_database_dlist.cgi
+- 名城大学提供TLS Historical Archive检索和纸面影像操作手册，可用于确认检索流程。
+  https://www.meijo-u.ac.jp/library/pdf/tls_manual.pdf
+
+上述为机构订阅权限，不代表公众均可免费使用，也不代表当前助手可绕过机构登录。若获得合法机构访问，可按以下检索式查找：
+1. Contributor/Author = Thomas Nagel；日期范围 2010-06-04，题名或书名关键词 Surviving Death / Mark Johnston。
+2. Contributor/Author = Thomas Nagel；日期 2015-11-18至2015-11-20；题名 “Better Ways to Help” 或评论对象 William MacAskill / Peter Singer。
+3. Contributor/Author = Thomas Nagel；日期 2011-08-12至2011-08-23；题名 “Rain, Figaro and Metaphysics” 或评论对象 Barry Stroud / Engagement and Metaphysical Dissatisfaction。
+检索时同时使用日期范围和题名/评论对象，避免只按网页上线日期遗漏纸本刊期。
+
+Boston Globe方面，已确认的可靠馆藏路线：
+- ProQuest Historical Newspapers: The Boston Globe，覆盖1872至1994（不同机构页面的更新覆盖终点可能不同），可提供文章级PDF和整版影像。Boston Public Library及University of Massachusetts Boston图书馆均列出该馆藏。
+  https://guides.bpl.org/historicalcompanyresearch/databases
+  https://umb.libguides.com/newspapers/newsmass
+- Boston Globe官方订阅档案：订阅者可通过其Search the Archives进入Newspapers.com合作档案，覆盖1872年以来。
+  https://customerservice.bostonglobe.com/hc/en-us/articles/360020659671-How-can-I-access-The-Boston-Globe-archives
+- Boston University图书馆另列Factiva 1987年至今的选择性全文索引，2003年在其覆盖区间内；但该数据库不是完整逐页影像。
+  https://www.bu.edu/library/find-access/searching-online/news-newspapers/
+
+目前检索到的日本高校Nexis Uni目录中，中央大学列出的Boston Globe覆盖始于2005-10-29，不能用于2003-01-26这篇文章；不能误把该数据库当作本篇可用通道。
+https://www.chuo-u.ac.jp/library/database/?did=8_189
+
+**本轮最重要的推进**：TLS三篇文章已有明确、合法、可执行的历史全文数据库通道；Boston Globe文章已有明确的ProQuest Historical Newspapers/Factiva/官方档案通道。当前仍未获得这些订阅数据库的账号权限或正文文件，因此不把文章标记为已取得全文。
