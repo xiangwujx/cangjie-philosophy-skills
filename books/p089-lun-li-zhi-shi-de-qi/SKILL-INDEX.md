@@ -1,20 +1,32 @@
-# 弗朗茨·布伦塔诺《伦理知识的起源》 · Skill 索引
+# 弗朗茨·布伦塔诺《伦理知识的起源》 · Skill索引
 
-- 源稿：`弗朗茨·布伦塔诺《伦理知识的起源》SY.md`
-- 卡片数：13
+- 原文：Franz Brentano, *Vom Ursprung sittlicher Erkenntnis. Ein Vortrag* (Leipzig: Duncker & Humblot, 1889)
+- 辅助文本：Cecil Hague英译本（1902）；Oskar Kraus编订德文第二版（1921）
+- 原始解析稿：`弗朗茨·布伦塔诺《伦理知识的起源》SY.md`，本轮未在Library检出
+- 当前Skill数：7（1项作者方法；6项项目级/批判工具）
+- 原文边界：正文讲演与1902译本附录、1921编者序及Moore后世批判分开
 
-| # | Skill | 名称 | 何时用 |
+## A. 作者明确提出的方法
+
+| # | Skill | 原著锚点 | 方法归属 |
 |---|---|---|---|
-| 1 | `cangjie-brentano-origin-wanted-versus-worth-loving` | 被喜欢，和值得喜欢：先分两栏 | 当你要评价一个人、一件事或一项政策，而手头证据全是「多少人喜欢、多少人叫好」时使用：左边写事实性偏好（票数、流量、口碑） |
-| 2 | `cangjie-brentano-origin-act-class-placement` | 先问这是哪一类心理活动：想到、认为，还是爱恨 | 当一个评价性说法混着描述与态度（「这个方案不行」「他这人靠不住」），你想把话拆清楚时使用：按三类安放——只是在想到它（表 |
-| 3 | `cangjie-brentano-origin-proportionate-attitude` | 相称检验：先把对象写成它本来的样子 | 当你的情绪反应（愤怒、感激、恐惧、热衷）明显大于或偏离事情本身，而你说不清是否「该」这样时使用：先客观描述对象的真实状况 |
-| 4 | `cangjie-brentano-origin-evidence-pressure-test` | 明见性压力测试：换个立场还这么确定吗 | 当你说「我很确定」而需要检验这份确定是否可靠时使用：三问压测——充分知情了吗、有无利益牵连、能否同时持有相反态度；答不出 |
-| 5 | `cangjie-brentano-origin-certainty-forgery-check` | 你的「不可怀疑」是哪一种造出来的 | 当你或他人以「我心里非常清楚」为最终理由，而结果却屡屡出错时使用：查三种伪造源——狂热（群体共振）、创伤（旧经验投射）、 |
-| 6 | `cangjie-brentano-origin-argue-when-both-claim-evident` | 双方都说自己「看得清」时，改谈程序 | 当争论双方各自坚信自己正确、谁也说服不了谁，而事情又必须有个处理结果时使用：停止争「谁更明见」，转设程序——公开理由、让 |
-| 7 | `cangjie-brentano-origin-preference-order` | 取舍前先分层：愉悦、有用、本身善 | 当你面临两种好处只能选一个（要钱还是要名声、要轻松还是要长进）时使用：先给两种好处分层——令人愉快、有用、本身善，再判哪 |
-| 8 | `cangjie-brentano-origin-whole-over-parts-caution` | 「顾全大局」之前，先查三个滥用信号 | 当有人（包括你自己）用「整体利益」「大局」「集体」要求某人让出利益时使用：查三个信号——受益者是否具体可指、受损是否被记 |
-| 9 | `cangjie-brentano-origin-sanction-source-audit` | 这条规矩的效力，是从哪儿来的 | 当一条规则、一项村规或一个流程只能靠奖惩、检查、通报维持，而人们心里并不认时使用：查效力来源三档——外在（奖惩、考核）、 |
-| 10 | `cangjie-brentano-origin-analogy-key-step-test` | 类比只能启发，不能证明：查它卡在哪一步 | 当你用「这就像……」说服别人（或被人这样说服）时使用：把类比的两边逐项对齐，找出关键处是否真的同构——尤其看结论所依赖的 |
-| 11 | `cangjie-brentano-origin-counterexample-or-definition` | 「那不算真正的X」：检验还是改定义 | 当有人用「那不是真正的爱／正义／民主」挡回你的反例时使用：分清这是补充条件还是事后改定义——若新条件事先可判、可被反驳， |
-| 12 | `cangjie-brentano-origin-open-question-test` | 开放问题测试：这个定义说全了吗 | 当有人给一个价值词下定义（「好就是让人满意」「公平就是平均」），你想检验它是否偷换时使用：把定义代回原句再问一句「它虽如 |
-| 13 | `cangjie-brentano-origin-author-versus-analyst` | 哪句是他的，哪句是解读者补的 | 当你读一份解读、听课或看综述，需要分清作者原话与解读者重建时使用：给每句标三档——可核原句（带页码）、可靠转引、分析者重 |
+| 1 | `cangjie-brentano-descriptive-ethical-psychology` | Vortrag §§14–34，延伸至§§35–47 | 描述心理学的伦理认识分析；步骤为现代操作化 |
+
+## B. 项目级研究与批判工具
+
+| # | Skill | 用途 | 方法归属 |
+|---|---|---|---|
+| 1 | `cangjie-brentano-self-evidence-dispute-audit` | 区分自明性、盲目确信和习惯性道德感；处理认识僵局 | 项目级工具 |
+| 2 | `cangjie-brentano-definition-counterexample-audit` | 定义、反例、循环风险及Moore后世开放问题批判 | 项目级外部批判 |
+| 3 | `cangjie-brentano-origin-analogy-key-step-test` | 检验逻辑正确性与伦理正确性的类比 | 项目级论证审查 |
+| 4 | `cangjie-brentano-origin-sanction-source-audit` | 区分自然制裁、外部强制和习惯训练 | 项目级制度分析 |
+| 5 | `cangjie-brentano-origin-whole-over-parts-caution` | 审查总体善原则的收益/损失分布和个体代价 | 项目级批判工具 |
+| 6 | `cangjie-brentano-origin-author-versus-analyst` | 区分1889原文、1902译本、1921编者材料和后世批评 | 项目级来源审计 |
+
+## 使用纪律
+
+- “正确之爱”是布伦塔诺理论概念，不等于强烈感受。
+- 本身善与工具性善不能误写成“愉快—有用—本身善”三层阶梯。
+- 价值比较存在原著承认的判准限度。
+- Moore的开放问题论证是后世批判，不归为1889年原文。
+- 所有项目级流程明确标注为现代操作化，不冒充作者方法。
