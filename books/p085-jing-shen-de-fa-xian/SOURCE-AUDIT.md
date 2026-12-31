@@ -741,3 +741,35 @@ Mishliborsky 2024年pp.35–36另直接转引同一1951年演说：第5页谈研
 第十七章的现有二级研究证据现在可分为：①Loukidelis对2011年第九版第十七章pp.275–282的直接引文和论证概述；②Mishliborsky对1951年独立演说第8页及其他页码的作者原文逐字转引；③斯内尔明确承认中国、印度判断来自Georg Misch二手材料。三者不可混成同一文本，也不能把1951年演说的公共知识分子论述全部归入第十七章。项目不新增Skill；完整第十七章仍未取得。
 
 来源：Bruno Snell, *Theorie und Praxis im Denken des Abendlandes* (Hamburg: Selbstverlag der Universität Hamburg, 1951), 34 pp., esp. pp.5, 7–8, 30–31; Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), pp.35–36 and p.383, notes 386–390; Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” pp.177–179; *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.401–411; 9th ed. (2011), ch. XVII, pp.275–282. Bibliographic confirmation: Universität Hamburg, “Rektoratsreden im 19. und 20. Jahrhundert,” entry for Bruno Snell, 14 November 1951; SLUB Dresden catalogue, *Theorie und Praxis im Denken des Abendlandes*, 1951, 34 pp.
+
+
+## 56. 第十三章“道路的象征”：把赫西俄德、普罗狄科斯与柏拉图的道路母题分开核验
+
+Martin Harbsmeier, “Glaukon am Scheideweg. Zur kritischen Verarbeitung eines literarischen Motivs in Platons Politeia,” 收入 *Argument und literarische Form in antiker Philosophie*（De Gruyter, 2013），pp.85–106，提供了一条可定位到古代原典段落的独立研究链，并直接引用斯内尔第十三章旧版页码。
+
+### 1. 对斯内尔原章的直接定位
+
+Harbsmeier p.87注6明确将斯内尔第十三章“Das Symbol des Weges”定位于1955年第三版pp.320–323；同页注9、p.89注18又引用斯内尔p.325，讨论普罗狄科斯“赫拉克勒斯十字路口”寓言的文学先例。2011年第九版第十三章为pp.219–230。由此可确认，斯内尔第十三章不仅讨论赫西俄德道路意象，也涉及道路母题在后续希腊文学中的转化；但Harbsmeier引用的几个页码不能替代整章正文。
+
+### 2. 古代原典之间的差异
+
+Harbsmeier把不同文本中的“道路”区分开来：
+
+- **赫西俄德《工作与时日》287–292**：两条道路对照，艰难、漫长的上坡之路通向ἀρετή；容易、平坦的道路对应不劳而获或失败。核心问题是努力、劳动与成功之间的伦理—实践关系。
+- **色诺芬《回忆苏格拉底》2.1.21–34所保存的普罗狄科斯寓言**：赫拉克勒斯在成年转折点面对两种生活方式；两位女性人格化为不同人生道路。Harbsmeier强调，寓言的关键不仅是“道路难易”，还在于两种幸福观的竞争：感官享乐与由努力获得的荣誉、友谊、城邦认可及其他善。
+- **柏拉图《理想国》**：328d–e以人生道路比喻老年经验；364c5–d3将赫西俄德诗句作为传统诗歌权威引用；第九卷让格劳孔判断正义与不正义生活孰为幸福；第十卷619d又以死后旅程及平坦/崎岖道路重构人生选择问题。道路意象在这里进入整部对话关于正义生活、幸福和灵魂选择的论证结构。
+- **忒奥格尼斯911–914**：以站在岔路口、考虑先走哪条路表达现实生活中对消费、储蓄和生活方式的两难选择。
+
+这些文本不能简单归结为同一种“德性道路”。赫西俄德强调劳动与ἀρετή；普罗狄科斯借道路人物化来比较两种幸福定义；柏拉图则把人生选择嵌入正义、灵魂和幸福的哲学论证。Harbsmeier指出，柏拉图对赫西俄德母题既有继承，也有重新解释，尤其在《理想国》第十卷将传统上艰难的正义道路反转为真正更幸福的道路。
+
+### 3. 对斯内尔第十三章的核验意义
+
+斯内尔1955年第三版p.322称道路是古老而简单的象征，人们借它澄清自身思想；这一象征持续形成思想传统，并不断被新的精神内容充实。Harbsmeier提供的材料使“新精神内容”可以具体核验：同一道路形式在不同作者和体裁中，分别承载劳动伦理、人生方式选择、幸福定义、正义生活与灵魂命运。斯内尔第325页与普罗狄科斯寓言相关的引文，还提示道路象征的传播需要考虑文学中介和具体改写，而不能只做抽象的母题相似性比较。
+
+审计时应区分：①共享的道路图式；②各文本的具体语境与行动主体；③道路所指向的价值目标；④文本之间可证明的引用、改写或结构呼应；⑤研究者自己建立的类型学。Harbsmeier的“人生选择”框架属于其2013年研究，不能归给斯内尔；其对普罗狄科斯原作的分析也必须保留一个限制：普罗狄科斯原演说已佚，现存叙述是色诺芬的转述，不能把色诺芬文本无条件当作普罗狄科斯逐字原文。
+
+### 4. 证据等级与方法归属
+
+新增证据属于“二级研究直接定位斯内尔旧版页码，并以古代原典段落作比较核验”。它比单纯主题概述更具体，但仍未取得斯内尔第十三章完整正文。该材料补充现有项目级道路母题核验矩阵；不新增Skill，也不把Harbsmeier的比较方法冒充斯内尔的方法。
+
+来源：Martin Harbsmeier, “Glaukon am Scheideweg. Zur kritischen Verarbeitung eines literarischen Motivs in Platons Politeia,” in Michael Erler and Jan Erik Heßler (eds.), *Argument und literarische Form in antiker Philosophie* (Berlin/Boston: De Gruyter, 2013), pp.85–106, esp. pp.86–89 and 104–105, DOI 10.1515/9783110338942.85; Bruno Snell, “Das Symbol des Weges,” *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.320–333, esp. pp.322, 325; 9th ed. (2011), pp.219–230; Hesiod, *Works and Days* 287–292; Xenophon, *Memorabilia* 2.1.21–34; Plato, *Republic* 328d–e, 364c5–d3, 619d–e; Theognis 911–914.
