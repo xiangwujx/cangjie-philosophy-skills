@@ -5,6 +5,8 @@ description: |
 source_book: Franz Brentano, Vom Ursprung sittlicher Erkenntnis (1889)
 source_chapter: Vortrag §§14–34；自然制裁与最高实践善 §§35–47
 method_origin: author_explicit_descriptive_psychological_method
+evidence_level: primary_text_verified_via_full_1902_translation_and_1921_german_crosscheck
+text_layer: author_original_method
 tags: [brentano, descriptive-psychology, ethics, value-theory, cangjie]
 related_skills: [cangjie-brentano-origin-sanction-source-audit, cangjie-brentano-origin-whole-over-parts-caution, cangjie-brentano-origin-analogy-key-step-test]
 ---
