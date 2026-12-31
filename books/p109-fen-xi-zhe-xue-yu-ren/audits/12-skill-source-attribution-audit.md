@@ -62,7 +62,7 @@
 
 ## 五、下一轮执行顺序
 
-- 继续TLS：第4章Mark Johnston书评、第8章“Better Ways to Help”、第21章“Rain, Figaro and Metaphysics”；优先取得可读正文或馆藏扫描/合法数据库版本。
+- 继续TLS：第4章Mark Johnston书评、第8章TLS旧链接 article1634311.ece（题名异文“Better Ways to Help”/“Ways to Help”）、第21章“Rain, Figaro and Metaphysics”；优先取得可读正文或馆藏扫描/合法数据库版本。
 - 继续Boston Globe：寻找2003-01-26 H1原报影像或可确认的完整报纸档案；将同期转载与原报逐段比对。
 - Skill核验：从第1、7、8、12、13、16、19、21章及其他已取得初刊的篇章抽取可核验论证；逐卡补充具体页码/段落、作者原文依据、推断链和项目操作化边界。
 - 不删除任何卡片，不提前结案。
@@ -164,3 +164,16 @@
 
 - 五章原文追踪：恢复Boston Globe原始旧URL；新增四章OUP官方元数据与摘要。三篇TLS初刊全文仍未取得，Boston Globe原报全文/影像仍未取得。
 - 12卡核验：OUP摘要已用于校准章节议题；没有将摘要误作完整论证证据，没有执行卡片修改、迁移或删除。
+
+
+## 十、第8章题名异文对来源归属核验的影响
+
+TLS第8章书评的旧链接已定位为 article1634311.ece，但题名尚未由TLS原站或历史档案原始记录直接确认：
+- William MacAskill本人媒体列表：Better Ways to Help（2015-11-18）。
+- OUP 2023致谢：TLS，2015-11-20。
+- 一篇学术论文参考文献：Ways to Help（2015-11-20），并指向同一TLS旧链接。
+- 另一书目记录：Better ways to help，并同样指向该旧链接。
+
+因此审计中统一以旧链接和评论对象作为识别依据，题名暂记异文，不把任一版本写成已由TLS原站确认的正式标题。该书评全文仍待Gale TLS Historical Archive（优先1902–2019覆盖版本）核验。
+
+此异文只影响书目记录，不改变12张Skill的暂定方法归属；所有卡片仍保留原样。
