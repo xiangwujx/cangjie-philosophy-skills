@@ -1,20 +1,21 @@
 ---
 name: cangjie-moore-power-of-ideas-open-questions
 description: |
-  当你因一个问题长期无解而焦虑，或要求下属「必须给个最终说法」时使用：分级处置——区分「需要当下决断」与「只能持续追问」；后者建立定期追问机制而非强答；判据是「两类分级＋追问机制」。适用于自由意志式的争论、价值难题、长期研究、家庭矛盾。不适用于必须限期出结论的事项（按时限）。英文触发： keep the question open.
+  当你面对复杂哲学问题时使用：先明确问题类型、现有论证和证据边界，再决定哪些部分可以暂时判断、哪些部分仍需开放讨论；判据是「问题界定＋理由记录＋待解决项」。适用于自由意志、意识、赠与伦理与美学问题的研究和讨论。不适用于必须限期出结论的事项（按时限）。英文触发： keep the question open.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 4 第17章；3 第六环
+source_chapter: Chapter 17 Four Philosophical Problems, pp.547–578
 tags: [moore, inquiry, cangjie]
+provenance: project_open_inquiry_tool_from_author_problem_chapter
 related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-moore-power-of-ideas-dual-tradition-map]
 ---
 
 # 有些问题没有终极答案，但追问本身就是活
 
+## 四类哲学问题：先厘清问题，再判断能否回答
+
 ## R — 原文 / 原著方法论资源
 
-自由意志与决定论、自我同一性、实在的本质、知识的确定性——这些永恒问题没有终极答案，但追问本身构成了哲学的生命力与思想的力量（4 第17章；3 第六环）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版Chapter 17的标题是“Four Philosophical Problems”，依次讨论自由意志、意识、赠与伦理中的礼物问题，以及艺术与美学问题。该章把这些问题作为哲学讨论对象展开，并不等于作者宣称它们都没有终极答案。本卡将“区分可暂时决断的问题与仍需开放研究的问题”作为项目级研究纪律。
 
 ## I — 方法论骨架
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## A1 — 原著中的应用
 
-解析稿把第十七章概括为「永恒问题的回归与思想的未完成性」，并称闭环完成于「哲学作为永恒追问」的自觉（3 第六环）。
+Chapter 17以四类问题组织论证，并纳入自由意志与意识相关的不同理论立场、赠与伦理讨论及美学问题。应按各问题的论证结构逐项分析，不把它们统一概括为“无解问题”。
 
 ## A2 — 触发场景
 
@@ -43,13 +44,13 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## B — 边界
 
-开放不是拖延：解析稿指出追问须有生命力；故本卡要求设机制与期限（3 第六环）。
+开放问题不等于永远无解；教材呈现多种论证与立场，本卡的分级和追问机制属于项目级研究管理工具。
 
 ### 使用纪律
 
-- R 段为解析稿对 4 第17章 的转述。
-- 须分级。
-- 须设机制。
+- R段四个问题领域依据第九版Chapter 17。
+- 不把“问题开放”写成作者对所有问题的最终判断。
+- 分级、定期讨论和进展记录属于项目级操作化。
 
 ## 相关 Skills
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed., Chapter 17, pp.547–578。
 - **蒸馏日期**：2026-12-23。
