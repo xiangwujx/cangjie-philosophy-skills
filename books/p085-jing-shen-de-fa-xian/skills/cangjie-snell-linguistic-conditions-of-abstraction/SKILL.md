@@ -91,3 +91,21 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-
 因此，执行步骤中的共时/系统校正现有二级引述依据之外，现已增加作者1952年直接自述。操作时须避免把语义基本性误判为时间最早，也不得将历史先后关系直接当作概念发生的充分因果解释。
 
 来源：Bruno Snell, *Der Aufbau der Sprache*, 2., durchgesehene und erweiterte Auflage (Hamburg: Claassen Verlag, 1952), pp.9–16. Full text available in the Institut für Deutsche Sprache / Claas-Sen-Verlag digital PDF. See SOURCE-AUDIT §59.
+
+
+## 作者正文整章证据补强：1953年英译本第十章
+
+本卡现由1953年英译本第十章“The Origin of Scientific Thought”全文OCR支持（书内页码约pp.226–245），不再仅是在线转录片段。译者说明称该文此前发表于1929年《Philosophischer Anzeiger》。后期德文版对应第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011年第九版pp.205–218）；尚未完成逐字校勘。
+
+斯内尔明确把语言学家的任务限定为追踪日常语言中哪些语法和语义资源促进科学思维形成，而非评价科学术语的客观有效性。整章论证包含：
+1. 定冠词使形容词、动词和普遍性质能够名词化；
+2. 神话专名和身体功能隐喻成为抽象名词的语义来源；
+3. -sis抽象名词强化对行动过程和结果的概念表达；
+4. 逻辑关系先隐含于语境，再由语言形式显明，最后成为反思对象；
+5. 泰勒斯、阿那克西美尼、赫拉克利特、德谟克利特和亚里士多德展示物质、性质、运动、被动语态和因果概念的变化。
+
+**作者主张与审查边界**：斯内尔声称只有希腊语能展示科学思维从语言内部生成，其他语言的科学术语主要借自希腊语。这是强文明史判断，不能当作中性语言学事实。定冠词、名词化或被动语态是科学表达的条件之一，不能单独解释科学制度、测量、论证规范和实践共同体的形成。
+
+**执行步骤补充**：除追踪语言形式和概念操作外，必须把“作者对希腊语特殊性的判断”与“可由语言材料支持的具体机制”分开；比较其他语言是否存在不同语法资源实现抽象化，防止将希腊语的历史路径误作科学思维的唯一可能路径。
+
+1952年《Der Aufbau der Sprache》导论的历时—系统互补自述仍是独立著作的跨文本校准，不应冒充本章正文。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.10, pp.226–245; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping provisional pending collation. See SOURCE-AUDIT §66.
