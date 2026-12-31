@@ -904,3 +904,44 @@ https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
 4. **2023年OUP收入版本**：官方章节摘要确认页码132–138与核心论点；全文需订阅。
 
 本项目可把同期转录用于“内容线索/候选文本”，但不得标记为“Boston Globe原版全文已取得”。后续若取得ProQuest或官方档案版，应逐段核对标题、标点、段落和删改。
+
+
+## 二十五、TLS历史档案覆盖范围复核与第8章题名异文
+
+### 25.1 新确认的历史档案入口
+
+本轮进一步找到两所高校图书馆公开说明的Gale TLS Historical Archive覆盖范围：
+- University of Kent：TLS Historical Archive 1902–2019，完整可检索历史档案，需Kent IT账号登录。该覆盖区间包含2010、2011及2015三篇目标文章。
+  https://www.kent.ac.uk/library/your-digital-library/digital-resources-directory/307
+- University of North Carolina Wilmington：TLS Historical Archive 1902–2014，包含2010及2011两篇文章，但不覆盖2015年第8章目标文章。
+  https://library.uncw.edu/eresources/times_literary_supplement_historical_archive
+- Tufts Tisch Library：TLS Historical Archive 1902–2007，不覆盖本次三篇目标文章，因此对当前任务无直接帮助。
+  https://tischlibrary.tufts.edu/what-we-have/databases/tls-historical-archive-1902-2007
+
+这进一步确认：若要在一次合法机构访问中查齐三篇TLS初刊，优先使用覆盖至2019年的Kent或此前已记录的日本高校1902–2019馆藏。当前仍未获得订阅登录权限，未取得三篇正文。
+
+### 25.2 第8章TLS书评题名存在异文，暂不强行统一
+
+此前将第8章初刊题名记为“Better Ways to Help”，依据是William MacAskill本人网站的媒体报道列表，列为Thomas Nagel、TLS、2015-11-18：
+https://www.williammacaskill.com/media-coverage
+
+本轮发现另有学术论文参考文献将其题名写作“Ways to Help”，并将TLS刊期记为2015-11-20，仍指向同一个TLS旧URL article1634311.ece：
+https://oro.open.ac.uk/61269/1/13834611.pdf
+
+另有2016年文献书目写作“Better ways to help”，访问日期为2016-01-02，也指向同一旧URL：
+https://oro.open.ac.uk/61269/1/13834611.pdf
+
+因此目前应记录为：
+- 作者本人媒体列表：Better Ways to Help，2015-11-18；
+- OUP 2023致谢：TLS，2015-11-20（未列文章题名）；
+- 学术论文参考文献：Ways to Help，TLS 2015-11-20；
+- TLS原始网页：旧URL可定位但当前无法打开，尚未直接核对页面标题及刊期。
+
+**修正规则**：在TLS档案原始记录取得前，不把“Better Ways to Help”作为已由TLS原站确认的唯一正式题名。SOURCE-ACCESS与后续审计统一注明题名异文；可暂用“article1634311.ece（Nagel评MacAskill/Singer）”作为无歧义定位符。
+
+### 25.3 本轮未取得正文的边界
+
+- TLS第4章：未取得初刊正文。
+- TLS第8章：未取得初刊正文，题名异文新增待核。
+- TLS第21章：未取得初刊正文，2011-08-12与2011-08-23日期差异仍待核。
+- Boston Globe第13章：同期邮件转录可检索到较长正文，但原报页面/版面影像仍未取得。
