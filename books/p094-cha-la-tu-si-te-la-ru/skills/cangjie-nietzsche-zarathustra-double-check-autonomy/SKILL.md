@@ -3,7 +3,7 @@ name: cangjie-nietzsche-zarathustra-double-check-autonomy
 description: |
   当你要按自己的判断做一件「我认为对」的事（辞职、处罚、拒绝、立规矩）时使用：过两道检——我是否愿长期承担其后果、它若成为普遍做法是否把别人只当工具；两检都过才执行；判据是「双检记录＋执行或改法」。适用于个人重大决定、制定规矩、管理处罚、家庭约定。不适用于法定必须履行的义务（按法定）。英文触发： will I bear it, and could all do it?
 source_book: Friedrich Nietzsche, Also sprach Zarathustra (1883–1885)；Immanuel Kant, Grundlegung zur Metaphysik der Sitten (1785)；项目级跨作者综合
-source_chapter: Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Kant: Grundlegung zur Metaphysik der Sitten, AA IV, 421–424
+source_chapter: Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Kant: Grundlegung zur Metaphysik der Sitten, AA IV, 421–424、429
 method_origin: project_level_cross_author_synthesis_Nietzsche_and_Kant
 evidence_level: primary_text_verified_via_Nietzsche_and_Kant_original_texts
 text_layer: project_tool
@@ -16,17 +16,17 @@ related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsc
 
 ## R — 原文 / 原著方法论资源
 
-康德以自由主体服从可普遍化的道德法则，尼采追问善恶价值从何而来、要求创造者超越继承而来的命令；二者都反对被外在奖惩支配，却在「道德法则是否有普遍约束、价值是否可创造」上分歧——狮子的「我要」若不接受任何公共审查，容易把自我超越误作特权（3·8）。
+康德《道德形而上学奠基》提出普遍法则公式和“人性不得仅仅作为手段”的要求；《查拉图斯特拉》第二部《蜘蛛》与《自我克服》则讨论怨恨、价值创造和自我克服。二者的规范基础不同，不能合并为尼采本人的双检法。把“自我负责/避免反应性怨恨”与“普遍化/不得仅仅把人当工具”并列，是项目级跨作者综合。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-创造价值，不等于给自己开例外。
+自我创造与公共约束必须分开检验，不能用其中一项替代另一项。
 
 ## A1 — 原著中的应用
 
-解析稿把对读后的实际方法写成双检：这项价值是否真是我经批判后愿意承担的？它若成为普遍实践，会否把他人仅仅当工具？（3·8）
+尼采文本提供自我克服与对怨恨价值的批判；康德文本提供普遍法则和人性公式。双检流程是项目级跨作者设计，不是任何一位作者明示的标准程序。
 
 ## A2 — 触发场景
 
@@ -34,12 +34,13 @@ related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsc
 
 ## E — 可执行步骤
 
-1. 写下要做的事与理由
-2. 检一：后果是什么，我愿长期承担吗
-3. 检二：若人人这样做，会把谁只当工具
-4. 标出检二不过的具体受害者
-5. 改法：缩小范围、加补偿或换手段
-6. 执行并写下复查时间
+1. 写下决定、目的、受影响者和理由。
+2. 尼采视角：这项选择来自经过反思的价值创造，还是怨恨、报复和反应性冲动？我是否愿意承担其后果？
+3. 康德视角：行动准则能否被设想为普遍法则？
+4. 康德人性公式：是否把任何人仅仅当作手段，而未同时作为目的？
+5. 记录两种检验的冲突；不得把康德的普遍法则说成尼采的要求。
+6. 若采用此跨作者标准，任一检验不通过就修订手段、缩小范围或停止行动；若两种理论冲突无法调和，明确说明选择依据。
+7. 写下执行条件和复查时间。
 
 **预期产出**：事项与理由、两检记录、受害者标注、改法、复查时间。
 
@@ -47,13 +48,13 @@ related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsc
 
 ## B — 边界
 
-双检不是取消创造：解析稿强调前问保持创造、后问限制任意；只过检二会退化成循规蹈矩（3·8）。
+这不是尼采的伦理学，也不是康德与尼采理论已经融合的证明。康德的普遍化检验和尼采的自我克服具有不同哲学前提；本工具只在使用者明确接受跨作者双视角时使用。
 
 ### 使用纪律
 
-- R 段为解析稿对 3·8 的转述。
-- 两检都要写。
-- 检二不过须改法。
+- R段分别依据《查拉图斯特拉》第二部相关章节和康德《道德形而上学奠基》AA IV, 421–424、429。
+- 本卡是项目级跨作者综合，不归为尼采或康德单独提出的方法。
+- 必须记录两种理论的冲突，不得伪造理论同一性。
 
 ## 相关 Skills
 
@@ -63,8 +64,8 @@ related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsc
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：弗里德里希·尼采《查拉图斯特拉如是说》（解析稿：弗里德里希·尼采《查拉图斯特拉如是说》Y.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：Nietzsche Source Za-II；Kant, Grundlegung, AA IV, 421–424、429。
+- **V2 可执行性**：含两种理论的独立检验和冲突记录。
+- **V3 边界审查**：明确标记为跨作者综合，不宣称理论等同。
+- **底本**：Nietzsche Source eKGWB Za-II；Kant Akademie-Ausgabe。
+- **蒸馏日期**：2026-12-31。
