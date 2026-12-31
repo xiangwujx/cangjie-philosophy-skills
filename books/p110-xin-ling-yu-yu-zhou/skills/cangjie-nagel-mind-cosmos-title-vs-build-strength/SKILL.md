@@ -3,26 +3,25 @@ name: cangjie-nagel-mind-cosmos-title-vs-build-strength
 description: |
   当你读到一本或一份语气极强（「几乎肯定是假的」「彻底失败」）的材料时使用：分两栏评——批判强度（破的部分有无论证）、建构强度（立的部分有无交付）；不对称就按「问题陈述」而非「方案」使用；判据是「两栏评分＋使用定位」。适用于读宣言式著作、评估咨询报告、审阅改革方案。不适用于仅需判断结论对错的场合（按证据）。英文触发： loud thesis, thin build.
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 三 审计；三 最脆弱的一环
-tags: [nagel, review, cangjie]
+source_chapter: 第1章《Introduction》，pp.3–12；第2章pp.31–34；第6章《Conclusion》，pp.127–128
+tags: [nagel, review, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-dont-abandon-early, cangjie-nagel-mind-cosmos-honesty-vs-delivery, cangjie-nagel-mind-cosmos-self-reflexive-audit]
 ---
 
 # 标题很硬，正文很软：看宣言的完成度
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-副题的挑衅强度与结论的建设强度严重不对称：「几乎肯定是假的」有论证支撑，「什么是真的」只有方向暗示——这使全书的结论章更像一份诚实的研究计划而非理论交付（三 审计；最脆弱的一环）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+Nagel在第2章末明确说，现阶段能做的是要求承认问题，而非提供解决方案；第6章又承认自己探索替代方案的尝试远不充分（第2章，pp.31–34；第6章，pp.127–128）。将批判强度与正面建构程度分栏评估，是本项目建立的评价工具，不是Nagel提出的方法。“问题纪念碑”不是原著自称。
 
 ## I — 方法论骨架
 
 破得越狠，越要问它立了什么。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿称本书是「问题纪念碑」而非「理论纪念碑」，这正是它与伪理论的区别（三 审计；二 范式之争）。
+作者在正文中明确限定本书的交付范围：论证现有解释的困难，并探索替代方向，但没有宣称已经完成一套新自然观。
 
 ## A2 — 触发场景
 
@@ -43,7 +42,7 @@ related_skills: [cangjie-nagel-mind-cosmos-dont-abandon-early, cangjie-nagel-min
 
 ## B — 边界
 
-不对称不抹杀价值：解析稿强调其诚实使之为问题纪念碑；故本卡只作定位（三 审计）。
+不能只凭标题判断论证质量，也不能因替代理论未完成就抹去批判论证的价值。两栏评价是项目评审尺度，须回到具体论证与文本交付逐项判断。
 
 ### 使用纪律
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-nagel-mind-cosmos-dont-abandon-early, cangjie-nagel-min
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
