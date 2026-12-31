@@ -403,3 +403,8 @@ Google Books已定位1952年论文集 *Varia variorum* 的数字化书目记录�
 ## 本轮进度补充（2026-12-31）：后期德文版本数字化入口核查
 
 新增确认Bard College公开1955年第三版中Hannah Arendt做过标记的97页扫描，但仅为选取的标记页，不是全书连续文本，且标记属于读者Arendt。Google Play Books存在2011年第九版电子样章入口，但当前无法读取样章内容。Internet Archive另有1953年英译本完整扫描/OCR，仍不能替代后期德文版校勘。以上均未改变后期定型版全文尚未取得的状态，不新增Skill。详见SOURCE-AUDIT第91节。
+
+
+## 本轮进度补充（2026-12-31）：第三章原始抽印本馆藏定位
+
+新增定位UCLA Paul Friedländer Papers（Collection 1551）中Snell《Die Welt der Götter bei Hesiod》独立抽印本，Box 40, Item 2051，pp.97–124，带批注。馆藏异地存放，需提前申请调阅，尚无在线扫描；不代表已取得原文。详见SOURCE-AUDIT第94节。
