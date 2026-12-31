@@ -3,7 +3,7 @@ name: cangjie-snell-metaphor-and-concept-genesis
 description: |
   当一个理论核心词看似指向固定实体，却又在论证中表现为历史形成的过程时使用：检查词语的隐喻性质、概念指称、发生条件和表达实例，判断概念是被预设为既存对象，还是在自我理解与历史表达中逐步形成。判据是「隐喻说明＋发生过程＋具体表达证据」。适用于精神、心灵、自我、理性等概念史研究。不适用于把所有抽象概念都说成纯粹隐喻。英文触发：analyze a concept as a historically emerging metaphor.
 source_book: Bruno Snell, Die Entdeckung des Geistes
-source_chapter: Einleitung (2025 Chinese complete translation excerpt, pp. 2–4 on publisher page)
+source_chapter: Einleitung (official publisher webpage excerpt from the 2025 Chinese complete translation; no book page numbers displayed)
 method_origin: author_text_derived_provisional
 tags: [snell, metaphor, concept-history, intellectual-history]
 related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-semantic-field]
@@ -59,3 +59,10 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 斯内尔第十一章关于比较、明喻、隐喻与类比的讨论，可为本卡补充“概念如何借助修辞形式变得可表达”的分析维度。但不得把修辞形式的历史变化直接等同于抽象思维能力的单线进步。Proscurcin 2014年对该章的二级研究指出，斯内尔的论述可能重复“最早者必然最简单”的发展论预设，并引述Moulton对这一假设的质疑。因此实际使用本卡时，必须另行检验：早期文本是否真的缺少抽象概念；比喻是否承担概念表达、审美组织或叙事功能；所谓发展阶段是否由文本证据支持。该批评来自二级研究，不应伪装成斯内尔自己的自我修正。
 
 来源：Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (2014), pp. 103ff., esp. notes citing Snell 1955, pp. 258ff., 266–267, and Carroll Moulton 1977, p.16.
+
+
+## 《导言》正式译文补证：发现、发明与历史生成
+
+商务印书馆官方公开的2025年陈郁忠译本《导言》节选直接呈现斯内尔对“发现”“发明”“出现”“自我理解”等表达的辨析：精神不是先验地独立存在、等待人去观察的实体，也不是按预定目的制造的工具；它在人的自我意识、具体表达和历史过程中形成。斯内尔明确指出，“发现精神”本身是一种必要隐喻。该文本支持本卡关于指称、表达和发生的区分。
+
+证据身份：正式出版中文全译本中的《导言》节选；网页未标书内页码，尚未完成德文Entdeckung、Erfindung、sich offenbaren等词的逐字校勘。来源：商务印书馆官方图书页，2025年陈郁忠译本《精神的发现：欧洲思想在希腊的兴起》，导言节选；详见SOURCE-AUDIT第61节。
