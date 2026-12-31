@@ -4,6 +4,7 @@ description: |
   当你费力向一个对象讲一件他无法接受的事（跨专业、跨代、跨处境）时使用：先判三个边界——空间（他的经验范围）、时间（他的经验阶段）、教化（他接受的知识与观念框架），据此决定讲什么、讲到哪、换谁去讲；判据是「三边界判定＋一句讲法」。适用于宣讲、科普、带新人、说服长辈。不适用于紧急告知（须直说）。英文触发： can this listener even hear it?
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《秋水》（外篇第十七）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: outer
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
