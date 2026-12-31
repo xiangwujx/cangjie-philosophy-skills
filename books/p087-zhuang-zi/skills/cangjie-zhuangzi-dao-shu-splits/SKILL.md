@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-dao-shu-splits
 description: |
   当一件事被切成许多专业条块（各管一段、互相不通）而你怀疑整体被弄丢时使用：先判是「必要的分工」还是「道术之裂」——各块是否共享同一目标、有无跨界接口、由谁看整体；再决定补整合岗还是补接口；判据是「三问判定＋一条整合机制」。适用于机构改革、项目协同、学科建设、家庭事务分工。不适用于法定分权体制下的职能划分（按职责）。英文触发： has the whole been split away?
-source_book: 庄周《庄子》
-source_chapter: 天下篇；六·论点⑩；四·概念（道术为天下裂）
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《天下》（杂篇第三十三）
+text_layer: miscellaneous
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, organization, cangjie]
 related_skills: [cangjie-zhuangzi-voice-vs-echo, cangjie-zhuangzi-useless-usefulness, cangjie-zhuangzi-forget-fish-trap]
 ---
 
 # 整体裂成专科：该整合，还是该分科
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 「内圣外王之道，暗而不明，郁而不发」；「道术将为天下裂」（天下篇）——最早的学术史诊断，思想分化的哀悼。
 
