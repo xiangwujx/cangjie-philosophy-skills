@@ -547,3 +547,33 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 初刊身份已确认但全文未直接取得：第4、8、13、16、19、21章，共6篇。
 - 其余第24—33篇为纪念文章，仍需按各篇原始悼文/纪念文来源另行追踪；不因其属于作者纪念文章而假设初刊渠道。
 - 本计数严格区分作者原始初刊全文、OUP版权样读正文、原文搜索索引、第三方转载及二手摘要。它只表示作者原始文本的可得性，不代表2023年收入本书版本已完成逐字校勘。
+
+
+## 十六、纪念文章（第24—33章）初步追踪
+
+### 16.1 第25章：Robert Nozick 1938–2002（pp.260–262）
+
+- 已找到Thomas Nagel在Robert Nozick 2002年3月追思会上的悼词文本。
+- 公开页面：https://www.juliansanchez.com/2006/05/17/remembering-robert-nozick-and-some-thoughts-on-philosophy-as-a-wiki/
+- 页面作者Julian Sanchez说明，已将Nagel的悼词扫描并转成网页，并明确说明Nagel已同意公开该文本；因此这是经作者许可的悼词文本转载，不是原书版面。
+- 页面还说明Nagel与Nozick曾是朋友和邻居；此为页面作者补充的背景，不作为Nagel悼词正文内容。
+- 该悼词可作为第25章的作者原始文本来源，仍需核对OUP 2023版是否有编辑、删改。
+
+### 16.2 第30章：Ronald Dworkin 2006（pp.274–276）
+
+- NYU School of Law官方页面公开“2006 Dedication - Ronald Dworkin”：
+  https://www.law.nyu.edu/journals/annualsurveyofamericanlaw/dedications/ronalddworkin
+- 页面说明该纪念文的部分内容曾发表于*Annual Survey of American Law*, Volume 63, Issue 1。
+- 该页面是NYU法学院官方存档，能够确认作者纪念文及发表关系；需要比对其内容与OUP 2023版是否完全一致。
+- 证据等级：作者所属机构官方存档；公开内容可读，但需区分原始纪念文、期刊节选和2023年书本编排。
+
+### 16.3 第27章：Bernard Williams 1929–2003
+
+- OUP章节摘要确认这是Bernard Williams的悼词。
+- 已找到Nagel在2006年《London Review of Books》对Williams遗著的评论，以及NYU Law的Britannica条目，但两者都不能直接认定为OUP第27章的同一篇悼词。
+- 目前未取得第27章对应悼词的可确认原始全文。
+
+### 16.4 其他纪念篇章
+
+- 第24章Betsy Dworkin、第26章John Rawls、第28章Donald Davidson、第29章Peter Strawson、第31章John Searle、第32章Ronald Dworkin（1931–2013）、第33章Barry Stroud：本轮尚未确认各章对应的作者原始发表全文。
+- 对这些纪念文，优先沿作者所属机构存档、纪念会议文本、讣告/追思会记录及作者正式发表渠道检索；不以同名人物传记或第三方悼文替代Nagel本人的文本。
