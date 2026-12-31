@@ -320,3 +320,14 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 此前第8节曾将P085按当时公开证据范围结案。此后继续检索又取得第三章第44页原文转引、第十二章可见作者正文和第十三章《Arcadia》部分作者正文，并新增/扩展了对应方法卡。原“结案”只适用于当时证据快照，现已重新打开P085的证据审计。
 
 当前状态：**继续推进，不作全书结案**。后续只在发现新的可核验原文或实质性研究证据时扩展；对同一批已搜索且无新增结果的资源不重复循环。德文第九版/1975年第四版全文或2025年中文全译本仍是完成全书核验的必要材料。
+
+
+## 21. 第五章“希腊悲剧中的神话与现实”原文转引
+
+本轮取得David Holt论文 *Persona and Actor: Jung’s Concept of the Persona Examined in Relation to the Actor’s Mask or Role, with Special Reference to the Figure of Falstaff*。该文PDF文本行1408–1419（印刷页82）直接转引斯内尔《Myth and Reality in Greek Tragedy》第91页，分析巴克基利德斯关于忒修斯返回提洛岛的合唱诗。
+
+转引显示，Snell把合唱群体由认同神话中的青年男女转为以当下城市居民身份表演，视为戏剧和角色扮演的萌芽；随后指出叙事成分进入合唱表演后，神话不再由仪式反复实现，而成为被固定为独特过去事件的叙述对象。由此，仪式行动开始指向另一个现实层次，神话与现实之间出现可反思的距离。
+
+据此新增暂定Skill `cangjie-snell-ritual-to-drama-transition`，操作链为“参与结构—表演者/观众分化—行动再现化—神话/现实边界”。当前依据为第91页原文转引，未取得整章正文；不将单一诗歌材料当作戏剧起源的充分证明。
+
+来源：https://davidholtonline.com/assets/articles/PERSONA_AND_ACTOR.pdf
