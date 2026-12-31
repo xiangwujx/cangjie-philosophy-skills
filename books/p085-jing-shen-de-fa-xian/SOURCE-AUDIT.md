@@ -540,3 +540,36 @@ Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (Universitätsverlag 
 ## 39. 第十六章《阿卡迪亚》版本页码校正
 
 需校正前文容易造成误读的页码映射：1944年期刊原文为 *Antike und Abendland* 1 (1944), pp. 26–41；该文收入1946年《Die Entdeckung des Geistes》时位于pp. 233–258（部分后世书目列为pp. 239–258，可能涉及印次/目录差异，需以实体版核定）；2011年第九版对应第十六章pp. 257–274。以上是不同版本的页码，不能互相替代。另有2011年研究明确称该文经修订后收入1946年各版，故1944年期刊全文可作为作者原始文本，但尚不能自动等同于1946年收入本书版或2011年第九版全文。后续应以此为版本校勘边界。
+
+
+## 40. 第十五章“卡利马科斯的游戏性”：原诗词例、斯内尔解释与浪漫主义前提
+
+Annemarie Ambühl, “Children as Poets – Poets as Children? Romantic Constructions of Childhood and Hellenistic Poetry” (2007), pp. 373–383，直接分析斯内尔1946年《精神的发现》第十五章“Über das Spielerische bei Kallimachos”。Ambühl明确指出，斯内尔把卡利马科斯作品中的παῖς、παίζειν、παίγνιον等词汇解释为诗人对自身诗学的自我描述，并进一步把儿童形象、天真、反讽与卡利马科斯的诗歌人格联系起来。Ambühl同时指出，斯内尔的“新知性的天真”（neue wissende Kindlichkeit）概念可追溯到席勒“第二层次的天真”以及十八、十九世纪浪漫主义关于儿童、原始自然和诗人天才的理论；斯内尔论文开篇将亚历山大时期诗歌与狂飙突进时期并置，也使这套解释受到现代审美范畴的影响。
+
+Ambühl特别提醒：德文原文与1953/后期英译中的措辞并非处处一致。其注释指出，英译本中“浪漫主义者渴望童年时代”与“希腊文化”之间的对照，在1948年德文原文中并不存在相同表述；德文原文反而把两种渴望联系起来。版本差异会影响我们对斯内尔是否建立简单时代二分的判断，必须回到德文原文。
+
+原诗证据方面，斯内尔引用《起因》序诗fragment 1, line 6（παῖς ἅτε）及“child/play”词族，称卡利马科斯把诗歌称为儿童游戏。Häußler 1999, n.94则指出，若把这些词视为严格意义上的诗学自我定义，文本证据不足；他认为真正可作为诗论依据的主要是《起因》序诗fr.1.6，且仍需审慎解释。Ambühl的分析进一步表明，不能从局部词例直接推导出卡利马科斯完整的诗学人格，也不能把斯内尔的现代浪漫主义理论背景误当作希腊化时代自身的自我理解。
+
+审计结论：第十五章可确认斯内尔采用“词汇线索—诗人自我呈现—诗学风格”的解释路径；但这条路径必须接受语境、文本数量、翻译差异和现代审美投射的四重检验。现有文学接受Skill应记录此案例为批判性对照，不新增Skill。
+
+来源：Annemarie Ambühl, “Children as Poets – Poets as Children? Romantic Constructions of Childhood and Hellenistic Poetry,” in *Constructions of Childhood in Ancient Greece and Italy*, Hesperia Supplement 41 (Princeton, 2007), pp. 373–383, esp. pp. 374–376 and notes 4–9; Reinhard Häußler, “Der Frieden des Alkidamas,” *Collectanea Philologica* 3 (1999), n.94; Callimachus, *Aetia* fr.1.6 (Pfeiffer).
+
+## 41. 第十七章“理论与实践”：作者论证的跨文化范围及证据限制
+
+Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas” (pp. 170–180)直接引用并分析斯内尔《精神的发现》第十七章，明确按2011年第九版pp. 275–282引用，并说明该版重现第五版文本、第五版基本是1975年第四版重印；同时给出1955年第三版对应页码401–411。由此可确认第十七章的主要论证跨度：从希腊七贤、泰勒斯、柏拉图、亚里士多德到希腊化哲学，再延伸至中世纪、文艺复兴，并触及古代中国与印度。
+
+斯内尔的历史叙述并非简单地把理论与实践分成两个静态类别：七贤仍主要是政治行动者、立法者、统治者和顾问，但泰勒斯的几何学与自然哲学显示理论兴趣开始指向客观、可精确确定的对象；柏拉图那里理论仍由实践关切贯穿；亚里士多德时期专业化使联系变薄，理论取得优先地位；希腊化哲学则有意识地转向实践目标，为人在社会和世界中提供稳定支撑；中世纪观察者与行动者的对象分离，文艺复兴又使二者重新面对同一个世界。
+
+必须记录的证据边界：斯内尔对中国和印度理论/实践关系的判断，明确承认并非基于自己直接接触相关文本，而是通过其博士导师Georg Misch的二手信息；斯内尔据此概括中国、印度没有形成希腊式尖锐的理论/实践对立。该跨文化结论不能与其对希腊材料的直接古典语文学分析等量齐观，必须标注为作者承认的二手材料判断。Loukidelis还指出，Habermas在阐释希腊理论概念时，更多依赖Georg Picht而非Snell；这属于后续接受史判断，不应误写成斯内尔原著内容。
+
+方法归属：本章可以提炼出作者实际使用的历时比较方法——识别各时期理论与实践的承担者、活动和对象，追踪知识目标与行动目标的关系变化，再检验专业化、制度和社会角色的影响。但作者对中国、印度的材料限制必须随方法一并保留。此项作为现有理论/实践分析卡的作者原文依据补强，不新增Skill。
+
+来源：Bruno Snell, “Theorie und Praxis,” *Die Entdeckung des Geistes*, 9th ed. (2011), pp. 275–282; Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” pp. 177–179, esp. notes 32–34, quoting Snell 9th ed. pp. 275–282 and 3rd ed. pp. 401–411.
+
+## 42. 第十六章《阿卡迪亚》：原始论文全文可得性状态更正
+
+更正此前对De Gruyter页面的表述：其书目元数据确认斯内尔1944年论文《Arkadien, die Entdeckung einer geistigen Landschaft》刊于 *Antike und Abendland* 1.1, pp. 26–41；但出版社页面当前明确显示正文访问受限（“You are currently not able to access this content”）。因此不能把出版社页面说成可直接访问全文。当前能检索到论文正文内容，是搜索索引/第三方书目与选编对作者文本的索引或转引；已确认1944年期刊版的书目和核心论点，但项目端仍未建立完整、可逐页校验的期刊PDF或HTML正文。此前“已取得De Gruyter全文HTML”的表述应降级为“已定位原文出版页及可检索文本片段，全文访问受限”。
+
+版本页码另有进一步澄清：Oxford Readings in Classical Studies的选编导言称该文1944年发表，1946年收入《精神的发现》，并指出1975年版本重印该文时页码为371–400（第三版1955年页码）；法文书目将1946年收入本书页码列为257–274。该差异表明1946年首版与后续版本的页码必须依据具体版本目录核定，不能继续把2011年第九版pp.257–274直接等同于1946年首版页码。现阶段统一采用可直接确认的1944年期刊页码26–41及2011年第九版第十六章页码257–274，中间版本另列待核。
+
+来源：De Gruyter article record (DOI 10.1515/9783110241143.26), metadata and access notice; *Oxford Readings in Classical Studies* selection, editorial note on Snell 1944/1946/1955 publication history; *Antiquités décentrées* bibliography listing 1946 book pagination.
