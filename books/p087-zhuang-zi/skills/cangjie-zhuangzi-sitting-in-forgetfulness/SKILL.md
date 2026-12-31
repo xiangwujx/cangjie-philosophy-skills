@@ -5,7 +5,7 @@ description: |
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《大宗师》（内篇第六），颜回与孔子论坐忘
 text_layer: inner
-method_origin: authorial_contemplative_practice_with_project_level_operationalization
+method_origin: textual_contemplative_practice_with_project_level_operationalization
 tags: [zhuangzi, sitting-in-forgetfulness, self-cultivation, cangjie]
 related_skills: [cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-mutual-forgetting, cangjie-zhuangzi-dependent-versus-independent]
 ---
@@ -14,9 +14,9 @@ related_skills: [cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-mutual-forgett
 
 ## R — 原典依据（非逐字引文）
 
-《大宗师》篇中，颜回向孔子说明自己“坐忘”的变化：不再执着于肢体形态，不以聪明知识自居，进而离开对形体和知见的固定认同，与“大通”相合。孔子追问其状态，并表示愿意继续学习。
+传世《大宗师》篇中，颜回向孔子说明自己“坐忘”的变化：不再执着于肢体形态，不以聪明知识自居，进而离开对形体和知见的固定认同，与“大通”相合。孔子追问其状态，并表示愿意继续学习。
 
-这段文字呈现的是一种修养境界及其变化描述，不是现代意义上的标准化冥想教程。文本强调的是松脱对形体、知见和固定自我的执著，不是伤害身体或否定一切知识。
+这段文字呈现的是传世内篇中的一种修养境界及其变化描述；由于内篇作者归属仍属学术假说，本卡不据此断言为庄周亲笔，不是现代意义上的标准化冥想教程。文本强调的是松脱对形体、知见和固定自我的执著，不是伤害身体或否定一切知识。
 
 ## I — 方法论骨架
 
