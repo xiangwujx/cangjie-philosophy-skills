@@ -2,7 +2,7 @@
 
 以下两项暂不放在有效Skill目录中。完整法语原文取得后，再判断是否重建为项目级分析工具。
 
-## 1. 皇家科学与游牧科学
+## 1. 少数科学与国家思想/游牧学
 - 原旧卡：`cangjie-deleuze-plateau-two-sciences-check`
 - 原文位置：第12高原“1227 – Traité de nomadologie : la machine de guerre”，pp.434–527；目录列出“Les deux pôles de l’État”“Irréductibilité et extériorité de la machine de guerre”“Mineur et majeur : les sciences mineures”“La pensée, l’État et la nomadologie”“machine de guerre et espace nomade”“espace lisse, espace strié, espace troué”。
 - 核验重点：
