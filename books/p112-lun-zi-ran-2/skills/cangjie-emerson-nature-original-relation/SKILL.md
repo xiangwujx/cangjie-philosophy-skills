@@ -1,66 +1,54 @@
 ---
 name: cangjie-emerson-nature-original-relation
 description: |
-  当你写材料或做判断，通篇是引权威、抄二手，自己一句话都没有时使用：做第一人称改写——把每个传统判断翻成「我看到／我遇到的」具体经验，再回到判断；判据是「三条改写＋一条自见」。适用于调研写作、宣讲、教学、自我判断。不适用于必须严格引用上级文件的场合（按文件）。英文触发： your own relation to the thing.
-source_book: 拉尔夫·沃尔多·爱默生《论自然》
-source_chapter: 导言；2·2 立论一
-tags: [emerson, thinking, cangjie]
-related_skills: [cangjie-emerson-nature-nature-as-hieroglyph, cangjie-emerson-nature-adult-blindness, cangjie-emerson-nature-build-your-own-world]
+  当写作、研究或判断完全依赖前人的权威和二手解释时使用：回到对象本身，区分自己观察到的事实、继承的观点和个人判断，再说明三者如何关联。适用于调研写作、教学和哲学思考；不适用于必须逐字引用法律、合同或上级规范的场合。
+source_book: Ralph Waldo Emerson, Nature
+source_chapter: Introduction, p.5
+provenance: author_argument_plus_project_transfer
+tags: [emerson, original-relation, independent-judgment, project_transfer, cangjie]
+related_skills: [cangjie-emerson-nature-adult-blindness, cangjie-emerson-nature-build-your-own-world, cangjie-emerson-nature-natural-symbolic-correspondence]
 ---
 
-# 把「别人怎么说」改写成「我怎么看」
+# 从继承他人的判断转向与对象建立原创关系
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-独创关系宣言：我们不再做传统的解释者，而要成为与宇宙的原创者——「让我们要求自己的作品、自己的法则、自己的信仰」（导言，通行中译微异；2·2 立论一）。
+**原著论证依据**：Introduction批评当代人只通过前代人的眼睛观看世界，并提出“Why should not we also enjoy an original relation to the universe?”；Emerson主张当代人应拥有自己的洞见、诗、哲学和宗教，并要求自己的作品、法则和信仰（1836年第一版，p.5）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：把二手观点改写成“我看到什么、我如何判断”的写作步骤，是本项目将原创关系主张转化为研究纪律的做法。Emerson没有提出“三条改写＋一条自见”的格式。
 
 ## I — 方法论骨架
 
-全是别人的话，就没有你的判断。
+先直接面对对象，再判断前人观点是否真正解释了自己的经验；继承知识不能替代个人的观察和判断。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把导言的挑衅句（「为什么我们不能享有与宇宙的一种独创关系？」）列为全书开山的第一句（前言；导言）。
+Emerson以“我们为何只能通过前人的眼睛看世界”为问题，要求当代人重新建立与宇宙的直接关系，而非只重复历史传统（Introduction, p.5）。
 
 ## A2 — 触发场景
 
-汇报通篇引文件；讲稿全是名人名言。
+报告、论文或宣讲充满权威引文，却无法说明作者自己观察到什么、如何判断，以及引用的观点是否适用于当前对象。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 圈出二手引述（三处）
-2. 每处补一句「我在现场看到的是……」
-3. 删掉无支撑的引述
-4. 写一句自己的判断
-5. 请人指出哪句最像你
-6. 保留那一句作开头
+1. 圈出材料中来自权威、传统或二手来源的判断。
+2. 对每项判断回到对象，记录可直接观察或核实的事实。
+3. 区分观察事实、继承观点和自己的推断。
+4. 检查继承观点是否解释当前事实，是否需要修正。
+5. 写出自己的判断及其证据，不把个人意见伪装成客观事实。
+6. 保留必要的前人研究和规范引用，说明自己与其关系。
 
-**预期产出**：引述清单、改写、判断、他人指认、开头句。
-
-**判停条件**：上级文件与法定表述的引用，须照原文，不作改写。
+**预期产出**：来源判断表、直接观察、个人推断、修正理由和带出处的独立结论。
 
 ## B — 边界
 
-自立也有代价：解析稿指出「自立」同时是自由与孤绝；故本卡要求保留必要引述（3·2 F1④）。
-
-### 使用纪律
-
-- R 段为解析稿对 导言 的转述。
-- 须补现场经验。
-- 不作无据自立。
-
-## 相关 Skills
-
-- `cangjie-emerson-nature-nature-as-hieroglyph`
-- `cangjie-emerson-nature-adult-blindness`
-- `cangjie-emerson-nature-build-your-own-world`
+- 原创关系不等于拒绝传统、拒绝证据或拒绝引用。
+- 法律、合同和正式规范须准确引用，不得为了“原创”擅自改写。
+- 直接经验也可能有偏差；仍须接受事实核验和反论证。
+- 本卡的六步写作流程属于项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：拉尔夫·沃尔多·爱默生《论自然》（解析稿：拉尔夫·沃尔多·爱默生《论自然》Y.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Ralph Waldo Emerson, *Nature*, Introduction, p.5, Boston: James Munroe and Company, 1836。
+- 第一版全文：https://en.wikisource.org/wiki/Nature_(1836)
+- 修订日期：2026-12-31。
