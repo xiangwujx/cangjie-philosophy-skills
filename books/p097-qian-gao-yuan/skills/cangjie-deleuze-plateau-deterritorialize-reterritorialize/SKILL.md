@@ -1,66 +1,42 @@
 ---
 name: cangjie-deleuze-plateau-deterritorialize-reterritorialize
 description: |
-  当一次「松绑」（取消旧规、搬迁、换系统、改制）之后出现混乱或旧习惯回潮时使用：查两件事——旧的约束是否真的解开（解域）、新的落点是否建立（再领土化）；只解不立会出现真空回填；判据是「两栏核查＋一条新落点」。适用于机构改革、搬迁重建、系统切换、家庭变动。不适用于必须保持连续的法定事项（按法定）。英文触发： deterritorialised, then re-territorialised?
-source_book: 德勒兹·加塔利《千高原》
-source_chapter: 2·1 浏览路线③；3·2 学科突破
-tags: [deleuze, change, cangjie]
-related_skills: [cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-decision-without-center, cangjie-deleuze-plateau-config-not-entity]
+  当一个要素离开原有角色、规则或环境，并进入新的关系系统时使用：追踪去疆域化、再疆域化、逃逸线和重新捕获，判断变化是否真正打开新可能，还是换一种形式恢复旧控制。适用于组织变革、技术迁移、身份变化和跨界创新。英文触发： trace deterritorialization, reterritorialization, and recapture.
+source_book: Gilles Deleuze et Félix Guattari, Mille plateaux. Capitalisme et schizophrénie 2 (Minuit, 1980; 2013 electronic edition)
+source_chapter: Introduction : Rhizome, pp. 9–37; orchid–wasp example
+method_origin: project_level_process_analysis_from_deterritorialization_and_reterritorialization
+evidence_level: primary_french_excerpt_verified_partial
+text_layer: project_tool
+tags: [deleuze-guattari, deterritorialization, assemblage, cangjie]
+related_skills: [cangjie-deleuze-plateau-rhizome-entry-check, cangjie-deleuze-plateau-config-not-entity]
+source_analysis: Minuit官方法语节选可核验兰花与黄蜂的异质关系、相互去疆域化与再疆域化。本卡把概念转成过程追踪工具；后续高原对逃逸线和捕获的论述仍待完整法语原文核验。
 ---
 
-# 搬家之后：解域了，新规矩立了没
+# 追踪去疆域化、再疆域化与重新捕获
 
-## R — 原文 / 原著方法论资源
+## R
+第一高原以兰花与黄蜂为例：兰花形成黄蜂的形象，黄蜂进入兰花的传粉机制；双方并非简单模仿，而是在异质关系中相互去疆域化、再疆域化，形成新的组装关系。去疆域化不意味着永久离开一切领土；新的关系可能同时形成新的再疆域化。逃逸线也可能被重新组织和捕获。
 
-解析稿把「解域与再领土化」列为浏览路线的第三个节点，并与「游牧与战争机器」「抽象机器与配置」并列；本书以动态的生产与配置取代静态的结构分析（2·1 浏览路线；3·2 学科突破）。
+## I
+变化不是简单地“打破旧规则、建立新规则”。要追踪要素如何离开原有关系、进入新的异质关系，以及新的关系是否再次被组织、编码或控制。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Introduction : Rhizome, pp.9–37，兰花与黄蜂的例子。更广泛的逃逸线、捕获和再疆域化风险需要结合后续高原继续核验。
 
-## I — 方法论骨架
+## A2
+当组织成员跨部门、技术迁移到新场景、知识进入新学科，或一种身份/制度角色发生变化时使用。
 
-解开绳子的人，得负责给个落点。
+## E
+1. 标出原有领土：角色、规则、边界、编码和资源关系。
+2. 识别离开原有关系的要素、流动或功能。
+3. 追踪哪些关系被去疆域化，哪些关系同时或随后重新疆域化。
+4. 分析新关系是否由两个或多个异质要素共同形成，而非单向复制。
+5. 标出逃逸线打开的新可能及其实际效果。
+6. 检查新关系是否被旧制度、市场、行政或技术标准重新捕获。
+7. 评估逃逸线是否产生新的创造性连接，还是导向破坏、封闭或更强控制。
 
-## A1 — 原著中的应用
-
-解析稿在浏览路线中提示解域／再领土化为一对概念，并注明该路线为提示性、与章节对应关系待核实（2·1 浏览路线；批判标注）。
-
-## A2 — 触发场景
-
-取消了打卡制度后无人上班；搬迁后旧流程照旧；换系统后仍用纸质台账；分家后没有新分工。
-
-## E — 可执行步骤
-
-1. 写下那次松绑或搬迁
-2. 解域栏：哪条约束真的解开了（举例）
-3. 回流栏：哪些旧习惯又回来了
-4. 落点栏：新规矩、新场地、新接口在哪
-5. 为空缺处补一条最小新落点
-6. 一个月后查回流项是否减少
-
-**预期产出**：事件、解域栏、回流栏、落点栏、新落点、回看记录。
-
-**判停条件**：必须保持连续的法定事项（档案、财务、户籍），按法定衔接要求办理。
-
-## B — 边界
-
-概念对应待核：解析稿标注各节点与本书「高原」章节的对应关系「待核实」；故本卡只作分析框架，不作章节定位（2·1）。
-
-### 使用纪律
-
-- R 段为解析稿对 2·1 的转述。
-- 回流栏要具体。
-- 须补最小落点。
-
-## 相关 Skills
-
-- `cangjie-deleuze-plateau-rhizome-entry-check`
-- `cangjie-deleuze-plateau-decision-without-center`
-- `cangjie-deleuze-plateau-config-not-entity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：德勒兹·加塔利《千高原》（解析稿：德勒兹·加塔利《千高原》LY.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 去疆域化不自动等于解放或进步。
+- 再疆域化可能与去疆域化同时发生，不是简单的第二阶段。
+- 兰花与黄蜂是概念例证，不是组织变革的直接模板。
+- 完整判断还需核验后续高原对逃逸线、捕获和微观政治的论述。
