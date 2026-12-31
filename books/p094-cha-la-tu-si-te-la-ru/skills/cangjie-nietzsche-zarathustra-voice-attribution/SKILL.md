@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-voice-attribution
 description: |
   当你准备引用一段对话、一篇讲话、一句激烈的话作为「某人的主张」时使用：先做叙事声音卡——说话者、听众、所处位置（哪一部/哪一场）、文体（宣告、诱惑、夸张、反面教材、康复后的肯定）；判据是「五栏声音卡＋一句归属结论」。适用于读对话体与语录体文本、读领导讲话、读访谈、引用名人激烈言论。不适用于条文与合同（按文本）。英文触发： who says this, to whom, where?
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 4·1 戏剧声音法；4·7 步骤1 定声
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Zarathustra’s Vorrede §§1–10；Teil II: Das Kind mit dem Spiegel；Teil IV: Der höhere Mensch, Das Eselsfest, Das Zeichen
+method_origin: project_level_narrative_voice_attribution_tool
+evidence_level: primary_text_verified_via_eKGWB_parts_I_II_IV
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-style-parody-detection, cangjie-nietzsche-zarathustra-type-not-caste, cangjie-nietzsche-zarathustra-four-track-audit]
 ---
