@@ -4,7 +4,7 @@ description: |
   当一种表达形式突然大量出现（独白、日记、直播自白、情绪帖），有人据此断言「人的内心变了」时使用：先列出该体裁的形式约束（格律、套语、舞台程式、平台算法），把体裁效应与心态效应分开；判据是「约束清单＋一句可保留的结论」。适用于分析网络表达、读史、评估「某代人变了」的说法、内容创作。不适用于有对照组数据的心态研究（按数据）。英文触发： form constraints, not mental change.
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 3.2 论点六限制；4.1 模型四；7.1 四
+source_analysis_section: 3.2 论点六限制；4.1 模型四；7.1 四
 tags: [snell, media, cangjie]
 related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-negative-evidence-strength]
 ---
