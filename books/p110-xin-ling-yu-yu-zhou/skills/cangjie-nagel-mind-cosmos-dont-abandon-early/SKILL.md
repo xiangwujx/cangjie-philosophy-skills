@@ -3,26 +3,27 @@ name: cangjie-nagel-mind-cosmos-dont-abandon-early
 description: |
   当有人主张「这套框架肯定是错的，先废了再说」时使用：要求配对——废什么、用什么替、替的东西能跑多久；替代未成型就只做局部试点而非全废；判据是「替代方案＋可运行验证」。适用于制度废止、系统更换、方法更替、教材改版。不适用于有明确危害须立即停止的事项（先停）。英文触发： don't demolish before you can build.
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 三 最脆弱的一环（Allen Orr 批评）
-tags: [nagel, reform, cangjie]
+source_chapter: 无可确认的原著方法来源；Allen Orr仅在序言p.x致谢中出现
+tags: [nagel, reform, cangjie, project_transfer]
+provenance: 项目级工具；原著未提供该方法来源
 related_skills: [cangjie-nagel-mind-cosmos-title-vs-build-strength, cangjie-nagel-mind-cosmos-missing-interface, cangjie-nagel-mind-cosmos-either-or-exhausted]
 ---
 
 # 替代品没做出来，就别急着拆旧的
 
-## R — 原文 / 原著方法论资源
+## R — 来源核查与项目级操作化
 
-批评者（Allen Orr）的要点：内格尔要求的是在新理论出现之前就抛弃旧理论——在科学史上，这从来不是理论更替的方式（三 最脆弱的一环）。
+**原著核查结果**：Nagel在序言p.x将H. Allen Orr列入感谢名单；正文没有找到卡片所述“Orr批评Nagel要求先抛弃旧理论、却未提供替代方案”的证据。因此不得把该批评归入本书，也不得把它写成Nagel的方法。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：在制度或系统更替前要求明确替代方案、最小可运行版本和验证过程，是本项目提出的改革风险控制工具。若要保留Allen Orr的评论，须另行取得其独立评论原文。
 
 ## I — 方法论骨架
 
 拆房之前，先想好今晚住哪。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿把「正面建构的空洞」列为最脆弱一环，并引 Orr 的批评（三 最脆弱的一环）。
+本书没有提供这项方法，也没有找到卡片所述Allen Orr批评的正文依据。序言致谢不能证明某人提出过该批评。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nagel-mind-cosmos-title-vs-build-strength, cangjie-nage
 
 ## B — 边界
 
-旧框架也可能真错：解析稿承认其批判有力；故本卡只要求替代与并行验证（三 审计）。
+本卡应作为项目级改革工具使用。撤销Allen Orr的来源归属；在取得独立评论原文前，不得把有关批评当作历史事实引用。
 
 ### 使用纪律
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-nagel-mind-cosmos-title-vs-build-strength, cangjie-nage
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
