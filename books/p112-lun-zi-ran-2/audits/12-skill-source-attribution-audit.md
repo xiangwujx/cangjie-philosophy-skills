@@ -175,3 +175,14 @@ Chapter VII *Spirit*, pp.76–81，明确称Idealism为“useful introductory hy
 当前GitHub skills目录实际为9个Skill子目录，与索引、书目README和哲学库根README计数一致。此前12张是历史审计对象，不应再作为当前目录数量。当前9张为：original-relation、use-then-transcend、beauty-three、natural-symbolic-correspondence、train-by-field、idealism-as-gymnastics、transparent-eyeball、adult-blindness、build-your-own-world。
 
 本次完成Chapter VII–VIII来源范围修订后，P112进入最终全卡交叉引用验收；尚未据此宣称全书已结案。
+
+
+## 十、1836第一版与1849新版的关键锚点对照
+
+本轮进一步读取Project Gutenberg #29433所载1849年New Edition全文，对现有Skill涉及的关键语句作定点比较。结果如下：
+
+- Chapter VII：理想论作为“useful introductory hypothesis”的限定仍然保留；“create my own world through the purification of my soul”仍然保留。1849年版对周边措辞有调整，例如1836年版“the great organ through which the universal spirit speaks...”在1849年版改为“the organ through which...”，另有句法、标点和个别词语修订。
+- Chapter VIII：“Every spirit builds itself a house...”和“Build, therefore, your own world”仍然保留；将人生史与思想观念发展相比较的段落也仍然存在。
+- 因此，现有9张Skill的关键思想锚点没有因1849年修订而失效；但本项目仍统一使用1836年第一版的原书页码和文本定位。1849年版页码不可混入。
+
+**比较边界**：本轮完成的是与9张Skill相关的关键语句和段落定点比较，不是对两版全书进行逐字异文校勘。若后续需要研究文本演变，再另行建立完整校勘表。
