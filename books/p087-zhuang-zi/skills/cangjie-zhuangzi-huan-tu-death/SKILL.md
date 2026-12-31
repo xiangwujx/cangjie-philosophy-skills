@@ -5,7 +5,7 @@ description: |
 source_book: 庄周《庄子》
 source_chapter: 应帝王篇；六·论点⑤；八·模型
 tags: [zhuangzi, intervention, cangjie]
-related_skills: [cangjie-zhuangzi-useless-usefulness, cangjie-zhuangzi-carve-at-joints, cangjie-zhuangzi-serve-the-tyrant]
+related_skills: [cangjie-zhuangzi-useless-usefulness, cangjie-zhuangzi-carve-at-joints, cangjie-zhuangzi-heart-fasting]
 ---
 
 # 「为你好」的凿子，七天就凿死浑沌
@@ -55,7 +55,7 @@ related_skills: [cangjie-zhuangzi-useless-usefulness, cangjie-zhuangzi-carve-at-
 
 - `cangjie-zhuangzi-useless-usefulness`
 - `cangjie-zhuangzi-carve-at-joints`
-- `cangjie-zhuangzi-serve-the-tyrant`
+- `cangjie-zhuangzi-heart-fasting`
 
 ## 审计信息
 
