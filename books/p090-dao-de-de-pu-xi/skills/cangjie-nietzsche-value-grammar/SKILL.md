@@ -6,7 +6,7 @@ source_book: Friedrich Nietzsche, Zur Genealogie der Moral (1887)
 source_chapter: Erste Abhandlung §§2–11
 method_origin: project_level_tool_from_nietzsche_value_genealogy
 tags: [nietzsche, master-slave-morality, ressentiment, cangjie]
-related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-psychologizing-as-attack, cangjie-nietzsche-genealogist-self-audit]
+related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-genealogy-psychologizing-as-attack, cangjie-nietzsche-genealogist-self-audit]
 ---
 
 # 价值生成语法：自我肯定与怨恨式反转
