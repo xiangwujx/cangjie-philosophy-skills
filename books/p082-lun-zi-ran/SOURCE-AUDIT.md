@@ -72,6 +72,23 @@ DK B1.28–32和B8.50–61要求学习凡人意见：其缺乏真确信、被称
 
 必须区分B2的两条探究道路与B8.53–59的两种宇宙论形式。
 
+### 5.5 Doxa残篇的语言与传承形态
+
+对Coxon 2009, Fragments 9–20（pp.82–98）逐项核对后，补充以下边界：
+- Fragment 9（DK B10）：Clement of Alexandria引文。
+- Fragment 10（DK B11）：Simplicius《论天》引文。
+- Fragment 11（DK B9）：Simplicius《物理学》引文。
+- Fragment 12（DK B12）：Simplicius《物理学》引文。
+- Fragment 13（DK B13）：由Plato等古代作者引述。
+- Fragment 14（DK B14）与Fragment 15（DK B15）：Plutarch保存。
+- Fragment 16（DK B15a）：Basil的注释/旁注材料，仅保存`ὑδατόριζον`这一孤立词语，不是完整诗行。
+- Fragment 17（DK B16）：Aristotle与Theophrastus保存。
+- Fragment 18（DK B17）：Galen保存。
+- Fragment 19（DK B18）：Caelius Aurelianus, *Tardae passiones* IV.9.134保存的拉丁文诗句；它不是现存希腊语原诗文本，引用时必须标明拉丁语传承。
+- Fragment 20（DK B19）：Simplicius《论天》保存。
+
+因此，Coxon的Fragment编号代表编辑者整理的残篇单元，不意味着每一项都是同等完整、同一语言、同一传承质量的希腊语直接引文。Doxa分析应逐项标注见证者、语言、引文/转述形态和文本完整性；对F16、F19尤其不能把现存词句当作未经中介的希腊原诗。
+
 ## 6. 旧14张Skill审计与重组
 
 | 旧卡 | 处理 | 原因 |
