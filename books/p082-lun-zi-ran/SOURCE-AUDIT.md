@@ -24,7 +24,7 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 
 “《论自然》”是现代通称；Coxon批判版使用 *The Fragments of Parmenides*。古代证言中有“以诗写作论自然”的说法，但没有作者亲笔保存的完整书名页或全诗文本。
 
-Coxon估计现存诗句约150行，可能不足原作四分之一。Simplicius保存约三分之二现存诗行，并且是相当一部分诗句的唯一来源；其他残篇和证言由Plato、Aristotle、Theophrastus、Eudemus、Plutarch、Sextus Empiricus、Clement、Plotinus、Diogenes Laertius、Proclus等保存。
+Coxon估计现存诗句约150行，可能不足原作四分之一。Simplicius保存约三分之二的现存诗行，并且是这些引文中约四分之三的唯一来源，也就是现存全部诗行约一半的唯一来源；其他残篇和证言由Plato、Aristotle、Theophrastus、Eudemus、Plutarch、Sextus Empiricus、Clement、Plotinus、Diogenes Laertius、Proclus等保存。
 
 ## 4. Coxon与DK编号对照
 
@@ -118,3 +118,18 @@ DK B1.28–32和B8.50–61要求学习凡人意见：其缺乏真确信、被称
 - Coxon 2009是当前主要希腊语底本；未来可与Laks–Most 2016等新版本交叉校勘。
 - B6“第三道路”、B3思与存在关系、B8形容词和球体意象、Doxa两种形式的本体论地位仍存在解释争议。
 - 古代证言必须与诗歌残篇分开引用。
+
+
+## 10. 七项Skill的原文案例测试
+
+| Skill | 原文测试材料 | 验收结果 |
+|---|---|---|
+| 探究路径的分辨与排除 | DK B2/Coxon F3、B6/F5、B7/F7、B8/F8 | 通过：两条道路、凡人混合道路、logos审查和B8收束能够区分；“第三道路”保留Coxon解释标签，不冒充原诗明示名称 |
+| 审查“思与存在”的关系 | DK B3/Coxon F4及B8.34–36 | 通过：将句法、译法和本体论解释分层，不把格言直接扩张为主观唯心论 |
+| 从“它是”推导必要标志 | DK B8/Coxon F8 | 通过：生成/毁灭、连续、不动、完整和球体意象均纳入推理链；对B8.4形容词及球体解释保留文本争议 |
+| 区分真理之路与Doxa | DK B1.28–32、B8.50–61及B9–B19/B15a | 通过：同时保留Doxa缺乏真确信、具有欺骗性、仍须学习和eikos可信度；不把两条道路与两种宇宙论形式混淆 |
+| 诗性叙事与论证结构审查 | DK B1及Coxon导论§3 | 通过：区分序诗、女神教导和论证；Coxon的象征性解释被标为学者解释，不冒充唯一读法 |
+| 残篇传承与证据来源审计 | Coxon导论§1、Greek text、Ancient Testimonia、校勘记 | 通过：残篇、证言、转述、抄本异文和编辑补字可分别标记；Coxon/DK编号差异纳入程序 |
+| 后世接受与批评的归属审计 | Plato《巴门尼德篇》128a–d、135c–137b；Aristotle和Gorgias相关材料 | 通过：能区分历史巴门尼德、Plato对话中的戏剧人物、后世论证及现代重构；Aristotle/Gorgias的方法不归因于巴门尼德 |
+
+**结论**：7项新Skill均有明确原文或研究材料锚点，步骤和边界可以在真实文本上执行；没有发现需要立即增加或拆分Skill的重复问题。
