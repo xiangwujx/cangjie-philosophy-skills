@@ -372,3 +372,11 @@ https://ndlsearch.ndl.go.jp/help/individual
 4. **第四：日本图书馆向柏林申请国际ILL整册借阅**，请求馆尚未落实。
 5. 2020版BOOK☆WALKER、honto、Sony有试读入口，但本轮未取得新增正文；Google Books明确无预览。
 6. 第2—8章原著正文尚未新增取得；本项目不结案、不进入P115。
+
+
+## 十八、Google Books公开预览核验
+
+Google Books存在2020年目标版书目记录，出版社、作者、年份及384页信息与集英社版相符；该记录明确标注“No preview available”，未提供可读正文预览。
+https://books.google.com/books?id=8EQ2EAAAQBAJ
+
+因此，Google Books目前只能作为书目校验入口，不能增加原著正文可得页数。2026年增补版Google Books记录单独存在，ISBN 9784087370096，不得与2020年目标版混用。
