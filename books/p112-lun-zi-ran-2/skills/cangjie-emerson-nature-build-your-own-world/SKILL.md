@@ -3,7 +3,7 @@ name: cangjie-emerson-nature-build-your-own-world
 description: |
   阅读、考察或自然体验结束后，只留下感想而没有改变生活和行动时使用：把经验与思想发展、人生事件和实际行动联系起来，明确自己要建造怎样的生活。适用于学习、教育、生活规划和公共实践；不把Emerson的精神劝告缩减为必须提交一份项目报告。
 source_book: Ralph Waldo Emerson, Nature
-source_chapter: Chapter VIII Prospects, pp.82–95
+source_chapter: Chapter VII Spirit, pp.76–81；Chapter VIII Prospects, pp.82–95
 provenance: author_method_plus_project_transfer
 tags: [emerson, action, self-cultivation, life-history, project_transfer, cangjie]
 related_skills: [cangjie-emerson-nature-original-relation, cangjie-emerson-nature-train-by-field, cangjie-emerson-nature-idealism-as-gymnastics]
@@ -13,7 +13,7 @@ related_skills: [cangjie-emerson-nature-original-relation, cangjie-emerson-natur
 
 ## R — 原著论证依据与项目级操作化
 
-**原著论证依据**：Chapter VIII提出，抽象问题应当在具体生活中得到回应。Emerson建议，尤其在生命中的重要转折点，逐项比较日常生活的历史与观念在心灵中的兴起和发展；他随后以“Every spirit builds itself a house; and beyond its house, a world”以及“Build, therefore, your own world”说明，人的世界会随着生活逐步符合其内在观念而展开（1836年第一版，pp.82–95）。
+**原著论证依据**：Chapter VII先从Spirit与人的创造能力出发，指出精神净化能够激发人“create my own world through the purification of my soul”（1836年第一版，pp.76–81）。Chapter VIII进一步提出“Every spirit builds itself a house; and beyond its house, a world”以及“Build, therefore, your own world”，并建议在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展（pp.82–95）。两章形成连续关系：Chapter VII说明精神创造的内在根源，Chapter VIII展开其与生活史、观念发展及世界建构的关系。
 
 **项目级操作化**：把人生事件、思想变化和行动结果整理成时间线，再设计可检验的实践，是本项目的自我发展工具。Emerson没有要求每次学习都产出正式项目交付物，也没有规定一个月期限。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-emerson-nature-original-relation, cangjie-emerson-natur
 
 ## A1 — 原著应用
 
-Emerson建议在重要人生阶段，比较日常经历与观念在心灵中的兴起和发展；他认为精神和思想的变化会改变人所经验的世界（Chapter VIII, pp.82–95）。
+Emerson在Chapter VII把世界建构联系于精神净化与创造力；Chapter VIII则要求比较人生经历与观念的发展，并提出使生活逐步符合心中纯粹理念，以展开自己的世界（pp.76–95）。
 
 ## A2 — 触发场景
 
@@ -49,6 +49,7 @@ Emerson建议在重要人生阶段，比较日常经历与观念在心灵中的�
 
 ## 审计信息
 
-- 原著：Emerson, *Nature*, ch.VIII, pp.82–95, 1836。
-- 第一版全文：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_8
+- 原著：Emerson, *Nature*, ch.VII, pp.76–81；ch.VIII, pp.82–95, 1836。
+- Chapter VII：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_7
+- Chapter VIII：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_8
 - 修订日期：2026-12-31。
