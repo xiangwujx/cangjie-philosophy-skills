@@ -5,6 +5,8 @@ description: |
 source_book: 项目级引用工具；受Thilly《西方哲学史》的来源层级与历史语境要求启发
 source_chapter: Introduction, pp. 1–3；旧解析稿一·1.3、六·6.3、七·7.1
 method_origin: project_level_source_and_citation_audit
+evidence_level: project_level_source_and_citation_audit
+text_layer: project_tool
 tags: [thilly, citation, version-control, cangjie]
 related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-missing-voices-audit]
 ---
