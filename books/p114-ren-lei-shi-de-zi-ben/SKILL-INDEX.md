@@ -11,7 +11,7 @@
 | 4 | `cangjie-saito-anthropocene-capital-institutional-anchor` | 政策能不能减，看三根锚动不动 | 就业、债务、竞争三锚目前仅作为项目假说，尚无足够日文原文证明是作者模型。 |
 | 5 | `cangjie-saito-anthropocene-capital-sdg-opium-test` | 安慰剂检验：这是「延」还是「解」 | 前言对SDGs的批判有官方试读正文依据；三问、退回补正和重评是项目工具。 |
 | 6 | `cangjie-saito-anthropocene-capital-three-evidence-layers` | 分清文本之证、数据之证、方案之断 | 独立项目级审读方法，不归为斋藤幸平原著方法。 |
-| 7 | `cangjie-saito-anthropocene-capital-stagnation-not-degrowth` | 停滞不等于去增长 | 第3章提出“失去的三十年是否为去增长”等问题；三项政策判据是项目工具。 |
+| 7 | `cangjie-saito-anthropocene-capital-stagnation-not-degrowth` | 停滞不等于去增长 | 第4章提出“失去的三十年是否为去增长”等问题；三项政策判据是项目工具。 |
 | 8 | `cangjie-saito-anthropocene-capital-abundance-not-scarcity` | 丰裕不是东西多，是共有且有闲 | 将第6章共有主题与第7章缩短工时综合为项目公式，不是作者原文定义。 |
 | 9 | `cangjie-saito-anthropocene-capital-commons-handover` | 把水、林、知识、空间交回共同管理 | 共有与共同管理是作者方案主题；成员边界、三规则和监督周期是项目治理设计。 |
 | 10 | `cangjie-saito-anthropocene-capital-shorter-hours` | 缩短工时：既省碳，也生出闲 | 第7章目录明确把缩短工时列为支柱②；减一成和八周试点是项目参数。 |
