@@ -682,3 +682,71 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - Chapter 3尚未找到可确认授权的英文连续原文。
 - 已建立章节结构、页码和二手定位资料清单，但不能以摘要、访谈或搜索索引替代原著正文。
 - 英文连续正文可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；Chapter 2及Chapter 3仍缺英文连续正文。
+
+
+### 20. 第四章《人为风险》（pp.89–119）在线核验
+
+#### 20.1 作者官方阅读索引
+
+作者项目官方Syllabus：https://theprecipice.com/syllabus
+- p.90–102：核武器；官方问题聚焦核战争的全球影响中哪些因素构成最大存在性风险，以及历史上接近意外核战争的事件及其教训。
+- p.102–113：气候变化；官方问题聚焦极端气候变化是否构成存在性风险、影响规模的关键不确定性，以及地球工程本身的风险。
+- p.113–119：环境破坏；该小节页码由目录索引确认，官方Syllabus未单独列出这一小节。
+- 该Syllabus明确假定课程参与者已经能够访问原书，因此它是作者项目的阅读索引，不是正文公开。
+
+#### 20.2 可核验的原著局部引文与二手材料
+
+- Professional Security Magazine书评：https://professionalsecurity.co.uk/reviews/the-precipice/
+  - 2021-11-03书评，包含对第四章核武器、气候变化、环境破坏的概述，并直接引用/标注原著p.119的一段关于环境压力可能产生未知后果的文字。
+  - 属于书评中的短引文与评论，不是连续原文。
+- Effective Altruism Forum讨论：https://forum.effectivealtruism.org/posts/FvfJSkJYNZwRYL6XD/null
+  - 搜索索引显示用户引用了原著Chapter 4脚注92中关于“将地球工程保留为极端气候情形下的最后手段”的决策策略，并讨论这种策略的一般化。
+  - 这是读者笔记中的原文引文，不是作者或出版社发布；只能作定位线索，不将论坛用户引文当作已授权正文。
+- TU Delft公开书评预印本：https://repository.tudelft.nl/file/File_13dfd223-a7cc-4150-93d8-c2450b4f08c4?preview=1
+  - 对核冬天、气候变化及不确定性有原著页码引用和书评讨论；属于二手研究。
+- 其他书评和课程资源可辅助核对风险分类，但不得取代原著。
+
+#### 20.3 公开原文访问结论
+
+- 未发现作者或出版社公开发布第四章连续英文正文。
+- 本轮搜索命中Are.na域名上的疑似全书PDF。其上传者、授权链及公开许可无法确认，故明确排除：不打开、不下载、不引用其正文，也不将其作为底本。
+- 当前第四章可核验的是作者官方页码索引、原著零散短引文和二手评论；连续原文仍未取得。
+
+### 21. 第五章《未来风险》（pp.121–164）在线核验
+
+#### 21.1 作者官方阅读索引与小节结构
+
+作者项目官方Syllabus：https://theprecipice.com/syllabus
+- pp.124–138：Pandemics；讨论生物武器/生物恐怖主义、可能增加存在性风险的生物技术、潜在大流行病原体研究及其管理、COVID-19所揭示的问题。
+- pp.138–153：Unaligned Artificial Intelligence；讨论本世纪出现通用人工智能的可能性、对齐问题及降低未对齐AI存在性风险的行动。
+- 目录索引进一步确认：
+  - p.153：Dystopian Scenarios；
+  - p.158：Other Risks；
+  - 第五章总范围pp.121–164。
+- 作者官方Syllabus与书商目录可确认结构与页码，但不提供正文。
+
+#### 21.2 原著局部引文和课程材料
+
+- Effective Altruism Forum用户讨论：https://forum.effectivealtruism.org/posts/FvfJSkJYNZwRYL6XD/null
+  - 搜索索引显示该讨论引用第五章关于外星文明风险及主动/被动SETI的短段落；它是读者笔记中的引文，不能视为授权连续正文。
+- ERIC（Existential Risks Introductory Course）公开课程入口：https://forum.effectivealtruism.org/posts/KrjyrsRky5JL4P5MF/introducing-the-existential-risks-introductory-course-eric-1
+  - 课程明确安排第五章pp.121–137作为生物风险阅读，pp.138–152作为未对齐AI阅读，pp.153–162作为反乌托邦与未知风险阅读。
+  - 课程提供学习路径与讨论资源，不是奥德原著正文。
+- 另一课程资源明确列出第五章pp.153–162为Dystopias、Lock-in & Unknown Unknowns专题：https://forum.effectivealtruism.org/posts/KrjyrsRky5JL4P5MF/
+- Professional Security Magazine书评：https://professionalsecurity.co.uk/reviews/the-precipice/
+  - 对未来风险章节的大流行病、AI、反乌托邦及未知风险作概述，并引用原著p.148、p.162等页码内容；属于书评中的转述和短引文。
+- Toby Ord本人后续文章“The Precipice Revisited”：https://www.tobyord.com/writing/the-precipice-revisited
+  - 作者本人回顾疫情和AI领域变化，明确属于2020年原书之后的更新反思；不得倒写成2020年原著内容。
+
+#### 21.3 公开原文访问结论
+
+- 未发现作者或出版社公开发布第五章连续英文正文。
+- 搜索命中不明授权的第三方全书/整章镜像继续排除，不打开、不下载、不引用其正文。
+- 当前第五章可用材料包括作者官方Syllabus、课程页码索引、作者后续更新、少量论坛引文和书评；不能替代原著正文。
+
+### 22. 第四、第五章检索小结
+
+- 本轮没有取得第四章或第五章新增的、可确认授权的连续英文原著正文。
+- 第四章与第五章的官方目录结构和页码已进一步核实；第五章课程资源还将其拆分为生物风险、未对齐AI、反乌托邦/未知风险三个阅读单元。
+- 第四章存在原著p.119的书评短引文和地球工程脚注92的读者引文线索；第五章存在p.148、p.162及外星文明风险等段落级引文线索。这些均属局部引文或二手定位材料，不是连续正文。
+- 目前可核验的英文原著连续正文范围仍为Introduction + Chapter 1（书内pp.3–33）。Chapter 2–5均未取得新的授权连续英文正文。
