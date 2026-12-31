@@ -362,3 +362,27 @@ https://www.casadellibro.com/ebook-lanti-dipe-ebook/9782707327789/14951600
 - 日本区可直接购买的电子版仍未得到确认；法国零售商是否接受日本地区账户/支付也未核实。
 - 现阶段最省步骤的路线仍是：若希望取得电子全文，用户本人从可使用的正规数字书店购买出版社授权版并上传；若更倾向纸本，可先向纪伊国屋确认1973年增订版供货。没有必要继续重复搜索已核实过的同一批日本电子书平台。
 - P098仍处于“部分原文可核验、完整原著未取得”的状态；六张有效Skill只代表现有文本范围，不能作为全书最终验收。
+
+
+## 17. 宾夕法尼亚大学网页空间发现的法语扫描件（2026-12-31新增复核）
+
+PDF入口：
+https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_L_Anti_Oedipe.pdf
+
+- 本轮通过网页检索发现宾夕法尼亚大学英语系网页空间中的PDF，网页可直接打开并读取法语正文。
+- 文件题名页明确标注Gilles Deleuze、Félix Guattari、《L'Anti-Œdipe》、“Nouvelle édition augmentée”、Les Éditions de Minuit、©1972/1973、ISBN 2-7073-0067-5；与已知法语增订版身份相符。
+- 网页可读取的正文从印刷页码7开始，连续到印刷页码200；本轮打开PDF文本末端可见p.200。当前未发现第三章后半、第四章、附录或姓名索引的正文，因此不能据此认定完整494/495页。
+- 该PDF与此前arsmagica公开扫描件具有相同版本标识及相同可见正文边界（前200页）；目前没有证据表明它是另一份独立的完整扫描本。它增加了一个可直接在线读取的镜像入口，但不增加已核验页码范围。
+- 文件版权页明确声明未经出版社或法国复制权中心授权不得全部或部分复制。宾夕法尼亚大学网页空间的托管本身不能证明权利人授权；因此仅记录为可访问的一手文本线索，不认定为合法开放授权，也不下载、复制或再发布。
+- 参考：网页PDF题名页和版权页（网页文本行83–95）；正文开头（行100–109）；正文末端（印刷页码200）。网页来源：https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_L_Anti_Oedipe.pdf
+- 结论：确认存在一个新的在线可读入口，但全文获取状态不变。完整法语原著仍未取得；P098继续保持未结案。
+
+## 18. UQAM完整扫描本入口再次确认及失败边界（2026-12-31）
+
+- UQAM《Les classiques des sciences sociales》作者页面明确写明该书为1973年Minuit版、495页、PDF-image、15.9MB，并将“Livre téléchargeable”链接到Monoskop：
+  https://classiques.uqam.ca/contemporains/deleuze_gilles/deleuze_gilles.html
+- UQAM页面链接可通过网页打开并确认；点击后目标为：
+  https://monoskop.org/images/5/5f/Deleuze_Gilles_Guattari_Felix_LAnti-Oedipe.pdf
+- 当前网页读取工具返回该Monoskop PDF不可访问；本轮直接下载尝试亦失败。未取得文件字节，无法检查页数、首尾页、目录和附录。
+- 另有公开网页文献引用同一Monoskop URL，或引用cequisecret.net上的同名文件；但这些引用不构成独立文件或完整性证据。cequisecret链接本轮也无法打开。
+- 处理结论：UQAM所列495页PDF仍是目前最有希望的完整扫描本线索，但现阶段只能确认“目录页面宣称存在”，不能确认实际文件可访问、内容完整或传播授权。此前的前200页扫描件不得用来填补该缺口。
