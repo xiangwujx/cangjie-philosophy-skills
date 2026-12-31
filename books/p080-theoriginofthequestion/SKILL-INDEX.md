@@ -3,7 +3,7 @@
 - P080
 - 原有卡片：14项（2026-12-23旧蒸馏）
 - 当前保留：8项（6项摘要级章节候选方法＋2项项目级工具）
-- 当前状态：摘要级重组已完成；原著全文核验仍未完成。
+- 当前状态：摘要/目录级重组已完成；前三章完成独立摘要交叉核验，第四章完整摘要与详细目录交叉核验；原著全文核验仍未完成。
 - 原著：Andrew D. Barrette, The Origin of the Question: Phenomenological Philosophy after Edmund Husserl, Springer Nature Switzerland, 2026.
 - 整体理论框架：[FRAMEWORK.md](FRAMEWORK.md)
 - 来源审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
@@ -18,7 +18,7 @@
 | 2 | cangjie-barrette-inquiry-two-attitudes-split | 自然探究与先验现象学探究：对象、来源与视域 | Chapter 2, Toward the Source and Horizon of Acts of Inquiry | 自然/先验问题、怀疑/探究、纯粹自我、世界视域与epoché |
 | 3 | cangjie-barrette-inquiry-effort-of-questioning | 从被动触发到主动规定：追问的个体发生 | Chapter 3, The Genesis of Inquiry | 被动/主动、规范性、规定与区分的多层奋求；合并原初心追溯、触发机制和细部描述练习 |
 | 4 | cangjie-barrette-inquiry-interested-disinterested | 兴趣与无兴趣探究：辨认实践关切如何进入求知 | Chapter 3, The Genesis of Inquiry | interest/disinterest有摘要级依据；两问法与比例量化属于现代工具 |
-| 5 | cangjie-barrette-inquiry-knowing-valuing-method | 从Why/Because分析动机、价值判断与方法规范性 | Chapter 4, Knowing, Valuing, and Further Reflections on Inquiry and Method | 新增候选卡，仅依据章节摘要/目录；完整程序待正文核验 |
+| 5 | cangjie-barrette-inquiry-knowing-valuing-method | 从Why/Because分析动机、价值判断与方法规范性 | Chapter 4, Knowing, Valuing, and Further Reflections on Inquiry and Method | 完整独立章节摘要+详细目录交叉核验；操作流程属项目应用，待正文核验 |
 | 6 | cangjie-barrette-inquiry-generative-position | 追问的生成根源：从家园好奇到哲学惊异 | Chapter 5, The Generative Roots of Inquiry | 删除“技术式”阶段；并入genesis/generativity层次审校和发展非自动边界 |
 
 ## 二、项目级工具（2项）
