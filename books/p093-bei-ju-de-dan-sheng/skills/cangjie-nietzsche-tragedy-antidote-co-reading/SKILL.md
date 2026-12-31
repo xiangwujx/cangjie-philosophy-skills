@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-antidote-co-reading
 description: |
   当你把一本有力度的书、一句锋利的话、一套激动人心的理论交给别人（学生、下属、家人）时使用：为它配三样——它默认了什么前提、最易被怎样误用、读它时应同时读什么；判据是「三样配齐」。适用于教学选书、内部培训、推荐读物、自我阅读。不适用于纯工具手册与技术文档（按用途）。英文触发： every powerful text needs its antidote.
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 8 模型⑤；7 适用短板；5 五步流程⑤
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§20–25；1886《自我批评的尝试》§§6–7；现代接受史（项目级防滥用工具）
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_tool_from_1872_1886_and_reception_history
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-myth-rebuild-redlines, cangjie-nietzsche-tragedy-read-the-retraction, cangjie-nietzsche-tragedy-three-layer-verdict]
 ---
