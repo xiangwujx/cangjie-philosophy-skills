@@ -10,7 +10,7 @@
 
 | # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
-| 1 | `cangjie-snell-historical-distance-calibration` | 历史距离校准：先撤出现代概念，再解释古代材料 | 《导言》关于现代概念投射、荷马世界历史距离的论述 |
+| 1 | `cangjie-snell-historical-distance-calibration` | 历史距离校准：先撤出现代概念，再解释古代材料 | 《导言》原则陈述；第二章阿基琉斯与雅典娜例证由Winkler 2015转引Snell德文原文pp. 35–36，属二级文献保存的原文引文 |
 | 2 | `cangjie-snell-metaphor-and-concept-genesis` | 隐喻与概念发生：追踪精神如何在表达中形成 | 《导言》关于“发现/发明/出现”、自我理解及精神历史生成的论述 |
 
 ## B. 原文已支持的早期版本方法
