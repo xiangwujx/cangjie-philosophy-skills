@@ -103,3 +103,15 @@ Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 3. 不把二手研究者对Thoreau《瓦尔登湖》的解释写成Emerson在《论自然》中的主张。
 4. 自然象征关系不是机械的一物一义词典；必须保留语境、类比和解释开放性。
 5. 对原著没有支持的“直觉识别”“两年实验”等操作流程，明确标为项目级工具或撤出本书Skill集。
+
+
+## 8. Chapter VII补充核验：Spirit与理想论的边界
+
+- Chapter VII. Spirit — pp.76–81。
+- 第一版全文：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_7
+
+Emerson在本章明确把理想论称为一种“有用的初步假设”，其作用是提醒人区分灵魂与世界；但他同时指出，若理想论仅仅否认物质存在，就无法满足精神要求，也不能充分说明人与自然的情感亲缘关系。因此他继续提出Spirit框架。
+
+这一区分纠正了原卡将理想论说成“思维体操、用完即拆脚手架”的表述。更准确的提炼是：将理想论作为初步假设揭示自然观的认识论前提，再检验其解释限度，并说明Emerson如何以Spirit继续建构自己的超验主义自然观。
+
+Chapter VIII pp.82–95继续把精神、行动和“build your own world”联系起来；其中还明确建议，在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展。该方法已纳入build-your-own-world Skill。
