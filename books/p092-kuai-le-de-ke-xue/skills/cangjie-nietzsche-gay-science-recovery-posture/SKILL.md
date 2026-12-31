@@ -5,6 +5,8 @@ description: |
 source_book: 项目级应用工具；以Nietzsche, Die fröhliche Wissenschaft (1887 expanded edition)新版序言为参照
 source_chapter: Vorrede zur zweiten Ausgabe
 method_origin: project_level_recovery_application
+evidence_level: project_level_application_based_on_1887_preface
+text_layer: project_tool
 tags: [nietzsche, recovery, style, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-amor-fati-versus-resignation, cangjie-nietzsche-gay-science-meaning-needs-interpretation, cangjie-nietzsche-gay-science-eternal-recurrence-thought-experiment]
 ---
