@@ -6,7 +6,7 @@ source_book: 项目级批判工具；以Schelling《System des transscendentalen
 source_chapter: Einleitung §§2–4; Schluss der Philosophie der Kunst
 method_origin: project_level_critical_audit_from_schelling
 tags: [schelling, intellectual-intuition, system, cangjie]
-related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-opposition-identity-audit, cangjie-schelling-presentation-over-argument]
+related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-opposition-identity-audit, cangjie-schelling-transcendental-presentation-over-argument]
 ---
 
 # 先验直观与体系闭合审查
