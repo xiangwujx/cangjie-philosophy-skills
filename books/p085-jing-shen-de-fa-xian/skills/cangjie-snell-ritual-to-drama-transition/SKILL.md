@@ -64,3 +64,22 @@ related_skills: [cangjie-snell-discovery-genre-comparison-of-self-presentation, 
 - 区分仪式的重复实现与事件的叙事再现。
 - 以表演文本和制度证据支持阶段判断。
 - 结论须保留材料范围和替代解释。
+
+
+## 作者正文整章证据补强：1953年英译本第五章
+
+本卡现已取得1953年Rosenmeyer英译本第五章“Myth and Reality in Greek Tragedy”全文OCR（约pp.91–112）；后期德文版对应第六章“Mythos und Wirklichkeit in der griechischen Tragödie”（2011年第九版pp.95–110），尚未逐字校勘。
+
+斯内尔的完整论证不仅涉及巴克基利德斯合唱诗中的角色转换，还区分：
+1. 早期合唱诗如何通过神话范型赋予节庆当下以意义；
+2. 狄俄尼索斯仪式舞蹈中，动物伪装使歌者暂时成为神话生物，神话与现实在共同参与中合一；
+3. 合唱诗通过叙述神话逐渐脱离固定节庆场合；
+4. 戏剧将角色扮演固定为核心结构，合唱者成为演员，神话事件转为可在虚构场景中再现的故事；
+5. 悲剧从仪式场合和神话事实的约束中解放后，可以自由扩展题材和重构情节；
+6. 埃斯库罗斯通过冲突选择呈现自由决断和责任，欧里庇得斯进一步将心理动机置于人物行动中心。
+
+**执行步骤修正**：不能把“观众出现”当作戏剧起源的单一判据。必须同时检查参与结构、仪式场合、神话/现实关系、叙述与扮演、虚构情境和心理动机。仪式性和戏剧再现可以长期并存。
+
+**边界**：斯内尔关于动物伪装和狄俄尼索斯仪式的起源重建，以及根据巴克基利德斯和佚失埃斯库罗斯剧作所作的推断，仍是历史重建而非直接观察。不能将其简化为已证实的单线演化模型。
+
+来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.5, pp.91–112; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mapping provisional pending collation. See SOURCE-AUDIT §72.
