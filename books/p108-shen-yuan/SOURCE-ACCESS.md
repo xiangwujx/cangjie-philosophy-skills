@@ -798,3 +798,38 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 已确认完整的章节阅读结构、公开课程索引，以及一篇逐项批评该章框架的完整审阅。
 - 80,000 Hours PDF的搜索索引出现第六章p.165附近的原著段落，但未确认其属于PDF实际公开页面范围；不扩张连续原文证据边界。
 - 当前连续英文原著可核验范围仍为Introduction + Chapter 1（书内pp.3–33）。第六章目前属于结构索引、局部引文和二手审阅层级。
+
+
+### 24. 第七章《守护人类》（pp.187–216）在线核验
+
+#### 24.1 目录与章节结构
+
+- 书商目录索引：https://www.kriso.lt/precipice-existential-risk-future-humanity-db-9780316484923.html
+  - 第七章总范围pp.187–216；
+  - Grand Strategy for Humanity（p.189）；
+  - Risks Without Precedent（p.195）；
+  - International Coordination（p.199）；
+  - Technological Progress（p.205）；
+  - Research on Existential Risk（p.210）；
+  - What You Can Do（p.214）。
+- 作者官方Syllabus将政治制度主题列为pp.57–64及195–205，问题包括保护人类的政治制度设计、未来世代的政治代表性，以及现实制度中代表未来世代的实践。官方课程大纲是阅读索引，不是正文。
+
+#### 24.2 可用的二手定位与局部引文
+
+- ERIC（Existential Risks Introductory Course）公开课程：https://forum.effectivealtruism.org/posts/KrjyrsRky5JL4P5MF/introducing-the-existential-risks-introductory-course-eric-1
+  - 将第七章pp.187–216列为“Forecasting & Decision-making”周的核心阅读。
+  - 课程强调从具体风险讨论转向跨风险的广泛战略、预测和决策；这是课程编排，不应误归为奥德章节自述。
+- Professional Security Magazine书评：https://professionalsecurity.co.uk/reviews/the-precipice/
+  - 对全书从风险评估转入行动路径的部分作概述，并引用第七章起始页p.187附近“人类未来在很大程度上由人类自己掌控”的论点；属于书评引述/评论。
+- Words and Dirt书评：https://www.words-and-dirt.com/words/review-toby-ords-the-precipice/
+  - 引用原著p.187、p.204及其他章节页码，概述“人类宏观战略”三阶段：实现存在性安全、进行Long Reflection、实现人类潜力。
+  - 书评作者同时提出对长期主义被不良行动者挪用的担忧；这属于评论者自己的批评，不是奥德主张。
+- Ben Munoz个人读书笔记：https://www.benmunoz.com/the-precipice-by-toby-ord/
+  - 提供Grand Strategy、Risks Without Precedent、International Coordination等小节摘要；属于二手笔记。
+- 2020年EA Forum作者演讲/问答转录（此前已记录）可作为作者同期公开阐释宏观战略的旁证，但不是第七章逐字正文。
+
+#### 24.3 本轮结论
+
+- 未发现作者或出版社公开发布第七章连续英文正文。
+- 已确认章节结构和部分原著页码引文；作者演讲、书评和课程资源只能辅助核对，不得代替正文。
+- 当前英文原著连续正文可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；第七章仍无新的授权连续原文。
