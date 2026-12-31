@@ -446,3 +446,42 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 第5、10、11章已取得期刊正式网页的作者全文，可作为早期初刊原文核验。
 - 第16章只确认原文入口和文章身份，暂不计作已取得全文。
 - LRB与NYRB的正式初刊全文可用于重建原始论证，但OUP 2023版本仍须逐段比对，确认是否存在删节、改写、更新或编辑处理。
+
+
+## 十三、再取得第12、15章全文，并修正第16章书目对应
+
+### 13.1 第12章：Law, Morality, and Truth（pp.121–131）
+
+- 初刊：*The New York Review of Books*, 2013-11-21。
+- 正式标题：“Ronald Dworkin: The Moral Quest”。
+- NYRB正式页面正文可读：https://www.nybooks.com/articles/2013/11/21/ronald-dworkin-moral-quest/
+- 作者署名Thomas Nagel；评论对象Stephen Guest, *Ronald Dworkin*。
+- 内容涉及Dworkin的价值实在论、道德与法律的关系、解释方法、尊严、平等和个人责任；与OUP第12章主题及致谢页日期吻合。
+- NYU官方CV和NYRB正式页面交叉确认。
+
+### 13.2 第15章：Kahneman’s Thinking（pp.155–166）
+
+- 初刊：*The New Republic*, 2012-02-16（OUP致谢页）。
+- 早期文章正式标题：“Reason, Almost”；New Republic网页标题为“Thomas Nagel: The Many Tricks Your Mind is Always Playing On You”。
+- 正式文章页面可读：https://newrepublic.com/article/100050/reason-thinking-fast-slow-kahneman
+- 页面署名Thomas Nagel，评论对象Daniel Kahneman, *Thinking, Fast and Slow*；文章内容与OUP第15章主题一致。
+- 正文讨论快速/慢速思维、锚定、替代、基准率忽视、小样本误判、前景理论、损失厌恶、经验自我/记忆自我，以及外部观察和制度性纠错。
+- 该篇是作者原始正式发表文章全文，可作为第15章原始论证底本；仍需与2023年OUP版逐段校勘。
+
+### 13.3 第16章：The Cortex and the Trolley Problem（pp.167–177）书目校正
+
+- OUP致谢页将其初刊归于 *The New Republic*, 2013-11-11。
+- NYU官方CV将该日期对应Joshua Greene的*Moral Tribes*书评。
+- 文章正式标题为“Presumptions”，网络标题为“You Can’t Learn About Morality from Brain Scans: The Problem with Moral Psychology”。
+- New Republic原文入口：https://newrepublic.com/article/115279/joshua-greenes-moral-tribes-reviewed-thomas-nagel
+- 本轮搜索索引已返回文章全文内容，但尚未通过打开原始页面核验页面正文，因此暂列为“搜索索引全文可见、原站页面访问待复核”，不计入严格的直接打开全文清单。
+- Leiter Reports记录Nagel本人指出网页标题不是他选择的，且标题可能误导读者对正文立场的理解。该线索用于提醒：必须以正文为依据，不能从编辑标题推断作者观点。
+
+### 13.4 当前可确认全文清单更新
+
+目前已取得作者正式初刊全文或出版社合法样读连续正文的章节：
+1、2、3、5、6、7、9、10、11、12、14、15、17、18、20、22、23。
+即全书前23篇中已有17篇找到可直接读取的作者原始发表全文/连续正文（其中第1篇为OUP样读PDF和Balzan作者全文；其余为期刊正式初刊全文）。
+
+第16篇已有原始文章全文搜索索引，但原站页面直接读取待复核；第19篇有作者原始NYT文章线索但NYT旧站页面打不开；第4、8、13、21篇仍缺少可直接读取的作者正式初刊全文。
+- 此计数只代表初刊全文/连续正文获取，不代表2023年书本版已逐字核对完成。
