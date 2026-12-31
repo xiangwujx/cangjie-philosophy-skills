@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-term-drift-check
 description: |
   当你读一部书、一份方案或一次汇报时，感觉某个核心词前后所指不一样（书名里指整体，论证里指个体）时使用：给该词在关键位置各标一次所指，画出示意对照，指出滑动处；判据是「三处所指对照＋一句滑动指认」。适用于读理论、审方案、辨论证、写论文。不适用于该词有统一定义的技术文档（按定义）。英文触发： the same word, a different referent.
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 6.3 概念偷换；0 书名；3.3 Geist
 tags: [snell, concept, cangjie]
 related_skills: [cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-slogan-misattribution, cangjie-snell-discovery-teleology-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-translation-loss, cangjie-snell-discove
 
 # 同一个词，中途换了意思
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 Geist 在书名中指「文化整体」，在论证中常指「个体心智」——两个 Geist 不是同一个 Geist，这是全书最隐蔽的一处滑动（6.3 概念偷换）。
 
@@ -62,5 +65,5 @@ Geist 在书名中指「文化整体」，在论证中常指「个体心智」�
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
