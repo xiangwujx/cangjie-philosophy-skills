@@ -17,3 +17,12 @@
 | 10 | `cangjie-fodor-modularity-limit-diagnosis` | 「做不到」是暂时不会，还是原则上不能 | 当有人宣布某个问题「科学上无解」「这行做不到」时使用：做限度诊断——查他的依据是现有方法的不足（暂时），还是架构性不相容 |
 | 11 | `cangjie-fodor-modularity-transfer-to-systems` | 把这套分析搬到组织与软件上 | 当你想借认知架构的思路改造一个复杂系统，又怕类比过头时使用：三步迁移——先找可封装部分（输入稳定、判据单一），再找必须全 |
 | 12 | `cangjie-fodor-modularity-three-claim-types` | 定义、经验、方法：三种话不能混着信 | 当你读一个理论（或听一套方法论宣讲）分不清哪句是规定、哪句是观察到的事实、哪句是「研究不了」的判断时使用：给每句贴标签， |
+
+
+## 原著核验状态（2026-12-31）
+
+- 目标底本：Jerry A. Fodor, *The Modularity of Mind*, MIT Press, 1983。
+- MIT CogNet提供订阅型数字文本；Google Books仅提供目录和选页，未取得可读取的完整英文正文。
+- 现有12张Skill尚未完成全书原著核验，暂不修改。
+- 原著访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
