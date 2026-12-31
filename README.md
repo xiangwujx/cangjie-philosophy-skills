@@ -109,7 +109,7 @@
 | 101 | 孟子《孟子》 | 14 张 | `books/p079-meng-zi/` |
 | 102 | 安德鲁·巴雷特《The Origin of the Question》 | 8 张（按当前可得公开证据范围结案；正文全文未取得） | `books/p080-theoriginofthequestion/` |
 | 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页） | `books/p081-xian-dai-xing-yi-ge-wei/` |
-| 104 | 巴门尼德《论自然》 | 14 张 | `books/p082-lun-zi-ran/` |
+| 104 | 巴门尼德《论自然》 | 7 张（希腊原文重蒸馏：4项论证结构+3项研究工具） | `books/p082-lun-zi-ran/` |
 | 105 | 巴鲁赫·斯宾诺莎《伦理学》 | 15 张 | `books/p083-lun-li-xue/` |
 | 106 | 巴鲁赫·斯宾诺莎《神学政治论》 | 15 张 | `books/p084-shen-xue-zheng-zhi-lun/` |
 | 107 | 布鲁诺·斯内尔《精神的发现》 | 14 张 | `books/p085-jing-shen-de-fa-xian/` |
