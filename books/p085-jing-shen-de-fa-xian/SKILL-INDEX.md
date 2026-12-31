@@ -23,19 +23,19 @@
 
 | # | Skill | 暂定用途 | 当前归属 |
 |---|---|---|---|
-| 2 | `cangjie-snell-discovery-word-absence-five-check` | 词语缺席与概念缺席的区分 | 项目级证据审查 |
-| 3 | `cangjie-snell-discovery-negative-evidence-strength` | 负证据强度评估 | 项目级证据审查 |
-| 4 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 可能有作者分析实例，待核正文 |
-| 5 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
-| 6 | `cangjie-snell-discovery-teleology-audit` | 思想史叙事的目的论审查 | 项目级批判工具 |
-| 7 | `cangjie-snell-discovery-abductive-alternatives` | 竞争解释与溯因审查 | 项目级推理工具 |
-| 8 | `cangjie-snell-discovery-same-corpus-two-readings` | 同一语料的不同解释规则比较 | 项目级批判工具 |
-| 9 | `cangjie-snell-discovery-term-drift-check` | 核心概念指称漂移审查 | 项目级概念分析工具 |
-| 10 | `cangjie-snell-discovery-slogan-misattribution` | 流行概括与作者归属核查 | 项目级引文审查工具 |
-| 11 | `cangjie-snell-discovery-translation-loss` | 核心术语翻译损失分析 | 项目级翻译工具 |
-| 12 | `cangjie-snell-discovery-elite-corpus-bias` | 精英语料代表性审查 | 项目级史料批判工具 |
-| 13 | `cangjie-snell-discovery-progress-standard-import` | 现代进步标准投射审查 | 项目级批判工具 |
-| 14 | `cangjie-snell-discovery-gap-in-chain` | 历史演变链条中介缺口审查 | 项目级史料批判工具 |
+| 1 | `cangjie-snell-discovery-word-absence-five-check` | 词语缺席与概念缺席的区分 | 项目级证据审查 |
+| 2 | `cangjie-snell-discovery-negative-evidence-strength` | 负证据强度评估 | 项目级证据审查 |
+| 3 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 项目级分析工具；未核实为作者方法 |
+| 4 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
+| 5 | `cangjie-snell-discovery-teleology-audit` | 思想史叙事的目的论审查 | 项目级批判工具 |
+| 6 | `cangjie-snell-discovery-abductive-alternatives` | 竞争解释与溯因审查 | 项目级推理工具 |
+| 7 | `cangjie-snell-discovery-same-corpus-two-readings` | 同一语料的不同解释规则比较 | 项目级批判工具 |
+| 8 | `cangjie-snell-discovery-term-drift-check` | 核心概念指称漂移审查 | 项目级概念分析工具 |
+| 9 | `cangjie-snell-discovery-slogan-misattribution` | 流行概括与作者归属核查 | 项目级引文审查工具 |
+| 10 | `cangjie-snell-discovery-translation-loss` | 核心术语翻译损失分析 | 项目级翻译工具 |
+| 11 | `cangjie-snell-discovery-elite-corpus-bias` | 精英语料代表性审查 | 项目级史料批判工具 |
+| 12 | `cangjie-snell-discovery-progress-standard-import` | 现代进步标准投射审查 | 项目级批判工具 |
+| 13 | `cangjie-snell-discovery-gap-in-chain` | 历史演变链条中介缺口审查 | 项目级史料批判工具 |
 
 ## 重蒸馏纪律
 
