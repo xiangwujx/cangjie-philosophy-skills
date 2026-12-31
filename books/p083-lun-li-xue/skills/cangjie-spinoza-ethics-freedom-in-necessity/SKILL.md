@@ -3,7 +3,7 @@ name: cangjie-spinoza-ethics-freedom-in-necessity
 description: |
   当你需要判断行动究竟受外在原因支配，还是更多由充分认识和自身理性活动决定时使用：追踪决定因，检查观念是否充分，并据此寻找更主动的行动方式；判据是「因果解释＋主动能力变化」。适用于复杂决策、情感转化和理解必然性。不适用于把不可改变的事情一概接受为命运。英文触发：understand necessity and act more freely.
 source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
-source_chapter: Part I, Def. 7 and Prop. 29; Part II, Prop. 44 Cor. 2; Part IV, Prop. 4–7; Part V, Prop. 3, 10, 29–31, 42
+source_chapter: Part I, Def. 7 and Prop. 29; Part II, Prop. 44 Cor. 2; Part IV, Prop. 4–7; Part V, Prop. 3, 6, 10, 29–31, 42
 method_origin: author_text_derived
 tags: [spinoza, freedom, necessity, eternity, cangjie]
 related_skills: [cangjie-spinoza-ethics-level-locate, cangjie-spinoza-ethics-adequate-idea-upgrade, cangjie-spinoza-ethics-affect-mechanics]
@@ -13,7 +13,7 @@ related_skills: [cangjie-spinoza-ethics-level-locate, cangjie-spinoza-ethics-ade
 
 ## R — 原著依据
 
-第一部分定义7把自由事物规定为仅由自身本性的必然性而存在、并由自身决定去行动的事物；受强制者则由他物决定。第二部分命题44推论2指出，理性的本性在于从某种永恒观点理解事物，因为理性认识事物的必然性。第四部分命题4–7说明人作为自然的一部分不可避免地受外因影响，并解释情感力量。第五部分命题29–31进一步说明，永恒观点不是延长时间，而是理解事物如何从神的永恒本性与必然性而出；第五部分命题42把幸福与德性本身联系起来。
+第一部分定义7把自由事物规定为仅由自身本性的必然性而存在、并由自身决定去行动的事物；受强制者则由他物决定。第二部分命题44推论2指出，理性的本性在于从某种永恒观点理解事物，因为理性认识事物的必然性。第四部分命题4–7说明人作为自然的一部分不可避免地受外因影响，并解释情感力量。第五部分命题6指出，心灵越把事物理解为必然，就越能增强对情感的力量；命题29–31进一步说明，永恒观点不是延长时间，而是理解事物如何从神的永恒本性与必然性而出；命题42把幸福与德性本身联系起来。
 
 ## I — 方法论骨架
 
