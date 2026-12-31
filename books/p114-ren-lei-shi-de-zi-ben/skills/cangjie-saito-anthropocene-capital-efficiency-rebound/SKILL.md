@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 单位省了，总量没省，甚至更多。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）指出绿色技术和市场方案可能伴随稀土争夺、土地开发及资源压力。该材料只作增长、效率与总量关系的交叉线索，不证明书中杰文斯悖论的具体适用条件。
 ## A1 — 原著中的应用
 
 第2章目录将杰文斯悖论列为专门主题；本卡把它转化为节省量、再投资去向和总量变化的追踪流程，不能说成作者原文规定的六步法。
