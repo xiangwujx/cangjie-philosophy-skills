@@ -5,11 +5,11 @@ description: |
 source_book: Gilles Deleuze et Félix Guattari, Mille plateaux. Capitalisme et schizophrénie 2 (Minuit, 1980; 2013 electronic edition)
 source_chapter: Introduction : Rhizome, pp. 9–37
 method_origin: project_level_operationalization_of_the_six_rhizome_principles
-evidence_level: primary_french_excerpt_verified_partial
+evidence_level: primary_french_excerpt_plus_secondary_corroboration_partial
 text_layer: project_tool
 tags: [deleuze-guattari, rhizome, multiplicity, cangjie]
 related_skills: [cangjie-deleuze-plateau-plateau-not-chapter, cangjie-deleuze-plateau-deterritorialize-reterritorialize, cangjie-deleuze-plateau-config-not-entity]
-source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语节选直接列出Rhizome六原则。本卡已合并原“tree-vs-rhizome-diagnosis”；完整高原尚未取得。
+source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语节选直接列出前四项原则并显示第五/六原则标题；地图/描图的详细性质由引用原书p.20的学术论文交叉核验。本卡已合并原“tree-vs-rhizome-diagnosis”；完整高原尚未取得。
 ---
 
 # Rhizome六原则检查
@@ -31,9 +31,9 @@ source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语
 2. 按六原则检查要素之间的连接，特别关注跨类别连接，而非只画同类节点。
 3. 判断系统是否只是一个中心向外分叉，还是存在多重路径和多种连接方式。
 4. 标出断裂、阻断和重组位置，检查断裂后是否出现新的连接。
-5. 绘制可修订的关系地图，标注入口、出口、路径和外部连接。
-6. 对照既有模型或标准图谱，判断当前地图是在探索关系，还是仅复制既有结构。
-7. 检查网络中的权力、领土化和再捕获风险。
+5. 绘制开放地图：允许多入口、跨维度连接、拆解、翻转和持续修改，并让地图本身参与现实关系的实验。
+6. 与描图区分：描图复制一个既有结构或模型；地图则探索现实中的连接并随关系变化。
+7. 检查地图是否又被固定成唯一标准模型，以及网络中的权力、领土化和再捕获风险。
 
 ## B
 - 根茎不等于任何网络、扁平组织或去中心化结构。
