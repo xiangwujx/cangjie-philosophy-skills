@@ -636,3 +636,14 @@ Loy与Slawisch 2021年发表于 *Journal of Greek Archaeology* 的同行评审�
 Transcript Verlag / De Gruyter的2025年版本页面将斯内尔“Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern”明确标记为“Chapter Open Access”，并确认作者、书名、编辑者和页码264–280（DOI 10.14361/9783839402726-013）。这比此前仅有书目记录更进一步：正式出版方已将该章列为开放获取章节。当前网页文本解析仅返回书目信息与目录，未返回章节正文；因此项目端仍未实际取得可逐页核验的正文，不能声称完成了全文读取或与2011年第八章的逐段校勘。下一步应通过出版社章节PDF视图或机构仓储取得正文，再比较1948年校样、2005年正式版本、2025年开放获取版本及2011年《精神的发现》第八章。
 
 来源：Transcript Verlag / De Gruyter, Bruno Snell, “Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern,” *Demenz und Partizipation* (2025), pp.264–280, DOI 10.14361/9783839402726-013; SUB Göttingen archival description, *Festschrift Georg Misch* (1948), Fahnen-Abzug, pp.262–278.
+
+
+## 50. 第十三章“道路的象征”：古希腊道路意象的类型结构与功能差异
+
+Udo Friedrich, “Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher,” *Zeitschrift für Literaturwissenschaft und Linguistik* 55 (2025), pp.117–133，提供了新的、可逐段核验的二级研究。作者明确指出其古希腊道路意象讨论以斯内尔“Das Symbol des Weges”为重要参照，并在注释21中精确标明2011年第九版pp.219–230。正文第2节将古希腊道路意象区分为多个文本与功能类型：赫西俄德以劳动通向成功的道路；荷马奥德修斯的漂泊与归返；柏拉图关于灵魂轮回和生命循环的神话；普罗狄科斯“十字路口的赫拉克勒斯”；《刻布斯图》（Tabula Cebetis）的教育道路图景；并进一步讨论迷宫意象。该研究还指出，早期希腊诗人、史诗作者、戏剧家、智者、哲学家和教育者都借用道路图像来表现内在驱力与冲突，但不同体裁和学科对道路的方向性、目标性和选择结构有不同用法。
+
+Friedrich进一步援引斯内尔第220、225、226页，说明道路图式既可表现通向德性或智慧的目标性上升，也可通过悲剧人物的困境使“十字路口”的定向功能失效。这里必须严格区分：这些是Friedrich对斯内尔的解释性概括和页码指引，不是已取得斯内尔原章全文；“道路意象类型学”“图式展示功能”等术语与分析框架属于Friedrich自己的2025年论述，不能反向归给斯内尔。
+
+本章审计由此可建立更具体的核验矩阵：①文本载体与体裁；②道路类型（劳动之路、漂泊/归返、分岔选择、上升阶梯、迷宫）；③道路的目标结构与行动主体；④象征在文本中的认知、伦理或叙事功能；⑤该图式是否被诗歌/戏剧反讽、复杂化或失效。此矩阵是项目的比较审计工具，不等同于斯内尔自述的方法，也不新增Skill。它能防止把赫西俄德的艰难德性道路、奥德修斯的漂泊、柏拉图的灵魂旅程和悲剧十字路口压缩成同一种“人生道路”寓意。
+
+来源：Udo Friedrich, “Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher,” *Zeitschrift für Literaturwissenschaft und Linguistik* 55 (2025), pp.117–133, esp. section 2 and notes 21, 27, 30–31, DOI 10.1007/s41244-025-00366-5; Bruno Snell, “Das Symbol des Weges,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.219–230; Karl Pestalozzi, *Die Entstehung des lyrischen Ich* (1970), p.8 n.16; Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller* (2011), p.22 n.77.
