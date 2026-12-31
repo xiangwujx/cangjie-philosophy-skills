@@ -16,7 +16,7 @@
 | 6 | `cangjie-emerson-nature-idealism-as-gymnastics` | 把唯心论作为初步假设，再检验它的解释限度 | Chapter VI作者哲学讨论；分析流程是项目迁移 |
 | 7 | `cangjie-emerson-nature-transparent-eyeball` | 暂时松开自我中心，体验人与自然的关联 | Chapter I作者精神经验；体验流程是项目设计 |
 | 8 | `cangjie-emerson-nature-adult-blindness` | 重新看见熟悉的自然 | Chapter I作者观察；知觉复位流程是项目迁移 |
-| 9 | `cangjie-emerson-nature-build-your-own-world` | 把自然经验转化为自己要建造的生活 | Chapter VIII作者劝告；行动设计是项目迁移 |
+| 9 | `cangjie-emerson-nature-build-your-own-world` | 把思想发展、人生经历与行动联系起来 | Chapter VIII作者劝告；行动设计是项目迁移 |
 
 ## 本轮合并与更正
 
