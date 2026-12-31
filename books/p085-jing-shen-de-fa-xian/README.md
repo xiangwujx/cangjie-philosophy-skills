@@ -313,3 +313,8 @@ Internet Archive 1953年英译本第二章“The Olympian Gods”全文OCR可读
 ## 第七章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第六章“Aristophanes and Aesthetic Criticism”全文OCR可读，约pp.113—135，对应后期德文第七章“Aristophanes und die Ästhetik”（2011年第九版pp.111—126），尚未逐字校勘。斯内尔从《蛙》对欧里庇得斯的批评出发，追踪阿里斯托芬的审美标准如何经施莱格尔传至尼采，并反过来批判他们将局部判断扩大为普遍文化衰败论；他还以《美狄亚》《希波吕托斯》《伊菲革涅亚在奥利斯》分析欧里庇得斯的内在良知、道德禁制和个人道德热情。现有文学接受链Skill据此补强。详见SOURCE-AUDIT第75节。
+
+
+## 1953年英译本整体覆盖结论
+
+已通过Internet Archive完整扫描/OCR逐章定位并审读1953年Rosenmeyer英译本全部13章。译者说明确认译本以1948年德文第二版为基础，并将斯内尔亲自提交的“Human Knowledge and Divine Knowledge”手稿另增为英译本第七章。13章分别对应2011年德文第九版I、II、IV、V、VI、VII、VIII、X、XI、XII、XIV、XV、XVI章；后期德文版III、IX、XIII、XVII、XVIII章没有1953年英译本对应章节。1953年译文可支持作者早期正文审计，但不能替代1975/2011年定型版逐字核验。详见SOURCE-AUDIT第76节。
