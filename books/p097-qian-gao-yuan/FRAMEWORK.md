@@ -34,7 +34,7 @@ Gilles Deleuze et Félix Guattari, *Mille plateaux. Capitalisme et schizophréni
 - cartographie
 - décalcomanie
 
-导论还将书描述为agencement：由异质材料、日期、速度、分节线、层、领土性、逃逸线和外部连接构成。去疆域化与再疆域化相互关联，逃逸线可能被重新组织或捕获。
+导论还将书描述为agencement：由异质材料、日期、速度、分节线、层、领土性、逃逸线和外部连接构成。作者主张从功能与连接理解文本：它与什么机器连接、传递什么强度、引入并改变哪些多重性。去疆域化与再疆域化相互关联，逃逸线可能被重新组织或捕获。
 
 ## 全书方法论候选
 
