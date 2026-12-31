@@ -55,7 +55,7 @@ A. H. Coxon, *The Fragments of Parmenides: A Critical Text with Introduction, Tr
 
 ## 交叉核验版本
 
-André Laks与Glenn W. Most编译的 *Early Greek Philosophy*, Volume V: Western Greek Thinkers, Part 2（Harvard University Press, 2016），巴门尼德章节pp.1–151，采用P/D/R主题组织。Berruecos Frank 2021年对该版与DK、Coxon的文本单位、证言和编辑切分作了专门比较。当前仍以Coxon 2009作为主要希腊语批判底本，Laks–Most用于补充Doxa证言和接受史核验。
+André Laks与Glenn W. Most编译的 *Early Greek Philosophy*, Volume V: Western Greek Thinkers, Part 2（Harvard University Press, 2016），巴门尼德章节pp.1–151，采用P/D/R主题组织。Berruecos Frank 2021年对该版与DK、Coxon的文本单位、证言和编辑切分作了专门比较。当前仍以Coxon 2009作为希腊原文、校勘与传承主底本；Laks–Most用于补充Doxa证言和接受史线索，Berruecos Frank用于审查其主题切分及上下文损失风险。B8.34–41的移置说和B8.4异文已单独纳入SOURCE-AUDIT.md。
 
 
 ## 2026-12-31 第二轮文本传承复核
