@@ -654,3 +654,31 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - Google Books样读入口目前仅实际显示封面，Google Play样读范围未确认。
 - 新确认一个公开的EA无书课程序列入口，但其性质是二手教学材料。
 - 第二章英文原文的可核验边界不变：仍未取得pp.35–64连续正文；现有授权日译、作者访谈、正式书评及零散引文只能按各自证据等级使用。
+
+
+### 19. Chapter 3（pp.67–87）在线原文检索
+
+#### 19.1 作者/出版方合法公开正文
+
+- 对80,000 Hours作者许可节选、作者项目官网、Bloomsbury/Hachette书页、Google Books及EA Forum公开材料进行章节名与小节名检索。
+- 未发现作者或出版社公开发布Chapter 3连续正文。
+- 作者官方Syllabus确认Chapter 3主题为自然风险，原著范围pp.67–87，核心问题包括主要自然风险类别、风险量级估计、以人类历史/寿命估计自然灭绝风险，以及与人为风险比较。
+- 章节内部小节及页码由书商目录交叉确认：Asteroids & Comets（p.67）、Supervolcanic Eruptions（p.74）、Stellar Explosions（p.77）、Other Natural Risks（p.79）、The Total Natural Risk（p.80）。
+
+#### 19.2 可用的二手定位材料
+
+- James Aitchison个人读书笔记：https://jamesaitchison.co.uk/toby-ord-the-precipice-existential-risk-and-the-future-of-humanity-2010/
+  - 提供Chapter 3标题和“imprecise probabilities of unprecedented events”等摘要式提示；不是原文。
+- 80,000 Hours专题文章：https://80000hours.org/articles/existential-risks/
+  - 摘录/转述《The Precipice》的总体风险表，并解释Ord的存在性灾难定义；属于机构二手说明，不是Chapter 3正文。
+- 80,000 Hours作者访谈：https://80000hours.org/podcast/episodes/toby-ord-the-precipice-existential-risk-future-humanity/
+  - 作者本人解释自然风险与人为风险的相对规模、技术进步与风险结构；是作者同期访谈，不是书章正文。
+- 2023年Philo on Books读书评述：https://philoonbooks.wordpress.com/2023/11/18/the-precipice-by-tony-ord/
+  - 对小行星、彗星风险有章节摘要和转述；属于个人二手评论。
+- 其他搜索命中中的Studylib全文镜像未核实授权，排除；不引用、不打开、不下载。
+
+#### 19.3 本轮结论
+
+- Chapter 3尚未找到可确认授权的英文连续原文。
+- 已建立章节结构、页码和二手定位资料清单，但不能以摘要、访谈或搜索索引替代原著正文。
+- 英文连续正文可核验范围仍为Introduction + Chapter 1（书内pp.3–33）；Chapter 2及Chapter 3仍缺英文连续正文。
