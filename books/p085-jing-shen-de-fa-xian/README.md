@@ -273,3 +273,8 @@ Internet Archive完整OCR现已确认1953年英译本第十章“The Origin of S
 ## 第十五章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive现可读取1953年英译本第十二章“Art and Play in Callimachus”全文（约pp.264—280），后期德文版对应第十五章“Über das Spielerische bei Kallimachos”（2011年第九版pp.244—256），尚未逐字校勘。全文确认斯内尔确实把卡利马科斯的游戏性、儿童式认真、天真、自我反讽、狭路诗学和学识劳动联系起来；也显示其解释把卡利马科斯放入“后哲学时代”的历史分期，并追踪其诗学经罗马/Ovid进入文艺复兴人文主义。Ambühl、Häußler对浪漫主义投射和原诗词例的批评可直接对照作者正文。现有文学接受链Skill据此补强，不新增Skill。详见SOURCE-AUDIT第67节。
+
+
+## 第十六章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”完整OCR可读，书内页码约pp.281—307，后期德文版对应第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257—274），尚未逐字校勘。斯内尔直接论述维吉尔如何把波利比乌斯关于阿卡迪亚歌唱传统的记载与忒奥克里托斯西西里牧歌结合，创造文学阿卡迪亚；并分析维吉尔如何将现实细节改写为温柔、感伤和自我反思的田园空间，以及神祇名称如何由宗教对象转化为文学符号。作者也承认佚失希腊化诗歌可能构成中介，现存材料不足以确定全部来源。该发现将项目状态从“阿卡迪亚作者全文未取得”更新为“1953年早期英译整章可读，1944期刊版及后期德文版待校勘”。详见SOURCE-AUDIT第68节。
