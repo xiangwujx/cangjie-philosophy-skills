@@ -1,10 +1,11 @@
 ---
 name: cangjie-saito-anthropocene-capital-shorter-hours
 description: |
-  当单位以「加班换产出」为常态，你想找一条同时减耗与改善生活的实招时使用：做工时试验——选一个岗位组，减一成工时，锁住产出上限，观察能耗、差错与满意度；判据是「减时方案＋三项观察」。适用于单位管理、工厂班组、乡村合作组织、家庭分工。不适用于必须连续值守的岗位（按值守排班）。英文触发： shorter hours, lower footprint.
+  当单位以「加班换产出」为常态，你想找一条同时减耗与改善生活的实招时使用：做工时试验——选一个岗位组，减一成工时（项目试点参数），锁住产出上限，观察能耗、差错与满意度；八周周期亦为项目参数；判据是「减时方案＋三项观察」。适用于单位管理、工厂班组、乡村合作组织、家庭分工。不适用于必须连续值守的岗位（按值守排班）。英文触发： shorter hours, lower footprint.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点六；第七章
+source_chapter: 第7章「脱成長コミュニズムが世界を救う」（官方目录证据；正文待核）
 tags: [saito, work, cangjie]
+provenance: author_policy_direction_plus_project_pilot_parameters
 related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cangjie-saito-anthropocene-capital-commons-handover, cangjie-saito-anthropocene-capital-institutional-anchor]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## R — 原文 / 原著方法论资源
 
-缩短工时是三件套之一：闲生而碳降——少生产亦足生活，前提是共有与再分配到位（中译·第七章；论点六 推理）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录明确将“労働時間の短縮”列为去增长共产主义的支柱②，缩短工时属于作者方案方向。现卡的“减少一成、锁住产出、八周试验、能耗/差错/满意度三指标”均为项目试点参数，不是作者提出的执行方法。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## A1 — 原著中的应用
 
-解析稿把「缩短工时」列为方案四件套之一（二 论点六 结论）。
+本卡把作者提出的缩短工时方向转成组织试点。减时比例、试验周期和观察指标须依据岗位、安全、劳动法规及实际数据另行确定。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；目前正文证据范围见SOURCE-ACCESS.md，官方试读仅覆盖前言与第1章开头。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。中文解析稿LY.md未找到；授权全文尚未取得。
 - **蒸馏日期**：2026-12-23。
