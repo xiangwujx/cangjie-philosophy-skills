@@ -12,7 +12,7 @@ tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsche-zarathustra-past-three-sentences, cangjie-nietzsche-zarathustra-type-not-caste]
 ---
 
-# 自我立法的双检：我愿承担吗，普遍化会伤人吗
+# 自我克服与普遍化：跨作者双检
 
 ## R — 原文 / 原著方法论资源
 
