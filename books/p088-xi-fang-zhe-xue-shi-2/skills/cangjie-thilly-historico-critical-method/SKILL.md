@@ -5,6 +5,8 @@ description: |
 source_book: Frank Thilly, A History of Philosophy (H. Holt, 1914)
 source_chapter: Introduction, pp. 1–3
 method_origin: author_explicit_historico_critical_method_with_project_level_operationalization
+evidence_level: primary_text_directly_verified
+text_layer: author_original
 tags: [thilly, historico-critical, philosophy-history, cangjie]
 related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-version-anchor-audit, cangjie-thilly-history-missing-voices-audit]
 ---
