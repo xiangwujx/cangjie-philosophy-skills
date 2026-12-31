@@ -4,6 +4,7 @@ description: |
   当你抛出一个很大的相对化或包容性主张（「什么都有道理」「没有唯一答案」「各人有各人的活法」）而被人反问「那你这句话呢」时使用：先承认自指，再标明主张的层级与适用范围，把它从「一切」降为「多数情形」或「方法而非结论」；判据是「一句自指承认＋一句层级限定」。适用于讨论价值观、教育理念、管理风格、方法论表态。不适用于精确命题的逻辑检验（按逻辑）。英文触发： does the claim include itself?
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《齐物论》（内篇第二）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
