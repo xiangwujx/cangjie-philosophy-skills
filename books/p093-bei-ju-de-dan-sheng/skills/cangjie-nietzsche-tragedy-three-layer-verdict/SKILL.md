@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-three-layer-verdict
 description: |
   当一个说法里混着事实、判断与建议，你只能整体接受或整体否定时使用：拆三层——史实层（可核）、诊断层（解释力）、处方层（可否照做），各给结论；判据是「三层表＋分层结论」。适用于评估咨询报告、方案、畅销理论、经典著作。不适用于单一事实核查（按证据）。英文触发： split fact, diagnosis, prescription.
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 3 论证结构审计；7 时代边界
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§11–15、20–25；1886《自我批评的尝试》§§1–7；古典学与思想史研究
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_critical_evaluation_tool_from_text_and_history
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, evaluation, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-antidote-co-reading, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
