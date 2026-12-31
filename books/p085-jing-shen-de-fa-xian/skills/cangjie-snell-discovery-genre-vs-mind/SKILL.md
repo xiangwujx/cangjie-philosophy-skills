@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 3.2 论点六限制；4.1 模型四；7.1 四
 tags: [snell, media, cangjie]
-related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-negative-evidence-strength]
+related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-word-absence-five-check]
 ---
 
 # 体裁变了，不等于人变了
@@ -58,7 +58,7 @@ related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-disco
 
 - `cangjie-snell-discovery-action-attribution`
 - `cangjie-snell-discovery-semantic-field`
-- `cangjie-snell-discovery-negative-evidence-strength`
+- `cangjie-snell-discovery-word-absence-five-check`
 
 ## 审计信息
 
