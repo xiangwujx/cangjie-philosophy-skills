@@ -3,7 +3,7 @@ name: cangjie-strawson-individuals-removal-test-necessity
 description: |
   当有人主张某个概念或类别是识别体系不可缺少的条件时使用：构造一个替代概念框架，检验它能否完成同样的客观识别任务，再检查论证是否暗中预设了被检验的条件。适用于概念分析、制度依赖审计和理论批判。英文触发： test an alternative scheme and check for circularity.
 source_book: P. F. Strawson, Individuals (Methuen, 1959); Bernard Williams, “Strawson on Individuals,” in Problems of the Self (1973)
-source_chapter: Strawson Part I, Ch. 2 “Sounds” (pp. 59–86), Part II, Ch. 7 “Language without Particulars” (pp. 214–225); Williams, “Strawson on Individuals” (1973), especially the discussion of circularity
+source_chapter: Strawson Part I, Ch. 2 “Sounds” (pp. 59–86), Part II, Ch. 7 “Language without Particulars” (pp. 214–225); Williams, “Strawson on Individuals” (1973), pp. 107–111 (circularity discussion)
 method_origin: project_level_counterfactual_test_and_critical_audit_from_Strawson_and_Williams
 evidence_level: primary_text_preview_and_external_critique_verified
 text_layer: project_tool
