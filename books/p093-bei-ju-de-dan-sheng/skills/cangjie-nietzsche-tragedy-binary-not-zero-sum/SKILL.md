@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-binary-not-zero-sum
 description: |
   当你（或团队）陷在「要理性还是要情感／要数据还是要故事／要规范还是要活力」的对立里时使用：先承认两极各自的功能，再找第三种形态——让一极成为另一极的自我限制；判据是「两极功能表＋第三形态命名＋试行」。适用于管理争论、教育路线、产品取舍、家庭分歧。不适用于法定只能二选一的程序（按程序）。英文触发： is the binary really zero-sum?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 5 真问题二 失效处；2 纠偏
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §1（两种艺术冲动的对立、相互激发与周期性和解；项目级类比迁移）
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_analogy_from_1872_section_1
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, thinking, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-socratic-moment-check]
 ---
