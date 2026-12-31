@@ -5,7 +5,7 @@ description: |
 source_book: 庄周《庄子》
 source_chapter: 秋水篇；四·概念；八·模型②
 tags: [zhuangzi, communication, cangjie]
-related_skills: [cangjie-zhuangzi-small-big-shift, cangjie-zhuangzi-no-winner-debate, cangjie-zhuangzi-heart-fasting]
+related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-no-winner-debate, cangjie-zhuangzi-heart-fasting]
 ---
 
 # 井蛙与夏虫：先判「他能不能听」
@@ -53,7 +53,7 @@ related_skills: [cangjie-zhuangzi-small-big-shift, cangjie-zhuangzi-no-winner-de
 
 ## 相关 Skills
 
-- `cangjie-zhuangzi-small-big-shift`
+- `cangjie-zhuangzi-dependent-versus-independent`
 - `cangjie-zhuangzi-no-winner-debate`
 - `cangjie-zhuangzi-heart-fasting`
 
