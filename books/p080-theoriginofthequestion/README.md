@@ -295,3 +295,13 @@ Springer官方页面目前可核验书目信息、完整目录和部分章节摘
 
 **状态**：Hua XV, 420获得三篇二级研究的交叉引文核验；原典德文原页仍未独立取得。继续P080，不结案，不进入P081。
 
+
+## 2026-12-31 第二十三轮推进记录
+
+- 核实Hua XV正式卷册身份、编者、年代范围和出版信息：*Zur Phänomenologie der Intersubjektivität*, Dritter Teil: 1929–1935, ed. Iso Kern, Husserliana XV, 1973。
+- 检查Springer官方卷册页、图书馆/Google Books书目入口及科隆大学胡塞尔档案的Husserliana编辑原则说明。
+- 确认当前没有取得Hua XV完整德文正文或第420页；Walton 2012、2013及Szeftel 2015对Hua XV, 420的引文属于二级转引交叉核验。
+- 明确未来原典核查必须检查文本单元标题、日期、手稿来源、德文上下文和编者装置，避免把主题编排误当作胡塞尔原始篇章结构。
+- 更新FRAMEWORK.md第19节、SOURCE-AUDIT.md第39节及README.md第二十三轮记录。
+
+**状态**：Hua XV, 420的二级引文交叉核验完成；原典独立核验受文本访问限制，未完成。P080继续，不结案，不进入P081。
