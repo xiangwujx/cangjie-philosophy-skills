@@ -971,3 +971,49 @@ https://oro.open.ac.uk/61269/1/13834611.pdf
 - 所以不能写成“Boston Globe原始版全文/影像已取得”，也不能以当前搜索片段作逐字引文底本。
 
 **后续校勘优先级**：如取得ProQuest或Boston Globe官方档案，先核对同期转录的标题、署名、正文是否完整、分段、标点、删节与编辑差异；若无影像，则把同期转录作为独立文本见证，与OUP 2023版逐段比对，并显式标注其非原报影像性质。
+
+
+## 二十七、TLS档案：出版社产品说明与日本馆藏远程访问再次确认
+
+本轮直接核对Gale产品页和日本大学图书馆当前数据库目录，确认此前提出的TLS全文路径并非仅是第三方书目线索：
+
+1. Gale官方产品说明将TLS Historical Archive 1902–2019明确列为 **Primary Sources**，说明可查看原刊facsimile（纸面影像）及OCR文本；提供全文检索、按刊期浏览等功能。
+   - https://gale.com/product-catalog/primary-sources/the-times-literary-supplement-historical-archive
+2. 慶應義塾大学数据库导航：TLS Historical Archive 1902–2019，标注全校访问及远程访问；支持按标题、书名、作者/评论者、全文及日期检索，并可下载PDF纸面影像或OCR文本。
+   - https://er.lib.keio.ac.jp/dbnavi/material.php
+3. 明治大学图书馆当前在线资源目录：TLS Historical Archive 1902–2019，明确标注校外VPN/学认访问。
+   - https://www.meiji.ac.jp/library/search/e-resource.html
+4. 東洋大学图书馆目录：TLS Historical Archive 1902–2019，明确提供校内与校外登录入口。
+   - https://www.i-repository.net/il/meta_pub/G0000604seachDB_39
+5. 津田塾大学图书馆目录：TLS Historical Archive 1902–2019，标注学内/VPN。
+   - https://lib.tsuda.ac.jp/database.html
+
+这意味着三篇TLS目标文章（2010、2011、2015）均处于馆藏覆盖范围内，且数据库理论上可提供初刊纸面影像。当前阻断已从“是否存在可用历史全文数据库”收窄为“是否能通过合法机构认证实际进入数据库”。不得将公开目录页误认为已经获得订阅正文。
+
+建议在Gale中按以下检索顺序执行：
+- 先将Contributor设为Thomas Nagel；
+- 再分别限定2010-06-04、2011-08-12至2011-08-23、2015-11-18至2015-11-20；
+- 同时以评论对象/书名关键词交叉检索；
+- 先下载原刊PDF facsimile，OCR只用于检索和辅助阅读；
+- 记录刊期、页码、栏目、署名、标题、广告/版面相邻信息，再与OUP 2023收入版比对。
+
+## 二十八、第19章初刊原站地址与完整转载的证据状态
+
+第19章“ The Core of Mind and Cosmos” 的NYT原始URL已由多个同期/后续来源反复确认：
+https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
+
+本轮确认：
+- NYT原站旧博客域名在当前浏览工具中仍无法直接打开；
+- NYT Archive子域名路径也无法直接打开；
+- 3 Quarks Daily（2013-08-20）和Anthologio（2013-09-12）保存了文章全文转载，正文开头、作者署名及文章自述“这是对Mind and Cosmos中心论证的简要说明”彼此吻合；
+- OUP 2023第19章正式摘要确认该文对应书内pp.205–207，核心议题为物理科学无法单独解释主观视角及心灵现象。
+
+转载入口：
+- https://3quarksdaily.com/3quarksdaily/2013/08/the-core-of-mind-and-cosmos.html
+- https://anthologio.wordpress.com/2013/09/12/the-core-of-mind-and-cosmos/
+
+当前等级：**高可信完整转载文本，NYT原站页面未直接取得**。不得将转载标成NYT原站全文已读取；但可以用于内容分析和与OUP 2023收入版的初步校勘，最终逐字校勘仍需NYT存档或纸面/授权数据库版本。
+
+## 二十九、第4章全文搜索命中第三方上传副本的处理
+
+搜索索引命中Scribd用户上传的OUP 2023电子书副本，页面包含第4章pp.31–37 OCR文本。由于该文件为用户上传、非出版社或授权馆藏来源，不能作为正式原文底本，也不能以此证明已合法取得全文。本项目不将其纳入原文证据链。它仅提示第4章的内容检索词和页码线索；正式核验仍以OUP订阅版或TLS历史档案初刊影像为准。
