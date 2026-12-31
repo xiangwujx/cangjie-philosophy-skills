@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-no-winner-debate
 description: |
   当争论陷入「你说服不了我、我说服不了你」的僵局时使用：查三件事——有无共同标准、谁有资格裁、裁了能否执行；三者不全就停止辩论，改设一个可实践的检验或暂缓；判据是「三查记录＋一句处置」。适用于会议僵局、家庭争论、网络对线、学术分歧。不适用于必须当场合议决的事项（按程序表决）。英文触发： who is qualified to referee?
-source_book: 庄周《庄子》
-source_chapter: 齐物论篇；三·论证结构审计；五·Q1
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《齐物论》（内篇第二）
+text_layer: inner
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, argument, cangjie]
 related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-well-frog-check]
 ---
 
 # 辩不出胜负时，先查裁判资格
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 是非之辩无胜者——辩无胜；庄子以「和之以天倪，因之以曼衍」作答：让是非在自然分际上平息，不以是其所非而非其所是（齐物论篇）。
 
