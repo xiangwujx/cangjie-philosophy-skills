@@ -4,7 +4,7 @@ description: |
   当专业知识与普通人的生活经验、判断和实践脱节时，分析专家文化与日常生活的断裂，并设计不损害专业标准的重新连接方式。英文触发：reconnect expert culture with everyday praxis.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “Alternatives to the False Sublation of Culture”, English complete translation, pp. 51–52
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_practical_orientation
 tags: [habermas, lifeworld, expertise, cangjie]
 related_skills: [cangjie-habermas-modernity-three-validity-spheres, cangjie-habermas-modernity-culture-society-diagnosis]
