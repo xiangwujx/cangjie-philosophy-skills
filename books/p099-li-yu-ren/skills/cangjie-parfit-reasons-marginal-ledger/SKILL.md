@@ -5,7 +5,7 @@ description: |
 source_book: Derek Parfit, Reasons and Persons (1984)
 source_chapter: Part I, Ch. 3 §§25–31
 tags: [parfit, moral-mathematics, collective-action, cangjie]
-related_skills: [cangjie-parfit-reasons-self-interest-self-defeat, cangjie-parfit-reasons-no-victim-not-no-wrong]
+related_skills: [cangjie-parfit-reasons-self-interest-self-defeat, cangjie-parfit-reasons-identity-unbind]
 ---
 
 # 道德数学审计：别把小贡献算成零
