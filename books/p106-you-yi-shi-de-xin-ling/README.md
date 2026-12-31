@@ -6,6 +6,8 @@
 - 原著结构：导论、四部分、十章。
 - 作者方法Skill：6张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
 - 项目级理论重建工具：5项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)。
+- 本轮复核：6张卡均通过RIA++结构与内部引用检查；独立外部复核尚未完成。
+- 全文访问：已确认完整研究核验文本、作者官方导论、EBSCO机构电子书入口及日本大学馆藏路线；访问权限和版权边界见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 审计记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
 - 蒸馏日期：2026-12-31
 
