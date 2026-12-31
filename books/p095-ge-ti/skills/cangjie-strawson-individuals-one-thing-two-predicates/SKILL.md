@@ -1,66 +1,40 @@
 ---
 name: cangjie-strawson-individuals-one-thing-two-predicates
 description: |
-  当你讨论一个人（或一个组织）时，把「他的身体、行为、处境」与「他的心思、情绪、意图」当成两套东西分别解释，结果彼此打架时使用：合并到同一个对象上——身体谓词与心理谓词都归给同一个个体，再解释不一致处；判据是「一身两谓表＋不一致解释」。适用于干部评价、家庭矛盾、员工管理、自我认识。不适用于临床诊断与法律归责（按专业与法定）。英文触发： two kinds of predicates, one subject.
-source_book: 彼得·F·斯特劳森《个体》
-source_chapter: 2·1 论点五、六；4 模型二 归属条件
-tags: [strawson, practice, cangjie]
-related_skills: [cangjie-strawson-individuals-identification-first, cangjie-strawson-individuals-removal-test-necessity, cangjie-strawson-individuals-classification-not-reality]
+  当你把一个人的身体状态与心理状态解释成两个彼此独立的主体时使用：检查同一个“人”是否同时是物质谓词与心理谓词的主项，并保留两类谓词的差异。适用于哲学分析、人物理解和概念澄清；不用于临床诊断或法律归责。英文触发： one person as the subject of both M- and P-predicates.
+source_book: P. F. Strawson, Individuals: An Essay in Descriptive Metaphysics (Methuen, 1959; Routledge 2002 reprint preview)
+source_chapter: Part I, Ch. 3 “Persons” (begins p. 87; especially the analysis of M-predicates and P-predicates)
+method_origin: project_level_application_of_author_concept_of_person
+evidence_level: primary_text_chapter_structure_and_authoritative_scholarly_summaries_verified
+text_layer: project_tool
+tags: [strawson, persons, predicates, cangjie]
+related_skills: [cangjie-strawson-individuals-identification-first, cangjie-strawson-individuals-classification-not-reality, cangjie-strawson-individuals-conclusion-strength-limit]
+source_analysis: 旧解析稿未在当前Library检出；1959 Methuen版目录确认“Persons”自p.87起；M/P谓词与人格概念的论证以权威哲学百科和学术研究摘要交叉核对，未声称已逐页取得该章全文。
 ---
 
-# 同一个对象，两类谓词：别拆成两个东西
+# 一个“人”同时承受两类谓词
 
-## R — 原文 / 原著方法论资源
+## R
+斯特劳森把“人”作为一种基本殊相来分析。物质谓词（M-predicates）和心理谓词（P-predicates）都可以归属于同一个人。这个论点不把人拆成一个身体主体和一个心理主体，也不把心理谓词简单还原为物质谓词；它要求解释两类谓词如何归属于同一主体。
 
-所谓人，是这样一类东西的概念：归属于意识状态的谓词与归属于身体特征、物理状况的谓词，对这同一种类中的同一个个体都同样适用；把某种状态归于自己的条件，是能够把它归于他人（第三章第三、四节，英文本第94—102页）。
+## I
+保持主体统一，同时保留谓词类型的差异。分析心理状态时，还要说明我们如何把心理谓词用于自己和他人，而不是把心理生活封闭在私人内部。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Part I, Ch. 3 “Persons”，自p.87开始。该章讨论人的概念、物质谓词和心理谓词，以及心理谓词归属的条件。
 
-## I — 方法论骨架
+## A2
+当一份分析把一个人的身体、行为、情绪和意图拆成互不相干的“两个对象”，导致责任或解释互相冲突时使用。
 
-身体与心思，落在同一个人身上。
+## E
+1. 明确讨论的是哪一个人，避免在论证中悄悄更换主体。
+2. 分列适用于该人的物质谓词与心理谓词。
+3. 说明每个谓词的证据来源和使用条件。
+4. 检查心理谓词如何用于本人和他人，是否依赖公共可理解的行为、表达和情境。
+5. 对表面冲突，先检查时间、情境和谓词含义，再判断是否真的矛盾。
+6. 不把两类谓词压成同一类，也不把它们分配给两个独立主体。
 
-## A1 — 原著中的应用
-
-解析稿在模型二中指出机制：若「人」由「身体」与「心灵」组合而成，归属条件就无法满足；并列明常见误用——由此认为作者否认身心之间有任何区别（4 模型二）。
-
-## A2 — 触发场景
-
-评价一个干部「能力强但情绪不稳」；孩子说头疼却查不出病；员工说没事但效率下滑；自己「知道该做却做不动」。
-
-## E — 可执行步骤
-
-1. 写下关于该对象的两种描述（身体的、心理的）
-2. 合并主语：确认说的是同一个个体
-3. 画两列：身体/行为事实，心理/意图陈述
-4. 找不一致处（说与做相反）
-5. 为一个不一致给两种解释（状态、处境）
-6. 选一个可验证的动作去区分
-
-**预期产出**：两列描述、不一致点、两种解释、验证动作。
-
-**判停条件**：临床诊断（精神科、神经科）与法律归责（责任能力），按专业判断与法定程序。
-
-## B — 边界
-
-这不是否认身心有别：解析稿明示作者并未把此当作无须讨论的定论，还讨论了脱离身体的情形（4 模型二 边界；2·3 需修正）。
-
-### 使用纪律
-
-- R 段为解析稿对 第三章 的转述。
-- 须先合并主语。
-- 解释须可验证。
-
-## 相关 Skills
-
-- `cangjie-strawson-individuals-identification-first`
-- `cangjie-strawson-individuals-removal-test-necessity`
-- `cangjie-strawson-individuals-classification-not-reality`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·F·斯特劳森《个体》（解析稿：彼得·F·斯特劳森《个体》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- “同一个人是两类谓词的主项”不等于心灵与身体没有差异。
+- 本卡是概念分析工具，不是心理测量或临床诊断。
+- 不可仅凭心理谓词推断法律责任；法律归责须按相应规则和证据。
