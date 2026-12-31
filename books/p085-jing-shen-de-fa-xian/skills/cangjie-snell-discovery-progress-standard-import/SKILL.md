@@ -4,7 +4,7 @@ description: |
   当你要评价一个阶段、一种做法或一个人「不成熟／落后」时使用：先查评价标准来自哪里（哪套现代观念、哪一行规矩），再看材料本身只显示差异还是真有高下；判据是「标准来源＋一句重估」。适用于评发展阶段、评他人水平、读进步史、跨文化比较。不适用于有明确技术指标的评估（按指标）。英文触发： whose yardstick says mature?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 7.1 三；2.2 理论革新边界
+source_analysis_section: 7.1 三；2.2 理论革新边界
 tags: [snell, judgement, cangjie]
 related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-same-corpus-two-readings, cangjie-snell-discovery-elite-corpus-bias]
 ---
