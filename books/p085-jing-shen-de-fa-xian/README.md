@@ -81,3 +81,10 @@ Noga Mishliborsky 2024年专著直接引述斯内尔1974年后记（第九版/�
 ## 1974年后记方法论自述的归并
 
 1974年后记关于“词义发展可揭示思想变化与新知识，精确问题可以对此作出贡献”的方法论自述，已并入第一章历时语义分析卡 `cangjie-snell-discovery-semantic-field`。它是对同一方法的目标和认识论意义的补充，不构成另一项独立Skill。原独立卡 `cangjie-snell-reconstruct-intellectual-discovery` 已删除；卡片总数由19调整为18。
+
+
+## 第四章候选方法线索：佚失颂歌重建
+
+1953年英译本第四章“Pindar's Hymn to Zeus”（pp. 71–89）讨论品达佚失的第一首颂歌。现有二级材料显示，Snell利用阿里斯提德保存的引文和残篇重建诗歌内容；但该诗究竟应称为《宙斯颂》还是《阿波罗颂》存在实质争论。Gkourogiannis 1999年博士论文转述Snell的论证；D’Alessio 2009提出阿波罗颂解释，Wein 2022年论文倾向其说，Angeli Bernardini 2009则继续支持宙斯颂解释。
+
+本轮不新增Skill。完整章节正文尚未取得，不能把二级研究者的重建步骤直接归为Snell方法；该候选方法及竞争解释已记录于 `SOURCE-AUDIT.md` 第26节。
