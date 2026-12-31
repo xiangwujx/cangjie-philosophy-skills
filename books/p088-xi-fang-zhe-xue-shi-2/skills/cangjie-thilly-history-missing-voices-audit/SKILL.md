@@ -5,9 +5,11 @@ description: |
 source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 五·5.3 最脆弱；七·7.1；七·7.3
 method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+evidence_level: project_level_critical_tool_based_on_primary_text
+text_layer: project_tool
 source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, critique, cangjie]
-related_skills: [cangjie-thilly-history-map-not-judge, cangjie-thilly-history-two-narrators-compare, cangjie-thilly-history-map-not-judge]
+related_skills: [cangjie-thilly-history-map-not-judge, cangjie-thilly-history-two-narrators-compare]
 ---
 
 # 以缺席为线索：谁不在场，为什么
