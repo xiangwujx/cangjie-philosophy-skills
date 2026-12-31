@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-commons-handover, cangjie-sa
 
 讲道理推不动，就把账算给受损的人看。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）将气候正义与全球南方、资源争夺、土地掠夺联系起来；本卡的受损群体定位、联合行动和动员评估流程仍是项目操作化。
 ## A1 — 原著中的应用
 
 本卡把第8章气候正义与全球南方的议题转化为项目动员设计。具体动员对象、诉求与行动方式需由当地受影响群体决定，不能从目录标题直接推出统一策略。
