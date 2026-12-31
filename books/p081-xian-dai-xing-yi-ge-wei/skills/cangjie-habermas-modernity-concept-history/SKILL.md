@@ -4,7 +4,7 @@ description: |
   当“现代”“现代性”“现代主义”“后现代”被混作同一概念时，追溯它们在具体历史语境中的形成和转义，区分时代自我理解、文化风格与现代性方案。英文触发：reconstruct the historical meaning of modernity.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “The Old and the New”, English complete translation, pp. 39–40
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_conceptual_analysis
 tags: [habermas, modernity, concept-history, cangjie]
 related_skills: [cangjie-habermas-modernity-three-validity-spheres, cangjie-habermas-modernity-source-claim-scope]
