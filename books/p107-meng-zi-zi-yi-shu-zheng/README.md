@@ -4,6 +4,7 @@
 - 原著：戴震《孟子字义疏证》三卷；1777年前后定稿，乾隆四十二年至四十四年（1777—1779）曲阜孔继涵微波榭《戴氏遗书》刻本为本书初刻本。
 - 原文：Ctext《戴氏遗书》微波榭刻本OCR及图像入口、1982年中华书局校点本借阅入口、2016年北京大学《儒藏》版本说明和三卷全文转录，见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 作者方法Skill：5张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 本轮复核：5张卡均通过RIA++结构、完成标准、反例和内部引用检查；独立外部复核尚未完成。
 - 项目级工具：3项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)。
 - 审计记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
 - 蒸馏日期：2026-12-31
