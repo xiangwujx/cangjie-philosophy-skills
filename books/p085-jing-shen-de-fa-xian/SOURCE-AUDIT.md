@@ -711,3 +711,33 @@ Ambühl 2007年pp.375–378指出，斯内尔的“新知性的天真”与席�
 本章应分开四层：①卡利马科斯现存原诗及其残缺状况；②斯内尔对词汇和诗学的解释；③斯内尔借用的席勒、赫尔德及浪漫主义美学前提；④Ambühl、Häußler等后世研究的反驳。可确认斯内尔确实提出了儿童性/游戏性诗学解释，但其关键词汇链和强结论并未由现存原诗充分支撑；“儿童天然具有诗歌创造力”也不能直接归给古代卡利马科斯。该案例补强现有文学接受链Skill中的“反向追踪解释者理论来源”与“翻译差异校验”，不新增Skill，也不把Ambühl的批评方法归为斯内尔方法。
 
 来源：Bruno Snell, “Über das Spielerische bei Kallimachos,” in *Die Entdeckung des Geistes*, 2nd ed. (1948), pp.258–263, esp. p.259 (as cited by Ambühl); 3rd ed. (1955), pp.353–370, esp. p.361 (as cited by Häußler); 4th ed. (1975), pp.244–256, esp. p.249; 9th ed. (2011), ch. XV, pp.244–256; *The Discovery of the Mind*, trans. T. G. Rosenmeyer (1953), ch. XII, “Art and Play in Callimachus,” pp.264–280 (eNotes excerpt); Reinhard Häußler, “Der Frieden des Alkidamas,” *Collectanea Philologica* 3 (1999), n.94; Annemarie Ambühl, “Children as Poets – Poets as Children? Romantic Constructions of Childhood and Hellenistic Poetry,” in *Constructions of Childhood in Ancient Greece and Italy*, Hesperia Supplement 41 (2007), pp.373–383, esp. pp.374–381; Elizabeth Torresson, *The Curious Case of Erysichthon* (PhD diss., University of Minnesota, 2019), pp.2–4.
+
+
+## 55. 第十七章“理论与实践”：1951年就职演说的独立文本与跨文化判断来源
+
+### 1. 先区分两份文本
+
+汉堡大学校长就职演说《Theorie und Praxis im Denken des Abendlandes》于1951年11月14日发表，独立出版为 *Hamburger Universitätsreden* 13，34页。汉堡大学校长演说在线书目将其列为1951年布鲁诺·斯内尔演说，并提供PDF入口；SLUB Dresden目录也确认作者、出版地、年份、34页。它与《精神的发现》2011年第九版第十七章“Theorie und Praxis”（pp.275–282；1955年第三版对应pp.401–411）属于相关但须分开核验的文本。现有证据不足以认定两者逐字相同，不能用1951年演说替代第十七章正文。
+
+### 2. 1951年演说中可定位的作者原文转引
+
+Mishliborsky 2024年专著第383页（第3.3.2节及注释386–390）逐字转引斯内尔1951年演说第8页：
+
+- “Der Gegensatz Theorie-Praxis [wird] von vornherein aktuell bei dem Ansatz, den die Griechen für die Philosophie gefunden haben.” 斯内尔认为，理论与实践的对立从希腊人创立哲学的起点便已成为核心问题。
+- 斯内尔称，约公元前500年，希腊、印度、中国三个相距遥远的地区独立出现了后来被称为哲学家的思想者。
+- 紧接着，他明确说明自己关于东方的知识来自二手材料：“obwohl ich das, was ich über den Osten weiß, aus zweiter Hand nehmen muß”，并指出这“第二手”材料来自其博士导师Georg Misch。
+- 随后斯内尔作出判断：“Jedenfalls ist es offenbar weder in China noch in Indien zu der scharfen Antithese von Theorie und Praxis gekommen.” 即他认为中国和印度没有出现希腊式尖锐的理论/实践对立。
+
+这组引文使第十七章既有的“跨文化证据来源等级”判断更具体：斯内尔自己承认，对中国、印度的比较不是建立在直接阅读原始文本之上，而是依赖Georg Misch的二手传授。该判断不能与他对希腊古典文本的语文学分析等量齐观。还须注意，Mishliborsky在此讨论的是1951年演说，并非2011年第九版第十七章的直接全文转录。
+
+### 3. 理论—实践关系与大学公共责任
+
+Mishliborsky 2024年pp.35–36另直接转引同一1951年演说：第5页谈研究者承担科学研究与知识生产，同时也应服务公共利益；第30页反对研究者把自己隔绝于时代和政治生活之外，并主张培养学生的政治意识；第7页和第31页分别出现“象牙塔”与“魔法岛屿”的意象。Mishliborsky据此解释，斯内尔把大学学者的理论工作与实践职责联系起来：理论研究应关注专业领域中的一般问题，避免过度狭窄的专业化；实践职责则包括大学管理、教学和公共责任。
+
+这部分是斯内尔对研究者/大学公共角色的自我定位，不应直接等同于《精神的发现》第十七章对西方思想史中理论与实践关系的历时叙述。它可作为理解作者立场的旁证，但不能替代第十七章的古代史论证。
+
+### 4. 审计结论
+
+第十七章的现有二级研究证据现在可分为：①Loukidelis对2011年第九版第十七章pp.275–282的直接引文和论证概述；②Mishliborsky对1951年独立演说第8页及其他页码的作者原文逐字转引；③斯内尔明确承认中国、印度判断来自Georg Misch二手材料。三者不可混成同一文本，也不能把1951年演说的公共知识分子论述全部归入第十七章。项目不新增Skill；完整第十七章仍未取得。
+
+来源：Bruno Snell, *Theorie und Praxis im Denken des Abendlandes* (Hamburg: Selbstverlag der Universität Hamburg, 1951), 34 pp., esp. pp.5, 7–8, 30–31; Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), pp.35–36 and p.383, notes 386–390; Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” pp.177–179; *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.401–411; 9th ed. (2011), ch. XVII, pp.275–282. Bibliographic confirmation: Universität Hamburg, “Rektoratsreden im 19. und 20. Jahrhundert,” entry for Bruno Snell, 14 November 1951; SLUB Dresden catalogue, *Theorie und Praxis im Denken des Abendlandes*, 1951, 34 pp.
