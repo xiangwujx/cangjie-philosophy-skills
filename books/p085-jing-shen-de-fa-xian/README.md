@@ -328,3 +328,10 @@ De Gruyter现有1944年原论文的官方单篇页面，确认作者、原刊卷
 ## 第三章原始发表与数字获取路径补记
 
 后期德文第三章“Die Welt der Götter bei Hesiod”原为斯内尔1952年9月在Fondation Hardt首届研讨会的报告，1954年收入 *La notion du divin depuis Homère jusqu'à Platon*（Entretiens, tome I），篇章页码97—117；2011年第九版列为第三章pp.45—55。Fondation Hardt官网确认该系列已由瑞士国家图书馆数字化，可经e-periodica和E-Helvetica Access访问；当前检索工具无法打开1954年卷的具体扫描，E-Helvetica返回访问拒绝，故正文尚未取得。另发现Willem den Boer 1980年对该报告的批评，指出Snell可能以“神话到逻各斯”的理性进步框架弱化赫西俄德《工作与时日》的魔法性实践和乡村禁忌。详见SOURCE-AUDIT第78节。
+
+
+## 第九章原始发表文本与二级批评新增
+
+已确认第九章早期独立论文原题为“以荷马为中心的希腊历史意识起源”（“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”），1952年收入 *Varia Variorum. Festgabe für Karl Reinhardt*，pp.2—12；1955年第三版收入《精神的发现》时为修订文本，pp.203—217。1953年英译本未收入该文。Mertens 1953年书评确认论文题名、页码及其从荷马延伸至希罗多德的研究范围。
+
+新增Liebermann 2025年全文批评：Snell“神话性、非历史性过去”概念主要解释荷马歌者与特洛伊传说之间的时间距离，不能自动概括《伊利亚特》内部的时间关系；《伊利亚特》第九卷墨勒阿革洛斯与阿基琉斯故事互相解释，《奥德赛》则更明显呈现个人经历和时间序列。项目据此细化第九章审计矩阵，暂不新增Skill。1952年原论文和1955年修订章全文仍未取得。详见SOURCE-AUDIT第79节。
