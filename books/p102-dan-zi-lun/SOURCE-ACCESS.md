@@ -75,3 +75,26 @@
 2. 对§§1—90的核心论证回看Harvard手稿影像及Boutroux 1881版。
 3. 区分莱布尼茨的本体论命题、由命题构成的论证方法和项目级迁移工具。
 4. 特别核查：单纯实体与复合物、无窗、知觉/欲求、不可分辨者同一、充足理由、前定和谐、自然自动机、自然王国与恩典王国。
+
+
+## 本轮补充核验：Boutroux文本与关键异文（2026-12-31）
+
+### Boutroux 1881初版 / 1892第三版的可读文本
+
+- Wikisource现存数字化底本为Émile Boutroux编校的 *La Monadologie*，Delagrave 1892年第三版，作品正文页码141—192；页面注明初版出版于1881年，并提供法国国家图书馆（BnF）馆藏影印本。
+- 作品正文入口：https://fr.wikisource.org/wiki/Monadologie_%28Boutroux%2C_1892%29/La_Monadologie
+- 影印本书目页：https://fr.wikisource.org/wiki/Livre:Boutroux_-_La_Monadologie.djvu
+- UQAM的电子版说明其数字文本取自1978年Delagrave重印本，正文对应Boutroux版第141—192页，但未收入Boutroux的“éclaircissements”注释；因此它可辅助阅读，不宜替代1892年影印本核对。
+- 1892年版属于Boutroux校订传统的第三版，不应将其简单标成未经变化的1881年初版。
+
+### 两处早期稿本补文的版本处理
+
+1. **§42之后**：Gerhardt 1885在§42脚注记录早期修订稿中的句子：*Cette imperfection originale des creatures se remarque dans l'inertie naturelle des corps.* Boutroux 1892则将其直接收入§42正文。Boutroux的第45号注释解释：此句见于第一份抄本而第二份抄本没有；他认为第一份抄本似乎在第二份完成后仍经莱布尼茨修订、增补，因此主张将其纳入定本。
+2. **§54之后**：Gerhardt 1885在§54脚注记录另一补文：*Ainsi il n'y a rien d'arbitraire entierement.* Boutroux 1892的§54正文没有收入这句话；该版正文由§54直接进入§55。现有证据只支持“Gerhardt记录为第一份经修订抄本的附加句，Boutroux 1892正文未采纳”，尚不足以据此断言其最终稿地位。
+3. 两句均应标注为**早期稿本异文/编辑处理差异**，不得不加说明地并入Gerhardt 90节工作底本，也不得把Boutroux的编者取舍直接说成莱布尼茨最终定稿的唯一文本。
+
+### 汉诺威数字化影像的进一步边界
+
+- 官方LH IV,1目录可检索到LH 4,1,1a（1714）记录，但当前公开目录结果未提供可直接打开的该条数字化影像链接。
+- 相邻条目LH 4,1,1b有独立的GWLB数字化对象（26叶），但不能把1b的影像误认作1a或《单子论》手稿。
+- 因此，本轮仍只确认《单子论》手稿档案签名及首页影像线索；没有取得整份LH 4,1,1a逐叶扫描件。
