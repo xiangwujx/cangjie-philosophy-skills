@@ -75,3 +75,18 @@ related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-d
 - **V2 可执行性**：覆盖叙事线、终点、尺度、中介证据、替代路线和结论限定。
 - **V3 边界审查**：区分历史描述、因果解释与价值排序。
 - **方法来源**：项目级工具；不得标注为作者原著方法。
+
+
+## 第十四章作者正文补证：历史特殊性与欧洲普遍遗产叙事并存
+
+1953年英译本第十一章“The Discovery of Humanitas, and Our Attitude Toward the Greeks”（pp.246–263）现已取得完整OCR；后期德文版对应第十四章（2011年第九版pp.231–243），尚未逐字校勘。
+
+斯内尔在本章明确反对把古典作品视为永恒完美、超越历史的标准。他强调伟大作品深刻带有其时代精神，语言、艺术和诗歌保存着现代人感到陌生的历史根源。这为“作者是否意识到历史相对性”提供了直接反证，不能再把斯内尔简单描述为无视历史差异的古典主义者。
+
+但斯内尔同时把希腊关于真理、美和正义的发现描述为欧洲文化持续继承的遗产，并将古希腊社会的philanthropia、人类尊严和雅典精英生活联系起来。因此仍须审查：
+- 古代材料的历史特殊性如何被转化为欧洲普遍遗产；
+- 作者是否将雅典精英文化误作整个古希腊社会的代表；
+- 对“人道/人文”的现代规范性评价是否被反向投射到古代词语；
+- 历史化解释与欧洲文化谱系是否存在张力。
+
+本章的双向证据用于丰富本卡的项目级审查，不意味着斯内尔已解决欧洲中心主义或目的论问题。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.11, pp.246–263; Internet Archive full OCR, item discoveryofmindg00sneluoft. See SOURCE-AUDIT §69.
