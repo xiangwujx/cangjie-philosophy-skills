@@ -56,3 +56,16 @@ Gottlob Frege, *Begriffsschrift, eine der arithmetischen nachgebildete Formelspr
 ## 核验结论
 
 **原著取得：完成。** 原版德文扫描可完整访问；不需要以译本或二手摘要替代原文。公式图形的逐页校对仍须在涉及具体符号时按页进行。
+
+
+## 本轮补充：全文OCR与目录复核
+
+- Google Books 1879年版完整阅读：https://books.google.com/books?id=LnYqeYFftFwC
+- Google Play Books 免费阅读入口：https://play.google.com/store/books/details/Gottlob_Frege_Begriffsschrift_eine_der_arithmetisc?id=LnYqeYFftFwC
+- Google Books记录标注Louis Nebert、1879年、88页，并提供全文OCR检索。
+- 哥廷根PDF可抽取约2,228行文本，目录确认三部分、§§1—31：
+  - I. Erklärung der Bezeichnungen，§§1–12；
+  - II. Darstellung und Ableitung einiger Urtheile des reinen Denkens，§§13–22；
+  - III. Einiges aus einer allgemeinen Reihenlehre，§§23–31。
+- 第三部分并非附录，而是原著正文；§§23–31讨论一般序列理论、继承关系、序列中的后继、以x开始的f-序列归属，以及程序唯一性。
+- 本轮实际读取了序言及第三部分目录与关键段落；公式的视觉结构仍以原版PDF页图像为准。
