@@ -961,3 +961,34 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 作者官网提供其研究成果索引，但不是《The Precipice》的完整参考文献表。
 - 本轮没有取得Notes或Bibliography连续正文，也没有取得附录A、B、C、D、E、G的授权连续正文。
 - 当前可确认的英文原著连续正文仍为Introduction + Chapter 1（书内pp.3–33）；Appendix F机构转载、作者访谈、作者官网研究索引均不改变这一边界。
+
+
+### 29. 最终检索与结案决定（2026-12-31）
+
+#### 29.1 最后一轮互联网检索
+
+最后一轮再次检索作者/出版社公开样章、Google Books/Google Play/OverDrive样读、作者官网及80,000 Hours转载：
+- Hachette官方书页仍只提供书目信息和购买格式，未见第二章至第八章或附录/注释公开正文：https://www.hachettebookgroup.com/titles/toby-ord/the-precipice/9780316484893/
+- OverDrive提供“Read a Sample”入口，但页面没有展示样读页数和正文范围，不能确认其覆盖任何此前未取得章节：https://www.overdrive.com/media/4839360/the-precipice
+- Google Play显示“Free sample”，但无法确认样读范围；不能作为章节可读证据：https://play.google.com/store/books/details/The_Precipice_Existential_Risk_and_the_Future_of_H?hl=en&id=3aSiDwAAQBAJ
+- 作者官网书籍页只有书籍介绍及外部购书入口：https://www.tobyord.com/book
+- 80,000 Hours仍可确认导论和第一章PDF节选；未发现其公开托管其余连续章节。
+- 公开搜索出现的第三方整书/整章镜像授权链仍无法确认，按既定证据标准排除。
+
+#### 29.2 最终可得性结论
+
+- 可确认授权、可连续核验的英文原著正文：Introduction + Chapter 1，书内pp.3–33。
+- Appendix F：80,000 Hours明确声明转载自原书附录的政策与研究建议，可作为机构转载内容核验，但不等同原书版面和完整附录。
+- Chapter 2–8、Appendices A–E/G、Notes及Bibliography：未取得可确认授权的连续英文原文。
+- 作者访谈、作者课程大纲、经作者许可的第二章日译、学术书评、课程导读、零散引文及作者论文均按各自来源类型保留，不得替代未取得的英文原著正文。
+
+#### 29.3 结案状态
+
+用户于2026-12-31明确指示：“再找不到就了结，进入下一本。”
+最后一轮互联网检索没有找到新的、可确认授权的英文连续原著正文。故P108按“原著在线可得性受限”结案，停止继续搜索，不再转向邮件、馆藏、到馆阅览或购买。
+
+结案不等于全书原著审计通过：
+- 两张有效作者Skill保留，适用范围限于已核实的一手材料；
+- 原有解析稿审计、数字纠错、12张旧卡清理及项目工具整理均保留；
+- 全书逐章原著验收标记为“未完成/受原文获取限制”，不得统计为完整原著审计完成；
+- 后续若用户另行提供可合法使用的原著文本，可重新开启相应章节核验。
