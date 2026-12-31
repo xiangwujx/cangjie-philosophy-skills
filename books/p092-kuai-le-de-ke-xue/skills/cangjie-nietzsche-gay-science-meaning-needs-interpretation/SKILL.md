@@ -5,6 +5,8 @@ description: |
 source_book: 项目级解释工具；以Nietzsche, Die fröhliche Wissenschaft为文本参照
 source_chapter: Zweites Buch §§107、299、301；Fünftes Buch §374
 method_origin: project_level_interpretive_tool
+evidence_level: project_level_interpretive_tool_from_textual_analysis
+text_layer: project_tool
 tags: [nietzsche, interpretation, meaning, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-perspective-with-boundary, cangjie-nietzsche-gay-science-aphoristic-slow-reading, cangjie-nietzsche-gay-science-value-crisis-revaluation]
 ---
