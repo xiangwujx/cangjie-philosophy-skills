@@ -5,7 +5,7 @@ description: |
 source_book: Derek Parfit, Reasons and Persons (1984)
 source_chapter: Part IV, Chs. 17–19
 tags: [parfit, population-ethics, repugnant-conclusion, cangjie]
-related_skills: [cangjie-parfit-reasons-identity-unbind, cangjie-parfit-reasons-axiom-backtest]
+related_skills: [cangjie-parfit-reasons-identity-unbind]
 ---
 
 # 人口伦理原则审查：数量、质量与总量的冲突
