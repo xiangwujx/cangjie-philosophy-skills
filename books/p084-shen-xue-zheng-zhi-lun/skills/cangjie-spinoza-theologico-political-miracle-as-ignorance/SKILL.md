@@ -1,66 +1,53 @@
 ---
 name: cangjie-spinoza-theologico-political-miracle-as-ignorance
 description: |
-  当一件事被说成奇迹、超自然、灵验，或反过来被你判为「不可能」时使用：把它改写为「某机制下的异常表现」，列出可能机制与可查证据，把判断从信与不信改成查与不查；判据是「一句改写＋三条待查机制」。适用于辨别「神效」宣传、面对罕见现象、处理自己的震惊反应。不适用于已确证的自然规律违反主张（按证据存疑）。英文触发： wonder is unfinished explanation.
-source_book: 巴鲁赫·斯宾诺莎《神学政治论》
-source_chapter: Ch.4；Ch.6；二·2.3
-tags: [spinoza, explanation, cangjie]
-related_skills: [cangjie-spinoza-theologico-political-superstition-diagnosis, cangjie-spinoza-theologico-political-internal-evidence-authorship, cangjie-spinoza-theologico-political-domain-separation]
+  当某事件被称为“神迹”或“违反自然规律”时使用：先澄清神迹的定义，再判断它是超出当前理解，还是被声称违反自然秩序；回到自然法则和因果链解释，未知时暂停判断；判据是「神迹定义＋自然秩序检验＋原因边界」。适用于异常事件、宗教解释和科学传播。不适用于把暂时无法解释的事件直接归为某个已知机制。英文触发：analyze miracles without suspending natural law.
+source_book: Baruch Spinoza, Tractatus theologico-politicus
+source_chapter: Cap. VI
+method_origin: author_text_derived_with_project_operationalization
+tags: [spinoza, miracle, natural-law, causality]
+related_skills: [cangjie-spinoza-theologico-political-superstition-diagnosis, cangjie-spinoza-theologico-political-desanctify-by-history]
 ---
 
-# 「不可思议」只是「机制未明」
+# 神迹解释：区分超出理解与违反自然
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-神迹并非对自然法则的违反（自然法则不可违反），而是人类因无知而将不常见的自然现象误认为超自然干预；天命即自然必然性（Ch.4；Ch.6）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第六章论证，自然法则是固定且不可变的；神迹若被定义为违反或中断自然秩序，就与自然本身及神的永恒秩序相冲突。若“神迹”只是指超出人类理解或被认为超出理解的事件，那么它说明的是人的认识边界，不是自然法则被取消。
 
 ## I — 方法论骨架
 
-把「神了」换成「哪一步还没查清」。
+先澄清“神迹”一词的含义，再区分自然事件与人的无知，不用未知原因证明超自然干预。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证
 
-解析稿把「预言与神迹的自然主义解释」列为认知贡献：二者均服从自然法则的必然性，从而消解超自然范畴的认识论地位（二·2.3）。
+第六章指出，自然法则并非神可以随意暂停的外部规则；自然秩序本身表达神的力量。把无法解释的事件归于神的特殊意志，往往只是承认自己不知道其自然原因。
 
 ## A2 — 触发场景
 
-亲友转来「神效」偏方；遇到罕见天象或巧合；听到「某人一夜暴富」；自己被某现象震住。
+某事件被解释为神迹、天意或自然法则的例外；传播者以“科学解释不了”作为超自然结论的证据。
 
 ## E — 可执行步骤
 
-1. 原样写下那个「奇迹」说法
-2. 改写成「在某机制下的异常表现」
-3. 列三条可能机制（物理、心理、统计、人为）
-4. 为每条写一个可查证据
-5. 查：哪些证据现在能取，哪些取不到
-6. 给结论：可解释（附机制）／暂不可解释（挂起，不判超自然）
+1. 记录事件本身及其可核验事实。
+2. 明确“神迹”在该论证中指超出理解，还是声称违反自然法则。
+3. 列出已知自然规律、可能的自然原因和当前证据。
+4. 检查所谓例外是否来自测量误差、信息缺失、罕见条件或错误的规律理解。
+5. 若自然原因尚不清楚，标记为未知，不把未知本身当作超自然证据。
+6. 区分事件解释与宗教意义判断，避免把两者混成一个结论。
 
-**预期产出**：说法、改写句、三条机制、证据可查性、结论。
+**预期产出**：事件记录、神迹定义、自然规律、候选原因、未知项和结论边界。
 
-**判停条件**：有人以「奇迹」主张违反已确证自然规律并据此收费或劝人停药，按证据与规程处理，不作悬置。
+**判停条件**：现有证据无法确定自然原因时，结论停在“尚未解释”，不虚构具体机制。
 
 ## B — 边界
 
-不轻断也不轻信：解析稿指出斯宾诺莎的理性乐观有时代局限；故本卡允许「暂不可解释」的挂起状态（八·2）。
+- 斯宾诺莎的结论是形而上学和神学论证，不等于每个具体异常事件都已有科学解释。
+- “自然法则不可被神迹打破”不意味着人类已知自然规律完整。
+- 不得把“尚无解释”偷换成“已证明某种自然机制”。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 Ch.4、Ch.6 的转述。
-- 三条机制都要写。
-- 允许挂起。
-
-## 相关 Skills
-
-- `cangjie-spinoza-theologico-political-superstition-diagnosis`
-- `cangjie-spinoza-theologico-political-internal-evidence-authorship`
-- `cangjie-spinoza-theologico-political-domain-separation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：巴鲁赫·斯宾诺莎《神学政治论》（解析稿：巴鲁赫·斯宾诺莎《神学政治论》.md）
-- **蒸馏日期**：2026-12-23。
+- 必须先定义神迹。
+- 必须区分未知与违反自然。
+- 不得以无知作为超自然结论的证据。
