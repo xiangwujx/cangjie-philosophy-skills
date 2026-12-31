@@ -126,3 +126,31 @@ https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-013/html
 5. 不把后期Kuhn术语或二手研究者的解释倒灌为1977年原文主张。
 6. 现有12张Skill先逐卡核验；来源不足的操作步骤标为项目级迁移，不机械删除。
 7. 不追索与现有Skill无关、且无法获得实质进展的馆藏线索；若全球合法数字途径无新进展，记录证据边界后继续完成可核验部分。
+
+
+### 第1章：历史学与科学哲学的关系
+
+De Gruyter正式章节页：
+https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-002/html
+
+正式页码：pp.3–20。原文为1968年Isenberg Lecture，1976年修订。可读辅助文本显示，Kuhn区分历史叙事与哲学普遍概括的不同目标，反对将两个学科合并，但主张建立新的跨学科对话。历史材料能为哲学提出问题和洞见，不只是给既有哲学立场提供例子。
+
+### 第10章：思想实验的功能
+
+De Gruyter正式章节页：
+https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-011/html
+
+正式页码：pp.240–265。初刊为Kuhn, “A Function for Thought Experiments,” in *L'aventure de la science, Mélanges Alexandre Koyré* (Paris: Hermann, 1964), vol.2, pp.307–334。
+
+可读辅助文本显示，Kuhn分析伽利略关于运动和速度的思想实验，认为一类有效思想实验在熟悉情境中沿用既有概念的正常用法，推导出意外冲突，使原本模糊的概念/经验错配变得清楚，推动概念重构。思想实验不能任意构造陌生或无关情境；它揭示的冲突必须与自然经验和理论实践相关。该章已据此提炼独立Skill。
+
+### 第13章：客观性、价值判断与理论选择
+
+De Gruyter正式章节页：
+https://www.degruyterbrill.com/document/doi/10.7208/9780226217239-014/html
+
+正式页码：pp.320–339。作者在文中列出五项常见理论评价价值：accuracy、consistency、scope、simplicity、fruitfulness。作者强调各标准存在模糊性、具体应用可能有合理分歧，标准之间也会冲突；共享价值不足以形成决定每个人选择的算法。该章已据此新增“理论选择价值审查”Skill。
+
+### 第12章补充：范例与相似性识别
+
+除disciplinary matrix三个核心要素外，第12章pp.303–307进一步说明，学生可能读懂教科书却仍无法解决新问题，因为尚未学会把新问题看作与既有范例相似；相似性识别在许多情况下先于能够明确陈述判断标准。这是“范例训练”Skill的直接依据。
