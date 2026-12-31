@@ -3,7 +3,7 @@ name: cangjie-spinoza-ethics-virtue-as-power
 description: |
   当你需要判断一种行动是否体现人的德性时使用：考察它是否来自人的充分认识和行动能力，是否有助于保存并发展人的现实力量；同时区分力量与支配、德性与单纯成功。判据是「行动原因＋能力效果＋共同利益检查」。适用于个人行动、组织决策和伦理分析。不适用于把强制力、财富或胜利直接当作德性。英文触发：evaluate virtue as human power, not domination.
 source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
-source_chapter: Part III, Prop. 6–7; Part IV, Def. 8; Prop. 18 Schol., 20, 24, 35–37
+source_chapter: Part III, Prop. 6–7; Part IV, Def. 8; Prop. 18 Schol., 20, 24, 35–37; Part V, Prop. 42
 method_origin: author_text_derived_with_project_operationalization
 tags: [spinoza, virtue, power, ethics, cangjie]
 related_skills: [cangjie-spinoza-ethics-good-evil-relational, cangjie-spinoza-ethics-conatus-audit, cangjie-spinoza-ethics-is-ought-gap]
@@ -13,7 +13,7 @@ related_skills: [cangjie-spinoza-ethics-good-evil-relational, cangjie-spinoza-et
 
 ## R — 原著依据
 
-第四部分定义8规定，德性与力量同义；就人而言，德性是人的本质或自然在其能够依自身自然法则产生某些效果时的力量。命题20指出，一个人越努力并且越能够保存自身存在，就越有德性。第三部分命题6–7把这一论证建立在conatus之上。第四部分命题35–37进一步讨论理性的人之间的自然一致与共同利益。
+第四部分定义8规定，德性与力量同义；就人而言，德性是人的本质或自然在其能够依自身自然法则产生某些效果时的力量。命题20指出，一个人越努力并且越能够保存自身存在，就越有德性。第三部分命题6–7把这一论证建立在conatus之上。第四部分命题35–37进一步讨论理性的人之间的自然一致与共同利益；第五部分命题42以幸福就是德性本身收束全书的实践方向。
 
 ## I — 方法论骨架
 
