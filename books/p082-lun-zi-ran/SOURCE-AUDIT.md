@@ -213,3 +213,22 @@ Coxon导论估计约150行现存；Laks–Most导论称161行到达我们手中�
 ### 11.5 主要二级来源
 
 Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most. Nota crítica de *Early Greek Philosophy*, vol. 5, parte 2, cap. 19”, *Diánoia* 66, no.87 (2021–2022), DOI: 10.22201/iifs.18704913e.2021.87.1839.
+
+
+### 11.5 B8.34–41的传世位置与移置说
+
+本轮核对了Ebert、Palmer及后续研究对B8.34–41篇章位置的争论：
+- Theodor Ebert, “Wo beginnt der Weg der Doxa? Eine Textumstellung im Fragment 8 des ‘Parmenides’”, *Phronesis* 34.2 (1989), pp.121–138, DOI: https://doi.org/10.1163/156852889x00099。Ebert承接Guido Calogero 1936年的建议，主张将DK B8.34–41整体移至B8.52之后，作为Doxa部分的开端。
+- John Palmer在Coxon 2009版书评（*Gnomon* 82, 2010, pp.289–293，相关讨论约pp.292–293）认为Ebert的移置论证有说服力，指出这可使B8.3–33与B8.42–49的存在者标志论证连续展开，并使B8.34–41发挥向女神宇宙论过渡的作用。
+- Stanford Encyclopedia of Philosophy的Parmenides条目也采用该移置方案描述B8.42之后的论证，但这只能证明该方案在研究中有影响，不能证明它已成为无争议定论。
+- 其他研究仍保留传世次序或认为无论如何排列，B8.34–41都可以被纳入更广泛的连续论证。故不得把Ebert方案写成已被普遍接受的定本。
+
+这项争议直接影响Skill 2：B8.34–36的句法和“思与存在”解释，与B8.34–41在诗篇中的篇章位置，是两个不同层次的问题。现有Skill已补入双重编排比较步骤；不再预设B8.34–36必然位于真理之路的证明链内部。
+
+参考：
+- Ebert 1989, https://doi.org/10.1163/156852889x00099
+- John Palmer, Coxon 2009书评，https://www.parmenides.com/images/pdfs/Coxon-Gnomon_Review_by_Palmer.pdf
+- Stanford Encyclopedia of Philosophy, “Parmenides”, https://plato.stanford.edu/archives/spr2015/entries/parmenides/
+- Cambridge, *Homer, Parmenides, and the Road to Demonstration*, “Routes (Part II)”, https://www.cambridge.org/core/books/homer-parmenides-and-the-road-to-demonstration/routes/454CC8D64BFEC56F71E0445A94F6A248
+
+**验收结论**：B8.34–41移置说属于有重要论证支持、但仍存在争论的篇章重构。P082采用“保留传世次序为底本、同时记录Ebert移置方案”的双层处理，不擅自改动原文排列，也不将其视为已解决问题。
