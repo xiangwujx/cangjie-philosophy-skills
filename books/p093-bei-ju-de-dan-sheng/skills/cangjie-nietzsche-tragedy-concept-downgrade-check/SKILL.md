@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-concept-downgrade-check
 description: |
   当一个概念（酒神、赋能、破圈、松弛感）在传播中被用得越来越轻、只剩快感时使用：查三处——它原来承认的代价还在不在、它要求的条件还在不在、它是否被换成了同义的快感词；判据是「三处检查＋还原句」。适用于审自己的用词、审行业黑话、审宣传文案。不适用于技术术语的规范定义（按标准）。英文触发： has the concept been flattened into a slogan?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 2 纠偏；1·4 概念表 边界界定
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§1–4；1886《自我批评的尝试》§§4–7
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_concept_boundary_from_1872_and_1886
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, language, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-consolation-type-audit, cangjie-nietzsche-tragedy-myth-stock-inventory]
 ---
