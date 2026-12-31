@@ -6,7 +6,7 @@
 - 当前Skill数：15（2项依据《导言》节选暂定为作者方法；1项由1953年英译本第一章直接支持为早期版本中的作者语文学方法；1项依据第十章英译转录暂定；1项依据第九章原文转引暂定；其余10项为合并后的项目级研究工具）
 - 使用纪律：任何一项均不得仅凭旧解析稿的章节编号认定为斯内尔原著方法。
 
-## A. 有原文依据的作者方法
+## A. 《导言》节选支持的暂定作者方法
 
 | # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
@@ -36,8 +36,8 @@
 | # | Skill | 暂定用途 | 当前归属 |
 |---|---|---|---|
 | 1 | `cangjie-snell-discovery-word-absence-five-check` | 区分词汇缺席、统摄性概念缺席与经验缺席；审查沉默推论 | 项目级工具；经Crofts 2022对Snell词汇方法的细致重建修订 |
-| 3 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 项目级分析工具；未核实为作者方法 |
-| 4 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
+| 2 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 项目级分析工具；未核实为作者方法 |
+| 3 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
 | 4 | `cangjie-snell-discovery-teleology-audit` | 历史进步叙事与评价尺度审查 | 项目级批判工具；已合并现代进步标准审查 |
 | 5 | `cangjie-snell-discovery-abductive-alternatives` | 竞争解释与推论规则对照 | 项目级推理工具；已合并同一语料不同读法比较 |
 | 6 | `cangjie-snell-discovery-term-drift-check` | 核心概念指称漂移审查 | 项目级概念分析工具 |
