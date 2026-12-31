@@ -527,3 +527,22 @@ James G. Hart, “Agent Intellect and Primal Sensibility in Husserl,” *Issues 
 **证据状态**：Hart章节摘要级；P080第三章仍为摘要+详细目录级。两者均未在本轮取得可读的P080正文。
 
 来源：Springer *Issues in Husserl’s Ideas II*书目页及Hart章节摘要；KAIST Library P080详细目录。
+
+## 31. Hart 1996全文可读版本的细化：被动感性与主动理智的层次（第十五轮）
+
+本轮打开并阅读James G. Hart, “Agent Intellect and Primal Sensibility in Husserl”公开全文页面。该文为Springer 1996年出版的二级研究，讨论胡塞尔《观念II》中agent intellect的使用。它不是Barrette的作品，也不是P080第三章正文。
+
+### 31.1 可用于术语辨析的细节
+
+Hart将《观念II》中的人格生活描述为主动与被动成就持续交织的多层结构：原初感性/被动综合构成主动意向行为的预先给予背景；自我中心或理智活动则能发起对象规定、区分、识别、判断、谓述和决定。主动活动并非从被动综合中简单派生，但它始终受感性影响，其可行动范围受到感性给予及既有行为沉淀的制约。Hart还指出，胡塞尔对egological agency与intellectual agency的区分并不总是系统清楚，不能轻易把二者拆成两个固定实体。
+
+### 31.2 对P080的有限启发
+
+- 第三章目录将*Intellectus agens*明确限定为“the noetic activity of inquiry”；这表明它应在探究活动的noetic层面讨论。
+- Hart的研究提示，不能把该词简单翻译成一般心理学的“主动思考”，也不能把它当成与被动感性无关的独立发动机。
+- 在P080正文未取得前，只能将“被动给予—主动noetic活动—对象规定/区分”作为待核验的概念关系，不得宣称Barrette沿用了Hart的全部解释。
+- 这项辅助材料不增加Skill执行步骤，也不改变第三章候选Skill的证据等级。
+
+### 31.3 归属与来源
+
+James G. Hart, “Agent Intellect and Primal Sensibility in Husserl,” *Issues in Husserl’s Ideas II*, pp.107–134, Springer, 1996, DOI: 10.1007/978-94-015-8628-3_7。Springer官方摘要及公开全文页面可交叉核验作者、出版信息和论点。全文页面属于外部辅助来源，不可替代P080。
