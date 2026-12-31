@@ -152,3 +152,26 @@ Chapter VII *Spirit*, pp.76–81，明确称Idealism为“useful introductory hy
 - 同时保留Chapter VI的视角变化例子，但不将其误作理想论的证明。
 
 此外，Chapter VIII pp.82–95提出在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展；该内容已纳入`build-your-own-world`卡片的执行步骤。
+
+
+## 九、Chapter VII—VIII“建造自己的世界”文本位置最终校准
+
+本次对1836年第一版逐章原文重新定位，确认该Skill应同时覆盖两章，前次只标Chapter VIII虽未误引其核心劝告，但来源范围不完整：
+
+- **Chapter VII, Spirit, pp.76–81**：原文为“it animates me to create my own world through the purification of my soul”。上下文是理想论不足以解释精神要求，Emerson转向Spirit，并把德性、精神净化与有限的人类创造能力联系起来。参见第一版逐章转录第128行附近。
+- **Chapter VIII, Prospects, pp.82–95**：原文为“Every spirit builds itself a house; and beyond its house, a world”及“Build, therefore, your own world”。同章第163行附近建议在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展；第164—166行将思想、生活与世界的变化联系起来。
+
+**两章关系**：Chapter VII说明精神净化与创造世界的内在根据；Chapter VIII把这一精神论推进为人生史反思、思想与生活相互塑造以及世界建构的劝告。现有Skill应标注Chapter VII–VIII，不能把Chapter VII的句子误标为Chapter VIII，也不能只凭Chapter VIII一句口号替代完整论证。
+
+### 9.1 需同步的文件
+
+- build-your-own-world Skill：来源章节更新为VII–VIII，补入两处原文及思想关系。
+- SKILL-INDEX.md：第9张来源改为VII–VIII。
+- SOURCE-ACCESS.md：分别记录两处原文锚点与章节功能。
+- 哲学库根README中的P112计数已是9张，无需变更。
+
+### 9.2 现有9张目录复核
+
+当前GitHub skills目录实际为9个Skill子目录，与索引、书目README和哲学库根README计数一致。此前12张是历史审计对象，不应再作为当前目录数量。当前9张为：original-relation、use-then-transcend、beauty-three、natural-symbolic-correspondence、train-by-field、idealism-as-gymnastics、transparent-eyeball、adult-blindness、build-your-own-world。
+
+本次完成Chapter VII–VIII来源范围修订后，P112进入最终全卡交叉引用验收；尚未据此宣称全书已结案。
