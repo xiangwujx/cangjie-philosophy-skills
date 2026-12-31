@@ -818,3 +818,15 @@ Boston Globe方面，已确认的可靠馆藏路线：
 https://www.chuo-u.ac.jp/library/database/?did=8_189
 
 **本轮最重要的推进**：TLS三篇文章已有明确、合法、可执行的历史全文数据库通道；Boston Globe文章已有明确的ProQuest Historical Newspapers/Factiva/官方档案通道。当前仍未获得这些订阅数据库的账号权限或正文文件，因此不把文章标记为已取得全文。
+
+
+
+## 二十一、第6章《Theresienstadt》原始初刊全文取得及Skill归属修正
+
+- 取得Nagel正式初刊全文：“A Gruesome Ghost Dance,” *The New York Review of Books*, September 28, 2017。
+- 正式页面：https://www.nybooks.com/articles/2017/09/28/theresienstadt-gruesome-ghost-dance/
+- 本文是OUP 2023第6章《Theresienstadt》的早期正式版本；现已可直接读取连续全文。与2023年收入版本的逐段差异仍需校勘。
+- 文章讨论个人道德、组织权力、强制性制度、个人权利及自由民主制度。Nagel在结尾明确主张：自由民主制度及其个人权利保障，是抵御集体性邪恶的重要保护机制；其他强制性制度（如正当法律程序）也能体现道德，并减轻个人道德脆弱性所承受的压力。
+- 这篇文章直接支持institutions-over-virtue的核心论点，纠正了第一轮只依据第1章而产生的保留判断。现将该卡归属修正为A/C：核心思想有作者直接论证；风险识别、权限分配、独立复核和否决机制等执行步骤仍是项目操作化。
+- 适用边界：不能将Nagel对自由民主制度和个人权利保障的论证泛化成“任何制度规则都优于个人德性”，也不能说制度在所有伦理情境中都具有无条件优先性。
+- 现有卡片未删除、未改写；只修正审计记录中的归属判断。
