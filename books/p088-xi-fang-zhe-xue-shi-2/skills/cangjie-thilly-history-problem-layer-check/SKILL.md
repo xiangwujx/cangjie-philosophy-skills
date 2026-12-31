@@ -5,6 +5,8 @@ description: |
 source_book: 项目级工具；受Thilly《西方哲学史》历史—批判阅读启发
 source_chapter: Introduction；旧解析稿三·模型二、三·3.2、三·3.4
 method_origin: project_level_problem_analysis_tool
+evidence_level: project_level_problem_analysis_tool
+text_layer: project_tool
 tags: [thilly, argument-analysis, problem-decomposition, cangjie]
 related_skills: [cangjie-thilly-historico-critical-method, cangjie-thilly-history-observe-versus-explain, cangjie-thilly-history-new-name-test]
 ---
