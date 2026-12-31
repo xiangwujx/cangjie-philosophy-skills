@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-abductive-alternatives
 description: |
   当你从一个反常现象推出一个解释（「他们不回应，是心里有怨」「数据这样，是流程有问题」）并准备据此行动时使用：把至少两个竞争解释写出来（偶然、形式约束、样本偏差），说明排除依据；判据是「三解释并列＋一句选择理由」。适用于诊断、研究设计、事故分析、人际推测。不适用于必须即时处置的现场（先处置）。英文触发： list the rival explanations.
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 5.1 方法四；5.3 第4步；6.2 推理引擎
 tags: [snell, inference, cangjie]
 related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-genre-vs-mind]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discover
 
 # 给出解释前，先列两个被排除的备选
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 全书真正的推理引擎是溯因：观察反常语料，提出最佳解释，再用后续演变确证；但溯因的备选解释（格律约束、口头传统、语料偶然）没有被系统排除（5.1 方法四）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discover
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
