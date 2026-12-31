@@ -941,3 +941,8 @@ PhilPapers收录Barrette 2026年第四章独立摘要，明确列出认知与价
 ### 44.5 本轮写回与限制
 
 已更新第四章候选Skill、Skill索引、FRAMEWORK和README。此修订提升了摘要级候选方法的概念区分度，但没有提升证据等级：第四章正文仍未取得，方法/技术、Leitfaden/Leitmotifs的精确定义仍待正文核验。
+
+
+### 44.6 第三章interest/disinterest措辞校准
+
+复核PhilPapers所收Barrette第三章摘要，作者原句的核心是disinterest从practical interests and concerns中抽离，以规定和区分事情本身及其相互关系。原卡部分位置使用“暂时”一词，可能将分析性描述过度收窄为固定时间状态。现已删除该固定时间限定，改为“从直接实践利益和关切中抽离”；把如何在具体研究中悬置直接用途明确标为项目级操作化，不归因于作者的标准程序。
