@@ -4,7 +4,7 @@ description: |
   当你读一部书、一份方案或一次汇报时，感觉某个核心词前后所指不一样（书名里指整体，论证里指个体）时使用：给该词在关键位置各标一次所指，画出示意对照，指出滑动处；判据是「三处所指对照＋一句滑动指认」。适用于读理论、审方案、辨论证、写论文。不适用于该词有统一定义的技术文档（按定义）。英文触发： the same word, a different referent.
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 6.3 概念偷换；0 书名；3.3 Geist
+source_analysis_section: 6.3 概念偷换；0 书名；3.3 Geist
 tags: [snell, concept, cangjie]
 related_skills: [cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-slogan-misattribution, cangjie-snell-discovery-teleology-audit]
 ---
