@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-three-ethics-traditions
 description: |
   当你要为一个道德难题做决定，却只按一种思路想时使用：三传统各量一次——后果（对谁好、总量如何）、义务（有没有不可越的底线）、品格（这样做我是哪种人）；三者冲突时明说取舍；判据是「三栏＋取舍说明」。适用于工作难题、家庭决策、政策解释、案例教学。不适用于法定裁量与纪律认定（按法定）。英文触发： consequences, duties, character.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 4 第10章；3 第四环
+source_chapter: Chapter 10 Moral Philosophy, pp.234–268
 tags: [moore, ethics, cangjie]
+provenance: project_selection_from_author_framework
 related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-power-of-ideas-valid-vs-true, cangjie-moore-power-of-ideas-text-as-drill]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## R — 原文 / 原著方法论资源
 
-道德哲学的三大传统——后果主义（行动结果决定道德价值）、义务论（道德法则的普遍形式决定价值）、德性伦理学（品格与德性决定价值）；道德相对主义对普遍道德提出挑战（4 第10章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版Chapter 10设有“The Five Main Ethical Frameworks”一节。现有Skill只选取后果主义、义务论与德性伦理三个常用视角，构成一个便于实际决策的三栏比较工具；这三栏是项目选择，不是作者对伦理学的完整三分法。作者完整五框架的准确名称与逐项说明，须在取得可核验的第九版Chapter 10正文后再补录。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## A1 — 原著中的应用
 
-解析稿把三传统对决列为第四环的核心论证（3 第四环；4 第10章）。
+Chapter 10以历史脉络讨论多种伦理立场，并将伦理理论按基本判断依据加以分类。现Skill仅抽取后果、义务、品格三个维度用于比较，不覆盖作者所列的全部框架。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## B — 边界
 
-三传统不可通约：解析稿指出这正是争论所在；故本卡要求写明取舍（4 概念 边界）。
+三种视角不能自动化约为同一标准；本卡要求明确冲突与取舍。它是项目决策工具，不替代作者的完整五框架分类。
 
 ### 使用纪律
 
-- R 段为解析稿对 4 第10章 的转述。
-- 三栏都要写。
-- 冲突须明说。
+- 本卡只选取作者章节所涉的三个伦理视角作项目比较，不宣称是作者完整分类。
+- 三栏都要写；冲突须明说。
+- 需要完整伦理理论分类时，另查作者五框架原文。
 
 ## 相关 Skills
 
@@ -62,5 +61,5 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed., Chapter 10。
 - **蒸馏日期**：2026-12-23。
