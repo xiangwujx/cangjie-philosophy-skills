@@ -378,9 +378,24 @@ Mishliborsky在其专著第196页（PDF文本行约2020附近的章节页码系�
 因此已采取以下纠正：
 1. 删除 `cangjie-snell-interpretation-from-word-to-historical-whole`，不再将外部作品的方法论表述归入P085。
 2. P085 Skill总数由20恢复为19；索引、项目README、框架和哲学库总目录同步修正。
-3. 1974年后记的作者方法论自述仍保留一项：通过精细文本证据重建既有表达不足、新认识出现及其文本变化（Snell, Nachwort 1974, pp. 290–291；Mishliborsky 2024直接引述）。
+3. 1974年后记的作者方法论自述已并入第一章历时语义分析卡：精确词义研究可以帮助澄清思想变化和新知识（Snell, Nachwort 1974, pp. 290–291；Mishliborsky 2024直接引述）。
 4. 1932年演讲中的解释学表述保留为作者整体方法的外部参照，不计入本书Skill数量。
 
 本次更正不改变P085尚未取得1975年第四版/2011年第九版全文、不能宣称全书逐章核验完成的状态。
 
 来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), section 2.1, pp. 195–196; Snell, *Klassische Philologie im Deutschland der zwanziger Jahre*, in *Der Weg zum Denken und zur Wahrheit*, p. 109.
+
+
+## 25. 方法卡去重与证据强度收紧：1974年后记并入历时语义分析
+
+重新核对Mishliborsky 2024年专著对斯内尔1974年后记的直接引述后，确认作者明确提出的是：词义发展能够揭示思想变化和新知识；精确的问题可以对这类变化作出审慎贡献（Snell, *Nachwort 1974*, pp. 290–291）。这一自述支持“历时语义分析具有思想史解释力”，但不足以支持独立的完整心理过程模型——例如，研究者可以普遍定位某位作者何时感到既有表达不足、继而有意识地产生新洞见。
+
+因此：
+- 将该方法论自述并入 `cangjie-snell-discovery-semantic-field`，作为第一章历时语义方法的理论说明和作者自我反思；
+- 删除独立卡 `cangjie-snell-reconstruct-intellectual-discovery`，避免同一方法拆成两个Skill，并收紧原卡过度扩张的步骤；
+- P085 Skill总数由19调整为18；索引、项目README、框架和哲学库根目录同步更新；
+- 1932年演讲中“解释从词语、句子推进到作品、整个人与时代精神”的表述仍仅作为外部作者方法论参照，不计入《精神的发现》Skill。
+
+这一处理遵循本项目的蒸馏标准：方法数量由独立操作价值和原文证据决定，不为保留卡片数量而拆分相近方法。
+
+来源：Noga Mishliborsky, *L’agir en Grèce ancienne*, section 3, pp. 349–351 (official open-access PDF); Snell, *Nachwort 1974*, pp. 290–291.
