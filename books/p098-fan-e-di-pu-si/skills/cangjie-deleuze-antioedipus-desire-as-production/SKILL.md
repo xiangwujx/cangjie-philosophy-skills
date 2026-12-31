@@ -58,6 +58,6 @@ related_skills: [cangjie-deleuze-antioedipus-factory-not-theatre, cangjie-deleuz
 
 ## 审计信息
 
-- 原文底本：Minuit 2013电子版（源自纸本ISBN 9782707300676），Numilog出版社授权试读PDF。
+- 原文底本：第三方公开扫描件所呈现的Minuit法语增订版，版权页标注©1972/1973、Nouvelle édition augmentée；传播授权未确认。
 - 原文锚点：原书pp.9–16。
 - 状态：第一章§1范围内已核；全书范围未核。
