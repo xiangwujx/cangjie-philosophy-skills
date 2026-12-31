@@ -1771,3 +1771,33 @@ Mishliborsky对Vernant的批评路径作出清楚区分：Vernant承认斯内尔
 这一线索优先级高于继续重复检索2011年电子书目录：后续若能取得1955年第三版实体扫描或1954年Entretiens卷，应先对照论文正文、讨论记录及2011年第九版第三章，确认重印时的删改、讨论是否被吸收，以及后期章节的结构变化。
 
 来源：Fondation Hardt, *La notion du divin depuis Homère jusqu'à Platon*, Entretiens sur l'antiquité classique I (Vandœuvres-Genève, 1954), Snell, pp.97–117 and discussion pp.117–124; Jean Audiat, review in *Revue des Études Anciennes* 59 (1957), pp.434–443; Onofrio Vox, “Esiodo fra Beozia e Pieria,” bibliographical note; B. Mikulić, “Čavrljavo srce: Zaziv Muza u arhajskom epu, mit istine i postanak ‘filozofskog’ subjekta,” bibliography citing Snell, 3rd ed. (1955), pp.65–82; 2011 9th-edition contents, chapter III, pp.45–55.
+
+
+## 83. 第十七章《理论与实践》原文引证扩充及版本谱系补证
+
+本轮取得Nikolaos Loukidelis对斯内尔第十七章的系统引证文本“ The orie und Praxis beim frühen Habermas”（收于 *Das Fortleben der Klassischen Deutschen Philosophie in der Kritischen Theorie*，该文pp.177–180等处）。该研究明确按斯内尔2011年第九版第十七章pp.275–282引用，并提供多处可定位的原文段落和页码。
+
+### 可核验的作者论证轮廓
+
+- **七贤与泰勒斯（Snell p.275起）**：七贤主要仍是立法者、统治者和顾问等实践行动者；泰勒斯的理论兴趣转向客观、可精确确定的对象，从埃及土地测量技术发展几何命题，并提出水为万物本原的哲学命题。这里呈现实践技能与客观理论认识的分化。
+- **柏拉图（Snell p.277及相关段落）**：理论仍“被实践利益贯穿”；人的宏大问题与客观知识问题都依赖理论和实践之间真实的张力。
+- **亚里士多德（Snell p.280）**：专业化增长使理论与实践之间的联系变薄；斯内尔还区分亚里士多德学派中理论取向的泰奥弗拉斯托斯与赋予实践生活更高位置的狄凯阿尔科斯。
+- **希腊化哲学（Snell p.280）**：斯多亚派和伊壁鸠鲁派的体系有意识地转向实践目标，为人在社会与世界中提供稳定支撑。
+- **中世纪（Snell p.280）**：观察者与行动者面对不同对象，前者指向来世，后者指向现世。
+- **文艺复兴（Snell p.280及后续）**：理论重新面对行动者所处的同一个世界，理论与实践的对象关系再次发生连接。
+- **亚里士多德学派内部差异（Snell p.282）**：斯内尔指出理论与实践的断裂并非简单覆盖所有学派，泰奥弗拉斯托斯与狄凯阿尔科斯之间存在明确分歧。
+
+以上为二级研究对Snell原文的直接引述和结构性串联；可用来校验第十七章的历史叙事，但不能据此补写尚未见到的完整段落，也不能把Loukidelis的批评意见归为Snell观点。
+
+### 版本关系补证
+
+Loukidelis明确说明：2011年第九版采用第五版文本；第五版基本是1975年第四版的照相重印（anastatischer Neudruck），并指出其所引第九版与1955年第三版之间存在少量细微差异。因此，本项目应以1975年第四版作为后期定型文本的核心校勘基准，同时保留1955年第三版与1975/2011版之间可能存在的局部修订，不再把“2011年第九版与第三版完全相同”作为默认假设。
+
+### 证据边界与项目决定
+
+- 第十七章作者原文的多个关键论点已有准确页码的直接转引；完整第十七章正文仍未取得。
+- 1951年独立演说《Theorie und Praxis im Denken des Abendlandes》仍是另一份文本，不能与书中第十七章合并。
+- 现有材料足以细化章节论证结构和跨时期比较矩阵，但不足以确认一套独立、可重复执行且由作者明确提出的方法；暂不新增Skill。
+- 当前18张Skill保持不变。后续如取得1975年第四版或2011年第九版完整正文，应优先逐段核对本节列出的页码、章节逻辑及跨文化材料来源。
+
+来源：Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” in *Das Fortleben der Klassischen Deutschen Philosophie in der Kritischen Theorie*, esp. pp.177–180; Bruno Snell, *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVII, pp.275–282, as quoted by Loukidelis; Loukidelis's note on the 9th/5th/4th-edition relationship.
