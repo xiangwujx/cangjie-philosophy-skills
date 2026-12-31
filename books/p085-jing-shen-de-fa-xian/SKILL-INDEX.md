@@ -125,3 +125,7 @@ Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/
 ## 第十二章Skill的共时校正
 
 现有 `cangjie-snell-linguistic-conditions-of-abstraction` 已补入作者能动性和共时分析步骤。依据是斯内尔1969年《Tyrtaios und die Sprache des Epos》前言中对纯历时方法的自我限制（由Mishliborsky 2024年引述），并非1953年英译本第十章逐字内容。
+
+## 第十三章证据补充
+
+除Nuber 2011年直接转引Snell p.322外，Pestalozzi 1970年p.8注16还指出斯内尔第十三章援引赫西俄德《工作与时日》287以下“两条道路”意象，并联系圣经中的“两条道路”传统。该证据补充了伦理选择和跨传统母题比较维度，但仍属二级转引，不足以重建整章方法。
