@@ -17,3 +17,11 @@
 | 10 | `cangjie-saito-anthropocene-capital-shorter-hours` | 缩短工时：既省碳，也生出闲 | 当单位以「加班换产出」为常态，你想找一条同时减耗与改善生活的实招时使用：做工时试验——选一个岗位组，减一成工时，锁住产出 |
 | 11 | `cangjie-saito-anthropocene-capital-climate-justice-lever` | 正义是杠杆：谁施压，谁受益 | 当环保议题推不动，你想找一个能撬动的政治支点时使用：找杠杆——定位受损最重且最有动员力的群体，把减排诉求与他们的切身议题 |
 | 12 | `cangjie-saito-anthropocene-capital-transition-mediator` | 从文本到方案，中间缺一个中介 | 当你把一套理论直接当成行动方案，跳过「谁来做、怎么过渡」时使用：补中介——写清政治主体（谁推动）、过渡路径（三步）、阻力 |
+
+
+## 原著核验状态
+
+- 目标底本：2020年日文初版《人新世の「資本論」》，ISBN 978-4-08-721135-1。
+- 2020年日文数字版存在正规购买渠道，但当前未取得完整可读正文。
+- 当前12张Skill仍是中文解析稿基础上的初步蒸馏，尚未完成日文原著全文核验。
+- 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
