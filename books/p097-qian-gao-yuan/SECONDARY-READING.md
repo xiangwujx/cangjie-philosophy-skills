@@ -20,16 +20,16 @@
 
 ### “Micropolítica em Mil Platôs: uma leitura”
 - 期刊：SciELO，2015。
-- 入口：https://www.scielo.br/scielo.php?lng=en&pid=S0103-65642015000300397&script=sci_arttext&tlng=en
-- 辅助价值：梳理柔性线、硬性线和逃逸线，以及molar/molecular之间的关系。
-- 核验提醒：molecular不能简单等同“小规模”或“个人”；三条线彼此交织，每条线都有风险。
+- 入口：https://www.scielo.br/j/pusp/a/PGHR9Zd5hn9Sb3fWPb4k9cy/?format=html&lang=pt
+- 辅助价值：梳理第9高原的分节性、微观政治和三条线；文章强调微观与宏观可以区分，但不可分离，且第8高原为第9高原提供铺垫。
+- 核验提醒：不能把micropolitics道德化为天然进步或天然解放；molecular不能简单等同“小规模”或“个人”；三条线彼此交织，每条线都有风险。
 
 ## 3. Ritournelle（反复曲/节奏性领土标记）
 
 ### François Zourabichvili, *Le vocabulaire de Deleuze*
 - 出版：Ellipses, 2003，词条“Ritournelle”，pp.74–75。
 - 辅助入口：https://www.caute.lautre.net/Ritournelle
-- 辅助价值：引用《千高原》1980年版p.397和p.418，说明ritournelle既涉及标记和建立领土，也涉及离开领土、去疆域化及时间生成。
+- 辅助价值：Zourabichvili将ritournelle解释为三种同时发生、相互牵连的动力：寻找/抵达领土、描画并居住领土、离开领土并去疆域化；引用《千高原》pp.368、382–383及《对话》pp.200–201。
 - 核验提醒：不能把ritournelle缩减成重复习惯或音乐副歌；须核验第11高原对环境、节奏、领土、表达和组装的完整关系。
 
 ## 4. 光滑空间与条纹空间
@@ -44,7 +44,7 @@
 
 ### Notre Dame Philosophical Reviews, “Deleuze and Guattari’s A Thousand Plateaus: A Critical Introduction and Guide”
 - 入口：https://ndpr.nd.edu/reviews/deleuze-and-guattari-s-a-thousand-plateaus-a-critical-introduction-and-guide/
-- 辅助价值：概括第12、13高原关于战争机器的外在性、国家捕获、空间组织、资本主义公理系统的关系。
+- 辅助价值：概括全书的组装、战争机器、国家捕获和光滑/条纹空间，适合用作后续逐章核验的路线图。
 - 核验提醒：战争机器不是“去中心化组织”的同义词；必须核验它与国家装置的复杂关系，以及被国家捕获后的变化。
 
 ## 使用纪律
