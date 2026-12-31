@@ -4,6 +4,7 @@ description: |
   当语言、概念或工具被误当成意义本身时使用：区分所求之意与承载它的言辞/工具，检查工具是否仍有助于理解目的；判据是「目的—媒介—理解结果」三项对照。适用于制度瘦身、KPI 治理、方法论使用、写材料。不适用于法律要求的必备程序（须保留）。英文触发： the trap is for the fish.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《外物》（杂篇第二十六）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: miscellaneous
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
