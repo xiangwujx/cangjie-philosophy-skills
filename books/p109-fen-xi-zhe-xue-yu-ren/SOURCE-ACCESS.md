@@ -606,3 +606,36 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 第24章Betsy Dworkin、第26章John Rawls、第29章Peter Strawson、第32章Ronald Dworkin（1931–2013）：目前未取得对应作者悼词全文。
 - 2026年Harvard Gazette访谈证实Nagel本人将其中若干篇称为eulogies/tributes，但不能代替具体文本的来源核验。
 - 纪念会发言、委约文集、作者机构存档和正式期刊节选可能分别对应不同版本；必须逐篇确认，不能因同一人物/同一事件就合并认定。
+
+
+## 十七、第16章全文取得；第19章全文转载核验；第13章原文摘录补证
+
+### 17.1 第16章：The Cortex and the Trolley Problem（pp.167–177）
+
+- 已直接打开《The New Republic》正式页面，确认署名Thomas Nagel，页面日期2013-11-02，标题“You Can't Learn About Morality from Brain Scans: The problem with moral psychology”。
+- 正式页面：https://newrepublic.com/article/115279/joshua-greenes-moral-tribes-reviewed-thomas-nagel
+- OUP致谢页记录初刊日期2013-11-11，NYU CV也列为2013-11-11；网页发布日期与书目日期相差9天，推测涉及网页上线与纸本期号日期差异，但尚未取得刊物版权页佐证，故两种日期分别保留。
+- 正文可连续读取。Nagel评述Greene的经验道德心理学，区分心理学/脑科学的因果发现与伦理学的规范判断；重点审查Greene以功利主义“metamorality”处理道德冲突的正当性，指出个人权利、特殊责任与不偏不倚的普遍价值之间不能被简单压缩成总幸福最大化。
+- 页面编辑标题并非作者自己选定（既有Nagel澄清线索），应以正文为准，不把标题当作Nagel的自我概括。
+- 该篇计入作者正式初刊全文已取得；2023年OUP版本仍需逐段校勘。
+
+### 17.2 第19章：The Core of Mind and Cosmos（pp.205–207）
+
+- NYU官方CV确认作者文章题名、刊物和日期：*The New York Times* (Opinionator), 2013-08-18。
+- NYT旧站原始入口：https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
+- 本轮打开了保存完整正文的转载页面：https://anthologio.wordpress.com/2013/09/12/the-core-of-mind-and-cosmos/
+- 转载页标注作者Thomas Nagel、原刊NYT及日期，并保留文章从开篇到结尾的完整正文；正文自述这是对《Mind and Cosmos》核心论证的简短概述。
+- 该页面属于第三方转载，非NYT原始页面；可作文本比对和定位材料，但严格证据等级低于作者原站/NYT原始页面。暂标记“全文转载可读，原站全文访问未确认”，不将其算入严格的原始网站直接全文数。
+
+### 17.3 第13章：The Illusion of Tax Fairness（pp.132–138）
+
+- 早期文章原题：“Tax Travesties: Bush is Wrong: It's Not ‘Our Money’”，作者Liam Murphy与Thomas Nagel，*The Boston Globe*, 2003-01-26。
+- 本轮找到一份2003年1月同期转载/存档，保留文章较长正文段落：https://brothersjuddblog.com/archives/2003/01/
+- 另有同期邮件列表转发保存开篇及文章主体段落：https://groups.io/g/waylanddems/topics?after=1046258361000000000&page=826
+- NYU Law官方出版物书目确认作者、标题、刊物和日期；但上述网页并非Boston Globe原始页面，且当前读取内容是否完整仍需核对。因此暂标记“同期转载/存档正文片段可读，原始报纸全文未取得”。
+
+### 17.4 Skill审计提示
+
+第16章对现有Skill ethics-not-neuroscience、rights-vs-total 具有直接原文支撑：Nagel明确区分经验解释与规范论证，并反对将个体权利及特殊责任简单消融为总量最大化。
+但“脑科学解释道德感不等于取消道德”属于对作者论证的概括；卡片中的两栏检查、识别跳步、补充规范依据等步骤属于项目级操作化，不能声称是Nagel在原文中明文给出的流程。
+第13章可进一步检验institutions-over-virtue等卡片是否被错误地泛化；税制文章的核心是财产权与税收制度的相互构成关系，不能仅因提及制度就归纳成“制度优于德性”的普遍治理方法。
