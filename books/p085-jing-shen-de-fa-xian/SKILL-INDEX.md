@@ -115,3 +115,8 @@ Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/
 | # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
 | 1 | `cangjie-snell-linguistic-conditions-of-abstraction` | 追踪冠词、名词化、系词等语言形式如何为抽象概念和逻辑表达提供条件 | 1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011，pp.205–218）；英译转录有字符缺损和编辑补注，尚未完成后期定型版校勘 |
+
+
+## 第十三章候选方法线索（不新增Skill）
+
+第十三章“Das Symbol des Weges”在2011年第九版pp.219–230；1955年第三版对应pp.320–333。Nuber 2011年博士论文直接转引Snell第三版p.322，指出道路意象作为古老象征，持续生成并更新思想传统。该引文足以确认章节主题的一个核心论点，但不足以复原作者完整方法；暂列候选，不新增Skill。
