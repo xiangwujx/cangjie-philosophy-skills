@@ -1,66 +1,41 @@
 ---
 name: cangjie-strawson-individuals-classification-not-reality
 description: |
-  当你（或团队）因为某物「在语法上/表格上是主项」就认定它是实体、是重点、是责任主体时使用：分两层查——它是否能被独立指认（确认层）、它在分类体系中是否只具局部与暂时意义（分类层）；判据是「两层判定＋一句改动」。适用于表格设计、职责清单、学科划分、名单管理。不适用于法定名册与权属登记（按登记）。英文触发： a slot in the grid, or a thing in the world?
-source_book: 彼得·F·斯特劳森《个体》
-source_chapter: 2·2 现实启发；2·3 需警惕的局限
-tags: [strawson, analysis, cangjie]
-related_skills: [cangjie-strawson-individuals-family-resemblance-tolerance, cangjie-strawson-individuals-describe-or-revise, cangjie-strawson-individuals-conclusion-strength-limit]
+  当你因为某个词处在句子的主项位置、表格的栏目位置或分类体系的中心位置，就推断它必然对应一个独立实体时使用：分别检查语法角色、逻辑功能、指称条件和本体论结论。适用于概念分析、数据结构、职责分类和制度设计。英文触发： does the grammatical or logical role establish an entity?
+source_book: P. F. Strawson, Individuals: An Essay in Descriptive Metaphysics (Methuen, 1959; Routledge 2002 reprint preview)
+source_chapter: Introduction, p. 11; Part II, Chs. 5–8: “Subject and Predicate (1): Two Criteria”; “Subject and Predicate (2): Logical Subjects and Particular Objects”; “Language without Particulars”; “Logical Subjects and Existence”
+method_origin: project_level_logical_analysis_based_on_author_distinctions
+evidence_level: primary_text_preview_and_part_II_structure_verified
+text_layer: project_tool
+tags: [strawson, logic, classification, cangjie]
+related_skills: [cangjie-strawson-individuals-family-resemblance-tolerance, cangjie-strawson-individuals-identification-first, cangjie-strawson-individuals-conclusion-strength-limit]
+source_analysis: 旧解析稿未在当前Library检出；导言p.11可在Routledge预览中核验，Part II四章结构由1959年版本目录核对；未将语法位置与本体论存在简单等同。
 ---
 
-# 分类是工具，不是事物的边界
+# 语法位置不自动生成实体
 
-## R — 原文 / 原著方法论资源
+## R
+斯特劳森在导言中提醒，第二部讨论的一些逻辑和语法分类可能具有局部和暂时的意义。第二部依次考察主项与谓项的两种标准、逻辑主项与特殊对象、没有特殊对象的语言，以及逻辑主项与存在。由此可形成一个分析提醒：语法位置、逻辑功能、指称对象和本体论地位必须分别论证。
 
-概念的划分不等于事物的划分：一个东西可以在语法上作主语，却不因此成为典型意义上的个体；作者自己也承认，第二部分围绕若干逻辑与语法分类展开，这些分类可能只有局部的和暂时的意义（2·2；2·3，英文本第11页）。
+## I
+一个表达式在句子中充当主项，不自动证明它指称一个独立实体；反过来，不能仅凭语法形式也断言它没有指称对象。要检查其逻辑角色和识别条件。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：Introduction, p. 11；Part II, Chs. 5–8。斯特劳森的讨论涉及语法标准、逻辑主项、特殊对象和存在之间的关系，并提示部分分类具有局部性。
 
-## I — 方法论骨架
+## A2
+当组织架构、数据库字段或责任清单把一个栏目名称直接当成独立实体或责任主体时使用。
 
-表格里有一格，不等于世上有一个东西。
+## E
+1. 写下待分析的表达式或分类项。
+2. 标明它在句子或表格中的语法位置。
+3. 判断它承担的逻辑功能：指称、谓述、量化、分类，还是仅作为记号。
+4. 检查是否存在明确的指称对象及可重复识别条件。
+5. 区分“逻辑主项”“特殊对象”和“基本殊相”，不要将三者混为一谈。
+6. 判断该分类在当前讨论中是核心、局部还是暂时性的。
+7. 写明能推出的结论，以及仅凭语法/分类位置不能推出的结论。
 
-## A1 — 原著中的应用
-
-解析稿把「概念的划分不等于事物的划分」列为现实启发，并引作者自承的分类暂时性（2·2；2·3）。
-
-## A2 — 触发场景
-
-给「其他事项」单列一格当成责任主体；把学科划分当成世界结构；名单里塞进无法指认的对象。
-
-## E — 可执行步骤
-
-1. 取一份分类表或清单
-2. 逐项查：能否独立指认（谁、哪里、何时）
-3. 标出只能靠别的项才能说清的（寄生项）
-4. 评：该项是否只具局部用途
-5. 改写表头或合并寄生项
-6. 注明本表的适用范围与期限
-
-**预期产出**：分类表、指认核查、寄生项标注、改写、范围与期限。
-
-**判停条件**：法定名册、权属登记与统计口径，按登记与规定执行，不擅自改写分类。
-
-## B — 边界
-
-分类仍然必要：解析稿指出本书的分类有其工作价值；故本卡只要求标注寄生的与暂时的，不废分类（2·3）。
-
-### 使用纪律
-
-- R 段为解析稿对 2·2 的转述。
-- 须查能否独立指认。
-- 须注明期限。
-
-## 相关 Skills
-
-- `cangjie-strawson-individuals-family-resemblance-tolerance`
-- `cangjie-strawson-individuals-describe-or-revise`
-- `cangjie-strawson-individuals-conclusion-strength-limit`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·F·斯特劳森《个体》（解析稿：彼得·F·斯特劳森《个体》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- 斯特劳森并未主张语法与本体论毫无关系；他分析的是两者之间复杂的联系。
+- “分类具有局部意义”不等于分类毫无价值。
+- 法定登记、权属和责任主体仍须依相应法律规则确定。
