@@ -17,7 +17,7 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## I — 方法论骨架
 
-有些事要决断，有些事只能一直问下去。
+先识别问题类型，再判断现有理由能支持到哪里。
 
 ## A1 — 原著中的应用
 
