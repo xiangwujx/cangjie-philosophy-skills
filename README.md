@@ -131,7 +131,7 @@
 | 123 | 戈特弗里德·莱布尼茨《人类理智新论》 | 12 张 | `books/p101-ren-lei-li-zhi-xin-lun/` |
 | 124 | 戈特弗里德·莱布尼茨《单子论》 | 6 张（原著原则与论证核心2张、理论重建4张） | `books/p102-dan-zi-lun/` |
 | 125 | 戈特洛布·弗雷格《概念与对象》 | 5 张作者方法 Skill + 1 项项目级写作工具 | `books/p103-gai-nian-yu-dui-xiang/` |
-| 126 | 戈特洛布·弗雷格《概念文字》 | 12 张 | `books/p104-gai-nian-wen-zi/` |
+| 126 | 戈特洛布·弗雷格《概念文字》 | 7 张作者方法 Skill + 1 项项目级工具 | `books/p104-gai-nian-wen-zi/` |
 | 127 | 戈特洛布·弗雷格《算术基础》 | 12 张 | `books/p105-suan-shu-ji-chu/` |
 | 128 | 戴维·查尔默斯《有意识的心灵》 | 12 张 | `books/p106-you-yi-shi-de-xin-ling/` |
 | 129 | 戴震《孟子字义疏证》 | 12 张 | `books/p107-meng-zi-zi-yi-shu-zheng/` |
