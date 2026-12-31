@@ -1,7 +1,7 @@
 ---
 name: cangjie-moore-power-of-ideas-conceptual-vaccine
 description: |
-  当你读到一篇煽动性极强、读完只想转发不想追问的材料时使用：查三信号——情绪词密度、无来源的权威、把复杂事压成单一原因；命中两条即暂停转发，先核来源；判据是「三信号检查＋来源核实」。适用于网络信息、宣讲材料、销售话术、舆情应对。不适用于已核实的官方通报（按通报）。英文触发： a conceptual vaccine.
+  当你读到一篇煽动性极强、读完只想转发不想追问的材料时使用：查三信号——情绪词密度、无来源的权威、把复杂事压成单一原因；命中两条即暂缓转发（项目初筛阈值，须结合证据判断），先核来源；判据是「三信号检查＋来源核实」。适用于网络信息、宣讲材料、销售话术、舆情应对。不替代正式事实调查、专业核验或平台内容审核。英文触发： a conceptual vaccine.
 source_book: 摩尔、布鲁德《思想的力量》
 source_chapter: Chapter 1 Powerful Ideas, pp.9–13 (inspiration only; no direct author method)
 tags: [moore, media, cangjie]
