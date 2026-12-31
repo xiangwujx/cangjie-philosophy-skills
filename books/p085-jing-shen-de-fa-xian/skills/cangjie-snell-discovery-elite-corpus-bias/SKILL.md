@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-elite-corpus-bias
 description: |
   当你要用少量留存材料（精英文本、成功案例、来开会的那些人）推断整体时使用：估算材料覆盖的人群比例，写出被静默的群体，再把结论限定到材料能支撑的范围；判据是「覆盖率估计＋一句限定」。适用于历史推断、用户研究、基层调研、组织诊断。不适用于样本设计良好的调查（按抽样）。英文触发： whose voices survived?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 7.1 二；5.2 第3步；6.3
 tags: [snell, evidence, cangjie]
 related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-sne
 
 # 千分之一的材料，能代表全体吗
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 古代留存下来的几乎全是精英文学与哲学文本；农民、妇女、工匠如何理解「自我」我们一无所知，而他们占人口的绝大多数——用荷马与柏拉图推断「希腊人」，是以千分之一推断全体（7.1 二）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-negative-evidence-strength, cangjie-sne
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
