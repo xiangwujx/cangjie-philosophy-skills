@@ -213,3 +213,24 @@ Crofts梳理了Williams、Knox、Gaskin、Pelliccia等对Snell词汇方法的批
 据此新增暂定Skill `cangjie-snell-linguistic-conditions-of-abstraction`，把作者研究路径提炼为“日常语言资源—语法机制—概念操作—历时变化”的追踪方法；同时明确不接受“希腊语独有地决定科学诞生”的强因果/文明等级结论。
 
 **证据边界**：目前可见第十章转录，不等同于取得1953年英译本完整扫描或德文后期定型版正文。该方法先标为早期英译转录支持，待后期版原文复核。
+
+
+## 14. 第九章“从神话到逻辑：比较的作用”原文转引
+
+本轮取得David Holt 1988年论文 *Making an Appearance: The Hazard of Being a Person and Our Stake in the Theatre*。该文在讨论“likeness”时，明确引用并转引Snell第九章对《伊利亚特》战士如海边岩石般坚守的比喻分析，注明其来源为 *The Discovery of the Mind* 第九章。
+
+被转引的Snell原文要点：
+- 比较的来源是动作性谓词，而不只是本体与喻体的静态属性相似；
+- 荷马比喻的艺术力量来自丰富的关联，含义可超出明说的比较核心；
+- 人的行动需要比较才能获得充分表达；
+- 无生命对象通过人的经验被理解，而该对象又反过来帮助人理解自身行为，形成相互解释。
+
+交叉研究：
+- Emory学位论文将Snell的论点概括为：荷马比喻表达短暂、具体的生命情境，恩培多克勒的哲学比较则把比较推进到普遍、恒常的事实表达。
+  https://etd.library.emory.edu/downloads/3f4625777?locale=es#page=42
+- *Allegory in Early Greek Philosophy* 讨论荷马史诗比喻如何从具体动作和情境中呈现事物本质，以及早期哲学家如何将比较转为更抽象的关系表达。
+  https://dokumen.pub/allegory-in-early-greek-philosophy-9783838274256.html
+
+据此新增暂定Skill `cangjie-snell-simile-to-analogical-reasoning`，提炼为“触发谓词—延伸意象—双向解释—普遍性边界”的分析程序。由于目前依据的是二级文献转引而非整章原文，该卡暂不升格为完整原著核验通过。
+
+**边界提醒**：从具体比喻到逻辑类比的历史叙事是Snell的解释框架；不得把它当作所有文化必然经历的单线进步阶段。
