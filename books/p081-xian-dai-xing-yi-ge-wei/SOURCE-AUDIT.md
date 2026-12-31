@@ -143,3 +143,11 @@ P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未�
 2. 不再声称Walker译本是“第一份完整英译”；只记录1996年版本自身的出版说明如此宣称。
 3. 将1992年Nicholsen译本列为待比较版本。取得全文后再比较起讫段落、删节、注释和术语选择。
 4. 该书目冲突不影响本轮对Walker文本的分析，但会影响版本史和“首译”判断。
+
+
+## 13. 德文原文的补充版本入口
+
+- 1990年Reclam论文集 *Die Moderne, ein unvollendetes Projekt: Philosophisch-politische Aufsätze 1977–1990*（Leipzig: Reclam, 254页）目录将目标演说列于第32页；Google Books目录也显示“Die Moderne ein unvollendetes Projekt 1980 | 32”。Open Library将该德文版本列为可借阅，并标注有德文预览。该记录提供了比逐页新闻网页更稳定的德文原文版本入口。
+- 当前工具无法进入Open Library的受限预览/借阅文本，因此尚未完成该版本正文的逐页读取；不把“可借阅”目录状态写成已经获得文本。
+- 2026年Reclam另推出Oliver Jahraus编的单篇演说及评论本，正文原演说约pp.5–33，整书154页；出版社有Leseprobe入口，但当前访问工具无法读取样章。
+- 后续若能从Open Library或2026年Reclam样章取得德文正文，应以德文文本复核Walker英译的关键术语，尤其是Aufhebung、Moderne/Modernität、Kultur/Sociale Modernisierung、Lebenswelt和三种保守主义名称。
