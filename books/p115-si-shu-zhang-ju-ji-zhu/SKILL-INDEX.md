@@ -1,19 +1,38 @@
 # 朱熹《四书章句集注》 · Skill 索引
 
-- 源稿：`朱熹《四书章句集注》.md`
-- 卡片数：12
+- 原著：朱熹《四书章句集注》（南宋）
+- 当前工作文本：维基文库点校本；四库全书本作对照
+- 当前卡片：8张
+- 原著来源与版本记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 来源定位与身份 |
 |---|---|---|---|
-| 1 | `cangjie-zhu-four-books-three-layer-reading` | 经、注、「愚按」：三层不能混着读 | 当你读注疏体经典（或任何带解读的权威文本）时使用：逐段标层——这是经文、是前人注、还是注者自断；凡注文所说经文中并无其字 |
-| 2 | `cangjie-zhu-four-books-what-was-added` | 凡说「回归原典」，先看他添了什么 | 当有人宣称「这才是原书本义」时使用：做增删核对——查三处（补了哪段、改了哪个字、动了哪处次序），再问改动的理由；判据是「 |
-| 3 | `cangjie-zhu-four-books-li-two-senses` | 「理」有两义：所以然与所当然 | 当讨论中「理」被随意使用（有时指规律、有时指应当）时使用：两义分栏——所以然（事物为何如此）、所当然（人应当如何），混一 |
-| 4 | `cangjie-zhu-four-books-xing-ji-li` | 性即理、心统性情：三层为何不矛盾 | 当有人把「人性本善」与「人有恶行」当成矛盾，或把「心」与「性」当成一物时使用：搭三层——性（理）、情（性之发）、心（统二 |
-| 5 | `cangjie-zhu-four-books-gewu-to-penetration` | 格物到「豁然贯通」：最弱的一步要写清 | 当你用「积累到一定程度自然就通了」解释学习或改革成效时使用：补判据——贯通发生在什么条件下、以什么为标志、不通时怎么办； |
-| 6 | `cangjie-zhu-four-books-step-order-no-skip` | 次第不可躐等：八条目要一条条走 | 当你面对一项需要多层推进的事（修身、带队伍、改造一个村），想跳过前一步直接做后一步时使用：查次第——格致诚正修齐治平，前 |
-| 7 | `cangjie-zhu-four-books-reading-six-methods` | 读书六法：慢读、熟读、切己 | 当你读书很多却记不住、用不上时使用：按六法走一遍——居敬持志、循序渐进、熟读精思、虚心涵泳、切己体察、着紧用力；判据是「 |
-| 8 | `cangjie-zhu-four-books-jujing-attention` | 居敬：把注意力当工夫来管 | 当你注意力散乱、事情多而心不在一处时使用：做居敬练习——一事当前先收心（三息）、一次只做一件、做完留一句记录；判据是「一 |
-| 9 | `cangjie-zhu-four-books-zhonghe-before-after` | 情绪还没起的时候，功夫在哪 | 当你的问题是「脾气上来才后悔」时使用：分两段用工——未发时（平时）养一个稳定的注意与价值定向，已发时（当场）只做节制与省 |
-| 10 | `cangjie-zhu-four-books-daotong-line` | 立一条传承线，就同时贬了线外的人 | 当你用「正统」「正宗」「一脉相承」来确立某个做法时使用：查代价——这条线排除了谁、被排除者的贡献是否被低估；判据是「线内 |
-| 11 | `cangjie-zhu-four-books-ladder-to-wall` | 梯子一旦成了标准，就变成墙 | 当一本教材、一套模板、一项流程成为唯一正解，新人只能照抄不能发问时使用：拆墙回梯——把注本与经文分开、把流程与目的分开， |
-| 12 | `cangjie-zhu-four-books-exam-standard-effect` | 一本书成了考试标准，怎么读它才不吃亏 | 当你要读一本已被奉为标准（教材、权威解读、行业规范）的书，怕读成教条时使用：三步还原——先把教条还原为论证，再找出它回答 |
+| 1 | `cangjie-zhu-four-books-three-layer-reading` | 分层阅读经文、集注与后出材料 | 经文/章句/集注结构有原文依据；分层核对流程是项目方法 |
+| 2 | `cangjie-zhu-four-books-what-was-added` | 比较底本、改序、补传与训释性改字 | 《大学章句序》直接说明编辑行为；审计表是项目方法 |
+| 3 | `cangjie-zhu-four-books-li-two-senses` | 辨析理、性、情的关系 | 《中庸章句》有性即理、性情和理的不同用法；两义分析是项目归纳 |
+| 4 | `cangjie-zhu-four-books-gewu-to-penetration` | 从格物穷理走向豁然贯通 | 《大学》格物补传直接依据；研究步骤是项目操作化 |
+| 5 | `cangjie-zhu-four-books-step-order-no-skip` | 按《大学》八条目的先后关系推进 | 八条目和先后次序有原文依据；阶段检查表是项目工具 |
+| 6 | `cangjie-zhu-four-books-reading-six-methods` | 以切己体察检验经典阅读 | 《读论语孟子法》引程子语；不是朱熹六法，六步流程是项目操作化 |
+| 7 | `cangjie-zhu-four-books-zhonghe-before-after` | 未发存养、已发省察：从中和到慎独 | 《中庸章句序》及首章直接依据；复盘流程是项目工具 |
+| 8 | `cangjie-zhu-four-books-daotong-line` | 从道统叙事到经典制度化：追踪正统如何形成 | 道统叙事见《中庸章句序》；科举制度化为后世史实，分析流程是项目工具 |
+
+## 本轮合并与更正
+
+原有12张卡片调整为8张：
+
+- `three-layer-reading` 吸收 `ladder-to-wall`：增加前儒引文、朱熹自按和后世编辑层次；不把注释当作经文。
+- `li-two-senses` 吸收 `xing-ji-li`：保留“性即理”和性情关系；撤销本书未见的“心统性情”归属。
+- `reading-six-methods` 重写：改为《读论语孟子法》中所引程子读书意见，明确不是朱熹六法。
+- `zhonghe-before-after` 吸收 `jujing-attention`：以未发存养、已发省察和慎独为主，不再把后世“居敬持志六法”当作本书正文。
+- `daotong-line` 吸收 `exam-standard-effect`：区分朱熹的道统叙事与元明以后科举制度化。
+- 保留 `what-was-added`、`gewu-to-penetration`、`step-order-no-skip`，明确经文与朱熹补传的边界。
+
+## 使用纪律
+
+- 区分经文、朱熹注释、程子等前儒引文、朱熹自按和后世编辑材料。
+- 不把朱熹补传误作孔子或《大学》古经原文。
+- 不把程子读书意见写成朱熹本人方法。
+- 不把后世《朱子读书法》六法倒灌为本书正文。
+- 不把“未发/已发”简化成单纯的事前/事后情绪管理。
+- 不把朱熹道统主张等同于客观历史事实。
