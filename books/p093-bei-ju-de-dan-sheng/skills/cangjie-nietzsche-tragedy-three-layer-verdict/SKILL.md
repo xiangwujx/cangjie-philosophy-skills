@@ -12,7 +12,7 @@ tags: [nietzsche, evaluation, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-antidote-co-reading, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
 
-# 史实、诊断、处方：三层分开判
+# 史实、诊断、处方：分层核验
 
 ## R — 原文 / 原著方法论资源
 
