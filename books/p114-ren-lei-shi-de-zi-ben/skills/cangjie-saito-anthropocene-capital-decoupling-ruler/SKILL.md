@@ -1,10 +1,11 @@
 ---
 name: cangjie-saito-anthropocene-capital-decoupling-ruler
 description: |
-  当有人用「单位 GDP 碳排放下降」证明已经绿色时使用：用脱钩尺量——相对脱钩（强度降）与绝对脱钩（总量降）分开看，再把总量与规模变化对齐；判据是「两栏数据＋总量趋势」。适用于政策评估、企业报告、能源规划、宣讲材料审读。不适用于仅讨论技术潜力的研究（按其口径）。英文触发： relative or absolute decoupling?
+  当有人用「单位 GDP 碳排放下降」证明已经绿色时使用：用脱钩尺量——相对脱钩（强度降）与绝对脱钩（总量降）分开看，避免把增长前提下的脱钩主张直接等同于总量下降，再把总量与规模变化对齐；判据是「两栏数据＋总量趋势」。适用于政策评估、企业报告、能源规划、宣讲材料审读。不适用于仅讨论技术潜力的研究（按其口径）。英文触发： relative or absolute decoupling?
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点三；第二章
+source_chapter: 第2章「気候ケインズ主義の限界」（官方目录证据；正文待核）
 tags: [saito, measurement, cangjie]
+provenance: author_topic_plus_project_measurement_workflow
 related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cangjie-saito-anthropocene-capital-efficiency-rebound, cangjie-saito-anthropocene-capital-sdg-opium-test]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 
 ## R — 原文 / 原著方法论资源
 
-「绝对脱钩」是幻觉：脱钩有「相对」（强度降）与「绝对」（总量降）之别；第二章列「脱钩乃幻觉」「正在发生的是再挂钩」「杰文斯悖论」诸节，结论是相对脱钩可见、绝对脱钩难成（中译·第二章；论点三）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录显示第2章讨论相对/绝对脱钩、增长陷阱、生产率陷阱、再挂钩与杰文斯悖论。作者质疑在持续经济增长前提下依靠脱钩实现气候目标的路径。现有卡片把单位强度与排放总量分栏、画三年趋势、核对规模变量，属于项目测量工具。尚未取得第2章正文，不能把“绝对脱钩是幻觉”扩张为所有情境下的普遍物理定律。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 
 ## A1 — 原著中的应用
 
-解析稿把「脱钩尺」列为第二件认知工具：看一承诺，先问绝对还是相对（二·认知贡献）。
+第2章目录确认脱钩是本章核心问题；两栏数据、趋势线和规模变量是项目为评估具体方案增加的步骤。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。授权全文尚未取得；目前直接原文证据范围见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
