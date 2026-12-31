@@ -267,3 +267,9 @@ Udo Friedrich 2025年论文“Der Lebensweg: Historische Semantiken einer diagra
 ## 1974年后记p.290：语义变化与思想史证据
 
 Mishliborsky 2019年论文注释6逐字引述Snell后记p.290：“Die Entwicklung von Wortbedeutungen Aufschluss geben kann über Wandlungen des Denkens”（词义的发展能够为思想的变化提供线索）。该句与后记p.287关于以精细文本证据追踪知识增长的自述相互补充，可作为现有语义分析Skill的方法论旁证。它不意味着词义变化可自动证明思想进步，也不替代各章节原文核验；后记全文仍未取得。不新增Skill，详见SOURCE-AUDIT第85节。
+
+
+
+## 第九章二级批评全文细读：荷马史诗时间结构
+
+Liebermann《Entwicklung und Fortschritt?》相关段落已全文读取（2025年发布，作者说明源自1984年演讲的修订稿）。其批评将Snell“神话—因果思维”限定在特洛伊传说与歌者当下的关系，指出Snell对《伊利亚特》内部时间已作修正（Snell 1955, pp.208ff.）。Liebermann进一步以涅斯托尔的劝说、凤凰讲述墨勒阿革洛斯故事、回忆服务于当下问题、九年前事件被压缩为“昨天或前天”等例子，说明《伊利亚特》的过去与当下不构成简单线性因果链；《奥德赛》则更明显地呈现个人生命史。《工作与时日》的神话用于解释和劝诫当下，索伦则呈现经验积累和时间正义的不同结构。以上均为Liebermann的批评与重建，不归给Snell；第九章原文全文仍未取得，不新增Skill。详见SOURCE-AUDIT第86节。
