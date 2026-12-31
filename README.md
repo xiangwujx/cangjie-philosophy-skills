@@ -136,8 +136,8 @@
 | 128 | 戴维·查尔默斯《有意识的心灵》 | 6 张作者方法 Skill + 5 项项目级工具 | `books/p106-you-yi-shi-de-xin-ling/` |
 | 129 | 戴震《孟子字义疏证》 | 5 张作者方法 Skill + 3 项项目级工具 | `books/p107-meng-zi-zi-yi-shu-zheng/` |
 | 130 | 托比·奥德《深渊》 | 2 张作者方法 Skill + 8 项项目级工具 | `books/p108-shen-yuan/` |
-| 131 | 托马斯·内格尔《分析哲学与人类生活》 | 12 张 | `books/p109-fen-xi-zhe-xue-yu-ren/` |
-| 132 | 托马斯·内格尔《心灵与宇宙》 | 12 张 | `books/p110-xin-ling-yu-yu-zhou/` |
+| 131 | 托马斯·内格尔《分析哲学与人类生活》 | 13 张（含1张准确归属Scheffler方法的研究卡） | `books/p109-fen-xi-zhe-xue-yu-ren/` |
+| 132 | 托马斯·内格尔《心灵与宇宙》 | 13 张（1项作者明确提出的比较哲学方法＋12项项目迁移工具） | `books/p110-xin-ling-yu-yu-zhou/` |
 | 133 | 托马斯·塞缪尔·库恩《必要的张力》 | 12 张 | `books/p111-bi-yao-de-zhang-li/` |
 | 134 | 拉尔夫·沃尔多·爱默生《论自然》 | 12 张 | `books/p112-lun-zi-ran-2/` |
 | 135 | 摩尔、布鲁德《思想的力量》 | 12 张 | `books/p113-si-xiang-de-li-liang/` |
