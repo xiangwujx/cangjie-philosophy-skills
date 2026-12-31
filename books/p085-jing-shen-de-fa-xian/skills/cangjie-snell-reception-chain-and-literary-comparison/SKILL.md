@@ -3,7 +3,7 @@ name: cangjie-snell-reception-chain-and-literary-comparison
 description: |
   当某位作者、作品或风格被后世以固定标签理解，或现代作品与古代作品看似相似时使用：先找到具体接受文本，再逐层追踪中介来源、引用/改写关系和批评惯例，比较原作与接受文本的形式及语境，最后区分直接继承、经由中介形成的传统和独立相似。判据是「原作—中介—接受者链条＋文本对应＋语境差异＋继承判断」。适用于文学接受史、思想史、艺术史和概念传播研究。不适用于仅凭主题相似就断定直接影响。英文触发：trace reception chains and distinguish direct influence from mediated tradition.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on the 1948 German 2nd edition)
-source_chapter: Chapter 12, "Art and Play in Callimachus", pp. 264–280 (1953 English edition; online author-text excerpt)
+source_chapter: Chapter 12, "Art and Play in Callimachus", pp. 264–280, and Chapter 13, "Arcadia: The Discovery of a Spiritual Landscape" (1953 English edition; online author-text excerpts)
 method_origin: author_text_directly_available_earlier_edition
 tags: [snell, reception-history, intertextuality, literary-comparison, historical-context]
 related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-discovery-abductive-alternatives]
@@ -17,7 +17,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 作者没有仅凭两位诗人的表面相似就判断直接影响，而是重建“古代作品—罗马接受—近代文学惯例—歌德”的传递链，并比较各阶段的文学观念、形式偏好和历史处境。
 
-本卡依据1953年英译本第十二章可见作者正文。该英译本以1948年德文第二版为底本；本章原文属于早期版本材料，尚未与1975年后期定型版逐句校勘。
+本卡依据1953年英译本第十二章可见作者正文，以及第十三章《Arcadia: The Discovery of a Spiritual Landscape》的部分作者正文。两章均展示作者追踪文学材料在不同时代之间的转化；英译本以1948年德文第二版为底本，尚未与1975年后期定型版逐句校勘。
 
 ## I — 方法论骨架
 
@@ -39,7 +39,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 1. **确定接受对象**：明确现代作者/批评者如何描述某一古代作品、人物或风格，记录其具体文本出处。
 2. **建立时间链**：按时间列出原作、早期接受者、关键中介、批评传统和当前接受者。
 3. **寻找中介证据**：检查直接引文、改写、翻译、选本、教育传统、批评术语和作者自述；没有证据时，不假定直接影响。
-4. **回到原作对读**：比较原作与接受文本中的具体段落、形式特征、语义重点和评价尺度。
+4. **回到原作对读**：比较原作与接受文本中的具体段落、形式特征、语义重点和评价尺度；若研究的是母题或文学空间，逐一核对其来源文本与改写位置。
 5. **区分传统标签与原作特征**：判断某一形象是原作明确呈现，还是由后世选择性引用、删节和批评惯例固定。
 6. **恢复各自语境**：说明原作时代与接受时代的文学制度、知识背景、受众和审美目标。
 7. **分类关系**：分别标记直接继承、经由中介的间接接受、反向重释、独立相似或无法确定。
