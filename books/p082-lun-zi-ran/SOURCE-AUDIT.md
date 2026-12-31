@@ -277,3 +277,30 @@ Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most
 - 仓库此前记录的“评论结构核验”仅能确认目录、序言及书中评论部分的组织位置与性质；不能扩大为已逐条核验评论正文。
 
 **结案边界**：P082七项Skill的原诗结构提炼、现存诗句核验、关键异文和篇章结构争议审查已完成；按当前可访问公开证据范围结案。未取得的完整评论正文和Laks–Most完整希腊文本逐行对校，不作为本轮已完成事项。若日后取得完整底本，可针对具体未决问题补充，不重复已完成的结构重蒸馏。
+
+
+## 12. 关键希腊文本异文：B1.3、B1.29、B6.3
+
+### 12.1 DK B1.3：序诗路线的残损句
+
+Berruecos Frank 2021指出，Laks–Most将πάντ᾽ ἄστη印入正文，但该读法没有任何手稿支持；译文加问号，校勘注仅标注Mutschmann的错误合法化。Hülsz与Berruecos 2018另提出对该残句的重构，涉及对ΑΥΤΗ序列的重新切分。B1.3不应在未说明读法的情况下被用来证明叙述者“知晓一切”或序诗具有某种固定结构。
+
+### 12.2 DK B1.29：真理的形容词
+
+该处传有εὐφεγγέος、εὐπειθέος、εὐκυκλέος三种读法。Coxon依据Simplicius的见证采用εὐκυκλέος；Laks–Most采用Sextus所传εὐπειθέος，译为“well-convincing”。Berruecos Frank 2019专文讨论εὐκυκλέος及其“圆/环绕”含义，并指出其与B8球体意象的可能联系。不同读法会改变序诗中“真理”的修饰语及其与后文存在者球体形象的关系。
+
+### 12.3 DK B6.3：第三道路解释的文本条件
+
+Simplicius手稿在B6.3处有残缺。Diels依据B7.2的动词提出εἴργω补字；Cordero等人提出ἄρξει或ἄρξω等替代方案，以避免将B6读成女神排除两条道路、另有第三条道路的结构。Laks–Most沿用Diels的εἴργω。故“第三道路”并非只涉及哲学解释，也受B6.3校勘选择影响；引用时必须同时注明底本文字和解释立场。
+
+### 12.4 对Skill的影响
+
+- 探究路径卡已增加B6.3残缺及不同补字对道路结构的影响。
+- 诗性框架卡已增加B1.3、B1.29异文，防止由不稳定读法推导序诗结构。
+- 残篇传承卡要求对关键异文并列记录手稿见证、编辑补字和解释后果。
+
+### 12.5 主要二级文献
+
+- Bernardo Berruecos Frank, “Bene rotunda et globosa veritas: Epithets of Truth in Parmenides DK28 B1.29”, *Archai* 26 (2019), DOI: 10.14195/1984-249X_26_2.
+- Enrique Hülsz and Bernardo Berruecos Frank, “Parménides B1.3: una nueva enmienda”, in *Ways to Think: Essays in Honour of Néstor-Luis Cordero* (2018).
+- Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most”, *Diánoia* 66, no.87 (2021–2022), DOI: 10.22201/iifs.18704913e.2021.87.1839.
