@@ -519,3 +519,31 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 第4、8、21章的早期正式发表题名、刊物、评论对象已进一步确认。
 - 第8章文章题名为“Better Ways to Help”；第21章为“Rain, Figaro and Metaphysics”。
 - 本轮没有新增TLS正式网页全文。第三方摘录、二手论文引文只作定位，不计为原著全文。
+
+
+## 十五、第13章初刊出处确认与第19章原文入口复核
+
+### 15.1 第13章：The Illusion of Tax Fairness（pp.132–138）
+
+- 2023年OUP致谢页将其初刊出处列为 *The Boston Globe*, 2003-01-26。
+- NYU Law School官方出版物中的作者书目确认完整题名：“Tax Travesties. Bush is Wrong: It’s Not ‘Our Money.’”，署名Liam Murphy与Thomas Nagel，刊于Boston Globe 2003-01-26，H1版。
+- 官方书目PDF：https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
+- 该文章与Murphy、Nagel的*The Myth of Ownership: Taxes and Justice*（2002）有直接思想和文本关系。后者正式出版社版本及作者论述可辅助理解，但不能未经比对就视为2003年Boston Globe文章或2023年OUP章节的同一文本。
+- 当前未取得Boston Globe原始网页全文；该章初刊身份已确认，全文待查。
+
+### 15.2 第19章：The Core of Mind and Cosmos（pp.205–207）
+
+- 初刊：*The New York Times* Opinionator/The Stone，2013-08-18。
+- 早期文章正式标题：“The Core of ‘Mind and Cosmos’”。
+- 原始NYT旧站入口：https://opinionator.blogs.nytimes.com/2013/08/18/the-core-of-mind-and-cosmos/
+- 旧站页面在本轮无法直接打开；搜索结果可见部分正文。
+- 2013年同期转载页面保存了文章正文，但不是NYT原始页面；在未确认转载许可前，不将其作为原著底本。
+- 2016年波兰文期刊译文明确注明译自该NYT文章并注明来源，证明作者文章有授权翻译传播线索；但译文不能替代英文原文。
+- 当前标记：原始文章身份已确认，原始页面全文未直接读取。
+
+### 15.3 章节访问状态汇总修正
+
+- 作者正式初刊全文/出版社连续正文已取得：第1、2、3、5、6、7、9、10、11、12、14、15、17、18、20、22、23章，共17篇。
+- 初刊身份已确认但全文未直接取得：第4、8、13、16、19、21章，共6篇。
+- 其余第24—33篇为纪念文章，仍需按各篇原始悼文/纪念文来源另行追踪；不因其属于作者纪念文章而假设初刊渠道。
+- 本计数严格区分作者原始初刊全文、OUP版权样读正文、原文搜索索引、第三方转载及二手摘要。它只表示作者原始文本的可得性，不代表2023年收入本书版本已完成逐字校勘。
