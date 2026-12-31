@@ -120,3 +120,8 @@ Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/
 ## 第十三章候选方法线索（不新增Skill）
 
 第十三章“Das Symbol des Weges”在2011年第九版pp.219–230；1955年第三版对应pp.320–333。Nuber 2011年博士论文直接转引Snell第三版p.322，指出道路意象作为古老象征，持续生成并更新思想传统。该引文足以确认章节主题的一个核心论点，但不足以复原作者完整方法；暂列候选，不新增Skill。
+
+
+## 第十二章Skill的共时校正
+
+现有 `cangjie-snell-linguistic-conditions-of-abstraction` 已补入作者能动性和共时分析步骤。依据是斯内尔1969年《Tyrtaios und die Sprache des Epos》前言中对纯历时方法的自我限制（由Mishliborsky 2024年引述），并非1953年英译本第十章逐字内容。
