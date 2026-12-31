@@ -12,7 +12,7 @@ tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-quote-provenance-check, cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-antidote-co-reading]
 ---
 
-# 作者的「上诉状」也要读
+# 读作者的自我批评：修订与保留
 
 ## R — 原文 / 原著方法论资源
 
