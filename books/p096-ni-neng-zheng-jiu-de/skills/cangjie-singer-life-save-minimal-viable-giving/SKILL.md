@@ -1,66 +1,42 @@
 ---
 name: cangjie-singer-life-save-minimal-viable-giving
 description: |
-  当你因为「做不到理想程度」而干脆一点不做（捐款、锻炼、帮扶、写作）时使用：设一个最小可行量——按收入的 1% 起步、定时定点、可自动执行，再设晋级规则；判据是「最小量＋自动执行方式＋晋级规则」。适用于捐赠额度、志愿频次、习惯养成、单位公益指标。不适用于法定最低标准（按法定）。英文触发： start at one percent, not at perfect.
-source_book: 彼得·辛格《你能拯救的生命》
-source_chapter: 2 案例；4·1 第四段
-tags: [singer, practice, cangjie]
-related_skills: [cangjie-singer-life-save-default-billing, cangjie-singer-life-save-anti-self-satisfaction, cangjie-singer-life-save-equal-weight-scale]
+  当你认同应该多帮助他人，却总因金额难定、行动靠情绪或捐赠无法持续而停滞时使用：制定与自身收入、家庭责任和生活成本相适应的捐赠计划，并用承诺、自动化和定期复核减少中断。适用于个人捐赠和团队公益制度。英文触发： turn a giving intention into a sustainable plan.
+source_book: Peter Singer, The Life You Can Save: How to Do Your Part to End World Poverty, 10th Anniversary Edition (2019; first edition 2009)
+source_chapter: Ch. 5 “Creating a Culture of Giving” pp. 81–110; Ch. 10 “A Realistic Standard” pp. 198–212; Appendix “The Giving Scale” pp. 218–222
+method_origin: project_level_sustainable_giving_plan_from_Singer_public_pledges_and_Giving_Scale
+evidence_level: full_primary_text_verified_2019_edition
+text_layer: project_tool
+tags: [singer, giving-habit, pledge, cangjie]
+related_skills: [cangjie-singer-life-save-equal-weight-scale, cangjie-singer-life-save-effect-audit-three, cangjie-singer-life-save-aid-skepticism-ledger]
+source_analysis: 旧解析稿未在当前Library检出；2019版第5章、第10章和Giving Scale附录完整文本可核验。旧卡把1%写成普遍起点，并将自动扣款误作作者明示步骤；现改为美国收入分档参考和项目级行为设计。
 ---
 
-# 最小可行善行：从 1% 起步，别等完美
+# 把捐赠做成可持续承诺
 
-## R — 原文 / 原著方法论资源
+## R
+第五章讨论公开承诺、捐赠社群、同伴影响和社会规范如何形成捐赠文化。第十章提出“现实标准”，附录给出按美国收入分档的Giving Scale：以2016年美国调整后总收入数据为基础，采用累进式比例。书中对年调整后收入约4万美元、无子女的美国单身纳税人建议1%；更高收入档的建议比例逐步上升。这个1%是特定收入和家庭情境下的建议，不是全球通用最低标准。
 
-辛格自己的渐进标准是阶梯化而非一步到位：年收入十万美元者从 1% 起，五十万者 5%，百万以上者 10%——「从零到一」的行为设计比「从一到完美」的哲学正确重要一百倍（2 案例）。
+## I
+把道德意愿转成可持续安排：金额要符合现实能力，承诺机制要减少遗忘和拖延，捐赠对象要接受效果审查，计划还要定期复核。自动转账等做法属于项目级行为设计，不是书中明示的固定程序。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：第5章pp.81–110，讨论公开承诺、Giving Pledge、捐赠社群和社会规范；第10章pp.198–212及附录pp.218–222，提出现实捐赠标准和Giving Scale。附录分档以美国2016年AGI为基础，按边际区间累进计算。
 
-## I — 方法论骨架
+## A2
+当你每年只在灾难发生或朋友募捐时临时捐款，或常说“以后收入高了再捐”时使用。
 
-门槛越高，跑道越空。
+## E
+1. 先列出税后收入、基本生活支出、债务、扶养责任和必要储蓄。
+2. 选择一个可持续的年度捐赠目标，不把美国Giving Scale直接套用于其他国家。
+3. 可参考书中的分档思路：收入越高，捐赠比例可以逐步提高；若参考具体比例，必须同时注明其美国2016年数据背景。
+4. 选定经效果审查的组织和项目，确定年度或月度金额。
+5. 可设置定期转账、自动扣款或公开承诺；这些是项目级执行设计，确保可暂停、可调整。
+6. 加入同伴讨论或捐赠社群，交流项目效果和失败经验。
+7. 每年复核实际捐赠、收入变化、家庭责任和项目效果，避免把“我已经捐过”当作永久结账。
 
-## A1 — 原著中的应用
-
-解析稿把「先设计最小可行善行（MVG），再谈理想」列为一切高标准倡导的第一课，并指完美主义是道德行动的头号杀手（2 应用启示）。
-
-## A2 — 触发场景
-
-想捐款但觉得太少不好意思；想锻炼但没时间；想做志愿但排不出整块时间。
-
-## E — 可执行步骤
-
-1. 写下那个你一直没开始的善行
-2. 定最小量（收入的 1%、每月一次、每周半小时）
-3. 定自动执行方式（扣款、日程、结伴）
-4. 定晋级规则（何时从 1% 到 2%）
-5. 设一个可见的记录处（账单、打卡表）
-6. 一个月后看是否执行，未执行则再降门槛
-
-**预期产出**：善行项、最小量、执行方式、晋级规则、记录处、回看。
-
-**判停条件**：法定最低标准与硬性指标（社保、安全投入），按法定标准执行，不作「最小可行」下调。
-
-## B — 边界
-
-阶梯不是永久借口：解析稿给出随收入递增的比例，故本卡要求写晋级规则，防止停在起点（4·1 第四段）。
-
-### 使用纪律
-
-- R 段为解析稿对 2 案例 的转述。
-- 须自动执行。
-- 须写晋级规则。
-
-## 相关 Skills
-
-- `cangjie-singer-life-save-default-billing`
-- `cangjie-singer-life-save-anti-self-satisfaction`
-- `cangjie-singer-life-save-equal-weight-scale`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·辛格《你能拯救的生命》（解析稿：彼得·辛格《你能拯救的生命》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- Giving Scale的收入档位和美元金额针对美国纳税人及2016年税务数据，不可直接移植到日本或其他国家。
+- 1%不是对所有人的普遍义务，也不是所有收入水平的充分标准。
+- 自动扣款必须可撤销；公开承诺不是强制要求。
+- 不得以捐赠为由损害基本生活、必要医疗或受扶养人的基本需要。
