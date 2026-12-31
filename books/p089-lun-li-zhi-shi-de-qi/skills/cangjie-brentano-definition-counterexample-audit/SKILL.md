@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；Brentano《Vom Ursprung sittlicher Erkenntnis》及G. E. Moore《Principia Ethica》
 source_chapter: Brentano Vortrag §§23–27；Moore, Principia Ethica (1903), §§10–14
 method_origin: project_level_critical_tool_incorporating_later_moore_critique
+evidence_level: project_level_tool_from_primary_text_and_later_critique
+text_layer: project_tool
 tags: [brentano, moore, definition, counterexample, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-origin-analogy-key-step-test, cangjie-brentano-origin-author-versus-analyst]
 ---
