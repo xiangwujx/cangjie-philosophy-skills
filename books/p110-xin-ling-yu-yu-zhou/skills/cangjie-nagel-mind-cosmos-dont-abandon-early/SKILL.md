@@ -4,7 +4,8 @@ description: |
   当有人主张「这套框架肯定是错的，先废了再说」时使用：要求配对——废什么、用什么替、替的东西能跑多久；替代未成型就只做局部试点而非全废；判据是「替代方案＋可运行验证」。适用于制度废止、系统更换、方法更替、教材改版。不适用于有明确危害须立即停止的事项（先停）。英文触发： don't demolish before you can build.
 source_book: 托马斯·内格尔《心灵与宇宙》
 source_chapter: 无可确认的原著方法来源；Allen Orr仅在序言p.x致谢中出现
-tags: [nagel, reform, cangjie, project_transfer]
+tags: [nagel, reform, cangjie, project_transfer, project_transfer]
+provenance: 项目级工具；原著未提供该方法来源
 provenance: 项目级工具；原著未提供该方法来源
 related_skills: [cangjie-nagel-mind-cosmos-title-vs-build-strength, cangjie-nagel-mind-cosmos-missing-interface, cangjie-nagel-mind-cosmos-either-or-exhausted]
 ---
