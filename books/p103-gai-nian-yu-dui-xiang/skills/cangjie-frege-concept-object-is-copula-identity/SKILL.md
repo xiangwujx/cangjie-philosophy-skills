@@ -5,7 +5,7 @@ description: |
 source_book: Gottlob Frege, "Ueber Begriff und Gegenstand" (1892)
 source_chapter: pp. 193–195
 tags: [frege, logic, copula, identity, cangjie]
-related_skills: [cangjie-frege-concept-object-concept-as-object, cangjie-frege-concept-object-many-decompositions]
+related_skills: [cangjie-frege-concept-object-concept-object-types, cangjie-frege-concept-object-logical-form-vs-grammar]
 ---
 
 # “是”的逻辑拆分：系词与同一关系
