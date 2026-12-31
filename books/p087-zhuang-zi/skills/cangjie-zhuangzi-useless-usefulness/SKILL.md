@@ -4,6 +4,7 @@ description: |
   当有人（包括自己）以「这个没用」「不掺和最好」为由退出，而你分不清是智慧还是逃避时使用：按情境判——乱世保身、恶意内卷、非本职之争属保护；该担当、有他人受损、职责所在则属逃避；判据是「情境归类＋一句去留」。适用于拒绝任务、避争、职场韬晦、家庭责任。不适用于法定职责与安全责任（须承担）。英文触发： protective uselessness or escape?
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《人间世》（内篇第四）；《山木》（外篇第二十）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: multiple
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
