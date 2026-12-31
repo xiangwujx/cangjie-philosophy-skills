@@ -1,19 +1,44 @@
-# 戈特弗里德·莱布尼茨《单子论》 · Skill 索引
+# Gottfried Wilhelm Leibniz, *Monadologie* — Skill 索引
 
-- 源稿：`戈特弗里德·莱布尼茨《单子论》LY.md`
-- 卡片数：12
+- 编号：P102
+- 原文：1714年法文文本；通行书名“Monadologie”并非莱布尼茨本人所题。
+- 工作底本：C. I. Gerhardt, *Die philosophischen Schriften von G. W. Leibniz*, vol. VI (1885), pp. 607–623，法文§§1—90。
+- 原著获取与版本边界：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著对照审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 作者方法 Skills：6张。
+- 项目级迁移工具与误用边界：7项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法卡。
+- 统一格式：RIA++。
+
+## 作者方法 Skills
 
 | # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-leibniz-monadology-simple-unit-check` | 先问它还能不能再分 | 当你要分析一个复杂局面（一个村、一个部门、一场纠纷、一份方案）却不知从哪儿切时使用：找不可再分的最小单位——一直分到再分 |
-| 2 | `cangjie-leibniz-monadology-windows-test` | 它有没有窗户：靠内部程序还是靠外部直连 | 当你判断一个单位（人、岗位、系统、机构）为何这样行动时使用：问它有没有「窗户」——外部能否直接往里投放东西，还是它只按自 |
-| 3 | `cangjie-leibniz-monadology-mirror-readout` | 一个点，映着整个局面 | 当你只能接触少数样本（几户人家、几个窗口、几个人）却要判断整体时使用：把每个样本当作「活的镜子」——它从自己的角度映出全 |
-| 4 | `cangjie-leibniz-monadology-perception-appetite-two-columns` | 两栏写一个人：他看到什么，他要什么 | 当你要解释某人反复出现的某种行为，却只归因于「性格」时使用：写两栏——知觉（他实际注意到了什么、忽略了什么）、欲求（他在 |
-| 5 | `cangjie-leibniz-monadology-monad-ladder` | 三级：深睡、有记忆、能反省 | 当你要判断一个对象（人、团队、组织）处在什么成熟度，并据此定介入方式时使用：按三级定位——只有模糊知觉（深睡式）、有记忆 |
-| 6 | `cangjie-leibniz-monadology-indiscernibles-dedupe` | 一切都一样，那就是同一个 | 当你的名单、指标、机构职能、制度文件出现大量重复，却因名称不同而并存时使用：按不可分辨者同一作去重——若两项在所有可核属 |
-| 7 | `cangjie-leibniz-monadology-preharmony-vs-intervention` | 接口先约好，别靠天天开会协调 | 当两个部门（或心与身、系统与系统）反复不同步、靠临时协调会救火时使用：比较三种方案——每次现场干预（偶因式）、中心统管（ |
-| 8 | `cangjie-leibniz-monadology-best-not-happiest` | 「最好」不等于「人人最舒服」 | 当有人用「这是最好的安排」「总体最优」为个体的痛苦作辩护，或你评价方案时只看满意度时使用：分开两个标准——总体丰富性与秩 |
-| 9 | `cangjie-leibniz-monadology-natural-automaton-layers` | 别找最小零件，每一层都是完整机器 | 当你在拆解一个组织或系统，期待找到「最基础的单元」一次说清一切时使用：改问层层结构——每一层自身都是一个完整装置（有输入 |
-| 10 | `cangjie-leibniz-monadology-infinite-why-stop` | 「为什么」可以问不完，所以要设停车线 | 当你追一个问题的原因，越追越远、越追越虚（追到人性、追到时代、追到天意）时使用：承认偶然事项的理由链条可无限延伸，故须预 |
-| 11 | `cangjie-leibniz-monadology-two-kingdoms` | 两个王国并行：效率的与价值的 | 当一件事同时被「效果／成本」和「应当／情义」两套标准评判，双方各说各话时使用：分成两个王国——自然王国（因果、效率、可测 |
-| 12 | `cangjie-leibniz-monadology-editor-sectioning` | 书名和节号，可能都不是作者给的 | 当你引用一部古书或旧文件，凭「第几节」「书名如此」下判断时使用：先查编辑史——标题、分节、编次是否出自作者本人，还是后人 |
+|---:|---|---|---|
+| 1 | `cangjie-leibniz-monadology-simple-vs-infinite-divisibility` | 单纯实体与无限可分的物质：区分两个本体论层级 | 分析单子、复合物和自然自动机时，区分非广延的单纯实体与无限可分的物质身体。 |
+| 2 | `cangjie-leibniz-monadology-monad-internal-principle` | 单子的内在原则：知觉、欲求、记忆与理性 | 重建单子如何从内部发生变化，并区分知觉、欲求、记忆和理性反省。 |
+| 3 | `cangjie-leibniz-monadology-identity-of-indiscernibles` | 不可分辨者同一：检验个体差异是否真实 | 讨论两个实体是否真正不同，检查其内在规定和个体化根据。 |
+| 4 | `cangjie-leibniz-monadology-sufficient-reason-regress` | 充分理由与偶然系列：不要把操作性停车线冒充终极解释 | 重建偶然事实、理由链、无限回溯与必然实体之间的论证。 |
+| 5 | `cangjie-leibniz-monadology-preestablished-harmony-models` | 前定和谐：比较心身协调的三种解释模型 | 比较物理影响、偶因论与前定和谐，分析莱布尼茨如何解释心身及单子间的协调。 |
+| 6 | `cangjie-leibniz-monadology-best-world-theodicy` | 最佳可能世界：重建整体完善性与局部恶的神义论论证 | 研究最佳可能世界、局部恶、自然王国与恩典王国之间的神学论证。 |
+
+## 项目级迁移工具与误用边界
+
+见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)：
+
+1. 多视角记录表（不等于统计抽样）。
+2. 编辑史与引文核验。
+3. “无窗”类比的使用边界。
+4. “最小单位”类比的使用边界。
+5. “自然自动机”类比的使用边界。
+6. “单子等级”与现实能力评估的边界。
+7. “最佳可能世界”与现实政策的边界。
+
+## 使用纪律
+
+- 单子不是物理最小颗粒；物质身体仍可无限分割。
+- “无窗”是形而上学命题，不是对现实个人或组织的管理判断。
+- 知觉、欲求、记忆与理性是莱布尼茨的单子论结构，不是现代心理测量等级。
+- 不可分辨者同一不是数据库去重规则。
+- 充分理由与无限回溯的论证不能改写成“追五层就停”的管理方法。
+- 前定和谐不是部门接口设计。
+- 最佳可能世界与自然王国/恩典王国不能简化成现代政策的效率/价值双栏。
+- 引用时应注明Gerhardt 1885版本；通行书名及90节编号有编辑史。
