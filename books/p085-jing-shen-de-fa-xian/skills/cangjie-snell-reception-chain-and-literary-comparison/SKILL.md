@@ -117,7 +117,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 ### 阿卡迪亚：第十六章的早期作者正文
 
-1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”（约pp.281–307）也已取得完整OCR。它与后期德文第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊版、1946年收入本书版和后期德文版仍未逐句校勘。
+1953年英译本第十三章“Arcadia: The Discovery of a Spiritual Landscape”（约pp.281–309）也已取得完整OCR。它与后期德文第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”（2011年第九版pp.257–274）主题对应；1944年期刊版、1946年收入本书版和后期德文版仍未逐句校勘。
 
 斯内尔正文直接论述：
 - “文学阿卡迪亚”由维吉尔在公元前42/41年前后创造；地理上的阿卡迪亚此前早已存在。
@@ -130,7 +130,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 因此，本卡的阿卡迪亚案例已从“只有1944年论文元数据和片段”升级为“1953年早期英译本完整章节可读”；但1944年原论文和后期德文定型版仍需独立核对，不能宣称各版全文相同。
 
-来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.12, pp.264–280; ch.13, pp.281–307; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mappings: ch. XV, pp.244–256; ch. XVI, pp.257–274 (2011 9th ed.). See SOURCE-AUDIT §§67–68.
+来源：Bruno Snell, *The Discovery of the Mind*, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.12, pp.264–280; ch.13, pp.281–309; Internet Archive full OCR, item discoveryofmindg00sneluoft. Later German mappings: ch. XV, pp.244–256; ch. XVI, pp.257–274 (2011 9th ed.). See SOURCE-AUDIT §§67–68.
 
 
 ## 第七章作者正文补证：阿里斯托芬—施莱格尔—尼采的审美接受链
@@ -146,3 +146,8 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 **执行步骤补充**：每次追踪接受链时，区分直接引用、结构相似、共同传统和后世理论扩张；再回到原作核验后世论断是否保留了原语境。还要检查后来的批评者是否把局部审美判断转化为普遍文明规律。
 
 **边界**：斯内尔承认无法完全确定《蛙》中哪些观点属于阿里斯托芬个人、哪些属于时代共识；他对阿里斯托芬“浪漫反动者”的评价也属于现代价值判断，应接受审查。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.6, pp.113–135; Internet Archive full OCR, item discoveryofmindg00sneluoft. See SOURCE-AUDIT §75.
+
+
+## 1944年原论文与1953年英译本的来源状态校正
+
+De Gruyter现有1944年原论文“Arkadien, die Entdeckung einer geistigen Landschaft”的官方单篇页面，确认原刊pp.26–41及DOI 10.1515/9783110241143.26；搜索引擎仅索引开篇若干段落，出版社正文仍不可访问。因此1944年原论文全文仍未取得。1953年英译本第十三章完整OCR可读，印刷页码为pp.281–309（此前误记281–307，现已校正）。其开篇与1944年索引片段吻合，但尚不足以证明1944、1946、1953及后期德文各版逐字一致。来源：De Gruyter article page; Internet Archive 1953 translation, ch.13. See SOURCE-AUDIT §77.
