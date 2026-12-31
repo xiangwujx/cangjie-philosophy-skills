@@ -76,3 +76,36 @@ David J. Chalmers, *The Conscious Mind: In Search of a Fundamental Theory*, New 
 ## 核验结论
 
 **原著取得：研究核验文本已取得。** 1996年初版完整PDF可访问，版权与使用边界明确；作者官网提供导论和目录。该文本可用于原著方法审计，但不得复制或重新发布全文。
+
+
+## 本轮补充：合法馆藏与作者早期稿本
+
+### 5. 作者1993年博士论文（早期版本，不是1996年成书）
+
+- 题名：*Toward a Theory of Consciousness*，Indiana University，1993，361页。
+- Google Books全文阅读：https://books.google.com/books?id=tjceAQAAMAAJ
+- Google Books记录标注作者、Indiana University、1993年、361页，并提供Full View。
+- 作者在个人网站说明：1996年《The Conscious Mind》由该博士论文修订扩展而来，增加了三章，收紧论证并调整表达；因此博士论文是重要的作者原始稿本，但不能代替1996年最终出版版。
+- 使用边界：可用于核对前身论证和修订变化，不得把它当作1996年版全文或将二者逐字等同。
+
+### 6. EBSCOhost机构电子书
+
+- KAIST图书馆目录记录了该书的EBSCOhost eBook Collection版本，414页。
+- EBSCO记录入口：https://search.ebscohost.com/login.aspx?direct=true&scope=site&db=nlebk&db=nlabk&AN=55770
+- 这是完整电子书的合法机构访问路线，但需要订阅机构账户登录；本轮确认KAIST目录有此电子书记录，尚未确认日本哪所大学向用户开放该EBSCO记录。
+- 用户若有大学/研究机构图书馆账户，可通过其图书馆入口搜索ISBN 9780195117899或EBSCO AN=55770。
+
+### 7. 日本馆藏与借阅路线
+
+- CiNii Books记录1996年英文版在日本42所大学图书馆有馆藏；包括东京大学总合图书馆、驹场图书馆和人文社会系研究科/文学部图书室。
+- CiNii记录：https://ci.nii.ac.jp/ncid/BA27674654
+- 1997年平装版另有39所大学馆藏记录。
+- 这些是实体馆藏记录，不等于远程电子全文。可通过所在公共/大学图书馆询问馆际互借、到馆阅览或依法允许的章节复制。
+- 日本国立国会图书馆本轮检索到的是2001年日译本《意識する心》，未确认其收藏1996年英文原版的数字全文。
+
+### 8. 其他预览入口
+
+- Google Books 1996年版：仅显示书目信息、目录和选定页面，不是全文。
+- Open Library：1996年版为Preview Only，未发现可直接借阅全文的入口。
+- OverDrive：列出电子书和Sample入口；完整借阅取决于用户所属图书馆是否采购。
+- 作者官网：提供完整目录和导论全文，是目前最可靠的免费官方文本，但不包含全书。
