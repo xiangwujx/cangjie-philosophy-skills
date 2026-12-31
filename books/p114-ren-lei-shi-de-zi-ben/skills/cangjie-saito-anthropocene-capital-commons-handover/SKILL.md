@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 共有的东西，得有人管，也得人人能管。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）支持公共资源共同管理和替代性社会安排的主题；成员边界、使用规则、公示与监督周期仍是本卡的项目治理设计。
 ## A1 — 原著中的应用
 
 本卡把作者关于Common和共同管理的主张转成资源治理清单。规则数量、成员边界与监督周期需要根据具体资源和法律权属设计，不是作者统一规定。
