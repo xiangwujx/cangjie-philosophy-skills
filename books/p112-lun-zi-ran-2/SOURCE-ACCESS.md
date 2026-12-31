@@ -1,0 +1,105 @@
+# P112《论自然》原著来源与版本核验
+
+## 1. 目标底本
+
+Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
+
+- 版本：1836年第一版，最初匿名出版；作者归属为Ralph Waldo Emerson。
+- 出版社：James Munroe and Company, Boston。
+- Wikisource第一版全文（逐页校验并完成转录）：https://en.wikisource.org/wiki/Nature_(1836)
+- 第一版扫描件索引：https://en.wikisource.org/wiki/Index:Nature_(1836).djvu
+- Internet Archive原始馆藏标识：naturemunroe00emerrich
+- Open Library第一版书目：https://openlibrary.org/books/OL7052962M/Nature.
+- LCCN：34025488
+- 第一版实体编目：95页；扫描文件包含110个影像页（含封面、空白页等）。
+- Wikisource说明：作品在全球属于公有领域；逐页转录已完成并经校验。Wikisource转录文本另以CC BY-SA许可提供。
+
+## 2. 第一版目录与原书页码
+
+1836年第一版目录如下：
+
+- Introduction — p.5
+- Chapter I. Nature — p.9
+- Chapter II. Commodity — p.15
+- Chapter III. Beauty — p.19
+- Chapter IV. Language — p.32
+- Chapter V. Discipline — p.46
+- Chapter VI. Idealism — p.59
+- Chapter VII. Spirit — p.76
+- Chapter VIII. Prospects — p.82
+
+目录来源：https://en.wikisource.org/wiki/Nature_(1836)
+
+本项目后续卡片的页码均以1836年第一版印刷页码为准，不与后来的Collected Works页码或1849年版页码混用。
+
+## 3. 可合法读取的完整数字文本
+
+### 3.1 Wikisource 1836第一版
+
+- 全书目录与版本说明：https://en.wikisource.org/wiki/Nature_(1836)
+- Chapter I：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1
+- Chapter II：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_2
+- Chapter III：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_3
+- Chapter IV：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_4
+- Chapter V：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_5
+- Chapter VI：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_6
+- Chapter VII：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_7
+- Chapter VIII：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_8
+
+该转录页注明1836年作品属于公有领域，页面转录已校验；Wikisource文字以CC BY-SA许可发布。可作为本项目逐章核验底本。
+
+### 3.2 第一版原始扫描
+
+- Wikimedia Commons原始PDF扫描：https://commons.wikimedia.org/wiki/File:Nature_(IA_naturemunroe00emerrich).pdf
+- Wikimedia Commons原始DjVu扫描：https://commons.wikimedia.org/wiki/File:Nature_(1836).djvu
+- 扫描来源：Internet Archive；数字化来源标注为California Digital Library / University of California Libraries。
+- 版权状态：公有领域。
+
+### 3.3 Project Gutenberg 1849版（比较本，不作为1836底本）
+
+- Gutenberg eBook 29433：https://www.gutenberg.org/ebooks/29433
+- HTML全文：https://www.gutenberg.org/cache/epub/29433/pg29433-images.html
+- 版本：Boston & Cambridge, James Munroe and Company, 1849, “New Edition”。
+- 该版包含Introduction和八章，目录页码与1836年版不同。
+- Gutenberg明确标注其文本在美国属于公有领域。
+- 用途：用于与1836年第一版交叉比对措辞和后期修订，不得将1849年版页码误作1836年版页码。
+
+## 4. 第一版文本结构与核心论证
+
+全书由Introduction和八章组成：
+
+1. **Introduction**：批评知识和文化过度依赖前代传统，提出“与宇宙建立原创关系”的要求；强调当代人应形成自己的诗、哲学、宗教、作品、法则和信仰。
+2. **Nature**：自然经验、独处、自然景观、人的感知与自我超越；提出“透明的眼球”意象。
+3. **Commodity**：自然对人的物质供给与实用价值。
+4. **Beauty**：自然形式之美、精神/道德之美、智性与艺术创造之美；作者明确以三重方式讨论美。
+5. **Language**：自然事实与精神事实的象征关系，语言和自然之间的联系。
+6. **Discipline**：自然通过空间、时间、劳动、气候、食物、动物和机械力量训练理解力与意志；自然是知识和道德教育的场域。
+7. **Idealism**：讨论自然作为外在实体或心灵现象的认识论问题；强调对自然规律稳定性的信赖与对自然绝对存在的哲学怀疑可以并存。
+8. **Spirit**：自然与普遍精神的关系。
+9. **Prospects**：人应通过精神和行动建立自己的世界。
+
+## 5. 与现有Skill有关的关键文本定位
+
+- “original relation to the universe”：Introduction, p.5；第一版转录页开头。
+- “few adult persons can see nature / most persons do not see the sun”：Chapter I, pp.9–14。
+- “transparent eye-ball”：Chapter I, pp.9–14。
+- Nature’s four uses (Commodity, Beauty, Language, Discipline)：Chapter II, p.15；后续章节分别展开。
+- Beauty’s threefold aspects：Chapter III, pp.19–31。
+- Nature as signs/symbols of spiritual facts：Chapter IV, pp.32–45。
+- Nature as a discipline of understanding and will：Chapter V, pp.46–58。
+- Idealism and the status of external nature：Chapter VI, pp.59–75。
+- “build your own world”：Chapter VIII, pp.82–95。
+
+## 6. 当前材料缺口
+
+- 用户仓库README提到的源稿《拉尔夫·沃尔多·爱默生〈论自然〉Y.md》目前不在本书GitHub目录；Library检索也未找到该Markdown文件。当前审计以可核验的1836年英文第一版为底本，不能声称已经逐行比对该中文解析稿。
+- 本轮已取得完整合法公有领域的1836年第一版文本；不需要再以第三方未授权扫描作为底本。
+- 1849年版只作版本比较，不能替代1836年第一版。
+
+## 7. 方法提炼纪律
+
+1. 区分Emerson明确提出的思想结构、叙述性经验、规范性劝告和本项目设计的执行步骤。
+2. 不把现代项目管理流程、量化指标或时间阈值倒灌为Emerson原文方法。
+3. 不把二手研究者对Thoreau《瓦尔登湖》的解释写成Emerson在《论自然》中的主张。
+4. 自然象征关系不是机械的一物一义词典；必须保留语境、类比和解释开放性。
+5. 对原著没有支持的“直觉识别”“两年实验”等操作流程，明确标为项目级工具或撤出本书Skill集。
