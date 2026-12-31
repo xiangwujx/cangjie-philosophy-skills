@@ -5,7 +5,7 @@ description: |
 source_book: Derek Parfit, Reasons and Persons (1984)
 source_chapter: Part II, Ch. 8 §§59–70; Part IV, Ch. 16 §121
 tags: [parfit, time, intergenerational-ethics, cangjie]
-related_skills: [cangjie-parfit-reasons-identity-unbind, cangjie-parfit-reasons-separateness-symmetry]
+related_skills: [cangjie-parfit-reasons-identity-unbind, cangjie-parfit-reasons-separateness-scope-weight]
 ---
 
 # 时间折减审查：把时间偏好与风险折减分开
