@@ -261,3 +261,10 @@ Internet Archive已开放1953年Rosenmeyer英译本 The Discovery of the Mind �
 Internet Archive 1953年英译本完整OCR现已确认第九章“From Myth to Logic: The Role of the Comparison”全文，书内页码约pp.191—225。译者说明记载该文此前发表于1947年《Geistige Welt》。它与后期德文第十一章“Gleichnis, Vergleich, Metapher, Analogie”主题对应，但尚未逐字校勘1975/2011年德文定型版。
 
 全章直接展示斯内尔如何从日常名词分类、形容词和动词比较，推进到荷马明喻、神话范型、萨福/品达比例、梭伦隐含因果、恩培多克勒科学类比、赫拉克利特必要隐喻和柏拉图逻辑分割。它同时强调神话与逻辑并非完全互斥，过渡缓慢且不彻底。现有比较/类比Skill据此补强并修正适用边界，不新增Skill。详见SOURCE-AUDIT第65节。
+
+
+## 第十二章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive完整OCR现已确认1953年英译本第十章“The Origin of Scientific Thought”全文，书内页码约pp.226—245；译者说明记载该文早先发表于1929年《Philosophischer Anzeiger》。该章与后期德文第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011年第九版pp.205—218）主题对应，尚未逐字校勘后期德文版。
+
+全文显示斯内尔如何从定冠词、名词化、神话专名、身体功能隐喻、-sis抽象名词、逻辑连接和被动语态，追踪希腊科学概念的语言条件，并讨论泰勒斯、阿那克西美尼、赫拉克利特、德谟克利特和亚里士多德。作者关于“只有希腊语能展示科学思想从语言内部生成”的主张必须作为待检验的文明史判断，不能当作语言学定论。现有抽象概念Skill据此升级证据等级并补充边界。详见SOURCE-AUDIT第66节。
