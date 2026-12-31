@@ -504,3 +504,26 @@ KAIST记录明确列出：历史问题；原则与给予性；生成性主题初
 **证据结论**：第三章和第五章从“摘要+目录”推进为“章节摘要+独立摘要+较完整章内目录”的结构级交叉核验；没有取得正文，不能升级为全文证据等级，也不因此新增Skill或结案。
 
 来源：KAIST Library详细目录；PhilPapers第三章摘要；Springer官方书目与章节摘要。
+
+## 30. *Intellectus agens*术语的外部辅助核验（第十四轮）
+
+第三章KAIST详细目录将“Intellectus agens: the noetic activity of inquiry”列为独立小节标题。为避免把该词直接等同于亚里士多德或经院哲学中的某种固定心灵官能，本轮追查其胡塞尔研究背景。
+
+### 30.1 可核验的辅助来源
+
+James G. Hart, “Agent Intellect and Primal Sensibility in Husserl,” *Issues in Husserl’s Ideas II*, ed. Thomas Nenon and Lester Embree, Springer, 1996, pp.107–134, DOI 10.1007/978-94-015-8628-3_7。Springer章节摘要说明，该文研究胡塞尔在《观念II》中使用亚里士多德—经院传统“agent intellect”术语的语境，指出其问题同时回应康德式与胡塞尔式问题，并涉及被动综合与自我/行为中心的独特成就。
+
+### 30.2 归属边界
+
+- Hart是二级研究者，不是P080作者；该文研究对象是《观念II》中的相关文本，不是Barrette 2026年第三章。
+- P080目录使用的是“Intellectus agens: the noetic activity of inquiry”。这能确认该节主题与探究的noetic活动有关，但不能仅凭标题断言Barrette完全采用Hart的解释。
+- 术语的亚里士多德来源、胡塞尔在《观念II》中的使用、Barrette在P080第三章中的重构，必须分为三个层次；在取得P080正文前，不将其压缩成“主动智力=主动探究”的单一公式。
+- 本轮没有发现哲学库中可直接调用的James G. Hart专门Skill；此前P062–P065 Husserl Skills仍可用于一般概念边界校验，但不替代Hart文章或P080正文。
+
+### 30.3 对第三章候选Skill的处理
+
+已在第三章“从被动触发到主动规定”候选Skill中加入Hart 1996的外部术语提示，并明确其不属于P080原著证据。该提示只用于提醒区分被动感性综合、noetic活动及术语史来源，不增加作者方法步骤，也不提升证据等级。
+
+**证据状态**：Hart章节摘要级；P080第三章仍为摘要+详细目录级。两者均未在本轮取得可读的P080正文。
+
+来源：Springer *Issues in Husserl’s Ideas II*书目页及Hart章节摘要；KAIST Library P080详细目录。
