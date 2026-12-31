@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Zur Genealogie der Moral (1887)
 source_chapter: Erste Abhandlung §§2–11
 method_origin: project_level_tool_from_nietzsche_value_genealogy
+evidence_level: text_derived_value_mechanism_analysis_crosschecked_1887_and_critical_edition
+text_layer: text_derived_analysis
 tags: [nietzsche, master-slave-morality, ressentiment, cangjie]
 related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-genealogy-psychologizing-as-attack, cangjie-nietzsche-genealogist-self-audit]
 ---
