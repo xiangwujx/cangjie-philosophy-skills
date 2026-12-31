@@ -127,3 +127,19 @@ P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未�
 ## 11. 证据等级标注精度修正
 
 6项作者文本分析方法的evidence_level统一由`full_primary_text_analysis`修正为`full_primary_text_translation_analysis`。本项目完整通读的是Nicholas Walker对1980年演说的完整英译；德文原文的初刊和重印身份已核实，DIE ZEIT页面已作部分原文交叉核对，但尚未完成德文全文逐页审读。此修正只调整证据标注，不改变方法内容和Skill数量。
+
+
+## 12. 英译版本优先权冲突
+
+本轮发现1992年英译版本，必须修正此前“Walker 1996是第一份完整英译”的表述：
+
+- 1996年 *Habermas and the Unfinished Project of Modernity* 的Acknowledgements称Nicholas Walker译本是1980年演说原始版本的“first complete English translation”。
+- Paragon House出版社对David Ingram与Julia Simon-Ingram编 *Critical Theory: The Essential Readings*（1992）的官方介绍也称该书包含Habermas这篇文章的“first full translation”。
+- Luca Corchia《Jürgen Habermas: A Bibliography》（2016/2021）将Shierry Weber Nicholsen在该1992年选集中的译文列为“tr. en. compl.”，页码342–356。
+
+这三项记录存在优先权冲突。当前尚未取得1992年Nicholsen译文全文，无法比较两份译文的完整程度，也无法判定哪一份更早或更完整。因此：
+
+1. 保留Walker 1996译本作为本项目目前实际通读和逐页核验的完整文本来源。
+2. 不再声称Walker译本是“第一份完整英译”；只记录1996年版本自身的出版说明如此宣称。
+3. 将1992年Nicholsen译本列为待比较版本。取得全文后再比较起讫段落、删节、注释和术语选择。
+4. 该书目冲突不影响本轮对Walker文本的分析，但会影响版本史和“首译”判断。
