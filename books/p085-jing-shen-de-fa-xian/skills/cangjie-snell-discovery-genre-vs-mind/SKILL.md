@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-genre-vs-mind
 description: |
   当一种表达形式突然大量出现（独白、日记、直播自白、情绪帖），有人据此断言「人的内心变了」时使用：先列出该体裁的形式约束（格律、套语、舞台程式、平台算法），把体裁效应与心态效应分开；判据是「约束清单＋一句可保留的结论」。适用于分析网络表达、读史、评估「某代人变了」的说法、内容创作。不适用于有对照组数据的心态研究（按数据）。英文触发： form constraints, not mental change.
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 3.2 论点六限制；4.1 模型四；7.1 四
 tags: [snell, media, cangjie]
 related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-semantic-field, cangjie-snell-discovery-negative-evidence-strength]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-disco
 
 # 体裁变了，不等于人变了
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 戏剧的「可见性」是表演媒介造成的，不必然反映经验结构的变化——这一条把媒介史与心态史混在了一起，是全书方法上的第二处接缝（3.2 论点六限制；7.1 四）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-disco
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
