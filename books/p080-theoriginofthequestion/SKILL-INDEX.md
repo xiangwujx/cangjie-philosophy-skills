@@ -18,7 +18,7 @@
 | 2 | cangjie-barrette-inquiry-two-attitudes-split | 自然探究与先验现象学探究：对象、来源与视域 | Chapter 2, Toward the Source and Horizon of Acts of Inquiry | 自然/先验问题、怀疑/探究、纯粹自我、世界视域与epoché |
 | 3 | cangjie-barrette-inquiry-effort-of-questioning | 从被动触发到主动规定：追问的个体发生 | Chapter 3, The Genesis of Inquiry | 被动/主动、规范性、规定与区分的多层奋求；合并原初心追溯、触发机制和细部描述练习 |
 | 4 | cangjie-barrette-inquiry-interested-disinterested | 兴趣与无兴趣探究：辨认实践关切如何进入求知 | Chapter 3, The Genesis of Inquiry | interest/disinterest有摘要级依据；两问法与比例量化属于现代工具 |
-| 5 | cangjie-barrette-inquiry-knowing-valuing-method | 从Why/Because分析动机、价值判断与方法规范性 | Chapter 4, Knowing, Valuing, and Further Reflections on Inquiry and Method | 完整独立章节摘要+详细目录交叉核验；操作流程属项目应用，待正文核验 |
+| 5 | cangjie-barrette-inquiry-knowing-valuing-method | 从Why/Because分析动机、价值判断与方法规范性 | Chapter 4, Knowing, Valuing, and Further Reflections on Inquiry and Method | 完整独立章节摘要+详细目录交叉核验；明确区分动机解释与规范性辩护；操作流程属项目应用，待正文核验 |
 | 6 | cangjie-barrette-inquiry-generative-position | 追问的生成根源：从家园好奇到哲学惊异 | Chapter 5, The Generative Roots of Inquiry | 删除“技术式”阶段；并入genesis/generativity层次审校和发展非自动边界 |
 
 ## 二、项目级工具（2项）
@@ -49,3 +49,10 @@
 - 不把Barrette对Husserl的重构写成Husserl原文。
 - 不把现代应用流程伪称为Barrette原著方法。
 - 8项是当前最小可用结构，不代表最终数量；取得正文后可继续合并、重写或删除。
+
+
+## 第二十八轮复核补充
+
+- 第四章候选Skill已明确区分Why/Because动机关系与“应该做什么”的规范性审议：行动理由能够解释行动者为何如此行动，不自动构成其应当如此行动的充分辩护。
+- 该区分作为项目级防混淆护栏，不冒充Barrette明确使用现代分析哲学motivating reasons / normative reasons术语对立。
+- 8项卡片的总结构不变；第三章兴趣/无兴趣探究与第四章价值—意志—方法规范结构仍保持分层，不合并。
