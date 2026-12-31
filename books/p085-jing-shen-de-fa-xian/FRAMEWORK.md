@@ -104,4 +104,4 @@
 
 ## 外部方法论参照：解释从词句到作品整体（不计入P085原著Skill）
 
-Mishliborsky 2024年专著第196页引述斯内尔1932年演讲《Klassische Philologie im Deutschland der zwanziger Jahre》（收于 *Der Weg zum Denken und zur Wahrheit*, p.109）：古代文献搜集只是准备，研究目标是解释；解释由词语、句子推进到单篇作品、整个人，甚至时代精神。此前曾误归为1974年后记，现已更正。该方法论表述属于斯内尔的外部学术文本，不属于《精神的发现》正文或后记，因此不再作为P085 Skill；仅作为理解作者整体研究立场的外部参照。
+Mishliborsky 2024年专著第196页引述斯内尔另文《Klassische Philologie im Deutschland der zwanziger Jahre》（Mishliborsky注记为1932年在Amersfoort的演讲）（收于 *Der Weg zum Denken und zur Wahrheit*, p.109）：古代文献搜集只是准备，研究目标是解释；解释由词语、句子推进到单篇作品、整个人，甚至时代精神。此前曾误归为1974年后记，现已更正。该方法论表述属于斯内尔的外部学术文本，不属于《精神的发现》正文或后记，因此不再作为P085 Skill；仅作为理解作者整体研究立场的外部参照。
