@@ -5,7 +5,7 @@ description: |
 source_book: Gottlob Frege, Die Grundlagen der Arithmetik (1884)
 source_chapter: §§3, 12–17, 87–91
 tags: [frege, analyticity, epistemology]
-related_skills: [cangjie-frege-grundlagen-ask-what-it-is, cangjie-frege-grundlagen-hidden-premise-visible]
+related_skills: [cangjie-frege-grundlagen-ask-what-it-is, cangjie-frege-begriffsschrift-hidden-premise-visible]
 ---
 
 # 检验算术命题的认识根据
