@@ -110,7 +110,7 @@
 | 102 | 安德鲁·巴雷特《The Origin of the Question》 | 8 张（按当前可得公开证据范围结案；正文全文未取得） | `books/p080-theoriginofthequestion/` |
 | 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页） | `books/p081-xian-dai-xing-yi-ge-wei/` |
 | 104 | 巴门尼德《论自然》 | 7 张（当前可访问证据范围结案；B8.4异文、B8.34–41移置及F16/F19传承已核验；未声称完成全面多版本校勘） | `books/p082-lun-zi-ran/` |
-| 105 | 巴鲁赫·斯宾诺莎《伦理学》 | 11 张（拉丁原典锚点已重写；第一轮验收中） | `books/p083-lun-li-xue/` |
+| 105 | 巴鲁赫·斯宾诺莎《伦理学》 | 11 张（当前可访问原典范围结案；初版逐页校勘未声称完成） | `books/p083-lun-li-xue/` |
 | 106 | 巴鲁赫·斯宾诺莎《神学政治论》 | 15 张 | `books/p084-shen-xue-zheng-zhi-lun/` |
 | 107 | 布鲁诺·斯内尔《精神的发现》 | 14 张 | `books/p085-jing-shen-de-fa-xian/` |
 | 108 | 希拉里·普特南《理性、真理和历史》 | 13 张 | `books/p086-li-xing-zhen-li-he-li/` |
