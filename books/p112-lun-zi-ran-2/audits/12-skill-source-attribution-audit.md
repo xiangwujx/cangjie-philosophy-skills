@@ -1,0 +1,92 @@
+# P112《论自然》12项Skill来源归属审计
+
+> 状态：审计进行中。目标底本为1836年英文第一版；来源记录见SOURCE-ACCESS.md。
+
+## 一、底本与方法
+
+- Ralph Waldo Emerson, *Nature*, Boston: James Munroe and Company, 1836。
+- 1836年第一版Wikisource逐页校验转录，公有领域文本；原始扫描来自Internet Archive/California Digital Library。
+- Project Gutenberg eBook 29433为1849年“New Edition”，只作版本比较，不作1836版页码底本。
+- 当前GitHub目录没有README所称的中文解析稿Y.md；Library中也未找到该Markdown文件。本轮直接从1836年英文原著核验现有卡片，不能声称已逐行对照中文解析稿。
+
+本轮使用的相关方法：
+- 原著结构先行：先核实版本、目录、章节页码，再判定Skill归属。
+- 来源分层：区分作者命题、作者经验、叙述意象、二手解释和项目操作化。
+- 不以Skill数量为目标；相近工具合并，无原著来源的卡片不伪装成作者方法。
+
+## 二、全书结构
+
+Introduction提出“与宇宙建立原创关系”；八章依次讨论Nature、Commodity、Beauty、Language、Discipline、Idealism、Spirit、Prospects。四种自然用途（Commodity、Beauty、Language、Discipline）在第二章先被概括，后续章节展开。全书从直接自然经验出发，讨论自然的物用、审美、象征、教育和精神意义，最后转向人与精神的自我建设。
+
+## 三、现有12张Skill初审
+
+| # | Skill | 原著位置 | 初步来源判断与问题 |
+|---|---|---|---|
+| 1 | original-relation | Introduction, p.5 | “original relation to the universe”及“自己的作品、法则、信仰”有直接原文依据；将二手引述改写为现场判断的六步流程是项目工具，不是Emerson提出的方法。 |
+| 2 | use-then-transcend | Chapter II Commodity, p.15；Chapter V Discipline, pp.46–58 | 自然的物质供给只是四种用途之一，且物用服务于更高目的，有原著依据；“两级清单、权重、底座保留/上层开发”是项目评估流程。不得把四种用途简化成作者规定的两层决策模型。 |
+| 3 | beauty-three | Chapter III Beauty, pp.19–31 | 作者明确以三重方式讨论美：自然形式的感官愉悦、与人的意志/德性结合的精神之美、作为智性对象并进入艺术创造的美。现卡把三种面向写成“好看—动心—动手”的线性阶段，过度项目化，应改为三种面向而非发展阶梯。 |
+| 4 | nature-as-hieroglyph | Chapter IV Language, pp.32–45 | 原著明确提出三个层次：词语是自然事实的符号；自然事实是精神事实的象征；自然是精神的象征。现卡“自然是象形文字”可保留为概括，但“一物一义”与把物象当作可随意替换的修辞工具不忠实。 |
+| 5 | correspondence-table | Chapter IV Language, pp.32–45 | 自然与精神之间的象征/对应有原著依据；“建立十行对应表、实景库、去滥用”是项目工具。与Skill 4高度重叠，宜合并为一张自然象征与表达Skill。 |
+| 6 | train-by-field | Chapter V Discipline, pp.46–58 | 原著明确说空间、时间、社会、劳动、气候、食物、运动、动物和机械力量每日训练理解力与理性；农业、天文学、动物学的初步知识也来自实际接触。现场学习有依据；“书本必须让位于田野”“现场课时不少于三成”不是原著原话，是项目安排。 |
+| 7 | intuition-check | 现有来源称Chapter V | 1836年第一版全文检索未发现“intuition”一词；Chapter V讨论自然对理解力和意志的训练，但没有“直觉与猜测”的两分法，也没有要求直觉者报告三个征象。现卡不能归为Emerson方法，建议撤出P112或明确标为无原著来源的项目工具。 |
+| 8 | idealism-as-gymnastics | Chapter VI Idealism, pp.59–75 | 原著讨论自然的外在存在是否可被证明、自然是否是心灵中的现象，以及理性如何改变感知；没有提出“唯心主义不是为了真而是思维体操，用完拆脚手架”。“gymnastics of the understanding”出现在Chapter V关于理解力训练的语境，不是Chapter VI的唯心主义方法。现卡存在跨章错配，应重写为对自然存在地位的哲学假设检验，或标项目级工具。 |
+| 9 | transparent-eyeball | Chapter I Nature, pp.9–14 | “transparent eye-ball”是直接原文，表达自我中心消退、与普遍存在/精神相通；现卡把它解释成“观察者抽离、不在场、不负责”，不是原文含义。观察者位置审查可作为项目迁移，但必须与作者的自我超越经验分开。 |
+| 10 | adult-blindness | Chapter I Nature, pp.9–14 | “few adult persons can see nature / most persons do not see the sun”有直接原文依据；“三问、现场核实、纯描述”是项目化知觉复位工具。 |
+| 11 | build-your-own-world | Chapter VIII Prospects, pp.82–95 | “build your own world”是作者明确劝告，确有原文依据；将其转化为一项调研交付物、一页方案和一个月期限，是项目管理迁移，不能说是Emerson原方法。 |
+| 12 | manifest-needs-experiment | 非《论自然》原文；解析稿引用Thoreau《瓦尔登湖》接受史 | “Emerson宣言、Thoreau两年实验”的比较来自后来的接受史/二手解释，不是Emerson在《论自然》提出的方法。现卡把梭罗实践包装为Emerson技能，来源归属不成立；建议删除或移出P112，不能保留为Emerson作者方法。 |
+
+## 四、当前合并与修订建议
+
+1. 合并Skill 4与5，形成“自然象征与精神意义的对应”Skill。保留作者的三层象征结构，删除机械的一物一义；对应表作为项目工具。
+2. 保留Skill 3，但改为“美的三种面向”，不再写成线性阶段。
+3. 保留Skill 6，但改为“自然作为理解力与意志的训练场”；删除“书本让位于现场”的绝对化表达和固定30%比例。
+4. Skill 7撤销Emerson来源；若没有独立项目用途则删除。
+5. Skill 8按Chapter VI重写；删除“唯心主义思维体操、用完拆脚手架”的作者归属。
+6. Skill 9保留“透明眼球”原文意象，改正其意义；观察者位置审查仅作为项目迁移。
+7. Skill 12撤销Emerson来源；其Thoreau对照不得作为《论自然》原文方法。若与Skill 11重复，则合并或删除。
+8. 对所有卡片标注原书章名和1836年第一版页码；将作者思想、作者叙述和项目操作化分开。
+
+## 五、已核实的关键原文
+
+### 5.1 Introduction
+
+Emerson批评人们只通过前代人的眼睛观看世界，提出当代人也应与宇宙建立原创关系，并创造自己的诗、哲学、宗教、作品、法则和信仰（p.5）。
+
+### 5.2 Chapter I: Nature
+
+- 自然经验使人从日常自我中心中暂时解脱。
+- “transparent eye-ball”表达自我消融和与普遍存在相通，不是现代观察者中立性或责任缺失的论述。
+- 成人常常看见太阳却没有真正看见它；儿童的感知保持新鲜。
+- 自然之美与人的精神状态相互关联，不能简单归为客观景观属性。
+
+### 5.3 Chapter II: Commodity
+
+自然的物质供给是其一种用途，作者明确称其为暂时、媒介性的益处；自然的价值不止物用一项。
+
+### 5.4 Chapter III: Beauty
+
+作者明确区分三种美的面向：形式感官愉悦、与人类意志/德性结合的精神之美、智性把握和艺术创造。它们是三种考察角度，不是必然按顺序升级的项目阶段。
+
+### 5.5 Chapter IV: Language
+
+Emerson提出自然与语言的三层关系：词语指示自然事实；自然事实象征精神事实；自然整体象征精神。象征关系具有类比性和开放性，不是固定编码表。
+
+### 5.6 Chapter V: Discipline
+
+自然中的空间、时间、劳动、气候、食物、运动、动物和机械力量训练理解力与理性；自然也通过行动、工作、社会关系和道德经验训练意志。原文直接支持经验学习，但没有“现场课时30%”等指标。
+
+### 5.7 Chapter VI: Idealism
+
+Emerson讨论自然是否具有独立于心灵的绝对存在，并指出即使对此存疑，人仍然依赖自然规律的稳定性。该章不是“用完即拆的唯心主义工具论”。
+
+### 5.8 Chapter VIII: Prospects
+
+作者以“build your own world”收束全书，强调人的精神和行动参与世界的更新；这不是具体项目交付时间表。
+
+## 六、待完成工作
+
+1. 完成12张卡片的来源归属修订和必要合并/删除。
+2. 修正索引与README中的11/12张数量不一致。
+3. 新建或更新审计记录，确保不再引用缺失的中文解析稿作为原文证据。
+4. 对照1836年第一版与1849年版，确认卡片页码和可能影响解释的修订。
+5. 对所有文件逐一fetch复验，并同步哲学库根README。
