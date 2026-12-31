@@ -3,7 +3,7 @@ name: cangjie-snell-historical-distance-calibration
 description: |
   当解释古代文本、历史观念或异文化材料时，发现自己很容易把它读成现代人的经验或概念时使用：先指出现代读者默认的概念框架，再重建原材料所属的历史语境、表达形式和当时可用的概念资源，最后只作材料允许的比较。判据是「现代预设清单＋历史语境重建＋受限比较」。适用于思想史、概念史、古典文本解释和跨文化研究。不适用于用历史差异回避文本明确表达的相似性。英文触发：calibrate historical distance before interpreting an ancient text.
 source_book: Bruno Snell, Die Entdeckung des Geistes
-source_chapter: Einleitung (2025 Chinese complete translation excerpt, pp. 1–3 on publisher page)
+source_chapter: Einleitung (2025 Chinese complete translation excerpt, pp. 1–3); II Der Glaube an die olympischen Götter (Snell 1975, pp. 35–36, quoted in Winkler 2015, p. 123)
 method_origin: author_text_derived_provisional
 tags: [snell, philology, intellectual-history, historical-context]
 related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-and-concept-genesis]
