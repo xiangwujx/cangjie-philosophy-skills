@@ -75,7 +75,7 @@ Noga Mishliborsky 2024年专著直接引述斯内尔1974年后记（第九版/�
 
 ## 关于斯内尔解释学方法的外部文献校正
 
-此前新增的“从词语解释到历史整体”卡片已撤回。该段关于“文献搜集只是准备、解释从词语和句子推进到作品与时代精神”的德文原文，Mishliborsky 2024年专著实际引自斯内尔1932年演讲《Klassische Philologie im Deutschland der zwanziger Jahre》，收于 *Der Weg zum Denken und zur Wahrheit*，p.109；并非《精神的发现》1974年后记。它可以作为斯内尔整体学术方法的外部参照，但不应列入P085原著Skill。1974年后记本身可核实的方法论自述仍保留为“思想发现过程的文本重建”一项。
+此前新增的“从词语解释到历史整体”卡片已撤回。该段关于“文献搜集只是准备、解释从词语和句子推进到作品与时代精神”的德文原文，Mishliborsky 2024年专著实际引自斯内尔斯内尔另文（Mishliborsky注记为1932年在Amersfoort的演讲）《Klassische Philologie im Deutschland der zwanziger Jahre》，收于 *Der Weg zum Denken und zur Wahrheit*，p.109；并非《精神的发现》1974年后记。它可以作为斯内尔整体学术方法的外部参照，但不应列入P085原著Skill。1974年后记本身可核实的方法论自述仍保留为“思想发现过程的文本重建”一项。
 
 
 ## 1974年后记方法论自述的归并
