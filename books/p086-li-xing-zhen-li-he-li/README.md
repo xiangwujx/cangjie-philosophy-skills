@@ -54,3 +54,8 @@ Hilary Putnam, *Reason, Truth and History*, Cambridge University Press, 1981.
 ## 方法步骤补充
 
 理想化的理性可接受性Skill已补入第五章第105页的规范探究结构：个案判断—低层次准则—整体理论相互修正。该方法线索与Putnam原文中的伦理探究例子相对应，不将其直接归名为Rawls式反思平衡。
+
+
+## 终检结果
+
+8项Skill均具备R/I/A1/A2/E/B结构，related_skills无断链；8个代表性场景均能定位到唯一主技能及其边界。当前范围内结案。
