@@ -3,7 +3,7 @@ name: cangjie-parmenides-truth-doxa-epistemic-status
 description: |
   阅读理论文本中“真理”与“意见/显现”两层内容时，区分其认知地位，既不把意见等同于真理，也不因其不具真确信就将其全部丢弃。英文触发：distinguish truth and doxa.
 source_book: Parmenides, On Nature (conventional title); A. H. Coxon, The Fragments of Parmenides (2009)
-source_chapter: Fragment 1, lines 28–32; Fragment 8, lines 50–61; Fragments 9–19, pp.52–98
+source_chapter: Fragment 1, lines 28–32; Fragment 8, lines 50–61; Coxon Fragments 9–20 (DK B9–B19 plus B15a), pp.82–98
 evidence_level: greek_primary_text_and_critical_edition
 method_type: source_derived_epistemic_structure
 tags: [parmenides, doxa, truth, cangjie]
@@ -14,7 +14,7 @@ related_skills: [cangjie-parmenides-inquiry-path-discrimination, cangjie-parmeni
 
 ## R — 原文论证依据
 
-DK B1.28–32要求听者既学习真理，也学习凡人的意见；这些意见缺乏真正的真确信，但仍须学习其如何形成。DK B8.50–61再次标明真理论述结束，随后进入凡人的意见之“欺骗性安排”；女神仍要求学习它，并称这一宇宙安排具有某种可信/可能性（eikos），足以使听者在判断上不被凡人超越。后续残篇9–19展开光/火与夜等宇宙论内容。
+DK B1.28–32要求听者既学习真理，也学习凡人的意见；这些意见缺乏真正的真确信，但仍须学习其如何形成。DK B8.50–61再次标明真理论述结束，随后进入凡人的意见之“欺骗性安排”；女神仍要求学习它，并称这一宇宙安排具有某种可信/可能性（eikos），足以使听者在判断上不被凡人超越。后续Coxon Fragments 9–20（对应DK B9–B19及B15a）展开天体、光/火与夜、宇宙结构、生命和生成等宇宙论内容；其中Coxon Fragment 20（DK B19）以“依意见而生、延续并终结，名称由人赋予”收束这一部分。
 
 ## I — 方法论骨架
 
@@ -31,7 +31,7 @@ DK B1.28–32要求听者既学习真理，也学习凡人的意见；这些意�
 1. 标出文本从真理论述转向Doxa的具体位置（DK B1.28–32；B8.50–61）。
 2. 记录作者对Doxa的评价词，区分“缺乏真确信”“欺骗性安排”和“具有某种可信/可能性”。
 3. 说明文本为何仍要求学习Doxa，而不是把它从全篇删除。
-4. 重建后续宇宙论：光/火与夜等形式如何组织自然现象。
+4. 重建后续宇宙论：光/火与夜的两种形式如何组织天体、自然现象和生命生成，并留意DK B19关于名称和意见的收束。
 5. 严格区分两条探究道路（DK B2）与宇宙论中的两种形式（DK B8.53–59）；不能把二者直接等同。
 6. 检查Doxa是否作为一个有结构的解释体系发挥作用，以及它的有效性限度在哪里。
 7. 对“欺骗性”“可信/可能性”及两种形式的本体论地位记录不同解释，不以单一译词结束争论。
@@ -48,4 +48,4 @@ DK B1.28–32要求听者既学习真理，也学习凡人的意见；这些意�
 
 ## 来源
 
-Coxon 2009, Fragment 1.28–32 and Fragment 8.50–61, pp.52–54, 80–82; Fragments 9–19, pp.82–98; DK 28 B1, B8–B19。
+Coxon 2009, Fragment 1.28–32 and Fragment 8.50–61, pp.52–54, 80–82; Coxon Fragments 9–20, pp.82–98; DK 28 B1, B8–B19 and B15a. See concordance p.400.
