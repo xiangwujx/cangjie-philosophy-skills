@@ -3,7 +3,7 @@ name: cangjie-snell-reception-chain-and-literary-comparison
 description: |
   当某位作者、作品或风格被后世以固定标签理解，或现代作品与古代作品看似相似时使用：先找到具体接受文本，再逐层追踪中介来源、引用/改写关系和批评惯例，比较原作与接受文本的形式及语境，最后区分直接继承、经由中介形成的传统和独立相似。判据是「原作—中介—接受者链条＋文本对应＋语境差异＋继承判断」。适用于文学接受史、思想史、艺术史和概念传播研究。不适用于仅凭主题相似就断定直接影响。英文触发：trace reception chains and distinguish direct influence from mediated tradition.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation, 1953; based on the 1948 German 2nd edition)
-source_chapter: Chapter 12, "Art and Play in Callimachus", pp. 264–280, and Chapter 13, "Arcadia: The Discovery of a Spiritual Landscape" (1953 English edition; online author-text excerpts)
+source_chapter: Chapter 12, "Art and Play in Callimachus", pp. 264–280 (1953 English edition); German chapter XVI, "Arkadien. Die Entdeckung einer geistigen Landschaft", pp. 257–274 (2011 9th ed.; based on 1944 author article, pp. 26–41)
 method_origin: author_text_directly_available_earlier_edition
 tags: [snell, reception-history, intertextuality, literary-comparison, historical-context]
 related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-discovery-abductive-alternatives]
@@ -17,7 +17,7 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 
 作者没有仅凭两位诗人的表面相似就判断直接影响，而是重建“古代作品—罗马接受—近代文学惯例—歌德”的传递链，并比较各阶段的文学观念、形式偏好和历史处境。
 
-本卡依据1953年英译本第十二章可见作者正文，以及第十三章《Arcadia: The Discovery of a Spiritual Landscape》的部分作者正文。两章均展示作者追踪文学材料在不同时代之间的转化；英译本以1948年德文第二版为底本，尚未与1975年后期定型版逐句校勘。
+本卡依据1953年英译本第十二章可见作者正文，以及第十三章《Arcadia: The Discovery of a Spiritual Landscape》的作者正文。另已取得斯内尔1944年德文原始论文《Arkadien, die Entdeckung einer geistigen Landschaft》全文（*Antike und Abendland* 1, no. 1, pp. 26–41）；该文于1946年收入《精神的发现》，对应德文第九版第十六章（pp. 257–274）。在该文中，斯内尔追踪波利比乌斯关于阿卡迪亚音乐训练的记载、忒奥克里托斯的西西里牧歌传统与维吉尔诗歌之间的材料转化，解释维吉尔如何把历史地理和文学传统重新组合为远离日常现实的诗性精神景观。此处已有1944年作者原始论文全文，证据等级高于此前仅有节选的记录；但1944年期刊版与1946年收入本书版、以及1975年后期定型版仍未逐句校勘。
 
 ## I — 方法论骨架
 
@@ -63,3 +63,10 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 - 原作和接受文本都要回到具体段落。
 - 分开报告文本事实、影响证据和研究者推断。
 - 每条影响链都标注证据强弱。
+
+
+### 第十六章的作者原文补证：阿卡迪亚的文学空间生成
+
+1944年原始论文全文明确显示，斯内尔从维吉尔的阿卡迪亚表述逆向追踪来源：波利比乌斯关于阿卡迪亚人自幼学习歌唱及音乐竞赛的记载，如何与忒奥克里托斯的西西里牧歌范型结合，最终被维吉尔重构为远离现实生活、具有理想化和文学距离的牧歌空间。比较时还需区分忒奥克里托斯较现实、带反讽的牧人形象与维吉尔将其提升、净化后的诗性形象。该案例进一步验证本卡的核心步骤：追踪来源—识别中介—比较文本转化—解释接受者时代中的新功能。
+
+来源：Bruno Snell, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no. 1 (1944), pp. 26–41, DOI: 10.1515/9783110241143.26; reprinted in *Die Entdeckung des Geistes* (1946), German 9th ed. (2011), ch. XVI, pp. 257–274.
