@@ -2,7 +2,7 @@
 
 ## 一、书目与文本范围
 
-审计底本：David J. Chalmers, *The Conscious Mind: In Search of a Fundamental Theory*, Oxford University Press, 1996。完整结构、版权页和方法相关正文见SOURCE-ACCESS.md。
+审计底本：David J. Chalmers, *The Conscious Mind: In Search of a Fundamental Theory*, Oxford University Press, 1996。完整结构、版权页和方法相关正文见SOURCE-ACCESS.md。完整PDF为LSE课程页面托管的研究核验文本，不是作者或出版社的官方开放发布；只作核验，不重新托管或传播。官方免费文本仅确认导论与目录。1993年博士论文是前身稿本，不能替代1996年版。
 
 本书由导论、四部分、十章构成。旧12张卡使用的“第1节哲学僵尸”“第2节立论五”“F1—F8”“第5节五步流程”等属于解析稿内部编号，不是1996年原著的章节结构。原著中哲学僵尸论证主要位于Chapter 3, §1, pp.93–110；组织不变性位于Chapter 7, pp.247–275。
 
@@ -97,4 +97,5 @@ Library检索未找到旧卡引用的Y.md解析稿。本轮直接依据1996年�
 - [x] 修正逻辑/自然随附性与形而上可能性的关系。
 - [x] 补入Chapter 6结构协调原则这一原著方法资源。
 - [x] 6张Skill均记录内部样例测试、完成标准、边界和反例。
+- [x] 本轮逐卡复核6张Skill的RIA++结构和related_skills引用；所有R/I/A1/A2/E/B段落齐全，内部链接无断链。
 - [ ] 独立外部复核；当前未取得独立审阅，不冒称已完成。
