@@ -362,3 +362,72 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 已新增确认可定位的原著局部摘录：Chapter 7“Security Among the Stars?”部分段落，但其为论坛用户保存的二次传播引文，证据等级低于作者/出版社直接发布。
 - Chapter 2—8完整原著正文仍未找到可核验的合法在线版本。
 - 后续检索只围绕互联网可访问文本展开：搜索引擎索引、出版社/作者样章、Google Books/Play/OverDrive样读、大学课程合法节选、学术书评的页码引文、作者演讲及可核对的原文摘录。每一条都必须标明材料性质和证据等级。
+
+
+## 2026-12-31继续核查：确认完整导论与第一章在线节选，并扩展章节定位入口
+
+### 1. 80,000 Hours公开PDF的正文范围复核
+
+- PDF：https://80000hours.org/wp-content/uploads/2020/03/The-Precipice-Introduction-Chapter-1.pdf
+- 页面标题：*The Precipice – Introduction & Chapter 1*。
+- 版权页明确：Bloomsbury Publishing；First published in Great Britain 2020；Copyright © Toby Ord, 2020；英国版ISBN 978-1-5266-0019-6（电子版）。
+- PDF正文包含：
+  - Introduction，书内页码3–9；
+  - Chapter 1 “Standing at the Precipice”，书内页码11–33（正文从第11页开始；第10页为章节起始/题页部分）。
+- PDF总计38个PDF页面，含封面、版权页、前置页及末尾购买信息；不能把PDF总页数直接当作原书正文页数。
+- PDF正文可在线逐页读取，已实际核验到第一章末尾“THE PRECIPICE & ANTHROPOCENE”小节及本章结束处。
+- EA Forum作者账号Toby_Ord于2021年发布“Introduction and Chapter One”，明确说明该节选经许可分享，并链接到其余章节阅读入口（阅读注释仍需拥有本书）：https://fm-prod.effectivealtruism.org/s/9gTE77etjWzSGBejF/p/xgKqRcemzw5L2omZT
+- 证据等级：原著正文节选；版权页与正文内容可直接核对。公开托管PDF的授权链由作者账号的“with permission”说明辅助确认，不等于获得全书传播权。
+- 重要纠正：先前记录称“导论与第一章（38页）”容易让人误以为38页全是正文。准确表述应为“38页PDF文件，含导论和第一章正文，正文书内页码3–33”。
+
+### 2. 原著第一章可直接核验的论证节点
+
+根据PDF原文：
+- Introduction（书内pp.3–9）：人类长期潜力；技术能力与智慧的落差；存在性风险定义边界；需要跨学科研究；全书三部分结构；作者写作动机与乐观立场。
+- Chapter 1 “Standing at the Precipice”（书内pp.11–33）：
+  - 人类通过跨空间、跨世代合作积累知识与能力；
+  - 农业革命、科学革命、工业革命三次重大转型；
+  - 进步带来生活改善，同时产生新的风险与代价；
+  - 人类未来潜力的时间尺度及其价值；
+  - 核武器使人类首次拥有毁灭自身长期未来的能力；
+  - 古巴导弹危机作为近失事件，作者明确区分核战争升级概率与核战争造成存在性灾难的概率；
+  - 核武器、气候变化、生物技术和AI风险的初步区分；
+  - “能力增长快于智慧”的中心诊断；
+  - 作者给出20世纪约1/100、本世纪约1/6的存在性风险主观估计，并明确说这些数字不精确、可修订。
+- 这些内容现可作为第一章Skill归属和解析稿对应论点的原文核验依据；不得把第一章内容泛化成Chapter 2–8的完整论证。
+
+### 3. 官方课程大纲：章节页码和阅读问题
+
+- 作者本书官方网站的课程大纲：https://theprecipice.com/syllabus
+- 该页按主题列出原著阅读页码，并将《深渊》与相关论文配套：
+  - 存在性风险与忽视问题：pp.57–64、173–186；另列Chapter 6 Appendix D等阅读材料；
+  - 自然风险：pp.67–87；
+  - 课程还列出Ord等人2008年低概率高后果风险方法论文。
+- 证据等级：作者书籍项目的官方教学大纲/阅读索引；可确认推荐阅读范围和主题对应，不是原著正文。
+
+### 4. 新发现的在线原文摘录索引
+
+- Pablo Stafforini整理的原著摘录索引：https://stafforini.com/works/ord-2020-precipice-existential-risk/
+- 页面收录带原著页码的多段直接引文，例如pp.73、163、168、239、243等，并以主题标签归类。
+- 证据等级：第三方摘录汇编，所列段落可用于定位和逐段核验；不能代替连续章节，也不能未经原版核对就视为完整上下文。
+- 该页面对Chapter 2、Chapter 6、Chapter 8等章节提供了新的原文搜索锚点，后续可按页码和引文关键词反向搜索。
+
+### 5. 章节目录及二手材料的进一步定位价值
+
+- Kriso书目页面提供细化目录和书内页码：https://www.kriso.lt/precipice-existential-risk-future-humanity-db-9780316484923.html
+- 该页列出Chapter 2–8及小节名称、起始页码，可作为搜索原文关键词的索引，不是正文。
+- Notre Dame Philosophical Reviews书评：https://ndpr.nd.edu/reviews/the-precipice-existential-risk-and-the-future-of-humanity/
+  - 对Chapter 3–5等章节有结构性概述及少量页码引文；属于学术书评。
+- TU Delft书评预印本：https://repository.tudelft.nl/file/File_13dfd223-a7cc-4150-93d8-c2450b4f08c4?preview=1
+  - 提供原著页码引用和评述；属于二手研究。
+- James Aitchison读书笔记：https://jamesaitchison.co.uk/toby-ord-the-precipice-existential-risk-and-the-future-of-humanity-2010/
+  - 按章节整理主要观点；属于读书笔记，不是原文。
+- 这些页面用于定位与交叉检查，不能被计入“已取得原著正文页数”。
+
+### 6. 本轮在线全文状态
+
+- **直接可读的原著正文**：导论及第一章，书内pp.3–33，来自公开托管的原著节选。
+- **原文片段级索引**：Stafforini摘录页、Chapter 7论坛引用等，均为非连续摘录或第三方整理，需标注其证据等级。
+- **官方章节定位**：作者课程大纲可确认部分章节页码与主题，但不能代替正文。
+- **Chapter 2–8连续正文**：仍未发现可核验、合法公开、可在线连续读取的完整章节。
+- 本轮新增发现不改变全书审计边界：当前只能对导论和第一章作直接原文核验；其他章节继续按公开原文片段逐项核验，不能据此声称取得全书。
