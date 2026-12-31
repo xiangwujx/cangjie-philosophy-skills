@@ -1801,3 +1801,41 @@ Loukidelis明确说明：2011年第九版采用第五版文本；第五版基本
 - 当前18张Skill保持不变。后续如取得1975年第四版或2011年第九版完整正文，应优先逐段核对本节列出的页码、章节逻辑及跨文化材料来源。
 
 来源：Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas,” in *Das Fortleben der Klassischen Deutschen Philosophie in der Kritischen Theorie*, esp. pp.177–180; Bruno Snell, *Die Entdeckung des Geistes*, 9th ed. (2011), ch. XVII, pp.275–282, as quoted by Loukidelis; Loukidelis's note on the 9th/5th/4th-edition relationship.
+
+
+
+## 84. 第十三章《道路的象征》新增可定位引文及二级研究结构复核
+
+### 1. 版本与页码交叉确认
+
+Udo Friedrich 2025年论文“Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher”（*Zeitschrift für Literaturwissenschaft und Linguistik* 55, pp.117–133, DOI 10.1007/s41244-025-00366-5）脚注21明确引用Snell《Die Entdeckung des Geistes》第九版“Das Symbol des Weges”，pp.219–230。该章在1955年第三版中的页码为pp.320–332；这一页码由另一篇学术论文的书目引注独立确认。两组页码不可混用。
+
+### 2. 斯内尔论证中已能定位的三个文本节点
+
+Friedrich在脚注及正文中对Snell相关论点作出明确页码定位：
+- Snell p.220：将赫拉克勒斯在岔路口的选择、帕里斯的判断以及索福克勒斯萨堤尔剧《Krisis》联系起来，讨论正确选择与错误选择的对照。
+- Snell p.225：将悲剧诗人呈现的选择困境作为对岔路口方向性、规范性功能的压力测试。
+- Snell pp.226–227：以斐德拉、美狄亚等人物的两难处境为例，说明岔路口模型对受苦人物的实际指引可能失效；观众则仍可从中看到规范性话语与具体行动之间的张力。
+
+Friedrich正文另将Snell所覆盖的古希腊道路意象概括为若干典型场域：赫西俄德通过劳动走向成功的道路、奥德修斯的漂泊与归返、柏拉图的灵魂轮回和生命循环神话、普罗狄科斯的赫拉克勒斯岔路口故事，以及《克贝斯画板》的教育历程。Friedrich指出，道路意象在古代并非总是纯粹修辞：在神话世界观中，道路可能带有实在的宗教/命运效力，例如通往冥界、极乐岛、神谕和仪式圣地的道路。
+
+### 3. 可用于校验本章的结构性结论（须标明为二级研究者重建）
+
+Friedrich的重建提示，本章的核心并非简单列举“道路”比喻，而是考察道路意象如何组织人生方向、目标、选择与规范：
+1. 道路作为人生历程的图式，隐含起点、过程、方向与终点；
+2. 岔路口将价值冲突图式化，形成正确/错误、德性/恶习等选择结构；
+3. 不同体裁对这一图式的处理不同：哲学与教育文本倾向于把道路组织成可辨认的上升路径，诗歌和悲剧则可能暴露人生道路的歧路、迂回和不可判定性；
+4. 悲剧人物的两难处境揭示规范性模型与实际行动经验之间的张力；
+5. 同一图式在不同历史世界观中会发生语义重置，不能把神话性道路、伦理选择道路和现代“人生规划”混成同一概念。
+
+上述五点是对Snell章节及Friedrich研究的项目级综合，不是Snell原文中已确认的五步方法。
+
+### 4. 证据边界及项目决定
+
+- 已确认2011年第九版章节页码pp.219–230；1955年第三版pp.320–332。
+- 已有Friedrich 2025年论文对Snell pp.220、225、226–227的可定位引述/概述，可据此复核部分章节论证。
+- 尚未取得Snell第十三章完整正文；因此不把本章升级为整章原文已核验。
+- Friedrich的历史语义学框架、图式/图解分析和对悲剧的进一步阐释属于Friedrich自己的分析，不能归为Snell的方法。
+- 现有18张Skill不因本轮二级引证增加而自动扩张；只有取得Snell完整文本并确认存在可重复操作的方法，才考虑调整作者方法卡。
+
+来源：Bruno Snell, “Das Symbol des Weges,” *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.320–332; 9th ed. (2011), pp.219–230, as cited/discussed in Udo Friedrich, “Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher,” *Zeitschrift für Literaturwissenschaft und Linguistik* 55 (2025), pp.117–133, DOI 10.1007/s41244-025-00366-5; related citation in *Pestalozzi: Die Entstehung des lyrischen Ich*, referencing Snell 1955, pp.320ff.
