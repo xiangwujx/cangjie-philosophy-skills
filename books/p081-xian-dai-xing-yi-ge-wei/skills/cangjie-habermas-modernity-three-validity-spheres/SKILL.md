@@ -4,7 +4,7 @@ description: |
   当现代性被缩减为科技进步、艺术风格或道德秩序之一时，分别检查科学知识、道德/法律和艺术各自的有效性要求及其相互关系。英文触发：analyze the differentiated validity spheres.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “The Project of Enlightenment” and “Kant and the Autonomy of the Aesthetic”, English complete translation, pp. 45–48
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_conceptual_analysis
 tags: [habermas, validity-claims, modernity, cangjie]
 related_skills: [cangjie-habermas-modernity-culture-society-diagnosis, cangjie-habermas-modernity-lifeworld-reconnection]
