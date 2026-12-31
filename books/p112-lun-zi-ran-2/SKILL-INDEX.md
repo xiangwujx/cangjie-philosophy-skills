@@ -13,10 +13,10 @@
 | 3 | `cangjie-emerson-nature-beauty-three` | 从形式之美、德性之美到智性与艺术之美 | Chapter III明确三重面向；评价表是项目迁移 |
 | 4 | `cangjie-emerson-nature-natural-symbolic-correspondence` | 从自然事实中理解精神象征与表达关系 | Chapter IV作者象征框架；对应表是项目迁移 |
 | 5 | `cangjie-emerson-nature-train-by-field` | 让自然经验训练理解力与意志 | Chapter V作者论证；现场教学流程是项目迁移 |
-| 6 | `cangjie-emerson-nature-idealism-as-gymnastics` | 把唯心论作为初步假设，再检验它的解释限度 | Chapter VI作者哲学讨论；分析流程是项目迁移 |
+| 6 | `cangjie-emerson-nature-idealism-as-gymnastics` | 把唯心论作为初步假设，再检验它的解释限度 | Chapter VI–VII作者哲学论证；分析流程是项目迁移 |
 | 7 | `cangjie-emerson-nature-transparent-eyeball` | 暂时松开自我中心，体验人与自然的关联 | Chapter I作者精神经验；体验流程是项目设计 |
 | 8 | `cangjie-emerson-nature-adult-blindness` | 重新看见熟悉的自然 | Chapter I作者观察；知觉复位流程是项目迁移 |
-| 9 | `cangjie-emerson-nature-build-your-own-world` | 把思想发展、人生经历与行动联系起来 | Chapter VIII作者劝告；行动设计是项目迁移 |
+| 9 | `cangjie-emerson-nature-build-your-own-world` | 把思想发展、人生经历与行动联系起来 | Chapter VII精神创造与Chapter VIII世界建构、人生史反思；行动设计是项目迁移 |
 
 ## 本轮合并与更正
 
