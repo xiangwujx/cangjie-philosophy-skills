@@ -7,7 +7,6 @@ source_chapter: 《养生主》（内篇第三）
 evidence_level: key_passages_crosschecked_ctext_wikisource
 method_origin: project_level_tool_from_primary_text_operationalization
 text_layer: inner
-method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, skill, craft, cangjie]
 related_skills: [cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-forget-fish-trap]
