@@ -3,6 +3,7 @@
 - 项目编号：P082
 - 目标文本：Parmenides, *On Nature*（现代通称；全诗仅存残篇）
 - 主要底本：A. H. Coxon, *The Fragments of Parmenides*, revised and expanded ed. (2009)
+- 交叉核验：André Laks & Glenn W. Most, *Early Greek Philosophy*, Vol. V (2016), Parmenides, pp.1–151；以及Berruecos Frank 2021文本批评
 - 原文语言：Ancient Greek
 - 文本结构：希腊语残篇pp.45–98；古代证言pp.99–268；注释pp.269–388；DK/Coxon编号对照p.400
 - 当前Skill数：7（4项原诗论证结构 + 3项项目级研究工具）
