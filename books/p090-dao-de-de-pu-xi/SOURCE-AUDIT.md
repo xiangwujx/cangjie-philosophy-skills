@@ -141,8 +141,8 @@
 
 - Skill文件数：7，与README和SKILL-INDEX一致。
 - 归属：1项作者谱系方法；2项基于原著文本的机制分析；4项项目级应用/批判工具。
-- 结构：7项均具备R/I/A1/A2/E/B六部分。
-- 内部引用：related_skills全部指向现存文件，无断链。
+- 结构：7项均具备R/I/A1/A2/E/B六部分；Frontmatter均包含name、description、source_book、source_chapter、evidence_level、method_origin、text_layer、related_skills。
+- 内部引用：related_skills全部指向现存文件，无断链、无重复引用。
 - 原文锚点：每项均标出序言、篇章和节号；第一版文本层与现代批判版区分。
 
 代表性场景测试：
@@ -158,3 +158,15 @@
 | 苦难被解释为“命该如此/必经考验” | meaning-supply-check | 检查解释来源、意义效果、权力后果和现实行动 |
 
 **最终结论**：P090按1887年初版数字资源、Nietzsche Source批判版和2025年印刷文献数字版可访问范围结案；未声称完成手稿、校样和初印本全部逐页校勘。
+
+
+## 8. 元数据复核与结案（2026-12-31）
+
+本轮复核发现7项Skill原文件均缺少Frontmatter字段`evidence_level`与`text_layer`。现已按来源证据和文本归属逐项补齐：
+- 作者谱系方法：标记为1887年原著方法，证据来自1887年初版数字资源与Nietzsche Source批判版交叉核验。
+- 2项文本机制分析：标记为文本推导分析，不冒充作者另行命名的流程。
+- 4项应用/批判工具：明确标记为项目级工具。
+
+复核结果：7项均具备必需Frontmatter字段和R/I/A1/A2/E/B六部分；内部引用无断链、无重复。
+
+**P090按1887年初版数字资源、Nietzsche Source批判版及2025年印刷文献数字版的当前可访问范围结案。** 未声称完成手稿、校样和初印本全部逐页校勘。
