@@ -248,3 +248,9 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 第三章原始文本来源已定位，正文待获取
 
 后期德文第三章“Die Welt der Götter bei Hesiod”原为斯内尔1952年Fondation Hardt首届研讨会报告，1954年收入 *La notion du divin depuis Homère jusqu'à Platon*（Entretiens I），pp.97–117；Fondation Hardt官网确认该系列已数字化并可通过e-periodica/E-Helvetica访问，但当前工具无法提取1954年卷正文。Willem den Boer 1980年对Snell以“神话到逻各斯”解释赫西俄德提出批评，可作后续反证。**状态：原始发表和正式数字馆藏路径已确认，全文未取得。**详见SOURCE-AUDIT第78节。
+
+
+## 第九章与第十七章原始来源状态更新
+
+- **第九章**：原始论文“ H o m e r und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”发表于1952年 *Varia Variorum*，pp.2–12；1955年第三版收入本书时为修订文本，pp.203–217。Liebermann 2025年全文对Snell“神话性过去”概念提出适用范围批评。1952原文和1955修订章全文仍未取得。详见SOURCE-AUDIT第79节。
+- **第十七章**：1951年独立演说的汉堡大学官方PDF端点已定位，但正文未能提取；该演说不能替代本书第十七章。详见SOURCE-AUDIT第80节。
