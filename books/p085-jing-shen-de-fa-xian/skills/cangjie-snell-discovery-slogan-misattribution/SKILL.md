@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 6.1 框架四纠偏；12 合规说明
 tags: [snell, citation, cangjie]
-related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-same-corpus-two-readings]
+related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discovery-translation-loss, cangjie-snell-discovery-abductive-alternatives]
 ---
 
 # 这句口号，真是他说的吗
@@ -58,7 +58,7 @@ related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discove
 
 - `cangjie-snell-discovery-term-drift-check`
 - `cangjie-snell-discovery-translation-loss`
-- `cangjie-snell-discovery-same-corpus-two-readings`
+- `cangjie-snell-discovery-abductive-alternatives`
 
 ## 审计信息
 
