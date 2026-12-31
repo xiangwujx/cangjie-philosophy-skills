@@ -79,3 +79,9 @@
 ## J. 第十七章候选方法线索（不新增Skill）
 
 第十七章“Theorie und Praxis”已有Loukidelis对德文第九版（2011）pp. 275–282的二级文献引文，说明Snell比较理论与实践关系在早期希腊、古典时期、希腊化时期、中世纪和文艺复兴中的变化。该材料足以确认章节论证范围和若干结论，但不足以复原作者完整的研究步骤。暂不新增Skill；候选操作链仅记录于`FRAMEWORK.md`和`SOURCE-AUDIT.md`，不得作为已核验作者方法调用。
+
+
+## 第十五章与第十六章的证据更新
+
+- 第十五章“Über das Spielerische bei Kallimachos”：补充后世对斯内尔诗学判断的证据批评。后续必须区分原诗词例、作者阐释和二级研究质疑；暂不新增Skill。
+- 第十六章“Arkadien. Die Entdeckung einer geistigen Landschaft”：1944年作者原始论文全文可得，补强现有 `cangjie-snell-reception-chain-and-literary-comparison` 卡的原著依据；不另拆Skill。
