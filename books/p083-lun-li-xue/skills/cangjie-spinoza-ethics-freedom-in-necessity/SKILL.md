@@ -3,7 +3,7 @@ name: cangjie-spinoza-ethics-freedom-in-necessity
 description: |
   当你需要判断行动究竟受外在原因支配，还是更多由充分认识和自身理性活动决定时使用：追踪决定因，检查观念是否充分，并据此寻找更主动的行动方式；判据是「因果解释＋主动能力变化」。适用于复杂决策、情感转化和理解必然性。不适用于把不可改变的事情一概接受为命运。英文触发：understand necessity and act more freely.
 source_book: Baruch Spinoza, Ethica ordine geometrico demonstrata
-source_chapter: Part I, Def. 7 and Prop. 29; Part II, Prop. 44 Cor. 2 and Prop. 48–49; Part IV, Prop. 4–7; Part V, Prop. 3, 6, 10, 29–36, 42
+source_chapter: Part I, Def. 7 and Prop. 29; Part II, Prop. 44 Cor. 2 and Prop. 48–49; Part IV, Prop. 4–7, 9 Schol., 12 Cor. dem., 66 (textual cruxes); Part V, Prop. 3, 6, 10, 29–36, 42
 method_origin: author_text_derived
 tags: [spinoza, freedom, necessity, eternity, cangjie]
 related_skills: [cangjie-spinoza-ethics-level-locate, cangjie-spinoza-ethics-adequate-idea-upgrade, cangjie-spinoza-ethics-affect-mechanics]
