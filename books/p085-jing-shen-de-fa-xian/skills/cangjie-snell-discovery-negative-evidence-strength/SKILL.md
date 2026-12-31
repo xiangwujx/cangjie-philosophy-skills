@@ -4,7 +4,7 @@ description: |
   当你要用「找不到」作论据（没有记录、没有先例、没有反对意见）时使用：先算这类材料的留存率与记录动机，再判缺席是「不存在」还是「未被记录」；判据是「留存率估计＋一句负证据强度」。适用于考据、审计「无记录」、判断「没人反对」、历史推断。不适用于完备数字系统（数据库可穷举）。英文触发： how strong is an absence?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 5.2 第4步；6.3 负证据滥用；7.1 二
+source_analysis_section: 5.2 第4步；6.3 负证据滥用；7.1 二
 tags: [snell, evidence, cangjie]
 related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-elite-corpus-bias, cangjie-snell-discovery-abductive-alternatives]
 ---
