@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-read-the-retraction
 description: |
   当你只读了作者的代表作、却没见过他后来对它的自我修正时使用：找出再版序、后记、访谈中的自评，把「自悔部分」与「仍然辩护的部分」分开记，再决定今天怎么用这本书；判据是「两栏清单＋使用方式」。适用于读经典、引用旧作、沿用自己早年方案。不适用于无需追新的操作手册（按最新版）。英文触发： read the author's own appeal.
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 1·1 版本史；3 递进闭环；F9 自悔框架
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872初版与1874/1878修订版版本史；1886《自我批评的尝试》§§1–7
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_author_self_critique_reading_1886
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, reading, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-quote-provenance-check, cangjie-nietzsche-tragedy-premise-audit-answers-die, cangjie-nietzsche-tragedy-antidote-co-reading]
 ---
