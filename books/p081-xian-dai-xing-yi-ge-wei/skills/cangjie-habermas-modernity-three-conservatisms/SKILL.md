@@ -4,7 +4,7 @@ description: |
   分析现代性争论中的反现代立场时，区分青年保守主义的反现代主义、老年保守主义的前现代主义和新保守主义的后现代主义，避免把不同批评混为一类。英文触发：distinguish the three conservative responses to modernity.
 source_book: Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt” (1980)
 source_chapter: “Three Conservatisms”, English complete translation, pp. 53–55
-evidence_level: full_primary_text_analysis
+evidence_level: full_primary_text_translation_analysis
 method_type: source_derived_typology
 tags: [habermas, conservatism, modernity, cangjie]
 related_skills: [cangjie-habermas-modernity-concept-history, cangjie-habermas-modernity-false-sublation]
