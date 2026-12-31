@@ -246,3 +246,15 @@ CiNii Books记录显示，2012年英文原版（ISBN 9780199919758）在日本�
 ### 对项目执行的影响
 
 原著正文获取的主要障碍已从“没有全书文本”转变为“可用完整文本，但第三方上传授权未确认”。这足以启动全书结构、论证链和12张Skill卡片的实质核验；但最终来源等级必须保留上述版权边界。合法全文渠道仍优先追查OUP、Internet Archive受控借阅及正规电子书购买/机构授权途径。
+
+
+### Internet Archive上传记录与权利标记进一步核查（2026-12-31）
+
+已定位到该完整PDF对应的Internet Archive项目页：
+- 项目页：<https://archive.org/details/thomas-nagel-mind-and-cosmos_202309>
+- 上传者：页面列示为 `WeloveyouHolyTrinity`，上传日期2023-09-06。
+- 项目集合：Folkscanomy Philosophy / Folkscanomy。
+- 项目元数据的Usage字段显示“Public Domain Mark 1.0”，并提供PDF、EPUB、FULL TEXT、OCR等下载项。
+- 但该字段是上传项目页面上的权利标记，页面没有提供OUP授权文件或权利转让证明；PDF版权页明确写有© Oxford University Press 2012、All rights reserved，并限制未经许可的复制和传播。
+
+**权利判断修正：** 现在可以确认这是第三方公开上传、可直接下载的全书扫描件；但页面上的Public Domain Mark 1.0不足以证明上传者有权将该书标为公有领域。OUP版权声明与上传页面权利标记存在冲突。因此仍将其归类为“完整文本可获取、授权状态未确认”，不得作为合法开放版权文本传播或再发布。它可用于本项目内部研究核对，正式引用时应优先核对OUP授权预览、正式出版信息和原书页码。
