@@ -546,3 +546,28 @@ Hart将《观念II》中的人格生活描述为主动与被动成就持续交�
 ### 31.3 归属与来源
 
 James G. Hart, “Agent Intellect and Primal Sensibility in Husserl,” *Issues in Husserl’s Ideas II*, pp.107–134, Springer, 1996, DOI: 10.1007/978-94-015-8628-3_7。Springer官方摘要及公开全文页面可交叉核验作者、出版信息和论点。全文页面属于外部辅助来源，不可替代P080。
+
+
+## 32. 作者2018年论文与儿童/生成性研究的辅助核验（第十六轮）
+
+### 32.1 Barrette本人2018年论文：静态、发生与生成性方法
+
+全文来源：Andrew Barrette, “Moving Beyond Limits Together: Anthony Steinbock’s Phenomenology after Husserl,” *Eidos: A Journal for Philosophy of Culture* 2(4), 2018, pp.154–158, DOI 10.26319/4724。
+
+该文是Barrette对Anthony J. Steinbock, *Limit-Phenomena and Phenomenology in Husserl* (2017)的书评。Barrette明确概括三种方法：静态分析抽离时间维度；发生分析关注意义对个体的生成；生成性分析关注跨世代、跨文化的意义生成，并要求研究者反思自身社会历史位置、条件、可能性与责任。Barrette还强调方法与研究对象相互关联，现象本身可能暴露方法界限并推动方法更新。
+
+该文将出生描述为进入一个已具有意义的家园世界，同时指出个体既承接也可能超越这一世界。Barrette还批评Steinbock的工作仍未充分展开现象学方法自身的历史生成、人的发展，以及生成性现象学与现象学形而上学的关系。
+
+**对P080的意义与边界**：这是Barrette本人早期公开阐述，能证明他在2018年已使用并区分genesis/generativity，也已关注家园世界、代际意义与研究者历史责任。它帮助解释P080第五章为何必须把个体发生扩展到文化/世代生成，并把研究者自身置于历史视域中审查。但书评讨论的是Steinbock 2017年著作，不是P080；不得把书评对Steinbock的概括直接归为2026年Barrette的完整理论，也不能以它代替P080第五章正文。
+
+### 32.2 胡塞尔儿童与本能研究的外部对照
+
+来源：Bence Peter Marosan, “Husserl on Minimal Mind and the Origins of Consciousness in the Natural World,” *Husserl Studies* 38 (2022), pp.107–127，在线发表于2021-12-08，DOI 10.1007/s10743-021-09299-6。
+
+该文以胡塞尔文本重建胚胎与初生婴儿的主体性层次，讨论身体动觉、本能结构、早期世界构成以及母婴关系作为原初主体间关系的意义。作者指出，儿童早期世界构成与母亲之间存在构成性关联，本能结构也具有层次性并随发展逐步激活。
+
+**限制**：Marosan是二级研究者，文章主题是最小心灵/意识起源，不是Barrette的探究发生论。该文只提供胡塞尔原典研究的外部解释线索；不能把其发展模型写成P080第五章作者的结论。
+
+### 32.3 本轮结论
+
+第五章的“儿童—本能—家园世界—世代生成”线索获得作者早期思想发展材料与胡塞尔二级研究的双重辅助对照。genesis（个体发生）与generativity（跨世代/文化生成）的概念区分得到Barrette本人2018年公开文字支持；但2026年著作的具体论证仍须按其正文独立核验。没有发现足以将第五章候选Skill升级为全文核验级或新增独立Skill的证据。未取得P080主体正文、导论或附录；本轮不结案。
