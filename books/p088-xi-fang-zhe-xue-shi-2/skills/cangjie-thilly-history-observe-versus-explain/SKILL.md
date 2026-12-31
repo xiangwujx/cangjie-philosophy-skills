@@ -5,9 +5,11 @@ description: |
 source_book: 项目级研究工具；以Thilly《西方哲学史》为分析对象
 source_chapter: 三·模型三；三·3.1（模型三应用）
 method_origin: project_level_tool_from_secondary_analysis_and_critical_review
+evidence_level: project_level_tool_from_secondary_analysis
+text_layer: project_tool
 source_analysis: 旧解析稿《弗兰克·梯利〈西方哲学史〉.md》未在当前Library检出；本卡不归为Thilly原著方法
 tags: [thilly, evidence, cangjie]
-related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-version-anchor-audit, cangjie-thilly-history-version-anchor-audit]
+related_skills: [cangjie-thilly-history-problem-layer-check, cangjie-thilly-history-version-anchor-audit]
 ---
 
 # 观察与解释分两栏写
