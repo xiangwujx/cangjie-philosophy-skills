@@ -3,26 +3,25 @@ name: cangjie-nagel-mind-cosmos-missing-interface
 description: |
   当你提出一个新概念、新机制、新模式来解释旧框架解释不了的事时使用：查接口——它与现有理论／制度／技术的接点在哪儿、用什么语言对接、谁负责转译；找不到接口就标为「尚未可操作」；判据是「接点清单＋可操作判断」。适用于理论创新、制度设计、技术引进、跨部门新机制。不适用于思想实验与纯哲学讨论（可无接口）。英文触发： where does it plug in?
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 三 次脆弱的一环；四 概念 自然目的论
-tags: [nagel, concept, cangjie]
+source_chapter: 第2章pp.31–34；第3章《Consciousness》，pp.53–70；第4章《Cognition》，pp.89–96
+tags: [nagel, concept, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mind-cosmos-dont-abandon-early, cangjie-nagel-mind-cosmos-honesty-vs-delivery]
 ---
 
 # 新概念要接得上现有体系，否则只是口号
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-物理学接口的缺失：现代物理学对「倾向性」概念没有任何位置，量子引力未定更使「自然目的论」无处挂靠——自然目的论只是草图，无中介、无物理学接口、无数学形式（三 次脆弱的一环；四 概念表）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+Nagel讨论非还原性心身理论如何连接个体层面的意识与生命演化史，并指出现有替代构想仍缺乏充分说明；自然目的论也尚未形成完整解释（第2章，pp.31–34；第3章，pp.53–70；第4章，pp.89–96）。把理论关系转成接口清单、责任字段和最小闭环，是工程化迁移，不是原著方法。
 
 ## I — 方法论骨架
 
 接不上的新词，最后都会变成口号。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿把物理学接口缺失列为次脆弱一环，并称其「只有路牌没有路」（三；四 概念表）。
+原著存在尚未解决的理论联系问题，但Nagel并未提出接口清单、责任人或试运行流程。
 
 ## A2 — 触发场景
 
@@ -43,7 +42,7 @@ related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mi
 
 ## B — 边界
 
-接口会迟到：解析稿承认科学史可能未完成；故本卡允许标「待接」并注明（三 次脆弱一环）。
+理论解释的缺口与工程系统的接口缺失属于不同层次。纯哲学研究可以提出尚未解决的问题而不提供工程接口；只有在具体应用任务中，才要求将接口工具操作化。
 
 ### 使用纪律
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mi
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
