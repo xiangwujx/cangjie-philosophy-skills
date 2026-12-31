@@ -4,7 +4,7 @@ description: |
   当一份报告、一段历史叙述或一次复盘被写成「一步步走向今天」的上升线时使用：标出线的最弱中介环节，检查每一步是否真比前一步更接近终点，并写出另一种排法；判据是「最弱环节＋一句改写」。适用于读进步叙事、写发展史、做项目复盘、评「必然如此」的说法。不适用于已由因果机制说明的过程（按机制）。英文触发： who arranged this line?
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 3.2 论点八；6.1；6.2 第三处
+source_analysis_section: 3.2 论点八；6.1；6.2 第三处
 tags: [snell, narrative, cangjie]
 related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-discovery-progress-standard-import, cangjie-snell-discovery-gap-in-chain]
 ---
