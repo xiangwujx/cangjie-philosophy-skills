@@ -7,7 +7,7 @@ source_chapter: “The Old and the New”, English complete translation, pp. 39�
 evidence_level: full_primary_text_analysis
 method_type: source_derived_conceptual_analysis
 tags: [habermas, modernity, concept-history, cangjie]
-related_skills: [cangjie-habermas-modernity-three-validity-spheres, cangjie-habermas-modernity-source-claim-audit]
+related_skills: [cangjie-habermas-modernity-three-validity-spheres, cangjie-habermas-modernity-source-claim-scope]
 ---
 
 # 现代性的历史语义重建
