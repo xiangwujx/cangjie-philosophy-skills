@@ -922,3 +922,42 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 作者官方Syllabus明确确认Appendix A、B、D的标题/主题和阅读位置。
 - 其余附录已有不同强度的课程、书评、书商目录或读书笔记线索；必须逐项标注来源类型，不能拼接成“附录全文”。
 - 对P108方法审计而言，Appendix A（贴现）、B（人口伦理）、D（组合风险）及F（政策与研究建议）具有优先核验价值；附录F的转载建议也不能未经核对就归纳成一套普遍适用的作者方法Skill。
+
+
+### 28. Notes（pp.289–422）与Bibliography（pp.423–460）在线核验
+
+#### 28.1 书末材料的规模和性质
+
+- Kriso目录索引确认：Resources从p.243开始，Acknowledgments p.245，Appendices p.251，Further Reading p.285，Notes p.289，Bibliography p.423，Index p.461。
+- 这意味着Notes约134页（pp.289–422），Bibliography约38页（pp.423–460）。具体页数按目录页码边界计算，版本分页可能存在差异。
+- Toby Ord在2020年出版期80,000 Hours访谈中亲自说明：书中有大量endnotes和appendices，篇幅合计几乎与正文一样长；endnotes不只是引文出处，还包括作者认为有趣、但会打断正文主线的侧面故事和轶事。
+- 证据等级：目录为书商书目/目录索引；关于注释性质的说明来自作者本人同期访谈。两者结合可确认Notes是实质性研究材料，不应只当作形式性参考文献。
+
+#### 28.2 作者官方参考文献页面的边界
+
+- Toby Ord官网Writing页面：https://www.tobyord.com/writing/
+  - 包含作者公开发表文章、研究文献和部分书目信息；可用于核验作者后续研究与《The Precipice》相关主题。
+  - 该页面不是《The Precipice》完整Bibliography，不能据此还原书末参考文献。
+- Toby Ord官网Research页面：https://www.tobyord.com/research/
+  - 提供作者书籍、论文和研究成果列表；可辅助追踪书中引用的作者本人研究，但不是本书Notes或Bibliography的逐条清单。
+
+#### 28.3 目前可见的Notes与Bibliography在线片段
+
+- 搜索引擎对书商目录与第三方读书笔记返回了书末结构、少量注释主题及部分参考文献线索，但未发现作者或出版社公开发布Notes pp.289–422或Bibliography pp.423–460的连续页面。
+- Google Books页面可确认版本书目信息和目录，但当前可见预览没有展示可连续核验的Notes或Bibliography正文。
+- 第三方网站的整书镜像搜索结果虽然返回附录B、D等正文片段，但其上传者和授权链无法确认；本项目继续排除，不打开、不下载、不复制、不据此核验正文。
+- 因此，不能将搜索引擎摘要或个人读书笔记拼接成原书注释/参考文献。
+
+#### 28.4 附录A—G的证据状态再确认
+
+- Appendix A、B、D：作者官方Syllabus明确给出名称和课程定位；Pablo Stafforini对Appendix B的摘要标明AI-generated，不能视为原文。
+- Appendix F：80,000 Hours页面明确声明转载自奥德书中附录的政策与研究建议；属于可阅读的机构转载，不等同于原书版面和完整附录。
+- Appendix C、E、G：目前主要是课程清单、书评或正规目录提供的主题定位；没有取得作者/出版社公开连续正文。
+- 本轮没有找到任何可确认授权的新附录连续英文正文。
+
+#### 28.5 本轮结论
+
+- Notes与Bibliography规模已确认，且作者本人明确说明endnotes包含大量实质性补充内容。
+- 作者官网提供其研究成果索引，但不是《The Precipice》的完整参考文献表。
+- 本轮没有取得Notes或Bibliography连续正文，也没有取得附录A、B、C、D、E、G的授权连续正文。
+- 当前可确认的英文原著连续正文仍为Introduction + Chapter 1（书内pp.3–33）；Appendix F机构转载、作者访谈、作者官网研究索引均不改变这一边界。
