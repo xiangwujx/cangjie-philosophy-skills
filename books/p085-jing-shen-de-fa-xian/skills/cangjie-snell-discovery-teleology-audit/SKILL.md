@@ -90,3 +90,10 @@ related_skills: [cangjie-snell-discovery-abductive-alternatives, cangjie-snell-d
 - 历史化解释与欧洲文化谱系是否存在张力。
 
 本章的双向证据用于丰富本卡的项目级审查，不意味着斯内尔已解决欧洲中心主义或目的论问题。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.11, pp.246–263; Internet Archive full OCR, item discoveryofmindg00sneluoft. See SOURCE-AUDIT §69.
+
+
+## 第二章作者正文案例：欧洲谱系与希腊文明起源主张
+
+1953年英译本第二章“The Olympian Gods”（pp.23–42）中，斯内尔把奥林匹斯宗教视为希腊艺术、诗歌、哲学和科学的共同精神基础，并明确称奥林匹斯诸神“造就了我们这些欧洲人”。他还将神祇在哲学中的逐渐抽象化与人的自主性、道德规范形成联系起来。
+
+这一段是本卡需要审查的强文明史谱系：应区分希腊思想对欧洲文化的真实影响、欧洲文化的多重来源，以及把希腊设定为排他性文明起点的叙事。不能因斯内尔正确指出某些希腊思想的深远影响，就直接接受其关于欧洲身份起源的总体化结论。来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), ch.2, pp.23–42; Internet Archive full OCR. See SOURCE-AUDIT §74.
