@@ -63,5 +63,5 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 - **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年；授权全文尚未取得，详情见SOURCE-ACCESS.md。
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1035，2020年；授权全文尚未取得，详情见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
