@@ -453,3 +453,19 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - 此表是作者项目官网的教学阅读安排，不是正文。
 - 它补足了此前仅掌握Chapter 6、Chapter 8部分课程索引的缺口。
 - 后续可将这些页码与学术书评、原文摘录索引交叉，优先定位原文片段；不能把课程问题或其他阅读材料混入奥德原著。
+
+
+### 8. 本轮新发现与排除项：Chapter 2原文线索、作者演讲转录及未授权来源风险
+
+- EA Forum有一篇标注“The Precipice (To read: Chapter 2)”的帖子，实质链接到Toby Ord的一场演讲及问答转录：https://forum.effectivealtruism.org/posts/QiNsMLXDtsDfkgFAq/the-precipice-to-read-chapter-2
+- 转录包含作者关于人类代际合作、存在性灾难的伦理意义、存在性安全、风险估计和长期战略的公开讲话；部分内容与书中主题相同，但它是演讲转录，不是Chapter 2正文。只能作为作者本人观点的旁证，不能冒充原著文本。
+- 本轮搜索还出现Are.na附件域名上的PDF检索命中，片段包含书内“Civilizational Virtues”等章节正文。该链接并非作者或出版社发布，当前无法确认上传者、授权链或传播许可。因此不打开、不下载、不引用其正文，也不把它计入合法原著材料。该类疑似未经授权的全书镜像不作为本项目底本。
+- 这次搜索未找到新的、可确认由作者/出版社授权公开的Chapter 2–8连续正文。
+
+### 9. 更新后的材料边界
+
+- 原著直接节选：Introduction + Chapter 1，书内pp.3–33。
+- 作者本人公开演讲转录：可支持作者对相关主题的公开解释，不等于书中章节。
+- 作者官方网站Syllabus：提供Chapter 2–8若干主题的原著页码范围和阅读问题，不含正文。
+- 第三方页码摘录和书评：用于定位原文，不等于连续原著。
+- 未核实授权的第三方PDF：排除，不作为原著证据。
