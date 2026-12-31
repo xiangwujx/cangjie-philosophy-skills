@@ -9,9 +9,7 @@ provenance: project_open_inquiry_tool_from_author_problem_chapter
 related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-moore-power-of-ideas-dual-tradition-map]
 ---
 
-# 有些问题没有终极答案，但追问本身就是活
-
-## 四类哲学问题：先厘清问题，再判断能否回答
+# 四类哲学问题：先厘清问题，再判断能否回答
 
 ## R — 原文 / 原著方法论资源
 
