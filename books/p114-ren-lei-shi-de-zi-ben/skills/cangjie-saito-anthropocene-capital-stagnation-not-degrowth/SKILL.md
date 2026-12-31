@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-institutional-anchor, cangji
 
 没长起来，不等于主动减下来。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）将增长与生活质量、资源总量和替代性社会目标联系起来，可辅助理解作者的去增长方向；它不能替代第4章对日本“失去的三十年”与去增长概念的正文辨析。
 ## A1 — 原著中的应用
 
 本卡将作者提出的概念问题转化为政策审查：区分被动停滞与主动减量安排。三项判据是项目设计，须在日文正文核验后再确定是否需要调整。
