@@ -180,3 +180,36 @@ Coxon 2009仍作为本项目主底本：其版本身份、编辑信息和修订�
 可复核文本：Coxon 2009, Fragment 8.1–4, pp.63–65及Introduction §1, pp.4–5；在线文本定位：https://bibliografiagriego2.wordpress.com/wp-content/uploads/2020/10/coxon-2009-the-fragments-of-parmenides.pdf 。另参Diels文本的B8.4呈现：https://lexundria.com/parm_frag/8/grk 。
 
 本次异文校核属于基于Coxon正文、校勘记和其传承分析的直接文本审查；尚未据此完成所有现代批判版之间的全面校勘。
+
+
+## 11. Laks–Most 2016新版与2021年文本批评交叉核验
+
+### 11.1 新版书目
+
+André Laks and Glenn W. Most (eds. and trans.), *Early Greek Philosophy*, Volume V: Western Greek Thinkers, Part 2, Loeb Classical Library 528, Harvard University Press, 2016, Parmenides chapter, pp.1–151. 该版提供希腊原文、译文和古代材料，采用P（Persona）、D（Doctrine）、R（Reception）主题组织，而非单纯按DK残篇/证言分卷。
+
+### 11.2 与Coxon、DK的数量比较
+
+Bernardo Berruecos Frank 2021年对Laks–Most Parmenides章节的批评性研究给出以下比较：
+- DK：54条Testimonia、19条Fragmenta（另有可疑/伪作材料）。
+- Coxon：221条testimonia与20条fragmenta（包括DK B15a），合计241个文本单元。
+- Laks–Most：168个文本单元，其中33条不见于DK；与Coxon相比有10个文本单元不见于Coxon。
+- Laks–Most的D（Doctrine）部分有62个单元，除DK的19条字面残篇外，还纳入关于诗篇内容的证言。
+- 在Doxa宇宙论的若干专题中，20个文本单元只有3个是字面残篇，其余主要是Aetius、Plutarch、Cicero等证言。
+
+这说明Doxa的完整重建不能只依赖现存字面残篇；同时，Laks–Most的主题切分可能改变原始证言的上下文和论证连贯性。Berruecos指出某些被切分的doxographical材料失去来源内部的逻辑联系。因此使用时须同时保留主题组织和原始出处两种信息。
+
+### 11.3 行数差异
+
+Coxon导论估计约150行现存；Laks–Most导论称161行到达我们手中。当前尚未逐项核对两版行数差异来自哪些文本单位、校勘选择或统计方式，故并列记录，不自行调和。
+
+### 11.4 对Skill的影响
+
+1. **残篇传承审计**增加Laks–Most P/D/R结构与Coxon来源编排的对照；不把Fragmenta/Testimonia当作思想内容上的绝对二分，但引用时仍须标注文本身份。
+2. **真理/Doxa**卡明确要求结合Aetius、Plutarch、Cicero等证言重建宇宙论，同时不把证言改写成诗句。
+3. **后世接受审计**增加检查主题切分是否损害原始引述语境的步骤。
+4. Coxon 2009继续作为主要希腊语批判底本；Laks–Most 2016作为更广泛的文本单位、证言和接受史交叉核验，不以其主题编排替代Coxon校勘记。
+
+### 11.5 主要二级来源
+
+Bernardo Berruecos Frank, “El nuevo Parménides de André Laks y Glenn W. Most. Nota crítica de *Early Greek Philosophy*, vol. 5, parte 2, cap. 19”, *Diánoia* 66, no.87 (2021–2022), DOI: 10.22201/iifs.18704913e.2021.87.1839.
