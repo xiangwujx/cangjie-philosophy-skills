@@ -133,3 +133,35 @@ DK B1.28–32和B8.50–61要求学习凡人意见：其缺乏真确信、被称
 | 后世接受与批评的归属审计 | Plato《巴门尼德篇》128a–d、135c–137b；Aristotle和Gorgias相关材料 | 通过：能区分历史巴门尼德、Plato对话中的戏剧人物、后世论证及现代重构；Aristotle/Gorgias的方法不归因于巴门尼德 |
 
 **结论**：7项新Skill均有明确原文或研究材料锚点，步骤和边界可以在真实文本上执行；没有发现需要立即增加或拆分Skill的重复问题。
+
+
+## 11. 独立版本与关键术语交叉核验（2026-12-31）
+
+### 11.1 Laks–Most《Early Greek Philosophy》（2016）
+
+已核对Jason G. Rheins在 *Notre Dame Philosophical Reviews* 对Laks与Most九卷本的学术书评（2018-11-02）。书评明确指出：
+- Laks–Most将DK B2与B3合并编排为PARM. D6，理由是B3在格律上补足B2，且两段引文可互相阐明。
+- 将DK B7与B8连续编排为PARM. D8。
+- 该版本以P/D/R/T结构取代DK的A/B分类，并提高后世接受史材料的地位。
+
+这说明不同批判汇编的编排并不相同。P082继续以Coxon Fragment编号和DK编号双重锚定原诗，不将Laks–Most的D编号混入现有Skill的来源字段；在需要整体阅读时，应额外注明D6、D8对应的编排关系。Laks–Most是重要独立参照，不取代Coxon 2009的希腊文本、校勘记和逐段注释。
+
+证据来源：Jason G. Rheins, “Early Greek Philosophy, 9 Vols.”, *Notre Dame Philosophical Reviews* (2018-11-02), https://ndpr.nd.edu/reviews/early-greek-philosophy-9-vols/ 。
+
+**范围说明**：本轮核实了Laks–Most的编排原则及其对巴门尼德残篇的组合方式，尚未取得并逐行对读该书巴门尼德条目的完整希腊文本。因此，不将本节记为完成了Laks–Most文本校勘。
+
+### 11.2 B3与B8.34–36的解释争议
+
+补充核对两项研究：
+- Vittorio Ricci, “L’identità ‘noetico-ontica’ nel poema parmenideo (B3 e B8,34)”, *Journal of Ancient Philosophy* 16.2 (2022), pp.24–75, DOI: https://doi.org/10.11606/issn.1981-9471.v16i2p24-75。该文从句法、形态、语义及互文角度讨论B3，并把B8.34作为关键平行文本。
+- Ricardo Alcocer Urueta, “The Verb εἰμί and Its Benefits for Parmenides’ Philosophy”, *Rhizomata* 11.2 (2023), pp.140–188, DOI: https://doi.org/10.1515/rhiz-2023-0008。该文强调εἰμί的词汇意义、系词功能、时态与体貌对解释巴门尼德“是”的重要性，并对B3、B8.34–36提出特定解释。
+
+这些研究进一步支持现有Skill 2的处理原则：B3不能脱离希腊语句法直接固定为“思与存在同一”的单一形而上学结论；B8.34–36也不能被简化为B3的重复句。Skill应保留多种解释，要求研究者标注原文、句法选择和推论层级。当前正文边界基本充分，无需因存在不同学说而另拆Skill。
+
+### 11.3 底本地位与当前进度
+
+Coxon 2009仍作为本项目主底本：其版本身份、编辑信息和修订性质已由 *Bryn Mawr Classical Review* 书评核实；该书评特别指出，2009版纳入Coxon手稿修订，且B8.34–41注释有实质性修订。书目信息与版本说明见 https://bmcr.brynmawr.edu/2011/2011.03.13/ 。
+
+当前已完成：主底本身份核实、7项Skill正文审阅、原文案例测试、DK/Coxon编号交叉核对，以及Laks–Most编排和B3/B8关键术语的二级研究交叉核验。
+
+当前未完成：Laks–Most巴门尼德条目的希腊文本逐行校勘，以及Coxon 2009与其他希腊语批判版对所有争议异文的全面比较。此项不影响现有7项Skill的结构可用性，但在完成前，P082不标记为“多版本校勘全部完成”。
