@@ -282,3 +282,19 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 据此新增暂定Skill `cangjie-snell-genre-comparison-of-self-presentation`，操作链为“体裁限定—自我呈现标记—跨体裁对照—历史条件—心理史推论限度”。其证据等级为“原文转引”，尚未取得第三章全文，暂不视为后期定型版方法核验通过。
 
 参考：Charles David Legere, *Reading Close Reading: Twentieth-Century Criticism, Twenty-First-Century Poetry* (PhD diss., University of California, Berkeley, 2011), p. 71 (PDF text lines 3645–3653), https://escholarship.org/content/qt43d0f8dp/qt43d0f8dp.pdf
+
+
+## 18. 第十二章“卡利马科斯作品中的游戏性”可见作者正文
+
+本轮取得eNotes刊载的斯内尔《Art and Play in Callimachus》英文全文节选，标明出处为 *The Discovery of the Mind: The Greek Origins of European Thought*, trans. T. G. Rosenmeyer, Harvard University Press, 1953, pp. 264–280。该文本作为作者署名文章/书章刊载，当前可见正文较完整。
+
+本章方法线索：
+- 斯内尔先从歌德对品达、阿那克里翁和忒奥克里托斯的文学形象入手；
+- 追溯歌德如何经由贺拉斯和后世文学批评传统理解古代诗人；
+- 区分歌德通过传统继承的风格印象与古代作品本身的文本特征；
+- 将卡利马科斯的诗学主张、形式偏好、读者圈层和历史知识环境放在早期希腊化时代背景下解释；
+- 比较歌德与卡利马科斯时，明确指出二者所处的知识状况、时代动力和文学目标并不相同。
+
+据此新增Skill `cangjie-snell-reception-chain-and-literary-comparison`，提炼作者实际使用的“原作—中介传统—后世接受者”链式考察方法。该卡直接依据1953年英译本可见作者正文，证据强于二级文献概述；但英译本底本为1948年第二版，仍不能替代1975年后期定型版复核。
+
+来源：https://www.enotes.com/topics/callimachus/criticism/criticism/bruno-snell-essay-date-1948
