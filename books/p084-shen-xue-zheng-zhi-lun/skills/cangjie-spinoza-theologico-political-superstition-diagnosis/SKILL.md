@@ -1,66 +1,54 @@
 ---
 name: cangjie-spinoza-theologico-political-superstition-diagnosis
 description: |
-  当一套说法靠「大难临头」「天意如此」「错过就完了」让人不敢质疑时使用：查它是否在恐惧与希望之间来回摆，再查谁从这个摆荡里得利；判据是「一句情感机制＋一句获益者」。适用于识别煽动、传销、极端宣传、单位里的恐吓式动员。不适用于真实风险预警（先避险）。英文触发： who profits from your fear?
-source_book: 巴鲁赫·斯宾诺莎《神学政治论》
-source_chapter: 序言；二·2.3；六·步骤一
-tags: [spinoza, rhetoric, cangjie]
-related_skills: [cangjie-spinoza-theologico-political-desanctify-by-history, cangjie-spinoza-theologico-political-minimal-core, cangjie-spinoza-theologico-political-domain-separation]
+  当群体在不确定处境中反复摇摆于希望和恐惧，并借助超自然解释或权威寻求安全时使用：识别不确定性、情感波动和可被利用的信念机制；判据是「不确定处境＋希望/恐惧机制＋权威利用链」。适用于公共舆论、政治动员和群体行为分析。不适用于把所有宗教信仰都归为迷信。英文触发：diagnose superstition through fear and hope.
+source_book: Baruch Spinoza, Tractatus theologico-politicus
+source_chapter: Praefatio; Cap. VI; Cap. XVIII
+method_origin: author_text_derived_with_project_operationalization
+tags: [spinoza, superstition, fear, hope, politics]
+related_skills: [cangjie-spinoza-theologico-political-miracle-as-ignorance, cangjie-spinoza-theologico-political-free-press-test, cangjie-spinoza-theologico-political-elite-blindspot]
 ---
 
-# 谁在靠你的恐惧说话
+# 迷信诊断：不确定性、恐惧与权威利用
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-迷信源于人类情感的脆弱性——希望与恐惧的交替使人倾向于相信超自然力量；宗教冲突与迫害并非源于信仰本身，而源于神职人员为攫取权力而把哲学思辨与神学信条混为一谈（二·2.3；六·步骤一）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+《神学政治论》序言指出，人们在不确定的命运面前容易在希望与恐惧之间摇摆；恐惧是迷信产生和维持的重要根源。序言还讨论统治者如何利用宗教形式和恐惧维持服从。第六章把对自然原因的无知与神迹解释联系起来；第十八章从希伯来国家历史讨论宗教权威与政治权力的关系。
 
 ## I — 方法论骨架
 
-恐惧与希望交替的地方，常有人在收租。
+先识别不确定性和恐惧机制，再考察解释权由谁掌握、信念如何被转化为服从。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证
 
-解析稿把「迷信的心理学诊断」列为认知贡献之一，并指出其预演了后来的宗教心理学与社会学（二·2.3）。
+序言不是把一切宗教都定义为迷信，而是分析人在不确定处境下如何因恐惧而更容易接受征兆、预言和权威解释。政治权力可以利用这种情感结构，但这需要具体历史证据。
 
 ## A2 — 触发场景
 
-群里传「再不…就完了」；单位恐吓式动员；家人被养生讲座套住；看一篇极端宣传文。
+危机期间谣言扩散、群体对灾难或未来高度焦虑、某种权威用恐惧要求无条件服从。
 
 ## E — 可执行步骤
 
-1. 抄下让你不安的那句话
-2. 标它在制造哪种情绪（恐惧／希望／羞耻）
-3. 看它是否在两个极端间来回摆
-4. 查获益者：谁卖东西、谁要服从、谁得位置
-5. 查它给出的证据（可核／不可核）
-6. 写一句反制：把恐惧句改写成可核的风险句
+1. 界定群体正在面对的不确定事件。
+2. 记录希望、恐惧及两者反复转换的具体表现。
+3. 区分可验证信息、未知原因、传闻和超自然解释。
+4. 追踪谁在提供解释、谁拥有解释权、解释要求群体采取什么行动。
+5. 检查恐惧是否被转化为对某个人、组织或教义的无条件依附。
+6. 提出减少信息不确定性、增强公开核验和限制权力滥用的措施。
 
-**预期产出**：原句、情绪标记、摆荡轨迹、获益者、证据评估、改写句。
+**预期产出**：不确定性清单、情感机制、解释权结构、动员链、风险措施。
 
-**判停条件**：真实风险的预警（洪水、疫情、事故隐患），先按预案避险，事后再辨话术。
+**判停条件**：若没有证据证明权威有意操纵，不得直接认定其“利用恐惧”；保留多种解释。
 
 ## B — 边界
 
-不是把一切信仰当骗局：解析稿指出真正宗教在正义与仁爱；故本卡只查话术机制，不评信仰内容（论点四）。
+- 迷信分析不等于否定所有宗教实践或信仰。
+- 恐惧是迷信的重要根源，不代表每一种恐惧都会产生迷信。
+- “谁从中获利”是项目级政治分析步骤，不是斯宾诺莎在序言中规定的固定问卷。
+- 不得把群体信仰者一概视为愚昧或被操纵。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 二·2.3 的转述。
-- 须指获益者。
-- 须改写为风险句。
-
-## 相关 Skills
-
-- `cangjie-spinoza-theologico-political-desanctify-by-history`
-- `cangjie-spinoza-theologico-political-minimal-core`
-- `cangjie-spinoza-theologico-political-domain-separation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：巴鲁赫·斯宾诺莎《神学政治论》（解析稿：巴鲁赫·斯宾诺莎《神学政治论》.md）
-- **蒸馏日期**：2026-12-23。
+- 必须说明不确定性来源。
+- 必须区分恐惧机制与权力操纵证据。
+- 不得把作者的批判直接套用于所有宗教群体。
