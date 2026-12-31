@@ -12,7 +12,7 @@ tags: [nietzsche, practice, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-identity-as-transition, cangjie-nietzsche-zarathustra-camel-lion-child-audit, cangjie-nietzsche-zarathustra-double-check-autonomy]
 ---
 
-# 复盘三句：事实、我还痛恨什么、我如何带着它活
+# 复盘三句：事实、责任、当前行动
 
 ## R — 原文 / 原著方法论资源
 
