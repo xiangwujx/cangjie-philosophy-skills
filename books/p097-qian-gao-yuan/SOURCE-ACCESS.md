@@ -54,6 +54,28 @@ CiNii确认大阪大学总合图书馆收藏该法语原版。大阪大学官方
 
 若奈良馆允许该书外借，这条路线可能让用户在大阪市内分馆取书，无需本人到奈良办理借阅卡。是否可借、是否可馆外借阅、邮费和期限均须由两馆确认。
 
+## F. 取得原书后的优先核验页段
+
+不需要先扫描或复制整本书。取得纸本后，按下列页段阅读、做笔记或核对关键术语即可；具体复制仍须遵守图书馆和著作权规则。
+
+| 页段 | 高原/主题 | 主要核验问题 |
+|---|---|---|
+| pp.20–37 | Rhizome后半 | 地图/描图、根茎的外部连接、断裂和再连接 |
+| pp.53–94 | Geology of Morals | 层、双重分节、内容/表达、组装关系 |
+| pp.95–139 | Postulates of Linguistics | 语言公设、命令词、言说与权力 |
+| pp.140–184 | Regimes of Signs | 符号体制、主体化及其转换 |
+| pp.185–204 | Body without Organs | 无器官身体、层与谨慎实践 |
+| pp.205–234 | Faciality | 面孔性机器、白墙/黑洞 |
+| pp.235–252 | Three Novellas | 三条线及其关系 |
+| pp.253–283 | Micropolitics and Segmentarity | 分子/分子群、分节、微观法西斯主义 |
+| pp.284–380 | Becoming | 生成、强度、动物生成与少数生成 |
+| pp.381–433 | Refrain | 节奏、环境、领土化与去疆域化 |
+| pp.434–527 | Nomadology / War Machine | 战争机器、游牧科学、国家装置、游牧空间 |
+| pp.528–591 | Apparatus of Capture | 国家捕获、土地/税收/利润、资本主义公理系统 |
+| pp.592–625 | Smooth and Striated | 光滑/条纹空间的具体机制及其交织 |
+| pp.626–648 | Conclusion | 具体规则与抽象机器如何关联 |
+
+优先顺序：先补完Rhizome和Geology of Morals，再核验Micropolitics、Refrain、Nomadology、Apparatus of Capture和Smooth/Striated。这样既能检查现有卡片，也能判断是否值得新增Skill。
 ## E. 当前建议顺序
 
 1. 优先通过大阪市立图书馆最近分馆申请馆际借阅奈良馆藏；若可外借，可在本地取书。
