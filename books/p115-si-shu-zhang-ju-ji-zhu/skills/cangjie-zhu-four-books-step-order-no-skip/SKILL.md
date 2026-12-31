@@ -43,4 +43,6 @@ related_skills: [cangjie-zhu-four-books-gewu-to-penetration, cangjie-zhu-four-bo
 
 - 工作文本：《大学》经文与《大学章句》。
 - 全文：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/大學章句
+- 四库本《大学章句》对照：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)/大學
+- 经传分章与补传版本边界：SOURCE-ACCESS.md第11—12节。
 - 修订日期：2026-12-31。
