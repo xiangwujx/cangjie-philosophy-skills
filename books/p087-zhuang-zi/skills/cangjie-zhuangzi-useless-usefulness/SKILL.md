@@ -5,7 +5,7 @@ description: |
 source_book: 庄周《庄子》
 source_chapter: 山木篇；人间世篇；五·Q2；七·纠偏
 tags: [zhuangzi, judgement, cangjie]
-related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-serve-the-tyrant, cangjie-zhuangzi-dao-shu-splits]
+related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-dao-shu-splits]
 ---
 
 # 无用是保护，还是逃避？看情境
@@ -54,7 +54,7 @@ related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi
 ## 相关 Skills
 
 - `cangjie-zhuangzi-dependent-versus-independent`
-- `cangjie-zhuangzi-serve-the-tyrant`
+- `cangjie-zhuangzi-heart-fasting`
 - `cangjie-zhuangzi-dao-shu-splits`
 
 ## 审计信息
