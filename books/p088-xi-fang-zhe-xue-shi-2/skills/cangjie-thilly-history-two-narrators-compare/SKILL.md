@@ -5,7 +5,7 @@ description: |
 source_book: 弗兰克·梯利《西方哲学史》
 source_chapter: 三·3.3 对读一；七·7.3
 tags: [thilly, reading, cangjie]
-related_skills: [cangjie-thilly-history-missing-voices-audit, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-quote-three-checks]
+related_skills: [cangjie-thilly-history-missing-voices-audit, cangjie-thilly-history-map-not-judge, cangjie-thilly-history-version-anchor-audit]
 ---
 
 # 同一件事，两位叙述者：把「讲史」与「裁判」分开
@@ -55,7 +55,7 @@ related_skills: [cangjie-thilly-history-missing-voices-audit, cangjie-thilly-his
 
 - `cangjie-thilly-history-missing-voices-audit`
 - `cangjie-thilly-history-map-not-judge`
-- `cangjie-thilly-history-quote-three-checks`
+- `cangjie-thilly-history-version-anchor-audit`
 
 ## 审计信息
 
