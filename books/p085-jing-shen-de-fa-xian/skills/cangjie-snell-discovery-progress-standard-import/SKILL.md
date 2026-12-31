@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-progress-standard-import
 description: |
   当你要评价一个阶段、一种做法或一个人「不成熟／落后」时使用：先查评价标准来自哪里（哪套现代观念、哪一行规矩），再看材料本身只显示差异还是真有高下；判据是「标准来源＋一句重估」。适用于评发展阶段、评他人水平、读进步史、跨文化比较。不适用于有明确技术指标的评估（按指标）。英文触发： whose yardstick says mature?
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 7.1 三；2.2 理论革新边界
 tags: [snell, judgement, cangjie]
 related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discovery-same-corpus-two-readings, cangjie-snell-discovery-elite-corpus-bias]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discover
 
 # 「成熟」这把尺子，是谁带来的
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 「统一主体」被当作成熟形态，「分散的器官化」被当作早期形态，这个评价标准来自现代（尤其19世纪德国）的主体哲学，不是来自希腊材料本身；材料只显示不同，不显示价值次序（7.1 三）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-teleology-audit, cangjie-snell-discover
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
