@@ -5,7 +5,7 @@ description: |
 source_book: Derek Parfit, Reasons and Persons (1984)
 source_chapter: Part III, Chs. 10–15, especially §§75–86 and §§87–95
 tags: [parfit, personal-identity, reductionism, cangjie]
-related_skills: [cangjie-parfit-reasons-identity-unbind, cangjie-parfit-reasons-prentice-hard-edge]
+related_skills: [cangjie-parfit-reasons-identity-unbind, cangjie-parfit-reasons-separateness-scope-weight]
 ---
 
 # 把数值同一性与心理连续性分开
