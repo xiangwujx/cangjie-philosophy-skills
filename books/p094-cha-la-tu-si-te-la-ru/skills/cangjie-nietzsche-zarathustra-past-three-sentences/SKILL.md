@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-past-three-sentences
 description: |
   当你或他人困在一件旧事里，反复追责、反复自我惩罚时使用：只写三句——事实是什么（不可改）、我仍痛恨什么（不粉饰）、我愿意如何带着它生活（可做的一件）；判据是「三句齐备＋一件具体行动」。适用于项目失败、家庭旧怨、受伤经历、村庄历史纠纷。不适用于严重创伤与法律案件（须专业与司法）。英文触发： fact, hatred, how to carry it.
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 3·5 模型五；2·7
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil II: Von der Erlösung；三句式为项目级反思提示，不是原文流程
+method_origin: project_level_reflective_prompt_from_text
+evidence_level: primary_text_verified_via_eKGWB_part_II
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, practice, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-identity-as-transition, cangjie-nietzsche-zarathustra-camel-lion-child-audit, cangjie-nietzsche-zarathustra-double-check-autonomy]
 ---
