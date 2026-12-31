@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；以Nietzsche《Zur Genealogie der Moral》为分析对象
 source_chapter: Vorrede §§5–6; Erste Abhandlung; Dritte Abhandlung
 method_origin: project_level_tool_from_genealogical_method
+evidence_level: project_level_tool_from_textual_analysis
+text_layer: project_tool
 tags: [nietzsche, critique, power, cangjie]
 related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-genealogy-meaning-supply-check, cangjie-nietzsche-value-grammar]
 ---
