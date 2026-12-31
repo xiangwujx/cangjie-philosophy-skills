@@ -17,3 +17,11 @@
 | 10 | `cangjie-moore-power-of-ideas-conceptual-vaccine` | 概念防毒：识别修辞操纵的三个信号 | 当你读到一篇煽动性极强、读完只想转发不想追问的材料时使用：查三信号——情绪词密度、无来源的权威、把复杂事压成单一原因；命 |
 | 11 | `cangjie-moore-power-of-ideas-dual-tradition-map` | 两套哲学传统：先看地图，别站队 | 当你听到「分析哲学」与「大陆哲学」互相贬低时使用：画分工图——一边重概念精确与论证，一边重历史语境与权力批判；各写能解决 |
 | 12 | `cangjie-moore-power-of-ideas-open-questions` | 有些问题没有终极答案，但追问本身就是活 | 当你因一个问题长期无解而焦虑，或要求下属「必须给个最终说法」时使用：分级处置——区分「需要当下决断」与「只能持续追问」； |
+
+
+## 原著核验状态
+
+- 暂定底本为第九版（2013/2014），但尚未从中文解析稿版权页确认。
+- 第九版授权连续全文未取得；当前12张卡片仍属待原著全文核验状态。
+- Chapter 1五种哲学工具与现有五步流程存在不一致；Chapter 10正式目录为五种伦理框架；Chapter 17正式标题为Four Philosophical Problems。
+- 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
