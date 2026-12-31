@@ -1,66 +1,61 @@
 ---
 name: cangjie-spinoza-ethics-is-ought-gap
 description: |
-  当有人用自然事实（人天生自私、市场就是这样、孩子本性如此）为一条规范要求作辩护时使用：把描述句与规范句分开写，指出中间缺的那一步（价值前提或共同目标），再判断该规范是否成立；判据是「两句分列＋一句缺失前提」。适用于政策辩论、管理规章、教育主张、伦理争议。不适用于纯描述性说明（无需规范）。英文触发： mind the is-ought gap.
-source_book: 巴鲁赫·斯宾诺莎《伦理学》
-source_chapter: 八·4；五·问题二；七·论点五
-tags: [spinoza, ethics, cangjie]
-related_skills: [cangjie-spinoza-ethics-virtue-as-power, cangjie-spinoza-ethics-geometry-method-check, cangjie-spinoza-ethics-good-evil-relational]
+  当一段论证从自然事实、人的本性或现实力量直接推出规范命令时使用：分开写出描述命题与规范结论，找出缺少的价值前提，并检查该前提是否得到论证；判据是「事实命题＋规范命题＋桥接前提」。适用于伦理理论审查、政策论证和管理规则。不适用于纯描述性分析。英文触发：check the bridge from is to ought.
+source_book: External critical tool applied to Spinoza's Ethics
+source_chapter: Hume, A Treatise of Human Nature, III.1.1; Spinoza, Ethics, Part IV, Def. 1–2, Def. 8, Prop. 20
+method_origin: external_critical_tool
+tags: [ethics, is-ought, critical-tool, project-tool]
+related_skills: [cangjie-spinoza-ethics-geometry-method-check, cangjie-spinoza-ethics-good-evil-relational, cangjie-spinoza-ethics-virtue-as-power]
 ---
 
-# 「事实上如此」推不出「就应该这样」
+# 审查从事实到规范的推论：补出桥接前提
 
-## R — 原文 / 原著方法论资源
+## R — 外部理论依据与工具归属
 
-斯宾诺莎将伦理学完全奠基在 conatus 之上，但自然倾向如何自动转化为道德义务，是从「是」到「应当」的跨越问题（八·4；五·问题二）。
+“事实如何推出规范”的审查不是斯宾诺莎在《伦理学》中提出的独立方法。David Hume在《人性论》第三卷第一部第一节指出，许多道德论证会从描述性命题转向“应当/不应当”命题，却没有说明这种新关系如何从前面的命题推出。将这一审查用于斯宾诺莎，是本项目的外部批判工具。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+斯宾诺莎第四部分定义1–2界定善恶与有用性的关系，定义8把德性与力量联系起来，命题20把德性与保存自身存在的能力联系起来。审查者可以追问：从自然事实和力量描述到规范结论，是否还需要说明评价标准与共同利益前提。
 
 ## I — 方法论骨架
 
-事实只说明现状，不替你签发票。
+事实说明发生了什么；规范结论还需要说明为什么应当如此。
 
-## A1 — 原著中的应用
+## A1 — 外部原典依据
 
-解析稿把「从是到应当的自然主义跨越」列为批判反思第四条，并指出若德性只是力量最大化，则强力即德性会成为逻辑结论（八·4）。
+Hume, A Treatise of Human Nature, Book III, Part I, Section I（T 3.1.1）。该文是本工具的外部理论来源，不属于《伦理学》内容。
 
 ## A2 — 触发场景
 
-论证「人都是自私的，所以制度只能靠罚」；「孩子天生爱玩，所以不必要求」；写管理规章。
+有人以“自然如此”“人性如此”“力量更强”或“这更有用”为理由，直接推出一条制度、道德或管理命令。
 
 ## E — 可执行步骤
 
-1. 抄下那句推断（事实→应当）
-2. 分列：事实句是什么
-3. 分列：规范句要求什么
-4. 找中间缺的一步（价值前提、共同目标、权责约定）
-5. 检验该前提是否被各方接受
-6. 补上前提或撤回规范句
+1. 抄出论证中的描述性命题。
+2. 单独写出它试图推出的规范结论。
+3. 找出从描述到规范之间缺失的价值标准、权利原则或共同目标。
+4. 检查桥接前提是否明示、是否可辩护、是否被相关方接受。
+5. 若桥接前提不能成立，撤回或修订规范结论。
+6. 在分析斯宾诺莎时，分别标明其原著主张与外部批判者的评价。
 
-**预期产出**：推断句、两句分列、缺失前提、接受度检验、修订结论。
+**预期产出**：事实命题、规范命题、桥接前提、前提检验、修订结论。
 
-**判停条件**：纯描述性说明（讲清机制、报告现状），本身不含规范要求，不作缺口检查。
+**判停条件**：纯描述性说明不含规范结论时，不必进行是—应当审查。
 
 ## B — 边界
 
-缺口可补不可跳：解析稿指出该跨越是自然主义伦理学的危险处；故本卡要求明写前提，不许默认（八·4）。
+- 不得把Hume的观察写成斯宾诺莎自己的观点。
+- 不得把“是—应当缺口”当作自动推翻一切自然主义伦理学的证明；它要求说明桥接前提。
+- 对斯宾诺莎的批判必须同时准确呈现其关于善、恶、德性和有用性的原始定义。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 八·4 的转述。
-- 两句必须分列。
-- 前提须检验接受度。
+- 三项内容必须分开：事实、规范、桥接前提。
+- 必须指出外部批判来源。
+- 不得混淆作者立场和审查者立场。
 
 ## 相关 Skills
 
-- `cangjie-spinoza-ethics-virtue-as-power`
-- `cangjie-spinoza-ethics-geometry-method-check`
-- `cangjie-spinoza-ethics-good-evil-relational`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：巴鲁赫·斯宾诺莎《伦理学》（解析稿：巴鲁赫·斯宾诺莎《伦理学》.md）
-- **蒸馏日期**：2026-12-23。
+- cangjie-spinoza-ethics-geometry-method-check
+- cangjie-spinoza-ethics-good-evil-relational
+- cangjie-spinoza-ethics-virtue-as-power
