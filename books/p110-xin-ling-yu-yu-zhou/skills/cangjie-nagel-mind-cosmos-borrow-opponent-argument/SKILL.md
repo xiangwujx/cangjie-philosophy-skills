@@ -4,7 +4,8 @@ description: |
   当你要检验自己阵营的立场，却只听到同温层的赞同声时使用：借论证——把对立阵营最强的论证拿来做自检（结构相同即可），看自己这边能不能过；判据是「借来的论证＋自检结论」。适用于学术写作、辩论准备、方案压力测试、组织自查。不适用于必须统一口径的对外宣传（按口径）。英文触发： borrow the enemy's best argument.
 source_book: 托马斯·内格尔《心灵与宇宙》
 source_chapter: 第2章《Antireductionism and the Natural Order》，pp.27–29；Plantinga相关论证见p.27注
-tags: [nagel, argument, cangjie, project_transfer]
+tags: [nagel, argument, cangjie, project_transfer, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-mind-cosmos-long-run-scoreboard, cangjie-nagel-mind-cosmos-not-anti-science]
 ---
