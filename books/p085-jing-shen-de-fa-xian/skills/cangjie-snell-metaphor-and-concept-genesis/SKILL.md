@@ -52,3 +52,10 @@ related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-di
 - 必须分别说明指称、表达与发生。
 - 必须提供具体历史表达实例。
 - 不得把隐喻分析扩大为“所有概念都是虚构”。
+
+
+## 第十一章相关的批判性使用边界
+
+斯内尔第十一章关于比较、明喻、隐喻与类比的讨论，可为本卡补充“概念如何借助修辞形式变得可表达”的分析维度。但不得把修辞形式的历史变化直接等同于抽象思维能力的单线进步。Proscurcin 2014年对该章的二级研究指出，斯内尔的论述可能重复“最早者必然最简单”的发展论预设，并引述Moulton对这一假设的质疑。因此实际使用本卡时，必须另行检验：早期文本是否真的缺少抽象概念；比喻是否承担概念表达、审美组织或叙事功能；所谓发展阶段是否由文本证据支持。该批评来自二级研究，不应伪装成斯内尔自己的自我修正。
+
+来源：Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (2014), pp. 103ff., esp. notes citing Snell 1955, pp. 258ff., 266–267, and Carroll Moulton 1977, p.16.
