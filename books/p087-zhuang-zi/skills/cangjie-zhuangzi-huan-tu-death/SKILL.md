@@ -4,6 +4,7 @@ description: |
   当你要改造一个人、一个团队或一项传统，理由是「这样更好」时使用：先做善意暴力检查——被改者是否需要这个「好」、改造速度是否超过其承受、失败能否回退；判据是「三问检查＋一条回退阀」。适用于家教、管理改革、帮扶项目、组织文化改造。不适用于消除明确危害（须立即纠正）。英文触发： kindness can kill the host.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《应帝王》（内篇第七）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
