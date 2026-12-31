@@ -2,7 +2,7 @@
 
 - 原著：Thomas S. Kuhn, *The Essential Tension: Selected Studies in Scientific Tradition and Change* (University of Chicago Press, 1977)
 - 编号：P111
-- 当前卡片：9张
+- 当前卡片：10张
 - 原著访问与版权状态：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源审计：见 [12项原有Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
@@ -17,6 +17,7 @@
 | 7 | `cangjie-kuhn-essential-tension-exemplar-training` | 通过范例训练相似性识别 | Preface与第12章作者论证；教学步骤是项目迁移 |
 | 8 | `cangjie-kuhn-essential-tension-self-account-caution` | 用自述理解思想发展，但不把它当作完整历史 | Preface作者反思；互证流程是项目迁移 |
 | 9 | `cangjie-kuhn-essential-tension-thought-experiment` | 用思想实验揭示概念与经验之间的冲突 | 第10章作者方法；六步执行清单是项目迁移 |
+| 10 | `cangjie-kuhn-essential-tension-theory-choice-values` | 用共享价值比较理论，同时公开判断差异 | 第13章作者框架；比较表和记录流程是项目迁移 |
 
 ## 本轮合并与更正
 
