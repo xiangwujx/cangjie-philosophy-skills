@@ -1970,3 +1970,35 @@ Mishliborsky还引用Snell 1932年演讲《Klassische Philologie im Deutschland 
 - 本节补充第85节，不改变P085未结案状态。
 
 来源：Noga Mishliborsky, *L’agir en Grèce ancienne: Une étude de cas franco-allemande sur Bruno Snell et Jean-Pierre Vernant* (Heidelberg: Heidelberg University Publishing, 2024), pp.186–197, esp. pp.187–188, 196–197; Bruno Snell, “Nachwort 1974,” in *Die Entdeckung des Geistes*, pp.283–291, cited verbatim by Mishliborsky; Snell, “Klassische Philologie im Deutschland der zwanziger Jahre,” in *Der Weg zum Denken und zur Wahrheit*, p.109.
+
+
+
+## 88. 第三章《赫西俄德的神祇世界》：1966年重印本定位及新增二级引文
+
+本轮找到此前未纳入版本路径的1966年重印本：Bruno Snell, “Die Welt der Götter bei Hesiod,” in Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (Darmstadt: Wissenschaftliche Buchgesellschaft, 1966), pp.708–725。该卷共725页，Google Books已建立书目与片段索引；目前未能打开完整预览或取得pp.708–725全文。Heidelberg大学资料目录也著录该书为1966年、725页。它是重要的再版文本见证，但尚不能据书目记录断定其与1954或1955文本逐字一致。
+
+### 1. 四种文本形态和页码关系
+
+- 1952年Fondation Hardt报告，1954年出版：Snell正文pp.97–117，讨论pp.117–124。
+- 1955年《精神的发现》第三版：pp.65–82。
+- 1966年Heitsch编 *Hesiod* 重印：pp.708–725。
+- 2011年第九版：第三章pp.45–55。
+
+本轮新增的1966年重印页码由多项学术引用交叉确认：Wolf-Lüder Liebermann 1981年论文明确标示Snell 1955年第三版pp.65–82等于Heitsch 1966年pp.708–725，并进一步定位Snell p.69等于重印本p.712；Eugen Drewermann 2015年著作则引用该重印本pp.714–715。各版本页码不得混用。
+
+### 2. p.714–715新增二级引文：赫西俄德神祇的去情境化
+
+Drewermann 2015年 *Grenzgänger* 引用Snell《Die Welt der Götter bei Hesiod》在Heitsch 1966年重印本pp.714–715的文字，指出：在赫西俄德那里，神祇很少在其原初领域中活动；真正的神话性因素有所退隐；当赫西俄德试图概览世界中一切神圣存在时，仿佛把神祇从人们作为神祇经验到他们的具体个别情境中抽离出来。
+
+这条引文提供了第三章的一个明确解释方向：赫西俄德的神谱整理与神祇总体化，使神祇从具体经验情境转向可概览、可排列的神圣世界。它可能是Snell讨论赫西俄德神祇世界时的重要论点，但目前仅有Drewermann的二级直接引文，尚未取得Snell原段落上下文，不能据此独立重建整章论证。
+
+### 3. 其他研究的交叉定位
+
+- Liebermann 1981年论文引用Snell在Heitsch 1966重印本p.712（对应1955年第三版p.69），证明该重印本确实承载Snell章节文本，并给出可追踪的局部页码。
+- 另一项研究将Snell对《神谱》的解释概括为：神祇谱系可被理解为宙斯有意识建立秩序的过程，尤其涉及宙斯吞并墨提斯及其与忒弥斯结合所建立的秩序结构。该解释属于二级研究，尚需回到Snell原文核对其论证和限制。
+
+### 4. 访问结论与下一步边界
+
+1966年重印本将第三章的原文获取路径从“1954会议论文/1955书中版本”扩展到可检索的学术文集重印本，且已有精确页码及跨研究者引文。但Google Books目前仅提供书目与片段索引，未能访问目标章节连续正文；本轮仍未取得足以逐页审读的作者全文。下一轮优先追踪Heitsch 1966重印本pp.708–725的馆藏数字化入口或具体页图；若仍无可用全文，不再重复同一Google Books检索路径。
+
+本节不升级为原著全文核验，不新增Skill。来源：Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (1966), pp.708–725; Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze?,” *Hermes* 109 (1981), pp.385–409, esp. citation to Snell p.712; Eugen Drewermann, *Grenzgänger* (2015), citing Snell, pp.714–715; Heidelberg University library catalog and Google Books catalog record.
