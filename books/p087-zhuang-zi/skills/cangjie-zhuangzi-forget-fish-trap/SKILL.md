@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-forget-fish-trap
 description: |
   当一套方法、一个指标或一句口号被当成了目的本身（为流程而流程、为口号而口号）时使用：给每个工具标三件事——它要捕的鱼（目的）、它的替代物（荃蹄）、什么情况下该弃；判据是「三栏标记＋一条弃用条件」。适用于制度瘦身、KPI 治理、方法论使用、写材料。不适用于法律要求的必备程序（须保留）。英文触发： the trap is for the fish.
-source_book: 庄周《庄子》
-source_chapter: 外物篇；四·概念（得意忘言）；五·Q3
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《外物》（杂篇第二十六）
+text_layer: miscellaneous
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, tool, cangjie]
 related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-carve-at-joints, cangjie-zhuangzi-dao-shu-splits]
 ---
 
 # 工具用完就该放下：给它标个弃用条件
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 荃者所以在鱼，得鱼而忘荃；言者所以在意，得意而忘言（外物篇）；解析稿指出其悖论：教导人忘言的文本如何被忘——留下的最后一个吊诡（五·Q3）。
 
