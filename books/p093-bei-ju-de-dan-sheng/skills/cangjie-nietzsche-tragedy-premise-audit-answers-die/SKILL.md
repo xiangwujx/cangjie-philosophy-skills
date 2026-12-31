@@ -12,7 +12,7 @@ tags: [nietzsche, evaluation, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-read-the-retraction, cangjie-nietzsche-tragedy-three-layer-verdict, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
 
-# 前提全倒了，问题还在不在
+# 前提变了，问题还在不在：版本审计
 
 ## R — 原文 / 原著方法论资源
 
