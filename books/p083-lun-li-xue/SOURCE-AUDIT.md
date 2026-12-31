@@ -10,21 +10,36 @@
 
 ## 2. 当前主底本与对照本
 
-### 2.1 可检索拉丁文文本
+### 2.1 可检索拉丁文文本（导航文本，不是最新批判版）
 
 意大利国家研究委员会（CNR）ILIESI 的 *Archivio di Testi per la Storia dello Spinozismo* 提供完整可检索拉丁文文本：
 - 作品条目：https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza,+Baruch&lingua=latino&opsigla=SpiE&par1=autore&scelta=22&titolo=Ethica
 - 拉丁文全文：https://www.iliesi.cnr.it/spinoza/ethica/ethica_xhtml.html
-- 该文本条目标注：1677年《Ethica》；收入Carl Gebhardt编 *Spinoza Opera*，Heidelberg Academy委托编订，1972年版（1925年版影印重印），第II卷，pp.41–308。
+- 该文本不是独立的2020年批判版，而是Carl Gebhardt编 *Spinoza Opera* 的1972年重印文本（1925年版影印重印），第II卷，pp.41–308。可用于检索和初步定位，但关键异文须与2020年Akkerman–Steenbakkers批判版及三种17世纪见证核对。
 
-### 2.2 初版影印本
+### 2.2 1677年初版影印本（纠正旧记录）
 
-Wikimedia Commons保存1677年《Ethica》初版影印本，122页：
-https://commons.wikimedia.org/wiki/File:Benedictus_de_Spinoza_-_Ethica_Ordine_Geometrico_Demonstrata,_1677.pdf
+真正的初版见证是1677年完整遗著集 *B. d. S. Opera Posthuma*，823页，现存于Herzog August Bibliothek Wolfenbüttel，馆藏号Ac.343；Wikimedia Commons保存其完整扫描件：
+https://commons.wikimedia.org/wiki/File:Benedictus_de_Spinoza_-_Opera_posthuma,_1677,_Wolfenb%C3%BCttel,_Herzog_August_Bibliothek,_Ac._343.pdf
 
-该影印本作为初版字形、标题、篇章顺序和关键文字的对照见证。当前通过网页工具可确认其书目与页数，原始PDF直链未能在本轮工具中直接打开；因此尚未逐页完成Gebhardt文本与1677影印本的校勘。
+同一馆藏扫描亦可由SpinozaWeb访问：https://spinozaweb.org/uploads/op.pdf。标题页明确标示1677年及Wolfenbüttel馆藏号Ac.343。
 
-### 2.3 文本史边界
+**旧记录纠正**：此前引用的Wikimedia文件“Ethica Ordine Geometrico Demonstrata, 1677.pdf”（122页）并非1677年初版，而是Carl Gebhardt 1925年版的重印扫描；其文件说明明确标出来源为Gebhardt *Spinoza Opera*。该文件只能作为Gebhardt版对照，不能再称作1677年初版影印本。
+
+### 2.3 2020年最新批判版与三种文本见证
+
+当前优先采用的现代批判版为：Spinoza, *Œuvres IV: Ethica/Éthique*, texte établi par Fokke Akkerman et Piet Steenbakkers, traduction par Pierre-François Moreau, introduction et notes par Pierre-François Moreau et Piet Steenbakkers, Paris: Presses Universitaires de France, 2020, 696页，ISBN 978-2-13-081149-7。
+
+该版以1677年拉丁文 *Opera Posthuma* 为copy text，系统对照三种17世纪见证：
+1. **Opera Posthuma（1677）**：编辑群体根据作者留下的定稿准备出版，是批判版的底本文本；编辑者修正过部分错误，也可能引入错误或无充分理由的改写。
+2. **De Nagelate Schriften（1677）**：同期荷兰文译本，第一、二部分由Pieter Balling早期翻译，第三至第五部分由Jan Hendriksz Glazemaker完成。它可保存某些拉丁底稿异读，但不是一份独立的作者异本；差异多与译者、编辑者处理及Balling早期译稿有关。
+3. **Vaticanus, Vat. lat. 12838（1674/1675抄本）**：Pieter van Gent为Tschirnhaus抄录的斯宾诺莎定稿副本，源自作者完成的手稿，2010年在梵蒂冈图书馆被重新发现。它是重要的早期见证，但不是作者亲笔本，抄写过程中存在不少错误；拼写、标点、语序和语法有时反映抄写者习惯。
+
+因此文本层级为：以1677年 *Opera Posthuma* 为copy text；仅在其读法明显损坏，且荷兰译本或梵蒂冈抄本提供更优读法时，才依证据修订。不能将梵蒂冈抄本自动视为优于初版的“原稿”，也不能将荷兰译本差异当成斯宾诺莎不同写作阶段的证据。
+
+梵蒂冈抄本数字入口：https://digi.vatlib.it/view/MSS_Vat.lat.12838。当前网页工具可确认馆藏记录和阅览入口，但未能提取全部手稿图像；不声称已逐页直接校读抄本。
+
+### 2.4 文本史边界
 
 Piet Steenbakkers在 *The Cambridge Companion to Spinoza's Ethics* 第1章“Textual History of Spinoza's Ethics”（2009，在线版2010，pp.26–41）指出，《伦理学》以1677年《Opera Posthuma》中的拉丁文本传世；斯宾诺莎生前已准备好付印稿。写作过程曾经历从较为论说式文本向几何学次序的改写；早期《神、人及其幸福简论》的原拉丁文已佚，现存的是同时代荷兰文译本，不能把该稿或译本当作《伦理学》的异本。
 https://doi.org/10.1017/CCOL9780521853392.002
