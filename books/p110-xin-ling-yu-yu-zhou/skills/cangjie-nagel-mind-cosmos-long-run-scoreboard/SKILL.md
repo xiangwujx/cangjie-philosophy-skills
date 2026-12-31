@@ -3,26 +3,25 @@ name: cangjie-nagel-mind-cosmos-long-run-scoreboard
 description: |
   当你需要判断一个多年前提出的判断是否仍站得住时使用：查记分牌——该领域此后有无进展直接回应了它、进展发生在它指出的方向上还是别处；判据是「进展清单＋方向对照」。适用于评估经典论断、旧方案、专家预言、长期项目。不适用于须立即判断的现场决策（先决策）。英文触发： check the decades-long scoreboard.
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 五 Q2 验证；三 审计
-tags: [nagel, evaluation, cangjie]
+source_chapter: 第3章《Consciousness》，pp.35–70；第6章《Conclusion》，pp.127–128
+tags: [nagel, evaluation, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-mind-cosmos-borrow-opponent-argument, cangjie-nagel-mind-cosmos-honesty-vs-delivery]
 ---
 
 # 四十年记分牌：让时间检验一个论证
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-我如何验证：四十年记分牌——意识科学（GNW／IIT）是否已给出主观性的科学理论，还是仍在「易问题」上打转（五 Q2）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+Nagel在本书中重新讨论意识及其解释困难，并回顾相关哲学和科学论争；第6章主张继续比较竞争性解释。原著没有提出“四十年记分牌”或按后续进展清单评价旧论断的通用方法。记录旧判断、追踪领域进展、判断新证据是否回应旧问题，是本项目设计的长期复核工具。
 
 ## I — 方法论骨架
 
 一个判断值不值钱，看后来的人在往哪个方向走。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿用「四十年记分牌」作为验证方法，并称蝙蝠论证的四十年续航是主观性不可还原的基本约束（五 Q2；三 审计）。
+原著重访意识问题并讨论相关研究，但没有提供卡片所述长期记分牌程序。
 
 ## A2 — 触发场景
 
@@ -43,7 +42,7 @@ related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-m
 
 ## B — 边界
 
-记分牌也会误导：解析稿指出领域可能仍在易问题上打转；故本卡要求分方向判断（五 Q2）。
+时间经过或研究数量增加不能自动证明一个论证成立或失效。长期复核必须逐项检查后续研究是否真正回应原问题，并区分经验进展与哲学论证。
 
 ### 使用纪律
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-nagel-mind-cosmos-self-reflexive-audit, cangjie-nagel-m
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
