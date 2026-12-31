@@ -61,7 +61,28 @@
 
 完整入口见 [SKILL-INDEX.md](SKILL-INDEX.md)。
 
-## 五、原著中必须保留的关键限定
+## 五、全书方法覆盖检查
+
+| 原著范围 | 核心论证/主题 | 对应Skill或处理方式 |
+|---|---|---|
+| Part I, Ch. 1 | 自利理论的间接自败；动机与性情；无责的错误行为 | self-defeat-test；blameless-wrongdoing |
+| Part I, Ch. 2 | 囚徒困境、公共品、联合协议与合作解决方案 | self-interest-self-defeat |
+| Part I, Ch. 3 | 道德数学五种错误、集合行为、不可察觉影响、过度决定 | marginal-ledger |
+| Part I, Chs. 4–5 | 常识道德的直接集体自败、特殊义务与理论修订 | self-defeat-test；self-interest-self-defeat |
+| Part II, Chs. 6–7 | 自利理论与现时目标理论的冲突；Critical Present-aim Theory | critical-present-aim；argument-types |
+| Part II, Ch. 8 | 时间中立、理由的时间相对性及理论结构问题 | time-neutrality-check；critical-present-aim；argument-types |
+| Part II, Ch. 9 | 对自利理论的总结及不同自利标准的比较 | critical-present-aim（并参照Appendix I） |
+| Part III, Chs. 10–13 | 还原论、心理关联/连续性、Relation R、何者重要 | continuum-not-same |
+| Part III, Chs. 14–15 | 责任、承诺、人的分离性与分配正义 | continuum-not-same；separateness-scope-weight |
+| Part IV, Ch. 16 | 未来世代、社会贴现率、非同一性问题 | time-neutrality-check；identity-unbind |
+| Part IV, Chs. 17–19 | 令人厌恶的结论、荒谬结论、单纯增加悖论与Theory X | repugnant-conclusion-warning；identity-unbind |
+| Concluding Chapter, §151 | 作者对本书论证类型的回顾 | argument-types |
+| Concluding Chapter, §§150, 152–154 | 非人格性、结论评价、道德怀疑与伦理学进步 | 作为全书理论结论保留；未强行拆成独立操作Skill |
+| Appendices F, G, I, J | 社会贴现率、非同一性、自利理论、佛教个人观 | 分别补强time-neutrality、identity-unbind、critical-present-aim与continuum-not-same |
+
+**覆盖判断**：全书四部分、结论章及与核心主题相关的附录均已映射到现有Skills或明确保留为理论结论。没有为了追求数量，把每一章或每个概念拆成独立卡片。
+
+## 六、原著中必须保留的关键限定
 
 1. **自败分类**：间接自败、直接自败与自隐不是同一概念；理论自隐不自动证明理论失败。
 2. **道德数学**：个人边际效果、集合效果、小概率、不可察觉影响与过度决定必须分开分析。
@@ -71,7 +92,7 @@
 6. **人口伦理**：总量原则、平均原则和单纯增加等判断之间存在结构性冲突；令人厌恶的结论不是帕菲特主张接受的政策目标。
 7. **无责的错误行为**：行为错误性与行为者可责性需要分别判断；动机值得保留不等于行为不错误。
 
-## 六、质量检查
+## 七、质量检查
 
 - [x] 原著版本身份、作者、语言、年份、ISBN核对。
 - [x] 可读全文范围、目录、附录和末尾索引核验。
@@ -88,7 +109,7 @@
 - [ ] 全书方法覆盖与必要遗漏检查。
 - [ ] 完成最终验收后更新总索引仓库中的书目状态。
 
-## 七、当前状态
+## 八、当前状态
 
 **1984年原著全文在线PDF/OCR已实际打开并可连续读取；本地副本尚未下载。P099已完成第一轮原著对照重蒸馏，11张作者方法卡已回写GitHub。**
 
