@@ -257,7 +257,7 @@ Crofts梳理了Williams、Knox、Gaskin、Pelliccia等对Snell词汇方法的批
 - 后续若获得完整后期定型版，可按章核对第九章和第十章方法，并继续审查其他篇章；不需要重复已经完成的版本史搜索和旧卡去重。
 
 
-## 16. 1953年英译本底本版本争议的复核
+## 16. 1953年英译本底本版本依据的纠正
 
 本轮重新核对后，原先把1953年Rosenmeyer英译本底本保留为“首版/第二版存在争议”的处理需要修正。译者说明的公开转录明确写明：英译本依据 *Die Entdeckung des Geistes* 第二版（Hamburg, 1948），并增收一篇论文作为英译本第七章“Human Knowledge and Divine Knowledge”。这一信息同时得到：
 - Victor Caston 2015年学术书目确认：Snell 1953英译本译自德文第二版（Hamburg 1948）。
