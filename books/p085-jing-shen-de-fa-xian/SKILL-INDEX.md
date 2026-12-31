@@ -300,3 +300,8 @@ Google Books已确认1952年论文集 *Varia variorum*（Böhlau，280页）存�
 ## 后期德文版本数字化入口补充：1955年Arendt藏书标记页与2011年第九版样章
 
 Bard College公开Hannah Arendt藏书中的Snell 1955年第三版扫描，共97页，说明仅收录带有边注和划线的页面，并非447页连续全文；标记属于读者Arendt，不能归为Snell的方法证据。Google Play Books存在2011年第九版电子书“Free Sample”入口，但当前无法读取样章文本。1953年英译本另有Internet Archive完整扫描/OCR，仍只能作为早期英译版本。详见SOURCE-AUDIT第91节。
+
+
+## 第三章《赫西俄德的神祇世界》原始抽印本馆藏定位（2026-12-31）
+
+UCLA Library Special Collections的Paul Friedländer Papers（Collection 1551）著录Snell该文独立抽印本：Box 40, Item 2051，pp.97–124，标注为带批注抽印本。馆藏异地存放（SRLF），需提前申请调阅，当前无在线项目；这只是原件定位，不代表已取得或核验原文。详见SOURCE-AUDIT第94节。
