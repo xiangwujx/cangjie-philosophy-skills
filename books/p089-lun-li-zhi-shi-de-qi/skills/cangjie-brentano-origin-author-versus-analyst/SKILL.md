@@ -5,6 +5,8 @@ description: |
 source_book: 项目级文本归属工具；以Brentano 1889/1902/1921版本关系为案例
 source_chapter: 1889德文讲演；1902 Cecil Hague英译及附录；1921 Oskar Kraus编者序
 method_origin: project_level_source_attribution_tool
+evidence_level: project_level_source_attribution_tool
+text_layer: project_tool
 tags: [brentano, source-criticism, authorship, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-definition-counterexample-audit, cangjie-brentano-origin-analogy-key-step-test]
 ---
