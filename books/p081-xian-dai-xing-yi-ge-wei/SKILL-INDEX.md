@@ -6,7 +6,7 @@
 - 完整英译：Nicholas Walker, *Habermas and the Unfinished Project of Modernity* (1996), ch.1, pp.38–55
 - 德文初刊：*DIE ZEIT*, Nr.39, 19.09.1980；重印于 *Kleine Politische Schriften I–IV* (1981), pp.444–464
 - 当前Skill数：8（6项作者文本分析方法 + 2项项目级工具）
-- 原文证据状态：6项方法依据Walker完整英译全文；德文原文身份已核实，当前仅完成部分德文页面交叉核对，不宣称德文全文逐字审读。
+- 原文证据状态：6项方法依据Walker 1996英译全文；德文原文身份已核实，当前仅完成部分德文页面交叉核对。1992年Nicholsen英译本也被出版方和书目列为完整译本，首译优先权待比较，不作定论。
 
 | # | Skill | 名称 | 证据/归属 |
 |---|---|---|---|
