@@ -367,3 +367,20 @@ Legere随后将Snell的论点解释为：抒情诗与史诗之间的体裁差异
 来源：
 - Mishliborsky 2024, pp. 193–195: https://heiup.uni-heidelberg.de/catalog/view/1274/2187/111232
 - Snell, *The Discovery of the Mind*, Chapter 1 preview: https://www.perlego.com/book/111585/the-discovery-of-the-mind-pdf
+
+
+## 24. 更正：解释从词句推进到历史整体的引文归属
+
+此前第23节将“文献搜集只是准备，古典学研究的目标是解释；解释从词语和句子推进到单篇作品、整个人，甚至时代精神”归入《精神的发现》1974年后记，并据此新增Skill `cangjie-snell-interpretation-from-word-to-historical-whole`。本轮重新核对Mishliborsky 2024年专著后，确认这一归属错误。
+
+Mishliborsky在其专著第196页（PDF文本行约2020附近的章节页码系统）引述该段德文原文，脚注明确指向Snell, *Klassische Philologie im Deutschland der zwanziger Jahre*, 收于 *Der Weg zum Denken und zur Wahrheit*, p. 109。该文是斯内尔1932年的演讲，不是《精神的发现》1974年后记。原文确实反映斯内尔的解释学立场，但不能作为P085原著方法卡的直接依据。
+
+因此已采取以下纠正：
+1. 删除 `cangjie-snell-interpretation-from-word-to-historical-whole`，不再将外部作品的方法论表述归入P085。
+2. P085 Skill总数由20恢复为19；索引、项目README、框架和哲学库总目录同步修正。
+3. 1974年后记的作者方法论自述仍保留一项：通过精细文本证据重建既有表达不足、新认识出现及其文本变化（Snell, Nachwort 1974, pp. 290–291；Mishliborsky 2024直接引述）。
+4. 1932年演讲中的解释学表述保留为作者整体方法的外部参照，不计入本书Skill数量。
+
+本次更正不改变P085尚未取得1975年第四版/2011年第九版全文、不能宣称全书逐章核验完成的状态。
+
+来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), section 2.1, pp. 195–196; Snell, *Klassische Philologie im Deutschland der zwanziger Jahre*, in *Der Weg zum Denken und zur Wahrheit*, p. 109.
