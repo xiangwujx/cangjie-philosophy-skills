@@ -4,7 +4,7 @@ description: |
   当一个核心词无法对译（精神／mind／spirit，关系／guanxi，道理／reason）而你要定译名时使用：列三到四个候选译法，各写它保住哪一侧、丢掉哪一侧，再按语境定译并加注；判据是「对照表＋一句取舍理由」。适用于翻译、术语统一、跨文化沟通、写外文摘要。不适用于已有法定译名的术语（按法定）。英文触发： every translation loses something; name it.
 source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
 method_origin: project_level_tool_from_secondary_analysis
-source_chapter: 0 书名；3.3 概念表（Geist）；4.2 场景B
+source_analysis_section: 0 书名；3.3 概念表（Geist）；4.2 场景B
 tags: [snell, translation, cangjie]
 related_skills: [cangjie-snell-discovery-term-drift-check, cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-slogan-misattribution]
 ---
