@@ -114,3 +114,42 @@ Preface还说明第九版更新了Chapter 1，新增关于Trayvon Martin的讨�
 4. 逐卡核对原著章名、纸本页码、作者明确提出的工具与项目操作化。
 5. 对无原文依据的卡片明确降级为项目工具或撤出本书Skill集。
 6. 若无法取得授权连续正文，记录限制，不伪称已完成原著全文审计。
+
+
+
+## 6. 2026-12-31 原版目录与访问状态补核
+
+### 6.1 第九版身份已由版权页确认
+
+第三方托管扫描件的版权页显示：
+- 书名：*Philosophy: The Power of Ideas*, Ninth Edition。
+- 作者：Brooke Noel Moore、Kenneth Bruder。
+- 出版社：McGraw-Hill。
+- Copyright ©2014。
+- ISBN 978-0-07-803835-8。
+- 版本说明列出此前版本版权年份2011、2008、2005。
+
+Google Books与大学书店书目将第九版出版日期列为2013年2月22日。故应分别记录出版年2013与版权年2014，不将其误认为两个版次。
+
+### 6.2 第17章标题冲突的处理
+
+部分零售/校园书店目录将Chapter 17列为“Three Philosophical Problems”；但第九版实际正文目录与序言明确列为“Four Philosophical Problems”。四个问题领域为：
+1. Free Will；
+2. Consciousness；
+3. The Ethics of Generosity: The Problem of the Gift；
+4. What Is Art? and Related Problems in Aesthetics。
+
+本项目以第九版实际版权页所对应的正文目录和序言为准，采用“Four Philosophical Problems”。零售目录的“Three”作为书目元数据冲突记录，不作为正文证据。
+
+### 6.3 当前合法访问边界
+
+- Google Books提供第九版书目与版本信息，但未显示可连续阅读的预览。
+- McGraw-Hill公开页面当前对应第十一版，不能替代第九版。
+- 本轮公开检索未发现可合法连续阅读的第九版全文。
+- 第三方PDF的版权页明确标注©2014 McGraw-Hill并保留所有权利，托管方未展示授权证明。该文件只作为内部定位和交叉核验线索，不称为合法开放全文，不传播或再发布。
+- 本轮已经能够核验版权页、目录、序言、Chapter 1及若干可检索片段；尚未取得可公开合法访问的完整正文。
+
+### 6.4 对现有Skill审计的影响
+
+现有12张Skill的来源锚点大量引用中文解析稿内部编号（如“3 第一环”“4 概念”），而解析稿Y.md目前未找到。此类编号不能直接当作原著章页证据。后续须逐卡转换为第九版实际章名、印刷页码，并把作者明确提出的工具/分类与项目自行设计的操作步骤分开。
+
