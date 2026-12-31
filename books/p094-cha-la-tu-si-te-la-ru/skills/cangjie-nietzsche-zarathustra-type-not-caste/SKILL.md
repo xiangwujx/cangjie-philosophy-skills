@@ -12,7 +12,7 @@ tags: [nietzsche, ethics, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-double-check-autonomy, cangjie-nietzsche-zarathustra-four-track-audit, cangjie-nietzsche-zarathustra-open-ending-reading]
 ---
 
-# 「末人／超人」是价值类型，不是人群分类
+# 「末人／超人」不能直接变成现实人群标签
 
 ## R — 原文 / 原著方法论资源
 
