@@ -3,21 +3,21 @@ name: cangjie-snell-simile-to-analogical-reasoning
 description: |
   当分析诗歌比喻、类比或理论模型时，发现解释只停留在明说的相似点时使用：先定位比较由哪个动作或谓词触发，再扩展其意象关联，检查比较双方如何互相解释，最后判断表达是否从具体情境中的相似推进到可普遍化的关系判断。判据是「触发谓词＋延伸关联＋双向解释＋普遍性边界」。适用于文学解释、隐喻研究、科学类比和概念史。不适用于把所有诗性比喻都视为逻辑推理的早期形式。英文触发：trace how simile develops into analogical reasoning.
 source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translation)
-source_chapter: Chapter 9, "From Myth to Logic: The Role of the Comparison", pp. 199–200 (passage quoted in David Holt, 1988)
-method_origin: author_text_quoted_in_secondary_source_provisional
+source_chapter: 1953 English ch. 9, "From Myth to Logic: The Role of the Comparison", pp. 191–225; later German 9th ed. ch. XI, pp. 178–204
+method_origin: author_text_directly_available_in_early_translation; later_edition_collation_pending
 tags: [snell, simile, analogy, metaphor, logic]
 related_skills: [cangjie-snell-metaphor-and-concept-genesis, cangjie-snell-linguistic-conditions-of-abstraction, cangjie-snell-discovery-semantic-field]
 ---
 
 # 从诗性比喻到逻辑类比：追踪比较如何生成理解
 
-## R — 原著依据（经二级文献转引）
+## R — 原著依据（1953年英译本整章可读；后期德文版待校勘）
 
 第九章讨论荷马史诗中的明喻如何参与思想表达。David Holt在1988年的论文中转引了斯内尔对《伊利亚特》战士如海边岩石般坚守的比喻分析。斯内尔指出，这类比较的来源不只是名词之间的相似，而是“推动、冲击、翻涌、拒绝被打破”等动作性谓词；比喻的含义可以延伸到明说的比较点之外，丰富的关联本身构成荷马比喻的艺术力量。
 
 斯内尔进一步指出，人类行动需要通过比较才能获得充分表达：无生命的岩石被理解为能够“坚守”，因为观察者以人的行动经验理解岩石；反过来，岩石的稳定又使人能够重新理解人的坚忍。比较因此具有互相解释的结构。
 
-本卡依据的是二级文献所转引的斯内尔原文片段，尚未取得第九章完整正文。相关研究将该章的核心论点概括为：荷马比喻表达具体、短暂的生命情境，而恩培多克勒等哲学比较则试图表达更具普遍性和必然性的关系。
+此前以David Holt 1988年论文对斯内尔岩石明喻段落的转引作为主要证据。现已取得1953年Rosenmeyer英译本第九章“From Myth to Logic: The Role of the Comparison”完整OCR（pp.191–225），可直接审读作者关于名词分类、性质比较、行动明喻、神话范型、哲学/科学类比及柏拉图逻辑分割的整章论证。Holt所引岩石比喻仍是其中一个案例，不再构成本卡的证据上限。该译本依据1948年德文第二版；后期德文第九版对应第十一章（pp.178–204），尚未逐字校勘。
 
 ## I — 方法论骨架
 
@@ -51,7 +51,7 @@ related_skills: [cangjie-snell-metaphor-and-concept-genesis, cangjie-snell-lingu
 
 ## B — 边界
 
-- 当前依据为二级文献转引的斯内尔原文片段及后续研究的章节概括，尚未完成第九章原文逐页核验。
+- 作者正文证据为1953年英译本第九章完整OCR；后期德文第九版第十一章尚未逐字校勘。
 - 不能把荷马的每个明喻都视为逻辑推理的萌芽。
 - 具体诗性比较与哲学类比的普遍性、必然性主张必须区分。
 - 斯内尔关于从神话到逻辑的历史演进叙事是作者的解释框架，不等于所有文化都遵循的单线发展规律。
