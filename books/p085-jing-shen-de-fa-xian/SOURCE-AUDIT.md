@@ -2005,38 +2005,41 @@ Drewermann 2015年 *Grenzgänger* 引用Snell《Die Welt der Götter bei Hesiod�
 
 
 
-## 89. 第三章《赫西俄德的神祇世界》：1966年重印本末尾两页的精确定位
+## 89. 第三章《赫西俄德的神祇世界》：1966年重印本末尾两页的精确定位（已按原文校正）
 
-本轮重新检查Wolf-Lüder Liebermann发表于 *Hermes* 109 (1981), pp.385–409的论文“Die Hälfte mehr als das Ganze”。其末尾脚注89给出此前未记录的精确对应关系：Snell 1955年第三版《Die Welt der Götter bei Hesiod》pp.81–82，对应Heitsch编 *Hesiod* (1966), pp.724–725。由此，1966年重印本不仅可定位p.712，也可定位章节末尾pp.724–725。
+重新核对Wolf-Lüder Liebermann发表于 *Hermes* 109 (1981), pp.385–409的论文PDF后，确认此前记录中的页码对应正确，但对脚注89论题的归属有误。必须将脚注40与脚注89分开：
 
-### 1. 引文所指的具体论题
+### 1. 脚注40：Euneike与“善的争竞”的先声
 
-Liebermann脚注89的上下文讨论赫西俄德《神谱》中“善的争竞”（guter Streit）的先声，并将例子具体指向涅瑞伊得斯Euneike。该脚注并非对Snell整章作概括，而是将Snell 1955年版p.81以下作为这一局部解释的依据。Heitsch重印本pp.724–725因此可作为追查Snell如何解释Euneike及“善的争竞”关系的首要页图目标。
+Liebermann论文脚注40（期刊页码约395–396；PDF行469–473）指出，赫西俄德《神谱》中涅瑞伊得斯Euneike可视为“善的争竞”（guter Streit）的先声，并引Snell 1955年第三版pp.65–82，具体定位p.69；该页对应Heitsch编 *Hesiod* (1966)重印本p.712。
 
-应严格区分三个层次：
-- Hesiod《神谱》中的Euneike是涅瑞伊得斯名录中的人物；
-- Liebermann将Snell pp.81–82用于说明“善的争竞”在《神谱》中的先声；
-- Snell对该人物及其命名/谱系意义的具体解释，仍须取得pp.724–725原文及上下文后才能确认，不能仅凭脚注扩写。
+因此，Euneike论题应归于**脚注40 / 1955年p.69 / 1966年p.712**，不得归到pp.724–725。
 
-### 2. 对数字化获取路径的判断
+### 2. 脚注89：希腊抒情诗与贵族价值体系的变化
 
-Google Books书目记录确认Heitsch 1966年版共725页，原始馆藏为University of California，数字化日期为2008年4月15日，当前界面标注为“Snippet view”。这意味着该卷确有数字化记录，但本轮打开Google Books页面仍失败，未取得目标页图或连续文本。此前从书目记录推断“可能存在数字化副本”现可提升为“Google Books记录明确标示已数字化”，但不能提升为“目标页可访问”。
+Liebermann论文末页（期刊页码409；PDF行1073–1103）在讨论赫西俄德所倡导的生活方式及贵族社会价值规范的历史变化时指出，希腊抒情诗沿着这一方向继续发展；贵族社会的德性与价值规范逐渐失去其绝对效力，需要重新论证。脚注89称这一变化“尤其由Snell清楚揭示”，并将读者引向Snell《Die Welt der Götter bei Hesiod》1955年第三版pp.81以下，对应Heitsch 1966年重印本pp.724–725。
 
-Liebermann 1981年论文PDF可在线读取，其脚注89的原文及位置见该文末页（期刊页码409）。可访问入口：
+因此，pp.724–725的正确追踪主题是：**赫西俄德之后的希腊抒情诗，以及贵族价值规范失去绝对性、价值需要重新确立的历史变化**。脚注89只给出Snell相关论述的页码定位，并未在脚注中逐字转引Snell；在取得原页前，不应进一步扩写Snell具体论证。
+
+### 3. 数字化获取路径与证据边界
+
+Google Books书目记录确认Heitsch 1966年版共725页，原始馆藏为University of California，数字化日期为2008年4月15日，当前界面标注为“Snippet view”。该卷确有数字化记录，但目标页图仍不可访问，未取得连续文本。
+
+Liebermann 1981年论文PDF可在线读取：
 https://archiv.ub.uni-heidelberg.de/propylaeumdok/3830/1/Liebermann_Die_Haelfte_mehr_als_das_1981.pdf
 Google Books书目：
 https://books.google.com/books/about/Hesiod.html?id=lZqGAAAAIAAJ
 
-### 3. 本轮结论与下一步边界
+### 4. 校正后的定位表
 
-- 1966年重印本已确认两个精确位置：p.712（对应1955年版p.69）及pp.724–725（对应1955年版pp.81–82）。
-- pp.724–725的二级引文定位到“善的争竞”与涅瑞伊得斯Euneike这一具体论题，较第88节增加了可执行的页图追踪目标。
-- Google Books数字化记录已确认，但目标页仍不可访问；Heitsch 1966年版连续正文依然未取得。
-- 不把Liebermann的论题提示写成Snell原文，不提升第三章全文证据等级，不新增Skill；18张Skill保持不变。
-- 下一步只沿具体页码pp.724–725、馆藏数字化记录及可能的馆际访问路径追踪。若无新入口，不重复泛搜Google Books或同一篇Liebermann论文。
+| 依据 | Snell 1955年第三版 | Heitsch 1966年重印本 | 论题 |
+|---|---:|---:|---|
+| Liebermann脚注40 | p.69 | p.712 | Euneike与“善的争竞”的先声 |
+| Liebermann脚注89 | pp.81以下 | pp.724–725 | 希腊抒情诗发展及贵族价值规范的历史变化 |
 
-来源：Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze: Zu Hesiods Rechtfertigung der ‘Werte’,” *Hermes* 109 (1981), pp.385–409, esp. p.409 n.89; Bruno Snell, “Die Welt der Götter bei Hesiod,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.65–82, esp. pp.81–82; reprinted in Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (Darmstadt, 1966), pp.708–725, esp. pp.724–725; Google Books catalog record.
+本轮校正只修正论题归属，不改变证据等级：两处均为二级文献的精确页码定位，Heitsch 1966年重印本连续正文仍未取得；不新增Skill，18张Skill保持不变。
 
+来源：Wolf-Lüder Liebermann, “Die Hälfte mehr als das Ganze: Zu Hesiods Rechtfertigung der ‘Werte’,” *Hermes* 109 (1981), pp.385–409, esp. pp.395–396 n.40 and p.409 n.89; Bruno Snell, “Die Welt der Götter bei Hesiod,” in *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.65–82, esp. p.69 and pp.81–82; reprinted in Ernst Heitsch (Hrsg.), *Hesiod*, Wege der Forschung 44 (Darmstadt, 1966), pp.708–725, esp. p.712 and pp.724–725; Google Books catalog record.
 
 ## 90. 第九章原始论文：1952年《Varia Variorum》数字化记录与书评内容复核
 
