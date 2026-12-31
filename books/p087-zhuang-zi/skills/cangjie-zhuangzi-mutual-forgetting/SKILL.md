@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-mutual-forgetting
 description: |
   当一段关系（亲情、合作、师徒）靠彼此消耗维持，你想判断该救还是该放时使用：先判处境——是「泉涸」（外部困境，须互助）还是「本可各自成事」（内部消耗）；再定是短期相濡还是体面相忘；判据是「处境判定＋一句关系处置」。适用于亲子放手、合伙散伙、师徒出师、救助式关系。不适用于法定扶养与照护责任（须履行）。英文触发： help in the dry pond, or forget in the rivers?
-source_book: 庄周《庄子》
-source_chapter: 大宗师篇；六·论点④；四·概念（相忘于江湖）
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《大宗师》（内篇第六）
+text_layer: inner
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, relationship, cangjie]
 related_skills: [cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-huan-tu-death, cangjie-zhuangzi-useless-usefulness]
 ---
 
 # 相濡以沫，还是相忘于江湖
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 泉涸，鱼相与处于陆，相呴以湿，相濡以沫，不如相忘于江湖（大宗师篇）——关系的最高形态是不相累。
 
