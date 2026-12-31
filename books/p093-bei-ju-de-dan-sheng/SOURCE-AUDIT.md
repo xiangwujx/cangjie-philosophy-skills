@@ -43,7 +43,7 @@
 来源：Jochen Schmidt, *Historischer und kritischer Kommentar zu Friedrich Nietzsches Werken*, Bd. 1.1 (2012), 版本史页39–41：
 https://doi.org/10.11588/diglit.70910#0060
 
-2023年研究进一步提出，1872年初印本与后续版本之间存在值得重视的实质性差异（特别是与Hebbel影响相关的论证）。现有研究对差异范围的判断并不完全一致。本项目不以某一单一概括抹平版本差异：**1872年初版作为主文本；1874/1878修订文本与1886年自我批评作为独立对照层。**
+2022年发表、2023年刊载的Claus Zittel论文进一步提出，1872年初印本与后续版本之间存在值得重视的实质性差异，尤其涉及Hebbel影响；其摘要认为后续版本在Wagner方向上改变了论证。参见：Claus Zittel, “Im ‘Wirbel des Seins’. Die Geburt der Geburt der Tragödie aus dem Geiste Friedrich Hebbels,” Nietzsche-Studien 52/1 (2023), 1–39, DOI: https://doi.org/10.1515/nietzstu-2022-0024。现有研究对差异范围的判断并不完全一致。本项目不以某一单一概括抹平版本差异：**1872年初版作为主文本；1874/1878修订文本与1886年自我批评作为独立对照层。**
 
 另须注意：Nietzsche Source eKGWB页面的版本标识呈现“1878 [1 1872, 2 1874]”，它是数字校勘文本，不等于一份已逐页图像核验的1886实体印本。引用时必须标明所用数字文本层次。
 
