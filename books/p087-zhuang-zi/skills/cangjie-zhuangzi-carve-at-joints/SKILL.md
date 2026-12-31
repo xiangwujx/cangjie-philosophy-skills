@@ -4,6 +4,7 @@ description: |
   当你面对一项复杂技艺或结构性任务，发现硬性用力会造成损耗、错误或反复返工时使用：先熟悉对象结构，再辨认其自然分节和薄弱处，训练从整体识别到细部把握，最后沿对象本有的结构行动。判据是「结构识别＋因其固然＋低损耗行动」。适用于专业技能、工艺操作、复杂流程和问题处理。不适用于以“找缝隙”为名规避安全规范或法定程序。英文触发： act with the grain of the material.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《养生主》（内篇第三）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 method_origin: project_level_tool_from_primary_text_operationalization
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
