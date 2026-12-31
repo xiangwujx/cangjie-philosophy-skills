@@ -399,3 +399,35 @@ https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_L_Anti_O
   - 同样著录法语第二版/再版、494页、Minuit及相同ISBN；未见可供确认的完整正文访问。
 - 本轮对Internet Archive、Google Books及HathiTrust相关索引进行扩展检索，未发现新的、可确认开放全文的法语单册扫描本。
 - 结论：新增书目身份交叉证据，没有新增全文文本。不得将Google Books书目页或检索摘要误报为可读全文。
+
+
+## 20. Open Library借阅入口与Internet Archive受限数字副本核验（2026-12-31）
+
+### 20.1 Open Library确有Borrow入口
+
+- 法语增订版记录：https://openlibrary.org/books/OL17855616M/Capitalisme_et_schizophr%C3%A9nie_l%27anti-Oedipe
+- 另一条同版记录：https://openlibrary.org/books/OL17404068M/L%27_anti-Oedipe
+- Open Library页面的版本列表将1975年Minuit法语增订版列为Borrow，并提供借阅按钮；第二条记录的Borrow链接指向：https://openlibrary.org/borrow/ia/capitalismeetsch0000dele
+- 本轮通过页面点击确认该借阅入口实际存在，但网页读取工具无法打开借阅端点；未登录Internet Archive/Open Library账户，也未完成借阅操作。因此当前状态应写作“存在受限数字借阅入口，借阅权限/当前可借状态未验证”，不能写作“可直接下载”或“已借到”。
+
+### 20.2 Internet Archive馆藏实物记录与数字文件标识
+
+馆藏页：https://archive.org/details/capitalismeetsch0000dele
+
+- IA页面著录法语、Minuit、ISBN 2707300675、关联Open Library版号OL17855616M。
+- 元数据明确标记Access-restricted-item=true；页面的DOWNLOAD OPTIONS区显示“No suitable files to display here”，故没有公开直接下载文件。
+- 元数据包含两种受限数字格式标识：
+  - urn:lcp:capitalismeetsch0000dele:lcpdf:0c21e9e2-6b1a-4906-bdcd-767563d56e35
+  - urn:lcp:capitalismeetsch0000dele:epub:d2d59dc4-b759-4eb0-b9cd-7b44ab134654
+  这说明馆藏记录关联受限PDF和ePub借阅文件，但不意味着文件可匿名下载。
+- IA馆藏集合标注trent_university、internetarchivebooks、printdisabled、inlibrary；可能涉及合作馆藏/受限阅览条件。
+- IA著录总页数654，并在书目说明中出现“t. 1. L'Anti-Oedipe.--[t. 2]. Mille plateaux”。这说明其书目/装订范围涉及《资本主义与精神分裂》两卷；654不能直接等同于《反俄狄浦斯》单册494页，也不能据此断言该扫描只含《反俄狄浦斯》。必须在实际借阅后检查扫描首尾、卷一结束位置、卷二起始位置和附录。
+- 扫描日期为2019-01-24；OCR由ABBYY FineReader生成。书目标识、ISBN及关联版号与1975年法语增订版相符，但内容完整性尚未实际检查。
+
+### 20.3 该路径的实际意义和限制
+
+- 这不是普通开放下载，而是一个真实存在、含受限PDF/ePub数字对象的Internet Archive借阅记录；相较此前只存在书目线索的馆藏，它更接近可取得的全文。
+- 当前工具不能代替用户登录并借阅，也没有获得账户授权；因此不能声称已经成功打开或借到文件。
+- 下一步若通过正常账户借阅成功，应先核验PDF/ePub的版权页、494页正文对应关系、四章目录、姓名索引及附录；同时检查该654页对象是否把《千高原》合并在同一扫描中，避免把两卷混作一本。
+- 不尝试绕过受限访问或DRM，不寻找规避借阅限制的下载方式。
+- 本轮状态更新：从“仅有IA书目”升级为“确认受限PDF/ePub对象标识和Borrow入口存在；尚未取得可读文件”。P098仍未取得完整可核验原文，不能结案。
