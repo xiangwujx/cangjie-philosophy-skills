@@ -5,6 +5,7 @@
 - 原文：1884年德文初版扫描及完整转录已取得，见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
 - 原著结构：导论、五部分、§§1—109。
 - 作者方法Skill：9张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 本轮复核：9张卡均通过RIA++结构、完成标准、反例和内部测试记录检查；跨书引用均有效。独立外部复核尚未完成。
 - 项目级工具：2项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)。
 - 审计记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
 - 蒸馏日期：2026-12-31
