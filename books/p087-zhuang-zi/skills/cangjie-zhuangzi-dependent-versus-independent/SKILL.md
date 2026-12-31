@@ -4,9 +4,9 @@ description: |
   当你判断一件事是否自由、一个方案是否受制于外部条件，或争论双方因尺度不同而互相贬低时使用：先辨双方所处尺度，再列出各自的“待”（依赖条件），区分必要条件、偶然条件与可放下的执著，最后判断是否存在更少受制的行动方式。判据是「尺度差异＋依赖结构＋无待方向＋现实行动」。适用于职业选择、关系困境、方案分歧和自由判断。不适用于把法定义务、安全条件或现实互赖简单当作束缚。英文触发： map what a position depends on and test the possibility of freedom.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《逍遥游》（内篇第一）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 method_origin: project_level_tool_from_primary_text_operationalization
 text_layer: inner
-method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, freedom, dependence, cangjie]
 related_skills: [cangjie-zhuangzi-heart-fasting, cangjie-zhuangzi-mutual-forgetting, cangjie-zhuangzi-well-frog-check]
