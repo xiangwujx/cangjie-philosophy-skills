@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；依据Brentano《Vom Ursprung sittlicher Erkenntnis》
 source_chapter: Vortrag §§22–27, §§45–47
 method_origin: project_level_tool_from_brentano_criterion_and_critique
+evidence_level: project_level_tool_from_primary_text_analysis
+text_layer: project_tool
 tags: [brentano, self-evidence, moral-judgment, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-origin-sanction-source-audit, cangjie-brentano-origin-author-versus-analyst]
 ---
