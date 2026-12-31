@@ -4,6 +4,7 @@ description: |
   当你发现自己被身份、身体感受、知识优越感或既定自我叙事牢牢限定，想暂时松开这些执着以重新理解处境时使用：先识别正在抓紧的身份/判断，再观察身体与知识如何构成“我”的边界，暂缓以这些边界作最终判断，最后回到现实行动检验是否更能回应万物。判据是「执着识别＋暂缓认同＋开放观察＋回到行动」。适用于哲学反思、静观练习和重大处境中的自我松动。不适用于替代医疗、心理治疗或现实责任；不得通过伤害身体、隔绝感官或压抑认知来模仿“忘”。英文触发： loosen identification with body, knowledge, and self.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《大宗师》（内篇第六），颜回与孔子论坐忘
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: inner
 method_origin: textual_contemplative_practice_with_project_level_operationalization
 tags: [zhuangzi, sitting-in-forgetfulness, self-cultivation, cangjie]
