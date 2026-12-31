@@ -1,66 +1,46 @@
 ---
 name: cangjie-fodor-language-of-thought-evaluate-language-tech
 description: |
-  当你要评估一套语言技术（模型、翻译、检索、客服机器人）是否真「理解」时使用：查三项——能否处理新组合、能否对成分替换作出相应变化、能否在长结构里保持指代；判据是「三项测试＋失败样例」。适用于采购评估、上线验收、宣传核实、教学演示。不适用于纯检索与关键词匹配需求（按检索）。英文触发： test for composition, not fluency.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 现实启发；一 层4
-tags: [fodor, evaluation, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-compositionality-check, cangjie-fodor-language-of-thought-productivity-test, cangjie-fodor-language-of-thought-formality-condition]
+  将Fodor的思想语言理论用于分析AI语言模型、符号系统或软件架构时使用：区分外部符号处理、内部表征结构、语义理解、现实接地和主体意向性，避免把表面语言能力直接等同于人类心智。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: 全书理论的项目级迁移；不属于Fodor原著方法
+provenance: project_transfer_and_analogy_boundary
+tags: [fodor, ai, language-models, analogy, representation, project-transfer, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-capability-to-architecture, cangjie-fodor-language-of-thought-formality-condition, cangjie-fodor-language-of-thought-mentalese-not-english]
 ---
 
-# 说「它懂了」，先看有没有组合机制
+# 将思想语言理论用于AI评估时限定类比边界
 
-## R — 原文 / 原著方法论资源
+## R — 原著理论资源与项目级迁移
 
-凡声称能理解语言却无组合机制的系统，必然在泛化上受限——这一判据可用于评估任何语言技术方案（二 现实启发）。
+Fodor提出认知过程可由计算模型解释，而计算需要内部表征媒介；他讨论内部公式、计算操作和命题态度之间的关系。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级迁移**：用这些问题审查AI语言技术，是本项目的应用，不是Fodor在1975年提出的AI评估方法。现代语言模型的外部token序列、模型参数、内部激活和人类思想语言之间存在结构差异，不能仅凭输出流畅就推断其具有与人类相同的内部表征、语义理解或意向性。
 
 ## I — 方法论骨架
 
-说得流利不等于懂，能拆能组才算。
+比较AI与人类认知时，分别检查符号形式、内部结构、计算机制、语义关系和现实接地；只在结构相似的层面建立类比，并明确差异。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把这一判据明确列为本书的现实启发（二 现实启发）。
+1. 明确被比较的对象：外部文本、token序列、模型内部状态，还是人的心理表征。
+2. 检查系统是否具有可描述的内部表征结构，而不只看输出文本。
+3. 说明系统如何对表征进行计算，以及这些操作依赖哪些形式属性。
+4. 分析符号与对象、事实和行动之间的语义联系。
+5. 区分统计关联、语义理解、现实接地和主体意向性。
+6. 只保留有证据支持的类比，并明确哪些方面不能由Fodor的1975年理论直接推出。
 
-## A2 — 触发场景
-
-看演示很惊艳就采购；被流畅话术说服。
-
-## E — 可执行步骤
-
-1. 准备三组测试题（新组合、成分替换、长指代）
-2. 各出五题，答案不在训练语料里
-3. 逐题记录对错
-4. 收集失败样例并归类
-5. 按失败类型判断是缺组合还是缺知识
-6. 写验收意见
-
-**预期产出**：三组题、逐题记录、失败样例、归类、判断、意见。
-
-**判停条件**：纯检索与关键词匹配需求，按检索效果验收。
+**预期产出**：比较对象表、结构相似点、关键差异、证据等级和类比边界。
 
 ## B — 边界
 
-流利也有用：解析稿只判「理解」；故本卡不否定其在话术类任务上的价值（二 现实启发）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 现实启发 的转述。
-- 须三组题。
-- 须收失败样例。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-compositionality-check`
-- `cangjie-fodor-language-of-thought-productivity-test`
-- `cangjie-fodor-language-of-thought-formality-condition`
+- Fodor没有讨论现代大型语言模型；本卡完全属于项目级迁移。
+- 具有内部符号处理结构不自动证明系统拥有人的意识、理解或主体性。
+- 不应把语言模型的外部token序列直接等同于人类内部思想语言。
+- 类比只能提供分析线索，不能代替经验验证。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 理论来源：Fodor, *The Language of Thought* (1975)。
+- 应用性质：项目级迁移，非作者方法。
+- 修订日期：2026-12-31。
