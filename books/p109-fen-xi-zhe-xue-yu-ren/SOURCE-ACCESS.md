@@ -945,3 +945,29 @@ https://oro.open.ac.uk/61269/1/13834611.pdf
 - TLS第8章：未取得初刊正文，题名异文新增待核。
 - TLS第21章：未取得初刊正文，2011-08-12与2011-08-23日期差异仍待核。
 - Boston Globe第13章：同期邮件转录可检索到较长正文，但原报页面/版面影像仍未取得。
+
+
+## 二十六、Boston Globe同期文本的再次检索与证据等级
+
+2026-12-31本轮重新检索Groups.io 2003年1月26日前后的Wayland Democratic Town Committee邮件档案，搜索索引返回了文章较长的连续文本，且转发者明确写明：
+- “today's Boston Globe”；
+- 文章位于当日Ideas版；
+- “I have cut and pasted below”；
+- 同时附上原Boston.com旧链接；
+- 文章标题、两位作者和日期均与NYU Law官方书目、Nagel CV、Liam Murphy CV吻合。
+
+可核验检索记录：
+- https://groups.io/g/waylanddems/topics?after=1046258361000000000&page=826
+- https://groups.io/g/waylanddems/topics?after=1046115509000000000&page=826
+- NYU Law官方书目：https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
+- Nagel NYU CV：https://its.law.nyu.edu/facultyprofiles/index.cfm?fuseaction=profile.full_cv&personid=20156
+
+搜索索引中已可见文章的主要论证连续段落：税收公平不能脱离政府其他经济政策和整体经济运行单独评估；应评价税后人们最终拥有的资源；税前收入并非在法律制度之外先验存在的完整私人财产；私人财产权由法律制度界定，税收在其中不可或缺。
+
+**本轮证据判定**：
+- 这不是普通后世转述，而是发布于文章同日、明确自称从Boston Globe复制粘贴的同期转录，且元数据与独立书目吻合。因此可升格为“高度可信同期文本副本”，可用于论证内容核验和与OUP 2023版的初步比较。
+- 但Groups.io搜索索引展示不等于可下载、逐页核验的完整原报文本；页面本身当前无法由浏览工具打开，正文检索片段可能受索引截断。
+- 原Boston.com旧URL仍不可访问；Boston Globe H1纸面版面影像或ProQuest原始档案尚未取得。
+- 所以不能写成“Boston Globe原始版全文/影像已取得”，也不能以当前搜索片段作逐字引文底本。
+
+**后续校勘优先级**：如取得ProQuest或Boston Globe官方档案，先核对同期转录的标题、署名、正文是否完整、分段、标点、删节与编辑差异；若无影像，则把同期转录作为独立文本见证，与OUP 2023版逐段比对，并显式标注其非原报影像性质。
