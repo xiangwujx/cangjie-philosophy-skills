@@ -5,7 +5,7 @@ description: |
 source_book: 庄周《庄子》
 source_chapter: 齐物论篇；三·论证结构审计；五·Q1
 tags: [zhuangzi, argument, cangjie]
-related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-small-big-shift, cangjie-zhuangzi-well-frog-check]
+related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-dependent-versus-independent, cangjie-zhuangzi-well-frog-check]
 ---
 
 # 辩不出胜负时，先查裁判资格
@@ -54,7 +54,7 @@ related_skills: [cangjie-zhuangzi-self-referential-tolerance, cangjie-zhuangzi-s
 ## 相关 Skills
 
 - `cangjie-zhuangzi-self-referential-tolerance`
-- `cangjie-zhuangzi-small-big-shift`
+- `cangjie-zhuangzi-dependent-versus-independent`
 - `cangjie-zhuangzi-well-frog-check`
 
 ## 审计信息
