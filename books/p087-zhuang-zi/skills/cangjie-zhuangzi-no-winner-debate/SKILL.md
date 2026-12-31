@@ -4,6 +4,7 @@ description: |
   当争论陷入「你说服不了我、我说服不了你」的僵局时使用：查三件事——有无共同标准、谁有资格裁、裁了能否执行；三者不全就停止辩论，改设一个可实践的检验或暂缓；判据是「三查记录＋一句处置」。适用于会议僵局、家庭争论、网络对线、学术分歧。不适用于必须当场合议决的事项（按程序表决）。英文触发： who is qualified to referee?
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《齐物论》（内篇第二）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
 source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
