@@ -283,3 +283,8 @@ Internet Archive 1953年英译本第十三章“Arcadia: The Discovery of a Spir
 ## 第十四章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第十一章“The Discovery of Humanitas, and Our Attitude Toward the Greeks”完整OCR可读，约pp.246—263，对应后期德文第十四章“Die Entdeckung der Menschlichkeit und unsere Stellung zu den Griechen”（2011年第九版pp.231—243），尚未逐字校勘。全文显示斯内尔如何从古希腊“人/神”对立、悲剧和雅典社会变化，追踪philanthropia、人类尊严和罗马humanitas的形成，再分析西塞罗、彼特拉克、伊拉斯谟、路德、温克尔曼与现代人文主义危机。作者一方面反对把希腊作品当作超历史的永恒标准，另一方面仍将希腊关于真理、美和正义的发现视为欧洲文化遗产。该章为历史进步叙事审查提供了双向证据。详见SOURCE-AUDIT第69节。
+
+
+## 第十章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第八章“The Call to Virtue: A Brief Chapter from Greek Ethics”全文OCR可读，约pp.153—190，对应后期德文第十章“Mahnung zur Tugend”（2011年第九版pp.151—177），尚未逐字校勘。斯内尔开篇明确以苏格拉底伦理思想为起点，向前追溯利益、幸福、荣誉等劝善动机，建立早期希腊伦理动机谱系。全章分析arete、agathos、sophrosyne、aidos、dikaiosyne等词在荷马、Tyrtaeus、Solon、Mimnermus、Xenophanes和Socrates语境中的变化，并联系共同体、国家、惩罚、友谊和哲学审议。现有历时语义Skill据此升级为完整早期英译文本支持。详见SOURCE-AUDIT第70节。
