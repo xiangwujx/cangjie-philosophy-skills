@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Die fröhliche Wissenschaft (expanded 1887 edition)
 source_chapter: Fünftes Buch, §374
 method_origin: project_level_epistemic_boundary_tool
+evidence_level: primary_text_verified_1887_expanded_edition_and_eKGWB
+text_layer: text_derived_application
 tags: [nietzsche, perspectivism, epistemology, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-meaning-needs-interpretation, cangjie-nietzsche-gay-science-aphoristic-slow-reading, cangjie-nietzsche-gay-science-strength-criterion-limit]
 ---
