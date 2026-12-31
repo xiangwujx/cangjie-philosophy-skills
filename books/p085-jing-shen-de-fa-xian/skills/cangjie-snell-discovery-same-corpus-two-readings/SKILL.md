@@ -2,7 +2,8 @@
 name: cangjie-snell-discovery-same-corpus-two-readings
 description: |
   当一场争论双方引同样的材料却得出相反结论时使用：不再争材料，改查双方的推论规则——从观察到结论之间那一步各自加了什么；判据是「双方推论链对照＋一句规则差异」。适用于学术争论、内部评审、家庭旧账、公共辩论。不适用于材料本身有伪的情形（先查证）。英文触发： same evidence, different inference rules.
-source_book: 布鲁诺·斯内尔《精神的发现》
+source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉》；并非作者原著方法来源
+method_origin: project_level_tool_from_secondary_analysis
 source_chapter: 7.3 威廉斯；6.3 选择性证据
 tags: [snell, argument, cangjie]
 related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-discovery-abductive-alternatives, cangjie-snell-discovery-negative-evidence-strength]
@@ -10,7 +11,9 @@ related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-disco
 
 # 同一批材料，两种读法：分歧在规则
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具来源（非斯内尔原著方法）
+
+本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
 威廉斯用与斯内尔完全相同的材料（赫克托尔独白、阿喀琉斯拒使节）论证荷马的人有实践慎思与责任意识——分歧不在语料，在推论规则：斯内尔把「缺少一个统摄性的词」误当作「缺少一种能力」（7.3）。
 
@@ -62,5 +65,5 @@ related_skills: [cangjie-snell-discovery-action-attribution, cangjie-snell-disco
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：布鲁诺·斯内尔《精神的发现》（解析稿：布鲁诺·斯内尔《精神的发现》.md）
+- **方法来源**：旧中文解析稿（非原著方法）；原著归属未获原文核验
 - **蒸馏日期**：2026-12-23。
