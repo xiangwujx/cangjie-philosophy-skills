@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-three-evidence-layers
 description: |
   当你读一本引经据典又摆数据的论战书，怕把作者主张当定论时使用：给每段贴标签——引手稿（文本之证）、引排放数据（数据之证）、作者主张（方案之断）；三者不可互替；判据是「三层标注＋一处误用纠正」。适用于读书笔记、政策研读、引用写作、宣讲核实。不适用于纯文献校勘（按校勘）。英文触发： text, data, proposal.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 合规说明 三；解析口径 第二
+source_chapter: 项目级审读工具；非作者原著方法
 tags: [saito, reading, cangjie]
+provenance: independent_project_audit_method
 related_skills: [cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-saito-anthropocene-capital-transition-mediator, cangjie-saito-anthropocene-capital-externalization-mirror]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-sait
 
 ## R — 原文 / 原著方法论资源
 
-本书不是马克思文本的注释书，而是以文本为新证、以危机为旧题的论战之书：其证一半取手稿与书信，一半取排放数据与政策文件；故须分清「文本之证」「数据之证」「方案之断」三层（合规说明 三；解析口径 第二）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+“文本之证、数据之证、方案之断”三层结构来自本项目对论战文本的审读规范。当前没有日文原文证据表明斋藤幸平提出了这一通用三层方法。它可以作为阅读本书及其他论战作品的项目级工具，但不得标为作者方法。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-sait
 
 ## A1 — 原著中的应用
 
-解析稿把三层分离列为全书的讀法前提，并警告混同则「解读成教义、推断成预言」（解析口径 第二）。
+本Skill用于区分马克思文本引述、经验数据与作者政策判断，防止把解释、证据和方案混为一谈；这是项目审读方法，不是原著中的作者应用。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-sdg-opium-test, cangjie-sait
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。授权全文尚未取得；目前直接原文证据范围见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
