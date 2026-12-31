@@ -2066,3 +2066,37 @@ Google Books书目记录明确标示该论文集于2010年完成数字化，但�
 - 本轮没有新增作者原文段落或足以重建章节方法的证据；不升级第九章原文状态，不新增Skill。后续只在出现新的馆藏/扫描入口时继续追踪，不重复泛搜同一Google Books和Persee记录。
 
 来源：Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in *Varia variorum* (Münster/Köln: Böhlau, 1952), pp.2–12; Paul Mertens, review of *Varia Variorum*, *L’Antiquité Classique* 22.1 (1953), pp.289–290; Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens” (2025; revised version of a 1984 lecture), citing the revised 1955 version; Google Books catalog record.
+
+
+## 91. 德文后期版本的新增数字化线索：Arendt藏书扫描与第九版电子样章
+
+本轮检索发现两条此前未纳入审计记录的数字化入口，但均不能视为取得后期德文定型版全文。
+
+### 1. Hannah Arendt个人藏书中的1955年第三版
+
+Bard College的Hannah Arendt Personal Library-Marginalia项目公开了Arendt藏书中的Snell《Die Entdeckung des Geistes》1955年第三版扫描记录。馆藏说明明确指出，该书有Arendt的边注、密集划线和页边标记；PDF共97页、约103.4 MB。该项目的总体原则是扫描每本书中含有标记的页面，而不是整本书的连续扫描。因此，这97页属于被标记页面集合，不能当作1955年447页全书或任何连续章节的替代文本。它可能用于研究Arendt对Snell的阅读和接受史，但其中的边注与划线属于读者Arendt，不属于作者Snell；不能用来证明Snell自己的研究方法或论证。
+
+入口：https://digitalcommons.bard.edu/hapl_marginalia_all/600/
+
+### 2. 2011年第九版电子书样章
+
+Google Play Books存在2011年第九版电子书条目，书目确认出版者Vandenhoeck & Ruprecht、334页，并标示“Free Sample”；页面同时重申第九版与第八版未作改动。Hugendubel等销售页面将同一ISBN 9783647257310标为19.91 MB PDF电子书。当前可见页面未提供样章的可下载文本或逐页预览，因此这里只确认存在电子样章入口和商业PDF版本，不声称已读取样章或取得全文。
+
+入口：
+- Google Play Books：https://play.google.com/store/books/details/Die_Entdeckung_des_Geistes_Studien_zur_Entstehung_?hl=en_AU&id=ZrLkEAAAQBAJ
+- 电子书书目与文件信息：https://www.hugendubel.de/de/ebook_pdf/bruno_snell-die_entdeckung_des_geistes-16204965-produkt-details.html
+
+### 3. 1953年英译本的馆藏扫描状态
+
+Internet Archive现有1953年Blackwell英译本 *The Discovery of the Mind* 的完整馆藏扫描条目，元数据记载其为 *Die Entdeckung des Geistes* 的译本，来源为多伦多大学Robarts馆藏，扫描件含348个图像页并提供OCR、PDF、EPUB等文件。该资源可继续用于早期版本作者正文核验，但语言为英语，不能替代1955年第三版或1975年第四版的德文逐字校勘。此资源此前已用于本项目，不计作本轮新取得的原著证据。
+
+入口：https://archive.org/details/discoveryofmindg00sneluoft
+
+### 4. 结论与使用边界
+
+- 本轮找到1955年第三版的97页读者标记页扫描，但不是连续全文；Arendt的标记只可用于接受史研究。
+- 找到2011年第九版Google Play电子样章入口，但当前页面未暴露可读取样章文本；不能升级为第九版正文已取得。
+- 1953年英译本的完整扫描/OCR入口得到进一步确认，但它仍是早期英译文本。
+- 三条路径均未改变P085后期德文定型版全文尚未取得的状态；不新增Skill，不改变18张Skill的结构或证据等级。
+
+来源：Bard College, Hannah Arendt Personal Library-Marginalia, item 600 (1955 Snell copy); Google Play Books, 9th edition eBook listing (2011); Hugendubel eBook listing, ISBN 9783647257310; Internet Archive, *The Discovery of the Mind* (Blackwell, 1953).
