@@ -99,3 +99,74 @@ Oxford University Press官方书页确认：
 P109身份、版本、出版信息及全书结构已由Oxford University Press官方页面核实。出版社提供全书目录和章节摘要，但正文受访问权限限制。Google Books当前只确认目录和Limited Preview标记，未确认可读正文。
 
 下一步重点不是重复检查同一个出版社页面，而是沿章节标题追踪Nagel此前公开发表的原始文章和合法全文，尤其核对与现有12张Skill相关的伦理学、道德心理学及分析哲学方法篇章。
+
+
+## 六、本轮发现：出版社分销商合法样读PDF与首篇原始版本
+
+### 6.1 PagePlace/Oxford University Press样读PDF
+
+- PDF地址：https://api.pageplace.de/preview/DT0400.9780197681688_A47749555/preview-9780197681688_A47749555.pdf
+- 域名为PagePlace电子书分销/预览服务，文件内容具有OUP 2023版权页、正式ISBN 978-0-19-768167-1、DOI及“不得未经许可传播”的版权声明。
+- 该PDF公开可读，包含封面、版权页、完整目录、序言、致谢及至少第一章全文，并继续包含第二章的部分正文。
+- 第一章页码1–8可连续读取。PDF文本可见第一章全文从书内p.1至p.8，下一章从p.11开始，故第一章连续正文证据范围确认为完整。
+- PDF正文内容明确标注：该篇是Nagel在2008年获Balzan道德哲学奖时发表的“Sintesi Panoramica”。
+- 该样读PDF不是全书电子版，也不能推定其后所有章节均可读；当前确认可连续读取的新增正文只有第一章pp.1–8及第二章开篇的部分文本。
+- 第一章正式出版文本与Oxford Academic的章节页码、作者身份和DOI相互匹配。它属于出版社版权文本的分销商预览，不是来源不明的第三方镜像。
+
+### 6.2 第一章的先前公开版本
+
+- Balzan基金会2008年作者本人演讲/论坛全文：https://www.balzan.org/en/prizewinners/thomas-nagel/filosofia-analitica-e-vita-umana-roma-21-11-2008-forum
+- 该页面署名Thomas Nagel，注明2008年Balzan Prize for Moral Philosophy，全文与2023年书中第一章内容高度对应。
+- 2009年期刊版本：*Economia Politica* 26(1), 3–13；作者NYU官方CV也将其列为Nagel 2009年发表文章。
+- ResearchGate/RePEc索引可确认作者、期刊、卷期及页码，但本轮未确认该期刊版本的合法完整PDF。
+- 2023年书中第一章与2008年Balzan演讲/2009年期刊文章的核心论证和段落顺序高度一致；需在后续逐段比对中记录任何措辞、增删和编辑差异，不可未经逐字比较就称三个版本完全相同。
+
+### 6.3 第一章可直接核验的论证结构
+
+出版社样读正文及Balzan作者全文可核验：
+1. 分析哲学的三条训练路径：维特根斯坦传统、奥斯汀/格赖斯的日常语言分析、奎因及逻辑经验主义的系统逻辑路径。
+2. 分析哲学的三项重要发展：哲学与科学的联系、道德/政治/法律哲学复兴、对生命与死亡基本问题的重新关注。
+3. 反对科学主义：科学、数学与逻辑不应垄断所有问题的提出方式和理解方法。
+4. 心灵哲学问题：客观物理描述不能自动穷尽主观经验；应保留主观性与客观现实之间尚未解决的关系问题。
+5. 伦理学核心张力：个人视角与超越性的客观视角/道德公正性之间的关系。
+6. 规范立场：承认所有人的客观平等价值，同时保留个人生活、目标、关系和特殊责任的正当空间。
+7. 政治制度含义：国家制度承担较多承认人人平等重要性的责任；个人道德应允许人们在不伤害他人的背景下追求各自生活道路。
+8. 哲学进步观：进步不必表现为终局性解决问题，也可以体现为不断深化对问题结构的理解。
+- 以上是作者原文论证结构的工作性提纲，不是把整篇文章压缩成固定步骤式方法Skill；后续应继续判断哪些部分具有可迁移的操作方法。
+
+### 6.4 书内致谢页提供的全书原始发表版本索引
+
+出版社样读PDF的Acknowledgments（书内p.xiii）列出第1—23篇的先前发表出处：
+1. *Economia Politica* 26(1), 2009
+2. *The New York Review of Books*, 2011-02-10
+3. *The New York Review of Books*, 2014-01-09
+4. *Times Literary Supplement*, 2010-06-04
+5. *London Review of Books*, 2011-10-06
+6. *The New York Review of Books*, 2017-09-28
+7. *The New York Review of Books*, 2010-03-25
+8. *Times Literary Supplement*, 2015-11-20
+9. *The New York Review of Books*, 2019-03-21
+10. *London Review of Books*, 2014-04-03
+11. *London Review of Books*, 2022-02-10
+12. *The New York Review of Books*, 2013-11-21
+13. *The Boston Globe*, 2003-01-26
+14. *The New York Review of Books*, 2014-10-09
+15. *The New Republic*, 2012-02-16
+16. *The New Republic*, 2013-11-11
+17. *The New York Review of Books*, 2012-12-06
+18. *The New York Review of Books*, 2018-04-05
+19. *The New York Times* (Opinionator), 2013-08-18
+20. *The New York Review of Books*, 2012-09-27
+21. *Times Literary Supplement*, 2011-08-12
+22. *The New York Review of Books*, 2016-09-29
+23. *The New York Review of Books*, 2017-03-09
+- 这份清单来自OUP版权文本内部的作者致谢页，是查找各篇早期正式版本的一手书目线索。
+- 它意味着本书前23篇不是全部首次写作于2023年；多数文章有可独立检索的早期发表版本。后续应逐篇核对早期版本与2023年书本版本，优先检索现有12张Skill涉及的章节。
+- 第24—33篇为纪念文章，致谢页没有在该段列出对应初刊来源，需另行追踪。
+
+### 6.5 版本与证据边界更新
+
+- P109不再是“完全没有连续原文可读”的状态。
+- 已取得出版社版权文本的合法分销商样读PDF，完整核验第一章pp.1–8，并可读取第二章开篇的一部分。
+- 已找到第一章2008年Balzan作者全文；NYU官方CV确认2009年期刊发表记录。
+- 2023年样读PDF、2008年Balzan全文及2009年期刊版应分开记录，不能把旧版未经比对视为2023年文本的完全替代。
