@@ -1,66 +1,56 @@
 ---
 name: cangjie-emerson-nature-transparent-eyeball
 description: |
-  当你在观察中把自己完全抽离（只做记录者、只做评审者）时使用：查代价——抽离让你看得清楚，也让你不在场、不负责；据需要决定何时回到场中表态；判据是「抽离收益＋在场表态」。适用于调研、评审、视察、纪实写作。不适用于必须保持中立的法定调查（按程序）。英文触发： the transparent eyeball disappears.
-source_book: 拉尔夫·沃尔多·爱默生《论自然》
-source_chapter: 一 自然；前言 核心形态
-tags: [emerson, observation, cangjie]
-related_skills: [cangjie-emerson-nature-adult-blindness, cangjie-emerson-nature-original-relation, cangjie-emerson-nature-build-your-own-world]
+  在自然经验中长期处于自我中心、功利目标或日常身份压力时使用：暂时放下即时任务，观察自然对象与自身感受的关联，反思自我边界如何发生变化。适用于自然教育、审美体验和个人反思；不把精神合一经验解释成客观观察者消失或免除社会责任。
+source_book: Ralph Waldo Emerson, Nature
+source_chapter: Chapter I Nature, pp.9–14
+provenance: author_experience_plus_project_transfer
+tags: [emerson, transparent-eyeball, self-transcendence, project_transfer, cangjie]
+related_skills: [cangjie-emerson-nature-adult-blindness, cangjie-emerson-nature-original-relation, cangjie-emerson-nature-beauty-three]
 ---
 
-# 「透明的眼球」：看见一切的人不见了
+# 暂时松开自我中心，体验人与自然的关联
 
-## R — 原文 / 原著方法论资源
+## R — 原著经验与项目级操作化
 
-全书最著名的瞬间是第一人称的解体：在林中，叙述者「成为一只透明的眼球：我什么也不是，我洞察一切」——这一意象是全书的高峰，也是全书的悬案：看见一切的我，恰恰取消了我（一；前言）。
+**原著文本**：Emerson在林中独处时描述自己“become a transparent eye-ball: I am nothing; I see all”，并说普遍存在的流动穿过自己，自己成为其中的一部分（Chapter I, pp.9–14）。这段话表达自我中心消退、人与自然/普遍精神相通的超验经验。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**来源纠错**：原卡把这段话解释成“观察者抽离、不在场、不负责”，与原文精神不符。Emerson描述的是自我与普遍存在的融合，不是现代调查者的中立性或责任问题。
+
+**项目级操作化**：将这段经验转化为暂时放下功利目标、重新观察自然和反思自我边界的练习，是本项目的体验设计，不是Emerson给出的操作程序。
 
 ## I — 方法论骨架
 
-看得最清的时候，往往也是你最不在场的时候。
+暂时停止把自然仅仅当作外部对象或资源，体验自身与自然环境之间的关联，并反思自我中心如何限制感知。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把这一瞬间称为全书高峰兼悬案（前言 核心形态判断）。
+Emerson描述林中独处如何使日常身份、社会关系和自我关注暂时退居次位，使主体感受到与自然及普遍精神的联系（Chapter I, pp.9–14）。
 
 ## A2 — 触发场景
 
-调研只记录不表态；评审只打分不给意见；写纪实把当事人写成景观。
+自然教育或户外活动始终围绕拍照、打卡、数据收集和即时收益，参与者很少真正停下来感受环境。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下你的观察角色
-2. 列抽离带来的好处（三条）
-3. 列抽离造成的代价（谁被忽略）
-4. 选一处回到场中（表态、出手、对话）
-5. 记录回归后的变化
-6. 在报告中写明你的位置
+1. 选择一个安全、安静的自然场景。
+2. 暂时放下拍摄、记录和任务目标。
+3. 观察光线、声音、气味、空间和身体感受。
+4. 记录自己对环境的注意力如何变化，以及自我关注是否减弱。
+5. 反思自己与环境之间出现了何种关联感。
+6. 将体验写成个人描述，不把主观体验冒充客观事实或普遍结论。
 
-**预期产出**：角色、收益、代价、回归动作、变化、位置说明。
-
-**判停条件**：法定调查与监察取证，按程序保持中立。
+**预期产出**：自然场景、感官记录、注意力变化、自我反思和体验描述。
 
 ## B — 边界
 
-抽离也有价值：解析稿指出这正是其高峰处；故本卡只要求标注位置（前言）。
-
-### 使用纪律
-
-- R 段为解析稿对 一 的转述。
-- 须写代价。
-- 须标位置。
-
-## 相关 Skills
-
-- `cangjie-emerson-nature-adult-blindness`
-- `cangjie-emerson-nature-original-relation`
-- `cangjie-emerson-nature-build-your-own-world`
+- “透明的眼球”是Emerson的精神经验意象，不是客观中立性理论。
+- 体验到自我边界减弱，不意味着个人责任、社会关系或现实约束消失。
+- 不要求每个人获得相同的精神体验，也不把体验强度作为能力指标。
+- 本卡的体验流程属于项目级设计。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：拉尔夫·沃尔多·爱默生《论自然》（解析稿：拉尔夫·沃尔多·爱默生《论自然》Y.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Emerson, *Nature*, ch.I, pp.9–14, 1836。
+- 第一版全文：https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1
+- 修订日期：2026-12-31。
