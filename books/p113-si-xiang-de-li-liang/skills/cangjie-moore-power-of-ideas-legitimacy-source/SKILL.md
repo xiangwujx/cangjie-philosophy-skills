@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-legitimacy-source
 description: |
   当一项决定被质疑「凭什么管我」时使用：查合法性来源——同意（契约、选举、章程）、传统、成效、还是强制；不同来源对应不同回应方式；判据是「来源判定＋对应说明」。适用于村规执行、单位管理、家长权威、平台规则。不适用于法定职权与执法依据（按法律）。英文触发： where does the authority come from?
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 4 第11章；3 第四环
+source_chapter: Chapter 11 Political Philosophy, pp.287–318
 tags: [moore, authority, cangjie]
+provenance: project_legitimacy_analysis_tool_from_author_political_theories
 related_skills: [cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-power-of-ideas-open-questions]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-m
 
 ## R — 原文 / 原著方法论资源
 
-政治权威的合法性基础——从柏拉图哲学王到社会契约论（霍布斯、洛克、卢梭），再到马克思的阶级分析与当代自由主义—社群主义之争（4 第11章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九版Chapter 11讨论政治权威与制度的不同理论来源，包括自然法、社会契约、宪政理论、自由主义与马克思主义等。作者没有在已核验章节结构中提出“同意、传统、成效、强制”四类合法性来源的统一分类。本卡把这些因素作为项目级审查维度，帮助识别一项决定依赖何种授权理由及其证据。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-m
 
 ## A1 — 原著中的应用
 
-解析稿把合法性基础列为第四环政治哲学的核心问题（3 第四环；4 第11章）。
+Chapter 11通过柏拉图、霍布斯、洛克、卢梭及自由主义、马克思主义等理论，展示政治权力、权利和制度正当性的不同论证。现卡的四类来源表是项目级整理，不应标为作者分类。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-m
 
 ## B — 边界
 
-来源会混合：解析稿指出争论正在多处来源并存；故本卡要求逐项标注（4 第11章）。
+合法性理由可能并存或相互冲突；四类来源只是本项目的审查维度，不能替代具体法律授权、宪法结构或政治理论分析。
 
 ### 使用纪律
 
-- R 段为解析稿对 4 第11章 的转述。
-- 须报来源。
-- 无据须补。
+- 四类来源为项目分析维度，不归为作者原有分类。
+- 须报出具体授权依据。
+- 法律职权问题优先核对正式法律文本。
 
 ## 相关 Skills
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-moore-power-of-ideas-three-ethics-traditions, cangjie-m
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed.（授权连续全文尚未取得；原文定位范围见SOURCE-ACCESS.md）。
 - **蒸馏日期**：2026-12-23。
