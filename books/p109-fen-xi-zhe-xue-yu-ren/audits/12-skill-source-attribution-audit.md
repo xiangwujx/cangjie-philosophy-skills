@@ -610,3 +610,23 @@ OUP官方摘要明确指出Nagel反对功利主义对道德内容的单一化，
 **后续修正要求**：将“每一篇”改为“本书多篇文章体现”；明确作者实践依据与项目迁移流程的边界；保留“用分析哲学工具处理人类生活问题”的宽泛思想，但不把项目六步法归给Nagel。
 
 **阶段状态**：本节只登记措辞修正要求，Skill 3、8、12卡片保持原样。
+
+
+## 二十一、TLS三篇初刊与OUP收入版的证据层级更新
+
+本轮通过Oxford Academic官方章节页核实TLS三篇文章收入《Analytic Philosophy and Human Life》后的正式章节信息。此证据足以确认作者、2023年收入版章节题名、页码及主题范围，但不等于取得TLS原刊全文或原刊影像。
+
+| 原TLS初刊线索 | OUP正式收入版 | OUP页码 | 本轮可确认内容 | 尚未确认 |
+|---|---|---:|---|---|
+| 2010-06-04，评论Mark Johnston《Surviving Death》 | Ch.4 “Can We Survive?” | 31–37 | 死亡后存续、自然主义、个人同一性与心理连续性 | 原刊标题、页码、版面及全文逐字差异 |
+| 2015-11-20，讨论有效利他主义 | Ch.8 “Effective Altruism” | 77–85 | MacAskill、Singer、个人行动、经济不平等与功利主义 | TLS初刊标题异文“Better Ways to Help”/“Ways to Help”最终取舍；原刊版面 |
+| 2011-08-12，评论Barry Stroud | Ch.21 “Is Metaphysics Possible?” | 218–227 | 因果性、必然性、价值、形而上学判断及准实在论 | 初刊标题“Rain, Figaro and Metaphysics”与收入版标题的对应关系、原刊页码及版面 |
+
+官方章节页：
+- Ch.4：https://academic.oup.com/book/46791/chapter-abstract/413411614
+- Ch.8：https://academic.oup.com/book/46791/chapter-abstract/413412100
+- Ch.21：https://academic.oup.com/book/46791/chapter-abstract/413414204
+
+本轮还确认Gale TLS Historical Archive的日本机构访问入口，包括慶應、東洋、明治、津田塾及関西学院。访问均依赖机构授权，当前没有证据表明项目已取得登录权限。详细链接、检索日期和访问限制见SOURCE-ACCESS第33节。
+
+**审计结论**：内容分析可继续以OUP正式收入版为底本；若任务要求“TLS初刊原文核验”，必须取得Gale facsimile/OCR。不能把OUP重印版、第三方转载或书目记录写成已取得初刊全文。公开搜索未出现新的初刊全文入口，本轮停止重复网页关键词检索，转入机构数据库访问这一明确路径。
