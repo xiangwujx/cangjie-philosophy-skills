@@ -2,15 +2,18 @@
 name: cangjie-zhuangzi-self-referential-tolerance
 description: |
   当你抛出一个很大的相对化或包容性主张（「什么都有道理」「没有唯一答案」「各人有各人的活法」）而被人反问「那你这句话呢」时使用：先承认自指，再标明主张的层级与适用范围，把它从「一切」降为「多数情形」或「方法而非结论」；判据是「一句自指承认＋一句层级限定」。适用于讨论价值观、教育理念、管理风格、方法论表态。不适用于精确命题的逻辑检验（按逻辑）。英文触发： does the claim include itself?
-source_book: 庄周《庄子》
-source_chapter: 齐物论篇；三·最脆弱的一环；五·Q1
+source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
+source_chapter: 《齐物论》（内篇第二）
+text_layer: inner
+method_origin: project_level_tool_from_primary_text_operationalization
+source_analysis: 旧解析稿《庄周〈庄子〉.md》未在当前Library检出；现有步骤为项目级操作化
 tags: [zhuangzi, argument, cangjie]
 related_skills: [cangjie-zhuangzi-no-winner-debate, cangjie-zhuangzi-forget-fish-trap, cangjie-zhuangzi-well-frog-check]
 ---
 
 # 这句话连自己也管吗：自指命题的处置
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据（非逐字引文）
 
 齐物论的自我指涉悖论——「是不是也是一种是非？」若齐物论成立，则它自己也只是一种「是」；庄子以「和之以天倪」作答，但豁免权仍然可疑：吊诡可以是深刻的自我揭示，也可以是回避问题的修辞（三·最脆弱的一环；五·Q1）。
 
