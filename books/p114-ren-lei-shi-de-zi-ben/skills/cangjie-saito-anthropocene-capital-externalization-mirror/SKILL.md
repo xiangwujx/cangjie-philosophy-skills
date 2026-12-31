@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-externalization-mirror
 description: |
   当一个地方、一家企业、一座城市自称减排成效显著时使用：做外部化检查——问三型转嫁（技术性：把污交给设备与下游；空间性：把污移给外地与南方；时间性：把污留给后代），看本地账面平而全局账面是否也平；判据是「三型各一问＋一处转移证据」。适用于环保督察、项目评估、城市排名、企业 ESG 阅读。不适用于已核定的排放清单核算（按清单）。英文触发： ask where the pollution went.
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点二；第一章
+source_chapter: 第1章「気候変動と帝国的生活様式」；官方试读：前言与第1章pp.15–23节选、完整目录
 tags: [saito, ecology, cangjie]
+provenance: author_taxonomy_supported_by_toc_plus_project_checklist
 related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-commons-handover]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## R — 原文 / 原著方法论资源
 
-「帝国式生活方式」以「外部化」为基：富国之「清洁」系于「负担外移」，其型有三——技术性转嫁、空间性转嫁、时间性转嫁；作者以「荷兰谬论」（发达国家看似对地球友好）为反例（中译·第一章；论点二）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+集英社官方试读目录在第1章明确列出技术性转嫁、空间性转嫁和时间性转嫁三个小节；第1章正文节选讨论增长优先、气候危机与风险分配。三类转嫁有作者章节结构依据，但本轮未取得其完整正文，暂不将其称为穷尽所有外部化形式的封闭分类。三问台账、寻找物流/电力/填埋地证据及“减少还是转移”的判定流程，是项目级操作化。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## A1 — 原著中的应用
 
-解析稿把「外部化镜」列为本书三件认知工具之首，并给出判准：凡本地减排而外地增排者，多为转移而非减少（二·认知贡献）。
+官方目录表明作者分别讨论技术、空间、时间三类转嫁；把这三类转化为项目审查清单，是本Skill的应用设计。完整论证仍须以第1章日文正文复核。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。授权全文尚未取得；目前直接原文证据范围见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
