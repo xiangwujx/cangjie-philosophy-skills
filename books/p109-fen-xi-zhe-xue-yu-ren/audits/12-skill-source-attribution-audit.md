@@ -82,3 +82,26 @@
 - 边界：不能把该主张扩展成“制度在所有伦理问题上都优先于个人德性”，也不能把Nagel的自由民主制度论证简化为任何形式的组织规章都天然有效。
 
 这次修正以第6章正式初刊全文为依据，覆盖本文件第一轮对该卡的保留意见。卡片本身仍未改写或删除。
+
+
+## 七、第二轮补充：第21章方法论线索与卡片1、7、11的边界
+
+2026-12-31读取Olivier Waymel发表于《Klesis》2018年第41期的论文《La question de la réalité du point de vue externe : Nagel critique de Wittgenstein》。该文不是Nagel原文，必须作为二手解释使用；但它明确分析并引用Nagel对Barry Stroud的TLS书评“Rain, Figaro and Metaphysics”，并给出其方法论概括。
+
+论文第55–56页（PDF页码；期刊页码）指出：
+- 在讨论第一原则时，不能总是从对方接受的原则出发进行内部反驳；
+- 应考察我们不可避免地持有的直觉及其后果；
+- 如果直觉之间发生矛盾，就通过牺牲、修正部分直觉来提高整体一致性；
+- 这构成Nagel回应Stroud、拒绝轻易悬置判断的一种论证方式。
+
+来源：https://www.revue-klesis.org/pdf/Klesis-41-Nagel-03-Olivier-Waymel-realite-point-de-vue-externe-Nagel-critique-Wittgenstein.pdf
+
+对现有卡片的影响：
+1. review-five-steps：现有“复原最强版本—找代价—指出承担者”仍不是已确认的Nagel明示流程。但第21章存在另一种更接近作者论证实践的“直觉—后果—矛盾—修正—整体融贯”方法线索。可考虑把卡片改写为作者启发的方法，或以此为基础重建；必须先取得TLS原文核对，不得把二手论文的概括直接冒充Nagel原话。
+2. admit-conceptual-gap：二手论文强调Nagel认为概念能力不能简单成为现实边界，且某些事实可能超出当前概念把握。这支持认识论谦抑，但不支持当前卡片的绝对表述“我们还没有概念”。更准确的候选方向是“承认解释限度，但不把可理解性边界当作存在边界”；具体归属仍需原文。
+3. situation-enters-judgment：二手论文第50–54页把主体描述为处在生物、文化、历史规定中的经验主体，其概念和认识仍受自身条件影响；这可以为“主体位置会影响认识”提供理论背景。但它不等于Nagel提出了自我偏向审计流程。现有处境清单、盲区识别、远端反例仍是项目工具。
+4. institutions-over-virtue：本卡归属已由第6章正式初刊修正为A/C；本篇二手论文不改变该判断。
+
+论文相关位置：第50–56页，尤其PDF行段落对应的期刊页码51–56。第56页脚注109确认Nagel的TLS文章题名、日期与官方URL：https://www.the-tls.co.uk/articles/public/rain-figaro-and-metaphysics/
+
+此项只增加审计证据和候选改写方向，未改动或删除任何卡片。
