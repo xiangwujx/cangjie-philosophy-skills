@@ -417,3 +417,26 @@ CiNii Books/NACSIS-CAT的目标书目记录（https://ci.nii.ac.jp/ncid/BC026791
 ### 18.3 结论
 
 第4—8章现在有具体页码定位，但均来自第三方读者报告；正文直接证据等级不变。不得将第三方摘录写成作者原著全文已核验，也不得因反方批评而擅自改写作者立场。
+
+
+## 十九、第4章思想来源的MEGA原始材料核验入口（2026-12-31）
+
+新增德国柏林-勃兰登堡科学院MEGA官方数字版：
+- MEGA总入口：https://megadigital.bbaw.de/exzerpte/index.xql
+- MEGA IV/27（1879—1882年史前史、土地共同体所有制、民族学摘录）：https://megadigital.bbaw.de/exzerpte/index.xql?volume=IV/27
+- 马克思《Heft A (1879–1881)》数字文本：https://megadigital.bbaw.de/exzerpte/detail.xql?id=M4847009
+
+MEGA IV/27官方目录列明《Heft A》包含Kovalevsky的共同土地所有制研究；《Heft 1880 bis 1881》包含Morgan《Ancient Society》、印度/锡兰村落和其他制度史研究摘录。该版本属于马克思本人原始摘录笔记的历史批判版，可直接用于核对第4章所涉晚期马克思研究活动和史料来源。
+
+另核对MEGA IV/31：马克思、恩格斯1877年中至1883年初的自然科学摘录和笔记，1999年纸本出版，包含生理学、矿物学、地质学、化学、物理学等材料；官方目录目前列为纸本卷，不能误称为全部在线开放。
+
+斋藤幸平本人2014、2016年关于马克思生态笔记的学术论文，显示他如何借助摘录本、手稿和阅读来源重构马克思生态思想发展：
+- https://monthlyreview.org/articles/the-emergence-of-marxs-critique-of-modern-agriculture/
+- https://monthlyreview.org/articles/marxs-ecological-notebooks/
+
+### 19.1 Skill归属边界
+
+- MEGA原始摘录笔记是马克思史料，不是斋藤的原创方法卡。
+- 斋藤2014/2016年论文属于作者其他学术成果，可作为其研究方法的辅助证据，但不是2020年目标书正文。
+- commons-handover、abundance-not-scarcity等卡片可用这些原始材料核对思想来源；治理规则、操作步骤和“共有资源＋闲暇”综合公式仍属于项目操作化。
+- 第4章正文仍未取得，不能宣称已核验斋藤对MEGA材料的完整解释链条。
