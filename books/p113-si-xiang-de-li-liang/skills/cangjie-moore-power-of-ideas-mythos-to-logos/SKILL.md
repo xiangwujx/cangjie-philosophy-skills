@@ -3,8 +3,9 @@ name: cangjie-moore-power-of-ideas-mythos-to-logos
 description: |
   当解释停在「老祖宗说的」「天意」「命里注定」时使用：做解释替换——保留现象，把原因换成可查的机制（水、土、气候、制度、激励）；判据是「现象＋机制解释＋一条可查证据」。适用于农事判断、灾害解释、风俗辨析、谣言应对。不适用于信仰与仪式领域（按尊重原则）。英文触发： from mythos to logos.
 source_book: 摩尔、布鲁德《思想的力量》
-source_chapter: 3 第二环；4 第2章
+source_chapter: Chapter 2 The Pre-Socratics, pp.17–32
 tags: [moore, explanation, cangjie]
+provenance: project_historical_interpretation_from_author_examples
 related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-power-of-ideas-ct-five-ops, cangjie-moore-power-of-ideas-legitimacy-source]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-pow
 
 ## R — 原文 / 原著方法论资源
 
-从神话思维（mythos）到哲学思维（logos）的范式转换：自然哲学家以「逻各斯」取代「神话」，用自然原则解释自然（3 第二环；4 第2章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+Chapter 2介绍前苏格拉底哲学家以基本物质、自然力量和过程解释世界。作者明确把泰勒斯的思考称为一种非神话式的世界观，并指出米利都学派尝试用水、无定形者、气等自然原则解释复杂现象。现卡采用“mythos-to-logos”作为项目级历史概括；这不是作者在本章提出的标准化方法或明确命名的步骤。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-pow
 
 ## A1 — 原著中的应用
 
-解析稿把这一转换列为第二环的逻辑推进起点（3 第二环）。
+Chapter 2以泰勒斯、阿那克西曼德、阿那克西美尼等人的自然解释为例，展示从神祇掌管天气等神话解释转向自然过程说明的历史变化。
 
 ## A2 — 触发场景
 
@@ -43,13 +42,13 @@ related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-pow
 
 ## B — 边界
 
-机制解释也会错：解析稿指出本书强调持续检验；故本卡要求证据可查（4 概念 批判性思维）。
+自然机制假说同样可能错误；本卡要求提出可查证据，并允许修正或撤回解释。
 
 ### 使用纪律
 
-- R 段为解析稿对 3 第二环 的转述。
-- 须给可查证据。
-- 习俗须尊重。
+- “mythos-to-logos”是项目级历史概括，不冒充作者命名的方法。
+- 须给出可查证据。
+- 对宗教信仰与民俗实践，区分经验解释和文化意义，不强行替代。
 
 ## 相关 Skills
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-pow
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：摩尔、布鲁德《思想的力量》（解析稿：摩尔、布鲁德《思想的力量》.md）
+- **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed.（授权连续全文尚未取得；原文定位范围见SOURCE-ACCESS.md）。
 - **蒸馏日期**：2026-12-23。
