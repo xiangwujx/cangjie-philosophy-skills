@@ -523,3 +523,20 @@ Carlos Gustavo Carrasco Meza 2010年论文《La tradición en la teología de Je
 可确认的作者研究操作包括：追踪历史/文学来源，辨析地理实体与文学空间，比较前文本和后文本的材料转化，解释同一母题在不同作者那里功能与情感色彩的变化。该方法与现有“文学接受链与跨时代比较”Skill直接相合，应作为该卡的作者原文依据补强，而非新增Skill。仍需继续核对1944年期刊版与1946年收入本书版本、以及2011年第九版的文本差异。
 
 来源：Bruno Snell, “Arkadien, die Entdeckung einer geistigen Landschaft,” *Antike und Abendland* 1, no. 1 (1944), pp. 26–41, DOI: 10.1515/9783110241143.26; De Gruyter全文HTML；Oxford Readings in Classical Studies对文章发表史及1955年版本页码的说明。
+
+
+## 37. 第十一章“比喻、比较、隐喻与类比”：理论转引及方法论争议
+
+Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer* (Universitätsverlag Winter, 2014) 对斯内尔第十一章作了专门梳理。其目录将“Snell的比较、明喻与隐喻理论”列为独立小节（pp.103起），并把斯内尔的理论放入Fränkel、Schadewaldt及后续叙事学研究的对照中。该研究转述斯内尔的基本主张：荷马时代尚缺乏明确、稳定的心理/精神领域抽象概念，诗人借助比较和隐喻表达难以直接命名的内在经验；比喻和隐喻因而承担类比支架的作用。研究同时指出斯内尔在解释荷马明喻时，可能重复“最古老者必然最简单”的发展论预设；并引述Carroll Moulton对这一预设的批评。
+
+方法论结论：第十一章不能被简化成“从神话到逻辑的单线进步”。需区分作者的语义史假设、具体诗歌例证、对明喻/隐喻结构的理论概括，以及后续学者对其发展论前提的批评。现有“比喻与概念生成”Skill应增加反证审查：年代早晚不自动等于认知简单/复杂，修辞形式也不能单独证明概念能力缺失。当前证据来自2014年二级专著对斯内尔的系统转述，未直接取得2011年第九版第178—204页全文，故不宣称完成本章原文核验。
+
+来源：Pedro Proscurcin Junior, *Der Begriff ἦθος bei Homer: Beitrag zu einer philosophischen Interpretation* (Heidelberg: Universitätsverlag Winter, 2014), contents pp. 103ff., discussion and notes citing Snell 1955, pp. 258ff., 266–267, and Carroll Moulton 1977, p.16.
+
+## 38. 第十章“劝勉德性”：文本范围确认，论证仍待原文
+
+第十章德文题名为“Mahnung zur Tugend. Ein kurzes Kapitel aus der griechischen Ethik”，2011年第九版页151—177。1955年第三版目录和2011年第九版目录均确认该章存在；目前检索到的书目索引将其归为希腊伦理学短章，但尚未找到可核验的本章完整正文或足以复原其具体论证的直接引文。因此，不从章名推断其作者方法，不新增Skill，也不把一般希腊德性伦理学文献代替斯内尔本章。后续仅在发现可定位的作者文本或可靠逐字转引时继续推进。
+
+## 39. 第十六章《阿卡迪亚》版本页码校正
+
+需校正前文容易造成误读的页码映射：1944年期刊原文为 *Antike und Abendland* 1 (1944), pp. 26–41；该文收入1946年《Die Entdeckung des Geistes》时位于pp. 233–258（部分后世书目列为pp. 239–258，可能涉及印次/目录差异，需以实体版核定）；2011年第九版对应第十六章pp. 257–274。以上是不同版本的页码，不能互相替代。另有2011年研究明确称该文经修订后收入1946年各版，故1944年期刊全文可作为作者原始文本，但尚不能自动等同于1946年收入本书版或2011年第九版全文。后续应以此为版本校勘边界。
