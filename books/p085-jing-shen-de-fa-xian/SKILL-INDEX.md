@@ -295,3 +295,8 @@ Liebermann 1981年论文脚注89进一步将Snell 1955年第三版pp.81–82精�
 ## 第九章原始论文《Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen》：数字化记录补证
 
 Google Books已确认1952年论文集 *Varia variorum*（Böhlau，280页）存在数字化记录，标示原始馆藏为University of California、数字化日期为2010年7月9日；但Snell论文pp.2–12的连续正文仍不可读。Mertens 1953年书评确认论文讨论荷马至希罗多德的希腊历史感，并强调《伊利亚特》、后荷马史诗、赫西俄德和赫卡泰俄斯。书评不能替代原文，1952年原稿也不能与1955年修订章混同。详见SOURCE-AUDIT第90节。
+
+
+## 后期德文版本数字化入口补充：1955年Arendt藏书标记页与2011年第九版样章
+
+Bard College公开Hannah Arendt藏书中的Snell 1955年第三版扫描，共97页，说明仅收录带有边注和划线的页面，并非447页连续全文；标记属于读者Arendt，不能归为Snell的方法证据。Google Play Books存在2011年第九版电子书“Free Sample”入口，但当前无法读取样章文本。1953年英译本另有Internet Archive完整扫描/OCR，仍只能作为早期英译版本。详见SOURCE-AUDIT第91节。
