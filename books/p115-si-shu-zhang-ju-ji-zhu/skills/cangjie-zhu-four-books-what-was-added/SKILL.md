@@ -38,7 +38,7 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 
 - 朱熹的补传和改释是其学术解释，不应伪称为《大学》古经原文。
 - 吴英《四书章句附考序》《四书章句集注定本辨》属于后世版本考辨，不是朱熹原著；其对宋版和朱熹晚年定本的论证应注明“据吴英考辨”。
-- 点校本底本信息不明，四库本明确标注景印文渊阁《四库全书》第一九七册；两种数字文本均不能不加说明地等同朱熹最后定稿。
+- 点校本底本信息不明，四库本明确标注景印文渊阁《四库全书》第一九七册；两种数字文本在已核对的异文中呈现混合传承，均不能不加说明地等同朱熹最后定稿。
 - 发现改动不等于证明编者篡改；须结合版本、训诂和义理证据判断。
 - “亲民/新民”涉及解释立场，不只是简单的单字校勘。
 - 本卡的比较表和六步流程属于项目级操作化。
@@ -50,4 +50,5 @@ related_skills: [cangjie-zhu-four-books-three-layer-reading, cangjie-zhu-four-bo
 - 四库本：https://zh.wikisource.org/zh-hans/四書章句集註_(四庫全書本)
 - 吴英《附考序》：https://zh.wikisource.org/zh-hans/四書章句集註_(維基文庫點校本)/四書章句附考序
 - 吴英《定本辨》：https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/四書章句集註定本辨
+- 具体异文见SOURCE-ACCESS.md第12—13节。
 - 修订日期：2026-12-31。
