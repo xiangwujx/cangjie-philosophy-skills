@@ -92,3 +92,44 @@
 7. 修订索引和README，逐文件fetch复验。
 8. 若没有授权全文新进展，不再反复搜索相同馆藏路径；以可核实的原文材料完成现有卡片审计，并如实记录未取得的章节范围。
 
+
+
+## 六、首轮卡片修订与合并（2026-12-31）
+
+本轮已直接按原文核验结果改写现有卡片，并按方法重叠程度进行合并。不是机械保留原12张数量。
+
+### 6.1 保留并重写的5张
+
+1. `tension-structural`：保留为核心“必要张力”方法；撤销按人格分为收敛型/发散型、一人一格的错误简化。
+2. `discovery-as-process`：保留为发现过程重建；将异常识别、延展探索、概念/实践同化作为相互关联的环节，不强制线性和固定负责人。
+3. `anomaly-ledger`：保留为异常审查工具；删除“三条同类即改框架”的无依据阈值，改为质量复核、重要性和追查成本判断。
+4. `exemplar-training`：保留为范例学习方法；以第12章相似性识别为依据，明确不把Kuhn参与Conant历史案例课程与科学范例概念混为一谈。
+5. `self-account-caution`：保留为史料方法；把自述视为重要的一手回顾材料，要求与同时期文本互证，不再将自述简单降格为不可靠叙事。
+
+### 6.2 新建的4张
+
+- `disciplinary-matrix-map`：根据Preface与第12章重建学科矩阵；纠正原“五件套”。
+- `language-translation-boundary`：根据Preface pp.xii–xiii与第12章，分析不同科学语言的认知承诺、翻译和部分沟通限制；不倒灌后期“local incommensurability”术语。
+- `history-philosophy-dialogue`：根据第1章，保留历史学与哲学不同目标、训练和方法，同时强调对话价值；纠正“哲学给规范、历史给案例”的简化。
+- `thought-experiment`：根据第10章，提炼思想实验如何在熟悉情境中沿用既有概念，揭示概念与经验的冲突，并推动概念重构。
+
+### 6.3 删除并合并的7张旧卡
+
+- `convergent-divergent` → 并入 `tension-structural`；“分两场会议”仅保留为可选项目实践，不再称为Kuhn方法。
+- `tension-not-defect` → 并入 `tension-structural`；结构性张力与一般破坏性冲突的区分保留在边界中。
+- `priority-contribution` → 并入 `discovery-as-process`；Kuhn质疑单点发现归属，但没有提出按贡献分配奖项、署名或功劳的规范。
+- `training-shapes-sight` → 并入 `exemplar-training`；训练与范例学习放入同一认知训练结构。
+- `paradigm-five-parts` → 由 `disciplinary-matrix-map` 取代；撤销“五件套”。
+- `local-incommensurability` → 由 `language-translation-boundary` 取代；恢复1977文本的术语与历史边界。
+- `norm-case-crosscheck` → 由 `history-philosophy-dialogue` 取代；保留两学科差异，不再把它们简化为规范与案例的机械配对。
+
+### 6.4 写回与复验
+
+- 5张保留卡：全部改写并逐文件fetch验证。
+- 4张新卡：全部创建并逐文件fetch验证。
+- 7张重复或误归属卡：已按合并方案删除。
+- `SKILL-INDEX.md`：已更新为9张，并记录合并关系与来源边界。
+- `README.md`：已更新为9张，并加入SOURCE-ACCESS和审计文件入口。
+- 哲学库根README：P111数量已同步为9张。
+
+本轮不是最终结案。仍需完成9张当前卡片的交叉引用检查、全书剩余章节的作者方法筛选，以及最终审计记录。
