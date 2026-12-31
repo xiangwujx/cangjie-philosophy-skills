@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-socratic-moment-check
 description: |
   当你组织的活动、讲的课、写的文案，把该让人自己体会的东西全提前解释完、结论先给时使用：找出三处「理性化占位」——先讲结论、解释笑点、替观众定性，逐一删或后置；判据是「三处占位＋改动＋体验留存」。适用于讲课、宣讲、短视频脚本、展览说明、亲子沟通。不适用于操作规程与安全告知（须前置说明）。英文触发： explaining away the experience?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 1·3 苏格拉底主义；5 五步流程③；8 模型③
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§11–15、18
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_communication_tool_from_1872_11_15
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, communication, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-two-impulse-typing, cangjie-nietzsche-tragedy-consolation-type-audit, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
