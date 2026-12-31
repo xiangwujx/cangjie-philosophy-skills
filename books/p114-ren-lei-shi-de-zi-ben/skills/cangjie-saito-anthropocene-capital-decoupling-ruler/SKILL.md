@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-externalization-mirror, cang
 
 强度降了，总量可能还在涨。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）强调无止境增长前提下实现充分绝对脱钩的困难，并将资源与能源总量纳入讨论。它支持作者公开立场，但不替代第2章正文的数据论证与适用条件。
 ## A1 — 原著中的应用
 
 第2章目录确认脱钩是本章核心问题；两栏数据、趋势线和规模变量是项目为评估具体方案增加的步骤。
