@@ -5,6 +5,8 @@ description: |
 source_book: 项目级价值分析工具；以Nietzsche, Die fröhliche Wissenschaft (1882/1887)为文本参照
 source_chapter: §125; §343; §335
 method_origin: project_level_tool_from_nietzsche_value_crisis
+evidence_level: primary_text_verified_1887_expanded_edition_and_eKGWB
+text_layer: text_derived_application
 tags: [nietzsche, god-is-dead, revaluation, values, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-perspective-with-boundary, cangjie-nietzsche-gay-science-strength-criterion-limit, cangjie-nietzsche-gay-science-recovery-posture]
 ---
