@@ -5,6 +5,8 @@ description: |
 source_book: 项目级批判工具；以Nietzsche《Zur Genealogie der Moral》第一篇为概念背景
 source_chapter: Erste Abhandlung §§10–11
 method_origin: project_level_misuse_guard
+evidence_level: project_level_misuse_prevention_tool
+text_layer: project_tool
 tags: [nietzsche, ressentiment, conflict, cangjie]
 related_skills: [cangjie-nietzsche-value-grammar, cangjie-nietzsche-genealogy-cost-ledger, cangjie-nietzsche-genealogist-self-audit]
 ---
