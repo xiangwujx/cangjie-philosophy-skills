@@ -58,7 +58,7 @@ related_skills: [cangjie-moore-power-of-ideas-frame-awareness, cangjie-moore-pow
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以第九版英文原著章名与印刷页码定位；作者观点与项目工具分层标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：Moore & Bruder, *Philosophy: The Power of Ideas*, 9th ed., Preface and Chapters 2–9。
