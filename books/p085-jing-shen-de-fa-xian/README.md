@@ -183,3 +183,10 @@ Loy与Slawisch 2021年论文第10页概述斯内尔“Mahnung zur Tugend”：�
 ## 第八章独立论文：开放获取状态
 
 出版社De Gruyter将斯内尔“Menschliches und göttliches Wissen bei frühgriechischen Dichtern und Denkern”2025年版本列为“Chapter Open Access”，页码264–280，DOI 10.14361/9783839402726-013。但当前可读取页面只显示元数据和目录，正文尚未实际取得，仍不能视为完成全文核验。
+
+
+## 第十三章新增核验：道路意象的古希腊类型结构
+
+Udo Friedrich 2025年论文“Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher”（*Zeitschrift für Literaturwissenschaft und Linguistik* 55, pp.117–133）明确以斯内尔“Das Symbol des Weges”（2011年第九版pp.219–230）为参照。论文将古希腊道路意象区分为赫西俄德劳动与成功之路、奥德修斯漂泊与归返、柏拉图灵魂轮回/生命循环、普罗狄科斯赫拉克勒斯十字路口、《刻布斯图》的教育道路及迷宫等类型，并指出诗人、哲学家、智者和教育者借道路意象表现内在驱力、冲突和目标结构。Friedrich还援引斯内尔第220、225、226页，讨论德性/智慧的目标性道路与悲剧选择困境对道路定向功能的挑战。
+
+证据边界：这是2025年二级研究对斯内尔章节的系统解释及页码指引，不是斯内尔原章全文。类型学和“图式展示功能”等概念属于Friedrich自己的分析。项目仅将其作为核验矩阵：区分道路类型、文本体裁、行动主体、目标结构及象征功能，不把不同道路母题统一解释为单一伦理寓意，也不新增Skill。
