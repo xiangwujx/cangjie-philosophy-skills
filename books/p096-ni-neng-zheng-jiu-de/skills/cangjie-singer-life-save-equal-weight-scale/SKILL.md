@@ -8,7 +8,7 @@ method_origin: project_level_operationalization_of_Singer_prevention_principle_a
 evidence_level: full_primary_text_verified_2019_edition
 text_layer: project_tool
 tags: [singer, moral-duty, family, cangjie]
-related_skills: [cangjie-singer-life-save-pool-side-translation, cangjie-singer-life-save-sustainable-giving-plan, cangjie-singer-life-save-aid-skepticism-ledger]
+related_skills: [cangjie-singer-life-save-pool-side-translation, cangjie-singer-life-save-minimal-viable-giving, cangjie-singer-life-save-aid-skepticism-ledger]
 source_analysis: 旧解析稿未在当前Library检出；依据2019十周年修订版第2、8、9章完整文本核验。旧卡将家庭优先描述为“与救助义务不冲突”，过度简化了第8章；现改为承认真实张力并区分基本需要与奢侈消费。
 ---
 
