@@ -1,0 +1,82 @@
+# P081 来源审计：Die Moderne – ein unvollendetes Projekt
+
+## 1. 目标文本确认
+
+本项目目标不是Habermas的一部同名专著，而是1980年阿多诺奖获奖演说：
+
+- Jürgen Habermas, “Die Moderne – ein unvollendetes Projekt”, 演讲日期1980-09-11。
+- 德文初刊：*DIE ZEIT*, Nr.39, 1980-09-19。
+- 德文重印：*Kleine Politische Schriften I–IV*, Frankfurt am Main: Suhrkamp, 1981, pp.444–464。
+- 完整英译：Nicholas Walker, “Modernity: An Unfinished Project”, in Maurizio Passerin d’Entrèves and Seyla Benhabib (eds.), *Habermas and the Unfinished Project of Modernity*, Polity Press, 1996 / MIT Press, 1997, Chapter 1, pp.38–55。该书出版说明称此为原始演说版本的第一份完整英译。
+
+必须与以下作品区分：
+- *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*（1985）：十二讲专著，演说之后的系统哲学讨论。
+- *Theorie des kommunikativen Handelns*（1981）：系统理论著作，生活世界殖民化及交往行为理论在此得到更完整发展。
+- 1981年New German Critique所刊“Modernity versus Postmodernity”及Seyla Benhabib较早英译版本：不能未经比对就视为Walker完整英译的同一文本。
+
+## 2. 原文可得范围
+
+### 2.1 英文完整文本
+
+已取得并通读Nicholas Walker完整英译，文本位于1996年论文集第一章，正文pp.38–55，后附注释。PDF出版信息页明确说明：第一章原为1980年9月获Adorno Prize时的演说；德文收入1981年 *Kleine Politische Schriften I–IV*, pp.444–464；英译者为Nicholas Walker。
+
+### 2.2 德文原文
+
+已定位DIE ZEIT于1980年9月19日刊载的德文原文页面及分页面；可见页面片段与Walker英译主题和段落相互对应。当前网页抽取工具不能稳定读取全部德文分页面，因此德文全文尚未逐页独立转录核验。德文版本身份、初刊日期和1981年重印页码已由书目及出版记录交叉核实。
+
+### 2.3 旧解析稿LY.md
+
+P081 README记录的源稿为“尤尔根·哈贝马斯《现代性：一个未完成的方案》LY.md”，声称位于“名著简牍·哲学卷”。本轮在P081 GitHub目录、当前可访问的Library语义检索中均未找到该文件。旧14张卡的章节锚点（如“3.2模型二”“7.1局限四”）因此属于旧解析稿内部编号，不是原著章节或页码。现已改用原著正式小标题和英译页码。
+
+## 3. 原著章节结构与证据锚点
+
+| 原著小标题 | Walker英译页码 | 核心内容 |
+|---|---:|---|
+| The Old and the New | 39–40 | 现代概念的历史自我理解 |
+| The Mentality of Aesthetic Modernity | 40–42 | 先锋派、时间意识和新异性 |
+| Cultural Modernity and Social Modernization | 42–44 | 文化分化与社会系统扩张的区分 |
+| The Project of Enlightenment | 45–46 | 三种价值领域及其专业化 |
+| Kant and the Autonomy of the Aesthetic | 47–48 | 审美领域的自主性 |
+| The False Sublation of Culture | 49–50 | 强制取消领域边界的失败 |
+| Alternatives to the False Sublation of Culture | 51–52 | 保持自主性并重新连接生活实践 |
+| Three Conservatisms | 53–55 | 三种保守主义回应 |
+
+## 4. 旧14张Skill审计
+
+| 旧卡 | 处理 | 原因 |
+|---|---|---|
+| binary-simplification-risk | 并入项目级框架压力测试 | 通用工具，不是作者明示方法 |
+| closest-version-critique | 并入项目级框架压力测试 | 最强版本重构是项目操作法，不是本文独立方法 |
+| culture-society-split | 保留并重写 | 原文明确区分文化现代性与社会现代化 |
+| discourse-not-force | 从P081移出 | 本篇没有展开“平等自由商谈”的程序模型；应转入《交往行为理论》/交往伦理项目 |
+| dont-toss-baby | 并入虚假扬弃分析 | 原卡口号式概括不宜冒充逐字原文；原文论证是反对破坏性融合、从失败中学习 |
+| expert-lifeworld-relink | 保留并重写 | 原文明确提出文化领域与日常实践的重新连接 |
+| ideal-type-gap | 并入项目级框架压力测试 | 制度载体压力测试属于项目工具 |
+| lifeworld-three-entries | 并入生活世界重新连接卡并纠正归属 | 文化传递、社会整合、社会化在本文出现，但完整殖民化三入口模型属于后续理论扩展 |
+| project-not-stage | 并入虚假扬弃/未完成方案分析 | 需说明“未完成”是规范性方向，不等于必然成功 |
+| promise-versus-argument | 并入体裁与论证范围审查 | 项目级文献批判工具 |
+| read-manifesto | 并入体裁与论证范围审查 | 这是演说体裁审查工具，不是Habermas原著方法 |
+| three-domains | 保留并重写 | 原文明确讨论科学/知识、道德/法律、艺术的分化及有效性要求 |
+| two-enemies | 改为三种保守主义类型 | 原文明确区分青年、老年和新保守主义，旧卡二分过度简化 |
+| word-history-check | 保留并重写 | 原文确实追溯“现代”的历史语义，但旧卡“时期/态度/风格三层”并非作者提出的分类 |
+
+## 5. 重要误归因纠正
+
+1. **“交往理性/平等自由商谈/不靠强制”**：旧卡把后期交往理论写成本文方法，已移出P081。
+2. **“生活世界殖民化三入口”**：旧卡将后期系统理论直接回投本文。现改为本文实际讨论的文化传递、社会整合、社会化压力，以及专家文化与日常实践的距离。
+3. **“两边都反”**：旧卡把作者的三类保守主义压成两营，现改为三类类型学。
+4. **“倒洗澡水与婴儿”**：作为旧解析稿概括保留其启发性，但不再伪装成本文逐字引文。
+5. **“现代性是方案而非阶段”**：保留其核心解释，但明确“未完成”不等于必然完成，也不提供完整制度路线图。
+6. **编者导言与作者正文**：1996年论文集编者导言使用了“colonization of the lifeworld”等总结性表达；引用时必须与Habermas第一章正文分开。
+
+## 6. 重组后的Skill结构
+
+新保留8张：
+- 6张作者文本支持的分析方法：概念史、文化/社会现代化区分、三种价值领域、专家文化重联生活实践、虚假扬弃分析、三种保守主义类型。
+- 2张项目级工具：体裁与论证范围审查、理论框架压力测试。
+
+新卡使用Walker完整英译本正式小标题和页码；不再使用旧LY解析稿内部编号作为原著锚点。
+
+## 7. 当前状态
+
+已取得完整英译正文，原著主要论证可以进行逐段核验。德文原文的出版身份已核实，但德文网页抽取尚不完整。当前重点转为对照原文修订8张卡、核验引文归属和执行步骤，不再依赖缺失的旧LY解析稿。
