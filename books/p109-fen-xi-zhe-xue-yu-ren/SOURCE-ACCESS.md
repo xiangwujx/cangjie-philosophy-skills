@@ -305,3 +305,100 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 4. 第2章：PagePlace/OUP版权样读PDF可读开篇片段，现有抓取内容至少延伸到书内pp.11–17部分文本，未取得整章。
 5. 第19章：NYT Opinionator早期文章有公开索引/第三方转录线索，但尚未直接核验NYT原始页面全文。
 - 第7、18章的早期正式版本属于原作者文本，但仍要比对2023版是否有删改。现阶段应标注为“作者初刊全文已取得，2023版差异待校”，而非“2023版全文已取得”。
+
+
+## 十一、进一步取得NYRB正式初刊全文：第2、3、6、9、14、17、20、22、23章
+
+本轮通过NYRB作者专页的相关文章索引与书内Acknowledgments的日期/刊物映射，取得以下作者正式初刊全文。每篇均以NYRB页面署名Thomas Nagel、期号/日期及正文为核验依据；与2023年OUP收入版本的逐字差异仍待校勘。
+
+### 11.1 第2章：Tony Judt: Life and Memory（pp.11–19）
+
+- 初刊：*The New York Review of Books*, 2011-02-10。
+- 正式标题： “Tony Judt: The Distinctions”。
+- 正文可读：https://www.nybooks.com/articles/2011/02/10/tony-judt-distinctions/
+- 书评对象：Tony Judt, *The Memory Chalet*。
+- 与OUP章节标题略有不同；书内致谢日期和评论对象吻合，确认是第2章的初刊版本。
+
+### 11.2 第3章：After We’ve Gone（pp.20–30）
+
+- 初刊：*The New York Review of Books*, 2014-01-09。
+- 正式标题：“After You’ve Gone”。
+- 正文可读：https://www.nybooks.com/articles/2014/01/09/thomas-nagel-after-youve-gone/
+- 书评对象：Samuel Scheffler, *Death and the Afterlife*。
+- 内容讨论个人死亡、集体未来、人类延续对当下价值与动机的影响，和OUP章节主题、日期完全吻合。
+
+### 11.3 第6章：Theresienstadt（pp.46–58）
+
+- 初刊：*The New York Review of Books*, 2017-09-28。
+- 正式标题：“A Gruesome Ghost Dance”。
+- 正文可读：https://www.nybooks.com/articles/2017/09/28/theresienstadt-gruesome-ghost-dance/
+- 书评对象：H. G. Adler, *Theresienstadt 1941–1945: The Face of a Coerced Community*。
+- 文章围绕极端制度环境中的道德责任、个人品格、组织权力和自由民主制度的保护作用展开，确认与OUP第6章初刊对应。
+
+### 11.4 第9章：Korsgaard, Kant, and Our Fellow Creatures（pp.86–95）
+
+- 初刊：*The New York Review of Books*, 2019-03-21。
+- 正式标题：“What We Owe a Rabbit”。
+- 正文可读：https://www.nybooks.com/articles/2019/03/21/christine-korsgaard-what-we-owe-a-rabbit/
+- 书评对象：Christine M. Korsgaard, *Fellow Creatures: Our Obligations to the Other Animals*。
+- 与OUP第9章主题和致谢日期吻合。
+
+### 11.5 第14章：Scanlon on the Reality of Reasons（pp.141–154）
+
+- 初刊：*The New York Review of Books*, 2014-10-09。
+- 正式标题：“Listening to Reason”。
+- 正文可读：https://www.nybooks.com/articles/2014/10/09/tm-scanlon-listening-reason/
+- 书评对象：T. M. Scanlon, *Being Realistic about Reasons*。
+- 文章直接讨论规范性理由的实在性、理由基础论、表达主义，以及反思平衡作为系统化道德/规范判断的方法。
+- 该篇对Skill方法审计尤其重要：需区分Nagel对Scanlon方法的解释与Nagel本人认可/批评的部分，不能把Scanlon的方法整体归为Nagel自创。
+
+### 11.6 第17章：Modular Morality（pp.178–190）
+
+- 初刊：*The New York Review of Books*, 2012-12-06。
+- 正式标题：“The Taste for Being Moral”。
+- 正文可读：https://www.nybooks.com/articles/2012/12/06/taste-being-moral/
+- 书评对象：Jonathan Haidt, *The Righteous Mind*；Michael Rosen, *Dignity: Its History and Meaning*。
+- 与OUP第17章标题、初刊日期及摘要主题吻合。
+
+### 11.7 第20章：Plantinga on Science and Religion（pp.208–217）
+
+- 初刊：*The New York Review of Books*, 2012-09-27。
+- 正式标题：“A Philosopher Defends Religion”。
+- 正文可读：https://www.nybooks.com/articles/2012/09/27/philosopher-defends-religion/
+- 书评对象：Alvin Plantinga, *Where the Conflict Really Lies: Science, Religion, and Naturalism*。
+- 与OUP第20章标题、初刊日期和讨论对象吻合。
+
+### 11.8 第22章：Creators of the Modern Mind（pp.228–242）
+
+- 初刊：*The New York Review of Books*, 2016-09-29。
+- 正式标题：“How They Wrestled with the New”。
+- 正文可读：https://www.nybooks.com/articles/2016/09/29/hobbes-spinoza-locke-leibniz-hume-wrestled-new/
+- 书评对象：Anthony Gottlieb, *The Dream of Enlightenment: The Rise of Modern Philosophy*。
+- 与OUP第22章标题和致谢日期吻合。
+
+### 11.9 第23章：Dennett’s Illusions（pp.243–254）
+
+- 初刊：*The New York Review of Books*, 2017-03-09。
+- 正式标题：“Is Consciousness an Illusion?”。
+- 正文可读：https://www.nybooks.com/articles/2017/03/09/is-consciousness-an-illusion-dennett-evolution/
+- 书评对象：Daniel C. Dennett, *From Bacteria to Bach and Back: The Evolution of Minds*。
+- 与OUP第23章标题、日期及讨论对象吻合。
+
+### 11.10 累计全文获取状态更新
+
+目前可直接读取的作者正式初刊全文/连续正文已至少覆盖：
+- 第1章：OUP版权样读PDF 2023版pp.1–8；Balzan 2008作者全文。
+- 第2章：NYRB 2011正式初刊全文。
+- 第3章：NYRB 2014正式初刊全文。
+- 第6章：NYRB 2017正式初刊全文。
+- 第7章：NYRB 2010正式初刊全文。
+- 第9章：NYRB 2019正式初刊全文。
+- 第14章：NYRB 2014正式初刊全文。
+- 第17章：NYRB 2012正式初刊全文。
+- 第18章：NYRB 2018正式初刊全文。
+- 第20章：NYRB 2012正式初刊全文。
+- 第22章：NYRB 2016正式初刊全文。
+- 第23章：NYRB 2017正式初刊全文。
+- 第19章：NYT Opinionator作者早期文章线索，原始页面未能直接打开，暂不计入已核验全文。
+
+这些早期版本都经OUP 2023年版权文本致谢页映射到本书章节，但必须保留“早期初刊全文已取得、2023收入本书版本待校”的状态。不得将初刊全文未经版本比对直接等同于2023版。
