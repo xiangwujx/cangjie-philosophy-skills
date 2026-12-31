@@ -9,7 +9,7 @@ evidence_level: primary_french_excerpt_plus_secondary_corroboration_partial
 text_layer: project_tool
 tags: [deleuze-guattari, rhizome, multiplicity, cangjie]
 related_skills: [cangjie-deleuze-plateau-plateau-not-chapter, cangjie-deleuze-plateau-deterritorialize-reterritorialize, cangjie-deleuze-plateau-config-not-entity]
-source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语节选直接列出前四项原则并显示第五/六原则标题；地图/描图的详细性质由引用原书p.20的学术论文交叉核验。本卡已合并原“tree-vs-rhizome-diagnosis”；完整高原尚未取得。
+source_analysis: 旧解析稿LY.md未在当前Library检出；Minuit官方法语节选直接列出前四项原则并显示第五/六原则标题；地图/描图的详细性质由Isabelle Ost 2026年《Épistémocritique》论文引用原书p.20交叉核验。本卡已合并原“tree-vs-rhizome-diagnosis”；完整高原尚未取得。
 ---
 
 # Rhizome六原则检查
