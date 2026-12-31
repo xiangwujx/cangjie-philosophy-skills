@@ -1,26 +1,40 @@
 # 布鲁诺·斯内尔《精神的发现》 · Skill 索引
 
-- 源稿：`布鲁诺·斯内尔《精神的发现》.md`
-- 卡片数：14
+- 原文：*Die Entdeckung des Geistes. Studien zur Entstehung des europäischen Denkens bei den Griechen*
+- 当前目标版本：德文第九版（2011；与第八版内容相同），其章节体系以1975年第四版为基本定型文本；2025年商务印书馆陈郁忠译本为后期定型版全译本。
+- 原著全文状态：尚未取得德文第九版或2025年中文全译本全文；已核验出版社公开《导言》节选及译者专题论文。
+- 当前Skill数：16（2项依据《导言》节选暂定为作者方法；14项旧卡暂列项目级研究工具候选，尚未完成正文核验）
+- 使用纪律：任何一项均不得仅凭旧解析稿的章节编号认定为斯内尔原著方法。
 
-| # | Skill | 名称 | 何时用 |
+## A. 已由作者《导言》节选直接支持的方法（暂定）
+
+| # | Skill | 方法 | 证据范围 |
 |---|---|---|---|
-| 1 | `cangjie-snell-discovery-semantic-field` | 不看单个词，看一组词怎么分工 | 当你要判断一个时代、一个单位或一份文件里「有没有某个观念」，而只想到查关键词时使用：先划意义领域，穷尽该领域的词（含短语 |
-| 2 | `cangjie-snell-discovery-word-absence-five-check` | 没这个词，不等于没这回事 | 当你要用「他们根本没有这个词」推出「他们没有这种经验／概念」时使用：先查五种承载方式——单词、短语、语法（时态格体）、语 |
-| 3 | `cangjie-snell-discovery-negative-evidence-strength` | 缺席能证明什么：先算语料够不够 | 当你要用「找不到」作论据（没有记录、没有先例、没有反对意见）时使用：先算这类材料的留存率与记录动机，再判缺席是「不存在」 |
-| 4 | `cangjie-snell-discovery-action-attribution` | 看谁作主语：是他做的，还是发生在他身上 | 当你要判断一段描述背后把责任放在谁身上（复盘报告、新闻、判决书、自传、孩子的说法）时使用：看句子的主语与动词——人作主语 |
-| 5 | `cangjie-snell-discovery-genre-vs-mind` | 体裁变了，不等于人变了 | 当一种表达形式突然大量出现（独白、日记、直播自白、情绪帖），有人据此断言「人的内心变了」时使用：先列出该体裁的形式约束（ |
-| 6 | `cangjie-snell-discovery-teleology-audit` | 这条线是材料给的，还是你排的 | 当一份报告、一段历史叙述或一次复盘被写成「一步步走向今天」的上升线时使用：标出线的最弱中介环节，检查每一步是否真比前一步 |
-| 7 | `cangjie-snell-discovery-abductive-alternatives` | 给出解释前，先列两个被排除的备选 | 当你从一个反常现象推出一个解释（「他们不回应，是心里有怨」「数据这样，是流程有问题」）并准备据此行动时使用：把至少两个竞 |
-| 8 | `cangjie-snell-discovery-same-corpus-two-readings` | 同一批材料，两种读法：分歧在规则 | 当一场争论双方引同样的材料却得出相反结论时使用：不再争材料，改查双方的推论规则——从观察到结论之间那一步各自加了什么；判 |
-| 9 | `cangjie-snell-discovery-term-drift-check` | 同一个词，中途换了意思 | 当你读一部书、一份方案或一次汇报时，感觉某个核心词前后所指不一样（书名里指整体，论证里指个体）时使用：给该词在关键位置各 |
-| 10 | `cangjie-snell-discovery-slogan-misattribution` | 这句口号，真是他说的吗 | 当你要引用一句流行概括（「从神话到逻各斯」「某人之说」）来代表一本书或一个人时使用：先查这句口号的出处与归属，再核它是否 |
-| 11 | `cangjie-snell-discovery-translation-loss` | 译名不是替换，是取舍：标出丢了什么 | 当一个核心词无法对译（精神／mind／spirit，关系／guanxi，道理／reason）而你要定译名时使用：列三到四 |
-| 12 | `cangjie-snell-discovery-elite-corpus-bias` | 千分之一的材料，能代表全体吗 | 当你要用少量留存材料（精英文本、成功案例、来开会的那些人）推断整体时使用：估算材料覆盖的人群比例，写出被静默的群体，再把 |
-| 13 | `cangjie-snell-discovery-progress-standard-import` | 「成熟」这把尺子，是谁带来的 | 当你要评价一个阶段、一种做法或一个人「不成熟／落后」时使用：先查评价标准来自哪里（哪套现代观念、哪一行规矩），再看材料本 |
-| 14 | `cangjie-snell-discovery-gap-in-chain` | 跨几百年的连线，中间那段靠什么撑 | 当你要把一个早期形态与一个晚期形态连成一条演变线（气息→灵魂、作坊→工厂、旧规→新法）时使用：标出中间的中介环节与文献/ |
+| 1 | `cangjie-snell-historical-distance-calibration` | 历史距离校准：先撤出现代概念，再解释古代材料 | 《导言》关于现代概念投射、荷马世界历史距离的论述 |
+| 2 | `cangjie-snell-metaphor-and-concept-genesis` | 隐喻与概念发生：追踪精神如何在表达中形成 | 《导言》关于“发现/发明/出现”、自我理解及精神历史生成的论述 |
 
+## B. 旧14项候选卡（暂列项目级研究工具，等待正文逐章审计）
 
-## 当前状态说明
+| # | Skill | 暂定用途 | 当前归属 |
+|---|---|---|---|
+| 1 | `cangjie-snell-discovery-semantic-field` | 语义场与词汇关系分析 | 可能与作者语文学方法重合，待核正文 |
+| 2 | `cangjie-snell-discovery-word-absence-five-check` | 词语缺席与概念缺席的区分 | 项目级证据审查 |
+| 3 | `cangjie-snell-discovery-negative-evidence-strength` | 负证据强度评估 | 项目级证据审查 |
+| 4 | `cangjie-snell-discovery-action-attribution` | 句法主语与行动归属 | 可能有作者分析实例，待核正文 |
+| 5 | `cangjie-snell-discovery-genre-vs-mind` | 体裁效应与心理推断区分 | 项目级方法批判工具 |
+| 6 | `cangjie-snell-discovery-teleology-audit` | 思想史叙事的目的论审查 | 项目级批判工具 |
+| 7 | `cangjie-snell-discovery-abductive-alternatives` | 竞争解释与溯因审查 | 项目级推理工具 |
+| 8 | `cangjie-snell-discovery-same-corpus-two-readings` | 同一语料的不同解释规则比较 | 项目级批判工具 |
+| 9 | `cangjie-snell-discovery-term-drift-check` | 核心概念指称漂移审查 | 项目级概念分析工具 |
+| 10 | `cangjie-snell-discovery-slogan-misattribution` | 流行概括与作者归属核查 | 项目级引文审查工具 |
+| 11 | `cangjie-snell-discovery-translation-loss` | 核心术语翻译损失分析 | 项目级翻译工具 |
+| 12 | `cangjie-snell-discovery-elite-corpus-bias` | 精英语料代表性审查 | 项目级史料批判工具 |
+| 13 | `cangjie-snell-discovery-progress-standard-import` | 现代进步标准投射审查 | 项目级批判工具 |
+| 14 | `cangjie-snell-discovery-gap-in-chain` | 历史演变链条中介缺口审查 | 项目级史料批判工具 |
 
-本索引14项均为旧解析稿衍生的未验收候选，不能据此认定为斯内尔原著方法。P085因未取得德文后期定型版或2025中文全译本全文，按当前证据范围结案；原文可得后再逐项核验。
+## 重蒸馏纪律
+
+1. 作者方法必须有后期定型版正文的具体篇章和论证实例支持；目前两项仅标“导言节选支持、暂定”。
+2. 解析稿自行设计的证据审查、逻辑审查和现代迁移步骤，明确标为项目级工具。
+3. 不以14项旧卡为数量目标；重复项合并，无独立操作价值者删除。
+4. 1953年英译基于1946年首版，不得替代1975年后定型版。
