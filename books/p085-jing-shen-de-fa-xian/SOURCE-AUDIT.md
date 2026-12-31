@@ -599,3 +599,14 @@ Nikolaos Loukidelis, “Theorie und Praxis beim frühen Habermas” (pp. 170–1
 目前证据仍是博士论文对Snell原文的直接转引，尚未取得第十三章完整正文，不能据此复原斯内尔对赫西俄德、哲学家或后世文本的完整分析链，也不能把Nuber自己的Schiller研究步骤归给Snell。可暂列为第十三章候选线索：识别道路意象的具体文本语境—辨析其空间/行动含义与思维象征功能—追踪不同时期的复现及变形—检验后世解释是否把现代“方法/发展”观念倒投早期文本。暂不新增Skill。
 
 来源：Bruno Snell, *Die Entdeckung des Geistes*, 3rd ed. (1955), “Das Symbol des Weges,” pp.320–333, esp. p.322 (quoted in Tanja Sabine Nuber, *Das Bild des Weges und verwandte Vorstellungen bei Friedrich Schiller*, doctoral dissertation, University of Würzburg, 2011, introductory section and n.75); 9th ed. (2011), ch. XIII, pp.219–230.
+
+
+## 46. 第十二章方法论补强：斯内尔对纯历时解释的自我限制
+
+Noga Mishliborsky, *L’agir en Grèce ancienne* (2024), 在分析斯内尔语言哲学时，直接引用《精神的发现》第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（pp.205–218, here p.205），并进一步援引斯内尔《Tyrtaios und die Sprache des Epos》（1969）前言中的方法论声明。斯内尔指出，历时方法虽然必要，却仍然片面，容易让人误以为语言和思想发展遵循自动机制；要理解诗人或哲学家个人如何参与这一过程，必须采用共时方法，考察其追求与能力、社会经济条件，以及当时可用的语言和文学形式。
+
+这项限制不应误写成第十二章原文中的逐字声明：它来自斯内尔1969年另一部著作的前言，是作者对其历时语言研究方法的后续自我限定。它却直接影响第十二章Skill的正确使用：不能只把冠词、名词化和句法形式排列成自动生成抽象思想的进步序列；必须加入具体作者如何在既有语言资源中选择、改造表达，以及体裁和社会条件如何影响表达的共时分析。
+
+因此，现有 `cangjie-snell-linguistic-conditions-of-abstraction` 已补入“共时分析校正”和“作者能动性”步骤，并明确区分第十二章英译本证据与斯内尔1969年方法论补充。方法链不新增Skill。
+
+来源：Noga Mishliborsky, *L’agir en Grèce ancienne* (Heidelberg University Publishing, 2024), section 2.1.1, pp.181, 190; Bruno Snell, “Die naturwissenschaftliche Begriffsbildung im Griechischen,” in *Die Entdeckung des Geistes*, 9th ed. (2011), pp.205–218; Bruno Snell, *Tyrtaios und die Sprache des Epos* (Göttingen, 1969), Vorwort, cited by Mishliborsky.
