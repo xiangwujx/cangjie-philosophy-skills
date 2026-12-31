@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-tragedy-two-impulse-typing
 description: |
   当你评价一件作品、一场活动、一套话术，却说不清它到底在做什么时使用：先分型——造美之幻（让人在形象里安身）还是破幻合一（让人忘我、边界消融），再判它缺哪一极；判据是「分型＋缺极诊断＋一句评价」。适用于文艺批评、宣传文案、活动策划、个人创作。不适用于技术与合规评估（按标准）。英文触发： illusion-making or boundary-breaking?
-source_book: 弗里德里希·尼采《悲剧的诞生》
-source_chapter: 1·1 二元冲动论；8 模型①
+source_book: 弗里德里希·尼采《悲剧的诞生》（1872年初版正文；1886年《自我批评的尝试》作为独立对照文本）
+source_chapter: 1872 §§1–4、7–8
+method_origin: project_level_operationalization_from_primary_text
+evidence_level: project_level_aesthetic_analysis_from_1872_1_4
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《悲剧的诞生》Y.md”未在当前Library检出；原文锚点已重建为1872年初版扫描/OCR、Wuppertal初印本转录及1886年自我批评数字文本。
 tags: [nietzsche, aesthetics, cangjie]
 related_skills: [cangjie-nietzsche-tragedy-consolation-type-audit, cangjie-nietzsche-tragedy-concept-downgrade-check, cangjie-nietzsche-tragedy-binary-not-zero-sum]
 ---
