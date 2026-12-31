@@ -3,7 +3,7 @@ name: cangjie-snell-historical-distance-calibration
 description: |
   当解释古代文本、历史观念或异文化材料时，发现自己很容易把它读成现代人的经验或概念时使用：先指出现代读者默认的概念框架，再重建原材料所属的历史语境、表达形式和当时可用的概念资源，最后只作材料允许的比较。判据是「现代预设清单＋历史语境重建＋受限比较」。适用于思想史、概念史、古典文本解释和跨文化研究。不适用于用历史差异回避文本明确表达的相似性。英文触发：calibrate historical distance before interpreting an ancient text.
 source_book: Bruno Snell, Die Entdeckung des Geistes
-source_chapter: Einleitung (2025 Chinese complete translation excerpt, pp. 1–3); II Der Glaube an die olympischen Götter (Snell 1975, pp. 35–36, quoted in Winkler 2015, p. 123)
+source_chapter: Einleitung (official publisher webpage excerpt from the 2025 Chinese complete translation; no book page numbers displayed); II Der Glaube an die olympischen Götter (Snell 1975, pp. 35–36, quoted in Winkler 2015, p. 123)
 method_origin: author_text_derived_provisional
 tags: [snell, philology, intellectual-history, historical-context]
 related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-and-concept-genesis]
@@ -54,3 +54,10 @@ related_skills: [cangjie-snell-discovery-semantic-field, cangjie-snell-metaphor-
 - 必须明确现代读者带入了什么概念。
 - 必须回到原语言和原语境。
 - 必须同时报告相似性与差异，不能只强调陌生性。
+
+
+## 《导言》正式译文补证：历史传播与遗忘
+
+商务印书馆官方公开的2025年陈郁忠译本《导言》节选进一步明确：历史研究不仅要定位某项新认识何时出现，还要考察它如何流传、进入日常交往、被遗忘并在后世重新发现。使用本卡时，除现代概念预设和原始语境外，可增加“认识的传播链与记忆状态”检查，避免把观念史简化为思想家和文本的出现顺序。
+
+证据身份：正式出版中文全译本中的《导言》节选；网页未标书内页码。它支持作者原则，但尚未进行德文原文逐字校勘。来源：商务印书馆官方图书页，2025年陈郁忠译本《精神的发现：欧洲思想在希腊的兴起》，导言节选；详见SOURCE-AUDIT第61节。
