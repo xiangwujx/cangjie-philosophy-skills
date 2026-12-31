@@ -5,6 +5,8 @@ description: |
 source_book: 项目级阅读工具；以Nietzsche, Die fröhliche Wissenschaft为对象
 source_chapter: 全书格言体结构；1887年新版序言
 method_origin: project_level_reading_tool
+evidence_level: project_level_reading_tool_based_on_aphoristic_text
+text_layer: project_tool
 tags: [nietzsche, aphorism, close-reading, cangjie]
 related_skills: [cangjie-nietzsche-gay-science-perspective-with-boundary, cangjie-nietzsche-gay-science-meaning-needs-interpretation, cangjie-nietzsche-gay-science-value-crisis-revaluation]
 ---
