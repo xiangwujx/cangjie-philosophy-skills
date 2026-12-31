@@ -8,7 +8,7 @@
 | 1 | `cangjie-saito-anthropocene-capital-externalization-mirror` | 外部化镜：看一处「绿」，先问污去了哪 | 第1章目录列出技术、空间、时间三类转嫁；当前连续正文尚未覆盖这些小节，三问台账和转移证据清单是项目工具。 |
 | 2 | `cangjie-saito-anthropocene-capital-decoupling-ruler` | 脱钩尺：先问绝对还是相对 | 第2章目录及读者笔记页码线索支持主题定位；已增强地域、生产/消费口径、指标、期限和目标速度核验，均属项目测量工具，正文条件尚待核验。 |
 | 3 | `cangjie-saito-anthropocene-capital-efficiency-rebound` | 省下来的那笔钱，又投到哪去了 | 第2章目录及pp.75–78读者笔记页码线索支持主题定位；已区分直接、间接和经济范围反弹，项目操作化，正文论证条件尚待核验。 |
-| 4 | `cangjie-saito-anthropocene-capital-institutional-anchor` | 政策能不能减，看三根锚动不动 | 就业、债务、竞争三锚目前仅作为项目假说，尚无足够日文原文证明是作者模型。 |
+| 4 | `cangjie-saito-anthropocene-capital-institutional-anchor` | 政策能不能减，看三根锚动不动 | 第3章读者摘录指向生态边界、社会基础、公平资源分配和资本积累；就业、债务、竞争三锚仍仅为项目假说，未证实为作者模型。 |
 | 5 | `cangjie-saito-anthropocene-capital-sdg-opium-test` | 安慰剂检验：这是「延」还是「解」 | 前言对SDGs的批判有官方试读正文依据；三问、退回补正和重评是项目工具。 |
 | 6 | `cangjie-saito-anthropocene-capital-three-evidence-layers` | 分清文本之证、数据之证、方案之断 | 独立项目级审读方法，不归为斋藤幸平原著方法。 |
 | 7 | `cangjie-saito-anthropocene-capital-stagnation-not-degrowth` | 停滞不等于去增长 | 第4章目录p.139起提出“失去的三十年是否为去增长”等问题；三项政策判据是项目工具。 |
@@ -26,5 +26,6 @@
 - 作者2021年讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）已作为辅助一手来源加入相关Skill卡；它不计入2020年书籍正文，也不替代目标底本。
 - CiNii Books/NACSIS-CAT列出约540所日本大学图书馆馆藏，可继续追踪馆际互借或阅览；海外日文原版馆藏尚未确认。
 - 第2章新增读者笔记页码定位（p.70、pp.75–78）及脱钩系统综述外部证据；已增强脱钩尺与反弹追踪工具，但这些不是目标书正文证据。
+- 第3章新增读者摘录页码定位（p.104、p.111、p.117、pp.137–138）及作者同期访谈交叉核验；“就业、债务、竞争三锚”继续作为项目假说，不归于作者。
 - 第2—8章连续正文尚未取得，仍未完成全书日文原著论证核验；当前标记为受限推进中。
 - 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
