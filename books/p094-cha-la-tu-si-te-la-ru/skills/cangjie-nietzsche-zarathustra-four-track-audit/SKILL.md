@@ -3,7 +3,7 @@ name: cangjie-nietzsche-zarathustra-four-track-audit
 description: |
   当一段论述同时包含「世界就是这样」「人心里就是这样」「所以应该这样」「这样讲故事很有力」时使用：逐句标 D（文化诊断）／P（心理机制）／N（规范主张）／S（叙事功能），各按不同标准验；判据是「四轨标注＋越界处清单」。适用于审查报告、方案、演讲、畅销理论、自己的文章。不适用于纯数据表与清单（按数据）。英文触发： which track is this claim on?
 source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
-source_chapter: Teil I: Von den drei Verwandlungen, Von den tausend und Einem Ziele；Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Teil IV: Der höhere Mensch, Das Eselsfest
+source_chapter: Teil I: Von den drei Verwandlungen, Von tausend und Einem Ziele；Teil II: Von den Taranteln, Von der Selbst-Ueberwindung；Teil IV: Der höhere Mensch, Das Eselsfest
 method_origin: project_level_four_axis_analysis_framework
 evidence_level: primary_text_verified_via_eKGWB_selected_sections_I_II_IV
 text_layer: project_tool
