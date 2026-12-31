@@ -485,3 +485,37 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 
 第16篇已有原始文章全文搜索索引，但原站页面直接读取待复核；第19篇有作者原始NYT文章线索但NYT旧站页面打不开；第4、8、13、21篇仍缺少可直接读取的作者正式初刊全文。
 - 此计数只代表初刊全文/连续正文获取，不代表2023年书本版已逐字核对完成。
+
+
+## 十四、补全第4、8、21章初刊题名与版本线索
+
+### 14.1 第4章：Can We Survive?（pp.31–37）
+
+- 初刊：*Times Literary Supplement*, 2010-06-04。
+- NYU官方CV确认该期Nagel评论Mark Johnston的*Surviving Death*。
+- Princeton University Press官方书页也以Nagel在TLS的评论语作为该书推荐语，确认书评身份。
+- 原著OUP章节摘要：https://academic.oup.com/book/46791/chapter-abstract/413411614
+- TLS正式全文入口尚未定位到可直接读取的页面；目前为书目身份与评论对象已确认，正文全文未取得。
+
+### 14.2 第8章：Effective Altruism（pp.77–85）
+
+- 初刊：*Times Literary Supplement*，纸本期号日期为2015-11-20；William MacAskill官网Media Coverage将Nagel的评论记录为2015-11-18。
+- 正式标题：“Better Ways to Help”。
+- MacAskill作者官网书目记录：https://www.williammacaskill.com/media-coverage
+- 一份2015年11月读书摘录页保留了该文开篇内容，但不是TLS正式网站原始页面：https://timallenmdjd.blogspot.com/2015/11/?m=0
+- OUP致谢页与MacAskill官网共同确认其初刊身份和日期；尚未取得TLS正式网页可连续读取的全文。第三方摘录不作为原著底本。
+
+### 14.3 第21章：Is Metaphysics Possible?（pp.218–227）
+
+- 初刊：*Times Literary Supplement*，书内Acknowledgments列日期2011-08-12。
+- 正式标题：“Rain, Figaro and Metaphysics”。
+- 2018年《Klesis》学术论文引用该文，并标注2011-08-23及TLS链接：https://www.the-tls.co.uk/articles/public/rain-figaro-and-metaphysics/
+- 该文献将文章内容用于分析Nagel回应Barry Stroud的形而上学怀疑论，尤其涉及不可避免的思维方式、现实主义与反实在论、第一原则的论证方法。
+- 日期差异暂记录为：OUP致谢页/NYU CV书目日期2011-08-12；二手学术文献标注2011-08-23。需查明TLS纸本期号与网页发布日期之间的差异，不能擅自合并。
+- TLS正式全文尚未取得；目前为文章标题、评论对象和论证主题已确认。
+
+### 14.4 本轮结论
+
+- 第4、8、21章的早期正式发表题名、刊物、评论对象已进一步确认。
+- 第8章文章题名为“Better Ways to Help”；第21章为“Rain, Figaro and Metaphysics”。
+- 本轮没有新增TLS正式网页全文。第三方摘录、二手论文引文只作定位，不计为原著全文。
