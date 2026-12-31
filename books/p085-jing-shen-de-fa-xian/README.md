@@ -288,3 +288,8 @@ Internet Archive 1953年英译本第十一章“The Discovery of Humanitas, and 
 ## 第十章原著证据重大更新：1953年英译本整章全文
 
 Internet Archive 1953年英译本第八章“The Call to Virtue: A Brief Chapter from Greek Ethics”全文OCR可读，约pp.153—190，对应后期德文第十章“Mahnung zur Tugend”（2011年第九版pp.151—177），尚未逐字校勘。斯内尔开篇明确以苏格拉底伦理思想为起点，向前追溯利益、幸福、荣誉等劝善动机，建立早期希腊伦理动机谱系。全章分析arete、agathos、sophrosyne、aidos、dikaiosyne等词在荷马、Tyrtaeus、Solon、Mimnermus、Xenophanes和Socrates语境中的变化，并联系共同体、国家、惩罚、友谊和哲学审议。现有历时语义Skill据此升级为完整早期英译文本支持。详见SOURCE-AUDIT第70节。
+
+
+## 第四章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive 1953年英译本第三章“The Rise of the Individual in the Early Greek Lyric”全文OCR可读，约pp.43—70，对应后期德文第四章“Das Erwachen der Persönlichkeit in der frühgriechischen Lyrik”（2011年第九版pp.56—81），尚未逐字校勘。斯内尔从抒情诗的仪式/集体起源、对荷马的继承、神话和格言的功能，分析阿基洛科斯、萨福、梭伦、品达如何呈现个人目标、情感、记忆和社会身份的差异；同时强调个体感受出现并不等于个人行动能力和独特人格已经完全形成。现有跨体裁自我呈现Skill据此补强。详见SOURCE-AUDIT第71节。
