@@ -1,7 +1,11 @@
-# 戈特洛布·弗雷格《概念与对象》 · 仓颉 Skill 项目
+# Gottlob Frege *Ueber Begriff und Gegenstand* · 仓颉 Skill 项目
 
-- 源稿：`戈特洛布·弗雷格《概念与对象》.md`（名著简牍 · 哲学卷）
-- 编号：`p103`
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 原著：*Ueber Begriff und Gegenstand*，德语，1892年发表于 *Vierteljahrsschrift für wissenschaftliche Philosophie* 16/2，页192—205。
+- 编号：P103。
+- 原著全文：已取得Gallica原刊扫描及依据原刊两次校对的德文转录；见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著审计：已读取原有12张卡，并按1892年德文原文重新核验方法归属；见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 当前作者方法 Skills：5张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 项目级写作工具：1项，单独保存在 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法Skill数。
+- 初次蒸馏：2026-12-23。
+- 本轮重蒸馏：2026-12-31。
+- 状态：德文原刊已核验；5张作者方法卡完成原著对照重蒸馏，仍待最后的结构和引用验收。
