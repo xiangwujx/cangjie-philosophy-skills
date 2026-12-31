@@ -3,8 +3,9 @@ name: cangjie-saito-anthropocene-capital-efficiency-rebound
 description: |
   当你靠「提高效率」来论证能省资源时使用：追回弹——省下的成本若被再投资于扩大生产或增加消费，总量反而上升（杰文斯悖论）；判据是「省下金额的去向＋总量变化」。适用于节能方案、成本优化、工艺改造、家庭节能账。不适用于效率提升同时设定刚性总量上限的方案（按上限）。英文触发： where did the savings go?
 source_book: 斋藤幸平《人类世的“资本论”》
-source_chapter: 二 论点三；第二章 杰文斯悖论
+source_chapter: 第2章「気候ケインズ主義の限界」（官方目录证据；正文待核）
 tags: [saito, efficiency, cangjie]
+provenance: author_topic_plus_project_rebound_tracking
 related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-saito-anthropocene-capital-institutional-anchor, cangjie-saito-anthropocene-capital-externalization-mirror]
 ---
 
@@ -12,9 +13,7 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## R — 原文 / 原著方法论资源
 
-杰文斯悖论：效率提高反而增加环境负担——省下的成本转入再投资，扩大总产量；故「效率」之省被「规模」之增抵（中译·第二章；论点三 推理）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+官方目录明确列出“反弹”与“杰文斯悖论”，说明作者讨论效率提升与总量环境负荷之间的关系。现有卡片所写“节省成本再投资—规模扩大”的因果链需要回到日文正文核对适用条件；追踪节省资源去向、查看一年后总量、设置总量上限，是项目级操作化。
 
 ## I — 方法论骨架
 
@@ -22,7 +21,7 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## A1 — 原著中的应用
 
-解析稿把该悖论列为论点三的核心证据，并指其为「技术乐观不足以救」的理由（二 论点三）。
+第2章目录将杰文斯悖论列为专门主题；本卡把它转化为节省量、再投资去向和总量变化的追踪流程，不能说成作者原文规定的六步法。
 
 ## A2 — 触发场景
 
@@ -59,8 +58,8 @@ related_skills: [cangjie-saito-anthropocene-capital-decoupling-ruler, cangjie-sa
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2020年日文版为目标；原文证据范围见SOURCE-ACCESS.md，R段区分作者论点与项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：斋藤幸平《人类世的“资本论”》（解析稿：斋藤幸平《人类世的“资本论”》LY.md）
+- **底本**：斎藤幸平『人新世の「資本論」』，集英社新書1021，2020年。授权全文尚未取得；目前直接原文证据范围见SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
