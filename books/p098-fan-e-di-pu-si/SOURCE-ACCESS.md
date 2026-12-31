@@ -63,3 +63,17 @@ https://www.bnfa.fr/livre?biblionumber=27175
 - 已取得出版社授权节选pp.9–24。
 - 另有第三方扫描件可检索增订版pp.7–200，但传播授权未确认；它只能作为有限的一手文本核验材料，不能替代完整、合法取得的原著。
 - 全书496页完整法语文本尚未取得。下一步优先核验Open Library受限借阅的实时可用状态；若不可借，再按日本馆藏实际开放规则推进。
+
+## 7. 约495页完整扫描本线索（尚未取得）
+
+魁北克大学“Les Classiques des sciences sociales”页面：
+https://classiques.uqam.ca/contemporains/deleuze_gilles/deleuze_gilles.html
+
+- 页面列出Deleuze与Guattari《Capitalisme et schizophrénie. L'anti-oedipe》，巴黎Minuit，1973年，495页，并称有15.9MB的PDF-image文件可下载。
+- 该页面的实际下载链接指向Monoskop文件：
+  https://monoskop.org/images/5/5f/Deleuze_Gilles_Guattari_Felix_LAnti-Oedipe.pdf
+- 当前工具无法打开该PDF，下载尝试亦未成功；因此尚未确认文件是否完整、页码是否连续、是否与1973年增订版一致。
+- UQAM页面提供了重要的完整文本线索，但链接实际指向第三方平台；没有查到明确的权利人授权声明，不能据此认定其为合法授权传播。
+- 另有cequisecret.net等第三方页面引用同名PDF路径，仍属未验证的镜像线索，不作为独立版本证据。
+- 处理结论：登记为“完整扫描本待核入口”，不计入已取得文本，不用于声称已完成全文核验。若未来能通过合法馆藏或出版社授权渠道取得同一版本，应以版权页、目录、末页页码和正文连续性验收。
+
