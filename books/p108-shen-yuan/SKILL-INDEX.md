@@ -1,20 +1,35 @@
 # 托比·奥德《深渊》 · Skill 索引
 
-- 原解析稿引用源稿：`托比·奥德《深渊》.md`（当前Library与连接的GitHub仓库均未找到）
-- 现存卡片数：12
-- 原著验收：未完成；当前只能确认导论与Chapter 1节选。现有卡片的“壹/贰/叁”等引用为解析稿内部编号，不是原著正式章节号。详见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+## 当前有效作者Skill
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 类型 | 来源边界 |
 |---|---|---|---|
-| 1 | `cangjie-ord-precipice-irreversibility-criterion` | 别只数伤亡，先问还能不能恢复 | 当你评估一次事故、一项工程或一个决策的严重性，只按「损失多少」排序时使用：加一条判据——可恢复性（能否回到原状、要多久、 |
-| 2 | `cangjie-ord-precipice-three-concepts-split` | 大灾难、灭绝、潜力尽失：三个词别混用 | 当你听到「这是毁灭性的」「这会毁掉一切」时使用：三分核对——规模大（跨国跨代）、无人存续（灭绝）、潜力不可恢复（永久停滞 |
-| 3 | `cangjie-ord-precipice-magnitude-ratio` | 算个比值，看该焦虑还是该放心 | 当争论「是不是太紧张了」却各凭感觉时使用：把两类风险化成可比的数——自己造成的与外部强加的，算比值的量级；同时公开两个分 |
-| 4 | `cangjie-ord-precipice-weakest-premise-ceiling` | 结论的确定度，超不过最弱那个前提 | 当你依据一个关键假设推出一大套结论（「按这个趋势，十年后必然……」）时使用：找最弱前提——列出所有关键假设，标每个的不确 |
-| 5 | `cangjie-ord-precipice-discount-rate-arithmetic` | 贴现率一开，远期的事就被算成零 | 当长期项目（生态修复、教育、基础设施）在成本收益里总被算亏时使用：先查贴现——折现率取多少、为什么取这个数；把它调成几档 |
-| 6 | `cangjie-ord-precipice-window-period` | 能力跑得比治理快：这是窗口期 | 当新技术、新业态、新情况进入你的辖区，而规则还没跟上时使用：判窗口——比较能力增速与治理增速，若前者明显更快，就按窗口期 |
-| 7 | `cangjie-ord-precipice-zero-sample-inference` | 从没发生过的事，概率怎么给 | 当你要为一个从未发生过的风险（本地从未有的灾害、行业从未有的崩盘）估计可能性时使用：三条路子——分解成子环节、类比相似情 |
-| 8 | `cangjie-ord-precipice-bound-not-point` | 给区间，不给一个漂亮的确数 | 当你被要求给出一个关键参数（未来规模、需求量、风险值）的确切数字时使用：改报三档——保守、中间、乐观，并说明每档成立条件 |
-| 9 | `cangjie-ord-precipice-priority-reorder` | 收益差十几个量级时，排序会整体反转 | 当你在众多常规事务中决定先做什么，却没有统一尺度时使用：做量级排序——把各选项的预期收益按量级粗估（10⁶、10⁹、10 |
-| 10 | `cangjie-ord-precipice-expected-value-with-bounds` | 期望值要配上下界，不然只是话术 | 当有人用「期望收益极大」说服你投入时使用：要求配套——给出概率变动幅度、受益规模的上界与下界，以及最坏情形；三者齐了才算 |
-| 11 | `cangjie-ord-precipice-number-provenance` | 这个数是谁估的、怎么合的 | 当一份材料引用「专家估计」「研究显示」的关键数字时使用：追来源三问——谁估的、样本与方法是什么、聚合方式如何；答不全就降 |
-| 12 | `cangjie-ord-precipice-normative-default-symmetric` | 反对默认值，也得拿出理由 | 当有人（或你）主张「不该按现行参数办」却只说「那个不合理」时使用：做对称举证——现行默认值有什么理由、你的替代值有什么理 |
+| 1 | [cangjie-ord-precipice-existential-catastrophe-criterion](skills/cangjie-ord-precipice-existential-catastrophe-criterion/SKILL.md) | 作者核心概念与判据的操作化 | 奥德署名的UNDP 2020专题文章、作者访谈；《深渊》第二章逐页锚点待完整原文核验 |
+| 2 | [cangjie-ord-precipice-risk-estimate-uncertainty](skills/cangjie-ord-precipice-risk-estimate-uncertainty/SKILL.md) | 作者跨文本研究方法 | Ord、Hillerbrand、Sandberg 2008年合著论文及奥德对《深渊》估计的访谈；不是《深渊》独有方法 |
+
+## 已撤下的旧12张卡
+
+以下旧卡已从可调用Skill目录撤下，分类与处置见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)：
+
+1. irreversibility-criterion
+2. three-concepts-split
+3. magnitude-ratio
+4. weakest-premise-ceiling
+5. discount-rate-arithmetic
+6. window-period
+7. zero-sample-inference
+8. bound-not-point
+9. priority-reorder
+10. expected-value-with-bounds
+11. number-provenance
+12. normative-default-symmetric
+
+撤下原因：旧卡将作者概念、作者论证、后世解释和项目级流程混在一起；部分数字存在内部矛盾或错误推导；部分操作阈值没有原著依据。历史版本仍可在Git提交记录中追溯，但不应继续调用。
+
+## 当前审计状态
+
+- 解析稿：已取得用户提供的《托比·奥德〈深渊〉C.md》，736行；它不是原著全文。
+- 原著：导论与Chapter 1有公开节选；Chapter 2—8完整正文仍未取得。
+- 本索引中的2张Skill均明确标注证据边界，不代表全书原著终审完成。
+- 后续工作：取得合法可读的Chapter 2—8文本后，逐章核验存在性风险定义、自然/人为风险估计、风险汇总、贴现与代际价值、三阶段战略，再决定是否增补作者Skill。
+
