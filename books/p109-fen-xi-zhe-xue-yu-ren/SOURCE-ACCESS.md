@@ -843,3 +843,46 @@ https://www.chuo-u.ac.jp/library/database/?did=8_189
 - 论文脚注109及参考文献再次确认TLS文章题名“Rain, Figaro and Metaphysics”、日期2011-08-23和官方URL。Nagel NYU CV及OUP致谢仍列2011-08-12，日期冲突未解决。
 
 本轮没有取得TLS原文全文；二手论文只用于形成检索关键词、方法假设和后续核验目标，不替代初刊原文。
+
+
+## 二十三、2026-12-31继续追踪：OUP正式章节页与Boston Globe原始URL
+
+### 23.1 OUP官方页面补齐四章页码、摘要与原文访问状态
+
+本轮逐一检索Oxford Academic正式页面，确认以下书内章节的页码、摘要和DOI：
+
+| 章节 | 正式书内页码 | OUP页面 | 全文状态 |
+|---|---:|---|---|
+| 4 Can We Survive? | 31–37 | https://academic.oup.com/book/46791/chapter-abstract/413411614 | 页面仅摘要；正文需订阅 |
+| 8 Effective Altruism | 77–85 | https://academic.oup.com/book/46791/chapter-abstract/413412100 | 页面仅摘要；正文需订阅 |
+| 13 The Illusion of Tax Fairness: By Liam Murphy and Thomas Nagel | 132–138 | https://academic.oup.com/book/46791/chapter-abstract/413412747 | 页面仅摘要；正文需订阅 |
+| 21 Is Metaphysics Possible? | 218–227 | https://academic.oup.com/book/46791/chapter-abstract/413414204 | 页面仅摘要；正文需订阅 |
+
+这些页面确认书内收录版本的章节身份、作者、页码和内容范围，但不能替代早期初刊全文。
+
+第8章摘要确认Nagel讨论有效利他主义的双重目标：说服有利条件者将人生用于帮助他人，以及判断应如何处理全球经济不平等；并讨论金融巨额收入、富国与穷国生活水平差距，以及Singer的功利主义立场。
+第13章摘要确认文章核心：评价税制应看税后分配；私人财产权本身依赖税收制度所构成的法律/制度边界；真实问题是政府应如何处理社会与经济不平等。
+第21章摘要确认Nagel回应Stroud关于形而上学无法获得足够外部距离、因而不能对基本概念作客观裁决的论证，涉及因果、必然性、价值与准实在论。
+第4章摘要确认Nagel评析Mark Johnston关于死后存续的自然主义可能性，并讨论灵魂不朽、身体复活、心理连续性等个人同一性理论。
+
+### 23.2 Boston Globe文章的原始旧URL已从同期邮件转录中恢复
+
+2003-01-26同期邮件转录明确保留原报链接：
+http://www.boston.com/dailyglobe2/026/focus/Tax_travesties+.shtml
+
+文章署名Liam Murphy与Thomas Nagel，标题“Tax travesties: Bush is wrong: It's not ‘our money’”，邮件转录标记为当日Boston Globe Ideas版文章。当前工具打开该旧URL失败，转为HTTPS后的Boston.com地址同样不可访问；因此目前仍不能把转录文本认定为原报页面或版面影像。
+
+同期转录入口：
+https://groups.io/g/waylanddems/topics?after=1046115509000000000&page=826
+NYU Law官方书目再次确认Boston Globe、2003-01-26、H1版及合著关系：
+https://www.law.nyu.edu/sites/default/files/NYU_Law_Magazine_2004.pdf
+
+**证据状态区分**：
+- 原始旧URL：已恢复，当前不可访问。
+- 同期转录：可检索到文章开头及相当篇幅正文，属于2003年邮件列表中的转录副本。
+- Boston Globe原站全文/纸面H1版扫描：仍未取得。
+- ProQuest Historical Newspapers / Boston Globe官方档案：仍是下一步合法馆藏通道。
+
+### 23.3 关于全文搜索命中第三方上传文件的处理
+
+本轮搜索还命中一个Scribd用户上传的整本OUP 2023版电子书页面。该页面虽呈现OCR文字，但上传者不是出版社，页面标注版权归OUP且保留所有权利；它不能被作为授权的原著数据库或可靠版本底本。因此本项目不将其记为已取得的正式原著文本，不下载、不转存、不以其替代OUP/初刊/合法馆藏来源。它最多说明公开搜索索引中存在未经核验的电子副本线索，不进入正式证据链。
