@@ -313,3 +313,52 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - Impact Books联系表单：https://impactbooks.store/pages/contact
 
 **更新后的判断**：日本是值得申请的目的地；公开物流资料没有显示日本属于常见超长时效国家，但是否接单仍须赠书方确认。不能在未收到确认前将“可寄日本”记为已核实。
+
+
+## 2026-12-31追加：改为互联网在线文本优先检索
+
+按用户最新指示，后续不再把邮件赠书、实体馆藏、到馆阅览或购买作为本轮推进路径；只继续通过互联网寻找可在线读取的英文原著正文及合法公开节选。
+
+### 本轮发现的在线文本入口
+
+1. **Google Books**
+   - 书目页：https://books.google.com/books?id=3aSiDwAAQBAJ
+   - 可见完整目录与关键词索引；页面有“Preview this book”入口，但实际打开后未显示可读正文页，Google Books当前页面对其他版本也标注“No preview available”。
+   - 因此目前只能作为目录、检索词和书目核验入口，不能记为已取得全文。
+2. **Google Play Books**
+   - https://play.google.com/store/books/details/The_Precipice_Existential_Risk_and_the_Future_of_H?hl=en&id=3aSiDwAAQBAJ
+   - 页面显示“Free sample”，可作为合法样读入口；当前搜索结果未显示样读覆盖到哪些章节。
+3. **OverDrive**
+   - https://www.overdrive.com/media/4839360/the-precipice
+   - 提供“Read a Sample”及样读嵌入入口；完整电子书依赖图书馆授权。当前只确认样读入口，尚未确认样读章节范围。
+4. **大学课程网站公开节选**
+   - https://jefelino.github.io/courses/gesm-spring-2021-readings/precipice-introduction.html
+   - 页面明确标注版权归Hachette Books、Kindle Edition，节选为原书第1—19页（Introduction）。这是可在线阅读的原著导论节选，不覆盖Chapter 2—8。
+5. **Chapter 7局部原文引用**
+   - Effective Altruism论坛2020年用户帖保存了Chapter 7“Safeguarding Humanity”中“Security Among the Stars?”一节的部分原文：https://forum.effectivealtruism.org/posts/GseREh8MEEuLCZayf/nunosempere-s-shortform/comment/Qk2Scyv2sdgAWP9CD
+   - 该帖是用户引用的局部文本，不是作者或出版社发布的完整章节；可作为段落级核对线索，需记录为二次传播的原文摘录。
+6. **Chapter 2相关作者演讲转录**
+   - https://forum.effectivealtruism.org/s/vSAFjmWsfbMrTonpq/p/QiNsMLXDtsDfkgFAq
+   - 页面为Toby Ord相关演讲的视频转录和讲解，不是《The Precipice》Chapter 2正文；只可作为作者公开演讲材料，不能标注为原著章节。
+7. **章节页码与结构辅助索引**
+   - x-Risk Course课程页提供Chapter 6（pp.165–186）与Chapter 8（pp.217–242）的章节结构和阅读问题：
+     - https://course-on-existential-risk.github.io/learn/13-1-the-risk-landscape/index.html
+     - https://course-on-existential-risk.github.io/learn/14-2-our-potential/index.html
+   - 这是开放课程的教学导读，不是原著正文。
+8. **学术书评中的原著页码引文**
+   - Notre Dame Philosophical Reviews：https://ndpr.nd.edu/reviews/the-precipice-existential-risk-and-the-future-of-humanity/
+   - 该书评覆盖全书论证结构，并含少量带页码的原著引文/转述；适合定位待核论点，不能替代原著。
+   - TU Delft公开的Martin Sand书评预印本：https://research.tudelft.nl/files/94822616/The_Precipice_ReviewPrePrint_24032021.pdf
+   - 书评引用原著页码，可作为进一步追踪原句的辅助线索。
+
+### 不纳入原著证据的检索命中
+
+- 搜索中出现第三方文档站声称托管全书文本的页面（例如Studylib标题“The Precipice: Existential Risk & Humanity's Future”）。该页面的授权来源无法核实，因此不作为本项目原著底本，不从中复制或据其内容认定原文。
+- 搜索到的章节总结、读书笔记、课程讲义、视频转录、书评，均按二手材料分类，不得伪装成原著正文。
+
+### 本轮结论
+
+- 已新增确认可在线阅读的原著正文：导论第1—19页。
+- 已新增确认可定位的原著局部摘录：Chapter 7“Security Among the Stars?”部分段落，但其为论坛用户保存的二次传播引文，证据等级低于作者/出版社直接发布。
+- Chapter 2—8完整原著正文仍未找到可核验的合法在线版本。
+- 后续检索只围绕互联网可访问文本展开：搜索引擎索引、出版社/作者样章、Google Books/Play/OverDrive样读、大学课程合法节选、学术书评的页码引文、作者演讲及可核对的原文摘录。每一条都必须标明材料性质和证据等级。
