@@ -1839,3 +1839,31 @@ Friedrich的重建提示，本章的核心并非简单列举“道路”比喻�
 - 现有18张Skill不因本轮二级引证增加而自动扩张；只有取得Snell完整文本并确认存在可重复操作的方法，才考虑调整作者方法卡。
 
 来源：Bruno Snell, “Das Symbol des Weges,” *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.320–332; 9th ed. (2011), pp.219–230, as cited/discussed in Udo Friedrich, “Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher,” *Zeitschrift für Literaturwissenschaft und Linguistik* 55 (2025), pp.117–133, DOI 10.1007/s41244-025-00366-5; related citation in *Pestalozzi: Die Entstehung des lyrischen Ich*, referencing Snell 1955, pp.320ff.
+
+
+
+## 85. 1974年后记p.290的语义史方法自述：词义变化作为思想变化的证据
+
+本轮对Noga Mishliborsky 2019年论文的注释及参考文献作逐项核对，补足此前第81节对1974年后记的记录。论文注释6逐字引述Snell后记p.290：
+
+> “Die Entwicklung von Wortbedeutungen Aufschluss geben kann über Wandlungen des Denkens.”
+
+即：词义的发展能够为思想的变化提供线索。该引文与同一后记p.287的自述相互印证：斯内尔认为知识增长可以通过细密文本证据追踪，研究者能够定位诗人或散文作者何处感到既有表达不足，以及如何借助新认识解决问题。
+
+### 方法论含义与证据边界
+
+1. **语义变化是思想史证据入口**：词义并非孤立词典条目；其历时变化可帮助研究者识别思想表达和概念结构的变化。
+2. **必须落实到具体文本**：p.287强调逐项定位作者面对既有表达的不足及其解决方式。因此，不能只凭词源相似或词义变化便推断思想发生了某种整体转型。
+3. **语义史与进步论须分开**：词义变化能够显示思想变化，不自动证明变化必然构成进步；后记p.287同时包含“希腊人的发现对后世仍有根本意义”的规范性判断，二者应分别评估。
+4. **与本书现有方法卡的关系**：这条后记证据可作为语义分析Skill的作者方法论旁证，但后记属于作者对全书方法的回顾，不等于任何单章都已完成原文核验，也不足以单独创建新Skill。
+
+Mishliborsky同一论文注释51、53、54分别引述后记p.287及p.291：前者说明“发现/进步”的对象理由与方法理由；后者承认希腊人尚未形成“意志”观念，同时强调希腊人辨识了精神作为认识、感受和个人行动之源的基本功能。将p.290的语义史命题与这些引文合看，可确认斯内尔的自我说明至少包含三层：文本可证的语义变化、知识增长的历史解释，以及对希腊思想遗产的价值判断。三者不能互相替代。
+
+### 当前证据状态
+
+- 后记p.287、p.290、p.291均已有二级研究中的德文逐字引文和明确页码。
+- Mishliborsky 2019年论文参考文献明确著录“Nachwort 1974”，页码pp.283–291。
+- 尚未取得1974年后记完整原文，故不能据上述引文推断后记其他段落的完整论证。
+- 不新增Skill；将本节作为作者方法论自述的补证，并与第81节合并理解。
+
+来源：Noga Mishliborsky, “L’agir, l’agent, l’action : Bruno Snell et Jean-Pierre Vernant,” *Cahiers « Mondes anciens »* 12 (2019), notes 6, 51, 53–54 and bibliography; Bruno Snell, “Nachwort 1974,” in *Die Entdeckung des Geistes*, pp.283–291, cited verbatim by Mishliborsky.
