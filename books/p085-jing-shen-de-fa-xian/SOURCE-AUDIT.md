@@ -1918,3 +1918,55 @@ Liebermann认为，《伊利亚特》以当下性和英雄事件为中心；《�
 - 以上证据深化第九章批评性核验，不提升Snell原文证据等级，不新增Skill。
 
 来源：Wolf-Lüder Liebermann, “Entwicklung und Fortschritt? Zu Grundkategorien antiken Denkens,” Propylaeum-DOK (2025; revised version of a 1984 University of Bielefeld lecture), pp.6–12, DOI 10.11588/propylaeumdok.00006852; Bruno Snell, *Die Entdeckung des Geistes*, 3rd ed. (1955), pp.203–217, esp. pp.207–208ff., as quoted/discussed by Liebermann.
+
+
+
+## 87. 1974年后记的论证结构补证：语言、艺术史与文本解释的层级
+
+本节依据Noga Mishliborsky 2024年专著 *L’agir en Grèce ancienne* 第2章相关部分（纸本页码约186–197；Heidelberg University Publishing开放获取版）对Snell《精神的发现》1974年后记的逐页引文进行补证。该研究不仅引用后记p.290–291，还明确定位p.284、p.286，并区分Snell后记与其1932年演讲中的方法论表述。它提供的是二级研究所保存的作者原文引文，不等于后记全文已取得。
+
+### 1. p.284：词义变化与艺术风格变化的平行关系
+
+Mishliborsky引述Snell后记p.284，指出词义变化作为一种“匿名的精神史”（anonyme Geistesgeschichte）与造型艺术的风格变化平行。Snell回顾，艺术史的阶段划分曾促使古典语文学家尝试理解文学和其他文化领域是否也呈现相应的时代变化。
+
+这说明Snell并非只把词汇史当作孤立的词典研究，而是将词义变化放在更广阔的文化历史比较中。但“平行”不等于两种媒介具有相同的变化机制，也不意味着艺术风格能够直接证明思想内容发生了相同变化。
+
+### 2. p.286：艺术史解释与语言文本解释的分工
+
+Mishliborsky直接引述Snell后记p.286：“über Inhalt und Bedeutung des Kunst- und Literaturwerks nichts lehrt”（关于艺术作品和文学作品的内容与意义，并不能由风格史本身教给我们）。她据此指出，Snell认为造型艺术的变化主要属于风格变化；若要说明理性认识的发展，关键证据仍须从语言中寻找。
+
+同页另一条直接引文是：“Was einzelne Personen für die ›Entdeckung des Geistes‹ gewirkt haben, lernen wir nur durch Text-Interpretation”（个别人物对“精神的发现”作出了什么贡献，只能通过文本解释来认识）。这句话把作者的历史判断明确系于文本解释，反对仅凭艺术风格或宏观时代标签推断个人思想贡献。
+
+### 3. p.290–291：语义史方法的经验性前提
+
+此前第85节已记录后记p.290关于词义发展揭示思想变化的句子。本轮取得其完整上下文的二级引文：Snell强调，必须冷静观察事实，注意同一词在不同语境中可能具有不同意义；只有提出精确问题，才可能对思想变化和新知识的出现作出可靠贡献。
+
+这一表述限定了语义史推理的步骤：
+
+1. 先观察具体语境中的实际用法；
+2. 区分同一词在不同语境中的意义；
+3. 追踪词义变化的时间和文本分布；
+4. 再提出它可能对应的思想变化或新知识；
+5. 对解释结论保持证据比例，不把词义变化直接等同于概念已经完整形成。
+
+### 4. 与Snell 1932年演讲中的解释学主张分层
+
+Mishliborsky还引用Snell 1932年演讲《Klassische Philologie im Deutschland der zwanziger Jahre》（后来收入 *Der Weg zum Denken und zur Wahrheit*，p.109），其中Snell将古典学的目标表述为解释：材料搜集只是准备，解释才是科学研究的目标；解释从词和句子的阐释，推进到对单篇作品、整个人以及可能的“时代精神”的理解。
+
+这段话不是1974年后记原文，不能并入后记页码。它是Snell另一篇独立演讲中的方法论自述。Mishliborsky将其概括为从词语、句子到作品和人的“深层解释学”，属于研究者的概念化表达；作者原文与二级概括必须分开引用。
+
+### 5. 对现有Skill体系的影响
+
+- 现有语义分析、文本解释相关作者方法Skill，可将本节视为更强的作者方法论旁证：词义分析必须以语境事实为起点，并以文本解释为依据。
+- 不能将“从词到人”的完整层级直接归为后记提出的新流程；它来自Snell 1932年演讲，且“深层解释学”是Mishliborsky的概括。
+- 不新增Skill，不把这一组自述拆成多张方法卡。
+- 仍须警惕Snell的理性进步叙事：语言材料能够显示某些概念变化，并不自动证明希腊思想整体沿单一方向线性进步。
+
+### 6. 证据状态
+
+- 后记p.284、p.286、p.290–291已有Mishliborsky 2024年专著中的德文逐字引文和页码定位。
+- Snell 1932年演讲p.109有独立的作者原文引文，但不是后记文本。
+- 1974年后记pp.283–291完整原文仍未取得；以上属于有明确页码的二级直接引文，不得标记为后记全文核验。
+- 本节补充第85节，不改变P085未结案状态。
+
+来源：Noga Mishliborsky, *L’agir en Grèce ancienne: Une étude de cas franco-allemande sur Bruno Snell et Jean-Pierre Vernant* (Heidelberg: Heidelberg University Publishing, 2024), pp.186–197, esp. pp.187–188, 196–197; Bruno Snell, “Nachwort 1974,” in *Die Entdeckung des Geistes*, pp.283–291, cited verbatim by Mishliborsky; Snell, “Klassische Philologie im Deutschland der zwanziger Jahre,” in *Der Weg zum Denken und zur Wahrheit*, p.109.
