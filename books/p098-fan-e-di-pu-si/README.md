@@ -10,3 +10,16 @@
 - 当前状态：已完成第一轮原文扩展核验和有效卡压缩重构；尚未完成全书审计，不能结案。
 
 详见 [原著核验与Skill审计](SOURCE-AUDIT.md)、[原文核验记录](EXCERPT-REVIEW.md)、[原著获取路径](SOURCE-ACCESS.md) 和 [移出记录](RETIRED-SKILLS.md)。
+
+## 海外原著获取线索（2026-12-31）
+
+已扩展检索日本以外的馆藏，不再将日本图书馆作为唯一获取路径：
+
+- **优先数字路线：** Open Library列有1975年法语增订版，并提供Borrow入口；尚未登录或确认实际借阅权限。
+- **美国：** Indiana University Bloomington馆藏记录显示法语增订版一册Available。
+- **比利时：** 布鲁塞尔公共图书馆网络显示Ixelles馆一册Available。
+- **法国/瑞士：** Bibliothèque Sigmund Freud网络列有巴黎、日内瓦、里昂、Saint-Étienne多册馆藏，其中多册显示可借。
+- **突尼斯：** Institut de Recherche sur le Maghreb Contemporain列有法语增订版馆藏，状态Available。
+- WorldCat及法国国家图书馆目录用于交叉确认版本身份。
+
+海外实体馆藏的本地可借状态不等于允许跨境借阅或向日本邮寄。当前尚未实际借到完整法语原文，P098继续保持未结案。各馆入口、版本辨别与限制详见 [原著获取路径第11节](SOURCE-ACCESS.md)。
