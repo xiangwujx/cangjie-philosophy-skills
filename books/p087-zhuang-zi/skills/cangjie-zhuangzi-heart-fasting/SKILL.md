@@ -4,6 +4,7 @@ description: |
   当你要进入高风险沟通、处理强势对象或作出重大判断，却发现自己被成见、名利心和对抗情绪牵引时使用：先安顿自身，再练习不以既定意见占据注意力，以开放、可回应的状态听取现实情势，最后决定是否行动以及何时停止。判据是「自我安顿＋虚己听取＋情势判断＋行动边界」。适用于艰难沟通、处身复杂关系和重要决策。不适用于违法要求、即时危险或必须直接申诉的情形。英文触发： empty the fixed self before responding.
 source_book: 传世本《庄子》（以郭庆藩《庄子集释》为参照）
 source_chapter: 《人间世》（内篇第四）
+evidence_level: key_passages_crosschecked_ctext_wikisource
 method_origin: project_level_tool_from_primary_text_operationalization
 text_layer: inner
 method_origin: project_level_tool_from_primary_text_operationalization
