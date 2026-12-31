@@ -6,7 +6,7 @@ source_book: 项目级批判工具；以Nietzsche《Zur Genealogie der Moral》�
 source_chapter: Vorrede §§5–6; Erste Abhandlung; Dritte Abhandlung
 method_origin: project_level_tool_from_genealogical_method
 tags: [nietzsche, critique, power, cangjie]
-related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-meaning-supply-check, cangjie-nietzsche-value-grammar]
+related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-genealogy-meaning-supply-check, cangjie-nietzsche-value-grammar]
 ---
 
 # 查账：这套价值说法让谁受益、谁付账
