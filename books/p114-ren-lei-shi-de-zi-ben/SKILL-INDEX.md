@@ -24,5 +24,6 @@
 - 2020年日文数字版存在正规购买渠道；已取得集英社官方试读PDF，覆盖前言、第1章开头节选和完整目录。
 - 现有12张Skill已完成首轮来源归属修订，区分作者论点与项目操作化。
 - 作者2021年讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）已作为辅助一手来源加入相关Skill卡；它不计入2020年书籍正文，也不替代目标底本。
+- CiNii Books/NACSIS-CAT列出约540所日本大学图书馆馆藏，可继续追踪馆际互借或阅览；海外日文原版馆藏尚未确认。
 - 第2—8章连续正文尚未取得，仍未完成全书日文原著论证核验；当前标记为受限推进中。
 - 详见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md) 与 [来源归属审计](audits/12-skill-source-attribution-audit.md)。
