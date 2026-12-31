@@ -15,7 +15,7 @@
 
 原文入口：
 - 1959 Methuen版书目/扫描记录：https://archive.org/details/individualsessay0000stra
-- Routledge 2002重印预览（保留1959年原著文本）：https://www.routledge.com/Individuals-An-Essay-in-Descriptive-Metaphysics/Strawson/p/book/978041528 ಪರಿಶ
+- Routledge 2002重印预览（保留1959年原著文本）：https://api.pageplace.de/preview/DT0400.9781134941544_A24419136/preview-9781134941544_A24419136.pdf
 
 ## 2. 原著目录与论证结构
 
