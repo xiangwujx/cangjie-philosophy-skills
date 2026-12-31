@@ -6,7 +6,7 @@ source_analysis: 旧中文解析稿《布鲁诺·斯内尔〈精神的发现〉�
 method_origin: project_level_tool_from_secondary_analysis
 source_analysis_section: 7.1 二；5.2 第3步；6.3
 tags: [snell, evidence, cangjie]
-related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit]
+related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-discovery-teleology-audit, cangjie-snell-reconstruct-intellectual-discovery]
 ---
 
 # 千分之一的材料，能代表全体吗
@@ -15,7 +15,7 @@ related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-
 
 本卡的触发条件、操作步骤和批判程序来自旧中文解析稿对斯内尔论证的二阶分析或项目级扩展。它可用于审查类似研究，但不能归称为斯内尔本人在《精神的发现》中提出的方法；下列关于原著的概括也应视为解析稿的解释，除非另有原文证据。
 
-古代留存下来的几乎全是精英文学与哲学文本；农民、妇女、工匠如何理解「自我」我们一无所知，而他们占人口的绝大多数——用荷马与柏拉图推断「希腊人」，是以千分之一推断全体（7.1 二）。
+古代留存下来的几乎全是精英文学与哲学文本；农民、妇女、工匠如何理解「自我」往往缺少直接记录——用荷马与柏拉图推断「希腊人」，可能以极少数精英文本代表整体（7.1 二）。此外，Mishliborsky 2024年对斯内尔《理论与实践》的研究指出，斯内尔关于印度和中国理论/实践关系的比较，部分依据其导师Georg Misch的二手信息，而非作者直接阅读相关原典。跨文明比较尤其需要审查研究者是否直接掌握比较双方的原始材料。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -36,9 +36,10 @@ related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-
 1. 写下要推的总体
 2. 列材料来源与覆盖人数（估比例）
 3. 标被静默的群体（谁没留下话）
-4. 找一条能触及沉默群体的旁证（统计、器物、口述）
-5. 把结论限定在材料范围内
-6. 写补充调查建议
+4. 核验研究者对各组材料的直接接触程度：原始文本、可靠译本、二手转引、口述转述应分别标明；跨文化比较要检查双方材料是否存在证据等级不对称。
+5. 找一条能触及沉默群体或弥补材料不对称的旁证（统计、器物、口述、独立原典研究）。
+6. 把结论限定在材料范围内，并降低二手证据支持的比较结论强度。
+7. 写补充调查建议
 
 **预期产出**：总体、覆盖率、沉默群体、旁证、限定结论、补充建议。
 
@@ -57,8 +58,8 @@ related_skills: [cangjie-snell-discovery-word-absence-five-check, cangjie-snell-
 ## 相关 Skills
 
 - `cangjie-snell-discovery-word-absence-five-check`
-- `cangjie-snell-discovery-word-absence-five-check`
 - `cangjie-snell-discovery-teleology-audit`
+- `cangjie-snell-reconstruct-intellectual-discovery`
 
 ## 审计信息
 
