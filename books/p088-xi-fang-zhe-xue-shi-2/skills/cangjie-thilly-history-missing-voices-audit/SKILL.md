@@ -5,7 +5,7 @@ description: |
 source_book: 弗兰克·梯利《西方哲学史》
 source_chapter: 五·5.3 最脆弱；七·7.1；七·7.3
 tags: [thilly, critique, cangjie]
-related_skills: [cangjie-thilly-history-understand-not-endorse, cangjie-thilly-history-two-narrators-compare, cangjie-thilly-history-map-not-judge]
+related_skills: [cangjie-thilly-history-map-not-judge, cangjie-thilly-history-two-narrators-compare, cangjie-thilly-history-map-not-judge]
 ---
 
 # 以缺席为线索：谁不在场，为什么
@@ -53,7 +53,7 @@ related_skills: [cangjie-thilly-history-understand-not-endorse, cangjie-thilly-h
 
 ## 相关 Skills
 
-- `cangjie-thilly-history-understand-not-endorse`
+- `cangjie-thilly-history-map-not-judge`
 - `cangjie-thilly-history-two-narrators-compare`
 - `cangjie-thilly-history-map-not-judge`
 
