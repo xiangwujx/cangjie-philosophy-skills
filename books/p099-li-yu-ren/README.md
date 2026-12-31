@@ -1,10 +1,11 @@
-# 德里克·帕菲特《理与人》 · 仓颉 Skill 项目
+# Derek Parfit *Reasons and Persons* · 仓颉 Skill 项目
 
-- 源稿：`德里克·帕菲特《理与人》Y.md`（名著简牍 · 哲学卷）
-- 编号：`p099`
-- 卡片：12 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 原著全文：已取得1984年英文版可读PDF/OCR工作文本，见 [获取记录](SOURCE-ACCESS.md)。
-- 原著审计：已完成全书结构核对及12张现有卡的第一轮来源风险筛查，见 [审计记录](SOURCE-AUDIT.md)。
-- 当前状态：原著对照重蒸馏进行中，12张旧卡尚未验收，不应直接作为最终作者方法库调用。
-- 初次蒸馏日期：2026-12-23
+- 原著：Derek Parfit, *Reasons and Persons*, Clarendon Press, Oxford, 1984。
+- 编号：P099。
+- 原著全文：已取得可连续阅读的英文PDF/OCR工作文本；版本身份与文本范围见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)。
+- 原著审计：已完成全书结构核对、12张旧卡的逐卡初审，并按原著重写方法卡；见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)。
+- 当前作者方法 Skills：9张，见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+- 项目级研究工具：2项，单独保存在 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)，不计入作者方法 Skill 数。
+- 初次蒸馏：2026-12-23。
+- 本轮重蒸馏：2026-12-31。
+- 状态：原著全文已取得；第一轮重写已回写GitHub，仍待最终逻辑验收与全书覆盖检查。
