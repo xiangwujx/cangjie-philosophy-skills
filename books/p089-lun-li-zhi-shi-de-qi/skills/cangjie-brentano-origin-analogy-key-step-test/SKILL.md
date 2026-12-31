@@ -5,6 +5,8 @@ description: |
 source_book: 项目级论证审查工具；以Brentano《Vom Ursprung sittlicher Erkenntnis》为分析对象
 source_chapter: Vortrag §§21–23
 method_origin: project_level_argument_audit
+evidence_level: project_level_tool_from_primary_text_analysis
+text_layer: project_tool
 tags: [brentano, analogy, argument-analysis, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-definition-counterexample-audit, cangjie-brentano-origin-author-versus-analyst]
 ---
