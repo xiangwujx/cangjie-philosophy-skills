@@ -492,3 +492,35 @@ Toby Ord, *The Precipice: Existential Risk and the Future of Humanity*.
 - Google Books不同地区版书目仍显示Limited preview或No preview，未发现可稳定读取的Chapter 2正文预览。
 - 搜索结果中出现Studylib及Are.na等第三方完整文本/附件线索，授权来源无法核实，继续排除，不作为本项目底本。
 - 因此，Chapter 2–8仍没有新增可确认授权的连续原著正文。对这些章节的工作仍限于页码定位、作者本人同期访谈、正式论文和可核实的短引文；不得将这些材料混同为原著。
+
+
+### 12. 新增：可定位Chapter 2的学术书评页码引文与作者公开演讲文本
+
+#### 12.1 Wiley期刊书评
+
+- 书评：*The Precipice: Existential Risk and the Future of Humanity*，刊于 *Population and Development Review*。
+- 页面：https://onlinelibrary.wiley.com/doi/10.1111/padr.12423
+- DOI：https://doi.org/10.1111/padr.12423
+- 可读内容明确引用原著p.58关于人类用于冰淇淋的支出超过用于防止技术毁灭人类的支出，并引用原著pp.190–191关于达到存在性安全后人类得以思考未来潜力的文字。
+- 证据等级：正式学术书评对原著的短引文和评述，不是原著正文。p.58位于Chapter 2后段；作者官方课程大纲将pp.57–64列入风险忽视/方法论相关阅读范围，可作为该段的定位锚点。
+
+#### 12.2 作者本人公开演讲：Fireside Chat and Q&A
+
+- EA Forum记录：https://forum.effectivealtruism.org/posts/QHxjRx8zpq/L4xxsXT/fireside-chat-q-and-a-with-toby-ord
+- 这是Toby Ord本人关于《The Precipice》的公开演讲和问答记录，讨论自然风险、当代人为风险、新兴风险、风险比较、存在性安全和人类宏观战略。
+- 演讲中作者解释三阶段宏观战略：先达到存在性安全，再进行Long Reflection，最后实现人类潜力；存在性安全要求风险保持低位，并建立使其长期维持低位的规范和制度。
+- 另有一份EA Forum转录明确标注“Chapter 2”相关阅读主题：https://forum.effectivealtruism.org/posts/QiNsMLXDtsDfkgFAq/the-precipice-to-read-chapter-2
+- 两份材料均为作者本人演讲/问答转录，不是书中Chapter 2逐字正文。可用于核验作者同期公开阐释，不能替代原著页码和上下文。
+
+#### 12.3 Chapter 2当前可核验锚点
+
+- pp.35–42：存在性风险定义、类别与其区别于一般风险的理由；目前有作者官方Syllabus页码索引和外部学术研究对p.36–37的短引文/转述，但未取得连续正文。
+- pp.42–57：存在性风险的伦理重要性、非结果论理由及时间贴现；目前有作者官方Syllabus页码索引，未取得连续正文。
+- pp.57–64：风险忽视、政治注意力与方法论；目前有Wiley学术书评引用p.58，另有作者演讲转录解释治理与公共注意力；未取得连续正文。
+- 这些材料可将第二章核验拆成三个具体待查区段，仍不足以重建第二章全部论证。
+
+### 13. 本轮检索结论更新
+
+- 新增一份正式学术书评中的原著页码短引文（p.58、pp.190–191），以及作者本人关于宏观战略和存在性安全的演讲问答转录。
+- 这些材料增加了第二章后段与第七/八章部分论点的定位能力，但没有新增可确认授权的连续原著正文。
+- 对Chapter 2–8的完整原著审计边界不变：尚未取得连续正文；引用、访谈、演讲、书评和教学大纲必须分层标注。
