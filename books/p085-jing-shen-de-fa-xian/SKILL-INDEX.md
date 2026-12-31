@@ -287,9 +287,9 @@ Mishliborsky 2024年专著新增多处可定位的Snell德文引文：后记p.28
 新增版本路径：Snell章节于1966年重印于Ernst Heitsch编 *Hesiod*, Wege der Forschung 44, pp.708–725。Liebermann 1981年论文定位Snell p.712（对应1955年第三版p.69）；Drewermann 2015年著作引用重印本pp.714–715，转引Snell关于赫西俄德将神祇从人们经验神祇的具体情境中抽离、神话性因素有所退隐的判断。这为第三章提供了一个内容线索，但仍属二级直接引文；1966年重印本连续正文尚未取得，不能升级原文证据等级，不新增Skill。详见SOURCE-AUDIT第88节。
 
 
-## 第三章《赫西俄德的神祇世界》：1966年重印本末尾页码补证
+## 第三章《赫西俄德的神祇世界》：1966年重印本末尾页码补证（已校正）
 
-Liebermann 1981年论文脚注89进一步将Snell 1955年第三版pp.81–82精确对应到Heitsch 1966年重印本pp.724–725；所引论题是《神谱》中“善的争竞”的先声及涅瑞伊得斯Euneike。Google Books确认该725页文集已于2008年数字化，但目标页仍不可访问。该证据只提供精确追踪线索，不构成Snell原文核验；18张Skill不变。详见SOURCE-AUDIT第89节。
+Liebermann 1981年论文脚注40将Snell 1955年第三版p.69对应到Heitsch 1966年重印本p.712，论题是《神谱》中“善的争竞”的先声及涅瑞伊得斯Euneike；脚注89则将Snell 1955年版pp.81以下对应到重印本pp.724–725，论题是希腊抒情诗发展及贵族价值规范的历史变化。两处页码定位均属二级文献证据，不能替代Snell原文。详见SOURCE-AUDIT第89节。
 
 
 ## 第九章原始论文《Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen》：数字化记录补证
