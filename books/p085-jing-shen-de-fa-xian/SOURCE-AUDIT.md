@@ -1034,3 +1034,25 @@ Omar D. Álvarez Salas, “Sabiduría divina vs. conocimiento humano en Hesíodo
 这是可从本章实际论证中归纳出的作者研究路径；本轮不为其另建Skill，以免数量扩张。现有Skill体系中的负面证据审查卡则可用本章导言的作者自述进一步校准，见第64节。
 
 来源：Bruno Snell, The Discovery of the Mind: The Greek Origins of European Thought, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), translator’s note p.v; ch.7, “Human Knowledge and Divine Knowledge Among the Early Greeks,” pp.136–152; Internet Archive item discoveryofmindg00sneluoft, full OCR text. German later-edition mapping: Die Entdeckung des Geistes, 4th ed. (1975), ch. VIII, pp.127–138; 9th ed. (2011), same chapter placement. The English manuscript translation and later German text have not yet been collated line by line.
+
+
+## 64. 《导言》对沉默证据的作者自述：适用条件、结构和风险
+
+1953年英译本《导言》pp.ix–x直接说明斯内尔为何认为可以在荷马研究中使用ex silentio：
+- 荷马史诗篇幅足够长，研究者在必要时可以从“某些内容没有出现”提出推断；
+- 若现代读者按自身概念预期某种表达理应出现，而荷马文本中却没有，缺席才成为可讨论的证据；
+- 若存在多个同类缺口，推论强度提高；
+- 有时缺口还会与若干正面现象相互补充，构成一致的模式，而不是孤立的空白。
+
+同一段落之后，斯内尔进一步说明：他并非主张荷马人物没有喜悦、反思等能力，而是认为这些活动尚未被理解为“心灵/理智的活动”；研究者必须区分现代术语指称的现象与古代人如何理解、组织该现象。其方法目标是追问每个历史时期的希腊人对自身知道什么、尚不知道什么，并通过长期比较辨认心理活动的基本事实。
+
+### 对现有项目级负面证据工具的影响
+
+cangjie-snell-discovery-word-absence-five-check仍然是项目级批判工具，不是斯内尔提出的现成五步流程；但其证据结构现在可以同时依据：
+1. 斯内尔1953年《导言》pp.ix–x的作者自述：长篇语料、预期缺口、多个同类缺口、正面现象与缺口构成一致模式；
+2. Crofts 2022, pp.44–50对斯内尔负面推论的批判性重建；
+3. 后续研究者对荷马主体性、心理能力与词汇缺席之间关系的争论。
+
+必须区分两个问题：斯内尔是否清楚说明了自己使用沉默证据的条件；他在每个具体案例中是否充分满足这些条件。前者已由原文确认，后者仍须逐章审查。即使满足多个缺口条件，也只能提高某种概念组织尚未形成的可能性，不能直接证明相应经验、能力或行动不存在。
+
+来源：Bruno Snell, The Discovery of the Mind, trans. T. G. Rosenmeyer (Oxford: Basil Blackwell, 1953), Introduction, pp.ix–x; Internet Archive full OCR, item discoveryofmindg00sneluoft; Joshua Crofts, Mind, Emotion, and Responsibility (PhD thesis, University of St Andrews, 2022), pp.44–50.
