@@ -5,6 +5,8 @@ description: |
 source_book: 项目级制度分析工具；以Brentano《Vom Ursprung sittlicher Erkenntnis》为理论参照
 source_chapter: Vortrag §§35–47
 method_origin: project_level_tool_from_brentano_theory
+evidence_level: project_level_tool_from_primary_text_analysis
+text_layer: project_tool
 tags: [brentano, natural-sanction, institutions, cangjie]
 related_skills: [cangjie-brentano-descriptive-ethical-psychology, cangjie-brentano-origin-whole-over-parts-caution, cangjie-brentano-origin-author-versus-analyst]
 ---
