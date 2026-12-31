@@ -129,7 +129,7 @@ https://www.tokyoapp.metro.tokyo.lg.jp/faq?id=2011
 - 出版社：集英社
 - 丛书：集英社新書1035
 - 年份：2020
-- ISBN：978-4-08-721-135-1
+- ISBN：978-4-08-721135-1
 - CiNii Books NCID：BC02679142
 - 柏林国家图书馆馆藏线索：5 A 261426 20刷
 
