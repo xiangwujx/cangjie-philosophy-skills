@@ -1,66 +1,55 @@
 ---
 name: cangjie-nagel-analytic-human-life-situation-enters-judgment
 description: |
-  当你（或他人）对某个议题格外敏感或格外回避时使用：查处境——写清自己与这议题的实际关系（经历、岗位、利害、年龄），再问这关系可能让你看重或看不见什么；判据是「处境清单＋可能偏向」。适用于自评、评审避嫌、调研设计、团队决策。不适用于法定回避与利益冲突申报（按制度）。英文触发： where you stand shapes what you see.
-source_book: 托马斯·内格尔《分析哲学与人类生活》
-source_chapter: 一（三）人生层；一（四）深层姿态
-tags: [nagel, reflection, cangjie]
-related_skills: [cangjie-nagel-analytic-human-life-institutions-over-virtue, cangjie-nagel-analytic-human-life-admit-conceptual-gap, cangjie-nagel-analytic-human-life-extract-position]
+  需要兼顾个人处境与普遍判断时使用：先识别个人视角中的目标、计划、关系和依恋，再提出客观理由，检查两种视角如何相互限制和修正。适用于伦理判断、公共政策和个人决策；不替代法定利益冲突申报或回避制度。
+source_book: Thomas Nagel, Analytic Philosophy and Human Life
+source_chapter: 第1章 Analytic Philosophy and Human Life, pp.6–7
+provenance: author_argument_plus_project_transfer
+tags: [nagel, perspective, ethics, project_transfer, cangjie]
+related_skills: [cangjie-nagel-analytic-human-life-institutions-over-virtue, cangjie-nagel-analytic-human-life-admit-conceptual-gap]
 ---
 
-# 你站在哪儿，会影响你看出什么
+# 在个人视角与客观视角之间建立判断
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-本书后半的悼文写于同辈相继离世之时，死亡不只是论题，也是处境——作家与题目之间不是中立关系（一（三）人生层）。
+**原著论证依据**：第1章讨论伦理学、形而上学和认识论中的个人视角与客观视角。客观视角可以提供普遍理由，但不能完全取代个人视角；个人生活中的目标、计划、需要和依恋也构成判断必须面对的内容。哲学任务之一是理解这两种视角如何相互关联和整合（pp.6–7）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：列出个人经历、岗位、利益关系并邀请外部反例，是本项目把视角问题转化为决策反思的工具。年龄清单及利益冲突审查并非Nagel提出的方法。
 
-## I — 方法论骨架
+## I — 方法骨架
 
-你最在意的那个题，往往也是你站得最近的那个位。
+既不把个人立场伪装成普遍真理，也不因存在个人立场就放弃客观判断；应明确两种视角，并说明如何整合。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把「人生层」列为三重写作处境之一（一（三））。
+Nagel以个人目标、计划、需要和依恋为例，讨论客观视角如何面对个人生活的特殊性，以及普遍道德理由如何与个人视角并存（第1章，pp.6–7）。
 
 ## A2 — 触发场景
 
-家里有过病人，对医疗议题格外激烈；分管某项工作，看材料只盯那一块。
+个人或组织需要作出涉及自身利益的判断；讨论中一方只强调普遍规则，另一方只强调个人处境。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下议题
-2. 列自己与它的关系（三条）
-3. 问：这关系让我更看重什么
-4. 问：可能让我看不见什么
-5. 请一位关系较远的人提反例
-6. 在结论中标注处境影响
+1. 写出需要判断的问题和受影响者。
+2. 描述个人视角中的目标、计划、关系、需要和依恋。
+3. 提出不依赖个人特殊身份也能成立的客观理由。
+4. 检查客观理由是否忽略了真实的个人责任或生活条件。
+5. 检查个人理由是否能向其他受影响者作出合理说明。
+6. 写出两种视角的冲突、相互限制和暂定整合方式。
 
-**预期产出**：议题、处境清单、偏向判断、盲区、反例、标注。
-
-**判停条件**：法定回避与利益冲突申报，按制度与程序办。
+**预期产出**：个人视角说明、客观理由、冲突点、整合判断及其限制。
 
 ## B — 边界
 
-处境不取消判断：解析稿指出这是处境而非借口；故本卡要求标注而非撤回（一（三））。
-
-### 使用纪律
-
-- R 段为解析稿对 一（三） 的转述。
-- 须列处境。
-- 须标盲区。
-
-## 相关 Skills
-
-- `cangjie-nagel-analytic-human-life-institutions-over-virtue`
-- `cangjie-nagel-analytic-human-life-admit-conceptual-gap`
-- `cangjie-nagel-analytic-human-life-extract-position`
+- 个人处境影响判断，不意味着判断必然有偏见。
+- 客观视角也不等于忽略个人关系和特殊责任。
+- 项目中的岗位、利害和经历清单只是辅助工具，不能替代规范论证。
+- 本卡的六步流程属于项目操作化；作者原著提供的是视角关系的哲学结构。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《分析哲学与人类生活》（解析稿：托马斯·内格尔《分析哲学与人类生活》SY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Thomas Nagel, *Analytic Philosophy and Human Life*, ch.1, pp.6–7。
+- OUP章节页：https://academic.oup.com/book/46791/chapter-abstract/413411323
+- 归属：作者哲学论证＋项目反思流程。
+- 修订日期：2026-12-31。
