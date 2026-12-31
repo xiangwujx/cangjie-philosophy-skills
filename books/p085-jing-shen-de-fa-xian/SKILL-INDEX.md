@@ -261,3 +261,9 @@ Harbsmeier 2013年pp.85–106直接引用Snell 1955年第三版第十三章pp.32
 ## 第十三章《道路的象征》新增二级研究引文定位（不升级为整章核验）
 
 Udo Friedrich 2025年论文“Der Lebensweg: Historische Semantiken einer diagrammatischen Metapher”脚注21引用Snell第九版第十三章pp.219–230，并在正文/注释中定位Snell pp.220、225、226–227：赫拉克勒斯、帕里斯与《Krisis》的正确/错误选择图式；悲剧对岔路口规范功能的压力测试；斐德拉、美狄亚的两难处境及其对方向性模型的限制。1955年第三版对应页码为pp.320–332。当前仍为二级研究引文及概述，未取得Snell整章，不提升为作者全文证据，不新增Skill。详见SOURCE-AUDIT第84节。
+
+
+
+## 1974年后记p.290：语义变化与思想史证据
+
+Mishliborsky 2019年论文注释6逐字引述Snell后记p.290：“Die Entwicklung von Wortbedeutungen Aufschluss geben kann über Wandlungen des Denkens”（词义的发展能够为思想的变化提供线索）。该句与后记p.287关于以精细文本证据追踪知识增长的自述相互补充，可作为现有语义分析Skill的方法论旁证。它不意味着词义变化可自动证明思想进步，也不替代各章节原文核验；后记全文仍未取得。不新增Skill，详见SOURCE-AUDIT第85节。
