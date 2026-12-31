@@ -170,3 +170,53 @@ P109身份、版本、出版信息及全书结构已由Oxford University Press�
 - 已取得出版社版权文本的合法分销商样读PDF，完整核验第一章pp.1–8，并可读取第二章开篇的一部分。
 - 已找到第一章2008年Balzan作者全文；NYU官方CV确认2009年期刊发表记录。
 - 2023年样读PDF、2008年Balzan全文及2009年期刊版应分开记录，不能把旧版未经比对视为2023年文本的完全替代。
+
+
+## 七、现有Skill相关篇章的早期正式版本追踪（首轮）
+
+### 7.1 第7章：Peter Singer and You（pp.61–76）
+
+- 2023年书内Acknowledgments确认早期版本发表于 *The New York Review of Books*, 2010-03-25。
+- 早期文章标题： “What Peter Singer Wants of You”。
+- NYU官方CV确认Nagel的书评条目及刊载日期；South African Journal of Philosophy 2010年论文也以该文作为直接讨论对象，并给出原始NYRB文章链接。
+- 线索：
+  - NYRB原文入口：https://www.nybooks.com/articles/2010/03/25/what-peter-singer-wants-of-you/
+  - 二手学术讨论：https://www.researchgate.net/publication/44858896_Singer_Revisited_Cosmopolitanism_Global_Poverty_and_Our_Ethical_Requirements
+- 本轮未取得NYRB全文的可确认公开读取权限；可用论文中的引用定位Nagel对Singer的批评，但不能替代全文或2023版。
+
+### 7.2 第8章：Effective Altruism（pp.77–85）
+
+- 2023年书内Acknowledgments确认早期版本发表于 *Times Literary Supplement*, 2015-11-20。
+- 2015年Effective Altruism Newsletter确认Nagel在该期TLS评论了两本EA代表作，并摘引其对EA公共价值的肯定。
+- 线索：https://www.effectivealtruism.org/articles/ea-newsletter-november-2015-2
+- 本轮未取得TLS原文全文；新闻简报是二手报道，不能代替原文。
+
+### 7.3 第12章：Law, Morality, and Truth（pp.121–131）
+
+- 2023年书内Acknowledgments确认早期版本发表于 *The New York Review of Books*, 2013-11-21。
+- Oxford Academic章节摘要明确该篇讨论Ronald Dworkin的客观价值、法律与道德真理、解释与价值判断、尊严、平等和个人责任。
+- NYU官方CV确认相应评论对象是Stephen Guest, *Ronald Dworkin*，NYRB 2013-11-21。
+- 本轮未取得NYRB原文全文；保留出版社章节摘要和作者书目记录，后续继续寻找原文。
+
+### 7.4 第16章：The Cortex and the Trolley Problem（pp.167–177）
+
+- 2023年书内Acknowledgments确认早期版本发表于 *The New Republic*, 2013-11-11。
+- NYU官方CV显示同日Nagel评论Joshua Greene, *Moral Tribes: Emotion, Reason, and the Gap between Us and Them*。
+- Oxford Academic章节摘要确认本章审查Greene的心理实验、脑活动观察、进化理论、道德直觉及功利主义“metamorality”方案。
+- 本轮未取得New Republic原文全文。
+
+### 7.5 第一章的实质核验进展
+
+- 第一章现已具备：OUP版权样读PDF（2023版pp.1–8）+ Balzan基金会作者本人2008年演讲全文 + NYU官方CV确认的2009年期刊发表记录。
+- 可以将第一章列为“英文原著正文已取得并完成基础结构核验”，但2008、2009、2023三个版本仍需逐段校勘后，才能标记版本一致。
+- 其余章节现阶段主要是正式发表出处、出版社摘要和二手评论线索，不标为已取得原著全文。
+
+## 八、后续检索优先级
+
+基于P109现有12张Skill与章节关联，后续优先：
+1. 第7、8章：Singer与Effective Altruism，早期刊物分别为NYRB、TLS。
+2. 第12章：Law, Morality, and Truth，NYRB 2013。
+3. 第14章：Scanlon on the Reality of Reasons，NYRB 2014。
+4. 第15、16、17、18章：Kahneman、Greene、Modular Morality、Fictions and Ideals。
+5. 第19、21章：The Core of Mind and Cosmos、Is Metaphysics Possible?
+- 检索到的早期文章必须与OUP 2023样读/章节摘要比对；文章标题相同不等于文本完全相同。
