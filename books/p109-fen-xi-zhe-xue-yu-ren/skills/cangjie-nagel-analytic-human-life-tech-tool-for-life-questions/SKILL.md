@@ -1,66 +1,55 @@
 ---
 name: cangjie-nagel-analytic-human-life-tech-tool-for-life-questions
 description: |
-  当你的专业方法被说成「只管技术、不管人事」，而实际问题正需要它时使用：做迁移——把专业里的核心区分（定义、反例、条件）搬到生活议题上，用一次具体问题试；判据是「一个区分＋一次迁移＋效果」。适用于跨专业沟通、把研究用于实务、教学、咨询。不适用于专业方法不适用的事项（须换方法）。英文触发： technical tools for human questions.
-source_book: 托马斯·内格尔《分析哲学与人类生活》
-source_chapter: 一（二）双重身份；二（二）
-tags: [nagel, transfer, cangjie]
-related_skills: [cangjie-nagel-analytic-human-life-admit-conceptual-gap, cangjie-nagel-analytic-human-life-review-five-steps, cangjie-nagel-analytic-human-life-clarity-not-simplify]
+  将专业分析工具用于人生、伦理、政治或公共议题时使用：先说明工具原本处理什么问题，再判断其核心概念和推理方式是否适用于新领域，最后检验迁移后的解释收益和失真风险。适用于跨学科研究和公共问题分析；不适用于专业方法与目标问题无关的场景。
+source_book: Thomas Nagel, Analytic Philosophy and Human Life
+source_chapter: 第1章 Analytic Philosophy and Human Life, pp.1–8；第19章 The Core of Mind and Cosmos, pp.205–207
+provenance: author_practice_plus_project_transfer
+tags: [nagel, analytic-philosophy, transfer, project_transfer, cangjie]
+related_skills: [cangjie-nagel-analytic-human-life-admit-conceptual-gap, cangjie-nagel-analytic-human-life-clarity-not-simplify]
 ---
 
-# 用最技术的工具，谈最不技术的事
+# 将分析哲学工具用于人类生活问题
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-本书每一篇都站在两个身份的交叉处：用最技术化的工具，谈最不技术化的事——死亡、贫困、大屠杀、税收、尊严（一（二））。
+**作者实践依据**：第1章说明Nagel的分析哲学训练如何通过语言关注、概念清晰和论证/反论证进入形而上学、伦理学及公共议题；该章还讨论战争、税收、隐私、平等、全球不平等、宗教与国家等问题（pp.1–8）。第19章则展示作者将心灵哲学和自然观问题面向一般读者展开（pp.205–207）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：选取专业区分、改写为白话、迁移到具体案例并记录副作用，是本项目设计的跨领域应用流程。Nagel没有提出这套六步协议。
 
-## I — 方法论骨架
+## I — 方法骨架
 
-会做区分的人，谈人事往往更清楚。
+把专业工具用于生活问题之前，先说明工具的概念前提和适用范围，再检验它是否真正澄清了新问题。
 
-## A1 — 原著中的应用
+## A1 — 原著应用
 
-解析稿把这一交叉列为作者双重身份的产物，并指出其反科学主义一翼的谱系（一（二）；一（四））。
+Nagel以分析哲学的概念区分和论证方法处理伦理、政治、宗教、死亡、科学和心灵等议题；第1章是其方法背景的直接自述，第19章是跨领域公共写作实例。
 
 ## A2 — 触发场景
 
-审计方法用于查村里的账；医学鉴别诊断用于排查事故原因。
+专业方法被认为只能处理技术细节，但现实问题同时包含价值、制度、责任或人生意义；或研究者准备把某领域的模型直接搬到另一领域。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下要处理的生活问题
-2. 从专业里挑一个核心区分
-3. 把区分改写成白话（一句话）
-4. 用它处理一个具体案例
-5. 记录是否更清楚、有无副作用
-6. 决定是否继续沿用
+1. 写明要处理的生活或公共问题。
+2. 说明专业工具原本解决的问题、关键概念和假设。
+3. 选出可能相关的分析区分或论证方法。
+4. 检查新领域是否满足这些概念和假设的适用条件。
+5. 用具体案例试用，并与不使用该工具时的分析结果比较。
+6. 记录解释收益、遗漏、失真风险和必要修正。
 
-**预期产出**：问题、区分、白话改写、案例、效果与副作用、去留。
-
-**判停条件**：专业方法本不适用的事项，改换方法，不强搬。
+**预期产出**：问题定义、工具来源、概念假设、适用性判断、案例分析、迁移效果和风险记录。
 
 ## B — 边界
 
-迁移会失真：解析稿指出跨界的风险在体裁与篇幅；故本卡要求记录副作用（二（二）限度）。
-
-### 使用纪律
-
-- R 段为解析稿对 一（二） 的转述。
-- 区分须白话化。
-- 须记录副作用。
-
-## 相关 Skills
-
-- `cangjie-nagel-analytic-human-life-admit-conceptual-gap`
-- `cangjie-nagel-analytic-human-life-review-five-steps`
-- `cangjie-nagel-analytic-human-life-clarity-not-simplify`
+- 专业工具不能因形式严谨就自动适用于其他领域。
+- 概念迁移前必须检查对象、尺度、因果结构和规范前提是否一致。
+- Nagel示范的是分析哲学进入人生议题的实践，不是任何专业技术都能直接迁移。
+- 六步迁移流程属于项目操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《分析哲学与人类生活》（解析稿：托马斯·内格尔《分析哲学与人类生活》SY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：Thomas Nagel, *Analytic Philosophy and Human Life*, ch.1, pp.1–8; ch.19, pp.205–207。
+- OUP章节目录：https://academic.oup.com/book/46791
+- 归属：作者实践提供启发＋项目迁移流程。
+- 修订日期：2026-12-31。
