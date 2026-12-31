@@ -19,6 +19,8 @@ related_skills: [cangjie-saito-anthropocene-capital-abundance-not-scarcity, cang
 
 少干一点，可能既省电又少错。
 
+
+**辅助一手来源（非书籍正文）**：斋藤幸平署名的2021-12-04讲演资料（https://www.actbeyondtrust.org/wp-content/themes/spids/images/abt10th/report_saito.pdf）明确把劳动时间缩短作为替代性丰裕与改善生活质量的方向；本卡的减时比例、试点周期和观察指标仍是项目参数。
 ## A1 — 原著中的应用
 
 本卡把作者提出的缩短工时方向转成组织试点。减时比例、试验周期和观察指标须依据岗位、安全、劳动法规及实际数据另行确定。
