@@ -1,66 +1,41 @@
 ---
 name: cangjie-singer-life-save-equal-weight-scale
 description: |
-  当你以「我也有家要养」为由拒绝一切付出，或以「救人要紧」要求自己牺牲一切时使用：把两样东西放上秤，问牺牲的那一项是否「近乎同等重要」；贵鞋、一场演唱会不配进秤，孩子学费配；判据是「秤两端清单＋一句判定」。适用于捐款额度、时间投入、帮扶强度、志愿工作。不适用于法定抚养与赡养义务（按法定）。英文触发： is this sacrifice nearly as important?
-source_book: 彼得·辛格《你能拯救的生命》
-source_chapter: 1·2 立论一；4·1 第一段 案例
-tags: [singer, ethics, cangjie]
-related_skills: [cangjie-singer-life-save-pool-side-translation, cangjie-singer-life-save-relation-priority-check, cangjie-singer-life-save-minimal-viable-giving]
+  当你要判断应当帮助陌生人到什么程度，或以家庭责任、生活质量为由拒绝一切捐赠时使用：比较“能够防止的重大伤害”与“自己必须牺牲的东西”，重点判断牺牲是否近乎同等重要，并纳入家庭基本义务。适用于捐赠预算、消费取舍和伦理决策。英文触发： what sacrifice is nearly as important?
+source_book: Peter Singer, The Life You Can Save: How to Do Your Part to End World Poverty, 10th Anniversary Edition (2019; first edition 2009)
+source_chapter: Ch. 2 “Is It Wrong Not to Help?” pp. 17–26; Ch. 8 “Your Child and the Children of Others” pp. 171–183; Ch. 9 “Asking Too Much?” pp. 184–197
+method_origin: project_level_operationalization_of_Singer_prevention_principle_and_family_obligations
+evidence_level: full_primary_text_verified_2019_edition
+text_layer: project_tool
+tags: [singer, moral-duty, family, cangjie]
+related_skills: [cangjie-singer-life-save-pool-side-translation, cangjie-singer-life-save-sustainable-giving-plan, cangjie-singer-life-save-aid-skepticism-ledger]
+source_analysis: 旧解析稿未在当前Library检出；依据2019十周年修订版第2、8、9章完整文本核验。旧卡将家庭优先描述为“与救助义务不冲突”，过度简化了第8章；现改为承认真实张力并区分基本需要与奢侈消费。
 ---
 
-# 「同等重要」秤：什么配进秤，什么不配
+# 可比牺牲原则：什么才算近乎同等重要
 
-## R — 原文 / 原著方法论资源
+## R
+第二章提出核心原则：如果我们能够防止某种坏事发生，而不必牺牲任何“近乎同等重要”的东西，那么我们就应当这样做。“近乎同等重要”有意保持一定弹性，交由行动者诚实判断。第八章进一步讨论家庭义务：父母应当爱自己的孩子，并优先满足孩子的基本需要；但这不意味着可以把孩子的奢侈消费排在陌生人的基本需要之前。辛格承认这种张力真实存在，没有用一个简单规则将其消除。
 
-若你能以不牺牲近乎同等重要的东西来防止极坏之事，你就应当去做——这是义务，不是慈善；冲突只在「近乎同等重要的牺牲」处才出现：昂贵的鞋不属同等重要，孩子的学费属同等重要（1·2；4·1 第一段）。
+## I
+比较的是牺牲的道德重要性，不是“我更喜欢什么”。家庭关系具有真实义务，但不能无限扩张为对他人基本需要的免责理由。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## A1
+原文锚点：第2章pp.17–26；第8章pp.171–183。第8章以孩子的基本需要、普通公立学校与昂贵私立学校、家庭责任和陌生儿童的生存需要作比较。
 
-## I — 方法论骨架
+## A2
+当你制定捐赠预算、购买奢侈品、选择孩子的教育消费，或在家庭责任与救助陌生人之间发生冲突时使用。
 
-秤的两端都要诚实。
+## E
+1. 写明能够防止的重大伤害及受益者。
+2. 写明自己需要放弃的消费、时间或机会。
+3. 区分基本需要、合理保障、重要发展机会和奢侈消费。
+4. 识别对配偶、子女、父母及其他受扶养人的现实义务。
+5. 判断拟牺牲的事项是否真的近乎同等重要，而非仅仅因为自己习惯拥有它。
+6. 若涉及家庭，先保障受扶养人的基本需要，再审查是否可以削减非必要消费。
+7. 记录判断依据和仍存在的道德冲突，不伪装成精确数学计算。
 
-## A1 — 原著中的应用
-
-解析稿给出日常换算对照：一场演唱会票价对一剂疫苗，前者不配进秤；孩子的补习班对远方儿童，前者配进秤（4·1 第一段 应用启示）。
-
-## A2 — 触发场景
-
-要不要捐出这笔钱；周末去做志愿还是陪孩子；给亲戚借钱还是给公益项目。
-
-## E — 可执行步骤
-
-1. 写下你在权衡的两项支出或时间
-2. 秤左：我将放弃的具体东西
-3. 秤右：这笔投入能防止的坏事
-4. 判：放弃项是否「近乎同等重要」
-5. 若否，给出可执行的给予额度
-6. 若是，写明冲突并缩小额度而非取消
-
-**预期产出**：权衡项、秤两端清单、重要性判定、额度决定。
-
-**判停条件**：法定抚养、赡养与债务义务，按法律与约定履行，不进道德秤。
-
-## B — 边界
-
-义务有边界：解析稿明示不要求圣徒式牺牲，只要求不牺牲近乎同等重要之物；故本卡不推出「倾家荡产」结论（1·2）。
-
-### 使用纪律
-
-- R 段为解析稿对 1·2 的转述。
-- 两端都要写。
-- 冲突时缩小而非取消。
-
-## 相关 Skills
-
-- `cangjie-singer-life-save-pool-side-translation`
-- `cangjie-singer-life-save-relation-priority-check`
-- `cangjie-singer-life-save-minimal-viable-giving`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：彼得·辛格《你能拯救的生命》（解析稿：彼得·辛格《你能拯救的生命》.md）
-- **蒸馏日期**：2026-12-23。
+## B
+- “近乎同等重要”不是可直接计算的固定金额或比例。
+- 辛格承认家庭义务与陌生人的救助义务之间存在张力；不得把他的论点简化为“必须牺牲一切”，也不得简化为“家人永远优先”。
+- 不应以捐赠为由损害受扶养人的基本生活、安全和必要教育。
