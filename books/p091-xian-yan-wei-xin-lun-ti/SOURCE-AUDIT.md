@@ -136,8 +136,8 @@ Introduction §3及全书末尾：
 
 - Skill文件数：7，与README和SKILL-INDEX一致。
 - 归属：1项作者先验演绎方法；6项项目级分析/应用工具。
-- 结构：7项均具备R/I/A1/A2/E/B六部分。
-- 内部引用：related_skills全部指向现存文件，无断链。
+- 结构：7项均具备R/I/A1/A2/E/B六部分；Frontmatter均包含name、description、source_book、source_chapter、evidence_level、method_origin、text_layer、related_skills。
+- 内部引用：related_skills全部指向现存文件，无断链、无重复引用。
 - 版本边界：1800年第一版、2005年校勘版摘录和后期身份哲学分开处理。
 
 代表性场景测试：
@@ -153,3 +153,14 @@ Introduction §3及全书末尾：
 | 用艺术呈现抽象统一 | presentation-over-argument | 概念论证与艺术呈现分工，说明证明边界 |
 
 **最终结论**：P091按1800年初版扫描及2005年校勘版可访问摘录范围结案；未声称完成2005年两卷校勘版全文逐页核验。
+
+
+## 8. 元数据复核与结案（2026-12-31）
+
+本轮复核发现7项Skill原文件均缺少Frontmatter字段`evidence_level`与`text_layer`。现已按文本证据和方法归属逐项补齐：
+- 作者方法：标记为1800年原版扫描与2005年Korten/Ziche历史批判版摘录交叉核验的作者原著方法。
+- 其余6项：明确标记为项目级分析/应用工具。
+
+复核结果：7项均具备必需Frontmatter字段和R/I/A1/A2/E/B六部分；内部引用无断链、无重复。
+
+**P091按1800年初版扫描及2005年校勘版可访问摘录范围结案。** 未声称完成2005年两卷校勘版全文逐页核验。
