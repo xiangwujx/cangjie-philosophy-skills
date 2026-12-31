@@ -2,8 +2,12 @@
 name: cangjie-nietzsche-zarathustra-gift-not-hoard
 description: |
   当你带人、教课、传手艺，却发现对方越来越离不开你时使用：把「给答案」改成「给三样」——方法、判断依据、纠错权；并接受对方反驳与超越；判据是「三样移交＋一次反驳记录」。适用于带徒弟、驻村帮带、家长辅导、团队培养。不适用于保密与权限受限事项（按规定）。英文触发： hand over the tools, not the dependency.
-source_book: 弗里德里希·尼采《查拉图斯特拉如是说》
-source_chapter: 3·4 模型四；2·9
+source_book: Friedrich Nietzsche, Also sprach Zarathustra (Teile I–IV, Erstausgaben 1883–1885; 1892 Gesamtausgabe als spätere Zusammenstellung)
+source_chapter: Teil I: Von der schenkenden Tugend §3；Teil II: Das Kind mit dem Spiegel；Teil IV: Das Honig-Opfer
+method_origin: project_level_pedagogical_transfer_tool
+evidence_level: primary_text_verified_via_eKGWB_parts_I_II_IV
+text_layer: project_tool
+source_analysis: 旧解析稿“弗里德里希·尼采《查拉图斯特拉如是说》Y.md”未在当前Library检出；原文锚点已按Nietzsche Source eKGWB四部数字校勘文本及各部初版出版信息重建。
 tags: [nietzsche, teaching, cangjie]
 related_skills: [cangjie-nietzsche-zarathustra-teacher-irony-audit, cangjie-nietzsche-zarathustra-camel-lion-child-audit, cangjie-nietzsche-zarathustra-identity-as-transition]
 ---
