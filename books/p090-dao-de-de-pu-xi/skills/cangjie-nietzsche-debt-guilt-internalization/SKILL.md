@@ -5,6 +5,8 @@ description: |
 source_book: Friedrich Nietzsche, Zur Genealogie der Moral (1887)
 source_chapter: Zweite Abhandlung §§4–6, 12, 16–21
 method_origin: project_level_tool_from_nietzsche_second_treatise
+evidence_level: text_derived_mechanism_analysis_crosschecked_1887_and_critical_edition
+text_layer: text_derived_analysis
 tags: [nietzsche, debt, guilt, bad-conscience, cangjie]
 related_skills: [cangjie-nietzsche-genealogical-method, cangjie-nietzsche-genealogy-meaning-supply-check, cangjie-nietzsche-genealogist-self-audit]
 ---
