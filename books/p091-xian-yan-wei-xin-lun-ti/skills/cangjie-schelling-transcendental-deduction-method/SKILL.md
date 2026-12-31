@@ -5,6 +5,8 @@ description: |
 source_book: F. W. J. Schelling, System des transscendentalen Idealismus (1800)
 source_chapter: Einleitung §§1–4; theoretical/practical philosophy; teleology and philosophy of art
 method_origin: author_explicit_transcendental_method_with_project_level_operationalization
+evidence_level: primary_text_verified_via_1800_scan_and_2005_critical_edition_excerpts
+text_layer: author_original_method
 tags: [schelling, transcendental-idealism, self-consciousness, cangjie]
 related_skills: [cangjie-schelling-opposition-identity-audit, cangjie-schelling-two-direction-consistency-audit, cangjie-schelling-intuition-system-closure-audit]
 ---
