@@ -5,6 +5,8 @@ description: |
 source_book: 项目级文本史工具；以Schelling《System des transscendentalen Idealismus》为案例
 source_chapter: 1800年版；与1801年身份哲学及后期全集文本比较
 method_origin: project_level_version_history_tool
+evidence_level: project_level_text_history_tool
+text_layer: project_tool
 tags: [schelling, version-history, intellectual-development, cangjie]
 related_skills: [cangjie-schelling-transcendental-deduction-method, cangjie-schelling-intuition-system-closure-audit, cangjie-schelling-transcendental-presentation-over-argument]
 ---
