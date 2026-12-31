@@ -108,7 +108,7 @@
 | 100 | 孙周兴《数字存在论》 | 5 张（项目工具重组与公开作者材料测试完成；原书全文待核，未结案） | `books/p078-shu-zi-cun-zai-lun/` |
 | 101 | 孟子《孟子》 | 14 张 | `books/p079-meng-zi/` |
 | 102 | 安德鲁·巴雷特《The Origin of the Question》 | 8 张（按当前可得公开证据范围结案；正文全文未取得） | `books/p080-theoriginofthequestion/` |
-| 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 8 张（原文重蒸馏：6项文本分析方法+2项项目工具） | `books/p081-xian-dai-xing-yi-ge-wei/` |
+| 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页） | `books/p081-xian-dai-xing-yi-ge-wei/` |
 | 104 | 巴门尼德《论自然》 | 14 张 | `books/p082-lun-zi-ran/` |
 | 105 | 巴鲁赫·斯宾诺莎《伦理学》 | 15 张 | `books/p083-lun-li-xue/` |
 | 106 | 巴鲁赫·斯宾诺莎《神学政治论》 | 15 张 | `books/p084-shen-xue-zheng-zhi-lun/` |
