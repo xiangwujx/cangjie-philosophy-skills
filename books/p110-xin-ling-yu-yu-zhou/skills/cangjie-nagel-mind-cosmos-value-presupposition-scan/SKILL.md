@@ -3,26 +3,27 @@ name: cangjie-nagel-mind-cosmos-value-presupposition-scan
 description: |
   当一份看似中性的分析（指标、模型、评估办法）被用来定好坏时使用：做价值扫描——找出其中隐含的价值预设（把什么当好处、把谁的利益计入），显形后再评估；判据是「预设清单＋显形说明」。适用于指标设计、绩效办法、政策评估、算法规则。不适用于纯事实描述与统计公报（按事实）。英文触发： surface the hidden ought.
 source_book: 托马斯·内格尔《心灵与宇宙》
-source_chapter: 五 流程④；四 概念 道德实在论
-tags: [nagel, value, cangjie]
+source_chapter: 第5章《Value》，pp.97–126
+tags: [nagel, value, cangjie, project_transfer]
+provenance: 基于Nagel原著论证资源的项目级操作化；步骤不属于作者原著方法
 related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mind-cosmos-not-anti-science, cangjie-nagel-mind-cosmos-reduction-leak-test]
 ---
 
 # 理论里藏着的「应当」，先把它摆出来
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证依据与项目级操作化
 
-价值扫描：理论隐含的价值预设是什么？显形后再评估——价值不可还原为生存策略，「杀人是错的」不是「不杀有利于生存」的同义反复（五 流程④；二 立论③）。
+**原著论证依据**：Nagel讨论价值实在论、反实在论以及进化自然主义能否解释客观价值和实践理由，尤其分析快乐、痛苦及对他人福祉的判断如何构成行动理由（第5章，pp.97–126）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+**项目级操作化**：检查指标、模型或制度评价中隐含的“何者为好、谁的利益计入”等价值预设，是本项目对价值哲学的应用设计；Nagel没有提出这套指标审计程序。
 
 ## I — 方法论骨架
 
 中性的表格里，写着谁算数、什么算好。
 
-## A1 — 原著中的应用
+## A1 — 原著论证位置
 
-解析稿把价值扫描列为流程第四步，并把道德实在论列为立论③（五 流程④；二）。
+原著处理的是价值是否具有独立于主体态度的客观性，以及进化解释与价值实在论之间的张力。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mi
 
 ## B — 边界
 
-价值可争不可免：解析稿注明道德实在论是立场而非定论；故本卡只要求显形（四 概念表）。
+价值实在论是Nagel所辩护的哲学立场，不能当作无争议结论。隐藏价值预设扫描属于另一项应用工具，不能把它等同于原著的价值实在论论证。
 
 ### 使用纪律
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-nagel-mind-cosmos-either-or-exhausted, cangjie-nagel-mi
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著真实章名与纸本页码标注；区分作者论证资源与项目级操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：托马斯·内格尔《心灵与宇宙》（解析稿：托马斯·内格尔《心灵与宇宙》.md）
+- **底本**：Thomas Nagel, *Mind and Cosmos* (OUP, 2012)；正文核验辅助文本授权状态未确认，详见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
