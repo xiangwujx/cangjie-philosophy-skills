@@ -1,66 +1,46 @@
 ---
 name: cangjie-fodor-language-of-thought-productivity-test
 description: |
-  当你要判断一个系统（人或机器）的表达力是否真强时使用：做生产性测试——给一套基本单位，要求生成从未出现过的组合；能生成且被理解，才算有组合机制；判据是「十例新组合＋接受度」。适用于模型能力评估、教材设计、语言教学、制度建设。不适用于固定格式填报（按格式）。英文触发： finite means, unbounded expressions.
-source_book: 杰里·福多《心的语言》
-source_chapter: 二 论证二；一 层3
-tags: [fodor, generativity, cangjie]
-related_skills: [cangjie-fodor-language-of-thought-compositionality-check, cangjie-fodor-language-of-thought-systematicity-test, cangjie-fodor-language-of-thought-evaluate-language-tech]
+  评估认知理论能否解释人类产生和理解新思想的能力时使用：检查有限的内部符号和计算规则，是否能够解释命题态度的开放式组合与生产性。适用于认知模型、语言理解和符号系统分析。
+source_book: Jerry A. Fodor, The Language of Thought (1975)
+source_chapter: Chapter 1, First Approximations; Chapter 4, The Structure of the Internal Code: Some Psychological Evidence
+provenance: author_explicit_productivity_argument_plus_project_operationalization
+tags: [fodor, productivity, internal-representation, computation, project-transfer, cangjie]
+related_skills: [cangjie-fodor-language-of-thought-capability-to-architecture, cangjie-fodor-language-of-thought-attitude-needs-object]
 ---
 
-# 有限手段，能不能生出无限表达
+# 检验内部表征系统的组合结构与认知生产性
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与术语边界
 
-生产性：人能理解从未听过的句子、形成从未有过的思想，数量无上限；有限的心智如何产生无限的表达——只能靠「有限基本单位＋递归组合规则」（二 论证二）。
+Fodor明确讨论命题态度的生产性：一个认知理论需要说明，有机体如何通过与内部公式的计算关系，形成无限多个可能的命题态度实例。理论若只解释有限的既有反应，就没有解释认知能力的开放性。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+原著谈到内部公式、符号结构和计算关系；“组合性/组合原则”是对这一结构的分析性概括，不能冒充1975年原文中的明确术语“compositionality”。“systematicity”也未在本书中找到，不应将后来Fodor与Pylyshyn的系统性论证倒灌为本书原文。
 
 ## I — 方法论骨架
 
-会造句才算会语言，会背句只是会背。
+检查一个认知理论能否从有限的基本表征和计算规则，解释新颖、可组合且开放的思想内容。
 
-## A1 — 原著中的应用
+## E — 执行步骤
 
-解析稿把生产性列为三条核心论证之一，并指出其结论为有限单位加递归组合（二 论证二）。
+1. 找出理论要解释的命题态度或思想类型。
+2. 识别理论假设的内部符号和基本公式。
+3. 说明复杂公式如何由较简单的成分和结构组成。
+4. 指出认知系统对这些公式执行哪些计算操作。
+5. 检查理论能否解释未曾逐一训练过的新组合。
+6. 检查理论是否能说明大量命题态度，而非只拟合少量已知例子。
 
-## A2 — 触发场景
-
-教材只给标准答案；系统只能输出模板化文本。
-
-## E — 可执行步骤
-
-1. 列出该系统的「基本单位」
-2. 要求生成十例从未出现过的组合
-3. 请第三方判断是否可理解
-4. 统计可理解比例
-5. 低：查组合规则是否缺失
-6. 补规则或补单位后再测
-
-**预期产出**：单位、十例、可理解比例、原因、补正、复测。
-
-**判停条件**：固定格式填报与制式文本，按格式要求。
+**预期产出**：基本表征单元、组合结构、计算规则、新组合案例和理论解释范围。
 
 ## B — 边界
 
-生产性不等于正确：解析稿未主张无限生成即真；故本卡只测表达力，另设正确性检查（二 论证二）。
-
-### 使用纪律
-
-- R 段为解析稿对 二 论证二 的转述。
-- 须十例。
-- 须第三方判。
-
-## 相关 Skills
-
-- `cangjie-fodor-language-of-thought-compositionality-check`
-- `cangjie-fodor-language-of-thought-systematicity-test`
-- `cangjie-fodor-language-of-thought-evaluate-language-tech`
+- Fodor的直接论证重点是命题态度的生产性及内部公式的计算关系。
+- 组合性是对内部表征结构的后设概括，不应写成作者在本书中明确命名的原则。
+- 新组合能力不能单独证明某个特定内部语言模型为真。
+- 本卡的组合性检查表属于项目级操作化。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：杰里·福多《心的语言》（解析稿：杰里·福多《心的语言》LY.md）
-- **蒸馏日期**：2026-12-23。
+- 原著：*The Language of Thought*, Chapter 1 and Chapter 4。
+- 原文辅助核对：Scribd第三方上传文本，版权授权未确认。
+- 修订日期：2026-12-31。
