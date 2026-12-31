@@ -1,7 +1,7 @@
 ---
 name: cangjie-moore-power-of-ideas-three-ethics-traditions
 description: |
-  当你要为一个道德难题做决定，却只按一种思路想时使用：三传统各量一次——后果（对谁好、总量如何）、义务（有没有不可越的底线）、品格（这样做我是哪种人）；三者冲突时明说取舍；判据是「三栏＋取舍说明」。适用于工作难题、家庭决策、政策解释、案例教学。不适用于法定裁量与纪律认定（按法定）。英文触发： consequences, duties, character.
+  当你要为一个道德难题做决定，却只按一种思路想时使用：三种分析视角各量一次——后果（对谁好、总量如何）、义务（有没有不可越的底线）、品格（这样做我是哪种人）；三者冲突时明说取舍；判据是「三栏＋取舍说明」。适用于工作难题、家庭决策、政策解释、案例教学。不适用于法定裁量与纪律认定（按法定）。英文触发： consequences, duties, character.
 source_book: 摩尔、布鲁德《思想的力量》
 source_chapter: Chapter 10 Moral Philosophy, pp.234–268
 tags: [moore, ethics, cangjie]
@@ -17,7 +17,7 @@ related_skills: [cangjie-moore-power-of-ideas-legitimacy-source, cangjie-moore-p
 
 ## I — 方法论骨架
 
-同一件事，三种尺子量出三种答案。
+同一件事，分别用三个选定的分析视角检验；三者是项目选择，不是作者的完整分类。
 
 ## A1 — 原著中的应用
 
