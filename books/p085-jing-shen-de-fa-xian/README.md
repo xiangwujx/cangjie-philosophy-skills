@@ -268,3 +268,8 @@ Internet Archive 1953年英译本完整OCR现已确认第九章“From Myth to L
 Internet Archive完整OCR现已确认1953年英译本第十章“The Origin of Scientific Thought”全文，书内页码约pp.226—245；译者说明记载该文早先发表于1929年《Philosophischer Anzeiger》。该章与后期德文第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011年第九版pp.205—218）主题对应，尚未逐字校勘后期德文版。
 
 全文显示斯内尔如何从定冠词、名词化、神话专名、身体功能隐喻、-sis抽象名词、逻辑连接和被动语态，追踪希腊科学概念的语言条件，并讨论泰勒斯、阿那克西美尼、赫拉克利特、德谟克利特和亚里士多德。作者关于“只有希腊语能展示科学思想从语言内部生成”的主张必须作为待检验的文明史判断，不能当作语言学定论。现有抽象概念Skill据此升级证据等级并补充边界。详见SOURCE-AUDIT第66节。
+
+
+## 第十五章原著证据重大更新：1953年英译本整章全文
+
+Internet Archive现可读取1953年英译本第十二章“Art and Play in Callimachus”全文（约pp.264—280），后期德文版对应第十五章“Über das Spielerische bei Kallimachos”（2011年第九版pp.244—256），尚未逐字校勘。全文确认斯内尔确实把卡利马科斯的游戏性、儿童式认真、天真、自我反讽、狭路诗学和学识劳动联系起来；也显示其解释把卡利马科斯放入“后哲学时代”的历史分期，并追踪其诗学经罗马/Ovid进入文艺复兴人文主义。Ambühl、Häußler对浪漫主义投射和原诗词例的批评可直接对照作者正文。现有文学接受链Skill据此补强，不新增Skill。详见SOURCE-AUDIT第67节。
