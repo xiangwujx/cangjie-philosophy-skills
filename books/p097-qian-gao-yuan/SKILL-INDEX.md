@@ -1,19 +1,28 @@
-# 德勒兹·加塔利《千高原》 · Skill 索引
+# P097《千高原》Skill索引（待法语原文核验）
 
-- 源稿：`德勒兹·加塔利《千高原》LY.md`
-- 卡片数：12
+**目标版本：** Gilles Deleuze et Félix Guattari, *Mille plateaux. Capitalisme et schizophrénie 2* (Minuit, 1980)。  
+**现有卡片：** 12项；当前全部为待核状态。完整法语原文取得前，不将其标记为验收完成。
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill ID | 对应原著位置/主题 | 当前状态 |
 |---|---|---|---|
-| 1 | `cangjie-deleuze-plateau-rhizome-entry-check` | 它的入口只有一个吗 | 当你评估一个组织、一套流程、一份文档，怀疑它「必须先有中心才能运转」时使用：查入口数——能否从任意点接入、任意点断开而不 |
-| 2 | `cangjie-deleuze-plateau-tree-vs-rhizome-diagnosis` | 「必须先有……」：分清功能必需与模型习惯 | 当有人说「必须先有领导拍板」「必须先有纲领」「必须先有主干再谈分支」时使用：把论断拆两半——哪部分是功能必需（没有它会真 |
-| 3 | `cangjie-deleuze-plateau-plateau-not-chapter` | 「高原」不是章节，是不增不减的平台 | 当你设计一场长会、一门课、一份长文档，习惯性安排「铺垫—高潮—总结」却让人疲惫时使用：改成高原式推进——每一段自成一个可 |
-| 4 | `cangjie-deleuze-plateau-deterritorialize-reterritorialize` | 搬家之后：解域了，新规矩立了没 | 当一次「松绑」（取消旧规、搬迁、换系统、改制）之后出现混乱或旧习惯回潮时使用：查两件事——旧的约束是否真的解开（解域）、 |
-| 5 | `cangjie-deleuze-plateau-two-sciences-check` | 「这不科学」：先问用的是哪把尺 | 当有人以「不科学、不严谨、没有数据」否定一项做法（民间经验、地方知识、手艺）时使用：问清所依据的是公理化标准（可形式化、 |
-| 6 | `cangjie-deleuze-plateau-config-not-entity` | 别看它「是什么」，看它怎么被装配起来 | 当你反复追问一个对象「本质是什么」（这个村是什么类型、这项目属于哪一类、我是哪种人）却越问越空时使用：改画配置图——列出 |
-| 7 | `cangjie-deleuze-plateau-plural-voice-writing` | 两个声音各写各改：别急着统一口径 | 当你与他人合写一份材料、共同起草方案，总有人要求「先统一口径再动笔」时使用：改为分写—交叉修改——各自成稿、互改对方的稿 |
-| 8 | `cangjie-deleuze-plateau-concept-utility-standard` | 造词之前先定它要干什么 | 当你要提出一个新提法、新口号、新框架，或评估别人抛来的新词时使用：先写三行——它要解决的具体问题、它在什么场合比旧词更省 |
-| 9 | `cangjie-deleuze-plateau-decision-without-center` | 没有中心之后，谁来拍板 | 当你在推动去中心化、扁平化、自治，却发现出了问题没人负责、没人敢定时使用：补一张决断表——哪些事必须有人定、由谁定、依据 |
-| 10 | `cangjie-deleuze-plateau-borrowed-concept-cost` | 借来的概念，会掉锋利：用前先记代价 | 当你把一个理论术语搬进日常工作语言（赋能、解域、生成、配置）并使用得越来越顺时使用：做一次代价登记——它原本反对什么、搬 |
-| 11 | `cangjie-deleuze-plateau-maze-entry-reading` | 迷宫式文本：任选一个入口读进去 | 当你面对一本结构非线性、看不下去的书（或一份庞杂的材料），仍按「从第一页读到最后一页」硬啃时使用：改任选入口——先挑一节 |
-| 12 | `cangjie-deleuze-plateau-critique-to-toolkit` | 骂完之后，交出一套能用的工具 | 当你或团队完成一次猛烈批判（指出旧做法全错），却没人知道接下来怎么做时使用：把批判升级为工具箱——为每个被批掉的旧做法， |
+| 1 | cangjie-deleuze-plateau-rhizome-entry-check | 高原1：Rhizome | 有法语节选依据，待重构 |
+| 2 | cangjie-deleuze-plateau-tree-vs-rhizome-diagnosis | 高原1：Rhizome | 与#1合并候选 |
+| 3 | cangjie-deleuze-plateau-plateau-not-chapter | 前言及高原1 | 有依据，需纠正概念简化 |
+| 4 | cangjie-deleuze-plateau-deterritorialize-reterritorialize | 高原1及全书相关高原 | 有导论依据，需扩展风险边界 |
+| 5 | cangjie-deleuze-plateau-two-sciences-check | 高原12：Nomadology | 待完整法语原文核验 |
+| 6 | cangjie-deleuze-plateau-config-not-entity | 高原1：Agencement | 有导论依据，需深化 |
+| 7 | cangjie-deleuze-plateau-plural-voice-writing | 前言 | 作者协作流程归属未获原文支持 |
+| 8 | cangjie-deleuze-plateau-concept-utility-standard | 旧卡所引“概念创造” | 属于《什么是哲学？》的主题，不应归入本书 |
+| 9 | cangjie-deleuze-plateau-decision-without-center | 高原12–13：战争机器/捕获装置 | 待完整法语原文核验，旧卡有简化风险 |
+| 10 | cangjie-deleuze-plateau-borrowed-concept-cost | 未找到明确原文锚点 | 项目级边界，不作为作者方法 |
+| 11 | cangjie-deleuze-plateau-maze-entry-reading | 前言及高原结构 | 合并进#3候选 |
+| 12 | cangjie-deleuze-plateau-critique-to-toolkit | 未找到明确原文锚点 | 项目级方法，不作为作者方法 |
+
+## 归属纪律
+
+- 以1980年法语原版为依据；英译和中译仅辅助。
+- 官方免费预览只覆盖前言和第一高原的部分文本，不能支持全书逐章验收。
+- 不把“哲学是创造概念”归入《千高原》；该主题应回到《什么是哲学？》核验。
+- 不把战争机器简单等同于无中心组织或民主决策。
+- 不把去疆域化自动等同于解放；必须同时分析再疆域化、捕获和破坏性逃逸线。
+- 现有卡片在完整法语原文核验前不作最终合并和删除。
