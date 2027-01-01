@@ -3,7 +3,7 @@ name: cangjie-wittgenstein-tractatus-philosophy-as-clarification
 description: |
   当一个议题被要求「出一套理论、成立一门学问」，而实际需要的是把混乱的提法澄清时使用：澄清核——查这次工作产出的是知识条目还是问题定位；判据是「一处含混问题的定位＋一条不再含混的说法」。适用于课题立项、制度设计、文明实践、理论宣讲。不适用于须依学科规范产出研究成果的事项（按规范）。英文触发： philosophy clarifies, not theorizes.
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
-source_chapter: 2.7 核心立论六
+source_chapter: 4.003—4.112
 tags: [wittgenstein, method, cangjie]
 related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-tractatus-sinnlos-unsinnig, cangjie-wittgenstein-tractatus-ladder-proposition]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-t
 
 ## R — 原文 / 原著方法论资源
 
-解析述核心立论六：科学研究事实并提出理论，哲学则澄清思想、命题与语言界限；哲学命题若试图成为更高科学，就会再次把形式关系误作事实对象；澄清的成果不是增加「哲学知识条目」，而是使原本含混的问题显出其逻辑错位（2.7）。
+4.003指出哲学问题常由对语言逻辑的误解产生；4.112将哲学活动描述为思想的逻辑澄清。哲学不应伪装成一门与自然科学竞争、额外报告事实的学科，但这不等于所有哲学问题都只是措辞错误，也不等于哲学工作只需润色语言。此项资源用于辨析命题的逻辑形式和问题的表达条件（4.003—4.112）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据德文原文命题所作的中文转述，不是逐字引文；当代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-t
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以德文原文命题编号定位，并对照1922年作者校订版；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：路德维希·维特根斯坦《逻辑哲学论》（解析稿：路德维希·维特根斯坦《逻辑哲学论》Y.md）
+- **底本**：Ludwig Wittgenstein, *Logisch-philosophische Abhandlung* (1921)，对照 *Tractatus Logico-Philosophicus* (1922)
 - **蒸馏日期**：2026-12-23。
