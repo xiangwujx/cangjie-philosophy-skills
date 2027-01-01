@@ -1,66 +1,51 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-language-game
 description: |
-  当一个说法离开它的活动场景就被误解（把会上套话拿到家里说）时使用：游戏核——把话放回它所属的活动整体；判据是「一条活动场景＋一条换场景后的意思变化」。适用于话语分析、宣讲、公文写作、跨部门沟通。不适用于须依统一话术对外表述的事项（按统一话术）。英文触发： language game.
+  当一句话脱离其活动、规则和生活形式后容易被误解时，使用语言游戏概念分析语言与活动的整体关系。适用于语用分析、跨场景沟通和哲学文本细读；不能把语言游戏简化为“说话场景”。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 2.4 语言游戏与家族相似
-tags: [chenjiaying, language, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-family-resemblance, cangjie-chen-jiaying-brief-philosophy-of-language-use-theory, cangjie-chen-jiaying-brief-philosophy-of-language-private-language]
+source_chapter: 第9章§1
+provenance: author_conceptual_resource
+tags: [chenjiaying, wittgenstein, language-game, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-use-theory, cangjie-chen-jiaying-brief-philosophy-of-language-family-resemblance, cangjie-chen-jiaying-brief-philosophy-of-language-private-language]
 ---
 
-# 意思是在「游戏」里长出来的
+# 语言游戏：语言与活动编织成的整体
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念
 
-解析述语言游戏：后期维特根斯坦提出——「我还将把语言和活动——那些和语言编织成一片的活动——所组成的整体称作语言游戏」（2.4）。
+后期维特根斯坦用“语言游戏”指语言与活动交织构成的整体。理解一句话，不能只查字面定义，还要考察它在什么活动中被说出、参与者遵循什么规则、该表达式在活动中发挥什么作用。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 分析骨架
 
-## I — 方法论骨架
-
-话离不开它所在的那摊事。
+识别话语 → 确定活动整体 → 还原参与者与规则 → 分析表达式的作用 → 比较不同活动中的变化。
 
 ## A1 — 原著中的应用
 
-解析稿把语言游戏判为本书关键概念（2.4）。
+《简明语言哲学》第九章介绍后期维特根斯坦的语言游戏、“意义即使用”、家族相似和私有语言论题。语言游戏是理解这些讨论的重要入口，但不能与“语境”一词简单等同。
 
 ## A2 — 触发场景
 
-把会场语言搬到群众家里。
+- 同一句话在会议、课堂、家庭或法律程序中发挥不同作用。
+- 研究者只按词典释义解释语言行为。
+- 某个表达式的意义依赖参与者的规则和共同实践。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 挑出一句话
-2. 写它所属的活动
-3. 换一个场景说
-4. 记意思变化
-5. 定使用场景
-6. 复核
+1. 记录具体话语和使用者。
+2. 确定话语所属的活动整体。
+3. 描述参与者、角色、目标和规则。
+4. 说明该表达式在活动中完成什么工作。
+5. 比较它进入另一活动后作用是否变化。
+6. 检查变化来自词义、规则、角色还是制度条件。
 
-**预期产出**：话、活动、换场、变化、场景、复核。
-
-**判停条件**：须依统一话术对外表述的事项，按统一话术。
+**预期产出**：话语、活动描述、规则、参与者角色、语言功能及场景比较。
 
 ## B — 边界
 
-强调场景会让话失去通用性：解析如此；故本卡要求定场景（2.4）。
+- 语言游戏不只是“场景”，还包括语言与活动交织的整体。
+- 不同语言游戏之间并非完全隔绝；不能将概念用成“各说各话”的借口。
+- 不把所有话语差异都归因于语境；语法、指称和制度规则也可能起作用。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 2.4 的转述。
-- 须一条活动场景。
-- 须一条换场景后的意思变化。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-family-resemblance`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-use-theory`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-private-language`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+分析时必须描述活动与规则，不能只写“这句话在不同场合意思不同”。
