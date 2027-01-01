@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book II, Chapters I–II and related chapters"
 source_edition: "1700 fourth edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, experience, sensation, reflection]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-no-innate-ideas, cangjie-locke-essay-concerning-human-understanding-simple-complex, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge]
 # 从感觉与反省追溯观念来源
@@ -36,6 +36,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-no-innate-id
 - “感觉与反省”是观念的两种来源，不意味着每个复杂观念只来自单一来源。
 - 洛克并未把心灵描述为完全被动；简单观念被接受，复杂观念的形成涉及心灵活动。
 - 不能把感觉简化为现代意义上的客观数据，也不能把反省等同于无限可靠的内省。
+
+- 两源说针对简单观念的来源；心灵对简单观念进行组合、比较和抽象后形成复杂观念，这些加工不是第三种独立经验源。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapters I–II.
