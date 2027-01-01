@@ -1,66 +1,60 @@
 ---
 name: cangjie-foucault-madness-civilization-silence-of-asylum
 description: |
-  当帮扶、教育、管理中只由一方观察、评估、记录，对象始终没有发言机会时使用：发言通道——为对象设一条真实可用的表达与申诉通道；判据是「一条通道＋一次使用记录」。适用于驻村帮扶、学生管理、养老机构、矫正工作。不适用于须依保密规定限制沟通的办案环节（按保密）。英文触发： who gets to speak?
+  当研究庇护所中病人的言说如何被医生和制度解释、筛选或压制时使用：言说位置分析——区分患者表达、医生解释、制度记录和正式判断；判据是“一段患者言说＋一项解释权关系”。适用于精神医学史、医疗制度史和话语研究。不适用于把福柯的历史分析直接改写成现代申诉制度设计。英文触发： the patient's speech and asylum authority.
 source_book: 米歇尔·福柯《疯癫与文明》
-source_chapter: '精神病院的诞生'章（第九章）
-tags: [foucault, practice, cangjie]
-related_skills: [cangjie-foucault-madness-civilization-moral-treatment, cangjie-foucault-madness-civilization-panopticon-logic, cangjie-foucault-madness-civilization-exclusion-mechanism]
+source_chapter: 2006完整英译本Part II, Chapter IV；Part III, Chapter IV
+tags: [foucault, asylum, speech, cangjie]
+related_skills: [cangjie-foucault-madness-civilization-moral-treatment, cangjie-foucault-madness-civilization-asylum-observation, cangjie-foucault-madness-civilization-exclusion-mechanism]
 ---
 
-# 不说话的治疗：把病人变成被观察的对象
+# 庇护所中的沉默：言说权与医疗权威的重组
 
-## R — 原文 / 原著方法论资源
+## R — 原文 / 作者历史论证资源
 
-解析概括现代精神病院的机制：以医学话语实现对疯癫更隐蔽的控制，病人成为被观察、被评判的对象（第九章；一 1.1 提问 5）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+福柯分析疯癫经验如何在庇护所和医学制度中被重新解释：患者的言说并非简单消失，而是被医生的解释权、机构记录和治疗规范重新组织。患者的话语与医生对其言语的解释并不处于对等位置。
 
 ## I — 方法论骨架
 
-只有一边在记录，就没有对话。
+追踪谁在说话、谁有权解释、哪些言说进入记录，以及何种判断最终生效。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
-解析稿把「更隐蔽的控制」判为第九章的核心判断（第九章）。
+2006完整英译本Part II, Chapter IV “Doctors and Patients”与Part III, Chapter IV “Birth of the Asylum”涉及医生权威和庇护所制度中的患者位置。
 
 ## A2 — 触发场景
 
-台账记满，当事人一句话没说过。
+一份医疗或机构记录只保留专业人员的判断，却没有说明患者原话如何被转述和解释。
 
 ## E — 可执行步骤
 
-1. 写下你正在做的帮扶或管理
-2. 查对象有无表达渠道
-3. 设一条渠道（口述记录、信箱、座谈）
-4. 用一次并留记录
-5. 查记录里有无与你判断不同的话
-6. 据其改一条做法
+1. 找出患者的原始表达或可核实记录。
+2. 区分患者原话、医生转述、诊断解释和机构结论。
+3. 标明谁拥有解释和记录的决定权。
+4. 检查患者表达中哪些部分被保留、改写或排除。
+5. 分析这种不对称如何影响患者被理解和处置的方式。
+6. 若迁移到现代制度，另行依据患者权利与医疗法规设计表达和申诉机制。
 
-**预期产出**：工作、渠道、设定、使用、异议、改法。
+**预期产出**：患者表达、转述层、解释权、记录差异、制度后果。
 
-**判停条件**：须依保密规定限制沟通的办案环节，按保密。
+**判停条件**：没有可靠记录时，不推测患者“真正想说什么”。
 
 ## B — 边界
 
-通道也会形式化：解析强调沉默即控制；故本卡要求有异议记录（第九章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第九章、一 的转述。
-- 须一条通道。
-- 须一次使用记录。
+- “沉默”是历史权力关系中的结构性问题，不等于每个患者都完全没有发言。
+- 福柯的历史分析不是一份现代患者申诉制度设计方案。
+- 本卡的记录与比较步骤属于现代研究操作化。
 
 ## 相关 Skills
 
 - `cangjie-foucault-madness-civilization-moral-treatment`
-- `cangjie-foucault-madness-civilization-panopticon-logic`
+- `cangjie-foucault-madness-civilization-asylum-observation`
 - `cangjie-foucault-madness-civilization-exclusion-mechanism`
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《疯癫与文明》（解析稿：米歇尔·福柯《疯癫与文明》LY.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：2006完整英译本Part II, Chapter IV；Part III, Chapter IV。
+- **V2 可执行性**：区分原话、转述、解释和制度结论。
+- **V3 归属纪律**：不将历史分析直接变成制度设计处方。
+- **底本边界**：本轮未取得完整法文正文，见 SOURCE-ACCESS.md。
+- **蒸馏日期**：2027-01-01。
