@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-descriptive-normative
 description: |
   当有人用「现实就是这样」为由，为一项不当做法开脱时使用：两分核查——把描述性命题与规范性主张分开；判据是「一条描述＋一条规范＋一处跳步」。适用于制度设计、风气治理、伦理讨论、案例教学。不适用于须依法认定行为合法性的执法事项（按法定）。英文触发： is does not imply ought.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 合规说明（伦理边界）；三、七
+source_chapter: "Project-level ethical analysis; no single original chapter"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: project-tool
 tags: [greene, ethics, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-boundaries-not-manipulation, cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-empathy-over-judgement]
 ---
 
 # 「人就是这样」推不出「就该这样」
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析立伦理边界：本书兼有「读懂人性」与「影响他人」两条线索，报告须区分描述性命题与规范性主张，不把书中策略读作可无条件使用的技术许可（合规说明）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+本卡区分对人性倾向的描述与对行为方式的规范建议。这是项目级伦理审查工具，不应归为格林在书中明确提出的哲学方法。它用于检查从“人通常如何行动”到“人应当如何行动”之间是否存在未经论证的跳跃。
 
 ## I — 方法论骨架
 
