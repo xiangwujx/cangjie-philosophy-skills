@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-practice-of-theory
 description: |
   当你要向别人说明一套理论、模型、方法的价值，却只能讲它「很深刻」时使用：用途核账——列出该理论让人做出的三个不同判断（原先会怎么判、现在怎么判）；判据是「三组判断对比＋一处局限」。适用于方案汇报、理论培训、学术评审、咨询交付。不适用于须纯学术考据的文本研究（按学术）。英文触发： what judgements does it change?
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 第八篇 理论的实践用途；0 第 4 层
+source_chapter: "Eighth Essay: The Practical Uses of Theory"
 tags: [jonas, theory, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis, cangjie-jonas-phenomenon-of-life-metabolism-paradigm]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 
 ## R — 原文 / 原著方法论资源
 
-第八篇《理论的实践用途》：理论的价值须在其对实践的引导中显明，而非仅在其内部融贯（第八篇；0 第 4 层 方法论）。
+第八篇《理论的实践用途》讨论理论如何进入人的实践和判断。本卡用“理论改变了哪些判断”检验理论用途；三组判断对比是项目级操作化，不是约纳斯原文给出的固定步骤。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 - R 段为解析稿对 第八篇、0 的转述。
 - 须三组判断。
 - 须写局限。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
