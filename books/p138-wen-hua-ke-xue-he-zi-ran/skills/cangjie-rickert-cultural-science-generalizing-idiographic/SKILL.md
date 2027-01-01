@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-generalizing-idiographic
 description: |
-  当团队对一份成果该「找共性规律」还是「讲清个案」争吵不下时使用：目的分辨——先定这份成果要给谁、做什么决定；给同类对象下判断走普遍化，给这一个对象定性走个别化；判据是「一处目的判定＋一种写法」。适用于调研、案例写作、总结、评估。不适用于须依上级规定体例提交的材料（按体例）。英文触发： law or this one?
+  当团队对成果应找共性规律还是呈现个案争论不下时使用：先明确研究目的，再判断普遍化与个别化方法的相对侧重；不可把两者当成绝对互斥的学科标签。判据是“一处目的判断＋一种写法”。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版序言（第六、七版）；VII. Natur und Geschichte；XI. Die Mittelgebiete
 tags: [rickert, method, cangjie]
