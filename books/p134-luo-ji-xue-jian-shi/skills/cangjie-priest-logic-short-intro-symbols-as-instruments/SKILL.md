@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-symbols-as-instruments
 description: |
   当你（或团队）因「不懂公式」而回避逻辑与数据论证，或反过来用公式吓人时使用：工具化处理——把公式翻译成一句日常话，把日常话写成条件句，两者对照；判据是「一句翻译＋一次反向书写」。适用于跨专业沟通、汇报、教学、评审。不适用于须提交形式化证明的专业场合（按形式）。英文触发： symbols are instruments.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.1 作者全传；一 类型分流
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Preface to First Edition; whole-book non-technical presentation
+provenance: author_accessible_presentation_plus_project_level_communication_tool
 tags: [priest, communication, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-priest-logic-short-intro-history-of-logic-check]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-本书的独特口吻在于：符号被用作澄清思想的仪器，而不是隔绝普通读者的专业围墙（1.1 作者全传）。
+出版社对本书的介绍强调，Priest以简单、非技术性的语言说明形式逻辑，使普通读者能理解逻辑与哲学及现实问题的联系。把公式与日常表达双向翻译，是本项目的教学/沟通工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿以此判为本书面向公众的写作姿态（1.1）。
+本书的通俗写法说明形式化并不必然排斥清晰表达；本卡的公式—日常语双向翻译是项目级沟通训练，不是作者明确提出的六步法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## B — 边界
 
-翻译必有损失：解析稿所述为仪器而非替代；故本卡要求写明丢失处（1.1）。
+日常语言与形式符号之间的转换可能丢失范围、量词、作用域或条件结构；必须指出损失，并在需要证明时回到形式表达。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
