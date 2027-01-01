@@ -43,7 +43,7 @@ related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangj
 
 ## B — 边界
 
-不可量化也易滥用：解析稿设三边界校其普遍性主张；故本卡要求他人验证（本项目的误用边界说明）。
+质性经验也可能被滥用；三域观察是项目归纳，仍须证据与他人检验。
 
 ### 使用纪律
 
