@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-strongest-opponent-first
 description: |
   当你要批评一个做法，却只挑它执行中的毛病，被批评方说「你根本没懂我们」时使用：复述核——先把对手按最强版复述、再动刀；判据是「一段最强版复述＋一条对方认可」。适用于方案评审、制度批评、学术争论、督导反馈。不适用于须依上级结论作出评价的事项（按结论）。英文触发： reconstruct the strongest opponent.
 source_book: 金在权《心灵哲学》
-source_chapter: 1.1（风格）
+provenance: project-tool
+source_chapter: 3rd ed., Preface, pp.ix–x
 tags: [kim, method, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-no-neutral-textbook, cangjie-kim-philosophy-of-mind-dilemma-craft, cangjie-kim-philosophy-of-mind-two-check-protocol]
+related_skills: [cangjie-kim-philosophy-of-mind-dilemma-craft, cangjie-kim-philosophy-of-mind-chapter-anchor-version]
 ---
 
 # 每章先复述对手最强版
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述作者风格：论证如手术——每一章先复述对手的最强版本（charity），再以两难的解剖刀拆分——这种「最强对手的重构」是教材与论战的罕见合体（1.1）。
+Kim states that the book is argument-oriented and presents his own point of view, rather than serving as a passive, dispassionate survey. He also says he has tried to present fair and balanced accounts of alternative approaches. A careful reader should therefore distinguish the author's own commitments from his exposition of rival positions, reconstruct the strongest version of each alternative, and return to the problem being argued about. This is a reading discipline derived from the preface, not a formal method named by Kim.
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-no-neutral-textbook, cangjie-kim
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
