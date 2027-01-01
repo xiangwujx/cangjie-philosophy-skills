@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-freedom-as-institution
 description: |
   当有人用「自由」为不受约束辩护，或反过来用秩序压制一切自主时使用：三问分辨——这是任意（我可以做一切）、是良心自许（我认为对就对），还是在制度中能被承认的自由（我的理由能被他人与规则接受）；判据是「三问定位＋一处制度条件」。适用于制度设计、教育管理、权利讨论、基层自治。不适用于须依法界定权利义务的条文表述（按法定）。英文触发： freedom needs a form.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 1 定调；终极命题；3 第四环
+source_chapter: Introduction §§4, 29–30; Ethical Life §§142–157
+provenance: hegel_textual_thesis_plus_project_level_institutional_application
 tags: [hegel, freedom, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, cangjie-hegel-philosophy-of-right-morality-inner-limit, cangjie-hegel-philosophy-of-right-ethical-life-three]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## A1 — 原著中的应用
 
-解析稿把「具体自由」判为全书终极命题的答案，并区分抽象自由与具体自由（1 终极命题）。
+§4将法的体系界定为实现了的自由；§§29–30进一步讨论自由意志的客观规定。将其转化为“任意—主观确信—制度条件”三问，是本项目的应用流程。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## B — 边界
 
-制度也可是压制的借口：解析稿指出本书具整体主义倾向；故本卡要求三问同时过（1 范式意义）。
+制度可能使自由获得稳定的客观形式，也可能被用来压制个体。现代应用必须检查制度是否保障权利、参与和可申诉性，不能仅凭制度存在就认定自由已经实现。
 
 ### 使用纪律
 
