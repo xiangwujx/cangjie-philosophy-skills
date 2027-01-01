@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-market-moral-limits
 description: |
   当一项公共事务被「花钱买服务、招标就行」处理，结果把不该买卖的东西也标了价时使用：市场界限核——查这件事被市场化之后，它本身的意义是否被改变；判据是「一处意义变化＋一条非市场办法」。适用于公共服务、教育医疗、征兵替代、志愿活动、村集体事务。不适用于须依采购招标规定办理的事项（按采购规定）。英文触发： markets have moral limits.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 第 4 章（雇佣帮助／市场与道德）
+provenance: author-argument
+source_chapter: 第 4 章；作者官方课程第 9—10 讲
 tags: [sandel, justice, cangjie]
-related_skills: [cangjie-sandel-justice-we-own-ourselves, cangjie-sandel-justice-loyalty-and-obligation, cangjie-sandel-justice-common-good]
+related_skills: [cangjie-sandel-justice-we-own-ourselves, cangjie-sandel-justice-loyalty-and-obligation, cangjie-sandel-justice-justice-and-good-life]
 ---
 
 # 市场有它管不着的地方
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述第 4 章：雇佣帮助／市场与道德——征兵制与志愿兵之争、代孕合同与公正；争点是市场是否有道德界限（Survey 篇目；第 4 章）。
+第4章以代兵、志愿兵和代孕等案例讨论市场与道德。审查市场安排时至少区分三类问题：交换是否建立在公平条件上，所谓自愿是否受到贫富和权力差异的胁迫，以及市场化是否腐化或改变某种实践的内在价值。不能把所有市场交易都判为不正当，也不能仅凭双方同意就结束道德判断（第4章；哈佛官方课程第9—10讲）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者官方课程材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -47,7 +48,7 @@ related_skills: [cangjie-sandel-justice-we-own-ourselves, cangjie-sandel-justice
 
 ### 使用纪律
 
-- R 段为解析稿对 Survey、第 4 章 的转述。
+- R段依据第4章目录和作者官方课程第9—10讲。
 - 须一处意义变化。
 - 须一条非市场办法。
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-we-own-ourselves, cangjie-sandel-justice
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2009年第一版目录、授权节选及作者官方课程讲次定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
