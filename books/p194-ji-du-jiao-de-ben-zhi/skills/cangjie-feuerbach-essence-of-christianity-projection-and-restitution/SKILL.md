@@ -1,66 +1,51 @@
 ---
 name: cangjie-feuerbach-essence-of-christianity-projection-and-restitution
 description: |
-  当一件事（信仰、崇拜、上瘾、追星）被当成「真假问题」争论不下，而没人问人为什么需要它时使用：需要核——把提问从「它是否存在」转到「它替人承担了什么」；判据是「一处需要描述＋一条被满足的功能」。适用于民间信仰工作、群众心理、消费现象、组织文化。不适用于须依政策规定处理宗教事务的事项（按政策）。英文触发： ask the need, not the truth.
+  当你要解释宗教教义、神性谓词或宗教表象的人的意义时使用：从宗教对象和谓词出发，辨认其中被对象化的人类能力、情感与关系，再把神学表达还原为人本学表达；判据是“宗教谓词—人的对应能力/关系—对象化过程—还原解释”。适用于宗教思想文本分析，不等于对所有信仰作单一心理解释。英文触发： translate theological predicates into human terms.
 source_book: 路德维希·费尔巴哈《基督教的本质》
-source_chapter: 三·1.3 核心问题
-tags: [feuerbach, religion, cangjie]
-related_skills: [cangjie-feuerbach-essence-of-christianity-species-being, cangjie-feuerbach-essence-of-christianity-dependence-feeling, cangjie-feuerbach-essence-of-christianity-theology-is-anthropology]
----
+source_chapter: "导论第一章第二节；第一部分；第二部分；1843年第二版序言"
+tags: [feuerbach, anthropology, projection, cangjie]
+related_skills: [cangjie-feuerbach-essence-of-christianity-species-being, cangjie-feuerbach-essence-of-christianity-dependence-feeling]
 
-# 先问人为什么需要，再问他信的是什么
+# 从宗教对象还原人的本质
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-解析述核心问题：人为什么要把自己的本质放到自身之外，变成一个与自己对立的存在者（上帝），然后再向它跪拜？——这个问法本身已包含答案的一半；于是全书任务从「上帝是否存在」转为「上帝的每一个谓词对应人的哪一种能力」；这是一次提问方式的转换，也是本书真正的原创性所在（1.3）。
+费尔巴哈把宗教对象理解为人的本质被对象化后的表达：人先把自己的本质作为一个外在对象来直观，再把这个对象当作独立于人的神圣主体。分析宗教时，应从宗教自身的表述和神性谓词出发，辨认其中所表达的人类能力、情感和关系，再将神学语言译回人的语言。作者在第二版序言中把自己的工作说明为对宗教的历史—哲学分析，以及把宗教的形象语言译为明白的人类语言。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先忠实理解宗教如何表达自己，再分析其神性谓词对应什么人的本质能力或关系，以及这些属性如何被表现为独立的神圣主体。
 
-别只争真假，先问他为什么需要。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把提问转换判为本书的原创性所在（1.3）。
-
-## A2 — 触发场景
-
-只批「这是迷信」，不问人缺什么。
+分析“上帝是爱”“上帝是智慧”“上帝全能”“神意安排”等教义表达，避免只作真假断言，却没有解释这些谓词在人类经验中意味着什么。
 
 ## E — 可执行步骤
 
-1. 写下这个现象
-2. 查参与者从中得到什么
-3. 写一条被满足的功能（安心、归属、秩序）
-4. 查有没有别的满足途径
-5. 据此定工作办法
-6. 试行并回看
+1. 选定一条宗教表述或一个神性谓词，记录其原文语境。
+2. 先说明信仰传统自身如何理解它，不急于替它下结论。
+3. 辨认该谓词所表达的人类能力、情感、愿望或关系。
+4. 分析这些人的属性如何被对象化为一个独立、绝对的神圣主体。
+5. 将该表述译回人本学语言，说明它揭示了人的哪一方面。
+6. 对照宗教实践和文本上下文，检验还原解释是否充分，指出无法由单一属性解释的部分。
 
-**预期产出**：现象、所得、功能、替代、办法、回看。
+**预期产出**：宗教原句、内部语境、神性谓词、人的对应属性、对象化关系、人本学解释及其限制。
 
-**判停条件**：须依政策规定处理宗教事务的事项，按政策。
+## B — 边界与使用纪律
 
-## B — 边界
-
-需要论会被指责为替迷信开脱：解析仍要批判；故本卡要求替代途径（1.3）。
-
-### 使用纪律
-
-- R 段为解析稿对 1.3 的转述。
-- 须一处需要描述。
-- 须一条被满足的功能。
+- 这是费尔巴哈对基督教宗教意识的哲学解释方法，不是经验科学证明，也不能自动解释所有宗教传统。
+- 不得把“宗教对象是人的本质对象化”简化成“信徒只是缺乏某种心理满足”；须保留宗教文本自身的概念结构和历史语境。
+- 作者区分宗教自身的表象与神学对宗教的反思；第一部分主要揭示宗教的人本学内容，第二部分分析神学解释中的矛盾。不能将两部分压成一句“内容真、形式假”。
+- “主词—谓词倒置”“翻译法”“内容/形式分层”是对同一核心方法的不同操作环节，不另拆成多张重复卡。
 
 ## 相关 Skills
 
-- `cangjie-feuerbach-essence-of-christianity-species-being`
-- `cangjie-feuerbach-essence-of-christianity-dependence-feeling`
-- `cangjie-feuerbach-essence-of-christianity-theology-is-anthropology`
+- `cangjie-feuerbach-essence-of-christianity-species-being`：分析神性属性所对应的类本质和人的共同能力。
+- `cangjie-feuerbach-essence-of-christianity-dependence-feeling`：分析宗教感情与人的具体需要、关系。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：路德维希·费尔巴哈《基督教的本质》（解析稿：路德维希·费尔巴哈《基督教的本质》.md）
-- **蒸馏日期**：2026-12-23。
+Ludwig Feuerbach, *Das Wesen des Christentums* (Leipzig: Otto Wigand, 1841), Introduction, Chapter I, §2; Part I and Part II. 参照George Eliot（Marian Evans）英译本第二德文版，1890年重印本及其1843年第二版序言。
+
+蒸馏日期：2027-01-01。
