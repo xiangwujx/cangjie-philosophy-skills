@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-collective-aggregation
 description: |
   当你用「群众需要」为决定背书，却说不清是谁的需要、怎么加总时使用：做聚合检查——主体是谁（个体／群体／人类）、如何加权、少数怎么办；判据是「主体界定＋加权方式＋少数条款」。适用于村民议事、项目取舍、公共投入排序、团队决策。不适用于法定表决程序（按程序）。英文触发： how do many measures become one?
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 2.3 研究者层；三 2.1 命题二 边界
+source_chapter: "第二篇第七章《社会评价》；解析稿锚点：2.3研究者层"
 tags: [li-deshun, collective, cangjie]
 related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-deshun-axiology-universal-particular]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie
 
 说「大家需要」，得说清「大家」是谁。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「集体主体如何聚合」列为本书最值得攻击的三处之一（2.3 研究者层）。
 
