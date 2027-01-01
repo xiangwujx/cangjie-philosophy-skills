@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《帖撒罗尼迦前书》5:12–15
 tags: [bible, paul, community-care, differentiated-support, patience, pastoral-care]
-related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-staged-community-conflict-resolution, cangjie-bible-conscience-disagreement-accommodation]
+related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-staged-community-conflict-resolution, cangjie-bible-conscience-disagreement-accommodation, cangjie-bible-cross-boundary-emergency-care]
 ---
 
 # 差异化共同体关怀：按处境选择提醒、鼓励与扶持
