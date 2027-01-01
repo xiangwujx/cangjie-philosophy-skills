@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 # 「告白体」的陷阱：诚恳不等于成立
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 田边在序言中明确说，懺悔道不是把懺悔当作对象来谈论的“懺悔の哲学”，而是在懺悔之行中成立的哲学；“不实行懺悔而谈论懺悔”不构成懺悔道。把这一点扩展为审查告白文体中的论证缺口，是项目级阅读工具。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 写得越诚恳，越要查论据。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 原文依据为序言pp.7–8关于懺悔道必须被实行而非仅被谈论的论述；态度/论证分栏是项目级操作化。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
