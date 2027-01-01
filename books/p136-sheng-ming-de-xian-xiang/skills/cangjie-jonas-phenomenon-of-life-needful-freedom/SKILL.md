@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## B — 边界
 
-概念勿过度延伸：解析稿提示其非分析哲学用法；故本卡限于维持性问题（0）。
+概念勿过度延伸：本卡将“被需要的自由”限定于生命维持的必要条件，不泛指所有社会选择自由。
 
 ### 使用纪律
 
