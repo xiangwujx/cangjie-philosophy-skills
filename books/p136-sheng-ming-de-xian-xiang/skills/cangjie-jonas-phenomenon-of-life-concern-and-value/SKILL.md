@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-concern-and-value
 description: |
   当有人主张「价值只是人主观赋予的、自然界本无意义」时使用：关切检验——指出凡自我维持者都已有「对它自己而言要紧」的结构，故价值不是事后添加；判据是「一处关切证据＋一句限定」。适用于生态伦理、医学伦理、AI 伦理、教育目的讨论。不适用于须依法律认定权利义务的场合（按法定）。英文触发： concern precedes valuation.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 1.2；2 概念 关切；结语 自然伦理
+source_chapter: "Introduction: On the Subjects of a Philosophy of Life; Third Essay: Is God a Mathematician?; Epilogue: Nature and Ethics"
 tags: [jonas, value, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## R — 原文 / 原著方法论资源
 
-约纳斯要问：如果生命本身就是具有内在性与关切的存在方式，那么价值是否只能由主体「赋予」？其结语以自然伦理收束（1.2；结语）。
+约纳斯从生命的自我维持、目的性和自我关涉出发，追问价值是否完全是外部主体后来赋予的。生命对自身存在具有内在关切，但这种关切不等于有意识的反思或明确的价值判断。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 - R 段为解析稿对 1.2、0 的转述。
 - 须一处证据。
 - 须加限定。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
