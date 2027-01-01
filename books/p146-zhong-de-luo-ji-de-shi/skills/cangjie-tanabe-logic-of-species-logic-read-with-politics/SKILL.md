@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-form-seized-by-politics, cangji
 
 # 逻辑要读清，政治要读进去
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本卡是研究者设计的双重阅读工具，不是田边明示的方法。目标论文有严格的逻辑论证，同时其第一篇与第二篇均涉及共同体、民族、国家、法、经济、政治和社会秩序；应分别重建逻辑结构与政治规范主张，再考察二者如何关联。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-form-seized-by-politics, cangji
 
 只夸精巧，或只骂立场，都读不到。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 原著包含逻辑与政治社会主张；“双读法”是项目级研究程序，不能冒称作者自述。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-form-seized-by-politics, cangji
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-AUDIT.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
