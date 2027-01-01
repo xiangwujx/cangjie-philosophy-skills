@@ -1067,3 +1067,21 @@ Ernesto Perini-Santos在“Un supplément d’âne. La construction d’un parad
 - Ernesto Perini-Santos, “Un supplément d’âne. La construction d’un paradoxe médiéval concernant la théorie de l’action,” pp.9–10，尤其注13；引用Ockham, *Reportatio* II, q.4, OTh V, p.63, ll.19–21；文章数字本：https://philarchive.org/archive/PERUSD-2
 - Nicolás Vaughan, *Ockham’s Conception of Logic as a Rational Science: An Inferentialist Interpretation* (D.Phil. thesis, Oxford, 2013), pp.67–68, note 76；引用Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。
 - Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；确认q.4属于原始Reportatio核心问次。
+
+
+## 66. Ordinatio I, d.30, q.1–2：矛盾命题先后验证与关系实在论的一般论证
+
+本轮找到Rondo Patten Keele对奥卡姆回应Walter Chatton及司各脱关系实在论论证的较完整重建。Keele与《斯坦福哲学百科全书》“Walter Chatton”条目均将奥卡姆扩展“矛盾命题先后验证原则”的关键段落定位于 *Ordinatio* I, d.30, q.1, OTh IV, p.396, ll.8–9。其内容是：同一事物上的矛盾谓词可以先后得到验证，除非（i）有某物发生局部运动，（ii）时间流逝，或（iii）有某物被产生或毁灭。奥卡姆据此指出，命题真值的变化不必总由一个新关系实体或性质实体的产生/消失解释；空间位置变化与时间流逝本身也可能解释真值变化。
+
+Keele还将d.30, q.2, OTh IV, p.321, ll.16–17定位为奥卡姆称关系实在论者“通行意见”背后的“一般论证”的位置。此处提示，奥卡姆并非只否定某个具体关系例子，而是在拆解一类从矛盾谓词先后适用推导额外关系实体的通用论证。
+
+方法处置：已将“先后矛盾谓词—局部运动/时间流逝/实体生成或毁灭”检验补入现有relation-ontology-audit Skill，不新增Skill。实际应用时先明确命题是否关于同一主体的先后变化，再检查位置、时间和实体变化是否已足以解释；不能把先后真值变化本身当作新增实体存在的证明。
+
+证据边界：
+- 关键拉丁论证的OTh IV页行定位来自Keele及SEP二手转引，本轮未直接取得OTh IV p.396和p.321扫描页。
+- Keele对q.1 p.396的引用与其他研究对d.30 q.1早段（如OTh IV p.307、p.309）的引用应并列保留；在未核对整问版面前，不推断其问内结构或页码跨度。
+- 因此本节完成的是可靠二手定位与方法补充，不等于d.30 q.1–2原典逐页审计完成。
+
+来源：
+- Rondo Patten Keele, *Formal Ontology in the Fourteenth Century: The Chatton Principle and Ockham’s Razor* (Ph.D. dissertation, Indiana University, 2002), pp.176–177.
+- Rondo Keele and Jenny Pelletier, “Walter Chatton,” *Stanford Encyclopedia of Philosophy*, §3.3 and note 7；引Ockham, *Ordinatio* I, d.30, q.1, OTh IV, p.396, ll.8–9；另note 7引d.30, q.2, OTh IV, p.321, ll.16–17。
