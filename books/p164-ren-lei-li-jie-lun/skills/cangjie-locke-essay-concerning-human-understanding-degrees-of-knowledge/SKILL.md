@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge
 description: |
-  当一项结论的确定度被含糊对待（都说「确定」，其实程度不同）时使用：等级标注——按直观／推理／感知三级标定确定度；判据是「三级各一条＋一处等级错标」。适用于调查结论、专家论证、案情分析、教学讲解。不适用于须依证明标准认定事实的诉讼裁判（按证明标准）。英文触发： three degrees of knowledge.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第四卷（知识的等级）
-tags: [locke, epistemology, cangjie]
+  当不同结论被一概称为“确定”时使用。依据洛克第四卷第二章：知识的证据程度有直观、论证和感官三种形式，三者的确定性来源不同。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book IV, Chapter II"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, knowledge, certainty, epistemology]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-substance-unknown]
----
+# 区分直观、论证与感官知识
 
-# 知识分三等：直观、论证、感觉
+## R — 原著依据
+洛克区分三种知识。直观知识是心灵直接看见两个观念之间的一致或不一致；论证知识通过中间观念逐步发现关系；感官知识则涉及当前外部个别事物的存在。三者都属于知识，但其证据方式和确定程度不同。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+评价一项知识主张时，先识别它依靠直接观念关系、推理链条，还是感官对外部对象的当前感知；再说明其确定性来自何处。
 
-解析述本书的知识等级：直观知识、论证（推理）知识、感觉知识——三者确定度不同（第四卷）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-都说「确定」，其实分三等。
-
-## A1 — 原著中的应用
-
-解析稿把知识等级判为第四卷的结构（第四卷）。
+## A1 — 原著中的论证
+洛克指出，直观知识最清楚、最确定；论证知识需要中间观念连接，确定性依赖推理各环节；感官知识使我们知道外部个别事物当前存在，但其确定性不同于前两者。
 
 ## A2 — 触发场景
+报告把直接观察、数学推导和基于间接证据的推测都写成同一种“确定事实”。
 
-把推测说成「已经确定」。
+## E — 执行步骤
+1. 写下待评估的命题。
+2. 检查它是否由观念之间的直接比较得到。
+3. 若通过推理得到，列出中间观念和每一步联系。
+4. 若涉及外部对象，说明感官证据及其当前性。
+5. 标注该命题属于直观、论证或感官知识。
+6. 按相应证据方式表述其确定性。
 
-## E — 可执行步骤
-
-1. 列三条结论
-2. 标每条属哪一级
-3. 标错标的那条
-4. 按等级改表述（如「据推断」）
-5. 请人复核
-6. 用于一次汇报
-
-**预期产出**：三结论、等级、错标、改述、复核、汇报。
-
-**判停条件**：须依证明标准认定事实的诉讼裁判，按证明标准。
+**预期产出**：命题、证据路径、知识类型和确定性说明。
 
 ## B — 边界
+- 三种知识不是现代统计学中的置信等级。
+- 感官知识虽属于知识，但不能据此推出所有未被感知的外部性质。
+- 不能把“推理得出”自动等同于“论证知识”；必须检查中间观念的联系。
 
-分级会削弱说服力：解析宁降调；故本卡要求如实标（第四卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第四卷 的转述。
-- 须三级各一条。
-- 须一处等级错标。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge`
-- `cangjie-locke-essay-concerning-human-understanding-probability-opinion`
-- `cangjie-locke-essay-concerning-human-understanding-substance-unknown`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book IV, Chapter II.
