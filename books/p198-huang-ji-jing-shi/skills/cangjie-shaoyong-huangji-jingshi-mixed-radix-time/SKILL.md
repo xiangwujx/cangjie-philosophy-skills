@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: author-structure-with-commentarial-calculation
 source_chapter: 观物篇一至三（元会运世表）；观物外篇上；张行成《皇极经世索隐》
 tags: [shaoyong, number, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-everything-has-a-scale, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth, cangjie-shaoyong-huangji-jingshi-arith-versus-history]
+related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-derivation-marking, cangjie-shaoyong-huangji-jingshi-doubling-generation]
 ---
 
 # 混合进位：三十与十二交替着算
