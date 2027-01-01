@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-practice-of-theory, cangjie-jo
 
 ## A1 — 原著内容与项目迁移
 
-解析稿以专段交代核验范围与标记约定（溯源；标记约定）。
+本项目以专段交代核验范围与标记约定；本卡将其固化为引用诚信规则。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-practice-of-theory, cangjie-jo
 
 ## B — 边界
 
-声明不是免责：解析稿仍作实质判断；故本卡要求标注具体（溯源）。
+声明不是免责：本项目仍须作实质判断；故本卡要求标注具体证据。
 
 ### 使用纪律
 
