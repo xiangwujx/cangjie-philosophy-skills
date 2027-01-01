@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-offense-of-paradox
 description: |
-  当有人对一项要求（信仰、牺牲、承诺）反应激烈、愤怒或嘲讽，你以为「他完全不接受」时使用：冒犯读法——把激烈反应看作被触及的证据，而非无关；判据是「一处冒犯表现＋一条后续跟进」。适用于思想工作、群众沟通、教育转化、家庭谈话。不适用于须依纪律处理对抗行为的执纪场合（按纪律）。英文触发： offense is a response.
+  当分析第三章的“冒犯”（Forargelse）概念时使用：区分理智面对绝对悖论时的冒犯可能性与一般情绪反应。判据是“悖论主张＋冒犯结构＋信仰回应的区分”。不用于判断现实谈话对象是否已经接受某种观点。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 第三章附录「悖论的冒犯」
-tags: [kierkegaard, dialogue, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-indirect-communication, cangjie-kierkegaard-philosophical-fragments-leap-not-inference]
----
+source_chapter: "第三章《绝对悖论》及相关讨论"
+provenance: author-concept
+tags: [kierkegaard, paradox, offense, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
 
-# 被冒犯，也是一种回应
+# 冒犯：理智面对绝对悖论的一种可能回应
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列第三章附录取名「悖论的冒犯」：面对绝对悖论，冒犯是另一种可能的回应方式（第三章附录）。
+第三章把“冒犯”（Forargelse）放在理智与绝对悖论的关系中讨论。冒犯不是一般的不高兴，也不等于一个人被某种说法触动后就会接受它；它是面对悖论时的一种可能回应，与信仰的回应形成区分。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先识别悖论提出了什么，再区分理解、信仰与冒犯等不同回应，不用情绪强度替代概念判断。
 
-他发火，说明这话碰到了他。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「冒犯」判为悖论的一种回应（第三章附录）。
+第三章指出，冒犯使理智与悖论之间的差异显露；悖论并非由理智轻易化解，冒犯也不是对悖论的最终解释。
 
 ## A2 — 触发场景
 
-对方一急，就断定没法谈。
+读者把“冒犯”理解为普通愤怒，或把他人的激烈反应当成其已经接近信仰的证据。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 记下那次激烈反应的原话
-2. 写它被触到的点是什么
-3. 查此前是否已铺垫
-4. 设计一次不辩解的回访
-5. 记录对方是否松动
-6. 决定下一步节奏
+1. 写出文本所说的绝对悖论。
+2. 确认“冒犯”在此处针对的是什么。
+3. 区分理智的反对、冒犯与信仰回应。
+4. 找出作者如何说明这些回应之间的差异。
+5. 不把文本概念直接套在现实对象的心理状态上。
+6. 说明该概念的神学语境。
 
-**预期产出**：原话、触点、铺垫、回访、松动、节奏。
-
-**判停条件**：须依纪律处理对抗行为的执纪场合，按纪律。
+**预期产出**：悖论命题、回应类型、概念差异和语境说明。
 
 ## B — 边界
 
-把反抗当接受会误判：解析只列其为一种回应；故本卡要求后续验证（第三章）。
+- 冒犯不是“对方发火，所以观点已经触及其内心”的心理诊断。
+- 不得将宗教信仰中的冒犯概念用于操纵、施压或评估他人的服从程度。
+- 本卡解释的是作者的神学论证，不是现实沟通技巧。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第三章附录 的转述。
-- 须一处冒犯表现。
-- 须一条后续跟进。
+*Philosophiske Smuler*, chap. III, “Det absolute Paradox”；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-paradox-as-passion`
-- `cangjie-kierkegaard-philosophical-fragments-indirect-communication`
-- `cangjie-kierkegaard-philosophical-fragments-leap-not-inference`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
