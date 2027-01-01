@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-boundaries-not-manipulation
 description: |
   当一项人际技巧有效但让你不舒服（制造缺席、间接施压）时使用：边界过滤——在采用前写清它侵入了谁的什么；判据是「一条侵入清单＋一条替代表达」。适用于谈判、动员、管理、家校沟通。不适用于须依纪律要求执行的正式程序（按程序）。英文触发： strategy passes a boundary test.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 合规说明；一（思想弧线）
+source_chapter: "Project-level ethical review of the book's influence and strategy sections"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: project-tool
 tags: [greene, ethics, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-descriptive-normative, cangjie-greene-laws-of-human-nature-empathy-over-judgement, cangjie-greene-laws-of-human-nature-observe-decode-translate]
 ---
 
 # 策略要先过「边界」这一关
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析指出本书的未完成张力：策略部分语汇仍带权力色彩，而理想型部分要求真诚与整合——究竟教人更善良，还是更高效地显得善良（一）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+本书提供识人、影响他人、自我改善和自我防护等策略。将这些策略限定在知情、自愿、互惠和不伤害的范围内，是项目级伦理约束，不是作者在原书中建立的一套独立伦理程序。
 
 ## I — 方法论骨架
 
