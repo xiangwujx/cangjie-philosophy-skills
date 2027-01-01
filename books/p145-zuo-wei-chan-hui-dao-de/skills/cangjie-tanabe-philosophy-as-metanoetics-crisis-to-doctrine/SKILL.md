@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 # 从废墟里长出的方法：四步
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本卡把序言中的危机叙述、哲学立场转变、净土真宗语汇的哲学转译与绝对批判整理为四步项目综合。田边并未在现有核读文本中将其列为可直接套用的“四步方法”；它是蒸馏者对文本结构的重建。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 先写清败在哪，再谈换什么。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 四步流程属于项目级综合；目前只有序言节选与目录可核，不能据此声称覆盖全书八章的完整方法。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
