@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-failure-cases
 description: |
-  当你要用一套分类框架（自然／文化、定量／定性、理性／感性）去处理一个明显跨界的问题时使用：失效检验——列出三类不适用情形（混合对象、层级交叉、价值争议）；判据是「三类失效＋一句替代」。适用于方法评审、教材编写、跨学科项目、政策设计。不适用于须按既定框架执行的标准作业（按标准）。英文触发： where does the dichotomy fail?
+  当你用二分框架处理跨界问题时使用：检查混合对象、层级交叉和价值争议；这三类检查是项目扩展。Rickert本人已指出两种方法是相对极端，并专门讨论中间领域。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版序言（第六、七版）；XI. Die Mittelgebiete（作者论述为中间领域，三类失效检查为项目工具）
 tags: [rickert, limits, cangjie]
