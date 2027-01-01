@@ -1,9 +1,10 @@
 ---
 name: cangjie-hegel-phenomenology-of-spirit-spirit-ethical-world
 description: |
-  当你分析一个时代的伦理风气（家庭、社会、法律、国家）如何塑造个人行为时使用：伦理世界三查——家庭、社会交往、法律制度各给个人什么指令，哪里互相冲突；判据是「三查＋一处冲突」。适用于社会观察、村治研究、企业伦理、教育环境。不适用于须依政策统一表述的宣传文稿（按口径）。英文触发： from I to we.
+  当你分析家庭义务与公共法律发生冲突时使用：伦理世界检验——分别辨认家庭/神法与城邦/人法的要求，追踪行动者如何选择、冲突如何展开；判据是「两种法则＋一处冲突」。适用于社会观察、村治研究、企业伦理、教育环境。不适用于须依政策统一表述的宣传文稿（按口径）。英文触发： from I to we.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 第四章之后「精神」章；质控说明
+source_chapter: VI.A Spirit: The True Spirit, Ethical Life; Human Law and Divine Law
+provenance: hegel_textual_ancient_ethical_world_plus_project_level_comparative_tool
 tags: [hegel, spirit, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-morality-ought-gap, cangjie-hegel-phenomenology-of-spirit-master-slave-recognition, cangjie-hegel-phenomenology-of-spirit-absolute-knowing-check]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-morality-ought-gap, cangj
 
 ## R — 原文 / 原著方法论资源
 
-「精神」章是全书最长的一部分，讲伦理世界、教化与道德世界观，乃至「绝对自由与恐怖」——以法国大革命为一次实测（质控说明 引《精神现象学》篇定位）。
+VI.A“真实精神/伦理生活”讨论古希腊伦理秩序中的人法与神法、城邦义务与家庭义务及其冲突。后续教化、道德世界观和绝对自由属于VI.B、VI.C等不同环节，不能混作本节同一论证。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-morality-ought-gap, cangj
 
 ## A1 — 原著中的应用
 
-解析稿引库内篇目指出「精神」章含「绝对自由与恐怖」一节（质控说明）。
+本节以古希腊伦理世界为对象，尤其通过家庭义务与城邦法律的冲突展示伦理秩序的内在张力。本卡把这一结构迁移为当代制度冲突分析，必须明确古希腊文本背景。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-morality-ought-gap, cangj
 
 ## B — 边界
 
-伦理不等于顺从：解析稿载「绝对自由与恐怖」一节示其危险；故本卡要求指出冲突（质控说明）。
+不能把古希腊伦理世界直接等同现代家庭、社会和国家制度；本节的核心是特定伦理秩序内部的人法/神法冲突，现代应用只能作比较性分析。
 
 ### 使用纪律
 
