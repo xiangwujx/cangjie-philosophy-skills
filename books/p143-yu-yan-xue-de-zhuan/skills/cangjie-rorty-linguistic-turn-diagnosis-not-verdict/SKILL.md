@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-diagnosis-not-verdict
 description: |
   当你要指出一个体系、一项制度或一位上级的问题，却担心话说太重、关系破裂时使用：分级表述——先把问题定位为「困难／局限／错误」三档，选一档并给出对应证据；判据是「一档定位＋一条对应证据」。适用于内部批评、调研报告、评审意见、组织诊断。不适用于须依纪依法认定性质的审查调查（按纪法）。英文触发： difficulty, not error.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.4 批判 ①
+source_chapter: Rorty Introduction and 1992 retrospective essays; project-level rhetorical framing
+provenance: project_level_problem_severity_and_rhetorical_framing
 tags: [rorty, critique, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-linguistic-turn-meta-circularity, cangjie-rorty-linguistic-turn-therapy-no-cure]
 ---
