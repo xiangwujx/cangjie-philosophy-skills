@@ -5,7 +5,6 @@ description: |
 source_book: 格奥尔格·黑格尔《历史哲学》
 source_chapter: Introduction: The Nature of Spirit; Stages in the Consciousness of Freedom
 provenance: hegel_textual_periodization_plus_project_level_rights_audit
-provenance: hegel_textual_periodization_plus_project_level_rights_audit
 tags: [hegel, freedom, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-four-kingdoms-periodization, cangjie-hegel-philosophy-of-history-state-as-ethical-substance, cangjie-hegel-philosophy-of-history-eurocentrism-audit]
 ---
