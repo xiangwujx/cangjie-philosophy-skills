@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-authority-test
 description: |
   当一个说法只在本系统内被认可、出了系统就无人接受时使用：做越界检验——把这个说法拿到系统外问三个不同背景的人；若一概不被接受，则它靠的是权威而非证据；判据是「三次越界＋判定」。适用于内部口径、行业惯例、宣传话语、学术观点。不适用于须保密的内部事项（按保密）。英文触发： can it cross the boundary?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: §3／CP 5.379—5.381；2.2 立论四
+source_chapter: 初刊 §V；CP 5.379–5.381（辅助定位）
 tags: [peirce, authority, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-peirce-fixation-of-belief-a-priori-test]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-权威法及其败亡：由国家与教会固定信念、设立审查——它能统治大多数人，但败于「其他共同体」的存在：你的权威管不到别人的思想，接触异见即产生怀疑（§3／CP 5.379—5.381；2.2 立论四）。
+权威法通过制度、教育与压制异见来统一群体信念；Peirce承认它能长期治理多数人，但任何机构都无法控制所有主题。接触其他国家、时代的不同信念，会使人意识到自己的观点可能只是成长环境与制度影响的结果（初刊§V；CP 5.379–5.381）。外部三人测试是项目级启发式，不是原文判据。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把「权威法败于其他共同体的存在」列为立论四（2.2）。
+权威法的优势与局限见初刊§V；跨时代、跨国家的观点差异是引发反思的原文线索。
 
 ## A2 — 触发场景
 
@@ -32,10 +32,10 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 1. 写下那个说法
 2. 找三位不同背景的人（行业外、外地、年轻）
-3. 各问一次，记录反应
-4. 三次皆不接受：判为权威依赖
-5. 为它找一条外部证据
-6. 补不上：降级为内部口径
+3. 记录对方的理由、证据与制度背景
+4. 分析自己的信念有多少依赖本系统权威、多少有独立证据
+5. 若发现只靠权威支撑，补充外部检验
+6. 暂时无法补证时，标注适用范围与不确定性，不因外部不接受就直接判错
 
 **预期产出**：说法、三人、反应、判定、外部证据、降级。
 
@@ -43,13 +43,12 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## B — 边界
 
-权威有其用：解析稿指出它能统治大多数人；故本卡只判其可越界性（§3）。
+Peirce承认权威法能维持长期秩序并产生巨大社会成果；其局限在于无法控制所有思想领域，且跨时代/跨文化比较会暴露信念的偶然来源。外部异议本身不是反证（初刊§V）。
 
 ### 使用纪律
 
-- R 段为解析稿对 §3、2.2 的转述。
-- 须三人。
-- 须降级。
+- R 段依据1877年初刊§V；CP段落号仅作辅助定位。
+- 外部三人测试是项目级启发式，不作真伪的单独判据。
 
 ## 相关 Skills
 
@@ -58,6 +57,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 - `cangjie-peirce-fixation-of-belief-a-priori-test`
 
 ## 审计信息
+
+- **2027-01-01初刊核验修订**：统一初刊§V定位，纠正“外部三人不接受即判权威依赖”的过度推断。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
