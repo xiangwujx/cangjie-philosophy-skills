@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「从死亡本体论的批判」判为全书论证主线的起点（项目分析框架）。
+第一篇直接讨论生命、死亡、身体与存在的关系；将其提炼为“起点审查”属于项目方法迁移。
 
 ## A2 — 触发场景
 
