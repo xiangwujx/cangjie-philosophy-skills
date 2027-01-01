@@ -1,45 +1,43 @@
 # 约翰·洛克《人类理解论》· Skill 索引
 
 - 原著：*An Essay Concerning Humane Understanding*
-- 作者：John Locke
-- 本轮主要底本：1700年第四版（洛克生前最后出版版）
-- 版本对照：1690年初版、1694年第二版、1695年第三版
-- 卡片数：13（11项作者方法/思想资源＋2项项目级工具）
+- 本项目主要底本：1700年第四版（洛克生前最后出版的版本）
+- 版本说明：1689年12月实际发行，标题页标1690；1694年第二版、1695年第三版、1700年第四版及后出版本须区分
+- 卡片数：13（11项作者概念/方法资源＋2项项目级工具）
 
-## 作者方法与思想资源（11项）
+## 作者概念与方法资源（11项）
 
 | # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-locke-essay-concerning-human-understanding-no-innate-ideas` | 不把普遍赞同当作天赋证据 | Book I, II–IV |
-| 2 | `cangjie-locke-essay-concerning-human-understanding-experience-two-sources` | 从感觉与反省追溯观念来源 | Book II, I–II |
-| 3 | `cangjie-locke-essay-concerning-human-understanding-simple-complex` | 从简单观念分析复杂观念 | Book II, II, XII |
-| 4 | `cangjie-locke-essay-concerning-human-understanding-primary-secondary` | 区分对象的原初性质与感知效力 | Book II, VIII |
-| 5 | `cangjie-locke-essay-concerning-human-understanding-substance-unknown` | 承认实体观念的认识限度 | Book II, XXIII |
-| 6 | `cangjie-locke-essay-concerning-human-understanding-nominal-real-essence` | 区分名义本质与实在本质 | Book III, III, VI |
-| 7 | `cangjie-locke-essay-concerning-human-understanding-words-and-ideas` | 以观念定词义并检查语言滥用 | Book III, I–XI |
-| 8 | `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge` | 先查理解力的范围再展开问题 | Book I, I; Book IV, I–III |
-| 9 | `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge` | 区分直观、论证与感官知识 | Book IV, II |
-| 10 | `cangjie-locke-essay-concerning-human-understanding-probability-opinion` | 把知识、判断与或然性分开 | Book IV, XIV–XVIII |
-| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 识别观念联结的自然与习惯来源 | Book II, XXXIII（1700新增） |
+| 1 | `cangjie-locke-essay-concerning-human-understanding-no-innate-ideas` | 反天赋原则：检验普遍赞同与先天知识 | Book I, chs. II–IV |
+| 2 | `cangjie-locke-essay-concerning-human-understanding-experience-two-sources` | 经验两源：感觉与反省 | Book II, chs. I–II |
+| 3 | `cangjie-locke-essay-concerning-human-understanding-simple-complex` | 简单与复杂观念：接受、组合、比较和抽象 | Book II, chs. II, XII |
+| 4 | `cangjie-locke-essay-concerning-human-understanding-primary-secondary` | 第一性质、第二性质及第三类能力 | Book II, ch. VIII |
+| 5 | `cangjie-locke-essay-concerning-human-understanding-substance-unknown` | 实体观念与未知支撑者 | Book II, ch. XXIII |
+| 6 | `cangjie-locke-essay-concerning-human-understanding-nominal-real-essence` | 名义本质与实在本质 | Book III, chs. III, VI |
+| 7 | `cangjie-locke-essay-concerning-human-understanding-words-and-ideas` | 词语与观念：意义、沟通和语言滥用 | Book III, chs. I–XI |
+| 8 | `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge` | 知识范围与理解力的边界 | Book IV, chs. I–III |
+| 9 | `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge` | 直观、论证与感官知识 | Book IV, ch. II |
+| 10 | `cangjie-locke-essay-concerning-human-understanding-probability-opinion` | 概率、意见与同意程度 | Book IV, chs. XIV–XVIII |
+| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 观念联结：自然联系与习惯联结 | Book II, ch. XXXIII（1700年新增） |
 
 ## 项目级工具（2项）
 
 | # | Skill | 名称 | 用途 |
 |---|---|---|---|
-| 12 | `cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate` | 原文、解析稿与版本材料交叉核校 | 来源归属与证据范围 |
-| 13 | `cangjie-locke-essay-concerning-human-understanding-version-note` | 《人类理解论》版本核验与引文管理 | 版次与增补控制 |
+| 12 | `cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate` | 原文、解析稿与版本材料交叉核校 | 来源审计 |
+| 13 | `cangjie-locke-essay-concerning-human-understanding-version-note` | 版本核验与引文管理 | 版次控制 |
 
 ## 使用纪律
 
-1. 本轮以1700年第四版为主要底本；引用时须写明卷、章、节及版次。
-2. 1689年12月实际发行，标题页标注1690年；两种年份说法须解释清楚。
-3. 1694年第二版增加身份与差异章节；1700年第四版新增“观念的联结”和“狂热”两章。
-4. “观念的联结”不得归入1690年初版。
-5. 《教育漫话》的教育习惯论不得冒充《人类理解论》原著方法。
-6. 简单观念来自感觉与反省；复杂观念由心灵组合、比较和抽象，不得把心灵说成完全被动。
-7. 名义本质与实在本质的关系须区分实体和混合样式。
-8. 知识、判断和概率须分层，不把洛克的概率理论改写成现代数值概率。
-9. 作者方法资源与项目级版本、来源审计工具必须分开。
+1. 主要引用1700年第四版；不得将1689年实际发行与1690年标题页年份混为一谈。
+2. Book II, Chapter XXXIII“Of the Association of Ideas”属于1700年第四版新增内容。
+3. 1700年第四版还新增Book IV, Chapter XIX“Of Enthusiasm”。
+4. 《教育漫话》是独立作品，不将其教育方法混入《人类理解论》。
+5. 实体基底观念模糊，不等于实体不存在或所有实体知识都不可能。
+6. 感官知识仍被洛克列为知识，但确定性低于直观和论证知识。
+7. 洛克的概率讨论是按证据调整同意程度，不是现代统计数值概率。
+8. 本项目实际有13张卡；旧索引中的教育习惯卡和“未获全文”卡并无独立文件，已移除。
 
-- 原著获取、版本与文本范围：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
-- 原著对照与来源归属审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 原著获取与版本定位：SOURCE-ACCESS.md
+- 原著对照与审计：SOURCE-AUDIT.md
