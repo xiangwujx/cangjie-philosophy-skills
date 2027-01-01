@@ -1,14 +1,14 @@
 ---
 name: cangjie-rickert-cultural-science-generalizing-idiographic
 description: |
-  当团队对成果应找共性规律还是呈现个案争论不下时使用：先明确研究目的，再判断普遍化与个别化方法的相对侧重；不可把两者当成绝对互斥的学科标签。判据是“一处目的判断＋一种写法”。
+  当团队对研究应找共性规律还是呈现个案争论不下时使用：先明确研究目的，再判断普遍化与个别化方法的相对侧重，并检查两者如何混合；不可把它们当成绝对互斥的学科标签。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版序言（第六、七版）；VII. Natur und Geschichte；XI. Die Mittelgebiete
 tags: [rickert, method, cangjie]
 related_skills: [cangjie-rickert-cultural-science-two-kinds-of-simplification, cangjie-rickert-cultural-science-historical-individual, cangjie-rickert-cultural-science-value-relevance]
 ---
 
-# 找规律，还是讲这一件事
+# 普遍化与个别化不是二选一
 
 ## R — 原著论述资源
 
