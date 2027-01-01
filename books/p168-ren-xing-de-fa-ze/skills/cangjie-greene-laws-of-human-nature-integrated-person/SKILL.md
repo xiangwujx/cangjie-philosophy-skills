@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-integrated-person
 description: |
   当一个人在不同场合判若两人、团队因此不信他时使用：整合核查——查公开形象与私下行为差在哪；判据是「一处差异＋一条收敛做法」。适用于干部作风、团队信任、个人品牌、家风。不适用于须依规定区分工作与私人领域的事项（按规定）。英文触发: the integrated human.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 二（理想型）
+source_chapter: "Chapter 9: The Integrated Human; project-level cross-chapter synthesis"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: project-tool
 tags: [greene, character, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-shadows-own, cangjie-greene-laws-of-human-nature-empathy-over-judgement, cangjie-greene-laws-of-human-nature-play-role-cost]
 ---
 
 # 整合的人：不做两张脸
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析述本书的价值目标：成为「整合的人」——能容纳自身阴影、准确理解他人、在群体压力下保持独立判断（二 核心立论）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第九章目录包含“The Integrated Human”小节，导言也提出发展更高的理想自我。本卡把它扩展为跨情境保持自我认识、承认矛盾并减少投射的综合人格模型；这是项目级综合，不应说成作者为全书给出的正式人格类型定义。
 
 ## I — 方法论骨架
 
