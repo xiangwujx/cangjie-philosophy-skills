@@ -3,7 +3,7 @@ name: cangjie-sandel-limits-priority-right-good
 description: 当正义原则被认为可以完全独立于任何善的观念时使用；检查权利、正义和善生活之间是否存在无法回避的规范前提。
 source_book: Michael J. Sandel, Liberalism and the Limits of Justice
 source_chapter: Introduction; ch. 4; Conclusion
-source_edition: 2nd edition, Cambridge University Press, 1998
+source_edition: 1998 second edition (shared main text with 1982 first edition)
 provenance: author-argument
 tags: [sandel, priority-of-right, good, justice]
 ---
