@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-four-sentences
 description: |
   当你要为一条修养路线写一句总纲，又怕它被简化成口号时使用：总纲＋争点——写出四句纲领，同时注明后人由此分出的两条解释路径；判据是「四句＋两条分歧」。适用于课程设计、家风家训、理论讲授、企业文化。不适用于须统一表述口径的宣传材料（按口径）。英文触发： the four sentences and their split.
 source_book: 王阳明《传习录》
-source_chapter: 合规说明 材料范围；一 第 3 层
+source_chapter: Lower Volume, Huang Zhilu record; Qian Dehong's chronology; Wang Ji's 天泉证道记
+provenance: author_late_teaching_in_disciple_records_plus_project_level_interpretive_comparison
 tags: [wangyangming, doctrine, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yangming-chuanxilu-internal-check]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-四句教与天泉证道：四句为总纲，门人由此分化为「四有」「四无」两路（合规说明 材料范围；一 第 3 层）。
+四句教的文本主要见《传习录》下卷黄直录，并须参照钱德洪《阳明先生年谱》、王畿《天泉证道记》等记录。后学围绕四句形成“四有”“四无”等不同解释；这些记录和解释有不同文本层次，不能简化为王阳明本人留下的两套互斥定论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把「四句教与天泉证道」列入材料范围要目（合规说明）。
+四句教是王阳明晚年重要教法，其记录与天泉证道事件相关；本卡把不同门人解释并列，是项目级文本比较工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-
 
 ## B — 边界
 
-总纲易僵化：解析稿指出下卷最杂、说法有成熟度差；故本卡要求并列分歧（一 第 1 层）。
+四句教不能脱离提出背景和门人记录层次；四有/四无之争须结合《传习录》、年谱及王畿记录比较，不能只摘一句作唯一标准。
 
 ### 使用纪律
 
