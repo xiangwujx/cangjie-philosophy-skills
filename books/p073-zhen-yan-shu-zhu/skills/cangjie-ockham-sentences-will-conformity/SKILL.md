@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctiones XVII qq.1–3, XLI q.1, XLI q.un., XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctiones XVII qq.1–3, XLI q.1, XLI q.un., XLIII q.1, XLVIII quaestio unica；Reportatio IV, qq.3–5；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -158,6 +158,47 @@ Kilcullen还指出，奥卡姆认为在大多数情形下，预定的理由是�
 **边界：**该论证属于奥卡姆的恩宠、功德与预定神学。可迁移的是准备条件、功德、自由给予与权利义务之间的区分；不能把神学恩宠直接等同于现代组织奖励、法律利益或绩效报酬。
 
 来源：Ockham, *Ordinatio* I, d.41 q. unica, OTh IV, p.600及pp.606–607；John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221。
+
+## 补充：拆分洗礼的恩宠、罪责、惩罚与习性效果（Reportatio IV, qq.3–5）
+
+Reportatio IV qq.3–5围绕洗礼的效果展开。Eric W. Hagedorn将三问作为一个连续专题翻译为“德性与恩宠的注入及洗礼中罪责的解除”（2021年版第27章，pp.315–331）；SCTA/LombardPress的Lyon 1495转录显示，q.5的回答以“关于这些问题”统摄前面的问题，并集中处理恩宠、罪责、惩罚及德性注入的关系。
+
+### 一、洗礼的效果必须分层
+
+奥卡姆区分：
+- **罪责（culpa）**：既往罪行及其对主体的罪责状态；
+- **恩宠（gratia/charitas）**：神圣接纳及/或灵魂中被注入的习性；文本提醒，恩宠、爱德及其名称/概念须按具体语境区分；
+- **永恒惩罚（poena aeterna）**：在当前神圣秩序中，洗礼使受洗者成为配得永生者，故永恒惩罚被解除；
+- **暂时惩罚（poena temporalis）**：再分为自愿承担的补赎/忏悔义务与自然惩罚（如饥饿、口渴、死亡等）。成人在洗礼前对既往罪行承担的补赎义务可被解除；婴儿并无此前自愿承担的补赎义务，因此不存在相同意义上的“解除”。自然惩罚则仍然保留，除非上帝另行安排。
+
+### 二、罪责解除与恩宠注入不是逻辑上不可分的同一效果
+
+奥卡姆认为，按上帝绝对能力，上帝可以在不注入恩宠的情况下解除罪责和惩罚；但在当前实际秩序中，洗礼通常伴随恩宠注入。后者属于由经文与教会权威支持的信仰结论，不能假装是单凭自然理性必然证明的结论。
+
+这要求区分“上帝能够分别做两件事”与“当前秩序中两件事通常同时发生”。不能由实际秩序中的共现推出逻辑必然，也不能由绝对能力下可分离推出当前秩序中二者没有关联。
+
+### 三、德性习性与德性行为的依赖关系必须逐项检验
+
+奥卡姆分别讨论：
+1. 恩宠/爱德能否在没有信德与望德时被注入；
+2. 恩宠能否在没有道德德性时被注入；
+3. 是否所有道德德性都会被注入；
+4. 注入的道德德性与自然习得的同名德性是否属于同一物种。
+
+其核心方法是：**不能从行为之间的依赖关系，直接推出习性之间具有同样的依赖关系。**例如，在当前行动秩序中，意志行为可能先要求理智活动；但这不证明意志习性必须在本体上依赖理智习性。上帝可以暂停或绕过自然习性的生成路径，直接注入某种习性。自然习得与超自然注入的习性也可能因其来源、目的与形式条件不同而有物种差异，即使它们能引发相似行为。
+
+**执行步骤：**
+1. 将洗礼效果拆为罪责、恩宠、永恒惩罚、暂时惩罚与德性习性，不用“洗礼赦罪”一个短语包办全部。
+2. 对惩罚分别判断其为永恒/暂时、自然/自愿承担、当前义务/既往责任。
+3. 区分罪责解除与恩宠注入，分别检验二者在绝对能力下是否可分离，以及在当前秩序中是否同时发生。
+4. 区分习性与行为；若行为A在自然秩序中依赖行为B，不直接推出习性A在本体上依赖习性B。
+5. 区分自然习得的德性与超自然注入的德性，检查来源、目的、对象与行为方式是否相同。
+6. 判断某项效果由谁产生：上帝是实际的有效因；洗礼作为圣事可构成*causa sine qua non*（必要条件），但不因此就是产生恩宠或解除罪责的有效因。
+7. 分开报告当前神圣秩序中的事实与上帝绝对能力下的可能性；不要把信仰前提伪装成自然理性证明。
+
+**边界：**这些论证属于洗礼、恩宠、罪责与救恩秩序。可迁移的是效果分层、自然/自愿惩罚区分、习性/行为依赖检验及有效因/必要条件区分；不能将洗礼的神学因果结构直接等同于现代法律程序、医疗治疗或组织培训。
+
+来源：Reportatio IV, qq.3–5, OTh VII, pp.43–55（项目既有批判版定位）；SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 4, qq.3–5, resources *wo8uy7-d1e2331*, *wo8uy7-d1e2343*, *wo8uy7-d1e2356*, Lyon 1495；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.27, pp.315–331.
 
 ## 补充：区分预定的对象、效果与受造者的功德（Ordinatio I, d.41 q.1，Lyon 1495见证）
 
