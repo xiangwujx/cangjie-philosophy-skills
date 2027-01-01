@@ -1,7 +1,7 @@
 ---
 name: cangjie-plato-arts-dialogues-rhetoric-by-soul-type
 description: |
-  当你用同一套说法对所有人讲同一件事，效果悬殊时使用：按对象配法——先判对方是哪一类听众（重事实、重情面、重利害），再选入口；判据是「三类听众＋三种入口」。适用于群众工作、宣讲、销售、家长沟通。不适用于须统一口径的正式发布（按口径）。英文触发： match the speech to the soul.
+  当你需要按听众差异调整言说时使用：先了解听众的灵魂特征，再选择适合的论述方式与时机。若使用“重事实/重情面/重利害”三类模型，须标明它是项目级启发式，不是柏拉图的固定分类。适用于群众工作、宣讲、销售、家长沟通。不适用于须统一口径的正式发布（按口径）。英文触发： match the speech to the soul.
 source_book: 柏拉图《文艺对话集》
 source_chapter: 第2节 F5；第4节 斐德若篇
 tags: [plato, persuasion, cangjie]
@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-arts-dialogues-rhetoric-needs-truth, cangjie-plat
 
 ## R — 原文 / 原著方法论资源
 
-好修辞须按灵魂类型对症下药——不知听众类型而一律施说，等于乱用药（第2节 F5）。
+《斐德若篇》把修辞比作引导灵魂的技艺：说话者需辨识不同灵魂类型，了解何种言说对何种灵魂有效，并掌握何时说、何时保持沉默（271c–272b）。原文没有将听众固定分成“重事实/重情面/重利害”三类。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-arts-dialogues-rhetoric-needs-truth, cangjie-plat
 
 同一句话，对三个人得有三个入口。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「按灵魂类型施治」列为 F5 第二条（第2节 F5）。
+按灵魂类型安排言说方式有原文依据；本卡三类听众入口是项目级简化模型（Phaedrus 271c–272b）。
 
 ## A2 — 触发场景
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-plato-arts-dialogues-rhetoric-needs-truth, cangjie-plat
 ## E — 可执行步骤
 
 1. 写下要说的一件事
-2. 分三类听众（重事实／重情面／重利害）
-3. 为每类写一个入口句
-4. 各找一个实例
-5. 实际讲两次并观察反应
-6. 保留有效入口，删无效句
+2. 先记录听众的知识背景、关切、情绪与理解方式
+3. 若采用三类听众启发式，标注为项目模型而非柏拉图原分类
+4. 为不同听众选择合适的概念解释、论证顺序与例证
+5. 实际沟通并观察是否真正理解，而不只看是否被说服
+6. 根据反馈调整表达，并保留事实与论证标准
 
 **预期产出**：事、三类听众、入口句、实例、观察、删留。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-arts-dialogues-rhetoric-needs-truth, cangjie-plat
 
 ## B — 边界
 
-分型不等于贴标签：解析稿指出施治须先知真理；故本卡要求先确事实再配法（第2节 F5）。
+灵魂类型分析不是给人贴固定人格标签；柏拉图要求的是深入认识灵魂并据此安排言说。三类听众只是现代沟通启发式，不可冒充柏拉图的分类（Phaedrus 271c–272b）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-arts-dialogues-rhetoric-needs-truth, cangjie-plat
 - `cangjie-plato-arts-dialogues-art-legitimacy-court`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据Phaedrus 271c–272b明确灵魂类型辨识有原文依据，三类听众分类属于项目级启发式。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
