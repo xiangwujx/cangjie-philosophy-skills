@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-true-opinion-not-knowledge, cangjie-pl
 
 「说明白」到底是要说出来、拆开，还是分清？
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「说明有三义」列为概念层要点，并指出说明败于辩护循环（一 层2；一 阅读质量 段）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-true-opinion-not-knowledge, cangjie-pl
 - `cangjie-plato-theaetetus-definition-refusal`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据201c–210d校正logos三义及其未决性质，不把它们写成已确立的定义。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
