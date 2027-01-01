@@ -3,7 +3,7 @@ name: cangjie-boethius-consolation-forgot-who-you-are
 description: |
   当一个人陷入长久的自我否定与身份崩塌（被免职、被误解、退休、失亲）时使用：失忆诊断——请他复述三件「我本来在做什么、我凭什么、我为谁」；判据是「三句复述＋一处恢复」。适用于干部谈心、失意者陪伴、退休适应、家庭危机。不适用于临床抑郁与创伤后应激（按医疗）。英文触发： the cure begins with memory.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: Book I Prosa 6: Philosophy's diagnosis of Boethius
+source_chapter: Book I Prosa II: Philosophy diagnoses Boethius as having temporarily forgotten himself
 provenance: author_textual_motif_plus_project_level_identity_reflection
 tags: [boethius, identity, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-providence-vs-fate]
@@ -13,7 +13,7 @@ related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-co
 
 ## R — 原文 / 原著方法论资源
 
-全书最深的句子在卷一第六节：女神说囚徒的病是「他忘了自己是谁」——一切哀歌皆为失忆症，哲学的第一疗效是记忆恢复（anamnesis）：记起人的本性是理性的，理性的本性指向至善（前言；一·6）。
+关键文本在卷一第二节（Book I Prosa II）：哲学女神说囚徒“暂时忘记了自己”（sui paulisper oblitus est），并表示待他重新认出哲学后便能恢复记忆。这里首先是对话中的文学性诊断和哲学记忆主题；不能直接把它等同柏拉图完整的回忆说（anamnesis），也不能据此推出“所有哀歌都是失忆症”。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-co
 
 ## A1 — 原著中的应用
 
-解析稿把「忘了自己是谁」判为全书最深的句子与第一疗效（前言）。
+原文依据是Book I Prosa II的“暂时忘记自己”；三句身份复述是本项目设计的反思练习，不是原著步骤。
 
 ## A2 — 触发场景
 
