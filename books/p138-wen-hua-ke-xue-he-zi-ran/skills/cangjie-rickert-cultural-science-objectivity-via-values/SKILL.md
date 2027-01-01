@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-objectivity-via-values
 description: |
-  当有人质疑「你既然有选取原则，结论就是主观的」时使用：客观性重述——客观性不在于没有选取，而在于选取原则可公开、可被同行检验、可对同一材料重复使用；判据是「三条客观性条件＋一处公开」。适用于学术方法答辩、评审质疑、调查报告、政策评估。不适用于须依司法证据规则认定的案件事实（按法定）。英文触发： objectivity through shared values.
+  当有人质疑价值关联必然导致主观时使用：说明Rickert如何以具有普遍有效性的文化价值引导历史研究的选择；不得把它简化成研究者无价值立场、公众共识或同行重复性。项目检查表须另行标明为迁移工具。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：X. Die historischen Kulturwissenschaften；XIV. Die Objektivität der Kulturgeschichte
 tags: [rickert, objectivity, cangjie]
