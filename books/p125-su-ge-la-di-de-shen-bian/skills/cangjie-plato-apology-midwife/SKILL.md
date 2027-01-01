@@ -2,8 +2,8 @@
 name: cangjie-plato-apology-midwife
 description: |
   当你带人（下属、学生、孩子）时总是直接给答案，对方始终不长本事时使用：助产三步——问他已经知道什么、让他自己说出下一步、只在卡住处补一个提示；判据是「一次助产对话＋对方自答」。适用于带教、家庭教育、团队培养、咨询。不适用于时间紧迫须直接指令的场合（按指令）。英文触发： deliver, don't pour.
-source_book: 柏拉图《苏格拉底的申辩》
-source_chapter: 4 概念 助产术；3 第二环
+source_book: 柏拉图《泰阿泰德篇》（跨篇补充，非《申辩篇》原文）
+source_chapter: 148e–151d
 tags: [plato, teaching, cangjie]
 related_skills: [cangjie-plato-apology-elenchus, cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-unexamined-life]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-apology-elenchus, cangjie-plato-apology-meta-igno
 
 ## R — 原文 / 原著方法论资源
 
-灵魂的助产术（Maieutics）：苏格拉底自称灵魂的助产士，其哲学活动不是灌输知识，而是通过诘问帮助他人分娩出内在于灵魂的真知（4 概念 助产术）。
+**来源校正：本方法不见于《申辩篇》**。苏格拉底自比助产士的论述见《泰阿泰德篇》148e–151d：他帮助对话者产出思想，并检验产出的思想是否真实、是否只是幻影。该比喻不等于柏拉图在此确立了“所有知识先天内在于灵魂”的普遍理论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-plato-apology-elenchus, cangjie-plato-apology-meta-igno
 
 ## A1 — 原著中的应用
 
-解析稿把助产术列为核心概念，并注明其预设知识先验内在于灵魂（4 概念 边界）。
+助产术的文本来源是《泰阿泰德篇》148e–151d，不是《申辩篇》。此卡保留在本书Skill集合中，仅作为跨篇补充；其带教流程是现代项目级操作化。
 
 ## A2 — 触发场景
 
@@ -43,13 +43,12 @@ related_skills: [cangjie-plato-apology-elenchus, cangjie-plato-apology-meta-igno
 
 ## B — 边界
 
-助产预设内在知识：解析稿明示此预设；故本卡不排斥必要讲授（4 概念 边界）。
+助产比喻是对话方法的隐喻，不能直接推成所有知识都先天内在。现代带教仍需讲授、示范与纠错；“只给一个提示”和独立比例属于项目级操作。
 
 ### 使用纪律
 
-- R 段为解析稿对 4 概念、3 第二环 的转述。
-- 须只给提示。
-- 须记比例。
+- 本卡为跨篇补充，原文来源是《泰阿泰德篇》148e–151d。
+- 助产流程与独立比例是现代带教操作化，不是原文步骤。
 
 ## 相关 Skills
 
@@ -58,6 +57,8 @@ related_skills: [cangjie-plato-apology-elenchus, cangjie-plato-apology-meta-igno
 - `cangjie-plato-apology-unexamined-life`
 
 ## 审计信息
+
+- **2027-01-01来源归属修订**：将来源从《申辩篇》改为《泰阿泰德篇》148e–151d，明确此卡是跨篇补充。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
