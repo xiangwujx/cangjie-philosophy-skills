@@ -3,7 +3,7 @@ name: cangjie-bible-conscience-disagreement-accommodation
 description: |
   当共同体成员在非核心实践、饮食、节期或个人良心事项上存在不同判断时使用：先确认争议不涉及伤害与核心责任，再彼此接纳、不轻视或定罪；允许个人在良心中形成确信，同时避免用自己的自由使他人跌倒，并以和平与共同建造为优先。依据《罗马书》14:1–23、15:1–7。不可用来掩盖侵害、压制举报或把所有价值冲突都降为个人偏好。
 source_book: 《圣经》
-source_chapter: 《罗马书》14:1–23；15:1–7
+source_chapter: 《罗马书》14:1–23；15:1–7；比较《哥林多前书》10:23–33
 tags: [bible, romans, conscience, disagreement, accommodation, peace]
 related_skills: [cangjie-bible-staged-community-conflict-resolution, cangjie-bible-communal-deliberation-and-resolution, cangjie-bible-self-examination-before-correction]
 ---
@@ -21,6 +21,8 @@ related_skills: [cangjie-bible-staged-community-conflict-resolution, cangjie-bib
 - **14:19–23**：追求和平与彼此建造；不要为饮食毁坏共同体；个人行动应符合自己的信念，不应违背良心行事。
 - **15:1–7**：有能力者承担软弱者的软弱，不单求自己喜悦；彼此接纳，以共同体的建造为目标。
 
+**比较文本：《哥林多前书》10:23–33。** 保罗以祭偶像之物的食用情境说明：行为是否可行，还要检验是否有益、是否造就他人；在市场购买或赴不信者家中用餐时，不必无端追问；若有人明确指出食物曾献祭，则应为对方的良心而 abstain（不食），并以不求自己的利益、求众人的益处作为行动原则。该段与《罗马书》14章同样要求考虑他人的良心与共同体建造，但前者针对祭偶像食物和具体用餐场景，后者更广泛讨论饮食、守日和成员间彼此接纳，不能把两段压成完全相同的争议。
+
 ## I — 方法论骨架
 
 **先区分争议性质；对非核心实践分歧彼此接纳，不轻视、不定罪；允许个人在良心中形成确信；行使自身自由时考虑对他人的影响；优先维护和平与共同建造。**
@@ -29,7 +31,7 @@ related_skills: [cangjie-bible-staged-community-conflict-resolution, cangjie-bib
 
 ## A1 — 原著中的应用
 
-保罗面对的是不同成员对饮食和守日的不同判断。他要求双方停止彼此轻视和定罪；每个人在自己的心意中形成确信，并向上帝负责；具有较大行动自由的人不应只强调自己的权利，还要避免使他人跌倒。15章进一步要求有能力者承担软弱者的软弱，并以彼此接纳建立共同体。
+保罗面对的是不同成员对饮食和守日的不同判断。他要求双方停止彼此轻视和定罪；每个人在自己的心意中形成确信，并向上帝负责；具有较大行动自由的人不应只强调自己的权利，还要避免使他人跌倒。15章进一步要求有能力者承担软弱者的软弱，并以彼此接纳建立共同体。《哥林多前书》10章则把这一原则落实到市场购买和赴宴场景：通常不必无端调查食物来源，但若有人明确指出祭祀背景，就应顾及对方良心而放弃食用；行动应检验是否有益、是否造就他人，以及是否寻求众人的益处。
 
 ## A2 — 触发场景
 
@@ -48,6 +50,7 @@ related_skills: [cangjie-bible-staged-community-conflict-resolution, cangjie-bib
 6. **采取适度调适**：在不违反基本责任的前提下，调整非必要做法，为不同成员留出空间。
 7. **优先共同建造**：把和平、合作和共同目标置于争胜之上；必要时安排互不强迫的并行实践。
 8. **定期复核边界**：检查原本的非核心分歧是否已转化为实际伤害或权利问题，及时调整处理方式。
+9. **对自由行为做外部影响测试**：在具体行动前，分别询问：行为本身是否正当？是否有益并能造就共同体？是否会损害他人的良心或参与？是否只追求自己的便利？若明确知道行动会使他人受损或被迫违背良心，在不损害基本权利的前提下调整或放弃该行为。
 
 **预期产出**：争议性质判断、共同底线、各方良心边界、可调适事项清单、避免伤害的安排和复核记录。
 
@@ -64,8 +67,10 @@ related_skills: [cangjie-bible-staged-community-conflict-resolution, cangjie-bib
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《罗马书》14:1–23；15:1–7。
+- **原文锚点**：SBLGNT，《罗马书》14:1–23；15:1–7；比较《哥林多前书》10:23–33。
 - **来源层级**：接纳、不轻视、不定罪、按良心确信行事、避免使人跌倒、追求和平和彼此建造为文本依据；争议分类表、共同底线清单和并行实践安排为项目操作化。
 - **底本入口**：https://www.biblegateway.com/passage/?search=Romans+14&version=SBLGNT
 - **辅助核对**：https://www.biblegateway.com/passage/?search=Romans+15%3A1-7&version=SBLGNT
+- **比较文本**：https://www.thekoinebible.com/text/sblgnt/1-corinthians/10.html
+- **研究辅助**：https://www.sbl-site.org/wp-content/uploads/2024/11/HeilCorinthians.pdf
 - **蒸馏日期**：2027-01-02
