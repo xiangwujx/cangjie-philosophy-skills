@@ -2,7 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-two-societies
 description: |
   当公民政府与宗教组织的权限发生混淆时使用。依据洛克《宽容书简》：区分政府保护公民利益的职责与教会组织公共敬拜的目的，并分别限定其权力和手段。
-source_book: John Locke, Epistola de Tolerantia
+source_book: John Locke, *Epistola de Tolerantia* (Gouda, 1689); auxiliary translation: William Popple, *A Letter Concerning Toleration* (London, 1689).
 source_chapter: "The letter's definitions of the commonwealth and the church; jurisdictional argument"
 source_edition: "1689 Latin original; compare Popple's 1689 English translation and 1690 corrected edition"
 provenance: author-argument
