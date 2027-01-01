@@ -8,7 +8,7 @@ tags: [boethius, reframing, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-true-happiness]
 ---
 
-# 换框三步：轮盘、至善、整体
+# 安慰的三步：从失去到重新站立
 
 ## R — 原著论述资源
 
