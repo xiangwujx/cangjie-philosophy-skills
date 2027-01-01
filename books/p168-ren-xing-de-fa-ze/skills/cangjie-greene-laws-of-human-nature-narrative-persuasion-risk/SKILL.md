@@ -2,8 +2,8 @@
 name: cangjie-greene-laws-of-human-nature-narrative-persuasion-risk
 description: |
   当一份材料靠几个生动案例说服了全场，但你心里不踏实、说不出为什么时使用：证据分级——把事例归纳与受控检验分开评估；判据是「一处证据类型＋一条补证要求」。适用于方案评审、经验推广、宣讲材料、调研报告。不适用于须依统计数据作结论的实证研究（按统计）。英文触发： vivid story, weak evidence.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Introduction and Chapter 1; project-level critical reading of historical narratives"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Introduction and the book’s historical case narratives; project-level evidence-quality audit."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
 provenance: project-tool
 tags: [greene, critique, cangjie]
