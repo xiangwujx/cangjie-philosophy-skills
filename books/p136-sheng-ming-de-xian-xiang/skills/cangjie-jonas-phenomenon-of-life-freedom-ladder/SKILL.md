@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「自由阶梯」列为核心论证的一环（项目级综合判断）。
+本卡的“自由阶梯”是对第三、第四和第七篇相关论述的跨篇综合，不是作者明列的固定等级表。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## B — 边界
 
-阶梯非目的论进步：本项目此前分析说明失效条件；故本卡只作核算（项目级应用判断）。
+跨篇综合不代表演化目的论或必然进步；自由能力提升可能同时伴随脆弱性与依赖增加。
 
 ### 使用纪律
 
