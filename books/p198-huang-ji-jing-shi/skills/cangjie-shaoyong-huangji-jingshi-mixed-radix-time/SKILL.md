@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-mixed-radix-time
 description: |
   当你要给一个很长的时间跨度立刻度，用单一的十进制既不直观也不好记时使用：进位核——按习惯周期交替进位（十二、三十）再算总长；判据是「一条位权表＋一次独立验算」。适用于长期规划、年鉴编排、轮值排期、代际工作。不适用于须依法定历法确定日期的事项（按历法）。英文触发： mixed-radix time reckoning.
 source_book: 邵雍《皇极经世》
-source_chapter: 2.2（元会运世算术）
+provenance: author-structure-with-commentarial-calculation
+source_chapter: 观物篇一至三（元会运世表）；观物外篇上；张行成《皇极经世索隐》
 tags: [shaoyong, number, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-everything-has-a-scale, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth, cangjie-shaoyong-huangji-jingshi-arith-versus-history]
 ---
 
 # 混合进位：三十与十二交替着算
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述时间刻度的精确算术：1 世 = 30 年；1 运 = 12 世 = 360 年；1 会 = 30 运 = 10,800 年；1 元 = 12 会 = 129,600 年——进位是交替的：世→运用十二，运→会用三十，会→元用十二，构成一个混合进位制，与十进的历法体系不同，而与十二月、三十日的历法直觉相合（2.2）。
+《观物篇》以日、月、星、辰标记元、会、运、世的层级，表格呈现其循环编号。常见换算为一元十二会、一会三十运、一运十二世、一世三十年，即12×30×12×30＝129600年；但“一世三十年”等完整单位解释，在张行成《皇极经世索隐》、王植《皇极经世书解》等后世解释中有明确展开，引用时必须标注注家，不能全部写成邵雍正文的逐字说明。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
