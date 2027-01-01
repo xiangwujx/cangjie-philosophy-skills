@@ -11,7 +11,7 @@ related_skills: [cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-ling
 
 # 十年与二十五年后：两篇回顾
 
-## R — 原文 / 原著方法论资源
+## R — 来源与项目工具归属
 
 1992 年第二版增补《二十五年后》新序：当年的「困难」已演变为运动的分裂——再版序言是思想史最诚实的文体之一（1.1；1.3）。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-ling
 
 ## A1 — 原著中的应用
 
-解析稿把《二十五年后》判为「迟到的坦白」（1.1）。
+1992年版包含两篇回顾文章；把它们转成旧项目复盘格式是项目级工具。
 
 ## A2 — 触发场景
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-ling
 
 ### 使用纪律
 
-- R 段为解析稿对 1.1、1.3、1.4 的转述。
+- R段依据Rorty导论、选集编排或明确标注的1992年追记作中文概括，不是逐字引文。
 - 须一处旧判断。
 - 须一条今日修正。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-ling
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1967年选集导论及1992年增补文本定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《语言学的转向》（解析稿：理查德·罗蒂《语言学的转向》Y.md）
+- **底本**：Richard Rorty (ed.), The Linguistic Turn: Recent Essays in Philosophical Method（1967）；1992年版增收两篇追记。原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
