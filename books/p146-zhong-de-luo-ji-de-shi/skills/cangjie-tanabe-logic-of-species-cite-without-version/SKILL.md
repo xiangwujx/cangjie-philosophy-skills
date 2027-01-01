@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-cite-without-version
 description: |
-  当你引用一本版本不明、页码无从核对的译述或研究性文本时使用：低调引法——不标页码、不摘金句、以结构复原加标注代替原文引；判据是「三处标注＋一句范围声明」。适用于理论写作、培训讲义、调研报告、文献综述。不适用于须依原版作考据的学术研究（按考据）。英文触发： cite structure, not quotes.
+  当同一作品存在初刊、全集、选集和数字转录等多个文本载体时使用：版本页码管理——标明实际底本、编辑处理与页码体系，不把网页行号当原著页码；判据是“一项底本声明＋一项页码对应说明”。适用于学术写作、文献综述和数字人文研究。英文触发： distinguish editions and pagination.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 项目级版本、底本与页码管理工具；见SOURCE-ACCESS.md
 tags: [tanabe, citation, cangjie]
