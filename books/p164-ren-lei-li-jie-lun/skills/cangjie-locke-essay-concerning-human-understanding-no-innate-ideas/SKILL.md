@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-no-innate-ideas
 description: |
-  当一个说法靠「人人都懂」「这是常识」支撑，却拿不出它从何而来时使用：来源追问——查这个观念是人何时、从哪里得到的；判据是「一处来源追溯＋一条无来源标记」。适用于政策宣讲、理论辨析、教育设计、群众工作。不适用于须依公理体系内部推演的技术论证（按体系）。英文触发： where did this idea come from?
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第一卷（反天赋观念）
-tags: [locke, epistemology, cangjie]
-related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-two-sources, cangjie-locke-essay-concerning-human-understanding-words-and-ideas, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge]
----
+  当某个原则被称为“人人天生都知道”时，检验其是否确实在心灵中先天存在。依据《人类理解论》第一卷：普遍赞同既未被事实证实，也不能单独证明天赋；必须区分天赋能力与实际具有某个观念。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book I, Chapters II–IV"
+source_edition: "1700 fourth edition; compare 1690 first edition"
+provenance: author-method
+tags: [locke, innate-ideas, epistemology]
+related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-two-sources, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-words-and-ideas]
+# 不把普遍赞同当作天赋证据
 
-# 先别假定「天生就知道」
+## R — 原著依据
+洛克反对把某些思辨原则和实践原则说成心灵出生时已实际刻印的知识。他指出，所谓普遍赞同并不存在；儿童和被认为缺乏理性能力的人并未实际认识这些原则。若把“天赋”退回为人具有认识能力，那么所有后来可能学会的真理都可以被称为天赋，天赋原则与后天获得的知识便失去区分。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+检验天赋主张时，区分实际存在于心灵中的观念与获得观念的能力；检查是否存在普遍、实际的认知与赞同，再检验是否有经验来源足以解释观念的形成。
 
-解析述本书第一卷的任务：批判天赋观念论——没有任何观念是心灵原初就刻着的，须追问每个观念的来源（第一卷）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-「人人都懂」这句话，先问它是怎么来的。
-
-## A1 — 原著中的应用
-
-解析稿把反天赋观念判为第一卷的主线（第一卷）。
+## A1 — 原著中的论证
+洛克以“凡存在者存在”及“不可能同一事物既存在又不存在”等原则为例，质疑儿童是否实际理解并赞同这些命题；他进一步反驳“等到使用理性时才认识”的补救说法，因为后天学习不能证明先天刻印。
 
 ## A2 — 触发场景
+有人以“所有正常人都知道”“这是天性”作为论证，却无法说明实际认知发生的条件。
 
-拿「常识」压人，说不出常识来自哪里。
+## E — 执行步骤
+1. 写明被称为天赋的具体观念或原则。
+2. 区分主张的是先天能力、先天倾向，还是实际存在的知识。
+3. 检查是否存在普遍而实际的认知与赞同。
+4. 考察儿童、学习者及不同文化情境中的认知事实。
+5. 检查感觉、反省、教育或推理是否足以解释其来源。
+6. 将结论限定为“未证明先天刻印”或提出更精确的主张。
 
-## E — 可执行步骤
-
-1. 写下那句「人人都懂」
-2. 追问它在哪学的、何时学的
-3. 查有无反例（有人不懂）
-4. 标「无来源」处
-5. 改写为可追溯的表述
-6. 据此讲一次
-
-**预期产出**：原话、来源、反例、无来源、改写、讲授。
-
-**判停条件**：须依公理体系内部推演的技术论证，按体系。
+**预期产出**：天赋主张、概念区分、普遍性证据、可能来源及限定结论。
 
 ## B — 边界
+- 洛克否认先天观念/原则，不是否认人具有先天认识能力或自然禀赋。
+- “没有普遍赞同”是反驳论据之一，不能单独替代全书关于观念来源的正面论证。
+- 不把洛克的历史论证直接等同于现代发展心理学实验。
 
-此说亦有争议（库内分歧栏并载）：解析要求不擅裁断；故本卡只作追问（质控说明）。
-
-### 使用纪律
-
-- R 段为解析稿对 第一卷 的转述。
-- 须一处来源追溯。
-- 须一条无来源标记。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-experience-two-sources`
-- `cangjie-locke-essay-concerning-human-understanding-words-and-ideas`
-- `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700), Book I, Chapters II–IV.
