@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-three-funeral-questions
 description: |
   当你被一个看似永恒的大问题（本质是什么、基础在哪里、终极框架）困住、讨论多年无进展时使用：殡葬三问——它有几百年历史、它许诺了什么、没有它会怎样；判据是「三问都有答＋一个问题被降级」。适用于议题设置、理论清理、会议议程、项目复盘。不适用于须依法处理的现实争议（按法定程序）。英文触发： how old is this eternal problem?
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 前言 应用；第一节 1.4
+source_chapter: Introduction; Ch.8 Philosophy without Mirrors; three questions are project-level
+provenance: project_level_historicizing_question_tool
 tags: [rorty, method, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, cangjie-rorty-philosophy-mirror-nature-conversation-not-court]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-遇「永恒问题」先问三事：历史多长（若只四百年，是发明非永恒）、方法许诺了什么（纯化或最终框架可否兑现）、没有它会怎样（会话可继续则可下葬）（前言 应用）。
+Rorty通过历史重构说明现代认识论的某些问题并非永恒，而是在特定哲学语境中形成。本卡的“问题多老、承诺什么、撤去后如何”三问是项目级诊断表，不是Rorty原文提出的固定三问。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie
 
 ## A1 — 原著中的应用
 
-解析稿把三问判为「消解形而上学焦虑的标准程序」（前言 应用）。
+Rorty的历史化论证启发了本项目的问题审查；三问清单是现代操作化工具，不能署名为作者原法。
 
 ## A2 — 触发场景
 
