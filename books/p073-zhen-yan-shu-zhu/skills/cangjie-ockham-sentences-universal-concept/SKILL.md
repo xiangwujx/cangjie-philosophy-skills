@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones II, IV–V, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV–V, VIII, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -73,6 +73,29 @@ d.5 q.3讨论神圣生成的“形式终项”（*terminus formalis*）。奥卡
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.5 q.1, resource *wo8uy7-d1e598*；d.5 q.2, resource *wo8uy7-d1e610*；d.5 q.3, resource *wo8uy7-d1e622*；Lyon 1495, approximately pp.141r–146v。
 
+## 补充：定义必须按属、差、层级与可定义性分别检验（Ordinatio I, d.8, qq.1–6）
+
+d.8 qq.1–6进一步检验属、种差与定义。奥卡姆反对把亚里士多德式“属如质料、差如形式”的比喻直接当成本体结构：
+
+1. **属的判准**：属是一个可对多个对象作本质性述谓的共同概念；其对象须在数目之外有所不同，并在完善性上具有一定比例关系，且任何一个都不是另一个本质整体的组成部分。属不必是对象内部的一块共同材料。
+2. **简单者也可以在属中**：某对象没有内在组成，不等于它不能被共同概念本质性述谓。属的统一首先是概念与述谓结构，不必意味着对象由属和差两个现实部分组成。
+3. **并非每个种都有本质种差**：某些简单对象可以属于一个属，却因其简单性而没有一个额外的本质差异项；这类种不能都被强行套入“属+种差”的严格定义结构。
+4. **差异有不同含义**：*differentia*可指一种可述谓的性质性概念（可按内在本质或外在偶然条件区分），也可指使一个对象区别于另一个对象的现实项。前者是述谓类别，后者是区分根据；不能把两种意义混为一谈。
+5. **严格定义与宽泛定义不同**：严格意义的“无添加定义”由不同层级的可区分部分组成，一部分规定、另一部分被规定；它适用于复合对象。宽泛意义则指定义中不包含偶性表达。不能仅因多个概念都能本质性述谓于某对象，就把它们机械并列成严格定义；若组合后成为不可理解或不合语法的表达，就不构成有效定义。
+6. **完整定义只需最终种差**：在属与种差形成层级序列时，不必把每一级上位种差都累加进定义。上位差与下位差若同时纳入，可能重复表达同一层级内容（*nugatio*）；严格定义应保留能最终规定该种的差异项。
+
+**执行步骤：**
+1. 判断所讨论的“属”是本质述谓概念，还是被误当成对象的现实组成部分。
+2. 检查对象是否简单；若简单，不预设它必须由属与差两个现实部分构成。
+3. 区分差异是可述谓的性质性概念，还是现实中的区分根据。
+4. 判断目标是严格定义还是宽泛定义；严格定义必须有可说明的规定项与被规定项。
+5. 若定义包含一串层级差异，画出上位—下位关系，只保留最终规定目标种的差异；检查是否出现重复或赘余。
+6. 若对象没有可用的本质种差，承认它可能不具备严格属加种差定义，不强造定义结构。
+
+**边界：**这些论证处于奥卡姆对亚里士多德范畴论、定义理论及神学简单性问题的讨论中。可迁移的是定义结构与层级冗余检验；不能据此认为所有分类都必须采用经院属差树，也不能把神学简单性直接等同于现代系统的不可分解性。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.8 qq.1–6, resources *wo8uy7-d1e700*, *wo8uy7-d1e712*, *wo8uy7-d1e724*, *wo8uy7-d1e736*, *wo8uy7-d1e749*, *wo8uy7-d1e761*, Lyon 1495, pp.154v–166r。
+
 ## A1 — 原著中的应用
 
 奥卡姆逐一检验当时关于共相的实在论方案，指出若把共相当作个体之外或个体之内的真实实体，会与个体性、述谓关系及其他承诺发生冲突。其自己的论证将普遍者理解为能够述说多个个体的概念或符号，而非一个额外的外在实体。
@@ -104,7 +127,7 @@ d.5 q.3讨论神圣生成的“形式终项”（*terminus formalis*）。奥卡
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；尤其d.2 q.7与d.4 q.1。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
