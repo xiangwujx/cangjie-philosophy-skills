@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-presuppositionlessness-audit
 description: |
   当有人宣称自己的理论、方案、模型「不带任何预设」「纯客观」时使用：前提审计——找出它默认的起点（什么算存在、什么算有效、谁有资格说话）；判据是「三个默认＋一句承认」。适用于理论评估、模型评审、宣传话语、学术写作。不适用于纯形式系统的内部演算（按形式）。英文触发： audit the claim of no presuppositions.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 1.1 第四项加重；合规说明
+source_chapter: Introduction: Beginning of Science; Pure Being
+provenance: hegel_textual_beginning_plus_project_level_assumption_audit
 tags: [hegel, presupposition, cangjie]
 related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic-necessity-claim-audit, cangjie-hegel-logic-being-essence-concept]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## R — 原文 / 原著方法论资源
 
-解析要求对「无前提」「必然过渡」「绝对理念」等强主张进行前提审计，而不是以崇敬替代批判（1.1 类型识别）。
+黑格尔在逻辑学导论中追问科学应从何处开始，并论证纯有作为无规定的直接开端。将这一问题迁移为对理论、模型和制度的前提审计，是项目级工具，不是黑格尔原文列出的三项检查。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## A1 — 原著中的应用
 
-解析稿明确把这三种强主张的前提审计判为本书解析的第四项加重（1.1）。
+有论开端要求说明纯有为何能够作为无前提的起点，以及这种直接性为何不能预先带入其他规定。本卡把“存在、有效性、发言资格”作为现代审计维度，属于项目级扩展。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## B — 边界
 
-有前提不等于不可靠：解析稿只要求审计；故本卡不预设成败（1.1）。
+不能把黑格尔的逻辑学开端直接等同于所有经验研究都能无前提；现代理论和模型的前提审计必须结合其研究对象与制度语境。
 
 ### 使用纪律
 
