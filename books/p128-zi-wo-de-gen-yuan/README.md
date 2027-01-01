@@ -29,3 +29,7 @@
 
 - 第二章与全书历史主线的学术定位补证：Taylor的三条现代身份主线（内在性、日常生活肯定、表现主义自然观）有2020年Wiley开放论文的明确梳理；该文并给出关键页码：日常生活肯定pp.211–213、表现主义转向pp.375–376、内在性相关论述。相关Skill已修正为历史分析工具，执行步骤属于项目应用，仍待合法原文直接核验。
 - P128中disenchantment-loss已降级为项目综合工具；recognition-struggle已隔离并暂停调用。故当前12个文件中，11项留在P128审计范围，1项待迁移。
+
+
+- 第一章两张基础卡已按Perlego授权预览修订：strong-evaluation-map的强评价定义有直接原文节选支持；inescapable-framework的背景图景与道德本体论联系有部分原文支持，但“不可脱离框架”的完整论证仍待后续正文核验。
+- diagnose-not-restore已降级为项目综合工具：双栏盘点和“只补一项”流程不归于Taylor原著方法。disenchantment-loss同样为项目综合工具；recognition-struggle则已隔离，暂停P128调用。
