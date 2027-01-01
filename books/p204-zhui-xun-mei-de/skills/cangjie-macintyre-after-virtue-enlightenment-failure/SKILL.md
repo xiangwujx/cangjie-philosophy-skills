@@ -1,66 +1,52 @@
 ---
 name: cangjie-macintyre-after-virtue-enlightenment-failure
 description: |
-  当一个论证试图只用事实、人性、科学结论直接推出应该怎么做，并宣称已证明时使用：断裂核——查那一跳从哪里跨到应当；判据是「一条事实前提＋一条目的前提缺位说明」。适用于方案论证、政策说理、伦理争议、宣传稿。不适用于须依成本收益计算作决策的事项（按计算）。英文触发： the Enlightenment project must fail.
-source_book: 阿拉斯戴尔·麦金太尔《追寻美德》
-source_chapter: 第 4—5 章 启蒙筹划及其失败
-tags: [macintyre, ethics, cangjie]
-related_skills: [cangjie-macintyre-after-virtue-is-ought-gap, cangjie-macintyre-after-virtue-endless-disagreement, cangjie-macintyre-after-virtue-nicomachean-or-nietzsche]
+  当需要解释现代道德规则为何难以获得共同、理性的辩护时，使用麦金太尔对启蒙道德辩护计划的历史诊断。重点检查目的论人性观被移除后，道德规则与人的目的之间如何失去结构联系；不得将其简化成“事实不能推出应当”。
+source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_chapter: Chapters 4–6, “The Predecessor Culture and the Enlightenment Project”; “Why the Enlightenment Project of Justifying Morality Had to Fail”; “Some Consequences of the Failure of the Enlightenment Project”
+provenance: author_argument
+tags: [macintyre, enlightenment, teleology, moral-justification, cangjie]
+related_skills: [cangjie-macintyre-after-virtue-endless-disagreement, cangjie-macintyre-after-virtue-nicomachean-or-nietzsche]
 ---
 
-# 从「人是什么」推不出「人该怎样」
+# 启蒙筹划失败：道德规则与人之目的的脱节
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证
 
-解析述第一部分的任务：诊断现代道德困境——启蒙筹划（为道德寻找理性根据）为什么必定失败；核心问题为「启蒙筹划为何注定失败」（第 4—5 章）。
+麦金太尔认为，启蒙思想家试图在放弃传统目的论人性观后，为继承下来的道德规则寻找新的理性根据。古典目的论伦理原本包含三个相互关联的要素：人未经教育时的现实状态、人实现其目的后可能达到的状态，以及引导人从前者走向后者的道德规则和实践理性。现代思想逐渐移除了人的telos，却保留了道德规则；规则与人性观之间的关系因而变得难以解释。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 历史论证骨架
 
-## I — 方法论骨架
-
-事实说得再足，也推不出「应当」。
+重建前现代目的论结构 → 追踪宗教改革、科学与哲学变化 → 说明telos如何被移除 → 检查道德规则为何被保留 → 解释规则与人性观之间的断裂 → 分析现代道德理论的困境。
 
 ## A1 — 原著中的应用
 
-解析稿把启蒙筹划的失败判为诊断的结论（第 4—5 章）。
+麦金太尔考察Kant、Hume、Diderot、Smith、Kierkegaard等人的道德辩护尝试，指出这些计划虽彼此不同，却继承了一个不协调的历史结构：道德规则与关于人性的说明已不再处于原先的目的论框架中。
 
-## A2 — 触发场景
+## A2 — 适用场景
 
-「科学证明这样做是对的」。
+- 解释现代道德理论为何难以形成共同理性基础。
+- 分析一套规范是否仍保留目的，却失去对目的的说明。
+- 研究伦理概念从历史传统中脱嵌后的含义变化。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下这个结论
-2. 列它的事实前提
-3. 查有无目的前提
-4. 指出断裂处
-5. 补一条目的前提
-6. 复核
+1. 列出待解释的道德规则及其权威主张。
+2. 追问这些规则原本服务于何种人之目的或善。
+3. 区分“人现在是什么样”与“人可能成为什么样”。
+4. 检查理论是否保留了从现实状态走向目的状态的结构。
+5. 追踪相关历史变化如何改变人性观和道德规则的关系。
+6. 判断规则的辩护困难来自个别论证缺陷，还是更深的概念结构不协调。
 
-**预期产出**：结论、事实、目的、断裂、补、复核。
-
-**判停条件**：须依成本收益计算作决策的事项，按计算。
+**预期产出**：目的论结构、历史变化链、规则与人性观关系图及论证结论。
 
 ## B — 边界
 
-补目的前提会引入价值判断：解析视为必要；故本卡要求明写（第 5 章）。
+- 麦金太尔的论证不是简单重复“事实不能推出应当”的休谟式鸿沟。
+- 他并非主张只要补上一条目的前提，就能解决全部道德问题；目的论结构本身也须接受论证。
+- 不得把启蒙思想家简化为同一学派；作者分析其历史共同条件，同时承认各家理论差异。
+- 不能把“启蒙筹划失败”当成反科学、反理性或反现代知识的口号。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对第 4—5 章的转述。
-- 须一条事实前提。
-- 须一条目的前提缺位说明。
-
-## 相关 Skills
-
-- `cangjie-macintyre-after-virtue-is-ought-gap`
-- `cangjie-macintyre-after-virtue-endless-disagreement`
-- `cangjie-macintyre-after-virtue-nicomachean-or-nietzsche`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：阿拉斯戴尔·麦金太尔《追寻美德》（解析稿：阿拉斯戴尔·麦金太尔《追寻美德》LY.md）
-- **蒸馏日期**：2026-12-23。
+每次应用都要说明被移除的telos是什么，以及道德规则如何因此失去原有的可理解性；不能只写“事实与价值断裂”。
