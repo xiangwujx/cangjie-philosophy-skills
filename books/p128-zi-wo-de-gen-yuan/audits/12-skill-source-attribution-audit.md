@@ -229,3 +229,17 @@ Perlego授权电子书公开预览本轮读取到第一章1.1及1.2开头部分�
 3. ordinary-life-affirmation和expressivism-voice补入作者本人对定义、历史起点和结构关系的概括。
 
 证据等级：以上为作者本人对全书的第一手摘要，强于二手研究转述；但它仍是1994年摘要，不是1989年原著完整章节。不能据此宣布第二至第五部分原文核验完成。
+
+
+## 十五、第二章身份关系、对话性与时间叙事的学术页码再核（2027-01-01）
+
+新增/复核开放学术文献：
+
+- Owen Abbott, “The self as the locus of morality: A comparison between Charles Taylor and George Herbert Mead’s theories of the moral constitution of the self,” *Journal for the Theory of Social Behaviour* 50(4), 2020, DOI: https://doi.org/10.1111/jtsb.12258。该文直接引述Taylor关于身份由承诺与认同界定的论述（1989, pp.27、30），并将“webs of interlocution”定位于pp.33、35–36；同时提出一项重要限制：Taylor指出自我在语言与对话关系中形成，但没有充分展开其具体社会互动机制。因此dialogical-self应保留为关系/语言构成论工具，不应冒充完整的经验性发展模型。
+- 一篇开放获取论文在讨论身份时间性时直接引述Taylor（1989, p.47）：“What I am”须理解为“what I have become”，并将其联系到未来投向与人生叙事。可支持narrative-identity的页码定位，但仍不能替代原著正文。
+- 另一开放学术章节将Taylor的“webs of interlocution”与叙事时间性分别定位于p.36及pp.47–52，并提示应避免把Taylor与MacIntyre的叙事理论混同。
+
+据此：
+1. dialogical-self补入理论边界：Taylor提出身份的语言/关系构成条件，但没有提供完整经验性社会化机制；关系网盘点和对话步骤是项目应用。
+2. narrative-identity补入p.47的时间性论点，并明确不得等同于MacIntyre的完整叙事统一理论。
+3. identity-as-orientation继续保留pp.27–30的学术页码定位；作者1994年全书摘要未专门展开此论点，因此该卡仍依赖二手文献页码引证，不能误标为作者摘要直接核验。
