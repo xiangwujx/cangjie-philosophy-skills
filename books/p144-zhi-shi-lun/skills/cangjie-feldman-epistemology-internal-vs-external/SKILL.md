@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-internal-vs-external
 description: |
   当评价一个人的判断，一方只看他能否说出理由、另一方只看结果准不准，两边吵不出结论时使用：两栏对照——左栏写「他能反思的理由」，右栏写「产生判断的过程是否可靠」；判据是「两栏齐＋一句取舍」。适用于选人用人、专业判断评估、算法与人工比较、教学评价。不适用于须依资质条件认定的执业资格（按资格）。英文触发： reasons inside or process outside?
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 时代背景（戈德曼）；三问 第二问
+source_chapter: Ch.4–5: Evidentialist and Nonevidentialist Theories
+provenance: author_presentation_of_internalist_and_externalist_options_plus_project_level_comparison
 tags: [feldman, debate, cangjie]
 related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epistemology-well-foundedness, cangjie-feldman-epistemology-defeater-check]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## R — 原文 / 原著方法论资源
 
-可靠主义把辩护根据从「主体能反思的理由」移向「产生信念的认知过程的可靠性」，挑起内在主义与外在主义之争（一 时代背景）。
+第四、五章对照证据主义与因果理论、真值追踪、可靠主义、适当功能理论等非证据主义方案。内在主义/外在主义有多种表述，不能简化为“能否说出理由”与“结果是否准确”两栏。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## A1 — 原著中的应用
 
-解析稿把内在／外在之争判为本书第二问的核心（三问 第二问）。
+本书通过证据主义和非证据主义理论比较不同辩护条件。本卡的两栏对照是项目级教学工具，须针对具体理论定义其内部条件和外部条件。
 
 ## A2 — 触发场景
 
