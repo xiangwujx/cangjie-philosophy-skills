@@ -1,66 +1,40 @@
 ---
 name: cangjie-mill-utilitarianism-motive-irrelevant
 description: |
-  当一次争论把「他动机不纯」与「事情做对了」混在一起，导致有功不赏、有错不罚时使用：两轴分开——行为按结果评，品格另作一栏；判据是「两轴各一条＋一处混同」。适用于绩效考核、干部评价、纠纷处理、案例复盘。不适用于须依纪律条规追究责任的程序（按条规）。英文触发： motive and act in two columns.
-source_book: 约翰·斯图亚特·密尔《功利主义》
-source_chapter: 第二章（动机无涉）
-tags: [mill, judgement, cangjie]
-related_skills: [cangjie-mill-utilitarianism-sanction-internal, cangjie-mill-utilitarianism-bentham-vs-mill, cangjie-mill-utilitarianism-rules-middle-level]
----
+  当评价一项行为时，动机、意图、行为结果和行为者品格被混为一谈时使用。严格区分 motive（促使行动的感情）与 intention（行动者意欲做什么）。
+source_book: John Stuart Mill, Utilitarianism
+source_chapter: "Chapter II, distinction between rule of action, motive, intention and agent's worth; footnote B"
+provenance: author-method
+tags: [mill, moral-evaluation, intention, motive]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-secondary-principles, cangjie-mill-utilitarianism-justice-as-part]
+# 区分动机、意图与行为者品格
 
-# 评行为看结果，评人看品格
+## R — 原著依据
+密尔区分道德规则、行动动机与行为者的品格评价。行为的正当性不能仅由行动者是否怀有“道德义务感”决定；在脚注中，他进一步澄清：行为的道德性质取决于意图，即行动者究竟意欲做什么；动机是促使其形成意图的感情。若动机不改变行为本身，它通常不改变行为正当性，却会影响对行为者的评价，尤其能显示其稳定品格倾向。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+先判断行动者实际意欲实施的行为，再依据适用的道德标准评价行为；随后单独考察动机和长期品格。不能把“动机无涉”误读成“意图无涉”或“结果之外一概不问”。
 
-解析述密尔对边沁的一处修正：动机不进入行为对错的判定——行为按结果评，品格另论（第二章；动机无涉性）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-事做对了就认，动机另说。
-
-## A1 — 原著中的应用
-
-解析稿把动机无涉列为须处理的一处内伤（导论 二）。
+## A1 — 原著中的论证
+密尔以救助溺水者为例：为获得报酬而救人，与出于义务而救人，在救助行为相同的情况下，其行为正当性不因动机不同而改变；但若救人只是为了随后施加酷刑，实际意图已改变，行为整体也随之改变。
 
 ## A2 — 触发场景
+评议者因某人“动机不纯”而否认其行为产生的正面效果，或因行为结果良好而忽略其实际意图。
 
-「他就是为了出风头」——于是不认成绩。
+## E — 执行步骤
+1. 描述可观察的行为，不先推断动机。
+2. 写明行动者实际意欲完成什么（intention）。
+3. 按适用的道德标准评价该行为。
+4. 单独分析促成意图的动机（motive）。
+5. 再评价行为者的稳定品格与未来行为倾向。
+6. 明确区分行为评价、行为者评价和责任判断。
 
-## E — 可执行步骤
-
-1. 写下那件事
-2. 轴一：结果如何（一条）
-3. 轴二：动机与品格如何（一条）
-4. 标混同处
-5. 分别给出评价
-6. 按此改一次评定
-
-**预期产出**：事、结果、动机、混同、两评、改评定。
-
-**判停条件**：须依纪律条规追究责任的程序，按条规。
+**预期产出**：行为描述、意图判断、行为评价、动机分析、品格评价。
 
 ## B — 边界
+- 不得将密尔的区分压缩为“只看结果”；意图会改变行动的性质。
+- 不得把“动机不决定行为正当性”说成动机对道德评价毫无意义。
+- 该区分不能替代法律责任认定或对复杂因果关系的调查。
 
-动机无涉会被指不问是非：解析另设品格论；故本卡保留两轴（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章、导论二 的转述。
-- 须两轴各一条。
-- 须一处混同。
-
-## 相关 Skills
-
-- `cangjie-mill-utilitarianism-sanction-internal`
-- `cangjie-mill-utilitarianism-bentham-vs-mill`
-- `cangjie-mill-utilitarianism-rules-middle-level`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·斯图亚特·密尔《功利主义》（解析稿：约翰·斯图亚特·密尔《功利主义》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Mill, *Utilitarianism*, 7th ed. (1879), Chapter II; footnote [B].
