@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-sollen-impotence
 description: |
   当一份方案或讲话充满「应当」「必须」，却给不出具体做法时使用：应当检验——把每条「应当」改写成「谁在什么条件下做什么、做到什么算完成」；判据是「三条改写＋一处做不到的说明」。适用于制度起草、师德规范、家风家训、工作方案。不适用于须保留原则性表述的正式文件（按文件）。英文触发： ought without content is empty.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 2 理论革新；3 第三环
+source_chapter: Morality §§129–141, especially §§129–140
+provenance: hegel_textual_critique_of_abstract_ought_plus_project_level_execution
 tags: [hegel, ought, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-morality-inner-limit, cangjie-hegel-philosophy-of-right-institution-as-carrier, cangjie-hegel-philosophy-of-right-freedom-as-institution]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-morality-inner-limit, cangjie
 
 ## A1 — 原著中的应用
 
-解析稿把「对康德道德哲学的批判性超越」判为理论革新之一，并点明其批评要点（2）。
+§129把善界定为普遍意志与特殊意志的统一；§§135–140继续分析善、良心与主观确信。把规范性“应当”转写为责任人、条件、动作和完成标准，是本项目的执行化工具。
 
 ## A2 — 触发场景
 
