@@ -6,7 +6,7 @@ source_book: 金在权《心灵哲学》
 provenance: project-tool
 source_chapter: 3rd ed. (2011), Preface and full contents
 tags: [kim, citation, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-strongest-opponent-first, cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness]
+related_skills: [cangjie-kim-philosophy-of-mind-strongest-opponent-first, cangjie-kim-mind-consciousness-residual]
 ---
 
 # 三版章次不同，引的时候要说哪版
@@ -54,9 +54,8 @@ The 2011 third edition is the target text. The author states that the third edit
 
 ## 相关 Skills
 
-- `cangjie-kim-philosophy-of-mind-quote-grading-kim`
-- `cangjie-kim-philosophy-of-mind-no-neutral-textbook`
-- `cangjie-kim-philosophy-of-mind-chapter-anchor-version`
+- `cangjie-kim-philosophy-of-mind-strongest-opponent-first`
+- `cangjie-kim-mind-consciousness-residual`
 
 ## 审计信息
 
