@@ -5,7 +5,6 @@ description: |
 source_book: 格奥尔格·黑格尔《历史哲学》
 source_chapter: Introduction: Philosophical History; The Course of the World's History
 provenance: hegel_textual_concept_plus_project_level_period_analysis_tool
-provenance: hegel_textual_concept_plus_project_level_period_analysis_tool
 tags: [hegel, zeitgeist, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-reason-rules-history, cangjie-hegel-philosophy-of-history-world-historical-nation, cangjie-hegel-philosophy-of-history-cunning-of-reason]
 ---
