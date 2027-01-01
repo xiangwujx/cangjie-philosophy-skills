@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-three-pressures
 description: |
   当你读不懂一本书（或看不懂一项政策、一次改革）为何这样写、这样做时使用：压力还原——查思想压力（旧纲领失效）、建制压力（需要教材或成果）、个人压力（作者的处境）；判据是「三股压力各一句」。适用于思想史写作、政策解读、组织变革分析、传记阅读。不适用于须依文本原意作法律解释的场合（按解释规则）。英文触发： three pressures behind it.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.2 时代症候
+source_chapter: 1967 intellectual and institutional context; project-level historical reconstruction
+provenance: project_level_historical_context_model
 tags: [rorty, context, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-diagnosis-not-verdict, cangjie-rorty-linguistic-turn-textbook-or-casebook, cangjie-rorty-linguistic-turn-missing-continent]
 ---
