@@ -15,7 +15,7 @@
 | 7 | `cangjie-lukacs-history-class-consciousness-ascribed-consciousness` | 区分现实意识与被赋予的阶级意识 | 当需要区分经验中的实际想法与特定阶级位置所对应的客观可能意识时使用；不是道德意义上的“本该知道”。 |
 | 8 | `cangjie-lukacs-history-class-consciousness-party-as-form` | 组织作为理论与实践的中介 | 当组织被简化为技术执行装置，无法解释理论判断、集体行动和实践反馈如何连接时使用；原著语境是无产阶级政党。 |
 | 9 | `cangjie-lukacs-history-class-consciousness-orthodoxy-is-method` | 正统不在结论，在方法 | 当理论争论沦为背诵结论时，回到辩证方法、对象和历史总体的关系。 |
-| 10 | `cangjie-lukacs-history-class-consciousness-self-critique-1967` | 作者后来自己改了哪几处 | 当引用早期著作时，同时检查作者1967年新版序言中的自我批评和思想修正。 |
+| 10 | `cangjie-lukacs-history-class-consciousness-self-critique-1967` | 引用早期主张时核对作者后期自评 | 当引用1923年早期著作时，对照作者1967年新版序言，区分思想矛盾、政治策略批评、理论修正与明确撤回；本卡是项目级版本比较工具。 |
 
 ## 调用路由
 
@@ -37,3 +37,9 @@
 
 - 来源记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 实用验收：[2027-01-01实用验收](audits/2027-01-01-practical-audit.md)
+
+
+## 方法卡与项目工具分类
+
+- **9项作者理论/分析方法Skill：**物化诊断、总体性方法、商品形式扩展、中介分析、立场问题、虚假意识分析、被赋予的阶级意识、组织作为理论与实践的中介、正统即方法。
+- **1项项目级工具：**1967年自我批评核对。它依据卢卡奇本人后期序言，但核对流程由项目设计，不归为作者明示方法。
