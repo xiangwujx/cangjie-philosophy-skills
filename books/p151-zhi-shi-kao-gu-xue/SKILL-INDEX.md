@@ -1,19 +1,30 @@
 # 米歇尔·福柯《知识考古学》 · Skill 索引
 
-- 源稿：`米歇尔·福柯《知识考古学》LY.md`
-- 卡片数：12
+- 哲学库编号：P151
+- 卡片数：12（4项作者概念与方法资源＋8项项目级研究工具）
+- 原著：L'Archéologie du savoir，Gallimard，1969年，285页
+- 法文版本与访问范围：见 SOURCE-ACCESS.md
+- 项目级研究工具：PROJECT-TOOLS.md
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-foucault-archaeology-of-knowledge-statement-not-sentence` | 分析单位是「陈述」，不是句子或命题 | 当你梳理一堆材料（文件、台账、讲话、报道）时按句子或观点分类，越分越乱时使用：陈述为单位——按「在何时何地说出、对谁有效 |
-| 2 | `cangjie-foucault-archaeology-of-knowledge-discursive-formation` | 话语形成：一堆说法背后的同一套规则 | 当不同部门、不同年份的文件说法各异，你却感觉「它们其实是一个路子」时使用：规则提取——找出这些说法共同遵守的取舍与排除规 |
-| 3 | `cangjie-foucault-archaeology-of-knowledge-archive-not-tradition` | 「档案」不是图书馆，是说与不说的边界 | 当你把「传统」「惯例」「一直如此」当成解释理由，却说不清它具体管住了什么时使用：边界核查——查这套惯例允许说什么、禁止说 |
-| 4 | `cangjie-foucault-archaeology-of-knowledge-method-after-the-fact` | 方法常是事后清理出来的 | 当你在做一项工作却说不清自己的方法，被要求先交「方法论」再干活时使用：事后清理——先把事做成几个样本，再回头把自己的做法 |
-| 5 | `cangjie-foucault-archaeology-of-knowledge-archaeology-vs-genealogy` | 考古学与谱系学：两把不同的刀 | 当分析一个问题时，你分不清该查「它由什么规则构成」还是「它如何被权力塑造」时使用：两法分派——构成条件用考古、权力生成用 |
-| 6 | `cangjie-foucault-archaeology-of-knowledge-power-and-knowledge` | 知识不是清白的：它和权力一起长 | 当某个专业结论（评估、鉴定、排名）被当作纯技术结果发布，回避其带来的处置后果时使用：共生核查——查这套知识生产时依赖什么 |
-| 7 | `cangjie-foucault-archaeology-of-knowledge-not-natural-not-progressive` | 「进步」这个词，先打个问号 | 当一项改革、一次升级被描述为「更科学、更进步」而免于追问代价时使用：进步审计——查它替代了什么、谁因此失去位置；判据是「 |
-| 8 | `cangjie-foucault-archaeology-of-knowledge-no-golden-quote-rule` | 没读到正文，就一条金句都不列 | 当你要写一份材料，手头只有二手转述，却想加上「原书说」以增分量时使用：零引文规则——无正文则全部改为转述并标依据；判据是 |
-| 9 | `cangjie-foucault-archaeology-of-knowledge-scope-declaration` | 材料只有三处，话就只能说到三处 | 当你掌握的材料有限，却被要求给出全面结论时使用：范围声明——先写材料边界，再写可支撑的结论；判据是「一句边界＋一句限缩结 |
-| 10 | `cangjie-foucault-archaeology-of-knowledge-say-what-you-can-cite` | 别人转述的措辞，不能当原话 | 当团队内部互相引用、层层转述，最后没人知道原话是什么时使用：措辞溯源——追到最早出处，追不到就降为「据某某转述」；判据是 |
-| 11 | `cangjie-foucault-archaeology-of-knowledge-same-concern-three-books` | 三部书同一个关切，方法各不同 | 当你梳理一位作者、一个团队或一条路线的多部成果，分不清哪是同一关切的展开、哪是方法的转变时使用：关切与方法两轴——先定共 |
-| 12 | `cangjie-foucault-archaeology-of-knowledge-concept-audit` | 读方法书：概念、论证、边界三重审计 | 当你读一本方法论著作，读完只觉得「很有启发」却说不出它管什么、不管什么时使用：三重审计——逐条核概念界定、论证结构、适用 |
+| # | 分类 | Skill | 名称 | 何时用 |
+|---:|---|---|---|---|
+| 1 | 作者概念 | cangjie-foucault-archaeology-of-knowledge-statement-not-sentence | 陈述（énoncé）：不是句子，而是陈述功能 | 当陈述被简化为句子或命题时，分析关联域、主体位置、关联场和物质存在。 |
+| 2 | 作者概念 | cangjie-foucault-archaeology-of-knowledge-discursive-formation | 话语形成：在散布中描述规则性 | 当一组陈述呈现规则性时，分析对象、言说位置、概念和策略的形成。 |
+| 3 | 作者概念 | cangjie-foucault-archaeology-of-knowledge-archive-not-tradition | 档案（archive）：支配陈述运作的历史系统 | 当档案被理解为文献库或禁说清单时，分析陈述出现、共存、保存、转换和消失的条件。 |
+| 4 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-method-after-the-fact | 方法论自我澄清：从既有研究的问题出发 | 当总结多项既有研究时，说明新方法如何回应前作提出的问题。 |
+| 5 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-archaeology-vs-genealogy | 考古学与谱系学：关系与方法边界 | 当跨时期比较两种分析时，区分话语规则描述与权力关系中的历史生成。 |
+| 6 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-power-and-knowledge | 知识形成与权力关系：跨时期解释工具 | 当将后期权力/知识理论用于本书时，明确区分本书论点与后期概念。 |
+| 7 | 作者方法 | cangjie-foucault-archaeology-of-knowledge-not-natural-not-progressive | 非连续性与历史变迁：不预设进步叙事 | 当历史被写成连续、同质和必然进步时，识别断裂、阈限和转换。 |
+| 8 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-no-golden-quote-rule | 原文未核实，不制造逐字引文 | 当只有二手转述时，改为转述并标明来源，不伪造原文引号。 |
+| 9 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-scope-declaration | 先声明证据范围，再限定结论 | 当原文或版本材料有限时，明确已核范围和未决事项。 |
+| 10 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-say-what-you-can-cite | 别人转述的措辞，不能当作原话 | 当措辞经过多层转述时，追踪最早可核来源并标注表述等级。 |
+| 11 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-same-concern-three-books | 前作问题的回收与澄清：三部研究的关系 | 当比较《疯癫史》《临床医学的诞生》《词与物》与《知识考古学》时，复原问题与方法变化。 |
+| 12 | 项目工具 | cangjie-foucault-archaeology-of-knowledge-concept-audit | 读方法书：概念、论证、边界三重审读 | 当理论阅读只剩笼统印象时，分别审查概念定义、论证关系和适用边界。 |
+
+## 来源层级纪律
+
+- 作者概念与方法资源：1、2、3、7。
+- 项目级研究工具：4、5、6、8、9、10、11、12，见 PROJECT-TOOLS.md。
+- 1969年访谈提到的三部前作是《疯癫史》《临床医学的诞生》《词与物》；《规训与惩罚》出版于1975年，不是前作。
+- “权力/知识”成熟框架不得无差别倒灌为本书方法。
+- 完整法文正文本轮未取得，不声称完成全书逐页核验。
