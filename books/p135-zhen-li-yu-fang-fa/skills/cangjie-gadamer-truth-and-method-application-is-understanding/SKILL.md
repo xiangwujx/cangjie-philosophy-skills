@@ -43,7 +43,7 @@ related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-ga
 
 ## B — 边界
 
-应用会走样：解析稿设地域与制度边界；故本卡要求写理由（本项目的误用边界说明）。
+应用可能在具体处境中走样；项目要求写明原意、处境与行动之间的理由链。
 
 ### 使用纪律
 
