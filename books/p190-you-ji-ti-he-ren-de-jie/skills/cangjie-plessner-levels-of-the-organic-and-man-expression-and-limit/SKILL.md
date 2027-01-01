@@ -4,6 +4,7 @@ description: |
   当一个人说「我想自由表达，不想受任何限制」，结果什么也做不出来时使用：界限表达核——查给表达加一个边界后是否更成形；判据是「一条自设边界＋一件成形作品」。适用于写作、课程设计、活动策划、团队创意。不适用于须依审查要求执行的事项（按审查）。英文触发： limits make expression possible.
 source_book: 赫尔穆特·普列斯纳《有机体和人的阶段》
 source_chapter: 第五、六章（形体与界限）
+provenance: project-tool
 tags: [plessner, concept, cangjie]
 related_skills: [cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin, cangjie-plessner-levels-of-the-organic-and-man-mediated-immediacy, cangjie-plessner-levels-of-the-organic-and-man-positionality]
 ---
