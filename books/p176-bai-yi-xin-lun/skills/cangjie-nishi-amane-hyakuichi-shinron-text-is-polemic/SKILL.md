@@ -1,66 +1,38 @@
 ---
 name: cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic
 description: |
-  当你读一份文件、方案、理论，觉得它讲得零散、跳跃时使用：论战识别——先找它的对手是谁，再读它的话；判据是「一个隐含对手＋一句针对性主张」。适用于读经典、读政策文件、读竞品方案、读批评文章。不适用于须依文本原意作解释的公文办理（按公文）。英文触发： read it as a polemic.
-source_book: 西周《百一新论》
-source_chapter: 合规说明·三
-tags: [nishi, reading, cangjie]
-related_skills: [cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching, cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline]
----
+  当阅读历史思想文本时，容易把对话者的提问、作者的回答和作者引用的旧学说混成同一立场时使用。《百一新论》采用问答形式，适合按问题、回应、反驳对象和论证结果重建。
+source_book: Nishi Amane, Hyakuichi Shinron (百一新論)
+source_chapter: "Volume I dialogue on 百教一致; broader Chinese thought-history discussions across both volumes"
+source_edition: "Meiji 7 (1874)"
+provenance: project-tool
+application_type: text-reading-tool
+tags: [nishi-amane, dialogue, polemic, intellectual-history]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+# 对话式论证：分清提问、回应和被批评的立场
 
-# 这本书是在跟人吵架，别当教科书读
+## R — 来源依据
+《百一新论》以问答形式展开。开篇围绕“百教一致”提出疑问，作者通过不同教门和思想传统回应；全书主体又以西周的视角讨论中国思想变迁。播本崇史2019年论文指出，既有研究常把该书放入徂徕学立场与朱子学批判的框架，但需要区分《百一新论》自身文本与作者前后其他著作。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+读对话式思想文本时，区分提问者提出的问题、作者的直接回答、作者转述的传统观点和作者最终认可的判断。不要把被引用或被反驳的观点误记为作者自己的立场。
 
-解析述：本书不是「哲学概论教科书」，而是「以新名破旧惑」的论战之书——其「敌」是以《大学》修身之说代治国之术的儒学旧见（合规说明·三）。
+## E — 项目级阅读步骤
+1. 标出对话中的提问者和回答者。
+2. 区分直接陈述、转述和引文。
+3. 找出作者正在回应或批评的具体命题。
+4. 追踪回应是否改变了最初问题的定义。
+5. 将作者明确结论与研究者对其思想史立场的解释分开。
+6. 对有争议的思想归属，查验作者其他同期著作后再下判断。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-先看它在骂谁，话就通了。
-
-## A1 — 原著中的应用
-
-解析稿把论战性质判为本书的文本性质（合规说明·三）。
-
-## A2 — 触发场景
-
-把论战文当教材读，觉得东一句西一句。
-
-## E — 可执行步骤
-
-1. 写下这份文本
-2. 找它反复针对的那种说法
-3. 写一句它的对手是谁
-4. 重读关键段
-5. 写一句针对性主张
-6. 标仍不通处
-
-**预期产出**：文本、被针对说、对手、重读、主张、不通处。
-
-**判停条件**：须依文本原意作解释的公文办理，按公文。
+**预期产出**：对话角色表、问题—回应链、反驳对象和归属说明。
 
 ## B — 边界
+- 不把全书简化为“反儒学宣言”；其主体是中国思想变迁史，论辩对象需逐段确认。
+- 不把后来的研究者对徂徕学、朱子学关系的解释当成作者自述。
+- 本卡是项目级阅读工具，不是西周自称的方法论。
 
-找对手可能过度解读：解析要求有据；故本卡要求标不通处（合规说明·三）。
-
-### 使用纪律
-
-- R 段为解析稿对 合规说明·三 的转述。
-- 须一个隐含对手。
-- 须一句针对性主张。
-
-## 相关 Skills
-
-- `cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading`
-- `cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching`
-- `cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：西周《百一新论》（解析稿：西周《百一新论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Nishi Amane, *Hyakuichi Shinron* (1874), Volume I.
+- JapanPEN excerpt: https://www.japanpen.or.jp/works/2020/06/23/nishi-amane-hyakuichi-shinron/
+- Harimoto Takafumi, “西周の『哲学』再考,” *国際哲学研究* 8 (2019), pp. 131–141.
