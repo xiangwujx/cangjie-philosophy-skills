@@ -14,10 +14,10 @@
 | 5 | `cangjie-jonas-phenomenon-of-life-inwardness-continuum` | 从细胞到心灵：不是跳，是渐 | 跨篇比较生命内在性、动物感知与人的精神活动；五级排序是项目综合，不是作者明列的固定等级。 |
 | 6 | `cangjie-jonas-phenomenon-of-life-freedom-ladder` | 自由的阶梯：每一级都要付代价 | 跨篇分析自由能力与脆弱性、依赖性的伴随关系；“阶梯核算”是项目工具。 |
 | 7 | `cangjie-jonas-phenomenon-of-life-image-and-theory` | 从感觉到图像，再到理论 | 结合第七篇图像制作与第八篇理论实践用途，区分感知、图像和理论；三层递进是项目综合。 |
-| 8 | `cangjie-jonas-phenomenon-of-life-practice-of-theory` | 理论有什么用：先看它改变了什么判断 | 依据第八篇，辨析古典理论活动、现代技术性知识及其伦理用途；三组判断对比是项目操作化，不能简化作者的理论观。 |
+| 8 | `cangjie-jonas-phenomenon-of-life-practice-of-theory` | 理论的实践用途：辨明用途与目的 | 依据第八篇，辨析理论活动自身价值、现代技术性知识用途及伦理目的；三组判断对比是项目操作化。 |
 | 9 | `cangjie-jonas-phenomenon-of-life-nihilism-diagnosis` | 虚无主义不是态度，是本体论的账没对上 | 依据第九篇的思想史比较讨论虚无主义；“本体论账目诊断”是项目分析工具，不是临床诊断。 |
 | 10 | `cangjie-jonas-phenomenon-of-life-analogy-breakpoint` | 类比用到底之前，先标断裂处 | 跨领域迁移生物学概念时标明类比边界；这是仓颉项目研究纪律，不是约纳斯原著方法。 |
-| 11 | `cangjie-jonas-phenomenon-of-life-not-consciousness-confusion` | 「有关切」不等于「有意识」 | 防止把生命自我维持、内在性和意识混为一谈；三级判定表是项目边界工具。 |
+| 11 | `cangjie-jonas-phenomenon-of-life-not-consciousness-confusion` | 生命的关切不等于反思意识 | 防止把生命自我维持、内在性和意识混为一谈；三级判定表是项目边界工具。 |
 | 12 | `cangjie-jonas-phenomenon-of-life-scope-of-claims` | 没读全书，就别替全书下结论 | 标记实际阅读范围、原文依据、转述与推断；这是仓颉项目的引用诚信规则，不是约纳斯原著方法。 |
 
 ## 使用纪律
