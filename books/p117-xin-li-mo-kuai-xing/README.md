@@ -7,10 +7,11 @@
 - 蒸馏日期：2026-12-23
 
 
-## 原著核验状态（2026-12-31）
+## 原著核验状态（2027-01-01）
 
 - 目标底本：Jerry A. Fodor, *The Modularity of Mind*, MIT Press, 1983。
-- MIT CogNet提供订阅型数字文本；Google Books仅提供目录和选页，未取得可读取的完整英文正文。
-- 现有12张Skill尚未完成全书原著核验，暂不修改。
+- 1983年英文专著完整正文仍未取得；MIT CogNet为订阅型数字文本，Google Books提供目录和选页。
+- 新增核读福多本人1985年论文《Précis of The Modularity of Mind》前五页，并以SEP 2025年修订条目交叉核验九项模块特征、程度性、信息封装、各向同性与Quinean论证。
+- 现有12张Skill保留；来源归属审计已更新。逐卡执行步骤及项目级迁移仍待核，不宣称完成1983年专著全文审计。
 - 原著访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
