@@ -2,10 +2,10 @@
 name: cangjie-greene-laws-of-human-nature-second-language
 description: |
   当一次沟通中对方嘴上说「没问题」，你却觉得不对、又说不出哪里不对时使用：信号解码——把非言语信号、矛盾行为、情绪模式分开记；判据是「三处信号＋一条待核判断」。适用于信访接待、谈判、家校沟通、团队观察。不适用于须依书面记录认定事实的调查事项（按证据）。英文触发： read the second language.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Chapter 3: See Through People's Masks — The Second Language, Observational Skills and Decoding Keys"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Chapter 3, “See Through People’s Masks: The Law of Role-playing”; the exact “Second Language” subsection is not independently verifiable from the authorized preview."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-argument
+provenance: author-concept
 tags: [greene, method, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-observe-decode-translate, cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-shadows-own]
 ---
