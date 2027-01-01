@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-substance-unknown
 description: |
-  当有人追问一件事的终极本质，你被逼着给一个确定答案时使用：界限承认——区分「我们知道的属性」与「支撑属性的东西」；判据是「一条可知清单＋一条不可知声明」。适用于理论写作、风险评估、医患沟通、复杂问题处置。不适用于须依法律要件认定性质的事项（按法定）。英文触发： the substratum we cannot know.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第二卷 第二十三章（实体）
-tags: [locke, limits, cangjie]
-related_skills: [cangjie-locke-essay-concerning-human-understanding-primary-secondary, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-nominal-real-essence]
----
+  当人们把可观察属性直接等同于对象的终极本质时使用。依据洛克第二卷第二十三章：我们把共同存在的性质归属于某种支撑者，但对实体作为支撑者本身并没有清晰观念。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book II, Chapter XXIII"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, substance, epistemic-limits]
+related_skills: [cangjie-locke-essay-concerning-human-understanding-primary-secondary, cangjie-locke-essay-concerning-human-understanding-nominal-real-essence, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge]
+# 承认实体观念的认识限度
 
-# 「它到底是什么」，可能答不上来
+## R — 原著依据
+洛克指出，我们对具体实体的观念主要由被观察到共同存在的简单观念集合构成，同时假定有某种东西支撑这些性质。这个支撑者的观念并不清晰，洛克称其为“某种我不知道是什么的东西”（something I know not what）。这说明人们能认识和描述性质，却不能因此声称已经把握了支撑性质的实体本身。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析对象时，分别列出可观察的性质、这些性质的共同出现关系，以及被假定为支撑者的实体观念；不把假定的支撑者误当作已经获得的清晰知识。
 
-解析述本书的坦诚处：我们只知道属性，至于支撑这些属性的「实体」本身，只能承认不可知（第二卷 第二十三章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-能说清它有什么性质，不等于说清它是什么。
-
-## A1 — 原著中的应用
-
-解析稿把实体不可知判为本书的坦诚处（第二卷）。
+## A1 — 原著中的论证
+洛克以金、马、铁等具体实体为例，指出人们把颜色、形状、重量、运动及其他性质组合成实体观念，同时假定这些性质依附于某种支撑者，但并无关于支撑者本身的清晰观念。
 
 ## A2 — 触发场景
+有人根据一组可观察特征，进一步宣称自己已经知道某种事物“终极上是什么”。
 
-被追问本质，就编一个说法。
+## E — 执行步骤
+1. 写下被讨论的实体或对象。
+2. 列出已观察到的性质。
+3. 说明哪些性质被认为共同存在。
+4. 标明是否假定了支撑这些性质的实体。
+5. 区分对性质的知识与对支撑者本身的认识。
+6. 将无法说明的部分明确标为认识限度。
 
-## E — 可执行步骤
-
-1. 写下被追问的对象
-2. 列我们确知的属性（三条）
-3. 写支撑者的不可知
-4. 写一句诚实的界限说明
-5. 给出可操作的处理
-6. 记录对方反应
-
-**预期产出**：对象、三属性、不可知、说明、处理、反应。
-
-**判停条件**：须依法律要件认定性质的事项，按法定。
+**预期产出**：性质清单、共同存在关系、实体假定和认识边界。
 
 ## B — 边界
+- 洛克没有证明实体不存在；他指出我们对实体支撑者的观念模糊。
+- “未知支撑者”不等于所有实体属性都不可知。
+- 不应把此论证简化为“物质本质完全不可知”，忽略洛克对性质、能力和关系的具体分析。
 
-承认不可知易被指敷衍：解析配以可操作处理；故本卡要求给处理（第二卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二卷第二十三章 的转述。
-- 须一条可知清单。
-- 须一条不可知声明。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-primary-secondary`
-- `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge`
-- `cangjie-locke-essay-concerning-human-understanding-nominal-real-essence`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapter XXIII.
