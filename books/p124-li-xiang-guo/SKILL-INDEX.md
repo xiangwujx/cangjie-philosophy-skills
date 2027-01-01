@@ -1,19 +1,28 @@
 # 柏拉图《理想国》 · Skill 索引
 
-- 源稿：`柏拉图《理想国》Y.md`
+- 源稿：`柏拉图《理想国》Y.md`（本轮未在GitHub本书目录或Library中找到）
+- 底本：John Burnet编校希腊文，Oxford 1905，Stephanus 327a–621d
 - 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-plato-republic-big-letters` | 字太小看不清，先看大的那一份 | 当你个人的困扰或单位的小问题反复看不清时使用：大字小字法——先找一个同构的大系统（城邦、组织、行业）把它看清，再把结论搬 |
-| 2 | `cangjie-plato-republic-three-parts-one-order` | 正义不是清单，是各在其位 | 当你用一堆规定来维持秩序，却越管越乱时使用：改成位置诊断——判断力（该谁定）、气性（该谁守）、欲望（该谁管）三部分是否各 |
-| 3 | `cangjie-plato-republic-function-argument` | 一件事，交给最擅长的那个人 | 当你因人情、平衡或习惯把事分给了不合适的人时使用：做功能分配——列出这件事所需的三项能力，比对现有人的强项，一人一件；判 |
-| 4 | `cangjie-plato-republic-four-virtues` | 四德诊断：智慧、勇敢、节制、正义 | 当你给一个组织或团队做体检，只会看业绩时使用：四栏诊断——智慧（谁在定方向）、勇敢（谁在守底线）、节制（各方是否认同界限 |
-| 5 | `cangjie-plato-republic-noble-lie` | 「高贵的谎言」：共同体的信念从哪来 | 当你要为一个集体建立共同信念（村训、校训、团队故事），又担心它经不起追问时使用：做信念审计——这条叙事是事实、是象征、还 |
-| 6 | `cangjie-plato-republic-philosopher-king` | 懂行的人凭什么掌权 | 当「外行领导内行」引发争议时使用：查两条——他是否真懂（有可检验的专业判断记录）、他是否愿意承担后果（不是只享权位）；两 |
-| 7 | `cangjie-plato-republic-cave-turning` | 教育不是往里灌，是让人转身 | 当你设计的培训只是讲知识、考记忆，学员回去照旧时使用：做转向设计——把目标从「知道」改成「在具体情境中换一种看法与做法」 |
-| 8 | `cangjie-plato-republic-sun-analogy` | 太阳喻：最后的依据放在哪 | 当你在争论中需要指出「最终的判断依据是什么」时使用：定位终极依据——是效果、是规则、是共识，还是某种更高的善（人的完整与 |
-| 9 | `cangjie-plato-republic-regime-decay` | 腐化五阶：从贵族到僭主 | 当一个组织或单位开始走下坡，你想判断走到哪一阶段时使用：对照五阶——理性统御→激情僭越（重荣誉）→欲望受限（重钱）→欲望 |
-| 10 | `cangjie-plato-republic-ring-of-gyges` | 戴上隐身戒指，人还守规矩吗 | 当你设计监督机制时，应先做思想实验：假设无人看见、无法追查，这件事还会被做对吗；若不会，说明靠的是惧罚而非规则；判据是「 |
-| 11 | `cangjie-plato-republic-tyrannical-soul` | 最不正义的人，过得最不安 | 当有人羡慕「说了算、没人管」的状态时使用：做代价核账——查三样：能否安睡、有无可信的关系、是否被单一欲望支配；判据是「三 |
-| 12 | `cangjie-plato-republic-er-choice` | 选生活之前，先看清清单 | 当你要做一次不可逆的重大选择（岗位、城市、伴侣、项目）时使用：厄尔式准备——先看各种生活样式的代价清单（不只挑好的），再 |
+| 1 | `cangjie-plato-republic-big-letters` | 字太小看不清，先看大的那一份 | 先在较大系统中寻找同类结构，再谨慎映射回个体；不假设城邦与个人完全同构。 |
+| 2 | `cangjie-plato-republic-three-parts-one-order` | 正义不是清单，是各在其位 | 分析理性、激情与欲望的功能秩序；激情是理性的盟友，不是单纯被动服从者。 |
+| 3 | `cangjie-plato-republic-function-argument` | 一件事，交给最擅长的那个人 | 以自然禀赋与职责分析分工；现代岗位匹配是选择性迁移，不照搬阶层制度。 |
+| 4 | `cangjie-plato-republic-four-virtues` | 四德诊断：智慧、勇敢、节制、正义 | 按城邦四德定位知识、勇气、协调与各司其职；现代组织诊断属项目工具。 |
+| 5 | `cangjie-plato-republic-noble-lie` | 高贵的谎言：共同体神话的治理功能与伦理代价 | 分析共同体神话如何凝聚身份、正当化等级与要求服从；现代透明化是伦理修正，不是原文做法。 |
+| 6 | `cangjie-plato-republic-philosopher-king` | 懂行的人凭什么掌权 | 区分哲人王的认识善、长期教育和治理义务，与现代专家治理的能力/问责标准。 |
+| 7 | `cangjie-plato-republic-cave-turning` | 教育不是灌输，是转动灵魂的认识方向 | 理解教育作为灵魂转向；不把寓言中的强制情节当作现实强制培训法。 |
+| 8 | `cangjie-plato-republic-sun-analogy` | 太阳喻：最后的依据放在哪 | 理解善的理念与真理、可知性、存在的关系；现代依据分类是项目级工具。 |
+| 9 | `cangjie-plato-republic-regime-decay` | 腐化五阶：从贵族到僭主 | 分析荣誉、财富、自由与无法律欲望的政体模型；不把它当成普遍组织生命周期。 |
+| 10 | `cangjie-plato-republic-ring-of-gyges` | 戴上隐身戒指，人还守规矩吗 | 以格劳孔的思想实验检验正义是否具有内在价值；监督机制设计是项目级迁移。 |
+| 11 | `cangjie-plato-republic-tyrannical-soul` | 最不正义的人，过得最不安 | 理解僭主灵魂的欲望奴役；睡眠与关系等只是现代自省代理指标。 |
+| 12 | `cangjie-plato-republic-er-choice` | 选生活之前，先看清清单 | 理解厄尔神话中的选择责任及其抽签、习惯和辨识限制；代价清单是现代工具。 |
+
+## 原著核验状态（2027-01-01）
+
+- 已取得Burnet 1905年希腊文完整数字文本（Stephanus 327a–621d）。
+- 12张Skill已完成本轮概念与来源归属修订；重点修正高贵的谎言、哲人王返回治理、洞穴教育转向、政体衰变、古各斯戒指及厄尔选择。
+- 现代组织诊断、专家问责、监督机制、生活代价清单等均标为项目级迁移，不冒充柏拉图原著方法。
+- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
