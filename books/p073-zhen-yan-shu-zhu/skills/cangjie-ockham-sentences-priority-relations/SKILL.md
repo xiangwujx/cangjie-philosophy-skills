@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.9, q.10–11, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7, 12；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, q.4–5, q.9–11, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7, 12；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -88,6 +88,30 @@ Reportatio II, q.4给出全部原因（*causa totalis*）的判准。Ernesto Per
 5. 若多个因素必须共同参与才足以产生Y，应考虑将它们分别列为部分原因，而不是把每个因素都称为全部原因。
 
 证据边界：q.4的全部原因定义有OTh V, p.63, ll.19–21的精确二手引文定位；qq.3–4关于同一效果有两个全部原因的段落明确跨标，不能独占归属q.4。当前只补入可确认的判准与边界，不宣称q.4全问已逐段审计。
+
+### 补充：不能从“经由理智与意志行动”直接推出“自由行动”（Reportatio II, q.4）
+
+《Reportatio》第二卷q.4（SCTA/LombardPress标识 *wo-b2q4*；1495年里昂版标为 *Quaestio V*，页283r–286r）讨论上帝是自然行动者还是自由行动者。奥卡姆将几个常被混淆的命题分开：
+
+- **行动原则**：行动是否经由理智或意志。
+- **行动方式**：该行动是否必然，还是能够不发生/能够产生其他结果。
+- **对象关系**：意志对上帝自身的意愿，与意志对受造物的意愿，不能仅因属于同一意志就视为具有相同模态。
+- **结果的外在性**：所谓内在行动（*actio immanens*）可能指行动原则、行动关系或生产结果；必须先明确所指，不能以“经由理智/意志”或“内在”标签直接证明自由。
+
+奥卡姆指出，从“上帝通过意志行动”推到“上帝自由地行动”属于不成立的推论；行动经由意志并不自动排除必然性。类似地，从上帝自然地认识和意愿自身，不能直接推到上帝对所有受造物也必然如此。自然原因与自由原因的区别必须由行动是否受单一结果决定、是否存在其他可能结果及其模态条件来判断，而不能只看行动是否经过理智或意志。
+
+本问还反驳从次级原因的偶然性直接推到第一原因偶然性的论证：即使次级原因以偶然方式产生效果，也不能仅凭此推出作为中介原因的第一原因也以偶然方式行动；奥卡姆以太阳作为远端原因、意志作为近端原因的例子说明，远端原因可以必然作用，而近端原因以自由方式作用。文本最后明确说，上帝对受造效果的自由性应作为信仰内容坚持，不能声称已由一条自然理性论证严格证明；可以提出劝服性理由，但须承认其证明限度。
+
+**执行步骤：**
+1. 将“经由理智/意志”与“自由/必然”拆成两个独立问题。
+2. 明确行动对象：行动者是否对自身必然行动、对外在对象偶然行动，不能未经论证统一其模态。
+3. 区分行动原则、行动关系与外在生产结果；说明“内在/外在行动”指的是哪一层。
+4. 若从次级原因的偶然性推断第一原因的偶然性，检查第一原因是直接共同作用还是仅作为中介原因；不得把近端原因的模态直接传递给远端原因。
+5. 标注论证属于严格自然理性证明、概率性劝服，还是以信仰为前提的神学判断。
+
+**边界：**该问是关于上帝自由与神学因果结构的特定论证，不能直接移植为一般人的自由意志理论，也不能将“自由/自然行动”简化为现代随机性/决定论二分。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 4, resource *wo8uy7-d1e1942*, witness Lyon 1495, pp.283r–286r；https://reader.lombardpress.org/text/wo8uy7/wo8uy7-d1e1942。另参Ernesto Perini-Santos对OTh V, p.63, ll.19–21的定位，用于q.4中全部原因判准的局部补充。
 
 ### 补充：区分真正原因与必要条件（*causa sine qua non*）
 
