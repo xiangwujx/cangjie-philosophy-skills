@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-abstract-right-to-ethics
 description: |
   当你处理纠纷或制度设计，只在权利归属层面打转、无法解决动机与合作问题时使用：三段定位——抽象法（谁的）、道德（他为何这么做）、伦理生活（共同体内怎么才可持续）；判据是「三段定位＋一处跨段动作」。适用于纠纷调解、合同设计、组织治理、家庭教育。不适用于须依法律条文裁判的案件（按法定）。英文触发： right, morality, ethical life.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 1 核心立论；3 第二至四环
+source_chapter: Introduction §§1–33; Abstract Right §§34–104; Morality §§105–141; Ethical Life §§142–360
+provenance: hegel_textual_structure_plus_project_level_diagnostic
 tags: [hegel, right, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-freedom-as-institution, cangjie-hegel-philosophy-of-right-morality-inner-limit, cangjie-hegel-philosophy-of-right-ethical-life-three]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-freedom-as-institution, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把三环递进判为全书的完整闭环结构（3 闭环结构）。
+1821年初版正文按抽象法、道德、伦理生活三大部分展开；伦理生活再分家庭、市民社会和国家。本卡把这一理论结构迁移为纠纷诊断的三段定位，不意味着实际纠纷必须按单向时间顺序解决。
 
 ## A2 — 触发场景
 
