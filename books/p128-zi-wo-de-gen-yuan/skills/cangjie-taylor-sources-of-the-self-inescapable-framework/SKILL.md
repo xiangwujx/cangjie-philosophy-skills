@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 
 # 没有人能站在框架之外看世界
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 框架不可逃避：任何人都在强评价的框架内理解自己与世界，彻底「无框架」的自我是幻觉（3 F1；2 立论一）。
 
