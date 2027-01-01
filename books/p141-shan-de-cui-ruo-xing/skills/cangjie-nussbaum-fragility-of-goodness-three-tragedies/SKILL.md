@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-three-tragedies
 description: |
   当你用几个案例讲一个道理，案例之间只是并列堆叠，听众记不住重点时使用：递进编案——按「被迫选择→价值冲突→品格被侵蚀」三段排案例；判据是「三案＋一条递进线」。适用于案例教学、汇报材料、警示教育、课程设计。不适用于须按时间顺序陈述事实的调查报告（按事实）。英文触发： three cases in a line.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 4 层；悲剧三章
+source_chapter: Part I Ch.2–3; Part III Ch.13; project-level narrative reconstruction
+provenance: project_level_case_sequence_reconstruction
 tags: [nussbaum, method, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, cangjie-nussbaum-fragility-of-goodness-thick-theory]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## R — 原文 / 原著方法论资源
 
-悲剧三章构成「选择—冲突—腐蚀」的递进：《乞援人》《安提戈涅》《赫卡柏》各承一环（一 第 4 层）。
+Nussbaum分别分析埃斯库罗斯、索福克勒斯《安提戈涅》及欧里庇得斯《赫卡柏》等悲剧。本卡将相关案例重组为“选择—冲突—品格受损”的递进线，是项目级叙事组织，不是作者明示的三阶段模型。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## A1 — 原著中的应用
 
-解析稿把「三悲剧构成递进」判为第 4 层的方法要点（一 第 4 层）。
+悲剧文本各自承担不同论证任务；将它们排成递进线是本项目的教学设计，须保留作品之间的差异，不得声称作者按三阶段安排全书。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## B — 边界
 
-递进属分析者重建：解析明示「三案递进」非作者术语；故本卡要求标为分析框架（合规说明 分析者立场）。
+递进线只是解释者的组织方式；若原文论证不支持某个阶段，就应调整案例顺序，而不是强行套入模板。
 
 ### 使用纪律
 
