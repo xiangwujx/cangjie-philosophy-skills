@@ -1,66 +1,43 @@
 ---
 name: cangjie-chisholm-theory-of-knowledge-levels-of-evidence
 description: |
-  当一份材料把所有结论都写成同等分量，读者无法分辨轻重时使用：层级标注——按明证／无可置疑／超出合理怀疑／有理由等档位逐条标；判据是「一条档位表＋一处降档」。适用于风险评估、案情梳理、政策论证、教学讲义。不适用于须依证明标准作裁判的诉讼事项（按法定）。英文触发： grades of evidence.
-source_book: 罗德里克·奇泽姆《知识论》
-source_chapter: 第二章（明证层级）
-tags: [chisholm, method, cangjie]
-related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-defeater-check]
----
+  当比较“合理、可接受、或然、超出合理怀疑、明证、确定”等认识论评价时使用。依据奇泽姆：这些术语构成有逻辑关系的多层评价网络，不宜简化成未经定义的五档线性量表。
+source_book: Roderick M. Chisholm, Theory of Knowledge
+source_chapter: "Epistemic appraisal terms and their relations"
+source_edition: "Third edition (1989) as target; compare first and second editions"
+provenance: author-argument
+tags: [chisholm, evidence, epistemic-levels, probability]
+related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-nine-principles, cangjie-chisholm-theory-of-knowledge-glossary-unify]
+# 把认识论评价理解为多层术语网络
 
-# 确证有层级：从「说得过去」到「无可置疑」
+## R — 原著依据
+奇泽姆从“更合理于”这一基础关系出发，区分合理、可接受、或然、超出合理怀疑、明证和确定等评价概念，并讨论它们之间的逻辑关系。不同术语表达不同强度和结构的证据地位；它们不是日常语言中可随意互换的形容词，也不宜压缩成一个没有定义的简单分数。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+评价一个命题时，先确定主体对相信、否认或暂缓判断的相对合理性，再根据具体定义判断其证据等级；等级名称必须对应明确的逻辑条件。
 
-解析述本书的层级架构：以「认识上更合理」为原始概念，建立明证层级——不同强度的确证各有其位置（第二章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-结论得分档，不然读不出轻重。
-
-## A1 — 原著中的应用
-
-解析稿把明证层级判为本书的原创理论之一（分析变体判定）。
+## A1 — 原著中的论证
+奇泽姆把“更合理于”作为原始评价关系，再定义其他认识论术语。明证是知识分析所要求的等级；可接受、合理或或然等状态并不自动达到明证。三版对术语及原则的组织有修订，因此应按版次读取。
 
 ## A2 — 触发场景
+研究报告把“有一定证据”“很可能”“超出合理怀疑”和“明证”写成同义词，或把证据强度简单打成五档分数。
 
-十条结论写得一样重。
+## E — 执行步骤
+1. 明确主体、时间和待评价命题。
+2. 分别评估相信、否认和暂缓判断的合理性。
+3. 按所用版次的定义确定合理、可接受或或然等状态。
+4. 继续判断是否达到超出合理怀疑、明证或确定。
+5. 检查评价等级之间的逻辑蕴含关系。
+6. 将版次差异和未达到的等级明确记录。
 
-## E — 可执行步骤
-
-1. 列出全部结论
-2. 定一张五档表
-3. 逐条归位
-4. 标至少一条降档
-5. 按档重写摘要
-6. 请人复核
-
-**预期产出**：结论、五档、归位、降档、摘要、复核。
-
-**判停条件**：须依证明标准作裁判的诉讼事项，按法定。
+**预期产出**：命题的证据评价、术语定义、推论关系和不确定性边界。
 
 ## B — 边界
+- 本卡不提供脱离原文定义的固定“五档”或“十三档”量表。
+- 不同版次的术语集合和定义可能变化；不要把第一版的原则数量或定义直接说成第三版原样保留。
+- 证据等级不是统计概率的直接替代物。
 
-分档需先定义各档：解析以原始概念立层；故本卡要求先定表（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章 的转述。
-- 须一条档位表。
-- 须一处降档。
-
-## 相关 Skills
-
-- `cangjie-chisholm-theory-of-knowledge-evident-core`
-- `cangjie-chisholm-theory-of-knowledge-self-presenting-base`
-- `cangjie-chisholm-theory-of-knowledge-defeater-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：罗德里克·奇泽姆《知识论》（解析稿：罗德里克·奇泽姆《知识论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Chisholm, *Theory of Knowledge*, 3rd ed. (1989).
+- Richard Foley, “Chisholm and the Epistemic Appraisal Terms,” in secondary literature on Chisholm.
+- IEP: https://iep.utm.edu/roderick-chisholm-epistemology/
