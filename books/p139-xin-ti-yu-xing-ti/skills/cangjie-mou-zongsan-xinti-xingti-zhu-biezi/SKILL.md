@@ -5,7 +5,7 @@ description: |
 source_book: 牟宗三《心体与性体》
 source_chapter: 第一册：三系论与朱子系统定位；第三册：朱子专题（“别子为宗”为牟宗三的体系判断）
 tags: [mou, judgement, cangjie]
-related_skills: [cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
+related_skills: [cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
 ---
 
 # 把主流判为旁支：这招怎么用、怎么防
