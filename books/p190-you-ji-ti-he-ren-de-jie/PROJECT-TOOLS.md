@@ -26,4 +26,9 @@
 4. 不用检索片段拼接成全书论证。
 5. 新文本取得后，只修订受影响的卡片。
 
-以上为项目级研究工具，不计入作者方法Skill数量。
+## 与作者理论资源相邻的两项项目应用Skill
+
+- `cangjie-plessner-levels-of-the-organic-and-man-expression-and-limit`：把生命界限概念迁移到创作或组织设计；明确标注类比。
+- `cangjie-plessner-levels-of-the-organic-and-man-philosophical-biology`：作为项目阅读框架，先澄清生命组织问题再讨论技术方法。
+
+以上均为项目级研究或应用工具，不计入作者理论资源数量。
