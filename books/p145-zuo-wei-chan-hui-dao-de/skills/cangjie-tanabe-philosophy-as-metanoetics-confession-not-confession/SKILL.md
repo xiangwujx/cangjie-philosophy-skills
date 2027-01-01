@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession
 description: |
   当一份材料写得极其诚恳（自我检讨、深情告白、动人叙述），你因此放松了对其论据的检查时使用：文体分离——把「态度」与「论证」分栏核；判据是「两栏分离＋一处论证缺口」。适用于材料审读、舆情回应、评审答辩、自述类文书。不适用于须依事实认定责任的调查文书（按调查）。英文触发： sincerity is not validity.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 基本原则 二；合规说明 二
+source_chapter: 序言 pp.3–8（Chisokudō文本版页码）
 tags: [tanabe, reading, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue, cangjie-tanabe-philosophy-as-metanoetics-absolute-critique, cangjie-tanabe-philosophy-as-metanoetics-other-power]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## R — 原文 / 原著方法论资源
 
-解析提醒：本书行文为「告白体」，最需警惕的是把修辞的诚恳当成论证的成立（基本原则 二）。
+田边在序言中明确说，懺悔道不是把懺悔当作对象来谈论的“懺悔の哲学”，而是在懺悔之行中成立的哲学；“不实行懺悔而谈论懺悔”不构成懺悔道。把这一点扩展为审查告白文体中的论证缺口，是项目级阅读工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## A1 — 原著中的应用
 
-解析稿把「修辞诚恳≠论证成立」判为读本书的首要警惕（基本原则 二）。
+原文依据为序言pp.7–8关于懺悔道必须被实行而非仅被谈论的论述；态度/论证分栏是项目级操作化。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ### 使用纪律
 
-- R 段为解析稿对 基本原则、合规说明 的转述。
+- R段依据日文样本序言；“态度/论证分栏”属于项目级阅读工具。
 - 须两栏分离。
 - 须一处论证缺口。
 
