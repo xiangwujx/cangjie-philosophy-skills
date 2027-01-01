@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 ## R — 原文 / 原著方法论资源
 
-中心系统的各向同性：任何信念原则上都可能与任何推理相关；信念确定恰恰要求全局相关性，故封装与中心加工不相容（三 2 前提四；一 层2）。
+各向同性指在原则上，主体所知的任何内容都可能与判断当前应相信什么有关；Fodor以科学确认作类比（1983, p.105）。它描述广泛的认识论关联，不等于只要举出一条外部信息就已证明某系统各向同性。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 要真做判断，就不能规定「只许看这几项」。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把各向同性列为中心系统的两项关键性质之一（一 层2；三 2 核心命题）。
 
@@ -32,10 +32,10 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 1. 写下那个判断环节
 2. 问：有没有可能某条意外信息改变结论
-3. 举三条这样的信息
-4. 能举出：判为各向同性，不可硬封装
-5. 为它设信息汇总机制（谁收集、多久一次）
-6. 只保留输入格式的标准化
+3. 寻找跨领域背景知识可能改变判断的具体案例
+4. 检查相关性是否原则上开放，而非仅存在有限的预设输入
+5. 说明此性质如何挑战信息封装假设
+6. 若迁移到组织系统，另行设计信息汇总机制，并把它标为项目类比
 
 **预期产出**：环节、三条例外信息、判定、汇总机制、可标准化的部分。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 ## B — 边界
 
-各向同性也分强弱：解析稿强调程度问题；故本卡按「举得出几条」判强弱（三 2；三 三）。
+列举案例只能帮助理解，不构成Fodor意义上的充分检验。各向同性的关键是原则上相关信息范围开放；组织流程中的信息汇总设计属于项目迁移。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 - `cangjie-fodor-modularity-nine-diagnostics`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
