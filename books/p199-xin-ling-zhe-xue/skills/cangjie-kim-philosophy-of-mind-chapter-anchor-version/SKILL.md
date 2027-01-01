@@ -6,7 +6,7 @@ source_book: 金在权《心灵哲学》
 provenance: project-tool
 source_chapter: 3rd ed. (2011), Preface and full contents
 tags: [kim, citation, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-quote-grading-kim, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
+related_skills: [cangjie-kim-philosophy-of-mind-strongest-opponent-first, cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness]
 ---
 
 # 三版章次不同，引的时候要说哪版
