@@ -6,7 +6,7 @@ source_book: John Stuart Mill, *Utilitarianism* (1863 first book edition)
 source_chapter: "Chapter II, What Utilitarianism Is; higher and lower pleasures"
 provenance: author-concept
 tags: [mill, quality-of-pleasure, competent-judge, cangjie]
-related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-education-makes-possible, cangjie-mill-utilitarianism-virtue-as-part-of-happiness]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-sanction-internal]
 
 # 快乐有质的差异：胜任评者与高等快乐
 
