@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 规则管到自己身上，常常就出矛盾。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 本章以自指问题说明语言和逻辑系统可能出现的悖论；本卡把自我适用测试用于制度规则，是基于作者讨论的项目级迁移。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 
 保密规定自己不保密；评分规则自己不合规。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 写下那条规则
 2. 把规则套用到自身
