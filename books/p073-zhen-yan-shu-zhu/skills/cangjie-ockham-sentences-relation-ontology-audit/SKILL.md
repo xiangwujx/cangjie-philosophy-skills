@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -41,6 +41,23 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
+
+### 补充：区分关系本身与关系的基础项（Ordinatio I, d.24 q.2）
+
+d.24 q.2讨论圣言与人性的结合。奥卡姆区分**结合关系（unio）**与奠定该关系的基础项（fundamentum）。他指出，奠定结合的基础可以保留，而结合关系本身仍可被撤除或毁坏；关系消失后，人性不再与圣言结合，但其基础项仍可存在。由此可见，关系的真实存在不要求其基础项与关系本身不可分离，也不能因基础项持续存在就否认关系曾经真实成立。
+
+他还区分关系的终项与终项本身的绝对独立性：一个受造本性可以成为另一受造本性的依存终项，即使前者自身也依赖上帝。因而，关系的终项不必是宇宙中绝对独立的第一存在者；它只需在当前关系中承担相应的终止/支持角色。
+
+**执行步骤：**
+1. 明确关系项、关系基础、关系主体与关系终项，不能把四者合并。
+2. 检验关系能否被撤除而基础项保留；若可以，关系与基础项就不是同一个分析对象。
+3. 区分“基础项继续存在”与“关系继续成立”；前者不自动推出后者。
+4. 对依存关系，判断终项在当前关系中的角色，不要求它在所有意义上绝对独立。
+5. 若要主张关系为真实关系，检验其是否具有明确的主体、终项和成立条件；不要仅凭其可被撤除就判定为理智关系。
+
+**边界：**此论证用于基督论中圣言与人性的结合。可迁移的是关系、基础与终项的分层；不能由此推断所有抽象关系都是真实实体，也不能把“受造物可以终止依存关系”推广为所有依存关系都可任意互换终项。
+
+来源：Ockham, *Ordinatio* I, d.24 q.2, OTh IV, pp.106–111；拉丁关键段落见OTh VI, vol.6, *Introductio*中对该问的引录，并注明OTh IV, pp.109–110。
 
 ### 补充：用排除条件构造“位格/假体”的名义定义（Ordinatio I, d.23, q. unica）
 
