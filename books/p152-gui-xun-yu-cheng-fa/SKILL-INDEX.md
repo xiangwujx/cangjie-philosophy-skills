@@ -1,19 +1,31 @@
 # 米歇尔·福柯《规训与惩罚》 · Skill 索引
 
-- 源稿：`米歇尔·福柯《规训与惩罚》LY.md`
-- 卡片数：12
+- 哲学库编号：P152
+- 卡片数：12（8项作者概念/论证资源＋4项项目级研究工具）
+- 原著：*Surveiller et punir: Naissance de la prison*，Gallimard，1975年
+- 原著版本与证据范围：SOURCE-ACCESS.md
+- 项目级研究工具：PROJECT-TOOLS.md
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-foucault-discipline-and-punish-history-of-the-present` | 写过去，是为了诊断现在 | 当你要写一份历史沿革、经验回顾，写完却对当下没用时使用：现时诊断法——从当下的一个具体困惑出发回问历史，材料服务诊断而非 |
-| 2 | `cangjie-foucault-discipline-and-punish-failed-successfully` | 明说失败，仍被保留扩张：这个谜面怎么解 | 当一项制度、一套办法被反复宣布「效果不好」，却越改越多、越铺越广时使用：失败持续性分析——查它的真实功能不在宣称的目标上 |
-| 3 | `cangjie-foucault-discipline-and-punish-examination-triple` | 检查：看、记、评，三件事一起做 | 当检查、督导、考评变成了看现场加填表格，实际推动不了改进时使用：三合一检查——把观察、记录、评级连成一条可用链条；判据是 |
-| 4 | `cangjie-foucault-discipline-and-punish-normalization` | 规范化：把人排到一条线上比高低 | 当评价把多样的人和做法硬排成一条线，落后者被标签化时使用：规范线核查——查这条线怎么定的、线外的人怎么办；判据是「一条线 |
-| 5 | `cangjie-foucault-discipline-and-punish-panopticon-schema` | 全景敞视：看不见的看守最有力量 | 当你想靠加人盯人来保证落实，成本上升效果递减时使用：可见性替代——让「可能被看见」成为常态，减少盯人成本；判据是「一处可 |
-| 6 | `cangjie-foucault-discipline-and-punish-illegalities-economy` | 非法性经济：每种管理都容忍某些违规 | 当一次整治只打击了一部分违规，另一部分长期存在却无人管，你觉得奇怪时使用：容忍清单——查这套管理默许了哪些违规、谁受益； |
-| 7 | `cangjie-foucault-discipline-and-punish-body-as-forces` | 身体是可被训练的力量，不只是受害者 | 当管理只把人的身体当作要照顾、要约束的对象，忽视其可被训练成能力的面向时使用：身体视角——查现行安排训练了什么动作、节奏 |
-| 8 | `cangjie-foucault-discipline-and-punish-reform-increases-control` | 人道改良，往往同时加了监控 | 当一项「人性化改进」（减少处罚、增加服务、优化流程）落地后，表格与留痕反而更多、人更累时使用：改良双账——记下改善项与新 |
-| 9 | `cangjie-foucault-discipline-and-punish-case-anchored-argument` | 用一处细节（作息表）撬动一个大判断 | 当你写论证时只有大词与结论，读者不信；或反过来堆了一堆细节却无判断时使用：细节锚定——为一个判断找一处可核的细节（表格、 |
-| 10 | `cangjie-foucault-discipline-and-punish-triple-audit` | 三重审计：主张、证据、程序 | 当你审读一份理论性或研究性材料，只觉得「观点新颖」或「证据很多」，却判断不了它站不站得住时使用：三栏审计——主张是什么、 |
-| 11 | `cangjie-foucault-discipline-and-punish-structure-of-four-parts` | 四部结构：酷刑—惩罚—规训—监狱 | 当你读一本结构复杂的书或梳理一项制度史，抓不住主线、记不住各部分关系时使用：结构复原——按「旧法—新话语—新技术—制度定 |
-| 12 | `cangjie-foucault-discipline-and-punish-engage-then-research` | 先进现场，再谈理论 | 当你写调研报告、问需于民，材料全来自汇报与总结、没有一手证词时使用：介入式取证——先进现场收一手材料（问卷、访谈、证词） |
+| # | 分类 | Skill | 名称 | 何时用 |
+|---:|---|---|---|---|
+| 1 | 作者方法 | cangjie-foucault-discipline-and-punish-history-of-the-present | 写过去，是为了诊断现在：现时历史 | 当研究现代制度的形成条件时，从当下问题追踪历史，而不削减史料。 |
+| 2 | 作者论证 | cangjie-foucault-discipline-and-punish-failed-successfully | 监狱失败的持续性：失败如何成为制度问题 | 当监狱未实现宣称目标却持续存在时，分析其实际功能和历史机制。 |
+| 3 | 作者概念 | cangjie-foucault-discipline-and-punish-examination-triple | 检查：监视、规范化裁决与个体化记录 | 当制度通过观察、比较和记录形成个体档案时，分析检查机制。 |
+| 4 | 作者概念 | cangjie-foucault-discipline-and-punish-normalization | 规范化裁决：比较、等级化与排斥 | 当制度以规范塑造个体时，分析比较、区分、等级化和偏离处置。 |
+| 5 | 作者概念 | cangjie-foucault-discipline-and-punish-panopticon-schema | 全景敞视：可见性不对称与权力自动化 | 当观察不确定性促使个体自我约束时，分析可见性结构和权力关系。 |
+| 6 | 作者概念 | cangjie-foucault-discipline-and-punish-illegalities-economy | 非法性经济：不同非法行为如何被差异化管理 | 当不同群体的违法行为受到不同处置时，分析非法性分布和制度后果。 |
+| 7 | 作者概念 | cangjie-foucault-discipline-and-punish-body-as-forces | 身体与规训：效用提升和政治驯顺的双重关系 | 当身体训练提升能力并同时强化服从时，分析两种效果。 |
+| 8 | 项目工具 | cangjie-foucault-discipline-and-punish-reform-increases-control | 改良双账：改善效果与新增控制分别核查 | 当改革带来改善也增加记录或监控时，分别评估两类效果。 |
+| 9 | 项目工具 | cangjie-foucault-discipline-and-punish-case-anchored-argument | 案例锚定：让具体材料支撑有限判断 | 当论证抽象或材料堆积时，用可核材料支撑有限结论。 |
+| 10 | 项目工具 | cangjie-foucault-discipline-and-punish-triple-audit | 三项审查：主张、证据与方法 | 当评估研究材料时，分别检查主张、证据和分析方法。 |
+| 11 | 作者结构 | cangjie-foucault-discipline-and-punish-structure-of-four-parts | 四部结构：酷刑—惩罚—规训—监狱 | 当梳理全书论证时，复原四部分问题及其连续与断裂。 |
+| 12 | 项目工具 | cangjie-foucault-discipline-and-punish-engage-then-research | 先核查现场材料，再形成制度判断 | 当制度研究只依赖汇报时，在合法合伦理范围内补充一手材料。 |
+
+## 来源层级纪律
+
+- 作者概念/论证/方法资源：1–7、11。
+- 项目级研究工具：8–10、12，见 PROJECT-TOOLS.md。
+- Panopticon是边沁提出的建筑方案，福柯在第三部分第三章分析其作为权力图式的意义。
+- “看、记、评”“四部线性阶段”“改良双账”等是项目级简化或操作化，不能冒称原著原文方法。
+- GIP公共介入史不等同《规训与惩罚》的写作方法。
+- 完整法文正文本轮未取得，不声称完成全书逐页核验。
