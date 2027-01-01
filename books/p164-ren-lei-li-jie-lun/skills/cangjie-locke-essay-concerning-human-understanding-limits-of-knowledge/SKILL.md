@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge
 description: |
   当问题超出理解力可把握的范围，或把知识、推测与信念混为一谈时使用。依据洛克序言、第一卷第一章和第四卷：先让理解力成为审察对象，以“历史的、平实的方法”追溯观念来源，再界定知识范围和适当的同意程度。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Preface, Book I, Chapter I; Book IV, Chapters I–III"
 source_edition: "1700 fourth edition"
 provenance: author-method
