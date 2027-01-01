@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-three-sources-genealogy, can
 
 # 「往心里找答案」是条有来历的路
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 内在性史：奥古斯丁开启「内转向」，笛卡尔将内在性改造为退后式理性，洛克把它接上世俗的个人责任（3 F5；2 立论四）。
 
