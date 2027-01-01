@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-constitution-as-ethics
 description: |
   当你参与制定章程、公约、议事规则，只想着权力如何分配，忽略了它要表达什么共同价值时使用：双读章程——一读权力结构（谁定、谁执行、谁监督），一读价值宣示（我们认什么为共同善）；判据是「两读各一条＋一处调和」。适用于村规民约、合作社章程、业委会规则、单位制度。不适用于须依上位法条文拟定的规范性文件（按法定）。英文触发： a constitution states values too.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 2 现实价值；3 第四环 国家
+source_chapter: State §§257–320, especially §§272–320
+provenance: hegel_textual_state_and_constitution_theory_plus_project_level_charter_reading
 tags: [hegel, constitution, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-institution-as-carrier, cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-hegel-philosophy-of-right-freedom-as-institution]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-institution-as-carrier, cangj
 
 ## R — 原文 / 原著方法论资源
 
-为现代宪政国家提供制度伦理学的论证框架：宪法不仅是权力制衡的技术设计，更是伦理理念的客观表达（2 现实价值）。
+黑格尔在§257将国家界定为伦理理念的现实；§§272–320讨论国家内部宪制及权力区分。将章程同时作为权力结构和共同价值表达来阅读，是现代项目迁移，不能直接等同于现代自由民主宪政理论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-institution-as-carrier, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把「制度伦理学论证框架」判为现实价值之首（2）。
+§272讨论宪制的理性结构，并指出权力区分不应被理解为彼此敌对、相互牵制的独立力量，而应构成有机整体。本卡将其迁移为章程的权力结构与价值表达双读法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-institution-as-carrier, cangj
 
 ## B — 边界
 
-价值宣示可能空转：解析稿提示须有制度承载；故本卡要求改到条款（2）。
+黑格尔的国家宪制理论以其特定国家理念为前提，不能直接替代现代宪法学的权利保障与权力制衡原则；本卡只作为章程分析工具，须以现行法律和权利保障为边界。
 
 ### 使用纪律
 
