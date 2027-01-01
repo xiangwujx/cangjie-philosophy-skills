@@ -1,66 +1,50 @@
 ---
 name: cangjie-fichte-system-of-ethics-morality-not-command
 description: |
-  当一项要求只能靠「上面规定」「必须如此」支撑，一遇质疑就空时使用：内生核查——查这条要求能否从当事人自己的自由活动里长出来；判据是「一条内生理由＋一条外压痕迹」。适用于村规民约、单位制度、家风建设、宣传教育。不适用于须依上级决定无条件执行的事项（按决定）。英文触发： not an external command.
+  当把道德法则理解为外部权威强加的命令，或把自主误解为个人随意选择时使用：重建费希特的道德原则——理性主体应当依自立/独立的概念规定自己的自由。判据是“自由自我规定＋普遍理性法则＋无例外效力”。
 source_book: 约翰·戈特利布·费希特《伦理学体系》
-source_chapter: 全书要义；道德原则演绎
-tags: [fichte, ethics, cangjie]
-related_skills: [cangjie-fichte-system-of-ethics-freedom-and-responsibility, cangjie-fichte-system-of-ethics-three-principles-transfer, cangjie-fichte-system-of-ethics-duty-system]
----
+source_chapter: "第一部§3末尾及第66–67页《道德原则的表述》"
+provenance: author-concept
+tags: [fichte, autonomy, moral-law, cangjie]
+related_skills: [cangjie-fichte-system-of-ethics-no-unexplained-authority, cangjie-fichte-system-of-ethics-transcendental-deduction, cangjie-fichte-system-of-ethics-self-vs-empirical]
 
-# 道德不是外加的律令
+# 道德原则：自我规定自由，而非外部命令
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析概括本书要义：道德不是外加的律令，而是自我在行动中意识到自身自由的那种方式（全书要义）。
+费希特在第一部演绎后明确表述：道德原则是理性主体的一个必然思想，即主体应当按照自立/绝对独立的概念规定自己的自由，并且无例外地如此行动。该原则是纯粹思想，不是情绪或感性直观；其内容是自由主体应将自由置于法则之下，而该法则就是绝对自立的概念。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+把道德理解为理性主体对自身自由的自我规定，同时保留法则的必然性和普遍性。
 
-只能靠「必须」支撑的规矩，撑不久。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把此句判为本书的核心观点表述（合规说明）。
+1798年初版第66–67页“道德原则的表述”明确给出原则，并说明它不是感觉或直观，而是理性主体对自身的必然思想。
 
 ## A2 — 触发场景
 
-制度全靠考核撑着。
+一方把道德等同于“上级命令”，另一方则把自主理解成“我想怎样就怎样”。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下那条要求
-2. 查它现在靠什么支撑
-3. 找一条当事人自认的理由
-4. 写一句内生表述
-5. 按此重讲一次
-6. 记录是否被接受
+1. 写出正在讨论的道德要求。
+2. 区分外部命令、个人偏好和理性自我规定。
+3. 说明该要求是否能够作为普遍的自由法则。
+4. 检查它是否以主体的自立为原则，而非把他人当作工具。
+5. 说明该原则为何具有必然性和无例外效力。
+6. 将具体要求与这一原则的关系说清楚。
 
-**预期产出**：要求、支撑、自认理由、内生表述、重讲、接受。
-
-**判停条件**：须依上级决定无条件执行的事项，按决定。
+**预期产出**：道德要求、自由概念、法则内容、普遍性和适用关系。
 
 ## B — 边界
 
-内生说会被指空泛：解析以演绎支撑；故本卡要求配一条自认理由（道德原则演绎）。
+- 自主不等于个人偏好或任意选择。
+- 道德法则不是外部权威的命令，也不是主体可以随意改写的私人规则。
+- 不得将费希特的自我立法解释成“只听自己、不受任何公共规范约束”。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 全书要义 的转述。
-- 须一条内生理由。
-- 须一条外压痕迹。
+Fichte, *Das System der Sittenlehre* (1798), Erstes Hauptstück, §3 and “Beschreibung des Princips der Sittlichkeit nach dieser Deduction,” printed pp.66–67.
 
-## 相关 Skills
-
-- `cangjie-fichte-system-of-ethics-freedom-and-responsibility`
-- `cangjie-fichte-system-of-ethics-three-principles-transfer`
-- `cangjie-fichte-system-of-ethics-duty-system`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·戈特利布·费希特《伦理学体系》（解析稿：约翰·戈特利布·费希特《伦理学体系》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
