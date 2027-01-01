@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-self-refutation, cangjie-plato-theaete
 
 先把对手说到他自己点头，再动手。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿要求能指出哪些段落是「给对手的最强版本」，并把它列为须复现的操作（一 层1、层4）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-self-refutation, cangjie-plato-theaete
 - `cangjie-plato-theaetetus-koina-test`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据166a–168c明确普罗塔戈拉辩护为苏格拉底代拟，钢人化为现代方法提炼。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
