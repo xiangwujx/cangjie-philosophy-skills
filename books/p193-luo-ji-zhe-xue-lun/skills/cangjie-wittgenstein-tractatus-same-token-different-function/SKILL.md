@@ -5,7 +5,7 @@ description: |
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
 source_chapter: 3.32—3.325
 tags: [wittgenstein, language, cangjie]
-related_skills: [cangjie-wittgenstein-tractatus-world-is-facts-not-things, cangjie-wittgenstein-tractatus-philosophy-as-clarification, cangjie-wittgenstein-tractatus-no-quote-without-text]
+related_skills: [cangjie-wittgenstein-tractatus-world-is-facts-not-things, cangjie-wittgenstein-tractatus-picture-shared-form, cangjie-wittgenstein-tractatus-edition-citation-control]
 ---
 
 # 同一个词，在不同位置干不同的活
