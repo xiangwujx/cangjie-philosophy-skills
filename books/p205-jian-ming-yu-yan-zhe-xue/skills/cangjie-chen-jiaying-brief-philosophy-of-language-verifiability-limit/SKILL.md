@@ -1,66 +1,52 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-verifiability-limit
 description: |
-  当一个论断以「这个没法量化／没法验证，所以没意义」来排除价值、审美、伦理讨论时使用：验证核——查该原则本身能否被验证；判据是「一条原则自反测试＋一条保留非验证陈述的理由」。适用于绩效话语、评估体系、科研评价、政策说理。不适用于须依计量标准判定有效性的事项（按计量标准）。英文触发： the verifiability principle fails itself.
+  当讨论逻辑实证主义的可证实理论，或有人用可验证性作为意义标准时使用。重点重建可证实原则的含义、适用范围与困难；不把它简化成“这条原则自己无法验证”的自反陷阱。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 2.3 可证实理论
-tags: [chenjiaying, critique, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-fact-value-in-language, cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation]
+source_chapter: 第3章§5；第8章§§2–3
+provenance: author_conceptual_resource
+tags: [chenjiaying, verification, logical-positivism, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation]
 ---
 
-# 「能验证才有意义」这句自己就验证不了
+# 可证实理论：意义标准与适用边界
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念
 
-解析述可证实理论：「可证实理论」（维也纳学派）——意义等于可证实或可证伪的方法；这是科学主义在意义问题上的投射（2.3）。
+可证实理论试图以经验可证实性说明陈述的认知意义，并在逻辑实证主义中发挥重要作用。不同版本的可证实原则对直接验证、间接验证和理论陈述的处理并不完全相同。分析时必须先明确讨论的是哪一种表述，不能将其简化为“只有能量化的东西才有意义”。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 分析骨架
 
-## I — 方法论骨架
-
-那条尺子，量不了自己。
+明确原则版本 → 界定意义标准 → 检查经验条件 → 分析理论陈述与观察陈述 → 评估解释范围和困难。
 
 ## A1 — 原著中的应用
 
-解析稿把可证实理论判为科学主义的投射（2.3）。
+陈嘉映在意义理论部分介绍可证实理论，并在逻辑实证主义部分继续讨论可证实原则及其思想背景。它是语言哲学史中的一种理论方案，不应被误写成陈嘉映本人提出的普遍方法。
 
 ## A2 — 触发场景
 
-「不能量化就别谈」。
+- 某个陈述被质疑为无法经验检验。
+- 研究者以可证实性作为认知意义标准。
+- 需要区分科学陈述、形而上学陈述和规范性陈述。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 引出这条原则
-2. 拿它测自身
-3. 记结果
-4. 列被它排除的陈述
-5. 写一条保留理由
-6. 复核
+1. 写出正在使用的可证实原则的具体版本。
+2. 说明该原则如何判定陈述有意义。
+3. 区分直接观察、间接检验和理论推论。
+4. 检查原则如何处理普遍命题、理论实体和规范性陈述。
+5. 分析它能解释什么，以及排除或难以处理什么。
+6. 与其他意义理论比较，不以一句“自我反驳”结束分析。
 
-**预期产出**：原则、自测、结果、排除、理由、复核。
-
-**判停条件**：须依计量标准判定有效性的事项，按计量标准。
+**预期产出**：原则版本、意义标准、检验条件、适用范围与理论困难。
 
 ## B — 边界
 
-放宽验证会削弱科学性：解析要求理由；故本卡要求（2.3）。
+- 不把可证实原则等同于“能量化才有意义”。
+- 不把自我反驳作为未经论证的万能反驳。
+- 不将可证实理论直接归为陈嘉映的立场。
+- 实证检验标准须结合具体学科方法，不能用本卡代替科学方法论。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 2.3 的转述。
-- 须一条原则自反测试。
-- 须一条保留非验证陈述的理由。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-fact-value-in-language`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+每次都注明可证实原则的具体版本；没有说明版本时，不得直接宣布它已经自相矛盾。
