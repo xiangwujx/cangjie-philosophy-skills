@@ -21,6 +21,14 @@ related_skills: []
 
 本章主体部分使用亚兰文。WLC 数字文本保留了该文本层次。本卡特别依据“异象—不安—询问—文本内部解释—继续追问”的结构，不把后世对每个象征的具体历史指认直接当作经文本身的唯一解释。
 
+
+
+### 比较文本：《启示录》13:1–10对《但以理书》7章图像的再运用
+
+《启示录》13:1–10的海兽同时具有豹、熊、狮子的特征，并有十角、亵渎之名和敌对圣民的权势，明显重用《但以理书》7章四兽、十角和傲慢之角的图像。但《启示录》将多兽特征合并为一个复合兽，并置于自己的龙、兽、敬拜和忍耐叙事中；这是互文改写，不是逐项照搬。
+
+不少研究将海兽与罗马帝国或帝国权力联系起来，但也有研究提出其他政治语境解释。故应区分三个层次：两段文本之间的图像联系较明确；《启示录》对但以理图像的再运用可由文本比较支持；海兽具体历史指涉仍需结合第一世纪语境和不同学术观点判断，不得把一种解释写成无争议事实。
+
 ## I — 方法论骨架
 
 **解释象征时，先服从文本内部提供的解释，再用历史语境检验；没有解释清楚的部分不强行补齐。**
@@ -59,9 +67,13 @@ related_skills: []
 - 不得把异象中的数字直接转成现代日期或倒计时。
 - 《但以理书》的成书年代、历史背景和异象所指对象存在学术争论；本卡不预设某一争论答案。
 
+- 《启示录》13:1–10明显重用《但以理书》7章兽、角和亵渎权势的图像，但属于重新组合和再解释；两书的象征结构不能逐项等同。海兽是否以及如何指向罗马帝国、皇帝崇拜或其他政治力量，学界存在不同解释，必须区分互文证据与具体历史指认。
+
 ## 审计信息
 
 - **原文锚点**：WLC，《但以理书》7:1–28（亚兰文）。
 - **来源层级**：异象与内部解释结构为原文依据；解释步骤为本项目方法提炼。
 - **底本入口**：https://ebible.org/hebwlc/DAN07.htm
 - **蒸馏日期**：2027-01-02
+- **比较文本**：SBLGNT《启示录》13:1–10 https://www.mainlinechristian.org/bible/read/revelation/13/；WLC《但以理书》7章 https://ebible.org/hebwlc/DAN07.htm。
+- **研究辅助**：Oxford Bibliographies, “Revelation (Apocalypse)” https://academic.oup.com/reference/62341/reference-article-abstract/554104292；Rick Van de Water, “Reconsidering the Beast from the Sea (Rev 13.1),” *New Testament Studies* 46.2 (2000), 245–261 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/reconsidering-the-beast-from-the-sea-rev-131/9C8599B394240BFD25D32F3BDB9FB291；Daniel 7 imagery in Revelation 13 study https://www.claremontpress.com/uploads/3/4/8/4/34846481/the_theme_of_decepticsp_proof110317.pdf。
