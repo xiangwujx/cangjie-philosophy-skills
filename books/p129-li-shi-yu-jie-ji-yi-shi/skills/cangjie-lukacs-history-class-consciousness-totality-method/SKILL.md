@@ -3,7 +3,7 @@ name: cangjie-lukacs-history-class-consciousness-totality-method
 description: |
   当你对一个问题做过多次局部优化，整体反而更糟时使用：总体性方法——把该问题放回它所在的过程与关系中，问「这个局部在整体里承担什么功能」；判据是「一张关系图＋一处功能判断」。适用于改革方案、指标设计、部门冲突、生态与乡村工作。不适用于须快速处置的现场故障（按应急）。英文触发： put the part back into the whole.
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
-source_chapter: 二 递进主线；三 解析重点·总体性
+source_chapter: "《什么是正统马克思主义？》；《物化与无产阶级意识》第三节“The Standpoint of the Proletariat”"
 tags: [lukacs, totality, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-reification-diagnosis, cangjie-lukacs-history-class-consciousness-mediation-analysis, cangjie-lukacs-history-class-consciousness-standpoint-question]
 ---
