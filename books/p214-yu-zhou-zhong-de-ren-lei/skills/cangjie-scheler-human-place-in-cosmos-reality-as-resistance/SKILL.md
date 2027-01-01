@@ -55,8 +55,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle, 
 
 ## 相关 Skills
 
-- `cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality`
-- `cangjie-scheler-human-place-in-cosmos-environment-vs-world`
+- `cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle`
+- `cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle`
 - `cangjie-scheler-human-place-in-cosmos-spirit-powerless`
 
 ## 审计信息
