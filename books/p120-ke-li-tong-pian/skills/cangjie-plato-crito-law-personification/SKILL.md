@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-two-halves-speaker, cangjie-plato-crito-per
 
 ## R — 原文 / 原著方法论资源
 
-法律拟人化：雅典法律「现身」质问——全篇高潮，政治义务论的核心；须提炼这一论证装置的结构与效果（一 Survey 表；一 层4）。
+苏格拉底设想雅典法律与城邦共同体来到面前，以第一人称质问他为何企图逃狱，并逐步提出养育、教育、默示同意、判决效力与公民义务等论证（50a–54d）。法律并非现实中独立发言者，而是苏格拉底构造的拟人化论辩声音。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-two-halves-speaker, cangjie-plato-crito-per
 
 让规矩自己开口，比替规矩说话有力。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「法律拟人化」列为浏览高潮与第四层须提炼的方法（一 Survey；一 层4）。
+法律拟人化是苏格拉底在对话中构造的论证装置；其声音服务于他的审议，不等于柏拉图作者对每项法律主张无条件背书（50a–54d）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-two-halves-speaker, cangjie-plato-crito-per
 
 ## B — 边界
 
-拟人有风险：解析稿把「是真心话还是修辞策略」列为第四提问；故本卡要求标出它是装置而非事实（一 Question）。
+拟人化发言不能被当成真实法律主体的独立证词；它是苏格拉底构造的辩论装置。现代制度宣讲必须另外核实制度事实、权利义务和法律依据，不能让修辞代替法条。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-two-halves-speaker, cangjie-plato-crito-per
 - `cangjie-plato-crito-default-consent`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据50a–54d明确法律声音是苏格拉底拟构的拟人化论证，不是现实独立发言者。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
