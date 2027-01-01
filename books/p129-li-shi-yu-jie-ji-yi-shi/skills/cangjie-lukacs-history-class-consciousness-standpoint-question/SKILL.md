@@ -62,5 +62,5 @@ related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-
 - **V1 来源定位**：依据《阶级意识》及《物化与无产阶级意识》第三节“无产阶级的立场”；具体操作流程为项目应用。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
+- **文本依据**：Rodney Livingstone英译本《历史与阶级意识》，CUNY Manifold在线章节“Class Consciousness”及“III: The Standpoint of the Proletariat”；项目解析稿仅作辅助整理。
 - **蒸馏日期**：2026-12-23。
