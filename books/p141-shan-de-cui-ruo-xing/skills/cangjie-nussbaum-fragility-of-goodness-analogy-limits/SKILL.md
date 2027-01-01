@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-analogy-limits
 description: |
   当你把一个古代或域外案例直接用作当下决策依据时使用：类比审计——列同、列异、标出关键差异、降级结论；判据是「三同三异＋一条降级」。适用于政策借鉴、经验推广、跨文化管理、案例迁移。不适用于须按本地法规直接适用的事项（按法规）。英文触发： where the analogy breaks.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 5 层；二 准确而不武断
+source_chapter: Project-level cross-cultural and historical analogy audit; no direct author method
+provenance: project_level_analogy_audit_protocol
 tags: [nussbaum, analogy, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-care-and-dependency, cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, cangjie-nussbaum-fragility-of-goodness-thick-theory]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-care-and-dependency, can
 
 ## R — 原文 / 原著方法论资源
 
-解析要求「能在新场景说明迁移条件，并指出类比失效处」（一 第 5 层 可检验标准）。
+列出相似点、差异点并降低迁移结论强度，是本项目的类比审计工具；它受Nussbaum对古希腊文本与当代伦理问题之间关系的启发，但不是作者原文步骤。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-care-and-dependency, can
 
 ## A1 — 原著中的应用
 
-解析稿把「指出类比失效处」判为第 5 层达标条件（一 第 5 层）。
+Nussbaum对古希腊文本的当代意义保持论证性而非简单照搬；本卡把这种谨慎转为三同三异检查，是项目级流程。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-care-and-dependency, can
 
 ## B — 边界
 
-审计非否定借鉴：解析稿保留迁移价值；故本卡只做降级不做否定（一 第 5 层）。
+类比审计不意味着否定历史借鉴；应明确哪些结构相似、哪些制度与文化条件不同，并把结论降到证据能够支持的强度。
 
 ### 使用纪律
 
