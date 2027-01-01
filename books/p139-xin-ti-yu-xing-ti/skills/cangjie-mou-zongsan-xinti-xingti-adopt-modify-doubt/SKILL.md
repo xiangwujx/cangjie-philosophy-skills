@@ -11,7 +11,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangj
 
 # 读完之后：采纳、修正、存疑、拒绝
 
-## R — 原文 / 原著方法论资源
+## R — 项目方法来源（非作者方法）
 
 第 5 层的达成标志：能列出自己采纳、修正、存疑、拒绝的各一条及理由（0 五层模型 第 5 层）。
 
