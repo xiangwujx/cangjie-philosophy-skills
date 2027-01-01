@@ -1,7 +1,7 @@
 ---
 name: cangjie-li-deshun-axiology-nonhuman-subject
 description: |
-  当环保、动物、古树、河流或未来世代受到决策影响，而分析只计算眼前人的收益时使用：列出受影响对象与相关利益，明确由谁代表其影响发声；不预设非人对象已被作者界定为价值主体。判据是「影响清单＋代理安排」。适用于环境评估、乡村建设、文物保护、政策伦理审查。不适用于纯产权处置（按产权）。英文触发： who counts as a subject?
+  当环保、动物、古树、河流或未来世代受到决策影响，而分析只计算眼前人的收益时使用：列出受影响对象与相关利益，明确由谁代表其影响发声；不预设非人对象已被作者界定为价值主体。判据是「影响清单＋代理安排」。适用于环境评估、乡村建设、文物保护、政策伦理审查。不适用于纯产权处置（按产权）。英文触发： how should nonhuman impacts be represented?
 source_book: 李德顺《价值论：一种主体性的研究》
 source_chapter: "第三篇第十章第一节“人类中心与环境价值”；非人主体范围属项目扩展"
 tags: [li-deshun, ecology, cangjie]
@@ -48,8 +48,8 @@ related_skills: [cangjie-li-deshun-axiology-collective-aggregation, cangjie-li-d
 ### 使用纪律
 
 - R段对应原著第十章第一节；将非人对象纳入影响评估及代理机制属于项目扩展，不归为作者原法。
-- 须指定代理。
-- 须给硬约束。
+- 须列明受影响对象与影响类型。
+- 须说明代理责任和保护要求。
 
 ## 相关 Skills
 
