@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-chapter-anchor-version
 description: |
   当你引一部多次修订、章次有变的教材或文件时使用：版次核——先声明依据哪一版章次；判据是「一处版次声明＋一条章次差异说明」。适用于教材、规范、标准、政策文本。不适用于须依现行有效版本文本执行的事项（按现行版本）。英文触发： declare the edition.
 source_book: 金在权《心灵哲学》
-source_chapter: 合规说明（锚点制度）
+provenance: project-tool
+source_chapter: 3rd ed. (2011), Preface and full contents
 tags: [kim, citation, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-quote-grading-kim, cangjie-kim-philosophy-of-mind-no-neutral-textbook, cangjie-kim-philosophy-of-mind-chapter-anchor-version]
+related_skills: [cangjie-kim-philosophy-of-mind-quote-grading-kim, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
 ---
 
 # 三版章次不同，引的时候要说哪版
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述锚点制度：采用「章次」定位（各版章次微异，本解析以 2005 年第二版十章结构为基准并注明第三版增订）；中译已有通行本，引文以英文原版为准回译核对，差异大处注明「迻译／通行中译措辞微异」（合规说明）。
+The 2011 third edition is the target text. The author states that the third edition expanded consciousness into two chapters, replacing the previous single chapter, and dropped the second edition's final standalone chapter on reduction and physicalism, absorbing some material into the new consciousness chapter. The third edition's chapters are intended to be readable as relatively independent essays. Citations must specify the edition and use the 2011 chapter and page anchors; do not transfer earlier-edition chapter numbers without checking.
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-quote-grading-kim, cangjie-kim-p
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
