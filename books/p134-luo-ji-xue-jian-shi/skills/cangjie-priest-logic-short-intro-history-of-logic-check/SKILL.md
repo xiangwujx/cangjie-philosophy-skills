@@ -1,9 +1,10 @@
 ---
 name: cangjie-priest-logic-short-intro-history-of-logic-check
 description: |
-  当你听到「逻辑是永恒的」「逻辑学从来没变过」时使用：史实核对——指出逻辑学经历过数学化、非经典扩展与悖论修正，且本书书名的通行译名与用户题名亦有别；判据是「三段史实＋一处修正认知」。适用于理论学习、教学开场、科普写作、学术引用。不适用于须依现行教材表述的教学（按教材）。英文触发： logic has a history.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 核心弧线 历史；1.2；合规说明 书名
+  当有人断言“逻辑学从来没有变化”时使用：调用书末简史和可靠逻辑史资料，列出至少三项历史变化，并注明各项出处；判据是「三段史实＋一处修正认知」。适用于理论学习、教学开场、科普写作、学术引用。不适用于须依现行教材表述的教学（按教材）。英文触发： logic has a history.
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: A Little History and Some Further Reading
+provenance: author_brief_historical_overview_plus_project_level_history_check
 tags: [priest, history, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-priest-logic-short-intro-symbols-as-instruments, cangjie-priest-logic-short-intro-paradox-recheck]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## R — 原文 / 原著方法论资源
 
-全书以「历史」收束；19 世纪末以来逻辑被数学化，其后悖论、模糊性与条件句问题促出非经典逻辑；另书名说明：用户题名《逻辑学简史》对应通行中译《简明逻辑学》（核心弧线；1.2；合规说明）。
+本书末尾设有“A Little History and Some Further Reading”简短历史回顾。它可用于纠正“逻辑自古不变”的说法，但本书不是系统的逻辑学通史。正式中译名为《简明逻辑学》，原名Logic: A Very Short Introduction。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## A1 — 原著中的应用
 
-解析稿在合规说明中专门交代书名差异，并在 1.2 述及逻辑数学化与边界追问（合规说明；1.2）。
+作者在书末提供简短历史回顾和延伸阅读。本卡将其迁移为核查“逻辑学从未变化”这类绝对说法的工具；具体史实仍须引用可靠的逻辑史资料。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## B — 边界
 
-史实须核：解析稿明示不自造中文原文；故本卡要求核对译本（合规说明）。
+书末的历史概述篇幅有限，不能代替专业逻辑史研究；引用时应区分Priest的简述、后续逻辑史研究与本项目的总结。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
