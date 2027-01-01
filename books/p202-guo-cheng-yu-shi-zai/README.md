@@ -1,7 +1,14 @@
 # 阿尔弗雷德·诺思·怀特海《过程与实在》 · 仓颉 Skill 项目
 
-- 源稿：`阿尔弗雷德·诺思·怀特海《过程与实在》LY.md`（名著简牍 · 哲学卷）
-- 编号：`p202`
-- 卡片：15 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 编号：P202
+- 原著：Alfred North Whitehead, *Process and Reality: An Essay in Cosmology*，Macmillan／Cambridge University Press，1929
+- 学术引用建议版：*Process and Reality: Corrected Edition*，ed. David Ray Griffin and Donald W. Sherburne，Free Press，1978
+- 主要中译本：李步楼译，商务印书馆，2011，ISBN 978-7-100-08314-0
+- 卡片：8项，见 [Skill 索引](SKILL-INDEX.md)
+- 结构：6项作者概念／方法资源＋1项项目比较工具＋1项来源控制工具
+- 重蒸馏日期：2027-01-01
+- 原15项压缩为8项；纠正actual entity与event混淆、正负摄受缺失、创造性进展线性化、永恒对象实体化等问题
+- 新增怀特海在第一编第一章明确提出的思辨图式方法：观察—想象性概括—构造体系—严格推演—经验回检—修订
+- 已核1929年原版书目及可公开核读文本、1978年校正版的学术引用建议、多个中文译本书目
+- 已核全书结构为五编、25章（3、10、5、5、2），旧来源卡所写13章为错误
+- 详见 [原著获取记录](SOURCE-ACCESS.md) 与 [原典及Skill审计](SOURCE-AUDIT.md)
