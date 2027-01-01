@@ -1,44 +1,43 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge
 description: |
-  当问题超出理解力可把握的范围，或把知识、推测与信念混为一谈时使用。依据洛克第一卷和第四卷：先调查理解力的能力，再界定知识范围、概率判断和适当的同意程度。
+  当问题超出理解力可把握的范围，或把知识、推测与信念混为一谈时使用。依据洛克序言、第一卷第一章和第四卷：先让理解力成为审察对象，以“历史的、平实的方法”追溯观念来源，再界定知识范围和适当的同意程度。
 source_book: John Locke, An Essay Concerning Humane Understanding
-source_chapter: "Book I, Chapter I; Book IV, Chapters I–III and related chapters"
+source_chapter: "Preface, Book I, Chapter I; Book IV, Chapters I–III"
 source_edition: "1700 fourth edition"
 provenance: author-method
-tags: [locke, limits, knowledge, epistemology]
+tags: [locke, limits, knowledge, epistemology, historical-method]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-substance-unknown]
-# 先查理解力的范围再展开问题
+# 先审察理解力，再界定知识范围
 
 ## R — 原著依据
-洛克在开篇说明，本书要研究人类知识的起源、确定性和范围，以及信念、意见和同意的根据与程度。他提出先调查观念来源，再考察知识能够达到什么程度，最后研究超出确定知识时应如何调节同意。知识的范围受理解力及其观念材料限制；超出范围时，应承认无知并合理使用概率判断。
+洛克在序言中明确选择“历史的、平实的方法”（historical, plain method），考察理解力如何获得观念、知识的确定性及其范围。第一卷第一章指出，理解力如同眼睛，使人看见其他事物，却不自然地审察自身；因此必须把理解力本身变成研究对象。第四卷进一步考察知识的性质、范围，以及超出知识时信念和判断的根据。
 
 ## I — 方法骨架
-先检查问题是否适合人类理解力，再判断所需证据能否支持知识；若不能达到知识，转入概率、判断和意见，而不是强求证明或全盘怀疑。
+先研究认识工具本身，再追溯观念来源和形成过程，继而区分知识、判断与意见；将结论限制在证据和理解力实际能够支持的范围内。
 
 ## A1 — 原著中的论证
-洛克用“管家的灯”作比喻：灯光足以照亮我们必须处理的事务，不必因为它不能照亮一切，就拒绝使用它所能照亮的部分。
+洛克不先推测心灵的实体本质或身体机制，而是从理解力在经验中如何获得观念开始，逐步考察知识的确定性、范围和人们形成不同信念的根据。他用“理解力如眼睛”的比喻说明，自我审察需要有意识的努力。
 
 ## A2 — 触发场景
-决策者被要求对一个超出证据、能力或概念范围的问题作出绝对判断。
+报告、研究或制度方案对自身使用的指标、概念和证据标准没有反思，却对外部对象作出强断言。
 
 ## E — 执行步骤
-1. 明确待回答的问题及其对象。
-2. 检查所用观念是否清晰、确定且有来源。
-3. 判断问题涉及观念之间的关系，还是外部存在事实。
-4. 评估现有能力和证据能否达到知识。
-5. 若不能达到知识，转入概率判断并标明依据。
-6. 明确哪些部分暂时不可知。
-7. 将判断范围限定在理解力能够支持的范围内。
+1. 明确需要回答的问题及其所用的认识工具。
+2. 检查理解力本身：当前判断依赖哪些观念、能力和假设。
+3. 用历史的、平实的方法追溯观念来源及其形成过程。
+4. 区分感觉、反省、记忆、推理和证言等不同证据来源。
+5. 判断当前命题是否达到知识，还是只能形成判断或意见。
+6. 说明证据能支持的确定程度和适用范围。
+7. 列出尚不能知道的部分，并说明未来可能补充的证据。
 
-**预期产出**：问题范围、观念基础、知识可能性、概率判断和不可知边界。
+**预期产出**：认识前提、观念来源、知识/判断分类、确定性说明和未知边界。
 
 ## B — 边界
-- 洛克并未主张只要有不确定性就停止研究；他要求把精力用于可达到的知识和合理判断。
-- “理解力的范围”不是固定不变的个人能力清单，知识可以通过方法和证据改进。
-- 不得把洛克的概率论等同于现代统计概率模型。
-
-- 洛克把知识理解为心灵对观念一致或不一致的知觉，并区分同一/差异、关系、共存/不共存和现实存在等方面；知识范围应按这些可知关系逐项判断。
+- “历史的、平实的方法”是洛克对本书研究路径的自我说明，不等于现代历史学考据法。
+- “理解力审察自身”不是无限内省，也不是把自我意识当成一切知识的来源。
+- 洛克没有主张不同学科可简单按“数学/道德确定、自然科学或然、实体不可知”三类机械划分；须按具体命题和证据类型判断。
+- “知无知”是认识边界管理，不应被包装成脱离论证的终极智慧口号。
 
 ## 来源
-Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book I, Chapter I; Book IV, Chapters I–III.
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Preface; Book I, Chapter I; Book IV, Chapters I–III.
