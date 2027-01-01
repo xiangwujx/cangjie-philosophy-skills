@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-zhu-biezi
 description: |
   当你要在传统内部重新排序（指出某个被奉为正宗的做法其实偏离本源）时使用：判教三步——立标准、指偏离、说代价；并同时写出这一判断可能带来的三重风险；判据是「三步＋三重风险」。适用于学术重估、传统清理、制度溯源、思想史写作。不适用于须依官方定论表述的历史评价（按定论）。英文触发： judging the mainstream as a branch.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 五层模型；3 判教
+source_chapter: Vol. I, Part I, Ch.1–2; “别子为宗” judgment, p.19 and related discussion
+provenance: author_specific_normative_judgment_plus_project_level_critical_tool
 tags: [mou, judgement, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zo
 
 ## R — 原文 / 原著方法论资源
 
-以「别子为宗」判朱子：谓其偏离先秦儒家本义而自成一条，此判须以判准为前提，且属判教之举（3 判教；0 类型判定）。
+牟宗三以“别子为宗”评价朱子在宋明儒学正统中的位置，认为其虽形成强大传统，却偏离他所理解的先秦儒学主线。这是作者的规范性思想史判断，不是中性历史事实；“立标准—指出偏离—说明代价”是项目级批判工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zo
 
 ## A1 — 原著中的应用
 
-解析稿把「判教法」判为须掌握的方法之一，并要求说明其何时失效（0 第 4 层）。
+第一册p.19附近的“别子为宗”判断体现作者如何使用义理判准重排传统地位。本卡的三步判教程序是现代批判工具，不应冒充作者的固定操作步骤。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zo
 
 ## B — 边界
 
-判教易生门户：解析稿要求先重建最强版本；故本卡要求反方复述（0 基本原则）。
+“别子为宗”本身具有强烈规范性和论战性；应用时必须重建被评价传统的最强论证，并允许其支持者提出反证，不能先判偏离再挑选材料。
 
 ### 使用纪律
 
