@@ -12,7 +12,7 @@
 | 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 比较奥古斯丁、笛卡尔、洛克的内在性形态，辨认道德资源、主体结构和自我控制观念的历史变化。 |
 | 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 分析劳动、生产、婚姻和家庭等普通生活活动如何进入现代道德评价，以及这种肯定的历史边界。 |
 | 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 分析现代真实性与自我表达观念时，辨认自然、内在深度、表达形式和共享价值背景之间的关系。 |
-| 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了（项目综合工具） | 当个人或组织意义感下降时，盘点价值信念、传统、关系共同体及现实生活条件，找出可检验的资源缺口与修复行动；非Taylor明示方法。 |
+| 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义感下降，先盘点背景资源（项目综合工具） | 当个人或组织意义感下降时，盘点价值信念、传统、关系共同体及现实生活条件，找出可检验的资源缺口与修复行动；非Taylor明示方法。 |
 | 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把身份理解为完全由个人独立生成时使用：识别形成自我定义的早期交谈者、当前对话对象及相关文本传统。 |
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你只罗列经历却无法说明过去如何塑造现在及未来方向时使用：梳理过去—现在—未来的身份叙事与价值判断。 |
 | 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗（来源隔离） | **暂停作为P128 Skill调用。** 该框架主要来自Taylor 1992年独立论文《The Politics of Recognition》，待迁移到独立来源项目。 |
