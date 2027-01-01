@@ -1,7 +1,7 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-nihilism-diagnosis
 description: |
-  当一个时代或一个人「什么都能解构，却什么都立不住」时使用：账目诊断——查它把意义放在哪一层（主体赋予／自然本身／社会约定），这一层为何撑不住；判据是「一处定位＋一处缺口」。适用于文化批评、青年心态、教育工作、理论评估。不适用于临床抑郁与心理危机（按医疗）。英文触发： nihilism as an ontological debt.
+  当你分析现代思想中的虚无主义问题时使用：借助第九篇的思想史比较检查意义与存在的关系；“本体论账目诊断”是项目迁移，不是约纳斯原著给出的通用诊断程序。适用于文化批评、青年心态、教育工作、理论评估。不适用于临床抑郁与心理危机（按医疗）。英文触发： nihilism as an ontological debt.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 第九篇：Gnosticism, Existentialism, and Nihilism
 tags: [jonas, nihilism, cangjie]
