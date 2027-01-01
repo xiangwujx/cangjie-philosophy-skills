@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-play-role-cost
 description: |
   当一个人长期维持某种人设（能干、强硬、好说话），越来越累、越来越假时使用：角色成本核——查维持人设的开销与失真处；判据是「一项成本＋一条卸下面具的时机」。适用于青年干部、教师、管理者、服务岗位。不适用于须依职业规范保持特定形象的岗位要求（按规范）。英文触发： the mask sticks.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 一（表演性自我的时代压力）；角色扮演法则
+source_chapter: "Chapter 3: See Through People's Masks — The Law of Role-playing"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: author-argument
 tags: [greene, psychology, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-integrated-person, cangjie-greene-laws-of-human-nature-shadows-own, cangjie-greene-laws-of-human-nature-group-pull]
 ---
 
 # 角色扮演的代价：面具会粘在脸上
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析述时代背景之一：社交媒体把角色扮演从舞台变成日常，面具与真实自我的裂缝前所未有地明显（一 时代背景）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+第三章以角色扮演和面具为主题，讨论人如何呈现有利形象、隐藏不安全感和嫉妒，并通过非语言线索泄露真实情绪。作者导言也指出，人会戴上面具以隐藏不被群体接受的行为。本卡关于“面具成本”和何时适度真实表达的步骤属于项目应用。
 
 ## I — 方法论骨架
 
