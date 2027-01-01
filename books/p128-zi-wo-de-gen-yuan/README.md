@@ -25,3 +25,7 @@
 
 - **跨文本隔离：**12张卡中，recognition-struggle已确认不应作为1989年《自我的根源》的原著Skill调用。其理论来源主要对应Taylor 1992年独立论文《The Politics of Recognition》，当前已在Skill正文与索引中标记暂停调用，待迁移至独立来源项目。P128原著Skill有效审计范围暂为其余11张卡。
 - 第二章来源定位补证：identity-as-orientation（pp.27–30）、dialogical-self（pp.35–39）、narrative-identity（约pp.47–51）已有学术二手研究的具体页码引证；对应Skill已修正方法边界，但仍待合法原文直接核验。详见SOURCE-ACCESS.md第15–16节及审计文件第8–9节。
+
+
+- 第二章与全书历史主线的学术定位补证：Taylor的三条现代身份主线（内在性、日常生活肯定、表现主义自然观）有2020年Wiley开放论文的明确梳理；该文并给出关键页码：日常生活肯定pp.211–213、表现主义转向pp.375–376、内在性相关论述。相关Skill已修正为历史分析工具，执行步骤属于项目应用，仍待合法原文直接核验。
+- P128中disenchantment-loss已降级为项目综合工具；recognition-struggle已隔离并暂停调用。故当前12个文件中，11项留在P128审计范围，1项待迁移。
