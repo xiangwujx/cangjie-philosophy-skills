@@ -1,14 +1,14 @@
 ---
 name: cangjie-rickert-cultural-science-heterogeneous-continuum
 description: |
-  当你要解释科学概念为何无法穷尽现实的丰富性时使用：说明现实的异质连续性，以及概念通过同质化或划分形成可处理对象；概念选择有方法根据，不等于任意切割。判据是“一处连续体说明＋一种概念形成方式”。
+  当你要解释科学概念为何无法穷尽现实的丰富性时使用：说明现实的异质连续性，以及概念通过同质化或划分形成可处理对象；概念选择有方法根据，不等于任意切割。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：V. Begriff und Wirklichkeit
 tags: [rickert, continuum, cangjie]
 related_skills: [cangjie-rickert-cultural-science-two-kinds-of-simplification, cangjie-rickert-cultural-science-boundary-not-two-worlds, cangjie-rickert-cultural-science-value-relevance]
 ---
 
-# 实在是一团连续，全靠概念去切
+# 现实是异质连续的，概念无法穷尽它
 
 ## R — 原著论述资源
 
