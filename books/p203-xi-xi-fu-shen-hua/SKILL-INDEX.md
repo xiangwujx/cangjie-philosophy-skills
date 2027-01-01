@@ -1,23 +1,37 @@
 # 阿尔贝·加缪《西西弗神话》 · Skill 索引
 
-- 源稿：`阿尔贝·加缪《西西弗神话》LY.md`
-- 卡片数：16
+- 原著：Albert Camus, *Le Mythe de Sisyphe. Essai sur l'absurde*，Gallimard，1942
+- 主体结构：四部
+- 卡片数：9（7项作者概念／论证资源＋2项项目级工具）
+- 法文核读范围：序言、第一部、第二部关键段落、第三部、第四部结尾
+- 版本限制：法文可检索全文含战后Kafka附录；1942初版未逐页校勘
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 来源归属 |
 |---|---|---|---|
-| 1 | `cangjie-camus-myth-of-sisyphus-suicide-first-question` | 先问「值不值得活」，再问别的 | 当一个方案的讨论一上来就谈路径、指标、口径，而回避「这事到底值不值得做」时使用：首问核——把值不值得的判断提到最前面；判 |
-| 2 | `cangjie-camus-myth-of-sisyphus-absurd-as-relation` | 荒诞不在世界，也不在人，在两者之间 | 当一个困境被归因于「环境太差」或「人不努力」二者之一，而忽略二者相撞才生出的东西时使用：对峙核——把世界一侧与人一侧摆出 |
-| 3 | `cangjie-camus-myth-of-sisyphus-wall-of-the-absurd` | 荒诞感从四件小事里冒出来 | 当一个「说不清哪里不对」的疲惫感长期存在，却无人把它说清时使用：藩篱核——按日常的「为什么」、时间的消耗、他人的死亡、世 |
-| 4 | `cangjie-camus-myth-of-sisyphus-philosophical-suicide` | 在荒诞处停步，却一跃而上 | 当一种说法先承认困境无解、随即引入一个更高的东西（意义、天命、大局、终极价值）来收场时使用：跳跃核——抓出那一跃的位置； |
-| 5 | `cangjie-camus-myth-of-sisyphus-three-consequences` | 荒诞只给三个后果：反抗、自由、激情 | 当承认处境无解之后不知下一步该做什么，或误以为无解就等于放弃时使用：后果核——从无解里推出可做的三件事；判据是「三条后果 |
-| 6 | `cangjie-camus-myth-of-sisyphus-no-skipping-rule` | 禁令只有一条：不许跳 | 当讨论中出现「这个矛盾先放一放，我们看大方向」式的跳过时使用：禁跳核——把矛盾留在原地继续推；判据是「一处被跳过的矛盾＋ |
-| 7 | `cangjie-camus-myth-of-sisyphus-clear-eyed-victory` | 清醒本身，就是他的胜利 | 当一个处境确实无法改变、只能靠「看清它」来撑住人时使用：清醒核——把「知道自己在推石头」本身当成一种力量；判据是「一句处 |
-| 8 | `cangjie-camus-myth-of-sisyphus-sisyphus-happy` | 「应当想象西西弗是幸福的」不是反话 | 当一部作品或一个人的结尾被读成反讽、悲观或自我安慰，而忽略它是论证推出来的结论时使用：结尾核——先看结尾与前面的推理是否 |
-| 9 | `cangjie-camus-myth-of-sisyphus-quantity-ethics` | 不求活得深，求活得数目多 | 当一个选择被「必须找到唯一意义」卡住，其实可以靠增加经历的数量来解开时使用：数量核——用多样性替代唯一性；判据是「一张可 |
-| 10 | `cangjie-camus-myth-of-sisyphus-absurd-cre` | 创作是把思想做成具体的，不是给观念配图 | 当一个作品、一份材料被写成「观点的图解」，读者记不住任何具体的东西时使用：具体化核——把抽象命题换成一个可看的具体场面； |
-| 11 | `cangjie-camus-myth-of-sisyphus-creation-as-incarnation` | 创作不为永恒，只为当下这一下 | 当创作、做事必须挂着「要流传下去」「要有影响」才肯开始时使用：当下核——把目的缩回到「这一次做完」；判据是「一条最小的完 |
-| 12 | `cangjie-camus-myth-of-sisyphus-absurd-three-senses` | 「荒诞」一词，他自己都没统一 | 当一个关键词在同一篇文章里被当作三种不同东西使用，导致讨论各说各话时使用：一词三义核——把用法分栏；判据是「三栏用法标注 |
-| 13 | `cangjie-camus-myth-of-sisyphus-essay-not-treatise` | 这是随笔，不是论著 | 当你拿专著的严密标准去要求一部随笔、讲话或散文式作品，因而处处觉得它「不严谨」时使用：文体核——先认文体再定评价标准；判 |
-| 14 | `cangjie-camus-myth-of-sisyphus-three-readings` | 两种读法都在拉它，取第三种 | 当一部作品、一件事长期被两种对立读法撕扯，而两种都各有一半道理时使用：第三读核——指出两种读法的偏处，给出能兼容证据的第 |
-| 15 | `cangjie-camus-myth-of-sisyphus-anchor-by-part-section` | 锚到「部—小节—段落」，页码留待核 | 当你引一部译本小节译名不一、页码对不上的著作时使用：锚点核——按部与小节定位；判据是「一处部节锚定＋一条译本差异说明」。 |
-| 16 | `cangjie-camus-myth-of-sisyphus-translation-uncertain` | 没比过法文原文，就别装校过 | 当你引一部外文著作而只据中译、甚至只据通行概述时使用：校勘核——声明未逐字比对原文；判据是「一条通读状态声明＋一处待校标 |
+| 1 | `cangjie-camus-myth-of-sisyphus-suicide-first-question` | 生存问题：先检验荒诞是否推出自杀 | 作者论证资源；Part I, “L'absurde et le suicide”。不作现实人生决策工具。 |
+| 2 | `cangjie-camus-myth-of-sisyphus-absurd-as-relation` | 荒诞：人的要求与世界之间的对峙 | 作者概念资源；Part I, “L'absurde et le suicide”与“Les murs absurdes”。 |
+| 3 | `cangjie-camus-myth-of-sisyphus-philosophical-suicide` | 哲学的自杀：不以超越性答案取消荒诞 | 作者论证资源；Part I, “Le suicide philosophique”。与关系结构卡配合。 |
+| 4 | `cangjie-camus-myth-of-sisyphus-three-consequences` | 荒诞的三个后果：反抗、自由、激情 | 作者概念资源；Part I, “La liberté absurde”。不是完整规范伦理学。 |
+| 5 | `cangjie-camus-myth-of-sisyphus-quantity-ethics` | 荒诞的人：有限生命中的经验数量 | 作者概念资源；Part II, “L'homme absurde”。人物是例证，不是行为榜样。 |
+| 6 | `cangjie-camus-myth-of-sisyphus-absurd-cre` | 荒诞创作：具体呈现、持续创造与纪律 | 作者概念资源；Part III, “La création absurde”。合并原创作具体化与无后日创作。 |
+| 7 | `cangjie-camus-myth-of-sisyphus-clear-eyed-victory` | 西西弗：清醒、反抗与幸福 | 作者概念资源；Part IV, “Le mythe de Sisyphe”。合并清醒胜利与幸福结尾。 |
+| 8 | `cangjie-camus-myth-of-sisyphus-three-readings` | 文本解释：文体、术语与整体结构 | 项目级解释工具；不把“第三种读法”归给加缪。 |
+| 9 | `cangjie-camus-myth-of-sisyphus-anchor-by-part-section` | 版本、部章锚点与引文证据控制 | 项目级来源控制；合并部节锚点与翻译／核读状态声明。 |
+
+## 合并、修正与退役
+
+- 荒诞藩篱并入荒诞关系分析：经验线索不是固定的四项心理诊断清单。
+- “禁止跳跃”并入哲学性自杀与保持荒诞：加缪要求保留问题构成项，不等于所有讨论都不许暂缓。
+- 清醒与西西弗幸福合并：幸福必须连同惩罚、意识和反抗理解，不得廉价乐观化。
+- 数量伦理保留为概念资源：加缪明确说明人物例证不是行为榜样，不得把“数量”写成越多越好。
+- 荒诞创作与无后日创作合并：创作是具体呈现、清醒与纪律，不是观点配图或降低质量。
+- 荒诞三义、文体判定、第三种读法合并为项目级文本解释框架；不把研究者解释归给作者。
+- 版本锚点与翻译未核声明合并为来源控制工具。
+- 删除旧卡中泛化的管理步骤、心理劝慰、三日／一周复核等缺乏原著依据的操作化内容。
+
+## 项目文档
+
+- [理论框架](FRAMEWORK.md)
+- [原书结构与版本边界](BOOKS.md)
+- [原著获取记录](SOURCE-ACCESS.md)
+- [原典及Skill质量审计](SOURCE-AUDIT.md)
