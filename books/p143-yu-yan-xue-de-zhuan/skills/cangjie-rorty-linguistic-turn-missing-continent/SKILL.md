@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-missing-continent
 description: |
   当你做文献综述、经验汇编、方法梳理时，只读了自己这一派的材料时使用：缺口扫描——查同时期另一传统（另一学科、另一语种）是否在处理同一问题；判据是「一处缺口＋一条补读」。适用于综述写作、方案设计、跨部门协作、干部培训。不适用于须按既有书目清单交付的指定阅读（按清单）。英文触发： who else turned the same way?
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.4 批判 ②
+source_chapter: Anthology scope and comparison with Continental hermeneutics; project-level gap audit
+provenance: project_level_scope_and_missing_tradition_audit
 tags: [rorty, gap, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-linguistic-turn-two-camps]
 ---
