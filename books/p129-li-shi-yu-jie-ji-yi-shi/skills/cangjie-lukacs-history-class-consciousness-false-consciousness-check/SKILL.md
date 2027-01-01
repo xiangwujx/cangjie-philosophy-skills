@@ -4,11 +4,10 @@ description: |
   当研究者仅凭群体成员的自我陈述解释其社会处境，或直接把不同意见贴上“虚假意识”标签时使用：把现实意识放回阶级位置、社会总体和历史过程，分析它为何形成、遮蔽了什么关系、产生何种客观后果；判据是“现实意识＋总体关系＋历史功能”。不用于替他人宣布其真实想法。英文触发： how does actual consciousness relate to the historical totality?
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
 source_chapter: "《阶级意识》第一节；《物化与无产阶级意识》第三节"
-tags: [lukacs, consciousness, cangjie]
-related_skills: [cangjie-lukacs-history-class-consciousness-ascribed-consciousness, cangjie-lukacs-history-class-consciousness-standpoint-question, cangjie-lukacs-history-class-consciousness-reification-diagnosis]
----
+tags: [lukacs, class-consciousness, false-consciousness, cangjie]
+related_skills: [cangjie-lukacs-history-class-consciousness-ascribed-consciousness, cangjie-lukacs-history-class-consciousness-standpoint-question, cangjie-lukacs-history-class-consciousness-totality-method]
 
-# 他真心这么想，但想的是被别人装进去的
+# 把现实意识放回阶级处境与社会总体
 
 ## R — 作者的理论依据
 
@@ -42,14 +41,12 @@ related_skills: [cangjie-lukacs-history-class-consciousness-ascribed-consciousne
 
 ## 相关 Skills
 
-- `cangjie-lukacs-history-class-consciousness-ascribed-consciousness`
-- `cangjie-lukacs-history-class-consciousness-standpoint-question`
-- `cangjie-lukacs-history-class-consciousness-reification-diagnosis`
+- `cangjie-lukacs-history-class-consciousness-ascribed-consciousness`：重建特定阶级位置所对应的客观可能意识。
+- `cangjie-lukacs-history-class-consciousness-standpoint-question`：检查不同社会位置带来的认识差异。
+- `cangjie-lukacs-history-class-consciousness-totality-method`：建立总体关系。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
-- **蒸馏日期**：2026-12-23。
+Georg Lukács, “Class Consciousness,” especially section 1, in *History and Class Consciousness*, trans. Rodney Livingstone. 在线章节文本见 CUNY Manifold 项目。
+
+蒸馏日期：2027-01-01。
