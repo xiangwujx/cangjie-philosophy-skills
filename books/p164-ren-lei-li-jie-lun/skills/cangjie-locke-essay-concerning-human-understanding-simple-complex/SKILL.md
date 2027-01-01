@@ -1,66 +1,42 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-simple-complex
 description: |
-  当你分析一个问题，把复合概念当成不可再分的整体来争，越争越乱时使用：拆解次序——先把复合观念拆成简单观念，再看如何组合；判据是「三步拆解＋一处拼合」。适用于概念辨析、方案拆解、课程设计、争议调解。不适用于须依既定分类体系归类的事项（按分类）。英文触发： simple first, then complex.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第二卷（简单观念与复杂观念）
-tags: [locke, method, cangjie]
-related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-two-sources, cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-words-and-ideas]
----
+  当复合概念被当作不可分析的整体，或不同概念层次混杂时使用。依据洛克第二卷：简单观念构成思想材料，心灵通过组合、比较和抽象形成复杂观念。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book II, especially Chapters II and XII"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, ideas, analysis, composition]
+related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-two-sources, cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-nominal-real-essence]
+# 从简单观念分析复杂观念
 
-# 简单的拼成复杂的，别倒过来
+## R — 原著依据
+洛克把简单观念视为心灵从感觉和反省中接受的基本材料。心灵不能任意创造新的简单观念，但在获得这些材料后，可以主动组合、比较和抽象，形成复杂观念。复杂观念主要包括样式（modes）、实体（substances）和关系（relations）。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析复杂观念时，先追溯其简单观念材料，再识别心灵进行的组合、比较和抽象操作；最后检查这些材料如何形成一个统一观念，以及名称是否稳定对应这一观念。
 
-解析述本书的分析次序：心灵被动接受简单观念，再主动组合为复杂观念——分析须自简至繁（第二卷）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-先把大词拆成小件，再谈组合。
-
-## A1 — 原著中的应用
-
-解析稿把简繁次序判为第二卷的分析骨架（第二卷）。
+## A1 — 原著中的论证
+洛克以美、感恩、人、军队和宇宙等为例，说明复杂观念由多个简单观念组合而成。心灵可以把从未在现实中以同样组合出现的观念材料重新组合。
 
 ## A2 — 触发场景
+“治理能力”“公平”“责任”等概念被当作单一实体争论，参与者却没有说明它们包含哪些成分。
 
-拿「治理能力」这种大词吵半天。
+## E — 执行步骤
+1. 写下待分析的复杂观念。
+2. 列出构成它的简单观念或较小观念。
+3. 说明每项材料来自感觉还是反省。
+4. 识别组合、比较和抽象分别发挥了什么作用。
+5. 判断该观念属于样式、实体还是关系。
+6. 检查各组成部分是否足以支撑当前名称。
+7. 用明确的组成结构重新表述概念。
 
-## E — 可执行步骤
-
-1. 写下那个复合概念
-2. 拆成三个简单成分
-3. 逐个写它从哪来
-4. 写它们如何组合
-5. 标拼不上的成分
-6. 据此重述概念
-
-**预期产出**：概念、三成分、来源、组合、拼不上、重述。
-
-**判停条件**：须依既定分类体系归类的事项，按分类。
+**预期产出**：简单观念材料、心灵操作、复杂观念类型及明确释义。
 
 ## B — 边界
+- 复杂观念不只是简单观念的机械相加；组合方式和关系同样重要。
+- 心灵不能凭空创造新的简单观念，但可以形成未曾直接经验过的复杂组合。
+- 不要把洛克的观念分析直接等同于现代概念工程或系统分解法。
 
-拆解会失真：解析承认组合有主动作用；故本卡要求写组合方式（第二卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二卷 的转述。
-- 须三步拆解。
-- 须一处拼合。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-experience-two-sources`
-- `cangjie-locke-essay-concerning-human-understanding-substance-unknown`
-- `cangjie-locke-essay-concerning-human-understanding-words-and-ideas`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapters II and XII.
