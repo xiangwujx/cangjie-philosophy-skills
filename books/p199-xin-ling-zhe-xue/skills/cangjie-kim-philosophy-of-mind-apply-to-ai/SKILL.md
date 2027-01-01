@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-apply-to-ai
 description: |
   当讨论「AI 是否有自己的心智／特殊科学的自主性」时，需要一把不靠直觉的检验尺时使用：迁移核——把随附性与排他两检移到新对象上；判据是「两检在新对象上的结论＋一条限度说明」。适用于 AI 应用评估、技术路线争论、跨学科方法讨论。不适用于须依技术测评结论判断的事项（按测评）。英文触发： apply the checks to AI.
 source_book: 金在权《心灵哲学》
-source_chapter: 前言〔应用〕；第五节
+provenance: project-tool
+source_chapter: 3rd ed., Chapters 1, 5–7 and 9–10; project application
 tags: [kim, application, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-philosophy-of-mind-multiple-realization-trap, cangjie-kim-philosophy-of-mind-no-neutral-textbook]
+related_skills: [cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-multiple-realization-trap, cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness]
 ---
 
 # 这套检验也能用在 AI 上
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述应用：这套检验对一切「多重实现自主性」主张（AI 的功能主义、特殊科学的地位、社会科学的自主性）同样锋利——它是普特南—福多传统的内爆装置（前言；第五节）。
+Kim's framework can be applied to questions about artificial systems, but AI cases are a contemporary project extension rather than examples from the 2011 book. Supervenience asks whether mental differences require physical differences; functionalism asks whether a system realizes the relevant causal/functional organization; the exclusion argument asks whether attributed mental causes have a coherent place in the physical causal order; consciousness analysis separates intelligent performance from phenomenal experience.
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
