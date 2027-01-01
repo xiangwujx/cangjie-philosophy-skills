@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-translator-headings
 description: |
   当你引用一部译本的章节标题作为作者结构时使用：三层核对——原版有无此标题、译者据哪个本子增补、引用时是否须注明；判据是「三层核对＋一句注明」。适用于学术引用、教材编写、读书笔记、培训讲义。不适用于须以正式出版文本为准的直接引用（按正式文本）。英文触发： whose headings are these?
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明 版本与译本
+source_chapter: 1961 Chinese translation postscript; Lasson 1921, Hoffmeister 1952 and Hyppolite French translation
+provenance: translation_editorial_fact_plus_project_level_citation_tool
 tags: [hegel, textual, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangjie-hegel-phenomenology-of-spirit-absolute-knowing-check, cangjie-hegel-phenomenology-of-spirit-experience-of-consciousness]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿专列此条为「一处须标明的版本特征」（质控说明）。
+1961年中译本译后记明确说明：方括号小标题依据1921年Lasson版和Hyppolite法译本的小标题增补；该事实属于译本编辑说明，不是黑格尔原著方法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## B — 边界
 
-增补标题有用：解析稿称其便于读者参考；故本卡只要求注明（质控说明）。
+译者增补的小标题有助于阅读，但引用时必须说明它们来自译本编辑层，不可当作1807年作者原版标题；原版本身的结构标题仍须单独核对。
 
 ### 使用纪律
 
