@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-citation-two-translations
 description: |
-  当你引用一本有多个中译本的著作，需要保证别人能查到原文时使用：三层标注——译者、版次、页码基准；判据是「三层标注＋一处对读」。适用于学术写作、读书笔记、培训讲义、书评。不适用于须以现行正式发布文本为准的引用（按正式文本）。英文触发： which translation, which page?
+  当你引用有多个译本的著作时使用：明确译者、版次、页码基准和原文位置；不同译本页码不能互相替代。这是仓颉项目的引用纪律，不是Rickert的方法。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 项目级学术引用纪律（非Rickert原著章节）
 tags: [rickert, citation, cangjie]
