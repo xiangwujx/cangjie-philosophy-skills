@@ -32,12 +32,12 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 1. 写下那个说法
 2. 判一：有维持吗（证据）
-3. 判二：有关切吗（证据）
-4. 判三：有意识吗（证据）
+3. 判二：是否存在内在性、受感性或自我关切（证据）
+4. 判三：是否具有人类式反思自我意识（证据）
 5. 指出越级判断的地方
 6. 改写为准确表述
 
-**预期产出**：说法、三级判定、越级处、改述。
+**预期产出**：说法、三项辨析、越级处、改述。
 
 **判停条件**：须依法律认定意识与行为能力的场合，按法定程序。
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 ### 使用纪律
 
 - R段为原著相关论述的中文转述或项目归纳，非逐字引文；证据边界见AUDIT.md。
-- 须三级判定。
+- 须区分自我维持、受感性/关切与反思意识。
 - 须改述。
 
 ## 相关 Skills
