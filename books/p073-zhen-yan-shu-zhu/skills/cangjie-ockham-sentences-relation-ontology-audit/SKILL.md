@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.35 q.4, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -81,6 +81,26 @@ d.24 q.2讨论圣言与人性的结合。奥卡姆区分**结合关系（unio）
 **边界：**该定义用于位格/假体的形而上学与三位一体、基督论讨论。可迁移的是以互不重复的排除条件构造名义定义；不能把“由他者支持”与现代因果依赖、制度依赖或社会关系简单等同。
 
 来源：Ockham, *Ordinatio* I, d.23, q. unica, OTh IV, pp.61–63；拉丁定义及逐项排除说明见OTh VI, vol.6, *Introductio*, 引用OTh IV, pp.61–63；另参“概念人格在奥卡姆《箴言集注》中的形成”相关研究。
+### 补充：区分心灵中的关系对象与内在于心灵的关系实体（Ordinatio I, d.35 q.4）
+
+d.35 q.4讨论心灵中是否存在理智关系。奥卡姆否认上帝心灵中有主观意义上内在于心灵、作为偶性而存在的理智关系实体；所谓理智关系可以在客观意义上存在，即作为被认识、被思考的对象。这里必须区分：
+- **认知行为**：心灵真实发生的理解/判断活动；
+- **关系概念或关系对象**：认知行为所把握的“某物与另一物相关”这一内容；
+- **外在真实关系**：若对象世界中确有相应关系事实，则该事实不能与心灵中的关系概念混同。
+
+“关系在心灵中客观存在”不等于“心灵内部有一个真实关系偶性”；客观存在的关系内容也不等于一个额外的外在实体。奥卡姆的分析提醒：不能因心灵能够认识或比较关系，就在心灵中增加一个主观关系实体；也不能把认识行为、被认识的关系内容与外在关系事实合并为同一项。
+
+**执行步骤：**
+1. 明确当前讨论的是认知行为、关系概念/对象，还是外在关系事实。
+2. 若说某关系“在心灵中存在”，进一步问是主观地内在于心灵，还是客观地作为被认识对象存在。
+3. 检查是否把“心灵能够思考R”误推成“心灵中有一个真实R关系偶性”。
+4. 若关系概念指向外在对象，另行检验外在关系事实是否成立；不能从概念存在直接推出外在关系实体存在。
+5. 将认知行为的真实存在与关系内容的客观存在分开，避免把认识论对象实体化。
+
+**边界：**此处讨论神圣理智与关系对象的神学认识论问题。可迁移的是主观内在存在、客观对象存在与外在关系事实的区分；不能将“客观存在”简单等同于现代哲学中某一种意向性理论。
+
+来源：Ockham, *Ordinatio* I, d.35 q.4, OTh IV, pp.470–473；相关研究对该段拉丁文的引录与解释。
+
 ### 补充：区分行动者、行动原则与构成主体的关系（Ordinatio I, d.7, qq.1–2）
 
 这一角色区分可由Lyon 1495的d.10 q.1进一步限定：奥卡姆在讨论圣灵是否由意志作为生产原则时，称意志是圣灵发出的生产原则；但“意志”作为属性名称不能因此被理解为一个与神圣本质并列的独立实体。它可以指称神圣本质，同时内涵意愿活动及其特定生产方式。因而应同时保留两点：不同生产方式（自然/理智与意志）在论证上有区别；其原则名称不必对应多个现实绝对实体。来源：SCTA/LombardPress, *Ordinatio* I, d.10 q.1, resource *wo8uy7-d1e834*, Lyon 1495, pp.172v–174r。
