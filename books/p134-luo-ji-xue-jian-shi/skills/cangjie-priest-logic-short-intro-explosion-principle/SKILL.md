@@ -17,7 +17,7 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架（基于原著内容的项目提炼）
+## I — 方法论骨架（基于原著内容的项目提炼）（基于原著内容的项目提炼）
 
 材料里有两个相反结论，后面说什么都不算数。
 
