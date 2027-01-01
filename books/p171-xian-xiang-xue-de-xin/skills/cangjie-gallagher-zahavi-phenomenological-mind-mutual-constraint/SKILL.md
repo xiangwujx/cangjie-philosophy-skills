@@ -1,66 +1,43 @@
 ---
 name: cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint
 description: |
-  当理论与数据两张皮（研究只管数据、实践只凭经验），谁也说不动谁时使用：互相约束——让经验描述指出实验该问什么，让实验检验描述是否成立；判据是「一条来自经验的问题＋一条检验方式」。适用于课题设计、产品验证、教改实验、方法整合。不适用于须依既定研究方案执行的事项（按方案）。英文触发： mutual constraint.
-source_book: 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》
-source_chapter: 第一章；方法论章（相互约束）
-tags: [phenomenology, method, cangjie]
-related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation]
----
+  当经验描述与实验研究各自封闭、无法共同推进对心智的解释时使用。依据作者的开放式多学科立场：现象学分析可帮助科学明确待解释的经验结构，经验科学和分析哲学也能反过来修正现象学分析。
+source_book: Gallagher & Zahavi, The Phenomenological Mind
+source_chapter: "Third edition, Preface, pp. xiv–xv; Chapter 1, pp. 6–14"
+source_edition: "Third edition, Routledge, 2021"
+provenance: author-approach
+application_type: project-level-transfer
+tags: [phenomenology, interdisciplinary, cognitive-science, methodology]
+related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-case-as-evidence]
+# 多学科互补：让经验分析与科学研究相互校正
 
-# 经验描述与实验研究，互相约束
+## R — 原著依据
+第三版序言把作者的方法称为开放、复数的多学科方法。作者认为现象学分析可以因经验科学和分析哲学的参与而得到改善；充分理解心智与认知，需要神经科学、人工智能、心理学、心灵哲学和现象学等多种视角共同工作。作者反对以单一学科消除其他学科的解释。
 
-## R — 原文 / 原著方法论资源
-
-解析述两位作者的推进：现象学与认知科学「相互约束」——第一人称描述为科学提供问题，科学为描述提供检验（方法论章；概念归属）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-经验提问题，实验来验。
+## I — 方法骨架
+先用现象学描述明确研究对象和经验结构，再让实验研究检验相关假设；同时允许实验发现和其他哲学论证反过来修正经验描述。多学科合作的目标是互补，不是把所有问题还原为单一层次。
 
 ## A1 — 原著中的应用
-
-解析稿把相互约束判为作者的原创推进（概念归属）。
+第一章以知觉为例指出，若没有细致的经验描述，实验研究可能只能从预设理论出发，较难知道应解释什么；若已有关于意向性、身体性、时间性和视角不完整的描述，研究者便能更明确地设计实验。序言则强调多学科视角共同构成更充分的解释。
 
 ## A2 — 触发场景
+研究团队只有实验数据，没有经验结构描述；或实践团队只凭主观经验，拒绝接受实验和理论检验。
 
-研究和实务各干各的。
+## E — 项目级执行步骤
+1. 写出当前经验描述及其核心主张。
+2. 从描述中提出一个可以研究或检验的问题。
+3. 选择合适的实验、观察或比较方法。
+4. 用结果检查原描述中的假设。
+5. 若结果不符，判断是描述、理论还是实验设计需要修订。
+6. 保留无法由单一学科解决的部分，寻求其他学科补充。
 
-## E — 可执行步骤
-
-1. 写一条来自实务的经验问题
-2. 改写成可检验的形式
-3. 定检验方式（对照、观察）
-4. 做一次小检验
-5. 按结果改描述
-6. 记录往返一次
-
-**预期产出**：问题、可检验、方式、检验、改描述、往返。
-
-**判停条件**：须依既定研究方案执行的事项，按方案。
+**预期产出**：经验主张、研究问题、检验方式、修订记录和跨学科分工。
 
 ## B — 边界
+- “相互约束”是对作者多学科立场的项目级概括，不应当作作者在书中命名的独立方法术语。
+- 作者并不主张现象学与实验科学采用相同方法或回答完全相同的问题。
+- 不能以多学科合作为由，模糊不同证据类型和解释层次。
 
-相互约束成本高：解析标其为纲领；故本卡只要求一轮往返（方法论章）。
-
-### 使用纪律
-
-- R 段为解析稿对 方法论章、概念归属 的转述。
-- 须一条来自经验的问题。
-- 须一条检验方式。
-
-## 相关 Skills
-
-- `cangjie-gallagher-zahavi-phenomenological-mind-first-person-method`
-- `cangjie-gallagher-zahavi-phenomenological-mind-embodiment`
-- `cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》（解析稿：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Gallagher & Zahavi, *The Phenomenological Mind*, 3rd ed. (2021), Preface, pp. xiv–xv; Chapter 1, pp. 6–14.
+- Routledge official preview: https://api.pageplace.de/preview/DT0400.9781000202816_A39737698/preview-9781000202816_A39737698.pdf
