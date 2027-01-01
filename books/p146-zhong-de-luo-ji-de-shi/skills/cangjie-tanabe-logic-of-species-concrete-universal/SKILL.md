@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 二、一 的转述。
+- R段依据目标论文第1–2节；“具体普遍”作为比较标签属于项目级解释。
 - 须一处实现。
 - 须一条边界。
 
