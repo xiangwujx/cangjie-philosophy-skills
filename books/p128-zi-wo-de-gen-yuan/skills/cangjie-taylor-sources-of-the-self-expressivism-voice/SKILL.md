@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-ordinary-life-affirmation, c
 
 # 表达不是装饰，是人成为人的方式
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 自然之声与表现主义：卢梭以自然对抗退后式理性，赫尔德发明表现主义——人通过表达实现本性，内在深度与宇宙力量被重新接通（3 F7；2 立论四）。
 
