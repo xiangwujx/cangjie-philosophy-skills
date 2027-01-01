@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-definition-refusal, cangjie-plato-thea
 
 失败不是零，是三层不同的收获。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这一分层判为全篇最值得带走的结构化收获（一 阅读质量 段）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-definition-refusal, cangjie-plato-thea
 - `cangjie-plato-theaetetus-true-opinion-not-knowledge`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：明确三层失败图是项目级阅读框架，保留《泰阿泰德篇》未决结尾。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
