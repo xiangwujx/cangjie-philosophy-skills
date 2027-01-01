@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-one-map-not-the-map
 description: |
   当你依赖一本导论、一份综述或一份内部资料形成整体认识时使用：地图标注——写清它的筛选轴心、篇幅取舍、时代局限三处；判据是「三处标注＋一条补图计划」。适用于知识管理、培训材料编写、综述写作、干部学习。不适用于须依权威版本直接引用的规范文本（按权威版）。英文触发： a filtered map, not the map.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 思想位置（中期综合）；一 本节结论
+source_chapter: Whole book; project-level audit of textbook scope and selection
+provenance: project_level_textbook_map_and_coverage_audit
 tags: [feldman, reading, cangjie]
 related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feldman-epistemology-standard-view, cangjie-feldman-epistemology-three-questions-order]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## R — 原文 / 原著方法论资源
 
-解析定位本书为「经过作者立场筛选的知识论地图」而非中立全景：中期综合，前接证据主义技术阶段、后转拥有证据与分歧（一 思想位置）。
+本书以标准观点和证据主义为组织轴心，选取若干主要理论和挑战构成知识论导论。把它标注为一张有筛选轴心、篇幅取舍和时代边界的“地图”，是项目级教材审读工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## A1 — 原著中的应用
 
-解析稿把「筛选的地图」判为本书的定位（一 思想位置）。
+本书的结构与作者立场可由目录和论证内容核对；“地图标注”是读者的项目级操作。
 
 ## A2 — 触发场景
 
