@@ -23,6 +23,37 @@
 | 16 | `cangjie-li-deshun-axiology-value-type-matrix` | 价值类型的多轴辨析 | 当价值讨论把不同分类维度混为一谈时使用：辨认主体层次、价值对象、实践领域和时间条件，再分析目的/手段、物质/精神及人的社会价值/自我价值。 |
 | 17 | `cangjie-li-deshun-axiology-truth-value-practice-integration` | 在实践中检验真理原则与价值原则的统一 | 当事实正确与行动正当被混为一谈时使用：区分真理原则和价值原则，识别矛盾及统一条件，再用实践检验。 |
 
+## 调用路由：按任务选卡，不按数量全调
+
+### 1. 判断某对象是否有价值
+- 先用 `relation-not-attribute` 明确主体、对象属性和需要之间的关系。
+- 若争点是“因人而异是否等于随意”，追加 `objective-not-subjective`。
+- 若问题本身陷入实体定性、需要重构一般问题，再用 `relational-thinking`；它不是每次价值判断都要调用的卡。
+
+### 2. 开展价值研究或评价
+- 研究流程以 `scientific-inquiry` 为主：先描述现象，再分析主体、关系、标准和实践检验。
+- 遇到事实与价值判断混用，调用 `two-scales`；遇到“价值事实是否可核查”，调用 `value-fact`。
+- 遇到“大家都认为好”一类观念代替事实，调用 `value-vs-value-idea`；遇到评价标准依据不清，调用 `standard-vs-criterion`。
+- 需要辨别价值类别或人的价值维度时，调用 `value-type-matrix`。
+
+### 3. 处理价值争议与集体决策
+- 先用 `conflict-type-check` 判断主要争点属于事实、标准还是利益；该三分法是项目诊断工具。
+- 双方各自尺度不清或争论停滞时，用 `evaluation-dispute-protocol`。
+- 涉及群体代表、权重、少数影响时，用 `collective-aggregation`。
+- 涉及普遍规则与地方差异时，用 `universal-particular`。
+- 涉及环境等非人对象时，用 `nonhuman-subject` 区分人类主体与非人对象。
+
+### 4. 把价值判断转化为实践方案
+- 先用 `two-scales` 分开事实约束与价值目标，再用 `truth-value-practice-integration` 分析二者的矛盾、统一条件和实践反馈。
+- 不要把“实践有效”直接等同于“事实为真”或“规范上正当”。
+
+### 5. 进行历史与思想史研究
+- 解释价值现象的历史形成，使用 `historical-subject-analysis`。
+- 组织思想史阅读、确定问题入口和追溯思想来源，使用 `problem-driven-retrospective-reading`。
+- 两张卡分别处理研究对象与研究路径，不需要默认同时调用。
+
+**调用纪律：** 先选最贴近当前问题的一张主卡；只有出现其触发条件中的次级问题时再追加关联卡。相关卡片不是必须成套调用的清单。避免在同一价值判断中重复调用 `relation-not-attribute` 与 `relational-thinking`。
+
 ## 原著核验状态
 
 目标版本为李德顺《价值论——一种主体性的研究》第3版（2013年；2020年同版重印）。原有13张Skill已完成实用性初审；新增第14张依据作者2006年论文官方摘要与2012年论文全文；新增第15张依据作者2022年研究经历自述。后两张均为作者其他一手材料的方法原则之项目级操作化，不声称来自已核验的2013年版正文。
