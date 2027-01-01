@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-absolute-mediation
 description: |
-  当你听到「直接就能到」「不必经过中间，一步到位」这类说法，结果总是落空时使用：媒介核查——查从A到C是否必须经过B，B是可选还是不可绕；判据是「一处不可绕环节＋一次验证」。适用于政策落地、渠道设计、说服与传播、政务服务。不适用于须按简易程序直接办理的即办事项（按程序）。英文触发： the unavoidable middle.
+  当一个论证把某个绝对前提或直接经验当作无需说明的起点时使用：绝对媒介复原——检查肯定如何通过否定成立、直接态如何成为媒介中的否定契机；判据是“一条否定关系＋一条否定即肯定关系”。适用于辩证法、认识论与形而上学论证审读。不适用于把它简化为流程中不可绕过的第三方节点。英文触发： absolute mediation through negation.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 「種の論理と世界図式」第1–2节
 tags: [tanabe, concept, cangjie]
