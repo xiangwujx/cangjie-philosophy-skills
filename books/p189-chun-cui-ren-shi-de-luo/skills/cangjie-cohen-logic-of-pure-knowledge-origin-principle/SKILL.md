@@ -1,66 +1,51 @@
 ---
 name: cangjie-cohen-logic-of-pure-knowledge-origin-principle
 description: |
-  当你要为一个新领域、新工作定起点，纠结「从现状出发」还是「从问题出发」时使用：起源核——把起点定在「如何生成」上；判据是「一句起源式提问＋一条由此展开的路径」。适用于新项目立项、课程设计、改革方案、调研设计。不适用于须依现行规定起步的事项（按规定）。英文触发： the principle of origin.
+  当研究或设计从现成对象、既定分类和经验事实直接起步，导致前提不清时使用：追问认识对象如何被构成、其成立依据是什么；判据是“起源式问题＋构成依据＋经验检验”。适用于科学研究、概念建构和理论体系设计。不等于主观意识任意创造现实。英文触发： the principle of origin.
 source_book: 赫尔曼·柯亨《纯粹认识的逻辑》
-source_chapter: 导论主旨；第一部分
-tags: [cohen, method, cangjie]
-related_skills: [cangjie-cohen-logic-of-pure-knowledge-thinking-produces-being, cangjie-cohen-logic-of-pure-knowledge-three-part-structure, cangjie-cohen-logic-of-pure-knowledge-no-manual-no-steps]
----
+source_chapter: "导论；Die Logik des Ursprungs"
+tags: [cohen, origin, pure-knowledge, cangjie]
+related_skills: [cangjie-cohen-logic-of-pure-knowledge-three-part-structure, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
 
-# 起源原则：从「生成」而不是从「给定」开始
+# 从起源原则构造认识对象
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-解析述原创命题之二：起源原则（Ursprung）——不从既成事实出发，而从「如何生成」出发思考（导论主旨；第一部分）。
+柯亨要求逻辑成为“起源的逻辑”：起源不只是思维的必要开端，还必须在认识的整个推进过程中持续发挥构成性作用。纯粹思维不能把一个现成对象或外在基础当作最终根据，而要说明认识对象的成立依据如何在思维活动中被建立。这里的“思维产生存在”指认识对象及其科学规定的逻辑奠基，不是人的主观意识任意创造物理世界。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从对象的成立依据出发，而不是把经验中的现成状态当作无需解释的最终起点。
 
-别从「现在是什么」开始，从「怎么长出来的」开始。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把起源原则判为原创命题之一（导论）。
-
-## A2 — 触发场景
-
-调研从「现状」开始，写完还是现状。
+研究者直接采用既有分类或指标，却无法说明对象边界、概念依据和判断条件从何而来。
 
 ## E — 可执行步骤
 
-1. 写下这项工作
-2. 写现状式起点
-3. 改成生成式提问
-4. 列三条生成路径
-5. 选一条展开
-6. 写一份提纲
+1. 明确当前要认识或建构的对象。
+2. 列出被当作现成给定的事实、概念和分类。
+3. 追问每项规定的成立依据，以及它在认识过程中承担什么功能。
+4. 将问题改写为起源式提问：对象的基本规定如何可能、如何成立？
+5. 从起源原则推导必要的概念、关系和判断。
+6. 将推导结果与科学经验及相关现象对照，检验其解释力并修订。
 
-**预期产出**：工作、现状起点、生成提问、三路径、选、提纲。
+**预期产出**：对象界定、给定前提、起源式问题、构成依据、推导结果、经验检验。
 
-**判停条件**：须依现行规定起步的事项，按规定。
+## B — 边界与使用纪律
 
-## B — 边界
-
-生成式起点较抽象：解析自承难读；故本卡要求提纲（导论）。
-
-### 使用纪律
-
-- R 段为解析稿对 导论、第一部分 的转述。
-- 须一句起源式提问。
-- 须一条由此展开的路径。
+- “起源”是逻辑奠基原则，不是时间上追溯最早事件，也不是一般项目管理中的“从零开始”。
+- “思维产生存在”不能解释成个人想什么、现实就变成什么；柯亨讨论的是纯粹认识和科学对象的逻辑构成。
+- 构成性思维必须接受科学经验和解释成效的约束，不能以主观设定代替证明。
+- 将起源原则迁移到课程设计、指标建构等场景，是项目级应用，不是作者给出的通用SOP。
 
 ## 相关 Skills
 
-- `cangjie-cohen-logic-of-pure-knowledge-thinking-produces-being`
-- `cangjie-cohen-logic-of-pure-knowledge-three-part-structure`
-- `cangjie-cohen-logic-of-pure-knowledge-no-manual-no-steps`
+- `cangjie-cohen-logic-of-pure-knowledge-three-part-structure`：组织范畴、判断与推理。
+- `cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given`：将构成依据形成假设并检验。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：赫尔曼·柯亨《纯粹认识的逻辑》（解析稿：赫尔曼·柯亨《纯粹认识的逻辑》.md）
-- **蒸馏日期**：2026-12-23。
+Hermann Cohen, *Logik der reinen Erkenntnis* (Berlin: Bruno Cassirer, 1902), Introduction and “Die Logik des Ursprungs”; cross-checked against the 1914 second edition, p.31 ff.
+
+蒸馏日期：2027-01-01。
