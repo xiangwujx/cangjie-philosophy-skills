@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 # 三招：以阶次代实体、以媒介代直观、以辩证代分类
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 “以阶次代实体、以媒介代直观、以辩证代分类”是旧解析稿对原著的项目级压缩，不是田边在目标论文中明示的三条方法。可将其作为阅读提示，但须回到原文检查概念、推论与政治含义。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 看它怎么排层次，就知道它想干什么。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡是项目级分析框架；不得将“三招”称为田边原著的固定方法或原文结构。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-AUDIT.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
