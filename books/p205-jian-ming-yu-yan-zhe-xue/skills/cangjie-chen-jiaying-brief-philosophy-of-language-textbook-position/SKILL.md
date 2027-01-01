@@ -1,66 +1,54 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-textbook-position
 description: |
-  当一本教材、一份综述被只当作知识点汇编使用，而错过它的示范作用时使用：读法核——既取知识点也取做法示范；判据是「一张知识点清单＋一条做法示范」。适用于教材研读、综述写作、培训课程、方法学习。不适用于须依考纲逐条掌握的事项（按考纲）。英文触发： a history and a demonstration.
+  用于项目级阅读《简明语言哲学》的混合编排结构：同时沿哲学家线索和核心问题线索理解全书。可讨论它对分析哲学、语言学及其他哲学传统的介绍，但不能将“会通两大传统”说成作者明确提出的方法。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 1.2 框架说明
-tags: [chenjiaying, reading, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-edition-and-source, cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation, cangjie-chen-jiaying-brief-philosophy-of-language-translator-terms]
+source_chapter: 全书结构；出版社内容简介
+provenance: project_reading_tool
+tags: [chenjiaying, reading-method, philosophy-of-language, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-edition-and-source, cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning]
 ---
 
-# 它既是简史，也是「做哲学」的示范
+# 混合式读法：哲学家线索与问题线索并行
 
-## R — 原文 / 原著方法论资源
+## R — 项目读法
 
-解析述本书定位：本书采用「哲学家线索＋核心问题线索」的双线混合结构；这一框架使本书超越了单纯的「哲学史」或「教科书」，成为一种「做哲学」（doing philosophy）的示范文本——它不仅告诉我们语言哲学「说了什么」，更示范了哲学应当「如何思考」（1.2）。
+本书采用两种编排线索的混合方式：一方面介绍索绪尔、弗雷格、罗素、维特根斯坦、蒯因、乔姆斯基等哲学家和语言学家的思想；另一方面围绕意义、指称、隐喻、隐含、语言与现实等问题展开。读者既要理解人物理论，也要追踪同一问题如何在不同理论家那里变化。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+把这种结构解释为“分析哲学与欧陆哲学会通”可以作为项目假设，但不能在没有作者原文支持时写成陈嘉映明确提出的目标。
 
-## I — 方法论骨架
+## I — 阅读骨架
 
-既抄它的结论，也学它的做法。
+沿人物线索读 → 沿问题线索读 → 对照同一问题的不同答案 → 区分理论差异 → 回到全书结构。
 
-## A1 — 原著中的应用
+## A1 — 项目应用
 
-解析稿把示范性判为本书的深层价值（1.2）。
+前半部分提供历史背景和基本概念，中间部分集中介绍重要哲学家与学派，后部转向专名、隐喻、隐含和语言与现实等主题。这个结构适合做交叉索引，而不是只按人名背诵观点。
 
-## A2 — 触发场景
+## A2 — 适用场景
 
-只背人名与观点。
+- 阅读教材时容易把人物和概念割裂。
+- 同一哲学问题分散在不同章节。
+- 需要比较不同哲学家对同一语言现象的解释。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 列知识点十条
-2. 挑三处做法
-3. 写做法步骤
-4. 照做一次
-5. 记收获
-6. 复核
+1. 先列出全书人物和学派线索。
+2. 再列出意义、指称、使用、语言游戏、语言与现实等问题线索。
+3. 将人物与问题交叉映射。
+4. 比较不同理论家对同一问题的不同回答。
+5. 标明哪些是原作者的解释，哪些是项目的跨传统比较。
+6. 形成可回溯到具体章节的主题索引。
 
-**预期产出**：知识、做法、步骤、做、收获、复核。
-
-**判停条件**：须依考纲逐条掌握的事项，按考纲。
+**预期产出**：人物索引、问题索引、交叉表、理论差异及章节定位。
 
 ## B — 边界
 
-强调做法会拖慢进度：解析要求照做一次；故本卡坚持（1.2）。
+- 这是项目级读法工具，不是作者明确提出的独立方法论。
+- 混合编排不等于所有哲学传统都已实现理论会通。
+- 不把维特根斯坦与海德格尔的概念仅凭相似措辞就判为同义。
+- 不以“做哲学示范”作为免除原文核对的理由。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 1.2 的转述。
-- 须一张知识点清单。
-- 须一条做法示范。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-edition-and-source`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-translator-terms`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+每个跨传统比较都必须给出双方原始概念和章节依据；没有原文证据时，只能称为项目假设。
