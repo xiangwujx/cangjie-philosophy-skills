@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt
 description: |
   当你读完一本重要著作或一套理论，却发现「很有道理但用不上」时使用：四栏落账——各写一条采纳、修正、存疑、拒绝，并写明理由；判据是「四栏齐全＋一条可执行」。适用于读书报告、理论学习、干部培训、研究综述。不适用于须按统一格式提交的学习心得（按格式）。英文触发： adopt, modify, doubt, reject.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 第 5 层 认知内化
+source_chapter: Project-level theory-transfer protocol; no direct author method in this book
+provenance: project_level_theory_transfer_protocol
 tags: [mou, learning, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangjie-mou-zongsan-xinti-xingti-scope-declare, cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy]
 ---
