@@ -4,11 +4,10 @@ description: |
   当把组织仅仅看作技术执行装置，无法解释理论、集体行动与成员实践如何相互联系时使用：分析组织作为理论与实践的中介，检查它如何把共同认识转化为行动，又如何通过实践反馈修正路线和策略。原著讨论对象是无产阶级政党；迁移到一般组织时须标明类比边界。英文触发： how does organisation mediate theory and practice?
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
 source_chapter: "《组织问题的方法论》"
-tags: [lukacs, organization, cangjie]
+tags: [lukacs, organisation, mediation, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-ascribed-consciousness, cangjie-lukacs-history-class-consciousness-totality-method, cangjie-lukacs-history-class-consciousness-reification-diagnosis]
----
 
-# 组织不是执行工具，是意识的形状
+# 组织作为理论与实践的中介
 
 ## R — 作者的理论依据
 
@@ -42,14 +41,12 @@ related_skills: [cangjie-lukacs-history-class-consciousness-ascribed-consciousne
 
 ## 相关 Skills
 
-- `cangjie-lukacs-history-class-consciousness-ascribed-consciousness`
-- `cangjie-lukacs-history-class-consciousness-totality-method`
-- `cangjie-lukacs-history-class-consciousness-reification-diagnosis`
+- `cangjie-lukacs-history-class-consciousness-ascribed-consciousness`：阶级意识的客观可能性与组织实践之间的关系。
+- `cangjie-lukacs-history-class-consciousness-totality-method`：将组织放回社会总体和历史过程。
+- `cangjie-lukacs-history-class-consciousness-reification-diagnosis`：检查组织形式是否僵化为独立支配成员的外在结构。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
-- **蒸馏日期**：2026-12-23。
+Georg Lukács, “Towards a Methodology of the Problem of Organisation,” in *History and Class Consciousness*, trans. Rodney Livingstone. 在线章节文本见 CUNY Manifold 项目。
+
+蒸馏日期：2027-01-01。
