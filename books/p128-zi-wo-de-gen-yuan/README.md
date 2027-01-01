@@ -8,6 +8,6 @@
 
 
 - 原著版本：Charles Taylor, *Sources of the Self*, Harvard University Press, 1989, 601页。
-- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)：已补充Google Play Books、Kobo、VitalSource等授权电子书渠道，以及CiNii确认的日本大学馆藏路径。
 - 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
-- 状态：部分核验、未结案。Perlego公开预览可直接读取第一章部分原文；其余章节完整正文未取得。
+- 状态：部分核验、未结案。已找到1992年授权电子版的正规购买/订阅渠道，以及1989年英文纸本在日本大学图书馆的馆藏记录；但尚未取得可由本项目直接读取的授权全文或合法章节扫描件。Perlego公开预览仍仅能支持第一章部分原文核验。
