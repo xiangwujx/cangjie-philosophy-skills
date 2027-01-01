@@ -1,66 +1,60 @@
 ---
 name: cangjie-foucault-madness-civilization-great-confinement
 description: |
-  当遇到复杂社会问题（流浪、失业、精神障碍、失能老人）就用「集中收治、统一管理」应对时使用：禁闭核查——查集中之后哪些问题被遮蔽、哪些人被混在一起；判据是「一处被遮蔽＋一类被混同」。适用于民政救助、集中安置、特殊人群管理、机构养老。不适用于须依法实施隔离治疗的公共卫生应急处置（按应急）。英文触发： confinement hides, not solves.
+  当研究17世纪欧洲的贫困、流浪、失业和疯癫如何被纳入集中禁闭制度时使用：大禁闭历史复原——区分机构建立、对象构成、行政功能和社会理由；判据是“一项具体机构＋一组异质对象”。适用于古典时代社会史与制度史。不适用于把1656年巴黎总医院泛化为所有社会问题的统一收容政策。英文触发： the Great Confinement in its historical context.
 source_book: 米歇尔·福柯《疯癫与文明》
-source_chapter: '大禁闭'章（第二章）；一 1.1
-tags: [foucault, institution, cangjie]
-related_skills: [cangjie-foucault-madness-civilization-exclusion-mechanism, cangjie-foucault-madness-civilization-moral-treatment, cangjie-foucault-madness-civilization-madness-as-product]
+source_chapter: 2006完整英译本Part I, Chapter II “The Great Confinement”
+tags: [foucault, confinement, institutional-history, cangjie]
+related_skills: [cangjie-foucault-madness-civilization-exclusion-mechanism, cangjie-foucault-madness-civilization-moral-treatment, cangjie-foucault-madness-civilization-asylum-observation]
 ---
 
-# 大禁闭：一次性收进去，问题就看不见了
+# 大禁闭：1656年巴黎总医院与异质人口的集中收容
 
-## R — 原文 / 原著方法论资源
+## R — 原文 / 作者历史论证资源
 
-1656 年巴黎总医院被解析判为标志性事件：古典时代把贫困、流浪、犯罪与疯癫一并禁闭（'大禁闭'章；一 1.1 提问 3）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+“大禁闭”是福柯对古典时代集中收容机制的历史分析。1656年巴黎总医院的建立是重要标志，但其对象并非只有疯癫者，而涉及贫困、流浪、失业、乞讨和被视为社会失序的人群。它不是一次性解决所有社会问题的全国统一政策，也不能直接等同现代精神病院。
 
 ## I — 方法论骨架
 
-一锅收进去，看着就整齐了。
+把具体机构放回其历史条件，区分收容对象、行政权能、经济与道德理由，以及疯癫在异质人口中的位置。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
-解析稿把总医院判为标志性事件（一 1.1）。
+2006完整英译本Part I, Chapter II标题为“The Great Confinement”；1964年节本也保留“大禁闭”章节，但其前后材料有所删节。
 
 ## A2 — 触发场景
 
-「全部集中管理，最省事」。
+讨论1656年巴黎总医院或古典时代集中禁闭时，将其简化成“把疯人关起来”。
 
 ## E — 可执行步骤
 
-1. 写下集中管理的对象
-2. 区分其中实为几类人
-3. 查混同造成的后果
-4. 查集中遮蔽了哪个真问题
-5. 改一条分类处置办法
-6. 记录效果
+1. 确定机构建立的时间、地点和法律/行政背景。
+2. 区分被收容的不同人群，不把他们都称为精神病患者。
+3. 查明机构承担的救济、劳动、治安和禁闭功能。
+4. 追踪当时如何把贫困、闲散、失序与疯癫联系起来。
+5. 区分作者的历史解释与现代学者对“大禁闭”论题的争论。
+6. 只在证据支持的范围内说明该事件的历史意义。
 
-**预期产出**：对象、几类、后果、遮蔽、改法、记录。
+**预期产出**：时间地点、机构权能、对象构成、制度理由、史学争论。
 
-**判停条件**：须依法实施隔离治疗的公共卫生应急处置，按应急与法定。
+**判停条件**：现代集中安置或公共卫生措施须按具体法律和医学依据评估，不以古典时代史料直接类比。
 
 ## B — 边界
 
-集中有时必要：解析针对的是混同与遮蔽；故本卡只要求分类不要求取消（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 '大禁闭'章、一 的转述。
-- 须一处被遮蔽。
-- 须一类被混同。
+- 1656年巴黎总医院不是现代意义上的精神病院。
+- “大禁闭”是历史解释框架，不等于所有社会排斥都由同一机构实施。
+- 本卡步骤是现代历史分析工具。
 
 ## 相关 Skills
 
 - `cangjie-foucault-madness-civilization-exclusion-mechanism`
 - `cangjie-foucault-madness-civilization-moral-treatment`
-- `cangjie-foucault-madness-civilization-madness-as-product`
+- `cangjie-foucault-madness-civilization-asylum-observation`
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《疯癫与文明》（解析稿：米歇尔·福柯《疯癫与文明》LY.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：2006完整英译本Part I, Chapter II。
+- **V2 可执行性**：区分时间、机构、对象、功能和史学争论。
+- **V3 归属纪律**：不把古典禁闭等同现代精神医疗。
+- **底本边界**：本轮未取得完整法文正文，见 SOURCE-ACCESS.md。
+- **蒸馏日期**：2027-01-01。
