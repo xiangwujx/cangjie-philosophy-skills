@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-motivation-not-consequence
 description: |
   当评价一件事只看结果好坏，不问出手时的动机是否正当（或只看动机不看结果）时使用：动机核——把动机与后果分开评价；判据是「一条动机判断＋一条后果评估」。适用于干部评价、公益项目、志愿服务、表彰推荐。不适用于须依绩效指标核定的事项（按指标）。英文触发： motive matters.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 第 5 章（康德）
+provenance: author-argument
+source_chapter: 第 5 章；作者官方课程第 11—13 讲
 tags: [sandel, kant, cangjie]
-related_skills: [cangjie-sandel-justice-categorical-imperative, cangjie-sandel-justice-approaches-not-answers, cangjie-sandel-justice-we-own-ourselves]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-veil-of-ignorance, cangjie-sandel-justice-justice-and-good-life]
 ---
 
 # 看动机，不只看后果
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述第 5 章与易错处二：康德一章的要点不是「义务论」标签，而是「动机」——章题即「重要的是动机」；道德价值为何在于动机而非后果（Survey 篇目；复述）。
+第5章借康德讨论道德价值、义务动机、绝对命令和人格尊严。判断行动时，不能只看结果是否有利，还要问行动者是否出于义务，并检验其行动准则能否被普遍化、是否把人仅仅当作手段。桑德尔用商店老板、说谎和酷刑等案例呈现康德立场及其困难；这不等于康德完全不考虑行动规则或现实后果（第5章；哈佛官方课程第11—13讲）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者官方课程材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -47,7 +48,7 @@ related_skills: [cangjie-sandel-justice-categorical-imperative, cangjie-sandel-j
 
 ### 使用纪律
 
-- R 段为解析稿对 Survey、复述 的转述。
+- R段依据第5章目录和作者官方课程第11—13讲。
 - 须一条动机判断。
 - 须一条后果评估。
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-categorical-imperative, cangjie-sandel-j
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2009年第一版目录、授权节选及作者官方课程讲次定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
