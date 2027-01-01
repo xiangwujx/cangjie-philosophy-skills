@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-method-chooses-society
 description: |
   当你要设计一套让组织「形成共识」的机制时使用：反向看方法的社会后果——靠压制（固执）、靠权威、靠辩论（先验）、靠外部证据（科学），各会造出不同的组织气候；判据是「方法→气候对照＋一次选择」。适用于制度建设、决策机制、班子文化、学校与家庭规则。不适用于须依上级统一规定的机制（按统一）。英文触发： each method builds its own community.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: 前言；2.2 立论三至六
+source_chapter: 项目级综合；依据初刊 §V（CP 5.377–5.384辅助定位）
 tags: [peirce, institution, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-peirce-fixation-of-belief-science-method]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirc
 
 ## R — 原文 / 原著方法论资源
 
-四方法各有社会结构：固执法靠屏蔽异见、权威法靠审查、先验法靠时代口味、科学法靠共同体自我校正——方法的选择同时是共同体形态的选择（前言；2.2 立论三至六）。
+从初刊§V可以综合出四种固定信念方法具有不同社会后果：固执法倾向于隔绝异见，权威法依赖制度控制，先验法受群体趣味影响，科学法依赖公共外部检验。将其概括为“方法选择同时塑造共同体形态”是项目级社会哲学综合，不是Peirce在本文明示的定理。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirc
 
 ## A1 — 原著中的应用
 
-解析稿把四方法判为「各有社会结构」，并指出科学法是唯一承认我可能错的装置（前言；2.1）。
+四种方法的社会后果分布在初刊§V；“方法塑造社会”是跨段落综合，科学法的正确/错误运用区别见该节后段。
 
 ## A2 — 触发场景
 
@@ -31,8 +31,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirc
 ## E — 可执行步骤
 
 1. 写下现行的共识机制
-2. 判它属于哪一法
-3. 写这种机制造出的气候（三条）
+2. 判断它主要依赖哪一种固定信念方法
+3. 分析这种机制可能造成的组织气候与知识边界（此映射为项目级综合）
 4. 写你想要的气候
 5. 改一处机制（加外部证据或盲评）
 6. 三个月后看气候变化
@@ -43,11 +43,11 @@ related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirc
 
 ## B — 边界
 
-科学法也有成本：解析稿指出它慢且要求外部条件；故本卡要求小步改（前言）。
+本卡将Peirce的认识论分析迁移到组织设计，不能把四种方法机械对应为四种组织类型。科学探究也需要资源、时间与公共检验条件；制度选择还须考虑具体法律与治理约束。
 
 ### 使用纪律
 
-- R 段为解析稿对 前言、2.2 的转述。
+- R 段为依据初刊§V所作的项目级社会哲学综合，不是Peirce原文命名的定理。
 - 须判方法。
 - 须改一处。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirc
 - `cangjie-peirce-fixation-of-belief-science-method`
 
 ## 审计信息
+
+- **2027-01-01来源核验修订**：将“方法选择即社会选择”明确标为项目级综合，统一初刊§V定位。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
