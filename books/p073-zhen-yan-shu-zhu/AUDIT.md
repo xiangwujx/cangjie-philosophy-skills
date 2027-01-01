@@ -1174,3 +1174,25 @@ SCTA/LombardPress资源 *wo8uy7-d1e1124* 将该文本标识为 *Ordinatio* I, d.
 **证据边界：**上述资源均为SCTA/LombardPress所录Lyon 1495单一见证，转录状态标记为draft。它们足以支持本轮方法筛查，但尚未与OTh III批判版扫描逐行校勘。所有结论须注明使用的是Lyon 1495数字转录，而非声称已完成批判版校勘。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.4 qq.1–2 (*wo8uy7-d1e568*, *wo8uy7-d1e580*), d.5 qq.1–3 (*wo8uy7-d1e598*, *wo8uy7-d1e610*, *wo8uy7-d1e622*), d.6 q.1 (*wo8uy7-d1e640*), witness Lyon 1495。
+
+
+## 72. Ordinatio I, d.12 q.2：两种文本见证的问文差异与reduplicative命题方法
+
+本轮取得SCTA/LombardPress资源 *wo8uy7-d1e906*，其XML内部标识为 *l1d12q2*，唯一见证为Lyon 1495，原书页181r–183r。该文本的题目是：*Utrum pater et filius spirant Spiritum Sanctum inquantum unum an inquantum sunt distincti*（父与子是作为一还是作为有区别者发出圣灵）。
+
+该问分为两个主要困难：一是发出圣灵是否必然要求发出者之间的真实区别；二是“父与子作为一发出圣灵”及“父与子作为有区别者发出圣灵”这两类限定命题是否按词语本义为真。奥卡姆对第二个问题给出一套完整的reduplicative proposition分析：
+- 命题包含主要主项、主要谓项及限定项（reduplicans）；
+- 对肯定的简单限定命题，至少要检验三个条件：谓项是否普遍适用于限定项、限定项是否适用于主项、谓项是否适用于主项；
+- 若限定表示伴随（concomitantia），还须检验从限定项到谓项的推论是否有效；
+- 若限定表示原因（causa），还须检验谓项是否先于主项适用于限定项，或限定项是否表达谓项适用于主项的理由；
+- 否定谓项、否定限定及限定命题的矛盾命题必须分别处理，不能把否定词作用域混为一谈。
+
+奥卡姆据此认为，“父与子作为一发出圣灵”与“父与子作为有区别者发出圣灵”按词语本义均不能直接接受；但可在明确解释下保留教会表达的意图：发出是一个行为，不是两个独立行为；其第一承担者是由神圣本质与主动发出关系构成的统一原则，而不能把“作为一”或“作为有区别者”直接当成未经限定的普遍条件。
+
+**与OTh III批判版文本的关系必须谨慎处理。**前文第13节记录Eric Hagedorn对OTh III, d.12, q.2, OTh III, pp.401–406的英译引文：其内容是“心灵中应设定哪些项目，以及其中哪些满足成为word的条件”，涉及理解活动、习性、species与概念。该英译引文与本轮取得的Lyon 1495 d.12 q.2问文主题不同。当前不能把两者视为同一段文本的逐字对应，也不能据此断言哪一文本是作者最终修订。更合理的解释是：不同文本见证/版本的问次编排或问文存在差异；具体关系仍须通过OTh III批判版与Lyon 1495扫描页逐页对照确定。
+
+**方法处置：**已据Lyon 1495拉丁转录新建一张独立Skill：cangjie-ockham-sentences-reduplicative-propositions。之所以单列，是因为它形成了具有明确触发条件、结构分解、真值条件及因果/伴随检验的完整逻辑程序；该方法不能被“共相涵摄”或“因果先后”Skill完全吸收。Skill明确标注Lyon 1495见证及与OTh III的版本对应限制。
+
+**证据边界：**SCTA转录由Jeffrey C. Witt负责，状态标记为draft，唯一见证Lyon 1495；本轮获得完整拉丁转录，足以筛查该见证中的整问方法。尚未与OTh III批判版逐行校勘，也未取得Lyon 1495扫描页进行独立影像核验。前文第13节的OTh III d.12 q.2英译候选仍独立保留，不用本问替代。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.12 q.2, resource *wo8uy7-d1e906*, Lyon 1495, pp.181r–183r；Eric W. Hagedorn, “Ockham’s Mental Language in Aristotelian Science,” 对OTh III d.12 q.2, pp.401–406的英译引文。
