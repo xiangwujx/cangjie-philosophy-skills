@@ -4,6 +4,8 @@
 - 编号：P112
 - 当前卡片：9张
 - 原著访问与版本记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 原著结构与重建研究底稿：[Y.md](拉尔夫·沃尔多·爱默生《论自然》Y.md)
+- 当前状态：9张现行卡的来源与结构复核完成；原始PDF本地保存尚未完成，P112暂不作完整结案。
 - 来源归属审计：[12项原有Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
 | # | Skill | 名称 | 来源定位与身份 |
