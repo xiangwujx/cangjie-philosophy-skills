@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-encapsulation-not-specificity, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-输入系统在相当程度上是模块性的；中心系统不是模块性的，因它具有各向同性与 Quinean 性质——故认知科学对输入系统能给出严格理论，对中心系统没有可行进路（三 2 核心命题）。
+Fodor的“适度模块论”主张输入系统具有模块性，而负责信念固定等工作的中央系统不具Fodor意义上的模块性；其论证依赖中央加工的各向同性、Quinean整体性与信息封装之间的不相容（Fodor 1983, ch.4；Fodor 1985 Précis）。这是作者的理论主张，不等同于对所有组织或软件系统的经验定律。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-fodor-modularity-encapsulation-not-specificity, cangjie
 
 收单可以标准化，拍板不能标准化。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这一分工判为全书主论证的目标：证明模块性只适用于输入系统（三 1 本节结论）。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-fodor-modularity-encapsulation-not-specificity, cangjie
 
 ## B — 边界
 
-中心不可模块是强命题：解析稿指出该结论依赖前提可被质疑；故本卡按功能分层用，不作终局断言（三 2；一 层5）。
+中央系统非模块性是Fodor论证所得的理论结论；其成立依赖各向同性、Quinean整体性等前提。迁移到组织、软件或AI架构时只能作为类比假设，必须独立验证。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-encapsulation-not-specificity, cangjie
 - `cangjie-fodor-modularity-transfer-to-systems`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
