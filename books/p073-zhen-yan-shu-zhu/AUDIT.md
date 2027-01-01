@@ -1049,3 +1049,21 @@ OCR可辨识的论证轮廓包括：
 - Bilbao/Bizkaia图书馆馆藏数字本：Guillelmus de Ockham, *Quaestiones et decisiones in quattuor libros Sententiarum. Centilogium theologicum* (Lugduni: Johannes Trechsel, 10 November 1495)，馆藏号R-6268；数字文本中 *Questio IX*，尤其开头及论证段。
 - Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), 关于II, q.9手稿H缺文及手稿M补入异议摘要的讨论。
 - 数字文本入口：https://liburutegibiltegi.bizkaia.eus/bitstream/handle/20.500.11938/69032/b10776801.pdf?isAllowed=y&sequence=1
+
+
+## 65. OTh V Reportatio II, q.4：全部原因的实际/可能判准（精确页行定位）
+
+Ernesto Perini-Santos在“Un supplément d’âne. La construction d’un paradoxe médiéval concernant la théorie de l’action”中，精确引用Ockham, *Reportatio* II, q.4, OTh V, p.63, ll.19–21，给出全部原因（*causa totalis*）的定义：全部原因在事实情形中，是其被设定并排除其他一切条件后，效果随之成立的原因；在可能情形中，则是其被设定并排除其他一切条件后，效果可以成立的原因。
+
+这一区分具有直接方法价值：必须区分“X事实上产生了Y”与“X在可能情形下足以产生Y”。*Omni alio circumscripto* 不是可省略的修辞，而是全部原因判准的一部分；它要求分析者控制其他可能的原因或条件，避免把一个实际共同参与者直接认定为充分原因。
+
+同一效果可有两个全部原因的相关论证，Nicolás Vaughan及Perini-Santos均定位为Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。该段说明，一个原因被撤去时，同一效果仍可能由另一个原因产生；但因引文明确跨标qq.3–4，不能把这一段完整论证独占归给核心q.4。方法上应将其理解为替代性全部原因的可能性，不得误读成两个自然全部原因必然同时共同生产同一效果。此处还须与Reportatio IV, q.12关于多个部分原因共同参与效果的讨论区分。
+
+方法处置：将q.4, OTh V, p.63, ll.19–21的实际/可能全部原因判准补入现有priority-relations Skill；与已有因果类型辨析、即时原因测试和部分原因分析协同使用，不新增Skill。执行时先确定讨论的是事实因果还是可能因果，再检验候选原因在排除其他条件后的充分性；若多个因素必须共同参与才足以产生效果，应将它们作为部分原因分析。
+
+证据边界：本轮取得的是二手研究对批判版拉丁文的精确页行引证，而非直接扫描页核读。q.4核心问次身份由Boehner的Reportatio文本传统清单支持；q.3–4跨标引文仍不能独占归给q.4。q.4其他论证、题目全貌及问内结构尚未逐段核验，因此仍不结案。
+
+来源：
+- Ernesto Perini-Santos, “Un supplément d’âne. La construction d’un paradoxe médiéval concernant la théorie de l’action,” pp.9–10，尤其注13；引用Ockham, *Reportatio* II, q.4, OTh V, p.63, ll.19–21；文章数字本：https://philarchive.org/archive/PERUSD-2
+- Nicolás Vaughan, *Ockham’s Conception of Logic as a Rational Science: An Inferentialist Interpretation* (D.Phil. thesis, Oxford, 2013), pp.67–68, note 76；引用Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。
+- Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；确认q.4属于原始Reportatio核心问次。
