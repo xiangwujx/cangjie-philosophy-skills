@@ -32,7 +32,7 @@
 | 19 | `cangjie-bible-periodic-debt-release-and-land-restoration` | 周期性债务豁免与土地赎回：防止贫困永久化 | 《申命记》15:1–18；《利未记》25:8–55 | 律法文本中的债务减免、资产恢复与退出保障 |
 | 20 | `cangjie-bible-status-bias-audit` | 身份偏待审查：检查地位是否替代了正当标准 | 《雅各书》2:1–9；比较《哥林多前书》11:17–34 | 书信中的身份偏待识别与公平接待 |
 | 21 | `cangjie-bible-eager-reception-and-source-verification` | 开放接收与回到原文核验：不盲从权威，也不预先拒绝 | 《使徒行传》17:10–12 | 叙事中的开放接收与经文核验 |
-| 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36、《路加福音》3:10–14 | 交易边界、劳动报酬、生计资源保障与角色化经济纠偏 |
+| 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36、《路得记》2:1–23、《路加福音》3:10–14 | 交易边界、劳动报酬、生计资源保障、角色化经济纠偏与安全拾遗可及性 |
 | 23 | `cangjie-bible-public-grievance-and-restitution-process` | 群体性申诉与公开补偿：从听取控诉到落实制度纠正 | 《尼希米记》5:1–19 | 历史叙事中的公共问责与恢复性补偿 |
 | 24 | `cangjie-bible-differentiated-community-care` | 差异化共同体关怀：按处境选择提醒、鼓励与扶持 | 《帖撒罗尼迦前书》5:12–15 | 书信中的差异化支持与共同体耐心 |
 | 25 | `cangjie-bible-speech-governance-and-wisdom-test` | 言语治理与智慧检验：从发言责任到行为果实 | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 书信中的言语责任、言行一致与受压回应 |
