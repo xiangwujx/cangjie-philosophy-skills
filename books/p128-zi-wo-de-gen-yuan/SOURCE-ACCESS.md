@@ -373,3 +373,12 @@ Charles Taylor, “Précis of *Sources of the Self*,” *Philosophy and Phenomen
 3. 开放学术章节：<https://api.pageplace.de/preview/DT0400.9781845407162_A26060250/preview-9781845407162_A26060250.pdf>，将Taylor的“webs of interlocution”定位于p.36、身份叙事与时间性定位于pp.47–52，并提供相关二手分析。
 
 **边界：**以上为可读取的学术二手研究与原著页码引证，不是1989年原著正文。dialogical-self只据此保留语言/关系构成论，不声称Taylor提供完整经验性社会化机制；narrative-identity只据此保留身份时间性与叙事方向，不把Taylor与MacIntyre的理论合并。
+
+
+## 22. “不可脱离框架”强论证的章节位置纠正（2027-01-01）
+
+- 第一章“Inescapable Frameworks”pp.3–24的授权预览直接支持背景图景、强评价和道德本体论之间的联系。
+- “完全摆脱框架对人类能动性不可能”的强论证实际集中在第二章“The Self in Moral Space”pp.31–32；Abbott 2020年论文引述Taylor（1989, p.32）支持该定位。
+- 因此，inescapable-framework应标记Part I第1–2章为来源范围：第一章部分文本直接可读，第二章强论证目前仅有学术二手页码引证，未直接取得原著正文。
+
+这项修正避免把章节标题“Inescapable Frameworks”误当作全书所有相关论证都发生在第一章。
