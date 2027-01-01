@@ -1,66 +1,55 @@
 ---
 name: cangjie-horkheimer-adorno-dialectic-of-enlightenment-instrumental-reason
 description: |
-  当一个决策只优化手段、从不对目的本身发问时使用：工具核——把目的问题重新提出来；判据是「一条手段最优解＋一句目的追问」。适用于项目决策、绩效管理、技术选型、资源分配。不适用于须依既定目标执行的事项（按既定目标）。英文触发： instrumental reason.
+  当理性主要被用来计算手段、组织系统和实现既定目标，却不再反思目标本身及其社会后果时，使用《启蒙辩证法》对形式化理性、自我保存和自然支配的分析。这里的“工具理性”是项目概括，不应当作本书中一个边界清晰、可直接量化的单一术语。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
-source_chapter: 二·2.1 论点四；3.2 模型二
-tags: [adorno, critical-theory, cangjie]
-related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-reason-available-to-any-end, cangjie-horkheimer-adorno-dialectic-of-enlightenment-diagnosis-strong-cure-weak]
+source_chapter: Begriff der Aufklärung, pp.9–49; Exkurs II: Juliette oder Aufklärung und Moral, pp.88–127
+provenance: author_conceptual_argument
+tags: [horkheimer, adorno, instrumental-reason, formal-rationality, self-preservation, cangjie]
+related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-odysseus-self-binding]
 ---
 
-# 只问「怎么最有效」，不问「值不值得」
+# 形式化理性与工具化：手段计算如何遮蔽目的
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证
 
-解析述工具理性：理性只优化手段，放弃对目的本身的善恶追问；凡不可量化者被排除；机制在于——当理性只问「如何最有效地达到给定目的」，就不问「目的是否值得」（3.2；2.1 论点四）。
+《启蒙辩证法》分析理性如何从认识和反思能力收缩为计算、分类、系统化和支配自然的能力。理性越来越擅长选择有效手段，却可能失去对目的本身的反思。自我保存成为重要原则，外部自然、社会关系和人的内在自然都被纳入可控制的对象。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+附论二通过康德、萨德和尼采分析形式化理性与道德问题的纠缠：当理性只提供形式规则，却无法从自身为具体目的提供实质内容时，它可能被不同目的征用。将这一点概括为“理性可服务任何目的”是项目转述，不是原文逐字术语。
 
-## I — 方法论骨架
+## I — 分析骨架
 
-效率算得再精，也没算该不该做。
+确定目标 → 分析手段计算 → 检查目的是否受反思 → 追踪自我保存与支配逻辑 → 分析理性形式与具体价值的断裂。
 
 ## A1 — 原著中的应用
 
-解析稿把工具理性判为四大模型之一（3.2）。
+第一篇《启蒙的概念》分析知识与权力、自然支配和自我保存；附论二借康德的形式理性及萨德笔下的冷静计算，揭示道德严肃与绝对不道德之间可能存在的结构联系。
 
 ## A2 — 触发场景
 
-只比方案哪个更快更省。
+- 决策只讨论成本、效率和可操作性，不讨论目标是否正当。
+- 科学或技术被视为纯中性工具，仿佛不受社会权力和目的影响。
+- 组织把人的价值压缩为系统中的可替换功能。
+- 一套形式规则被用于支持彼此冲突的道德或政治目标。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下这个决策
-2. 标手段最优解
-3. 提一句目的追问
-4. 找被排除的价值
-5. 重下一次判断
-6. 复核
+1. 写明行动者追求的目标及其来源。
+2. 区分目标本身与实现目标的手段。
+3. 检查理性活动是否只优化手段而回避目的判断。
+4. 分析自我保存、自然支配和社会权力如何塑造目标。
+5. 检查形式规则能否区分正当与不正当目的。
+6. 说明理性工具化给主体、他人和自然带来的代价。
 
-**预期产出**：决策、最优、追问、排除、判断、复核。
-
-**判停条件**：须依既定目标执行的事项，按既定目标。
+**预期产出**：目标、手段、形式规则、权力条件、自我保存逻辑及后果分析。
 
 ## B — 边界
 
-追问目的会拖慢决策：解析要求一句；故本卡坚持（3.2）。
+- “工具理性”是对原著若干论证的概括，不应伪称为本书中唯一、严格定义的术语。
+- 不把一切计算、量化或效率优化都判定为病理。
+- 韦伯式“理想类型”不是本书在此处提出的分析工具；若使用，须标明为外部方法。
+- 不把“理性可服务任何目的”写成所有理性活动都毫无规范约束。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 3.2 的转述。
-- 须一条手段最优解。
-- 须一句目的追问。
-
-## 相关 Skills
-
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination`
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-reason-available-to-any-end`
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-diagnosis-strong-cure-weak`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：霍克海默、阿多诺《启蒙辩证法》（解析稿：霍克海默、阿多诺《启蒙辩证法》LY.md）
-- **蒸馏日期**：2026-12-23。
+每次批判都要指出具体的目标、手段和权力条件；不能只因某项活动讲效率，就断言它已陷入工具理性支配。
