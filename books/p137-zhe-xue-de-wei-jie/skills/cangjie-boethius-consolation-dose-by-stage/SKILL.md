@@ -1,14 +1,14 @@
 ---
 name: cangjie-boethius-consolation-dose-by-stage
 description: |
-  当有人（或自己）正在情绪崩溃，你却急着分析利弊，结果适得其反时使用：三级剂量——先止嚎哭（轻药：损失本就可变）、再治病根（重药：把目标从可失去的换到不可失去的）、最后处理残余（存在之恶与不确定）；判据是「三级排程＋一处升级条件」。适用于安慰亲友、干部谈心、危机沟通、家庭冲突。不适用于须立即处置的安全危机与心理危机（按应急）。英文触发： dose the consolation.
+  当有人情绪崩溃、你却急于讲道理时使用：项目三级排程——先让当事人揭示伤口，再根据其理解能力调整论证强度，最后处理残余疑问。此排程是对全书的项目综合，不是波爱修斯规定的治疗步骤。适用于一般挫折沟通；不适用于须立即处置的安全危机与临床心理危机。
 source_book: 波爱修斯《哲学的慰藉》
 source_chapter: Book I, Prose 4 and Prose 6; Books II–V（全书治疗进程为项目综合）
 tags: [boethius, consolation, cangjie]
 related_skills: [cangjie-boethius-consolation-forgot-who-you-are, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-true-happiness]
 ---
 
-# 安慰要分剂量，别一上来就讲道理
+# 先揭伤口，再给药：安慰要看承受力
 
 ## R — 原著论述资源
 
