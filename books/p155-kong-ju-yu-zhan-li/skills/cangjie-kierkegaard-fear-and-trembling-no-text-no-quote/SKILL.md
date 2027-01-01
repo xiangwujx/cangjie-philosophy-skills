@@ -1,66 +1,46 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-no-text-no-quote
 description: |
-  当你引一句名言（尤其译作）却只见过二手转引时使用：引文分级——能逐字核的加引号，否则写转述并注明；判据是「一处标注等级＋一条核验范围」。适用于写作引用、宣讲稿、培训材料、书评。不适用于须逐字引用条款的法律文书（按原文）。英文触发： paraphrase what you cannot verify.
-source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 质控说明 待核实；金句处理
-tags: [kierkegaard, citation, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-story-vs-argument, cangjie-kierkegaard-fear-and-trembling-pseudonym-distance, cangjie-kierkegaard-fear-and-trembling-universal-vs-single]
----
+  当引用《恐惧与战栗》或其他外文作品时，只有二手转引或译文摘录而未核对实际底本时使用：按证据等级引用或转述。此为项目级引文规范，不是克尔凯郭尔的原著方法。
+source_book: P155项目级研究工具（原著引文与版本管理）
+source_chapter: "项目级工具；不对应作者原著方法"
+provenance: project-tool
+tags: [kierkegaard-project, citation, source-check, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-pseudonym-distance, cangjie-kierkegaard-fear-and-trembling-story-vs-argument, cangjie-kierkegaard-fear-and-trembling-abraham-story]
 
-# 没核到原文，就写「大意如此」
+# 未核原文，不制作直接引文
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析立规：未获逐字全文，金句一律采用通行译法并标【转述·推断】，不冒充译本逐字引文、不伪造页码（质控说明）。
+本工具用于防止将二手解析、译文转引或网络摘录伪装成丹麦文原著原话。它是项目级研究规范，不归属克尔凯郭尔。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+引文强度不得超过实际核对的文本范围。
 
-只见二手，就写「大意如此」。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把引文分级判为质控要求（质控说明）。
+本轮已取得丹麦皇家图书馆1843年丹麦文初版PDF，可据该底本核对原句；若引用某一现代中文译本，仍须单独标注译者和版次。
 
 ## A2 — 触发场景
 
-从网上抄一句话，标成原著页码。
+二手材料给出一句名言和页码，研究者未见对应底本却直接加引号。
 
 ## E — 可执行步骤
 
-1. 列出要引的三句
-2. 查能否核到原文
-3. 能核的注版本页码
-4. 不能核的改为转述并标注
-5. 写一句核验范围
-6. 请人复核
+1. 记录准备引用的语句。
+2. 确认实际使用的原文或译本版本。
+3. 逐字核对引文及上下文。
+4. 无法核对时改为转述，不加引号。
+5. 标明材料来源和证据范围。
+6. 不同版本页码分开记录。
 
-**预期产出**：三句、可核性、页码、转述、范围、复核。
-
-**判停条件**：须逐字引用条款的法律文书，按原文。
+**预期产出**：可核引文，或注明来源的转述和版本边界。
 
 ## B — 边界
 
-转述会失文采：解析宁失文采；故本卡坚持标注（质控说明）。
+- 未取得某一译本不等于无法研究；可用已取得的丹麦文底本作原文核对。
+- 引文准确不等于解释正确，仍须读上下文。
+- 本工具属于项目级研究规范，不归属作者方法。
 
-### 使用纪律
-
-- R 段为解析稿对 质控说明 的转述。
-- 须一处标注等级。
-- 须一条核验范围。
-
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-story-vs-argument`
-- `cangjie-kierkegaard-fear-and-trembling-pseudonym-distance`
-- `cangjie-kierkegaard-fear-and-trembling-universal-vs-single`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
