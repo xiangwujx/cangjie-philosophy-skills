@@ -8,10 +8,10 @@
 | 1 | `cangjie-taylor-sources-of-the-self-inescapable-framework` | 没有人能站在框架之外看世界 | 当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明 |
 | 2 | `cangjie-taylor-sources-of-the-self-strong-evaluation-map` | 把「好坏轻重」的用词列成一张表 | 当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不 |
 | 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当个人或组织需要澄清身份定位、价值承诺和决策依据时使用：梳理核心承诺、价值视野及其与具体判断的联系。 |
-| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 当你解释一个现代观念（如「做自己」「平凡生活的价值」「跟着感觉走」）却只给一种来源时使用：三源归位——内在性转向、日常生 |
-| 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 当有人把「听从内心」「扪心自问」当作不言自明的做法时使用：查这条路的来历——奥古斯丁的内转、笛卡尔的退后式理性、洛克的个 |
-| 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 当你（或他人）习惯性地把「有意义」只归于大事、英雄、非凡成就，而瞧不起日常劳作与家庭生活时使用：日常肯定检验——为一件普 |
-| 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 当你把「表达」（写作、说话、手艺、创作）当成可有可无的附加项时使用：表达检验——为一个被压住的表达找出口，观察表达后本人 |
+| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 解释现代身份观念时，分别检查内在性、日常生活肯定、表现主义自然观三条历史主线，并分析其交汇或张力。 |
+| 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 比较奥古斯丁、笛卡尔、洛克的内在性形态，辨认道德资源、主体结构和自我控制观念的历史变化。 |
+| 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 分析劳动、生产、婚姻和家庭等普通生活活动如何进入现代道德评价，以及这种肯定的历史边界。 |
+| 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 分析现代真实性与自我表达观念时，辨认自然、内在深度、表达形式和共享价值背景之间的关系。 |
 | 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了（项目综合工具） | 当个人或组织意义感下降时，盘点价值信念、传统、关系共同体及现实生活条件，找出可检验的资源缺口与修复行动；非Taylor明示方法。 |
 | 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把身份理解为完全由个人独立生成时使用：识别形成自我定义的早期交谈者、当前对话对象及相关文本传统。 |
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你只罗列经历却无法说明过去如何塑造现在及未来方向时使用：梳理过去—现在—未来的身份叙事与价值判断。 |
