@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-default-consent, cangjie-plato-crito-two-di
 
 ## R — 原文 / 原著方法论资源
 
-「说服或服从」（πείθειν ἢ ποιεῖν）这一选项，常被复述成「绝对服从」——本篇最容易复述失败的两处之一（一 Recite；一 层2）。
+法律拟人化发言说，公民应尊重城邦，并在法律认为不正当时尝试说服它；若不能说服，则履行其要求（51b–52a）。这不是“绝对服从、禁止质疑”，但也不等于个人可自行违反法律。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-default-consent, cangjie-plato-crito-two-di
 
 要么说服它改，要么照它做——但先得去说。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿明确把「说服或服从」列为复述最易失败处，并作为核心概念之一（一 Recite；一 层2）。
+“说服或服从”是法律拟人化发言中的公民义务论证；它与前文“成年公民可离城”的默示同意论证相连（51b–52a；51c–52e）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-default-consent, cangjie-plato-crito-two-di
 
 ## B — 边界
 
-说服有边界：解析稿指出法律演讲以「要么说服要么服从」为条件；故本卡要求先说服再选择（一 层3）。
+该选项属于法律拟人化发言的论证，不是适用于所有组织命令、紧急指令或不正义制度的无条件规则。现代应用须判断规则是否合法、是否存在正当申诉与退出渠道（51b–52a）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-default-consent, cangjie-plato-crito-two-di
 - `cangjie-plato-crito-justice-before-feasibility`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据51b–52a明确“说服或履行要求”的语境，并与51c–52e的离城选项区分。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
