@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-history-four-kingdoms-periodization
 description: |
   当你使用一套分期（四阶段、三时期、五代）讲述历史或项目时使用：分期体检——问分界线在哪、被切掉的是什么、换个切法会怎样；判据是「一条界线＋一处被切掉的东西」。适用于志书编写、课程设计、项目阶段划分、行业发展史。不适用于须依官方历史分期表述的场合（按官方）。英文触发： periodization is a tool.
 source_book: 格奥尔格·黑格尔《历史哲学》
-source_chapter: 四分法；质控说明 学界分歧
+source_chapter: Introduction: The Course of the World's History; Classification and Periodization
+provenance: hegel_textual_periodization_plus_project_level_periodization_review
 tags: [hegel, periodization, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-reason-rules-history, cangjie-hegel-philosophy-of-history-eurocentrism-audit, cangjie-hegel-philosophy-of-history-lecture-text-caution]
 ---
@@ -12,17 +13,17 @@ related_skills: [cangjie-hegel-philosophy-of-history-reason-rules-history, cangj
 
 ## R — 原文 / 原著方法论资源
 
-四种王国分期：东方的、希腊的、罗马的、日耳曼的——各资料一致，但埃及的归属有异说（如被视为波斯帝国的一个行省），说明分期本身含判断（质控说明 学界分歧）。
+黑格尔将世界历史进程划分为东方、希腊、罗马、日耳曼四个主要历史世界/阶段。此分期具有哲学目的论和价值排序，不是价值中立的自然分类；具体民族与地区的归属需按所用版本核对。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-切法一换，故事就换。
+分期方式会影响哪些历史材料被置于中心、边缘或过渡位置。
 
 ## A1 — 原著中的应用
 
-解析稿把四种王国分期与埃及归属的异说并列列出，作为须标明的学界分歧（质控说明）。
+黑格尔导论中的世界历史分期组织为东方、希腊、罗马和日耳曼四个主要阶段。本卡把分界线、遗漏对象和替代切法列为项目级检查，不归为黑格尔明示方法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-history-reason-rules-history, cangj
 
 ## B — 边界
 
-分期不可废：解析稿只提示其含判断；故本卡要求注明依据（质控说明）。
+任何分期都须说明其理论前提与文本版本；不得把项目级分期检查误称为黑格尔自己的方法，也不得用后世章节编排代替作者论证。
 
 ### 使用纪律
 
