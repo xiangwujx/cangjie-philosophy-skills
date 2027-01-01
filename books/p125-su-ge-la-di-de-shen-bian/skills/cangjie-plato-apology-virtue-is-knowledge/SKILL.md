@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-apology-midwife, cangjie-plato-apology-unexamined
 
 ## R — 原文 / 原著方法论资源
 
-德性即知识：善的行为源于对善的真知，恶行是认知缺陷的产物；解析稿注明这是强理性主义命题，后世亚里士多德以「意志软弱」（akrasia）修正之（3 第三环；4 概念 德性即知识）。
+《申辩篇》25c–26a中，苏格拉底论证：没有人愿意故意使自己周围的人变坏，因为坏的同伴会反过来伤害自己；若他无意中伤害青年，应私下纠正而非起诉。将此扩展为完整的“德性即知识”命题，是对苏格拉底伦理思想的解释性提炼；“意志软弱/akrasia”是亚里士多德后来的概念，不属于本篇论证。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-plato-apology-midwife, cangjie-plato-apology-unexamined
 
 ## A1 — 原著中的应用
 
-解析稿在概念界定中明确标出该命题的边界与亚里士多德的修正（4 概念 边界界定）。
+25c–26a提供的是关于故意伤害与教育纠正的具体论证；“德性即知识”及其与akrasia的争论属于更广泛的哲学史解释。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-apology-midwife, cangjie-plato-apology-unexamined
 
 ## B — 边界
 
-强命题有争议：解析稿已引 akrasia 修正；故本卡要求两段分诊（4 概念）。
+不能把25c–26a直接当作“懂善必然行善”的完整证明。认知与执行的两段诊断是现代教育/管理工具；akrasia的系统讨论属于亚里士多德伦理学。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-apology-midwife, cangjie-plato-apology-unexamined
 - `cangjie-plato-apology-meta-ignorance`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据25c–26a限定本篇关于故意伤害与纠正的论证，区分“德性即知识”解释和亚里士多德akrasia。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
