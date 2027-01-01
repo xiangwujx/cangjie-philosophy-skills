@@ -421,3 +421,15 @@
 - **安全边界**：宽恕和复归不能凌驾于受影响者安全、持续风险评估、责任履行和必要的外部保护之上；不得强迫受害者和解或重新接触。
 - **原文与解释核对**：SBLGNT希腊文 https://www.biblegateway.com/passage/?search=2+Corinthians+2%3A5-11&version=SBLGNT；IVP新约注释 https://classic.biblegateway.com/resources/ivp-nt/Church-Discipline-Forgiveness；希腊文逐词辅助 https://greekdoc.com/DOCUMENTS/nt-eng/2co02.html。
 - **结论**：不新增Skill，仍为24张文本方法卡；既有冲突处理卡的程序链由“沟通—见证—共同体处理—安全保护与修复”进一步完善为“处理—复核—停止处分—宽恕安慰—关系复归”，同时保留严格的安全与权利边界。
+
+
+### 《哥林多前书》10:23–33自由、良心与他人益处的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《哥林多前书》10:23–33，未新增独立Skill，而是将其纳入《罗马书》14–15章良心分歧卡的比较文本：
+
+- **文本观察**：10:23以“可行”与“有益、造就”作区分；10:24要求不单求自己的利益，也求他人的利益；10:25–27谈市场购买和赴不信者家中用餐，不必无端追问食物来源；10:28–29在有人明确指出祭祀背景时，要求为对方的良心而不食；10:31–33把一切行为置于荣耀上帝、不使人跌倒和寻求众人益处的框架中。
+- **与《罗马书》14章的关系**：两段都要求行使自由时考虑他人良心和共同体建造；《哥林多前书》10章的焦点是祭偶像食物及市场、赴宴的具体场景，《罗马书》14章则讨论饮食、守日等较广泛的实践分歧。两者互补，不是同一情境的重复叙述。
+- **方法处理**：不新增卡，更新 `cangjie-bible-conscience-disagreement-accommodation`，加入“正当性—有益性—造就性—对他人良心影响—是否只求自身利益”的外部影响测试。
+- **解释边界**：不得将该段扩展成“任何人只要表示不舒服，其他人就必须放弃权利”；文本情境涉及良心和共同体建造，不可用于压制举报、掩盖侵害或剥夺基本权利。10:28中“有人指出”的身份与动机不宜过度推定。
+- **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-corinthians/10.html；Joel F. Heil, *The Rhetorical Role of Scripture in 1 Corinthians*相关章节 https://www.sbl-site.org/wp-content/uploads/2024/11/HeilCorinthians.pdf；《新约》偶像与偶像崇拜背景综述 https://academic.oup.com/reference/62341/reference-article-abstract/554111547。
+- **结论**：不新增Skill，P220仍为24张文本方法卡和4张项目级工具；良心分歧卡获得更具体的情境比较和决策测试。
