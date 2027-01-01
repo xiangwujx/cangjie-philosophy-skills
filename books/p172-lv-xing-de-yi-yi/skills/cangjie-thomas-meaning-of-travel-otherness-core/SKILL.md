@@ -1,66 +1,43 @@
 ---
 name: cangjie-thomas-meaning-of-travel-otherness-core
 description: |
-  当一项活动「走出去」了，但走的还是自己那套（同质商圈、同款体验）时使用：他者核账——查这次出行中真正「不一样」的部分占多少；判据是「一处真差异＋一条接触安排」。适用于研学课程、文化考察、交流项目、乡村体验。不适用于须依既定路线执行的事项（按路线）。英文触发： otherness is the core.
-source_book: 艾米莉·托马斯《旅行的意义》
-source_chapter: 第二章（他者性）
-tags: [thomas, travel, cangjie]
-related_skills: [cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-grand-tour, cangjie-thomas-meaning-of-travel-sublime-landscape]
----
+  当一项出行虽然换了地点，却仍停留在熟悉的消费、语言和社交环境中时使用。依据第一章：旅行与日常移动的差异不只在距离，更在旅行者经历了多少他者性和陌生性。
+source_book: Emily Thomas, The Meaning of Travel: Philosophers Abroad
+source_chapter: "Chapter 1, Why Do Philosophers Care about Travel?, pp. 3–10; Chapter 4 is a related discussion of Locke and cannibals"
+source_edition: "First edition, Oxford University Press, 2020"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [thomas, travel, otherness, cultural-difference]
+related_skills: [cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-grand-tour, cangjie-thomas-meaning-of-travel-dark-tourism-ethics]
+# 他者性：旅行不只在于走得远
 
-# 他者性：旅行的核心成分
+## R — 原著依据
+第一章借蒙田讨论旅行与他者性。Thomas指出，日常移动与通常所说的旅行，其差异不只在距离，更在旅行者经历了多少陌生性。陌生性取决于旅行者自身的记忆、欲望、信念和文化背景；对一个人陌生的事物，可能是另一个人的日常生活。作者也提醒读者不要把陌生文化简单异国情调化。
 
-## R — 原文 / 原著方法论资源
-
-解析述本书的一条核心判断：他者性是旅行产品的核心成分——蒙田式旅行的本质在于遭遇不同（第二章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-走出去不算，遇到不一样才算。
+## I — 方法骨架
+判断一次旅行是否真正接触了不同经验，不只看去了多远，而要看旅行者是否遇见并认真理解了不同的生活方式、观念和社会情境。
 
 ## A1 — 原著中的应用
-
-解析稿把他者性判为本书对研学行业的核心启示（学科定位）。
+Thomas讨论蒙田对陌生文化的观察，以及旅行如何迫使人重新审视自己视为理所当然的习俗。她还批评把旅行完全包裹在熟悉语言、品牌和消费设施中的旅游方式，因为这种安排会削弱陌生经验。
 
 ## A2 — 触发场景
+研学或文化考察换了地点，却仍使用同样的商业设施、讲解方式和社交圈，参与者几乎没有接触当地人的真实生活。
 
-换个地方，还是熟悉的流程。
+## E — 项目级执行步骤
+1. 明确参与者原有的文化和经验背景。
+2. 找出行程中真正陌生的对象、习俗或观点。
+3. 安排有准备、有尊重的直接接触，而非只远观拍照。
+4. 记录哪些既有判断受到挑战。
+5. 区分真实差异与猎奇、刻板印象。
+6. 回程后说明自己理解了什么，也说明仍不了解什么。
 
-## E — 可执行步骤
-
-1. 列出这次行程
-2. 标其中「不一样」的部分
-3. 写一处真正陌生的接触
-4. 定一次与人交谈的安排
-5. 执行并记录
-6. 写一页「哪里不同」
-
-**预期产出**：行程、不同处、陌生接触、交谈、记录、一页。
-
-**判停条件**：须依既定路线执行的事项，按路线。
+**预期产出**：原有假设、陌生经验、直接接触记录、判断修正和未知项。
 
 ## B — 边界
+- 他者性不是越陌生越好；安全、尊严和当地人的意愿优先。
+- 不得把当地人当作供游客消费的“异文化景观”。
+- 观察者任务和接触安排属于项目级应用，不是Thomas提出的固定六步法。
 
-追求他者性有安全边界：解析不涉安全；故本卡要求配安全预案（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章、学科定位 的转述。
-- 须一处真差异。
-- 须一条接触安排。
-
-## 相关 Skills
-
-- `cangjie-thomas-meaning-of-travel-travel-philosophy-loop`
-- `cangjie-thomas-meaning-of-travel-grand-tour`
-- `cangjie-thomas-meaning-of-travel-sublime-landscape`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：艾米莉·托马斯《旅行的意义》（解析稿：艾米莉·托马斯《旅行的意义》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Thomas, *The Meaning of Travel: Philosophers Abroad* (2020), Chapter 1, pp. 3–10.
+- OUP official preview: https://api.pageplace.de/preview/DT0400.9780192572318_A39305396/preview-9780192572318_A39305396.pdf
