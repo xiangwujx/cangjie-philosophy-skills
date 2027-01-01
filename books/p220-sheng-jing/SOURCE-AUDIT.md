@@ -470,3 +470,15 @@
 - **边界**：不得将非报复解释为不设边界、不寻求保护或放弃法律救济；不得要求受害者保持沉默；温和说明只针对适当的沟通场景，不要求在暴力或胁迫环境中与施害者直接对话。
 - **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-peter/03.html；希腊文辅助 https://www.greekdoc.com/DOCUMENTS/nt-poly/1pet03.html；Karen H. Jobes, *1 Peter*，相关段落 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/1-Peter-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Karen-H.-Jobes-z-lib.org_.epub_.pdf；比较注释 https://www.bible.org/seriespage/i-peter-3。
 - **结论**：不新增Skill，P220仍为25张文本方法卡、4张项目级工具；言语治理卡增加受压处境的比较证据与执行步骤。
+
+
+### 《箴言》31:1–9君王保护弱者权利的交叉核对（2027-01-02）
+
+本轮核对希伯来文《箴言》31:1–9，未新增独立Skill，而是纳入《申命记》17:14–20权力约束卡：
+
+- **文本观察**：31:4–5劝诫君王避免饮酒导致忘记律例、损害贫困者权利；31:8–9要求君王为不能有效自我辩护者发声，按公义判断并维护贫困者权利。该段的训诫结构把统治者的自我节制与积极保护弱者联系起来。
+- **与《申命记》17章的关系**：《申命记》限制王权资源积累并要求君王持续诵读律法；《箴言》31章要求统治者保持判断能力，避免损害弱者权利，并为缺乏表达和辩护能力者发声。前者侧重权力边界与规范约束，后者补充司法保护义务。
+- **方法处理**：不新增Skill，更新 `cangjie-bible-power-restraint-through-law`，增加“权力是否履行保护义务”的检查，防止把权力约束缩减为只审查掌权者的个人自律。
+- **语义边界**：《箴言》31:8的“不能说话者”按上下文多解释为缺乏能力或条件为自己辩护的人，不应简单限定为生理性语言障碍；31:9的“为贫穷者伸辩”属于维护其权利，不是谴责贫困者。
+- **原文与解释核对**：希伯来文文本 https://www.sefaria.org/Proverbs.31.1-9；NET Bible注释 https://classic.net.bible.org/passage.php?passage=Pro+31%3A8%2C9；SIL翻译注释 https://tips.translation.bible/tip_verse/prov-31-8/；传统注释辅助 https://biblicalstudies.org.uk/pdf/e-books/whybray_r-n/proverbs_new-century_bible_whybray_r-n.pdf。
+- **结论**：不新增Skill，P220仍为25张文本方法卡、4张项目级工具；王权约束卡获得“限制自身权力”与“积极维护弱者权利”两个互补维度。
