@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-two-kinds-of-simplification
 description: |
-  当你要判断一份材料、一门学科、一个报告属于哪一类研究时使用：简化判定——实在无限，概念必然简化；问它把对象「压成普遍规律」还是「挑出个别事件」，两条路各有选取原则；判据是「一处路线判定＋一条选取原则」。适用于课题分类、报告评审、方法选择、学科定位。不适用于须按既定学科目录申报的行政分类（按目录）。英文触发： which simplification?
+  当你要判断一项研究如何形成概念时使用：区分普遍化与个别化两种主要方向，说明它如何处理对象的共同性与独特性；两者是方法论极端，实际研究常混合使用。判据是“一处路线判断＋一条选取原则”。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：V. Begriff und Wirklichkeit；VI. Die naturwissenschaftliche Methode；VII. Natur und Geschichte
 tags: [rickert, method, cangjie]
