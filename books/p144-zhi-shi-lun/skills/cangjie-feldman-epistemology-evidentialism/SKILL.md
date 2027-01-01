@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-evidentialism
 description: |
   当争论「这个人该不该相信这件事」而各方以身份、动机、立场取代证据时使用：证据核对——只问在此时此地他掌握的证据支持什么；判据是「一份证据清单＋一句支持度判断」。适用于政策解读、舆情研判、基层调解、学术评价。不适用于须依职权作价值导向判断的宣传场合（按口径）。英文触发： what does the evidence support?
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 变体判定；二 依据（康尼与费尔德曼）
+source_chapter: Ch.4: Evidentialist Theories of Knowledge and Justification
+provenance: author_supported_evidentialist_theory_plus_project_level_evidence_inventory
 tags: [feldman, evidence, cangjie]
 related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-epistemology-well-foundedness, cangjie-feldman-epistemology-internal-vs-external]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-ep
 
 ## R — 原文 / 原著方法论资源
 
-证据主义（evidentialism）：一个信念是否得到辩护，取决于主体所拥有的证据是否支持它——这是作者贯穿全书的底色（一 变体判定）。
+第四章集中讨论并辩护证据主义：在特定时点，主体应采取何种信念态度，取决于其当时拥有的全部证据支持什么。Feldman在本书中支持该立场，但证据主义仍是有争议的认识论理论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-ep
 
 ## A1 — 原著中的应用
 
-解析稿把证据主义判为本书的理论底色（一 变体判定）。
+证据主义是Feldman在本书中重点辩护的理论；本卡的证据清单和支持度判断是项目级操作化。
 
 ## A2 — 触发场景
 
