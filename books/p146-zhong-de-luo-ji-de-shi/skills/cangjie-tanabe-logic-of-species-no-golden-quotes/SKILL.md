@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-cite-without-version, cangjie-t
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明、一 的转述。
+- R段依据目标论文第1–2节的技术性论证；引文上下文审查步骤属于项目级工具。
 - 须一句原文。
 - 须一处失真。
 
