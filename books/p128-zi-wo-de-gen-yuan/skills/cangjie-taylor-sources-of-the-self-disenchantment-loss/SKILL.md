@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 # 意义变薄，不是信息太少，是根断了
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 道德根源依赖某种宇宙论背景图景支撑其效力，祛魅即这些背景图景的坍塌；意义的稀薄化不是信息不足而是根源失血（3 F8；2 立论五、六）。
 
