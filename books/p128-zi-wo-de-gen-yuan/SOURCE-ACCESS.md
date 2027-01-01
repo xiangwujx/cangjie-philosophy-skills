@@ -337,3 +337,30 @@ Taylor的《The Politics of Recognition》是1992年独立论文/文本，收入
 - inescapable-framework的背景图景与强评价联系有直接预览支持；“完全不可脱离框架”的完整论证仍需该章后续原文。
 
 Perlego预览链接：<https://www.perlego.com/book/2094983/sources-of-the-self-the-making-of-the-modern-identity-pdf>。页面所示电子版年份为1992，不能混同为1989年HUP初版数字扫描。预览不能下载为外部PDF/EPUB，本轮未取得可保存原文文件。
+
+
+## 20. Taylor本人1994年全书自述：结构关系的直接补证（2027-01-01）
+
+### 文献身份
+
+Charles Taylor, “Précis of *Sources of the Self*,” *Philosophy and Phenomenological Research*, Vol. 54, No. 1 (March 1994), pp.185–186。作者署名Charles Taylor，刊物由International Phenomenological Society出版。该文是作者本人对1989年《自我的根源》的摘要，不是二手评论，也不是1989年原著全文。
+
+- JSTOR稳定记录：https://www.jstor.org/stable/2108365
+- 可读取PDF：https://www.globalprosperity.org/media/documents/taylor-1994-precis-of-sources-of-the-self.pdf
+
+### 作者本人对全书结构的概括
+
+1. 第一部分：说明现代身份研究必须把人的能动性与道德/精神处境、社会存在联系起来，并强调善的多层次理解。
+2. 第二部分：内在性有两个现代发展方向：一是强调自我控制，笛卡尔可作代表；二是强调自我探索，蒙田开启这一方向，浪漫主义表现主义继续发展。奥古斯丁是更早的远源。
+3. 第三部分：日常生活指工作与家庭，即生产与再生产；其道德/精神地位的革命始于宗教改革，后续扩展为世俗形态。
+4. 第四部分：表现主义革命建立在前两项变化之上：从内在性发展出创造性想象力观念，从日常生活肯定发展出自然作为来源的理解；自我探索延伸为真实性理想，并以赫尔德关于个人及民族各有其独特存在方式的思想为背景。
+5. 第五部分：以这些相互关联的历史线索解释十九、二十世纪文化，并讨论现代西方社会面临的问题。
+
+### 对Skill的实质修订
+
+- three-sources-genealogy：从“三条平行源流”修正为“内在性—日常生活肯定—建立在前两者之上的表现主义转向”。
+- inwardness-lineage：从“奥古斯丁、笛卡尔、洛克三种并列形态”修正为“奥古斯丁远源＋笛卡尔代表的自我控制＋蒙田开启的自我探索”；洛克保留为原著第二部分的重要专章节点，不再取代蒙田成为第二条现代方向。
+- ordinary-life-affirmation：直接采用作者对日常生活的界定“工作与家庭/生产与再生产”，并补入宗教改革起点及世俗化延伸。
+- expressivism-voice：补入表现主义转向与前两项变化的结构联系，以及创造性想象、自然作为来源、真实性理想和赫尔德思想的关系。
+
+**核验边界：**此文是作者本人公开发表的全书摘要，可直接核验作者对全书结构的自我说明；它不能代替1989年原著第二至第五部分的逐章正文核验。本轮没有使用来源不明的扫描站点，也没有将其作为原著全文来源。
