@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-layer-not-stage
 description: |
   当一个能力模型、发展阶段被读成「谁比谁高级」的排名，因而下层被当成未完成的残次品时使用：层阶核——按各自的意义规律评，不按进步排名；判据是「一层一条自身规律＋一条拒绝阶梯化声明」。适用于能力分级、发展阶段、需求层次、成熟度模型。不适用于须依达标等级排序的事项（按等级排序）。英文触发： layers, not stages.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.1 主张一；3.3 枢纽一
+source_chapter: "Section I, 1.1–1.16"
 tags: [scheler, concept, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-one, cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle, cangjie-scheler-human-place-in-cosmos-same-process-mind-body]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-o
 - R 段为解析稿对 2.1 的转述。
 - 须一层一条自身规律。
 - 须一条拒绝阶梯化声明。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
