@@ -1,66 +1,43 @@
 ---
 name: cangjie-chisholm-theory-of-knowledge-evident-core
 description: |
-  当有人把「我有理由这么认为」与「这事明摆着」混用，导致判断强度失真时使用：强度分档——把理由充分与明证分开标；判据是「一处档位标注＋一条强度说明」。适用于调查结论、评审意见、专家判断、汇报表述。不适用于须依证明标准认定事实的诉讼（按证明标准）。英文触发： the evident is stronger than the justified.
-source_book: 罗德里克·奇泽姆《知识论》
-source_chapter: 第二章（明证）
-tags: [chisholm, epistemology, cangjie]
-related_skills: [cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-levels-of-evidence, cangjie-chisholm-theory-of-knowledge-defeater-check]
----
+  当使用奇泽姆的“明证”（evident）概念时使用。该词是技术性认识论评价术语，不能按日常语言理解为“显而易见”；它与“更合理于”等基础关系相连，并构成知识的必要条件。
+source_book: Roderick M. Chisholm, Theory of Knowledge
+source_chapter: "Epistemic terms and the analysis of knowledge"
+source_edition: "Third edition (Prentice-Hall, 1989); compare definitions across 1966 and 1977 editions"
+provenance: author-argument
+tags: [chisholm, evident, justification, epistemic-appraisal]
+related_skills: [cangjie-chisholm-theory-of-knowledge-levels-of-evidence, cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-glossary-unify]
+# 明证是知识要求的技术性证成等级
 
-# 「明证」：比「有理由」更硬一档
+## R — 原著依据
+奇泽姆把“明证”（evident）作为技术性认识论评价术语，以“更合理于”（more reasonable than）这一基础关系来定义和说明其他评价概念。命题达到明证，意味着主体相信它具有足够强的证据地位；在奇泽姆的知识分析中，明证是知识的重要必要条件。它不能简单等同于日常所说的“明显”“看起来是真的”。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+使用认识论术语时，先确定该词在理论中的定义及其与其他评价等级的关系，再判断它在知识分析中承担必要条件还是充分条件；不要把日常语义直接替代技术定义。
 
-解析述本书的核心概念：以「明证」（the evident）为核心的知识分析，明证强于单纯「有确证」（第二章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-「有理由」和「明摆着」不是一档。
-
-## A1 — 原著中的应用
-
-解析稿把明证判为本书的知识分析核心（分析变体判定）。
+## A1 — 原著中的论证
+奇泽姆从主体对不同命题态度的“更合理于”关系出发，定义合理、可接受、明证、超出合理怀疑、确定等评价概念，并说明这些概念之间的逻辑关系。早期版本曾把知识分析为明证的真信念，后来因Gettier问题而修改。
 
 ## A2 — 触发场景
+研究者把“我有理由相信”“这件事很明显”和奇泽姆的“明证”混为一谈。
 
-一律说「证据充分」。
+## E — 执行步骤
+1. 标明所用的奇泽姆版次。
+2. 找出该版对“更合理于”的基础说明。
+3. 查明“明证”在该版中的精确定义。
+4. 区分明证与合理、可接受、超出合理怀疑、确定等术语。
+5. 判断明证在当前知识定义中是必要条件还是充分条件。
+6. 不把一个版本的定义无说明地移植到其他版本。
 
-## E — 可执行步骤
-
-1. 列三条结论
-2. 逐条标：有理由／明证
-3. 标错档的一条
-4. 改写强度表述
-5. 请人复核
-6. 用于一次结论
-
-**预期产出**：三结论、档位、错档、改写、复核、应用。
-
-**判停条件**：须依证明标准认定事实的诉讼，按证明标准。
+**预期产出**：术语定义、逻辑关系、版次差异及其在知识分析中的作用。
 
 ## B — 边界
+- “明证”不是心理上强烈确信，也不是未经检验的直觉。
+- 明证在奇泽姆理论中是知识的重要必要条件；单有明证仍不能自动解决所有Gettier式问题。
+- 不同版次对知识条件和评价术语的表述有所修订，引用必须标明版次。
 
-分档易致术语堆叠：解析要求通俗；故本卡要求各用一句话说（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章 的转述。
-- 须一处档位标注。
-- 须一条强度说明。
-
-## 相关 Skills
-
-- `cangjie-chisholm-theory-of-knowledge-self-presenting-base`
-- `cangjie-chisholm-theory-of-knowledge-levels-of-evidence`
-- `cangjie-chisholm-theory-of-knowledge-defeater-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：罗德里克·奇泽姆《知识论》（解析稿：罗德里克·奇泽姆《知识论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Chisholm, *Theory of Knowledge*, 1st–3rd editions (1966, 1977, 1989).
+- IEP: https://iep.utm.edu/roderick-chisholm-epistemology/
+- SEP: https://plato.stanford.edu/entries/chisholm/
