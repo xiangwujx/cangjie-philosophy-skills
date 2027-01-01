@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 ## R — 原文 / 原著方法论资源
 
-前提一（理论设定）：认知加工是计算，计算只对表征的形式性质敏感——即「形式条件」，因此必须假定一个固定的功能架构来承载计算（三 2 前提一）。
+Fodor在全书开篇区分水平能力分类与垂直功能架构，并在第二章建立认知机制的功能分类。由此提炼“先辨认加工架构，再分析任务内容”的读法可以作为项目方法，但“先问怎么摆，再问装什么”的通用管理流程不是Fodor在书中直接提出的原方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 
 摆法不对，装什么都堵。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「功能架构分析」列为本书方法论之一，并把「形式条件」列入必掌概念（一 层4；一 层2）。
+此卡把Fodor的功能架构分析迁移成系统重构流程，属于项目级操作化；不得作为作者明确提出的普遍管理方法。
 
 ## A2 — 触发场景
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-input-vs-central, cangjie-fodor-modula
 - `cangjie-fodor-modularity-transfer-to-systems`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
