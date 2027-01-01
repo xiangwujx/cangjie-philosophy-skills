@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones II, IV, quaestiones IV–VIII, d.4 qq.1–2；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV–V, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -53,6 +53,26 @@ d.4 q.2进一步讨论“上帝是父、子、圣灵”（*Deus est Pater et Fil
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.4 q.1, resource *wo8uy7-d1e568*, Lyon 1495, pp.139r–140r；d.4 q.2, resource *wo8uy7-d1e580*, Lyon 1495, pp.140r–140v。
 
+## 补充：抽象/具体谓词、来源介词与“形式终项”必须分别定义（Ordinatio I, d.5, qq.1–3）
+
+d.5 q.1讨论“神圣本质是否生成或被生成”。奥卡姆强调，不能把“本质是父/父性”“本质是生成者”与“本质生成”当作同一类谓述。抽象词、具体词、名词性表达与动词表达具有不同的语义结构；即使某个名称或参与性表达可以谓述于本质，也不意味着相应动词能够直接谓述于本质。具体词项的定义可能包含正位主体与斜位形式，不能把对主体的谓述直接转成对形式的谓述。奥卡姆还指出，在受造物中，形式可以是行动/生成的原则，但在三位一体语境中，不能把这一谓述结构不加区分地转移到神圣本质，因为本质与生成者/被生成者的身份关系不同。
+
+d.5 q.2讨论子是否“由父的实体生成”。奥卡姆区分*de*所表示的来源/起源关系与物质因果关系。说子“由父的实体而来”，不能因此把神圣本质当作自然生成中的质料；“由某物而来”可以表示起源关系，而不必表示该物是物质原因或承受生成变化的主体。将类比中保留的相似点与必须排除的缺陷分开，不能因保留“来源”就把质料的潜能、受形或变化也一并带入。
+
+d.5 q.3讨论神圣生成的“形式终项”（*terminus formalis*）。奥卡姆把它定义为：通过该生产而首次、整体地取得存在者；“形式”在这里不是说它必须是一种形式。某项虽通过生产被“传递/共有”（*communicari*），不等于它就是该生产的形式终项。相反，形式终项的判准是它是否因该生产而取得其存在；若它早已完整存在于生产者中，就不能仅因它被传递给产物而称为形式终项。
+
+**执行步骤：**
+1. 把抽象名词、具体名词、参与性形容词、动词分别列出，不从一个词类的谓述自动推出另一词类的谓述。
+2. 写出具体词的正位主体与斜位内涵项，判断谓词实际适用于哪一项。
+3. 遇到“由X而来/从X产生”，先区分起源关系、物质原因、有效原因及形式原因，不把介词*de*固定翻译为物质因果。
+4. 遇到“形式终项”等技术术语，先按作者给出的存在取得条件定义，不凭“形式”字面推断其范畴。
+5. 区分“被某生产传递/共有”与“因该生产而首次取得存在”；前者不自动推出后者。
+6. 对神学类比，分别标记保留的相似结构与必须排除的受造物缺陷。
+
+**边界：**这些论证属于三位一体中的生成关系与神学类比，不能把其具体结论直接推广到自然生成理论。可迁移的是术语拆分、介词语义核验、抽象/具体谓述分离及技术定义的操作化。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.5 q.1, resource *wo8uy7-d1e598*；d.5 q.2, resource *wo8uy7-d1e610*；d.5 q.3, resource *wo8uy7-d1e622*；Lyon 1495, approximately pp.141r–146v。
+
 ## A1 — 原著中的应用
 
 奥卡姆逐一检验当时关于共相的实在论方案，指出若把共相当作个体之外或个体之内的真实实体，会与个体性、述谓关系及其他承诺发生冲突。其自己的论证将普遍者理解为能够述说多个个体的概念或符号，而非一个额外的外在实体。
@@ -84,7 +104,7 @@ d.4 q.2进一步讨论“上帝是父、子、圣灵”（*Deus est Pater et Fil
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；尤其d.2 q.7与d.4 q.1。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
