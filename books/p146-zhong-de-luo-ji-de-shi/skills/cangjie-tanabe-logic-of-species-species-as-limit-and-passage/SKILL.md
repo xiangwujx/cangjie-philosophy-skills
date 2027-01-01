@@ -3,7 +3,7 @@ name: cangjie-tanabe-logic-of-species-species-as-limit-and-passage
 description: |
   当你认为「出身、地域、行业身份」只是束缚，或反过来只当作资源时使用：双面核账——写清它限制了什么、又开通了什么；判据是「两条限制＋两条通道」。适用于身份与职业分析、区域发展、组织定位、个人规划。不适用于须依户籍等法定条件认定资格的行政事项（按法定）。英文触发： limit and passage at once.
 source_book: 田边元《种的逻辑的世界图式》
-source_chapter: 一 第 3 层；二 第五条
+source_chapter: 「種の論理と世界図式」第2节；参照第一篇第1–5节
 tags: [tanabe, logic, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-concrete-universal, cangjie-tanabe-logic-of-species-absolute-mediation]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## R — 原文 / 原著方法论资源
 
-「种」既限定又开放：普遍只在种的媒介中成立；这一步是全书的枢纽，也是其政治危险所在（一 第 3 层）。
+田边将种界定为特殊的社会共同体：它对个体具有历史性、强制性和排斥性，同时又是个体与更广泛类之关系得以形成的媒介。种的边界并非可随意选择的身份标签；个体与种之间存在真实的否定性对立。将此转化为现代身份分析工具属于项目级迁移。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把「种为何既是限制又是通道」判为第 3 层达标条件（一 第 3 层）。
+原著第一篇及第二篇第2节讨论种的共同体、个体对立与类的媒介；“身份资源/限制双面核账”是现代项目工具。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## E — 可执行步骤
 
-1. 写下你的身份或位置
-2. 列两条它带来的限制
-3. 列两条它开通的通道
-4. 写一条把限制转成通道的做法
-5. 执行一月
-6. 记录变化
+1. 界定具体共同体及其历史形成条件
+2. 标出共同体对成员的强制边界和排斥机制
+3. 说明成员如何受其限定，并如何通过实践与之发生否定性关系
+4. 说明该共同体如何与其他共同体相对立
+5. 追踪个体与共同体如何被更广泛的类关系所媒介
+6. 若迁移到现代身份分析，另行标注法律资格、社会资源与个人选择的区别
 
 **预期产出**：身份、两限、两通、转化、执行、记录。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## B — 边界
 
-通道说会美化现实：解析提醒其政治危险；故本卡要求同时写限制（二 第六条）。
+不能把种理解为普通个人身份、职业标签或自由选择的社群；原著中的种带有历史共同体和强制性结构。
 
 ### 使用纪律
 
