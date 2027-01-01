@@ -1,66 +1,46 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-no-text-no-quote-austin
 description: |
-  当你引用一本未见纸本、只有二手征引的书时使用：引文分级——能核到讲次的注讲次，否则标转述；判据是「一处等级标注＋一条核验范围」。适用于理论学习、宣讲稿、课题报告、书评。不适用于须逐字引用原文的版本校勘（按原文）。英文触发： paraphrase when unverified.
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 合规说明；锚点制度
-tags: [austin, citation, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-total-speech-situation, cangjie-austin-how-to-do-things-with-words-self-dissolution, cangjie-austin-how-to-do-things-with-words-convention-or-intention]
----
+  当引用Austin的讲演、不同版次或二手解释时使用：未核对实际底本，不制作直接引文；将译文、转引和作者原话分开。此为项目级引文规范，不是Austin的言语行为理论。
+source_book: P158项目级引文工具（Austin原著与版本管理）
+source_chapter: "项目级工具；不对应作者原著方法"
+provenance: project-tool
+tags: [austin-project, citation, edition, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-convention-or-intention, cangjie-austin-how-to-do-things-with-words-self-dissolution, cangjie-austin-how-to-do-things-with-words-total-speech-situation]
 
-# 只见通行征引，就标「转述·推断」
+# 未核对底本，不制作直接引文
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析立规：未获原文纸本，以通行版本为参照；锚点精度至讲，无法定位者标【推断】，金句以通行征引与【转述·推断】替代（合规说明）。
+本书有1962年初版和1975年第二版；第二版对文本作修订并增补材料。直接引文必须注明实际使用的版次和页码。本卡是项目级研究规范，不归属Austin。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+引文强度不得超过实际核对的文本范围。
 
-只见二手，就标二手。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把引文分级判为开篇合规要求（合规说明）。
+本轮可核对1975年第二版的12讲正文文本；若引用第二版附录中的手稿材料，必须另行取得并核对附录，不能凭目录转引。
 
 ## A2 — 触发场景
 
-抄一句名言，标上讲次页码。
+研究者用二手文章中的句子给Austin加引号，却无法找到对应讲演或版次。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 列出要引的三句
-2. 查能否定位到讲次
-3. 能定位的注讲次
-4. 不能的改转述并标注
-5. 写一句核验范围
-6. 请人复核
+1. 记录引文及其所在讲演。
+2. 确认实际使用1962年初版还是1975年第二版。
+3. 对照原文核对措辞和上下文。
+4. 中文翻译标明译者或自译。
+5. 二手解释不得改写成Austin原话。
+6. 未核对时改为有限转述并说明范围。
 
-**预期产出**：三句、定位、标注、转述、范围、复核。
-
-**判停条件**：须逐字引用原文的版本校勘，按原文。
+**预期产出**：原文引文、版本信息、译文身份和证据边界。
 
 ## B — 边界
 
-转述失文采：解析宁失文采；故本卡坚持标注（合规说明）。
+- 未取得附录不等于不能讨论12讲正文；但不能声称已核验附录。
+- 1975年第二版与1962年初版页码不得混用。
+- 本工具属于项目级引文规范，不归属Austin。
 
-### 使用纪律
-
-- R 段为解析稿对 合规说明 的转述。
-- 须一处等级标注。
-- 须一条核验范围。
-
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-total-speech-situation`
-- `cangjie-austin-how-to-do-things-with-words-self-dissolution`
-- `cangjie-austin-how-to-do-things-with-words-convention-or-intention`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
