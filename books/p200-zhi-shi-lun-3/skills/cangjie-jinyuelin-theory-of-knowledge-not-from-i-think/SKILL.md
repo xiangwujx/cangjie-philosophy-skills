@@ -1,66 +1,31 @@
 ---
 name: cangjie-jinyuelin-theory-of-knowledge-not-from-i-think
-description: |
-  当一项工作的出发点只有「我的观察、我的判断」，别人无法进入、无法复核时使用：出发点核——把出发点从「我的感官」移到「同类的正常感知」；判据是「一处可共用的出发点＋一条可复核的办法」。适用于调研、鉴定、评审、督查、教学评估。不适用于须依技术检验标准作业的事项（按检验标准）。英文触发： start from the shared, not the private.
+description: 当知识论从私人感觉或主体确信出发，导致外部对象和公共检验无法进入时使用；重建金岳霖的“非唯主”出发方式。
 source_book: 金岳霖《知识论》
-source_chapter: 第一层（破唯主方式）；二·2
-tags: [jinyuelin, knowledge, cangjie]
-related_skills: [cangjie-jinyuelin-theory-of-knowledge-commonsense-start, cangjie-jinyuelin-theory-of-knowledge-normal-perception, cangjie-jinyuelin-theory-of-knowledge-class-view-objectivity]
+source_chapter: 导言；第一章“知识论底出发方式”；第二章“本书出发方式底理由”
+source_edition: 商务印书馆1983年版
+provenance: author-argument
+tags: [jinyuelin, non-subjectivism, epistemology]
+related_skills: [cangjie-jinyuelin-theory-of-knowledge-normal-perception, cangjie-jinyuelin-theory-of-knowledge-given-is-object, cangjie-jinyuelin-theory-of-knowledge-sense-of-reality]
 ---
+# 从“我思”退一步，先交代主体与对象的共同处境
 
-# 别从「我思」出发
+## R — 原著依据
+金岳霖在导言和前两章批评单从主观感觉出发的“唯主方式”，主张知识论可以从官觉者与外物在实际关系中的呈现开始，不必先解决全部本体论争论。作者1983年5月前言确认《知识论》1948年重写完成，1983年正式出版。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+知识论的起点要允许对象、感知者和公共检验同时进入，不把私人确信当成唯一基础。
 
-解析述第一层：靶标——西方近代知识论的「唯主方式」（以「我思」「感觉观念」「当下官觉」为不可怀疑的出发点）；批判——唯主方式无法建立非唯主的「共同」（intersubjectivity），无法推出独立存在的「外物」，陷入自我中心论与人类中心论；立论——以「常识」为本能信仰，直接肯定三项预设，采用「非唯主方式」出发（三·第一层）。
+## E — 执行步骤
+1. 标出判断者、所讨论对象及其接触条件。
+2. 区分私人感觉内容与可由同类正常官能者共享的呈现。
+3. 说明当前判断依赖哪些共同条件和基本预设。
+4. 不要求先证明所有前提；先列明前提，再检查其适用范围。
+5. 将结论返回到可复核的经验关系中。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-只有我看到的，别人没法接。
-
-## A1 — 原著中的应用
-
-解析稿把非唯主方式判为全书方法论突破口（一 总纲）。
-
-## A2 — 触发场景
-
-「我亲自看到的，你们还怀疑？」
-
-## E — 可执行步骤
-
-1. 写下这项工作
-2. 查出发点是谁的感知
-3. 换成同类正常的感知
-4. 定一条可复核办法
-5. 让别人复核一次
-6. 记录差异
-
-**预期产出**：工作、出发点、共用、复核办法、复核、差异。
-
-**判停条件**：须依技术检验标准作业的事项，按检验标准。
+**产出**：主体—对象关系、起点预设、公共检验条件和结论边界。
 
 ## B — 边界
-
-共用出发点会抹掉个体敏感：解析要求复核；故本卡要求差异（第一层）。
-
-### 使用纪律
-
-- R 段为解析稿对 三·第一层、二·2 的转述。
-- 须一处可共用的出发点。
-- 须一条可复核的办法。
-
-## 相关 Skills
-
-- `cangjie-jinyuelin-theory-of-knowledge-commonsense-start`
-- `cangjie-jinyuelin-theory-of-knowledge-normal-perception`
-- `cangjie-jinyuelin-theory-of-knowledge-class-view-objectivity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：金岳霖《知识论》（解析稿：金岳霖《知识论》.md）
-- **蒸馏日期**：2026-12-23。
+- “非唯主”不等于否认主体，也不等于未经论证地预设朴素实在论。
+- 不能把作者的起点概括成“常识永远正确”。
+- 现代执行步骤是项目操作化，不是作者逐字列出的程序。
