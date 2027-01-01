@@ -59,9 +59,9 @@ P137现有卡片未注明所据中文译本。本轮不擅自指定某一译本�
 |---|---|---|
 | dose-by-stage | Book I Prosa II、Prosa VI；Books II–V整体论证次序 | Book I Prosa II出现“暂时忘记自己”的诊断；Prosa VI追问其对人的本性、世界目的及神治理的认识。将五卷安排为分阶段安慰流程属于项目级结构模型，不是作者明示的剂量协议 |
 | forgot-who-you-are | Book I Prosa II | 女神说Boethius暂时忘记自身（sui paulisper oblitus est）；“身份复述三问”是项目级迁移，不等同柏拉图式回忆说的完整论证 |
-| wheel-of-fortune | Book II Prosa 1–8 | 命运之轮及其无常有直接文本依据；“剩下清单”是项目工具 |
+| wheel-of-fortune | Book II Prosa I–II，尤其Prosa II | 命运之轮及其无常有直接文本依据；“剩下清单”是项目工具 |
 | true-happiness | Book III Prosa 2–12，尤其Prosa 10 | 至善与真正幸福的论证有文本依据；不能把世俗善一概说成毫无价值，也不能把德性/至善简单等同职业目标 |
-| false-goods | Book III Prosa 2–8 | 财富、荣誉、权力、名声、快乐等不能单独构成完整幸福；“三项缺陷检查”是项目级分析 |
+| false-goods | Book III Prosa IV–VIII；Prosa IX总结虚假幸福 | 财富、荣誉、权力、名声、快乐等不能单独构成完整幸福；“三项缺陷检查”是项目级分析 |
 | evil-and-providence | Book IV Prosa 2–7 | 讨论恶、善恶报应及恶人的无力；不能用其神学论证为现实苦难辩护，救济和责任仍须处理 |
 | providence-vs-fate | Book IV Prosa 6；Book V Prosa 6 | 天意与命运的区分是作者论证；“两层表述”是项目级解释工具，不能推成宿命论 |
 | foreknowledge-and-freedom | Book V Prosa 3–6 | 讨论神的预知与自由；不能简化成“预知只是观察位置”，须保留神的永恒现在、条件必然性与简单必然性的区分 |
