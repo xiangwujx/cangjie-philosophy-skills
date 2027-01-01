@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ### 使用纪律
 
-- R 段为解析稿对 二、一 的转述。
+- R段依据第二篇第2节及第一篇相关段落；流程变更练习属于项目级迁移。
 - 须一处流程改动。
 - 须一次执行。
 
