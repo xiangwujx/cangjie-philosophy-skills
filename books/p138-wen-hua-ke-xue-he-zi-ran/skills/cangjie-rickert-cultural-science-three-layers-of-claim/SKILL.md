@@ -10,11 +10,11 @@ related_skills: [cangjie-rickert-cultural-science-citation-two-translations, can
 
 # 分清：他继承的、他推进的、他拒绝的
 
-## R — 原著论述资源
+## R — 项目工具说明（非Rickert原著）
 
 本卡的“思想继承—理论推进—术语/立场边界”三层框架，是仓颉项目为整理思想来源而设计的归属工具。Rickert确实与Kant、Windelband等人的问题域对话，但没有在本书中提出这套三层分类。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 本卡为仓颉项目研究纪律，不是Rickert原著方法；使用边界见AUDIT.md。
 
 ## I — 方法论骨架（基于原著思想的项目提炼）
 
