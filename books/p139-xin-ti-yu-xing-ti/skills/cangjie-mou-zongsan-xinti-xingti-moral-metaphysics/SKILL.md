@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-moral-metaphysics
 description: |
   当有人把「讲道德的哲学」与「由道德通向本体」混为一谈时使用：两层分辨——道德底形上学（为道德找形上根据）与道德的形上学（由道德实践开出本体论）；判据是「两句分辨＋一个例子」。适用于理论辨析、学术写作、课程设计、伦理学讨论。不适用于须依政策口径表述的宣讲（按口径）。英文触发： metaphysics of morals or from morals?
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 概念理解；3 判准
+source_chapter: Vol. I, Part I, Ch.3: 自律道德与道德的形上学; pp.135–140
+provenance: author_explicit_conceptual_distinction
 tags: [mou, ethics, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou
 
 ## A1 — 原著中的应用
 
-解析稿把这对概念判为须能说出判别点的近义对比之一（0 第 2 层）。
+第一册第三章及相关页码明确区分两种研究方向。本卡的“两句分辨＋一个例子”是项目级表达训练，不是作者规定的步骤。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou
 
 ## B — 边界
 
-分辨并非贬低：解析稿要求先重建最强版本；故本卡不预设高下（0）。
+两种研究方向并非简单高下之分；比较时应先说明各自研究对象、论证目标和形上学前提。
 
 ### 使用纪律
 
