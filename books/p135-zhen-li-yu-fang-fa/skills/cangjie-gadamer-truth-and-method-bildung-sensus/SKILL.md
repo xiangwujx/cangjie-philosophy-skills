@@ -43,7 +43,7 @@ related_skills: [cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer
 
 ## B — 边界
 
-共通感也会变俗见：解析稿设边界校其普遍性；故本卡要求实景考察（本项目的误用边界说明）。
+共通感不等于多数意见或习俗偏见；人员选拔流程属于项目迁移，须另行检验公平性。
 
 ### 使用纪律
 
