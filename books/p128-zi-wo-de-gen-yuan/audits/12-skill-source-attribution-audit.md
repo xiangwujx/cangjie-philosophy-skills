@@ -211,3 +211,21 @@ Perlego授权电子书公开预览本轮读取到第一章1.1及1.2开头部分�
 4. disenchantment-loss：四类背景资源与“重新接通”流程同样是项目综合工具，不计入作者明示方法数量。
 
 因此，P128现阶段应区分：作者原著概念/论证、学术研究帮助定位的原著论点、项目级综合工具。不得把后两者混写成Taylor本人提出的操作方法。
+
+
+## 十四、Taylor本人1994年全书自述带来的结构性纠正（2027-01-01）
+
+新增第一手辅助材料：Charles Taylor, “Précis of *Sources of the Self*,” *Philosophy and Phenomenological Research* 54(1), March 1994, pp.185–186。作者本人署名，刊物由International Phenomenological Society出版。JSTOR稳定记录：https://www.jstor.org/stable/2108365；可读取PDF：https://www.globalprosperity.org/media/documents/taylor-1994-precis-of-sources-of-the-self.pdf。
+
+作者在摘要中直接说明：
+- 内在性有两个现代发展方向：笛卡尔代表自我控制；蒙田开启自我探索，后者经浪漫主义表现主义延伸。奥古斯丁是更早的远源。
+- 日常生活指工作与家庭，即生产与再生产；其道德/精神地位变化始于宗教改革，后扩展为世俗形态。
+- 表现主义革命建立在前两项变化之上：从内在性发展出创造性想象力，从日常生活肯定发展出自然作为来源的理解；自我探索进一步形成真实性理想，赫尔德思想构成重要背景。
+- 第五部分以这些相互关联的线索解释近现代文化。
+
+据此修正原审计中的结构误读：
+1. inwardness-lineage不再把奥古斯丁、笛卡尔、洛克并列为三种同级类型；洛克仍是原著第二部分重要专章节点，但Taylor本人摘要明确指出的两种现代发展方向分别以笛卡尔和蒙田为代表。
+2. three-sources-genealogy不再称三条线索为平行、彼此独立的源流；表现主义转向明确建立在内在性与日常生活肯定之上。
+3. ordinary-life-affirmation和expressivism-voice补入作者本人对定义、历史起点和结构关系的概括。
+
+证据等级：以上为作者本人对全书的第一手摘要，强于二手研究转述；但它仍是1994年摘要，不是1989年原著完整章节。不能据此宣布第二至第五部分原文核验完成。
