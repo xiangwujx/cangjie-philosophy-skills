@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 # 什么证据会让我放弃他力说
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本卡要求使用者说明自己如何理解他力论、哪些文本证据或论证问题会促使其修正解释。它是项目级反思工具，不是田边提出的证伪程序。宗教哲学命题不能不加区分地套用经验科学的可证伪标准；应区分文本解释、哲学论证与经验事实主张。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 说不出什么能推翻它，就不是判断而是信念。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡是项目级自我反思工具；田边原著并未在本轮已核文本中提出“三条证据推翻他力说”的标准。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
