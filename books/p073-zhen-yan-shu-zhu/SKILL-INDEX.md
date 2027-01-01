@@ -1,7 +1,7 @@
 # 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》 · Skill 索引
 
 - 编号：p073
-- 卡片数：8
+- 卡片数：9
 - 已形成Skill的方法范围：Ordinatio I, Prologus qq.1–7；d.2, qq.3–8；d.3, qq.5–8；d.9, q.3；d.27, q.3；d.30, qq.1–3（q.2关系实在论一般论证；q.3转述Simplicius）；d.35, q.4；d.38, q. unica；d.39, q.3；d.40, q. unica；d.42, q. unica；d.45, q. unica；d.46, q.1；d.48, q. unica；Reportatio II, qq.1–2, q.4（全部原因判准，部分引文）, q.5, q.10–11（q.11天使时间度量补充）, q.9（1495年里昂版OCR暂定补充）, qq.12–14, q.15–16, q.19–20。
 
 | # | Skill | 核心方法 | 原著锚点 |
@@ -14,6 +14,7 @@
 | 6 | cangjie-ockham-sentences-will-conformity | 区分对象相同、指令符合、意愿方式符合，以及道德评价与行动者义务 | Ordinatio I, d.48, q. unica; Reportatio II, q.15; Reportatio III, q.5; Reportatio IV, qq.3–5, qq.10–11; q.16（附加争辩文本，作者归属较可信，非核心Reportatio） |
 | 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.15 q.1（派遣语义与关系不对称）, d.18 q.1（礼物/赐予与属性判准）, d.26, q.1（三位一体关系的神学边界）, d.28, q. unica（形式非同一的神学边界）, d.30, qq.1–4; d.35, q.4; Reportatio II, qq.1–2, q.7, q.9（量度与认识/存在依赖）, q.18; Reportatio III, q.1; Reportatio IV, qq.6, 8–9 |
 | 8 | cangjie-ockham-sentences-faculty-individuation | 区分能力与活动，通过受控反事实比较检验是否必须设定不同能力 | Reportatio II, q.20; Reportatio III, q.4 |
+| 9 | cangjie-ockham-sentences-reduplicative-propositions | 分析“就……而言/作为……”命题，区分伴随限定与原因限定并检验真值条件 | Ordinatio I, d.12, q.2（Lyon 1495见证；reduplicative propositions） |
 
 ## 调用纪律
 
