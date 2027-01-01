@@ -38,5 +38,7 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-nominal-real
 - 词是观念的记号，不等于词语所指对象不存在。
 - 术语定义不能替代对实体对象及其真实性质的经验研究。
 
+- 词首先是使用者观念的记号，但公共交流要求词与观念之间保持稳定对应；不能把词义理解为任意、彼此不可通约的私人联想。
+
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book III, Chapters I–XI.
