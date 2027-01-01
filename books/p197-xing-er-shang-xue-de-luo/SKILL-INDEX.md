@@ -15,7 +15,7 @@
 | 3 | `cangjie-dummett-antirealism-bivalence` | 检查双值原则是否适用于该领域 | 作者论证，导论及第3、6—7、14—15章；分析反实在论、可判定性和排中律。 |
 | 4 | `cangjie-dummett-manifestation-acquisition` | 检查理解是否能够显现和习得 | 作者论证，第4—5章；区分理解的实践显现与语言能力的习得。 |
 | 5 | `cangjie-dummett-constructive-existence` | 检查存在断言的构造性见证 | 作者论证，第11—12章；分析存在量词引入规则及证明见证，限于数学／逻辑语境。 |
-| 6 | `cangjie-dummett-proof-theoretic-harmony` | 检查逻辑规则的引入与消去是否协调 | 作者论证，第9—11章；分析逻辑常项、规则协调和证明论正当化。 |
+| 6 | `cangjie-dummett-proof-theoretic-harmony` | 检查逻辑规则的引入与消去是否协调 | 作者论证，第9、11章；分析逻辑常项、引入／消去规则的协调及证明论正当化。 |
 | 7 | `cangjie-dummett-circularity-fundamental-assumption` | 检查逻辑正当化的循环、基础假设与边界 | 作者论证，第8—9、11—13章；重点逐案检验第12章基础假设及其意义理论依赖。 |
 | 8 | `cangjie-dummett-holism-logic-revision` | 检查逻辑变更是否改变命题意义 | 作者论证，第10、13—15章；分析整体论、稳定性及真值条件意义理论。 |
 | 9 | `cangjie-dummett-logical-basis-of-metaphysics-source-control` | 区分讲演来源、书本结构与可引用材料 | 项目级来源工具；区分1976讲演、1991扩展修订本、预览、旁证与正文。 |
