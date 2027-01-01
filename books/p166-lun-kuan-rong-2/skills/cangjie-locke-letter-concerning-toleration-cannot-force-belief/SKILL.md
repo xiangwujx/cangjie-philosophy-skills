@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-cannot-force-belief
 description: |
-  当一项工作要求「统一思想」「必须认同」，结果只换来表态与应付时使用：强制限度核——查该要求是否落在只能自愿的领域；判据是「一处自愿领域＋一条替代做法」。适用于宣传教育、团队建设、家庭教育、组织文化。不适用于须依纪律要求执行的政治规矩事项（按规矩）。英文触发： belief cannot be commanded.
-source_book: 约翰·洛克《论宽容》
-source_chapter: §1—§2；§10
-tags: [locke, toleration, cangjie]
-related_skills: [cangjie-locke-letter-concerning-toleration-two-societies, cangjie-locke-letter-concerning-toleration-sincere-not-pretend, cangjie-locke-letter-concerning-toleration-voluntary-church]
----
+  当政府或组织试图用惩罚、威胁和强制仪式改变人的信念时使用。依据洛克《宽容书简》：真正的宗教信仰依赖内在确信，外在强制不能制造这种确信。
+source_book: John Locke, Epistola de Tolerantia
+source_chapter: "Arguments against the magistrate's power over salvation and inward persuasion"
+source_edition: "1689 Latin original; compare Popple's English translation"
+provenance: author-argument
+tags: [locke, conscience, belief, coercion, toleration]
+related_skills: [cangjie-locke-letter-concerning-toleration-two-societies, cangjie-locke-letter-concerning-toleration-voluntary-church, cangjie-locke-letter-concerning-toleration-toleration-harms]
+# 强制不能产生信念
 
-# 信念不能被命令出来
+## R — 原著依据
+洛克认为，真正宗教的生命和力量在于心灵内在而充分的确信。理解力不能被外在强力强迫去相信某事；没收财产、监禁和肉体惩罚不能改变一个人对事物形成的内在判断。说服与命令、论证与惩罚是两种不同手段：前者可以诉诸理性和证据，后者不能产生信仰。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析信仰或价值改变时，区分内在判断、外在表态和行为服从；检查所用手段是否能作用于目标对象，避免把公开服从误认为真实确信。
 
-解析述本书的核心理由：以世俗权力干涉灵魂得救越出授权范围，因为外在强制不能产生内在信念（§1—§2；§10）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-能管住嘴，管不住信。
-
-## A1 — 原著中的应用
-
-解析稿把「强制不生信念」判为本书的核心命题之一（前言）。
+## A1 — 原著中的论证
+洛克指出，若一个人内心并不相信某种信仰或礼拜方式，外在表态不仅不能保证得救，还可能构成虚伪。只有光明与证据能够改变意见；强制处罚不能替代理由。
 
 ## A2 — 触发场景
+组织以纪律、惩罚或身份压力要求成员表态，却把一致表态当作真实认同。
 
-要求人人表态，人人过关。
+## E — 执行步骤
+1. 明确希望改变的是信念、公开表达还是外在行为。
+2. 识别当前使用的是论证、教育、劝说还是强制。
+3. 判断所用手段能否作用于目标层次。
+4. 区分真实确信与为避免惩罚而作出的外在服从。
+5. 若目标是改变判断，提供可检验的理由和证据。
+6. 保留个人拒绝、退出或不表态的空间。
 
-## E — 可执行步骤
-
-1. 写下那条「必须认同」的要求
-2. 查它落在自愿还是可强制的领域
-3. 写现有表态的真实性（三条迹象）
-4. 写一条替代做法（讲理、示范、给选择）
-5. 试一个月
-6. 记录真实反应
-
-**预期产出**：要求、领域、表态真伪、替代、试行、反应。
-
-**判停条件**：须依纪律要求执行的政治规矩事项，按规矩。
+**预期产出**：改变目标、手段类型、内在确信与外在服从的区分、可行的说服路径。
 
 ## B — 边界
+- 洛克并未反对一切劝说、教导或理性论辩；他明确允许以理由说服他人。
+- 该论证针对宗教信仰和灵魂得救，不能不加区分地推广为所有行为都不得依法强制。
+- 不能把“强制不能产生信念”简化为所有强制都会造成同一种心理结果；其核心是强制不能替代内在确信。
 
-此论易被用来逃避教育责任：解析仍留说服；故本卡要求给替代（§10）。
-
-### 使用纪律
-
-- R 段为解析稿对 前言、§1—§2、§10 的转述。
-- 须一处自愿领域。
-- 须一条替代做法。
-
-## 相关 Skills
-
-- `cangjie-locke-letter-concerning-toleration-two-societies`
-- `cangjie-locke-letter-concerning-toleration-sincere-not-pretend`
-- `cangjie-locke-letter-concerning-toleration-voluntary-church`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《论宽容》（解析稿：约翰·洛克《论宽容》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *Epistola de Tolerantia* (1689); Popple translation, 1689, with 1690 corrected edition.
