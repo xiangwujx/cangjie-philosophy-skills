@@ -1,19 +1,29 @@
 # 波爱修斯《哲学的慰藉》 · Skill 索引
 
-- 源稿：`波爱修斯《哲学的慰藉》Y.md`
-- 卡片数：12
+- 原著：Anicius Manlius Severinus Boethius, *De consolatione philosophiae*（约524年，拉丁文，五卷）。
+- 原文：University of Oslo Bibliotheca Polyglotta拉丁文全文；Scaife Atlas 1918年Stewart/Rand版及1934年Weinberger版；现代校勘本建议Bieler或Moreschini。详见 [AUDIT.md](AUDIT.md)。
+- 卡片数：12（已纠正README旧版11张的数量错误）。
+- 方法归属：区分原著论证、仓颉项目提炼、仓颉操作化流程与当代迁移工具。
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 适用场景与方法归属 |
 |---|---|---|---|
-| 1 | `cangjie-boethius-consolation-dose-by-stage` | 安慰要分剂量，别一上来就讲道理 | 当有人（或自己）正在情绪崩溃，你却急着分析利弊，结果适得其反时使用：三级剂量——先止嚎哭（轻药：损失本就可变）、再治病根 |
-| 2 | `cangjie-boethius-consolation-forgot-who-you-are` | 他不是难过，他是忘了自己是谁 | 当一个人陷入长久的自我否定与身份崩塌（被免职、被误解、退休、失亲）时使用：失忆诊断——请他复述三件「我本来在做什么、我凭 |
-| 3 | `cangjie-boethius-consolation-wheel-of-fortune` | 命运是个轮子，本来就要转 | 当有人因一次得失就断定「我完了」或「我稳了」时使用：轮盘换框——把这次得失放进「它本来就会变」的序列里，再问：轮子转走时 |
-| 4 | `cangjie-boethius-consolation-true-happiness` | 把目标换到没人能没收的地方 | 当一个人把全部幸福押在会被拿走的东西上（职位、名声、财富、某个人的认可）时使用：目标分级——区分可被剥夺的善与不可被剥夺 |
-| 5 | `cangjie-boethius-consolation-false-goods` | 赝品善：越追越不够的那些东西 | 当一个人不断追逐（钱、名、权、享乐）却始终不满足时使用：赝品识别——查这类善为何「越多越缺」（可分割、可比较、需他人承认 |
-| 6 | `cangjie-boethius-consolation-evil-and-providence` | 好人受苦、坏人得意，怎么解释 | 当一件明显不公的事发生后，你要回应「还有没有天理」的质疑时使用：双面分析——区分「表象上谁得利」与「实质上谁受损」（德性 |
-| 7 | `cangjie-boethius-consolation-providence-vs-fate` | 天意与命运：两个词，两种看法 | 当你要区分「整体安排」与「具体遭遇」时使用：两层分辨——天意（整体秩序中的安排）与命运（落到个体身上的展开）；判据是「两 |
-| 8 | `cangjie-boethius-consolation-foreknowledge-and-freedom` | 早知道不等于被决定 | 当有人说「既然结果已经注定，我努力也没用」时使用：认识与因果分辨——「被预先知道」与「被强制决定」是两件事，前者只涉及观 |
-| 9 | `cangjie-boethius-consolation-eternity-now` | 永恒不是很久，是没有「还没到」 | 当你把「长远」理解为「很久以后」，因此总觉得当下无关紧要时使用：永恒观换框——把永恒理解为「整体的同时在场」，从而把当下 |
-| 10 | `cangjie-boethius-consolation-consolation-three-steps` | 换框三步：轮盘、至善、整体 | 当你需要在一场重大挫折中重新组织判断，而不是靠打气撑住时使用：三步换框——第一步把损失放回可变性，第二步把目标移到不可剥 |
-| 11 | `cangjie-boethius-consolation-godless-consolation` | 这套安慰不靠神名也能用吗 | 当你要把一部有宗教背景的经典（或一套带价值预设的方法）用到公共场合时使用：可移植性检验——区分哪些论证依赖神学前提、哪些 |
-| 12 | `cangjie-boethius-consolation-betrayal-calm` | 被自己人诬告，先分清三件事 | 当一个人被亲近者或同僚诬陷、告发，情绪与判断混在一起时使用：三分处理——事实层（能证与不能证）、制度层（走什么程序）、心 |
+| 1 | `cangjie-boethius-consolation-dose-by-stage` | 先揭伤口，再给药：安慰要看承受力 | 依据第一卷的揭示伤口与诊断场景，形成项目级分阶段阅读模型；三级剂量不是作者原著步骤。 |
+| 2 | `cangjie-boethius-consolation-forgot-who-you-are` | 你忘了你是谁 | 依据第一卷第六散文，检查困境是否伴随对自身本性、目的和位置的遗忘；“三句身份复述”属项目练习。 |
+| 3 | `cangjie-boethius-consolation-wheel-of-fortune` | 命运之轮：先看它怎么转 | 依据第二卷第二散文，识别财富、荣誉等外在善的可变性；得失清单是项目工具。 |
+| 4 | `cangjie-boethius-consolation-true-happiness` | 幸福不是一堆好东西，是一个完整的至善 | 依据第三卷对幸福、至善与上帝的论证，区分外在善的累积与完整幸福；保留其神学前提。 |
+| 5 | `cangjie-boethius-consolation-false-goods` | 你以为在追幸福，其实在追假货 | 依据第三卷逐项分析财富、荣誉、权力、名声和快乐的局限；假善清单为项目迁移。 |
+| 6 | `cangjie-boethius-consolation-evil-and-providence` | 恶人得势，不等于恶有力量 | 依据第四卷对恶、德性与天意秩序的论证；不能将神学解释直接当作现实苦难的经验说明。 |
+| 7 | `cangjie-boethius-consolation-providence-vs-fate` | 天意不是命运，命运只是天意的展开 | 依据第四卷第六散文区分providentia与fatum，避免将二者混成宿命论。 |
+| 8 | `cangjie-boethius-consolation-foreknowledge-and-freedom` | 上帝知道，不等于你被决定 | 依据第五卷第三至第六散文，分析预知、自由意志与两种必然性；不能省略神学认识论前提。 |
+| 9 | `cangjie-boethius-consolation-eternity-now` | 永恒不是很久，是全部同时在场 | 依据第五卷第六散文的永恒定义，区分永恒与时间的无限延长。 |
+| 10 | `cangjie-boethius-consolation-consolation-three-steps` | 安慰的三步：从失去到重新站立 | 将五卷的论证推进归纳为项目级阅读路线；不是作者规定的三步法。 |
+| 11 | `cangjie-boethius-consolation-godless-consolation` | 哪些安慰论证依赖神学前提？ | 检查哪些论证依赖上帝、天意、至善与永恒认识；不是把全书去神学化。 |
+| 12 | `cangjie-boethius-consolation-betrayal-calm` | 在政治压力下，先复原事实与立场 | 依据第一卷第四散文中的自我辩护叙述，迁移出事实—程序—内在反应分析；三分法是项目工具。 |
+
+## 使用纪律
+
+- R：依据拉丁文原著转述论证，不将项目概括写成作者原句。
+- I：基于原著思想的项目提炼，不代表波爱修斯提出了同名操作方法。
+- A1：区分原著内容与项目迁移。
+- E：仓颉项目操作化流程，不得归为波爱修斯原著步骤。
+- 任何当代心理、组织或政治场景迁移，都须区分原著的古典神学宇宙论前提与现代适用条件。
