@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy
 description: |
   当你要判断一套道德要求是「自己立法」还是「外面压来」时使用：来源追问——这条要求的立法者是谁、服从的理由是什么、若无外部奖惩还守不守；判据是「三问＋一处判定」。适用于师德医德建设、家风、组织纪律、伦理讨论。不适用于须依纪律条款处理违规的场合（按纪律）。英文触发： who legislates this rule?
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 概念理解；5 迁移
+source_chapter: Vol. I, Part I, Ch.2, especially p.50; Ch.3
+provenance: author_interpretive_criterion_plus_project_level_three_questions
 tags: [mou, autonomy, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou
 
 ## A1 — 原著中的应用
 
-解析稿把「自律／他律」列为可迁移到现代问题的概念对（0 第 5 层）。
+本书以自律/他律作为分析宋明儒学系统差异的概念资源。本卡的“谁立法、为何服从、无奖惩是否仍守”三问是现代项目迁移，不是牟宗三原文流程。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou
 
 ## B — 边界
 
-他律不可全废：解析稿所述为义理辨析；故本卡只求逐步内化（0）。
+法律、纪律和公共规范在现实组织中仍有必要；不能以自律理想取消制度责任。应区分哲学上的道德自主与现实治理中的规则执行。
 
 ### 使用纪律
 
