@@ -183,3 +183,13 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - 该PDF目录页码为Introduction p.1、Chapter I p.8、Chapter II p.10等，与本项目采用的1836年第一版页码（Introduction p.5、Chapter I p.9、Chapter II p.15等）不同。它可能是重排本/后期印本，也可能存在书名页日期错误；当前证据不足以判断具体成因。
 - 正文包含与1836年第一版相同的关键段落（例如Chapter I透明眼球、Chapter II四种用途、Chapter VII理想论作为有用初步假设、Chapter VIII建立自己的世界），可作内容交叉阅读；不得用其页码替换本项目1836年第一版页码，也不得将其当作已核实的1836年第一版扫描。
 - 本次已直接查看PDF首页扫描图像并核对目录与正文。未下载至用户Windows目录。此入口不能解除本项目的原始PDF本地保存待办。
+
+
+## 16. 2027-01-01补充：1836年第一版DJVU原始扫描备用入口
+
+- Wikimedia Commons文件页：https://commons.wikimedia.org/wiki/File:Nature_(1836).djvu
+- 原始文件直链：https://upload.wikimedia.org/wikipedia/commons/4/41/Nature_%281836%29.djvu
+- Commons文件页明确标注：Ralph Waldo Emerson, *Nature*, James Munroe and Company, Boston, 1836；第一版，匿名出版；来源为Internet Archive馆藏 naturemunroe00emerrich。
+- 文件规格：DJVU，110页，2,912,602 bytes（约2.78 MB），图像尺寸2332×3666；Commons标注美国公有领域。该文件与第2节、第11节所述1836年第一版底本一致，是PDF无法下载时可用的原始扫描备用格式。
+- 本轮已打开Commons原始文件链接并核实其文件元数据；当前会话容器对该DJVU直链和此前PDF直链的下载均失败，未生成可验证本地文件。不能把网页可访问或链接已确认写成下载完成。
+- 用户可在浏览器打开上述Commons文件页，点击“Original file”下载DJVU；若需PDF，仍可使用第2节的Commons PDF入口。保存到用户本机 D:\Users\原著 后，可按需将文件命名为 Nature_1836_Emerson.djvu 或 Nature_1836_Emerson.pdf。保存完成前，P112本地原始扫描保存待办仍未解除。
