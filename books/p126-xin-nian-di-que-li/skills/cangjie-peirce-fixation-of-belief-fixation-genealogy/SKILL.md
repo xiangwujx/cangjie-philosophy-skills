@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-fixation-genealogy
 description: |
   当你接手一套既有做法或说法（老规矩、老经验、老口号）时使用：两问过一遍——它是靠什么方法固定下来的、它能否承受一次怀疑的检验；判据是「两问答案＋一处修补」。适用于制度继承、经验交接、传统辨析、新人上手。不适用于须无条件执行的法定要求（按法定）。英文触发： how was it fixed, and can it bear doubt?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: 前言 应用；2.2 立论三至七
+source_chapter: 项目级综合；依据初刊 §V（CP 5.377–5.387辅助定位）
 tags: [peirce, audit, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-peirce-fixation-of-belief-doubt-stimulus, cangjie-peirce-fixation-of-belief-belief-as-habit]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-对读者的首要操作化启示是「信念的系谱审查」：任何信念先过两问——它靠什么方法固定？它是否承受怀疑的刺激？（前言 应用）
+“信念系谱审查”是本项目从Peirce对四种固定信念方法的比较中提炼出的两问工具：信念靠什么方式固定？它能否接受真实怀疑与外部检验？Peirce没有将其命名为一套“系谱审查”方法（初刊§V）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把这两问判为传播学、教育科学与个人认知卫生学的共同第一堂课（前言 应用）。
+两问工具是项目级综合，依据初刊§V四种固定信念方法的比较。
 
 ## A2 — 触发场景
 
@@ -43,11 +43,11 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## B — 边界
 
-系谱不清也常见：解析稿指出四方法分类未穷尽；故本卡允许标「来源不明」（1.4 批判）。
+本卡是对四方法比较的现代综合，不能称为Peirce原文提出的独立方法；信念来源可能混合多种机制，必要时标记为“混合/来源不明”。
 
 ### 使用纪律
 
-- R 段为解析稿对 前言 应用 的转述。
+- R 段为项目级综合，依据1877年初刊§V，不是Peirce原文命名的方法。
 - 须两问。
 - 须小范围验。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 - `cangjie-peirce-fixation-of-belief-belief-as-habit`
 
 ## 审计信息
+
+- **2027-01-01来源核验修订**：将“信念系谱审查”明确标为项目级综合，不再归于Peirce直接提出。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
