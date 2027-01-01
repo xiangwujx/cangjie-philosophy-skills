@@ -86,3 +86,9 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 5. 本轮未找到仓库内对应的解析稿源文件，故不能检查解析稿本身是否准确转述原著。12张卡片的来源链目前止于项目解析稿。
 
 本轮结论：Skill体系具有可执行结构，但原著归属证据链存在层级混淆。当前属于“方法卡片可读、部分概念方向可信、原著逐项来源未闭合”，不能将12张卡片整体判为原著核验通过。
+
+### 承认政治跨文本归属的书目证据补充
+
+本轮另核对到Taylor的《The Politics of Recognition》作为独立文本于1992年由Princeton University Press出版，收入Amy Gutmann编 *Multiculturalism and “The Politics of Recognition”*；1994年扩展版再次收入该文。该文专门讨论现代政治中的承认诉求、少数群体身份与政治承认。书目记录：Google Books 1992年Princeton版 <https://books.google.com/books/about/Multiculturalism_and_The_Politics_of_Rec.html?id=ms9yQgAACAAJ>；Cambridge书目将其与1989年*Sources of the Self*分别列项 <https://www.cambridge.org/core/books/abs/charles-taylor/bibliography/1160142CDD974F91027124864A4106F2>；JSTOR目录将Taylor的“The Politics of Recognition”列为独立章节（1994扩展版pp.25–74）<https://www.jstor.org/stable/j.ctt7snkj.6>。
+
+这进一步支持将`recognition-struggle`列为跨文本混入高风险。需要说明：本轮书目核验只证明承认政治的系统性论文是1992年独立文本，不足以证明1989年著作完全没有涉及承认或主体间性；准确处理应是把“1989年文本中的相关线索”与“1992年政治承认论证”分别核验、分别归属。
