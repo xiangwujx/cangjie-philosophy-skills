@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-residual-problem
 description: |
   当一个框架把所有可测的事都解释了，唯独当事人的主观体验无处安放时使用：残余核——把可解释部分与残余问题分开摆明；判据是「一处残余问题＋一条诚实表态」。适用于心理服务、医患沟通、养老服务、教育评价。不适用于须依专业量表评估的事项（按量表）。英文触发： the residual problem.
 source_book: 金在权《心灵哲学》
-source_chapter: 1.4〔批判〕③；2.x
+provenance: author-argument
+source_chapter: 3rd ed., Chapter 10, pp.301–334
 tags: [kim, mind, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-overdetermination-too-fast, cangjie-kim-philosophy-of-mind-honest-concession, cangjie-kim-philosophy-of-mind-exclusion-dilemma]
+related_skills: [cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness, cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-philosophy-of-mind-apply-to-ai]
 ---
 
 # 解释得了因果，解释不了「什么感觉」
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述本书软肋③：意识的主观性在排他框架中无处安放——还原物理主义解释了因果作用，却解释不了「身为某人是什么感觉」；金在权晚年的让步（「意识是物理主义的残余问题」）即此困境的供认（1.4）。
+Chapter 10 separates the explanatory gap and hard problem from the causal and functional questions addressed earlier. Kim examines whether consciousness supervenes on physical properties, whether reductive explanation can close the gap, what brain science contributes, the Mary case, and the limits of physicalism. The existence of an explanatory gap is a philosophical problem to analyze; it is not by itself a proof that physicalism is false or that the author has abandoned it (3rd ed., ch.10).
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-overdetermination-too-fast, cang
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
