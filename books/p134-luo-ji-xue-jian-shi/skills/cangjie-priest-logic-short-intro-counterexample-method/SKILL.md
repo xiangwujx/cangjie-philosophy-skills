@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 讲一百遍通例，不如给一个反例。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第1章讨论有效性，第2章介绍真值函数及真值表。本卡把形式反例迁移到一般性说法的审查；现实政策或总体统计问题还需相应证据，不能只靠一个虚构案例。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 「凡考核都能激励人」；「只要开会就能统一思想」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 写下那条一般说法
 2. 列出它的前提
