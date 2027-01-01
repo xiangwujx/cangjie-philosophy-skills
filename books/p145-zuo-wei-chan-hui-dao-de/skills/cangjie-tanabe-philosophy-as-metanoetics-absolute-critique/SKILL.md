@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-absolute-critique
 description: |
   当你做自我批评或组织诊断，批了别人却不批自己用的那套标准时使用：双层批判——第一层批对象，第二层批「我用来批的那把尺」；判据是「两层各一条＋一处标准修正」。适用于民主生活会、复盘会、理论批评、自我审计。不适用于须依纪法认定责任的审查程序（按纪法）。英文触发： critique your own criterion.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 合规说明 三；范式落地 第 4 层
+source_chapter: 序言 pp.8–10；第二章「懺悔道の論理としての絶対批判」pp.46–63（Chisokudō文本版页码）
 tags: [tanabe, critique, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, cangjie-tanabe-philosophy-as-metanoetics-absolute-mediation, cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ## R — 原文 / 原著方法论资源
 
-「绝对批判」是理性批判的彻底化：批判不止于对象，也须及于批判自身所用的原理（合规说明 三；第 4 层）。
+田边在序言中将绝对批判描述为：自力理性在现实对决中陷入不可回避的二律背反，不能再靠保全自身的方式处理矛盾，而须进入理性的绝对分裂，并经由绝对转化使哲学以“哲学ならぬ哲学”的方式复活。把它概括为“批判自己使用的标准”只触及反思性的一面，不能替代其宗教—辩证论证。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ## A1 — 原著中的应用
 
-解析稿把「绝对批判」判为本书原创命题之一，并引其自述段（合规说明 三）。
+序言pp.8–10及第二章构成直接文本锚点。现代“双层批判、修正标准、重批一次”是项目级操作化，不是作者原文程序。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明、范式落地 的转述。
+- R段依据日文样本序言节选；双层批判步骤是项目级操作化，不得反向归为田边原文。
 - 须两层各一条。
 - 须一处标准修正。
 
