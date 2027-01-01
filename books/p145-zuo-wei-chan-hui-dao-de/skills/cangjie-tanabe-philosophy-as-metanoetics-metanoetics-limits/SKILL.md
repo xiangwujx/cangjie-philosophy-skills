@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-metanoetics-limits
 description: |
   当你接受了一套带信念色彩的理论，却说不清什么情况下会放弃它时使用：弃信条件——写下三条会让你改主意的证据；判据是「三条条件＋一次自检」。适用于理论学习、信念审视、方案采纳、干部培训。不适用于须无条件执行的纪律要求（按纪律）。英文触发： what would change your mind?
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 范式落地 第 5 层
+source_chapter: 项目级理论边界反思工具；非作者原著章节
 tags: [tanabe, check, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, cangjie-tanabe-philosophy-as-metanoetics-crisis-to-doctrine, cangjie-tanabe-philosophy-as-metanoetics-no-full-translation]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ## R — 原文 / 原著方法论资源
 
-解析把第 5 层达标定为：能说清「忏悔」与「认错」的界线，并说明什么证据会让自己放弃「他力」说（范式落地 第 5 层）。
+本卡要求使用者说明自己如何理解他力论、哪些文本证据或论证问题会促使其修正解释。它是项目级反思工具，不是田边提出的证伪程序。宗教哲学命题不能不加区分地套用经验科学的可证伪标准；应区分文本解释、哲学论证与经验事实主张。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ## A1 — 原著中的应用
 
-解析稿把「弃信条件」判为认知内化的检验标准（第 5 层）。
+本卡是项目级自我反思工具；田边原著并未在本轮已核文本中提出“三条证据推翻他力说”的标准。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-absolute-nothingness, 
 
 ### 使用纪律
 
-- R 段为解析稿对 范式落地 第 5 层 的转述。
+- 本卡是项目级理论边界工具；不得将“证伪条件”冒称为田边原著方法。
 - 须三条条件。
 - 须一次自检。
 
