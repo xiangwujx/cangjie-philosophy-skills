@@ -1,66 +1,50 @@
 ---
 name: cangjie-kripke-naming-and-necessity-a-posteriori-necessity
 description: |
-  当有人把「经验发现」与「只是习惯」混为一谈，或把「必然」当作「先验可知」时使用：两轴分辨——把「怎么知道」与「是否必然」分开；判据是「两轴各一条＋一处错配」。适用于科学传播、理论写作、教学讲解、政策论证。不适用于须依实验规程出具结论的检测业务（按规程）。英文触发： discovered, then necessary.
+  当有人把“经验发现”与“偶然事实”画等号，或把“必然”与“先验可知”画等号时使用：分开认识论上的先验/后验与形而上学上的必然/偶然。判据是两条轴分别标注，并检查是否出现后天必然。适用于哲学论证和科学概念分析；不替代实验规程。
 source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 讲演三；〇 材料限制
-tags: [kripke, logic, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-description-not-definition, cangjie-kripke-naming-and-necessity-rigid-designator]
----
+source_chapter: "讲演一；讲演三"
+provenance: author-concept
+tags: [kripke, necessity, epistemology, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-contingent-a-priori, cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-rigid-designator]
 
-# 先发现，再知道它必然
+# 必然性与先验性：两条不同的轴
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析概述本书影响：严格指示词与「后天必然」的区分对可能世界语义构成冲击（〇 材料限制；讲演三）。
+克里普克明确区分先验性（认识论概念）与必然性（形而上学概念），反对将二者当作同义词。某命题可以通过经验发现，却在形而上学上必然；“后天必然”并非自相矛盾。讲演三以同一性陈述及科学理论同一性作进一步讨论。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先问“我们如何知道”，再问“事情是否可能原本不同”；两问不能互相替代。
 
-后天发现的，也可能是必然的。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「后天必然」判为本书的冲击点（〇）。
+讲演一先区分先验、分析、必然和确定性；讲演三以Hesperus/Phosphorus、光与电磁辐射、热与分子运动等例子分析后天必然。
 
 ## A2 — 触发场景
 
-「不是先验推出来的，就不算必然」。
+有人说“这是实验发现的，所以只是偶然”，或“这是必然的，所以一定能先验知道”。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下一条经验发现的结论
-2. 轴一：怎么知道的（观察／推演）
-3. 轴二：在所有情形是否都成立
-4. 标出两轴错配处
-5. 改写一句更准的表述
-6. 用于一次讲解
+1. 写出待判断的命题。
+2. 标注其证据来源：经验、推理或定义。
+3. 单独检验命题是否可能为假。
+4. 区分认识上的未知与形而上学上的可变。
+5. 如为同一性命题，先核实两名称是否指向同一对象。
+6. 结论中分别说明认识路径与模态地位。
 
-**预期产出**：结论、轴一、轴二、错配、改述、讲解。
-
-**判停条件**：须依实验规程出具结论的检测业务，按规程。
+**预期产出**：命题、认识路径、模态判断、两轴关系和证据。
 
 ## B — 边界
 
-区分易生术语堆叠：解析要求通俗；故本卡要求用日常话各写一句（〇）。
+- 后天必然不等于所有经验规律都必然。
+- 必然性判断须有关于对象身份、自然种类或同一性的论证，不能凭“科学已发现”直接推出。
+- 本卡讨论形而上学模态，不替代科学实验或工程验证。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 讲演三、〇 的转述。
-- 须两轴各一条。
-- 须一处错配。
+Saul A. Kripke, *Naming and Necessity*, Lecture I and III; 1972 text in *Semantics of Natural Language*, pp.253–355; 1980 HUP edition, esp. Lecture III.
 
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-possible-world-check`
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-- `cangjie-kripke-naming-and-necessity-rigid-designator`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
