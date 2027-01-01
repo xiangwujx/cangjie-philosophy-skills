@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: author-argument-with-project-interpretation
 source_chapter: 观物篇五十三至五十五，尤其观物篇五十四
 tags: [shaoyong, critique, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-framework-cost, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth, cangjie-shaoyong-huangji-jingshi-two-readings-of-text]
+related_skills: [cangjie-shaoyong-huangji-jingshi-two-readings-of-text, cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-observe-things-through-their-patterns]
 ---
 
 # 四分是先定的，史事是后填的
