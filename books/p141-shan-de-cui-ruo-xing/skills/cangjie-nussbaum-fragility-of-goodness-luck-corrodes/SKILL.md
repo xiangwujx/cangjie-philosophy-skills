@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-luck-corrodes
 description: |
   当你以为「外部的坏运气只影响结果，不影响我这个人」时使用：腐蚀检验——找一个极端处境，问在此处境下自己还能守住哪些品格；判据是「一处处境＋一项守不住的品格」。适用于伦理讨论、警示教育、应急与灾后工作、自我认知。不适用于须依事实认定责任的追责程序（按程序）。英文触发： luck can corrode character.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 3、5 层；《赫卡柏》章
+source_chapter: Part I Ch.2–3; Part III Ch.13, especially Hecuba
+provenance: author_analysis_of_luck_and_character_plus_project_level_risk_reflection
 tags: [nussbaum, ethics, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-nussbaum-fragility-of-goodness-three-tragedies, cangjie-nussbaum-fragility-of-goodness-care-and-dependency]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-悲剧显示运气不仅阻断计划，还可腐蚀品格本身（《赫卡柏》章）；故「善」对运气不封闭（一 第 3 层）。
+Nussbaum通过悲剧分析运气如何改变行动条件、关系和品格；《赫卡柏》的遭遇显示极端不幸可能侵蚀人的判断与品格，但不是所有受苦者都会因此变坏。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把「运气可腐蚀品格」判为悲剧章的核心论点（一 第 3、5 层）。
+Part I悲剧分析与Part III第13章《赫卡柏》都涉及运气、行动和品格。本卡的极端处境自检及预防安排是项目级应用。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-
 
 ## B — 边界
 
-腐蚀论不为恶行免责：解析稿的论点是脆弱性，不是归责转移；故本卡要求配预防安排（一 第 5 层）。
+运气影响品格不等于取消个人责任，也不能将伤害归咎于受害者；须同时区分环境压力、行为选择和制度责任。
 
 ### 使用纪律
 
