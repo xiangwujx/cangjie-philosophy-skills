@@ -22,3 +22,6 @@
 - NDL路径补充：NDL收藏2010年日译本《自我の源泉》（索书号`H45-J70`，书目ID`000010973883`），并制作全文校对TXT/EPUB；但数字资料标记为障碍者专用、馆内限定，不能作为一般用户远程下载全文。NDL本馆可申请调阅纸本日译本；东京都立中央图书馆也藏有日译本（`139.3-5038-2010`，登记号`5018880953`），可供馆内阅览但不向个人外借。以上仅为辅助译本路径，不能替代1989年HUP英文原版核验。详见[SOURCE-ACCESS.md](SOURCE-ACCESS.md)第14节。
 - 2027-01-01正文结构复核：已读取12张Skill正文，发现来源锚点主要指向项目解析稿内部编号（F1–F8、立论一至七、学术坐标），不是1989年原著章节/页码。`recognition-struggle`存在把1992年“The Politics of Recognition”倒灌至1989年作品的高风险；`dialogical-self`、`disenchantment-loss`、`narrative-identity`亦需重点核验。当前只能确认卡片源自解析稿，不能认定12张均已通过原著核验。详见审计文件第七节。
 - 12张Skill的R段标题已统一修正为“原著论点的解析稿转述（待原文核验）”，仅纠正来源状态标签，不代表完成原著核验或确认所有方法主张。
+
+- **跨文本隔离：**12张卡中，recognition-struggle已确认不应作为1989年《自我的根源》的原著Skill调用。其理论来源主要对应Taylor 1992年独立论文《The Politics of Recognition》，当前已在Skill正文与索引中标记暂停调用，待迁移至独立来源项目。P128原著Skill有效审计范围暂为其余11张卡。
+- 第二章来源定位补证：identity-as-orientation（pp.27–30）、dialogical-self（pp.35–39）、narrative-identity（约pp.47–51）已有学术二手研究的具体页码引证；对应Skill已修正方法边界，但仍待合法原文直接核验。详见SOURCE-ACCESS.md第15–16节及审计文件第8–9节。
