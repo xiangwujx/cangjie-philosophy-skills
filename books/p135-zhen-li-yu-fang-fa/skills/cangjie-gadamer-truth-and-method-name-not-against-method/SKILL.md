@@ -16,11 +16,11 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 反的不是方法，是方法的越界。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 解析稿把书名误读判为致命：此读一错，全书即成「反科学之书」（合规说明 二）。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 拿「真理」否定一切统计与模型。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非伽达默尔原著步骤）
 
 1. 写下你要引的那句
 2. 辨：它反的是什么（越界主张／方法本身）
@@ -47,6 +47,8 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 ### 使用纪律
 
+- I段为基于原著思想的项目提炼，不代表伽达默尔提出了同名操作方法。
+- E段为仓颉项目设计的执行流程，不得归为作者原著步骤。
 - R 段为解析稿对 合规说明 二、八 的转述。
 - 须一句辨读。
 - 须写边界。
