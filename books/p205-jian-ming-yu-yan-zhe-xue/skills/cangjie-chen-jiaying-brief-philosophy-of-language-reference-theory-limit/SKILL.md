@@ -1,66 +1,52 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-reference-theory-limit
 description: |
-  当一个词、一个口号被等同于它所指向的对象（「共同富裕就是发钱」），因而解释不了用法时使用：指称核——区分所指与用法；判据是「一处指称失效的例子＋一条用法补充」。适用于政策概念、品牌词、抽象名词、宣传口号。不适用于须依法律定义界定对象的事项（按法律定义）。英文触发： meaning is not reference.
+  当解释一个表达式时，需要区分它所指的对象与它呈现对象的方式时使用。结合指称论与弗雷格的涵义／指称区分，避免把意义简单等同于对象；适用于专名、描述语、同指异义和翻译辨析。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 2.3 指称论
-tags: [chenjiaying, language, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-frege-sense, cangjie-chen-jiaying-brief-philosophy-of-language-use-theory]
+source_chapter: 第3章§2；第5章§2
+provenance: author_conceptual_resource
+tags: [chenjiaying, reference, sense, frege, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation]
 ---
 
-# 意义不等于它指的那个东西
+# 指称与涵义：对象与呈现方式
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念
 
-解析述指称论：「指称论」（罗素、早期维特根斯坦）——意义等于所指对象；这是「初级反思最容易达致的看法」，其哲学预设是语言与世界的「镜像关系」（2.3）。
+指称理论关注表达式与其所指对象的关系。弗雷格进一步区分涵义（Sinn）与指称（Bedeutung）：两个表达式可以指向同一对象，却以不同方式呈现该对象，因此具有不同涵义。涵义不是对象本身，也不能简单解释成通往对象的一条“道路”。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 分析骨架
 
-## I — 方法论骨架
-
-「指的是啥」答不了「怎么用」。
+识别表达式 → 确认其指称 → 分析呈现方式 → 比较同指表达式 → 解释认知价值差异。
 
 ## A1 — 原著中的应用
 
-解析稿把指称论判为最易先入的一种（2.3）。
+第三章介绍指称论，第五章介绍弗雷格的意义与指称区分。二者相关但不可混为一谈：不能把弗雷格的涵义论简化为“意义就是对象”，也不能将指称理论整体压缩为一个单一版本。
 
 ## A2 — 触发场景
 
-把口号翻译成一项措施就算解释完。
+- 两个名称指向同一对象，但替换后句子的信息价值发生变化。
+- 讨论专名、描述语或翻译术语时，混淆所指对象和表达方式。
+- 将词语的意义直接等同于它所指的实体。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 挑出一个词
-2. 写它所指
-3. 找它指不出来却仍在用的场合
-4. 补一条用法
-5. 改解释口径
-6. 复核
+1. 选定两个相关表达式。
+2. 判断它们是否具有相同指称。
+3. 分析各表达式呈现对象的方式。
+4. 检查在信念、报告或认知语境中能否自由替换。
+5. 说明指称相同为何不意味着涵义相同。
+6. 对照具体理论，避免把弗雷格、罗素和早期维特根斯坦压成同一立场。
 
-**预期产出**：词、所指、失效例、用法、口径、复核。
-
-**判停条件**：须依法律定义界定对象的事项，按法律定义。
+**预期产出**：表达式、指称判断、涵义分析、替换测试及理论区分。
 
 ## B — 边界
 
-分所指与用法会让定义松散：解析接受；故本卡要求口径（2.3）。
+- “同指异义”是分析入口，不是所有语言意义问题的统一解释。
+- 弗雷格的Sinn应理解为呈现对象的方式，不是简单的心理意象或物理路径。
+- 指称与涵义的区分不能直接代替对语境、使用和语用的分析。
+- 不把某一理论家的观点无差别归给所有指称论者。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 2.3 的转述。
-- 须一处指称失效的例子。
-- 须一条用法补充。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-frege-sense`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-use-theory`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+每次都明确区分表达式、涵义和指称；没有确定指称关系时，不要提前宣称“同指异义”。
