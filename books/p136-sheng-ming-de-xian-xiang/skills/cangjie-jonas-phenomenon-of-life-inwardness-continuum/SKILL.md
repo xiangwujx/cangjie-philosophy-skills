@@ -1,7 +1,7 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-inwardness-continuum
 description: |
-  当有人把「有心灵」与「无心灵」划成截然两截，争论 AI 或动物有没有意识时使用：层级比较——按「内在性程度」排序（代谢—运动—感觉—图像—概念），指出争论对象落在哪一级；判据是「一个层级定位＋一句说明」。适用于 AI 伦理、动物伦理、教育阶段判断、医学判断。不适用于须依法律界定主体资格的场合（按法定）。英文触发： a continuum of inwardness.
+  当有人把生命与心灵截然二分时使用：层级比较——按代谢、运动、感觉、图像与概念等维度考察内在性展开；该五级序列是跨篇项目综合，不是约纳斯明列的固定等级表。适用于 AI 伦理、动物伦理、教育阶段判断、医学判断。不适用于须依法律界定主体资格的场合（按法定）。英文触发： a continuum of inwardness.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 导论；第三篇：Is God a Mathematician? The Meaning of Metabolism；第四篇：To Move and to Feel: On the Animal Soul；第七篇：Image-making and the Freedom of Man（跨篇综合）
 tags: [jonas, mind, cangjie]
