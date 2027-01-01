@@ -5,7 +5,7 @@ description: |
 source_book: 马克斯·舍勒《人在宇宙中的位置》
 source_chapter: "Section V, 5.12–5.14"
 tags: [scheler, critique, cangjie]
-related_skills: [cangjie-scheler-human-place-in-cosmos-same-process-mind-body, cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie-scheler-human-place-in-cosmos-guidance-vs-regulation]
+related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie-scheler-human-place-in-cosmos-same-process-mind-body]
 ---
 
 # 晚期文化的病不是精神太多，是升华过度
