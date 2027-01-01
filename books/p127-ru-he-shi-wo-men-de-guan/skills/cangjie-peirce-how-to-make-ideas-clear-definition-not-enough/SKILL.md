@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-definition-not-enough
 description: |
   当一份文件、方案或教材把关键概念都下了定义，读者仍不知怎么做时使用：定义之后补三句——它排除什么、它要求做什么、做错会怎样；判据是「一条定义＋三句补充」。适用于制度起草、教材编写、合同条款、说明书。不适用于须严格依标准文本引用的场合（按标准）。英文触发： a definition is not yet clarity.
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 2 核心形态；〇 合规说明
+source_chapter: 初刊 §I–II；CP 5.390–5.402（辅助定位）
 tags: [peirce, definition, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, cangjie-peirce-how-to-make-ideas-clear-concept-as-habit, cangjie-peirce-how-to-make-ideas-clear-abstract-word-audit]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, ca
 
 ## R — 原文 / 原著方法论资源
 
-仅有名义定义（能说出它是什么）不足以使观念清楚，须进一步给出它在实践中的后果与用法（2 核心形态；〇 合规说明 措辞处理）。
+抽象定义属于第二层清晰度；Peirce承认它能整理既有信念，但认为它不足以达到第三层清晰。更高层次要求考察概念对象可能具有的实践后果（初刊§I–II）。“排除什么、要求什么、做错会怎样”是项目级补充模板。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, ca
 
 定义是门牌，不是房间。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿指出本文所论为「概念何以有意义」，与只作定义说明的做法不同（前言；2）。
+抽象定义与第三层清晰度的关系见初刊§I–II；三句补充是现代文件编写工具。
 
 ## A2 — 触发场景
 
