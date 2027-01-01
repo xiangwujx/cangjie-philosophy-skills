@@ -32,7 +32,7 @@
 | 19 | `cangjie-bible-periodic-debt-release-and-land-restoration` | 周期性债务豁免与土地赎回：防止贫困永久化 | 《申命记》15:1–18；《利未记》25:8–55 | 律法文本中的债务减免、资产恢复与退出保障 |
 | 20 | `cangjie-bible-status-bias-audit` | 身份偏待审查：检查地位是否替代了正当标准 | 《雅各书》2:1–9；比较《哥林多前书》11:17–34 | 书信中的身份偏待识别与公平接待 |
 | 21 | `cangjie-bible-eager-reception-and-source-verification` | 开放接收与回到原文核验：不盲从权威，也不预先拒绝 | 《使徒行传》17:10–12 | 叙事中的开放接收与经文核验 |
-| 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22 | 律法中的交易边界、劳动报酬与生计资源保障 |
+| 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36 | 律法中的交易边界、劳动报酬与生计资源保障 |
 | 23 | `cangjie-bible-public-grievance-and-restitution-process` | 群体性申诉与公开补偿：从听取控诉到落实制度纠正 | 《尼希米记》5:1–19 | 历史叙事中的公共问责与恢复性补偿 |
 
 ## 二、项目级研究工具（不计入文本方法卡）
