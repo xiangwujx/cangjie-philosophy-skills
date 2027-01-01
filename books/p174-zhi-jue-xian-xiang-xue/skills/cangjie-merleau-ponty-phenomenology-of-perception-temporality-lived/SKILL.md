@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-temporality-lived
 description: |
-  当排期表把每段时间等分，结果人一天下来什么也没做成时使用：活时间核——查哪段是有产出的时间、哪段只是被占住；判据是「一段活时间描述＋一条安排调整」。适用于日程设计、驻村工作安排、课程表、项目管理。不适用于须依工时制度核算的事项（按工时）。英文触发： lived temporality.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 三·2（时间性）
-tags: [merleau-ponty, time, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-body-schema]
----
+  当时间被理解为一串彼此分离的现在时刻，或被当作外在容器时使用。依据第三部分第二章：时间是存在关系，主体通过当下场、过去和未来的视域而具有时间性。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Part III, Chapter II, La temporalité, pp. 469–495"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [merleau-ponty, temporality, lived-time, horizon]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom, cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see]
+# 生活时间：现在总带着过去与未来的视域
 
-# 时间是活出来的，不是量出来的
+## R — 原著依据
+第三部分第二章讨论时间性。作者指出，时间既不在物体中，也不在彼此封闭的意识状态中；时间是一种存在关系。主体通过“当下场”及其过去和未来的视域经验时间，时间的连续性来自时间自身的流逝，而不是外部观察者把瞬间串接起来。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+理解经验时，不把主体放在一个孤立的现在点上。当前经验总带着过去的沉积、对未来的期待和正在展开的行动可能性。
 
-解析述第三部分第二章：时间性——时间不是钟表上的均质序列，而是由身体的筹划与处境构成的（三·2）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-一天八小时，能做事的时间可能只有两小时。
-
-## A1 — 原著中的应用
-
-解析稿把时间性判为第三部分的核心章（三·2）。
+## A1 — 原著中的论证
+作者讨论过去与未来如何在当下场中保持开放，说明时间不是一条外在刻度线，也不是一组封闭心理状态的总和。主体与时间相互关联，时间性构成主体在世界中的存在方式。
 
 ## A2 — 触发场景
+分析学习、决策或行为时，只记录当前瞬间的反应，忽略历史习惯、预期和长期计划。
 
-日程排满，样样没做完。
+## E — 项目级执行步骤
+1. 描述当前经验或行动。
+2. 找出影响当前经验的过去经历和习惯。
+3. 记录主体对未来的期待、担忧和计划。
+4. 说明过去与未来如何共同组织当前行动。
+5. 区分实际发生的事实与对未来的预期。
+6. 根据行动发展更新时间结构描述。
 
-## E — 可执行步骤
-
-1. 记一天的时间去向
-2. 标哪段真有产出
-3. 标哪段只是被占住
-4. 找出你的高产时段
-5. 把最重要的事挪进去
-6. 一周后回看
-
-**预期产出**：时间去向、产出段、占住段、高产、挪、回看。
-
-**判停条件**：须依工时制度核算的事项，按工时。
+**预期产出**：当前经验、过去沉积、未来视域和行动连续性。
 
 ## B — 边界
+- 生活时间不等于主观随意感受，也不否定物理时间。
+- 过去和未来的视域不是对过去事实和未来结果的完全掌握。
+- 上述时间线分析属于项目级应用。
 
-个体节律不同：解析不普适；故本卡要求自记（三·2）。
-
-### 使用纪律
-
-- R 段为解析稿对 第三部分、三·2 的转述。
-- 须一段活时间描述。
-- 须一条安排调整。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom`
-- `cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field`
-- `cangjie-merleau-ponty-phenomenology-of-perception-body-schema`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part III, Chapter II, pp. 469–495.
