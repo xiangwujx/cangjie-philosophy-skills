@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 # 把「好坏轻重」的用词列成一张表
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 强评价构成人性：我们借助高低、荣耻、义利等区分词理解自己，这些词汇不是主观偏好的标签，而是道德感知的器官（3 F2；2 立论三）。
 
