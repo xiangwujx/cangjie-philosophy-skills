@@ -5,6 +5,7 @@
 - 当前卡片：10张
 - 原著访问与版权状态：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源审计：见 [12项原有Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
+- 状态：**现有10张Skill验收结案（2027-01-01）**；证据边界见审计记录。
 
 | # | Skill | 名称 | 来源定位与身份 |
 |---|---|---|---|
