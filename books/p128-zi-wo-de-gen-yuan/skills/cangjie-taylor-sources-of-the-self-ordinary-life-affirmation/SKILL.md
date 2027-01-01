@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 
 # 把日子过好，本身就是正经事
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 日常生活肯定史：新教把劳作与婚姻尊为圣召，启蒙以它为反英雄伦理的支点，「平凡生活的尊严」成为现代道德的默认底座（3 F6；2 立论四）。
 
