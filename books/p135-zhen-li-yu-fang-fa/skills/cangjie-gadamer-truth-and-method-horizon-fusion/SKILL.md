@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-horizon-fusion
 description: |
   当双方各说各话、彼此都觉得对方「不懂」时使用：视域融合——各自先说清自己的视域（关心什么、怕什么、依据什么），在对话中让双方原有视域发生变化，并共同指向事情本身；判据是「两份视域＋一个共同问题」。适用于群众工作、家校沟通、跨部门协作、调解。不适用于须依上级裁定结论的争议（按裁定）。英文触发： fuse the horizons.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 视域与融合；合规说明 五
+source_chapter: 第二部：诠释学经验的历史性与视域融合
 tags: [gadamer, horizon, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-effective-history]
 ---
