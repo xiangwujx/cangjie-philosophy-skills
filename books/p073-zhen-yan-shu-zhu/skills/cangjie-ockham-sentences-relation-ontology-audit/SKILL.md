@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.11 q.2, d.13 q.1, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.11 q.2, d.13 q.1, d.14 q.2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -146,6 +146,24 @@ q.9还提出几项重要限定：
 **证据边界：**SCTA/LombardPress的拉丁转录将该文本标识为 *Reportatio* II, q.9（*wo-b2q9*），并明确记录其唯一见证为Lyon 1495，原书页297v–299v；该转录由Jeffrey C. Witt负责转录与TEI编码，版本状态标为draft，许可为CC BY-NC-SA 4.0。它足以支持本问的方法筛查，但尚未与1981年OTh V批判版逐行校勘。里昂版印刷问号XI与SCTA所标Reportatio问次q.9之间存在编号差异，引用时应同时注明，不可只写“Questio XI”而误认问次。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 9, resource *wo8uy7-d1e2003*, witness Lyon 1495, pp.297v–299v；https://reader.lombardpress.org/text/wo8uy7/wo8uy7-d1e2003。
+
+### 补充：区分位格本身的赐予与受造恩赐的赐予（Ordinatio I, d.14 q.2）
+
+Lyon 1495的d.14 q.2讨论圣灵是否以其自身位格被赐予，还是仅通过其恩赐被赐予。奥卡姆要求先区分“发出/来源”（processio）、“派遣”（missio）与“赐予”（datio），不能因为它们在神学语境中常同时出现，就把它们当作同一事件或同一关系。
+
+他提出一个反事实检验：如果某位格即使在没有任何新受造恩赐被授予时，仍能以自身向理性受造物开放、供其合理使用，那么该位格就是自身被赐予，不只是某个受造恩赐被赐予。奥卡姆以“把自己交给某人”作说明：某人可以通过向另一人提供自己，使对方能按合理意愿使用，而不必同时先交付另一件东西。圣灵因此可以在没有任何新受造恩赐的情况下，以自身被赐予；但在实际的圣化秩序中，圣灵的特殊内住与恩宠性接纳相联系，文本将其特别联系到爱德（charitas）。
+
+**执行步骤：**
+1. 分别定义来源/发出、派遣与赐予；不得因同一教义叙述中三者相邻出现，就把它们合并。
+2. 将“位格本身被赐予”与“某个受造恩赐被赐予”列为两个不同命题。
+3. 进行受控删除：设定所有新受造恩赐均未被授予，检验该位格是否仍能向接受者开放并供其合理使用。
+4. 若仍能成立，则不能把“被赐予”完全还原为“某个受造效果被赐予”；若不能成立，再检查是否有必要条件被误删。
+5. 区分“在自身被赐予”与“通过特定恩赐而特殊内住”；前者不自动排除后者。
+6. 判断“某物被赐予”与“接受者发生新变化”是否必须同时成立。奥卡姆指出，矛盾命题的真值有时可以因时间经过而转换，不必假设被赐予者本身发生新变化。
+
+**边界：**该论证受圣灵赐予与恩宠内住的神学语境约束。可迁移的是“主体本身/其效果或恩赐”的区分及受控删除检验；不能把神学上的位格赐予直接等同于现代法律、商业或组织中的资源交付。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.14 q.2, resource *wo8uy7-d1e966*, Lyon 1495；XML页面标记未提供可读页码，具体页码待影像核对。
 
 ### 补充：三位一体语境中的形式非同一是特殊例外
 
