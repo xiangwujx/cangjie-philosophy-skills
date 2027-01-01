@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim
 description: |
   当一个抽象说法让你无法判断真假、又不好直接否定时使用：用实用主义准则审——设想它成立与不成立，在可观察的做法上会有什么不同；说不出差别，则该说法在这次讨论中没有内容；判据是「两组设想＋一处差别」。适用于政策表述、战略口号、方案评审、学术概念。不适用于纯数学与逻辑内部的推演（按形式）。英文触发： what difference would it make in practice?
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 前言 应用；2 核心形态
+source_chapter: 初刊 §II；CP 5.402（辅助定位）
 tags: [peirce, meaning, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, cangjie-peirce-how-to-make-ideas-clear-observable-difference, cangjie-peirce-how-to-make-ideas-clear-abstract-word-audit]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, ca
 
 ## R — 原文 / 原著方法论资源
 
-实用主义准则：概念的意义在于其实践效果——若它成立与不成立在实践中无可观察的差别，则该概念在这一讨论中没有内容（前言；2 核心形态）。
+实用主义准则：考察我们认为概念对象可能具有、且可能具有实践关联的效果；我们关于这些效果的概念，构成对象概念的全部内容（初刊§II；CP 5.402）。这包括可设想的反事实与不常发生的情境，不限于眼前可观察动作。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, ca
 
 说不出差别，这话就等于没说。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「概念的意义＝实践效果」判为本文的核心形态，并把它定为对读者的首要操作化启示（前言）。
+实用主义准则见初刊§II；“成立/不成立两组设想＋一处差别”是项目级检验模板。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-three-grades-clarity, ca
 
 ## E — 可执行步骤
 
-1. 抄下那句抽象话
-2. 设想它成立：做法上有什么不同（三条）
-3. 设想它不成立：做法上有什么不同（三条）
-4. 指出唯一可观察的差别
-5. 说不出：标注「本次讨论无内容」
-6. 说得出：按差别定一项可查指标
+1. 抄下待澄清的概念
+2. 说明概念对象可能具有哪些效果
+3. 筛选其中具有实践关联的效果
+4. 检查这些效果是否能区分相近概念
+5. 若无可设想的实践差异，标注概念内容尚未澄清
+6. 若有差异，说明其适用条件；成立/不成立对照是项目级辅助方法
 
 **预期产出**：原句、两组设想、差别、标注或指标。
 
