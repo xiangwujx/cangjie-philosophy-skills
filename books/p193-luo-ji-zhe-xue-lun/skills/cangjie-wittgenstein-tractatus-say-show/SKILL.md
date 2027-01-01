@@ -5,7 +5,7 @@ description: |
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
 source_chapter: 4.12—4.1212；6.522
 tags: [wittgenstein, concept, cangjie]
-related_skills: [cangjie-wittgenstein-tractatus-ethics-not-fact, cangjie-wittgenstein-tractatus-say-show-limit, cangjie-wittgenstein-tractatus-philosophy-as-clarification]
+related_skills: [cangjie-wittgenstein-tractatus-ethics-not-fact, cangjie-wittgenstein-tractatus-ladder-proposition, cangjie-wittgenstein-tractatus-interpretive-boundary]
 ---
 
 # 说得出的与只能显示出来的
