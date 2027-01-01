@@ -11,7 +11,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangj
 
 # 这句话真是他说的吗
 
-## R — 原文 / 原著方法论资源
+## R — 项目方法来源（非作者方法）
 
 第 1 层要求分清「牟说」与「转述／二手文献的定性」，不把后世概括当原文（0 五层模型 第 1 层；合规声明）。
 
