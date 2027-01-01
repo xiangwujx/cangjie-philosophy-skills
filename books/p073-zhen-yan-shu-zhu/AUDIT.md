@@ -960,31 +960,26 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 来源：Nicolás Vaughan, *Ockham’s Conception of Logic as a Rational Science: An Inferentialist Interpretation* (D.Phil. thesis, Oxford, 2013), pp.90–91, notes 118–120，引用OTh VII, pp.45, 55；OTh VII, qq.3–5（各问题目和完整文本范围待核）。
 
-## 59. OTh V Reportatio II：剩余问次范围登记（未结案）
+## 59. Reportatio II：q.4、q.9、q.11文本获取与方法筛查状态
 
-对照Boehner关于第二卷原始Reportatio核心问次的文本传统说明，当前仍有以下问次未完成可靠的逐问筛查：q.4、q.9、q.11。Boehner早期手稿研究所列Book II qq.21–24的编号与1981年OTh V批判版的问次安排尚未逐项对应，不能未经核对就当作OTh V缺失问次。q.3已确认属于附加争辩问题，不计入核心；q.3–4、q.3–5的部分二手引文跨标问次，不能把它们自动归给q.4或其他核心问次。q.5已有独立的因果归属分析并入priority-relations Skill；q.7、q.10、qq.12–20已有不同程度的审计或方法整合记录。
+本轮通过SCTA/LombardPress取得第二卷三个核心问次的1495年里昂版拉丁转录，均保留原书页、栏、行标记，并由SCTA索引明确标为 *Reportatio* II 对应问次：
+- q.4：资源 *wo8uy7-d1e1942*，里昂版印刷问号V，页283r–286r；题目为上帝是自然行动者还是自由行动者。
+- q.9：资源 *wo8uy7-d1e2003*，里昂版印刷问号XI，页297v–299v；题目为测量者是否总比被测者更可知、更高贵。
+- q.11：资源 *wo8uy7-d1e2028*，里昂版印刷问号XIII，页304v–306v；题目为时间是否是天使的量度。
 
-q.4的论证范围已有一项组内引文线索：Nicolás Vaughan将一段反驳司各脱“全部原因”定义的拉丁文定位为Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。奥卡姆指出，同一效果可以有两个全部原因；若其中一个被撤去，另一个仍可能产生该效果。全部原因的判准是：在该原因被设定、其他条件全部排除时，效果仍可由它产生（*omni alio circumscripto*）。该区分与现有priority-relations Skill中的全部原因/部分原因审查相邻，但该二手引文标为qq.3–4，q.3又属于附加争辩问题，尚不能将这段论证独占归给核心q.4。故仅作组内补充证据，不宣称q.4已完成逐问审计。
+三问已完成整问方法筛查，并分别补入priority-relations或relation-ontology-audit Skill；各问的具体方法与边界见第63、64、67节。**必须保留两套编号**：SCTA按Reportatio问次标记q.4、q.9、q.11；1495年里昂版印刷标题分别为V、XI、XIII。不能仅凭里昂版印刷序号引用而误认批判版问次。
 
-q.9的文本传统线索现已得到旧版文本补充：Boehner指出，手稿H在q.9中省略从“*Quia omnis respectus subiecti potest manere*”至“*quia sicut tu arguis de affirmationibus*”的一段，手稿M则常在奥卡姆答复前补入异议摘要；他推测部分缺文可能是司各脱的论证，但未将此作为最终解释。本轮又在1495年里昂版数字文本中定位到 *Questio IX*，题旨涉及主体与所接受形式之间的关系能否在没有运动时持续；OCR还显示其讨论变化、运动、持存事物及相关关系是否要求额外实体。该文本与Boehner所引缺文起句相合，故作为q.9的重要旧版见证。其方法方向已暂定并入relation-ontology-audit Skill，但OCR质量较差，OTh V批判版页码和文本边界仍待核；不能把旧版OCR每一细节都归为奥卡姆的准确原文。
+q.4中“全部原因”的严格判准另有Perini-Santos对OTh V, p.63, ll.19–21的精确二手定位；Vaughan对qq.3–4, OTh V, p.64, ll.1–6的引文明确跨问次，不能将其独占归给q.4。q.11的天使时间论证另由Richard Cross定位至OTh V, pp.234、236。上述批判版页码提供二手互证，但本轮尚未取得OTh V扫描页并逐行校勘。
 
-q.11的局部内容现有两组不同层次的证据。Boehner引录q.11 C、E：“*mensura aliquando immo ut saepius est imperfectior mensurato*”，并说明若测量者只在灵魂中具有客观存在，它就是理性存在，完善性低于现实存在者。另Richard Cross将q.11关于天使持续时间的论证精确定位至OTh V, pp.234、236：p.234论证天使持续由时间测量，p.236明确否认aevum作为天使持续的独立度量。两组内容均已补入priority-relations Skill，但Cross仍属二手转引，且未逐段核验q.11全文，故q.11仍未结案。
+**文本状态：**SCTA转录文件标为draft，唯一见证为Lyon 1495；本轮取得的是可读拉丁转录，不是批判版校勘本，也没有对里昂版扫描页逐字复核。按本项目轻量实用标准，三问的思想主题、核心论证和可提炼方法已足以完成当前方法筛查；但不得把“整问方法筛查完成”表述为“批判版校勘完成”。
 
-本轮已取得q.4的精确二手页行定位（OTh V, p.63, ll.19–21），并取得q.9的1495年旧版OCR文本和q.11的精确二手页码（OTh V, pp.234、236）；但仍未取得可逐段核对的OTh V完整批判版扫描/OCR全文。Internet Archive馆藏记录标注access-restricted，当前无法直接读取该卷完整OCR。后续只在有可执行新来源时继续核对，不根据卷次邻近关系猜测主题，也不把跨标引文强行归给单一问次。
+Boehner早期手稿研究所列Book II qq.21–24与1981年OTh V问次安排仍需单独映射，不能直接计为OTh V遗漏问次。q.3与q.8依据文本传统不纳入原始Reportatio核心。第二卷其余已筛查问次及其证据范围见前文索引。
 
-处置：将q.4、q.9、q.11保留为第二卷未完成范围；q.6已依据OTh V pp.88–89及拉丁引文并入intuitive-abstract-cognition Skill；q.8已依据手稿传统排除出原始Reportatio核心。旧清单qq.21–24暂不作为明确缺失范围，须先与1981年批判版及OTh VI跨卷迁移记录完成对应。后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
-
-来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6；Internet Archive, OTh V (1981), item venerabilisincep0005will（馆藏记录标注access-restricted）。
-
-### 旧版Reportatio IV, q.4N与q.5：不可分辨者同一性原则的必然性受到质疑（批判版位置需校准）
-
-Peter Geach在“Primitive Thisness and Primitive Identity”（*The Journal of Philosophy* 76/1, 1979, p.14, n.17）指出，奥卡姆否认“不可分辨者同一性”是必然真理，所引出处为里昂1494–1496年《Opera Plurima》中的Reportatio IV, q.4N与q.5。该线索提示：不能仅凭两个个体在全部可述性质上不可分辨，就把数值同一性当作必然结论；还需区分性质不可分辨、空间/时间位置与个体数值同一。
-
-但该引文使用里昂旧版编号，不能直接对应为OTh VII的q.4、q.5。OTh VI序论所列阿维尼翁审查条目对照表显示，旧版IV, q.4N被定位到批判版OTh VII, q.6；旧版q.5的对应标记涉及q.7（具体异文标识尚须回看该表和旧版版面确认）。因此，这条线索应回到已审计的OTh VII q.6以及待核的q.7，而不能留在q.4–5名下。
-
-方法处置：暂作为q.6/q.7的旧版文本线索，不新增Skill，也不直接并入现有个体化Skill。需进一步核对Geach所引旧版段落与OTh VII q.6–7的对应内容，确认奥卡姆究竟否认何种形式的不可分辨者同一性，以及论证是否涉及空间/时间区分或圣体中的实体/部分关系。
-
-来源：Peter Geach, “Primitive Thisness and Primitive Identity,” *The Journal of Philosophy* 76/1 (1979), p.14, n.17；OTh VI (1982), *Introductio*, pp.13*–14*的审查条目对照表；旧版：*Opera Plurima* (Lyon, 1494–1496), Reportatio IV, q.4N and q.5。
+来源：
+- SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, qq.4, 9, 11，资源分别为 *wo8uy7-d1e1942*、*wo8uy7-d1e2003*、*wo8uy7-d1e2028*，witness Lyon 1495。
+- Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–6。
+- Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” *A Companion to Angels in Medieval Philosophy* (Brill, 2012), pp.117–147。
+- Ernesto Perini-Santos对OTh V, p.63, ll.19–21的二手定位；Nicolás Vaughan对OTh V, p.64, ll.1–6的跨标引文。
 
 ## 61. OTh V Reportatio II, q.6：天使作为他者认知与意愿的部分原因
 
