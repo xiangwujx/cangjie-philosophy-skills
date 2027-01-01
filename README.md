@@ -241,7 +241,7 @@
 | 233 | 马丁·海德格尔《形而上学导论》 | 8 张 | `books/p211-xing-er-shang-xue-dao/` |
 | 234 | 马丁·海德格尔《林中路》 | 7 张 | `books/p212-lin-zhong-lu/` |
 | 235 | 马克·贝道、卡罗尔·克莱兰《The Nature of Life》 | 3 张 | `books/p213-thenatureoflife/` |
-| 236 | 马克斯·舍勒《宇宙中的人类位置》 | 17 张 | `books/p214-yu-zhou-zhong-de-ren-lei/` |
+| 236 | 马克斯·舍勒《宇宙中的人类位置》 | 8 张 | `books/p214-yu-zhou-zhong-de-ren-lei/` |
 | 237 | 马可·奥勒留《沉思录》 | 18 张 | `books/p215-chen-si-lu/` |
 | 238 | 马尔库斯·图利乌斯·西塞罗《论义务》 | 18 张 | `books/p216-lun-yi-wu/` |
 | 239 | 马尔库斯·图利乌斯·西塞罗《论占卜》 | 16 张 | `books/p217-lun-zhan-bu/` |
