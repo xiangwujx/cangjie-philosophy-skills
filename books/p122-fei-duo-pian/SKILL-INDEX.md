@@ -1,19 +1,28 @@
 # 柏拉图《斐多篇》 · Skill 索引
 
-- 源稿：`柏拉图《斐多篇》LY .md`
+- 源稿：`柏拉图《斐多篇》LY .md`（本轮未在GitHub本书目录或Library中找到）
+- 底本：John Burnet编校希腊文，Oxford 1900，Stephanus 57a–118a
 - 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-plato-phaedo-four-proofs-audit` | 四个证明，各要什么条件才成立 | 当有人抛出一个「证明」要你接受结论时使用：审计三问——它依赖什么前提、前提是否已知、若去掉某前提结论还成立吗；同一结论的 |
-| 2 | `cangjie-plato-phaedo-second-voyage` | 第二次航行：不直接看，改借「假设」看 | 当直接观察与直觉都靠不住，你仍须下判断时使用：换航法——先立一个最可靠的假设，再检查由它推出的结果是否互相一致；判据是「 |
-| 3 | `cangjie-plato-phaedo-hypothesis-method` | 立住一条假设，再看后果对不对得上 | 当你与人在「根本立场」上无法说服彼此，却仍要推进合作时使用：暂时搁置立场之争，共同选一条假设，只争「由它推出的后果是否成 |
-| 4 | `cangjie-plato-phaedo-opponents-drive` | 真正的推进，来自挑错的人 | 当你主持讨论、写方案、做研究，希望论证变强时使用：请人专门驳难——指定一位「反方」提两条最难回答的问题，逐条回应并改稿； |
-| 5 | `cangjie-plato-phaedo-recollection-test` | 「我们早就知道」：回忆说的用法 | 当你要检验某种知识是天生的还是学来的时使用：做回忆检验——找一个你从未被教过却能判断的例子（相等、整齐、公平），看它是否 |
-| 6 | `cangjie-plato-phaedo-affinity-argument` | 同类故不散：类比要能扛住一问 | 当你用「它和那类东西一样，所以也一样不灭／不坏」来论证时使用：类比体检——两者在哪几点上同类、哪几点不同、不同点是否正好 |
-| 7 | `cangjie-plato-phaedo-life-form-argument` | 它带来生命，就不会接受死亡 | 当你要论证某物「本质上不可能变成相反状态」时使用：查形式——它是否以带来某种性质为规定（火必带热、三必为奇），若是则相反 |
-| 8 | `cangjie-plato-phaedo-philosopher-practice-death` | 哲学是练习死亡：练的是抽离 | 当你被当下的情绪与身体状态牵着走，难以做判断时使用：做抽离练习——把「我现在感到的」与「事情本身如何」分开写两栏，只据第 |
-| 9 | `cangjie-plato-phaedo-purification-separation` | 净化就是分离：把掺进来的东西挑出去 | 当你的判断总被立场、面子、人情、恐惧掺进去时使用：做净化四问——这条判断里掺了什么、掺进来的部分能否单列、去掉后还剩什么 |
-| 10 | `cangjie-plato-phaedo-myth-function` | 论证走到尽头，为什么还要讲故事 | 当事实与推理已用尽，而人仍需要一个「为什么值得这样活」的答案时使用：补功能——明确神话／叙事承担的是意义与动员，不是证据 |
-| 11 | `cangjie-plato-phaedo-pleasure-pain-linked` | 快乐与痛苦，常常拴在一根链上 | 当你因一次强烈愉悦而随后失落，或因一次痛苦而得到意外收获时使用：做对偶检查——写下这对感受的两端、它们共用的条件、下一次 |
-| 12 | `cangjie-plato-phaedo-argument-to-action` | 论证的最后一关：你真按它做吗 | 当你把一个道理讲得很透，却在自己身上没落实时使用：做落地验收——把结论转成一个具体的、带时点的动作，并写下「若不照做，说 |
+| 1 | `cangjie-plato-phaedo-four-proofs-audit` | 四种论证的结论范围与依赖审查 | 区分灵魂先存、死后存续与不朽/不灭；不把四种论证当成独立计票。 |
+| 2 | `cangjie-plato-phaedo-second-voyage` | 第二次航行：从自然原因转向logos与假设 | 区分真正原因与必要条件，再以最有力假设推进解释。 |
+| 3 | `cangjie-plato-phaedo-hypothesis-method` | 假设法：检验后果并上溯更高假设 | 从最强假设出发，检查推论一致性；必要时提出更高层假设，不等于寻找谈判共识。 |
+| 4 | `cangjie-plato-phaedo-opponents-drive` | 让强反对意见暴露论证薄弱处 | 记录Simmias与Cebes的反驳及回应；批评者不自动保证理论进步。 |
+| 5 | `cangjie-plato-phaedo-recollection-test` | 回忆论证：以“相等本身”检验先存主张 | 区分感官相等物与相等本身；限定结论为灵魂先存，不当作现代先天知识实验。 |
+| 6 | `cangjie-plato-phaedo-affinity-argument` | 亲缘论证：相似性推论的强度审查 | 比较灵魂与身体的属性，同时检验类比前提和反驳。 |
+| 7 | `cangjie-plato-phaedo-life-form-argument` | 生命形式论证：不朽与不灭分两步 | 检查灵魂带来生命、不接受死亡，以及不朽者不灭的推理。 |
+| 8 | `cangjie-plato-phaedo-philosopher-practice-death` | 哲学家练习死亡：灵魂与身体的哲学区分 | 理解原文的形而上学语境；不得用于自伤、忽视身体安全或拒绝医疗。 |
+| 9 | `cangjie-plato-phaedo-purification-separation` | 净化与分离：区分原义和现代类比 | 区分灵魂净化与现代认知偏差清理，不把身体/情绪一概当作污染。 |
+| 10 | `cangjie-plato-phaedo-myth-function` | 神话的功能：美好风险与伦理想象 | 区分论证与死后世界神话，不把神话叙述当成形式证明。 |
+| 11 | `cangjie-plato-phaedo-pleasure-pain-linked` | 快乐与痛苦：从具体观察到有限结论 | 将脚镣场景作为观察，不从单一经验推出普遍因果律。 |
+| 12 | `cangjie-plato-phaedo-argument-to-action` | 论证与行动：检验原则的一致性 | 检查行动与理由是否一致，同时考虑责任、能力、风险和约束。 |
+
+## 原著核验状态（2027-01-01）
+
+- 已取得Burnet 1900年希腊文完整数字文本（Stephanus 57a–118a）。
+- 12张Skill已完成本轮概念与来源归属修订；重点修正四论证结论范围、第二次航行、假设法、回忆论证、最后论证、哲学练习死亡、净化、神话与行动边界。
+- 项目级协商法、认知清理、行动验收等不冒充柏拉图原著方法。
+- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
