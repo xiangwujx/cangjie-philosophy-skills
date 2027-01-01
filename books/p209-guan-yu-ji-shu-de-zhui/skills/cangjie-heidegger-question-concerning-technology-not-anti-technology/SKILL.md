@@ -1,66 +1,53 @@
 ---
 name: cangjie-heidegger-question-concerning-technology-not-anti-technology
 description: |
-  当一篇批评技术的文字被读成「反对技术」，因而被技术方或实务方直接否掉时使用：定位核——查它的目的是否为「准备自由关系」；判据是「一条误读＋一条原文自述的任务」。适用于理论介绍、批评文章、课堂、政策辩议。不适用于须依既定口径表述的事项（按既定口径）。英文触发： not an anti-technology manifesto.
+  当海德格尔的技术批判被误读为反对一切技术时，使用本文关于“自由关系”的论证定位其立场。目标不是拒绝或崇拜技术，而是使人的存在向技术本质开放，并能在其限制中经验技术；“Gelassenheit”并非本篇德文正文中的术语。
 source_book: 马丁·海德格尔《关于技术的追问》
-source_chapter: 一·1.2（纠偏）；1.4
-tags: [heidegger, reading, cangjie]
-related_skills: [cangjie-heidegger-question-concerning-technology-releasement, cangjie-heidegger-question-concerning-technology-essence-not-technical, cangjie-heidegger-question-concerning-technology-essay-not-book-ht]
+source_chapter: Die Frage nach der Technik, 1954 Vorträge und Aufsätze, pp.9–10, 38–40; compare GA7, pp.5–6, 34–36
+provenance: author_argument
+tags: [heidegger, free-relation, technology, art, cangjie]
+related_skills: [cangjie-heidegger-question-concerning-technology-essence-not-technical, cangjie-heidegger-question-concerning-technology-danger-expels-disclosure]
 ---
 
-# 这不是反技术宣言
+# 自由地关联技术：既不崇拜，也不简单拒绝
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证
 
-解析述纠偏：本篇不是一本技术批判专著，也不是「反技术宣言」，而是一篇哲学论文；其任务是「准备一种与技术的自由关系」，而非给出技术规范或伦理守则（1.2 纠偏；1.4）。
+海德格尔在开篇说明，追问技术是为了准备一种自由关系。当这种关系向技术的本质敞开时，人才能在其限制中经验技术。无论热情肯定技术还是激烈否定技术，只要仍停留在技术性层面，就可能继续受制于技术。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+他尤其警告把技术视为中性工具的态度，因为这种看法会使人对技术本质失明。文章结尾将艺术和诗性解蔽作为与技术本质相关而又根本不同的领域。
 
-## I — 方法论骨架
+## I — 关系骨架
 
-他问的是怎么与技术相处，不是叫你别用。
+拒绝简单肯定／否定 → 追问技术本质 → 识别主导解蔽方式 → 保持对其他显现方式的开放 → 形成自由关系。
 
 ## A1 — 原著中的应用
 
-解析稿把此定位判为首要纠偏（1.2）。
+文章开篇直接提出准备一种自由关系，结尾则说明艺术可能成为与技术本质相近而不同的思考领域。它没有提出“完全退出技术”或“只要正确使用工具即可”的方案。
 
 ## A2 — 触发场景
 
-一句「反技术的玄学」。
+- 技术讨论被压缩为支持或反对两种立场。
+- 使用者认为只要掌握工具，就能完全控制技术后果。
+- 技术依赖已影响人的理解方式，却被视为不可讨论的中性事实。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下这条误读
-2. 引原文任务表述
-3. 写一句准确介绍
-4. 举一处可用之处
-5. 用于讲稿
-6. 复核
+1. 写出当前对技术的肯定或否定立场。
+2. 检查该立场是否仍停留在技术性工具层面。
+3. 追问技术如何规定现实显现。
+4. 识别被技术性理解排挤的其他关系方式。
+5. 说明何种实践有助于保持自由关系，而不是简单增加控制。
 
-**预期产出**：误读、任务、介绍、用处、讲稿、复核。
-
-**判停条件**：须依既定口径表述的事项，按既定口径。
+**预期产出**：既有立场、技术本质问题、主导解蔽、被排挤的可能及自由关系的条件。
 
 ## B — 边界
 
-强调非反技术会弱化批判：解析要求并写；故本卡要求（1.2）。
+- 本篇不是反技术宣言，也不是技术乐观主义宣言。
+- “自由关系”不能简单等同于“用而不执”或“控制好使用时间”。
+- **Gelassenheit（泰然任之）未在本篇德文正文中出现**；不可将其作为本文直接术语。
+- 不把海德格尔的思考替换成一套个人数字戒断或设备管理练习。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 1.2 的转述。
-- 须一条误读。
-- 须一条原文自述的任务。
-
-## 相关 Skills
-
-- `cangjie-heidegger-question-concerning-technology-releasement`
-- `cangjie-heidegger-question-concerning-technology-essence-not-technical`
-- `cangjie-heidegger-question-concerning-technology-essay-not-book-ht`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《关于技术的追问》（解析稿：马丁·海德格尔《关于技术的追问》LY.md）
-- **蒸馏日期**：2026-12-23。
+每次解释都要回到“自由关系如何向技术本质开放”，不能只给出支持或反对技术的立场标签。
