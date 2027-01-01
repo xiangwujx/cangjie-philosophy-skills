@@ -1,9 +1,9 @@
 ---
 name: cangjie-taylor-sources-of-the-self-identity-as-orientation
 description: |
-  当一个人（或一个单位）陷入身份困惑、说不出自己是谁时使用：定向诊断——问「你在朝什么好、离开什么坏」，答不出即定向丧失；判据是「一处朝向＋一处背离」。适用于职业迷茫、单位定位、组织转型、青年成长。不适用于须按法定身份填表的场合（按法定）。英文触发： identity is orientation in moral space.
+  当一个人（或一个单位）需要澄清身份定位、价值承诺或决策依据时使用：道德空间定向——梳理哪些善、价值和承诺构成判断视野，并检查它们如何指导选择。判据是「核心承诺＋价值视野＋具体决策联系」。适用于职业迷茫、单位定位、组织转型、青年成长。不适用于须按法定身份填表的场合（按法定）。英文触发： identity is orientation in moral space.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F3；2 立论二
+source_chapter: 第二章 The Self in Moral Space, pp.27–30（学术研究引文定位；原著正文待直接核验）
 tags: [taylor, identity, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangjie-taylor-sources-of-the-self-narrative-identity, cangjie-taylor-sources-of-the-self-strong-evaluation-map]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-认同即定向：我是谁的问题本质是「我在道德空间中朝向何处」的问题，失去定向即失去自我（3 F3；2 立论二）。
+身份与道德空间中的定向密切相关：一个人通过其承诺和认同所构成的视野，判断何者有价值、何者值得做，以及自己赞成或反对什么。学术研究将该论证定位于第二章“The Self in Moral Space”，尤其pp.27–30；本轮尚未取得该章合法原文直接核对。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把「认同＝道德空间定向」判为八框架之三，并强调定向总以叙事形式被把握（3 F3）。
+二手学术研究引述Taylor（1989, pp.27–30），确认身份与道德空间定向的关系。这里的“定向”指价值视野与承诺结构，不应缩减为短期目标或简单的“朝好离坏”问答。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## B — 边界
 
-定向会变：解析稿所述为构成性关系；故本卡允许定期重写（3 F3）。
+身份定向具有历史性，也可能经反思而修订。不能仅凭一个人暂时说不清目标，就诊断其身份丧失；应考察其承诺、价值视野和实际判断之间的关系。
 
 ### 使用纪律
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）；第二章pp.27–30目前由学术二手文献定位，尚待合法原文直接核验
 - **蒸馏日期**：2026-12-23。
