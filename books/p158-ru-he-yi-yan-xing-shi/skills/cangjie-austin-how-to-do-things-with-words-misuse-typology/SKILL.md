@@ -1,66 +1,50 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-misuse-typology
 description: |
-  当一个决定或仪式出了岔子，需要分清是「程序没走对」「程序内不真诚」还是「说了不算数」时使用：三类归因——按误用／误行／滥用三格定性；判据是「三格判定＋一条对应处置」。适用于会议纠正、任职程序、承诺追责、仪式复盘。不适用于须依规作出纪律处分的正式程序（按条规）。英文触发： misuse, abuse, or misfire?
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅴ—Ⅶ讲（不当类型学）
-tags: [austin, diagnosis, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-saying-is-doing, cangjie-austin-how-to-do-things-with-words-explicit-formula]
----
+  当施为行为失败时使用：先区分失误（misfire）与滥用（abuse），再区分错误援引程序、错误执行程序和不真诚等子类。判据是“程序是否成立/正确完整＋参与者是否真诚”。适用于言语行为分析。
+source_book: J. L. Austin《如何以言行事》
+source_chapter: "讲演二至四"
+provenance: author-concept
+tags: [austin, misfire, abuse, felicity, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-explicit-formula, cangjie-austin-how-to-do-things-with-words-saying-is-doing]
 
-# 误用、误行、滥用：三种砸法不一样
+# 施为失败：失误与滥用两大类
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列不当的三型：误用（无此程序／环境不当／主体不合格）、误行（程序缺陷／程序内不真诚）、滥用（空洞承诺、虚情假意）（第Ⅴ—Ⅶ讲）。
+Austin区分两种主要失败：misfire（失误）和abuse（滥用）。失误意味着行为未能有效完成，通常涉及A类或B类条件；其中包括misinvocation（错误援引程序）和misexecution（错误执行程序）。滥用则是行为形式上实施了，但参与者不真诚或没有按要求行事，涉及Γ类条件。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先判断程序是否成立、是否正确完整执行，再判断参与者是否真诚。
 
-同样是砸了，砸法不同，补法也不同。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把三型判为不当类型学的骨架（第Ⅴ—Ⅶ讲）。
+错误的命名、无权宣布、程序执行不完整属于失误；不真诚的承诺、没有打算履行的承诺属于滥用。
 
 ## A2 — 触发场景
 
-出了岔子一律「再走一遍」。
+某人说“我承诺了”，但后续争议不清楚究竟是程序无效，还是承诺者不真诚。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下出岔的事
-2. 按三型各写一句可能
-3. 标最贴近的一型
-4. 按该型定补救
-5. 执行补救
-6. 记录是否解决
+1. 判断是否存在被接受的惯例程序。
+2. 检查人员和情境是否适当。
+3. 检查程序是否正确执行。
+4. 检查程序是否完整执行。
+5. 若程序有效，再检查必要的思想、感情和意图。
+6. 将失败归入失误或滥用，并说明具体子类。
 
-**预期产出**：事、三型、判定、补救、执行、记录。
-
-**判停条件**：须依规作出纪律处分的正式程序，按条规。
+**预期产出**：失败类型、条件编号、行为是否完成及其原因。
 
 ## B — 边界
 
-三型界限并非截然：解析提示属分析工具；故本卡要求标判定理由（第Ⅶ讲）。
+- 失误与滥用不是三个并列类别；misinvocation和misexecution属于失误的子类。
+- 不真诚不等于程序必然无效；应区分行为是否成立与参与者是否真诚。
+- 本卡是Austin对施为失败的分析，不直接替代法律效力判断。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第Ⅴ—Ⅶ讲 的转述。
-- 须三格判定。
-- 须一条对应处置。
+*How to Do Things with Words*, Lectures II–IV.
 
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-felicity-conditions`
-- `cangjie-austin-how-to-do-things-with-words-saying-is-doing`
-- `cangjie-austin-how-to-do-things-with-words-explicit-formula`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
