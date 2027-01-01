@@ -1,6 +1,6 @@
 # 牟宗三《心体与性体》 · Skill 索引
 
-- 源稿：`牟宗三《心体与性体》.md`
+- 原始中文解析稿：`牟宗三《心体与性体》.md`（本轮未找到）
 - 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
@@ -17,3 +17,11 @@
 | 10 | `cangjie-mou-zongsan-xinti-xingti-two-layer-ontology` | 两层存有：执与无执怎么分 | 当你要区分「被建构出来的现象」与「不依建构的实相」时使用：两层定位——问该对象是否依主体执取而成、去掉执取后还剩什么；判 |
 | 11 | `cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt` | 读完之后：采纳、修正、存疑、拒绝 | 当你读完一本重要著作或一套理论，却发现「很有道理但用不上」时使用：四栏落账——各写一条采纳、修正、存疑、拒绝，并写明理由 |
 | 12 | `cangjie-mou-zongsan-xinti-xingti-scope-declare` | 没读到原书，就别说作者如此主张 | 当你依据二手文献、目录、选介写一份解析或讲义时使用：限度声明——写明据哪些材料、哪些为转引、哪些待核实；判据是「三层材料 |
+
+
+## 来源层级（2027-01-01）
+
+- 作者理论/比较框架：three-lineages、activity-ontology、moral-metaphysics、autonomy-heteronomy、panjiao-method。
+- 项目级工具：one-root-two-roots、zhu-biezi、wenxian-guishu、strongest-version-first、adopt-modify-doubt、scope-declare。
+- 跨著作理论延伸：two-layer-ontology（后期《现象与物自身》《佛性与般若》等）。
+- 详细版本、页码锚点与边界见[SOURCE-ACCESS.md](SOURCE-ACCESS.md)和[审计记录](audits/12-skill-source-attribution-audit.md)。
