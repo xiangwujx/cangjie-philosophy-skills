@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-primary-secondary
 description: |
-  当一场争论把「客观上就是这样」与「我们感受到这样」混为一谈时使用：性质分辨——把对象自身的性质与依赖感知的性质分开；判据是「两类各一条＋一处混同」。适用于质量评价、感受反馈、审美讨论、纠纷调解。不适用于须依计量标准出具检测结论的事项（按标准）。英文触发： primary and secondary qualities.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第二卷 第八章
-tags: [locke, concept, cangjie]
-related_skills: [cangjie-locke-essay-concerning-human-understanding-simple-complex, cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-words-and-ideas]
----
+  当把对象自身的性质与对象引起的感受混为一谈时使用。依据洛克第二卷第八章：第一性质属于物体本身，第二性质是物体凭借第一性质产生感觉观念的能力。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book II, Chapter VIII"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, qualities, perception, epistemology]
+related_skills: [cangjie-locke-essay-concerning-human-understanding-simple-complex, cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge]
+# 区分对象的原初性质与感知效力
 
-# 东西的属性，有两种不一样
+## R — 原著依据
+洛克区分第一性质与第二性质。第一性质如坚实性、广延、形状、运动和数量，不可从物体中分离；第二性质如颜色、声音、味道，并非以相同方式存在于对象中的感觉，而是物体凭借其不可感知部分的体积、形状、组织和运动，在我们身上产生相应观念的能力。洛克还讨论第三类性质，即物体改变其他物体状态的能力。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析某个属性时，区分物体本身的构成性质、物体引起感受的能力，以及物体对其他物体产生变化的能力；不要把感受观念直接当成对象内部与之相同的性质。
 
-解析述本书的著名区分：第一性质（广延、形状、运动）与第二性质（色、声、味）——后者依赖感知者（第二卷 第八章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-「它就是这样」和「我觉得它是这样」要分开。
-
-## A1 — 原著中的应用
-
-解析稿把两性质之分判为第二卷的关键区分（第二卷）。
+## A1 — 原著中的论证
+洛克以颜色、声音和味道说明第二性质：它们作为观念存在于感知者心中，其对象基础是物体微粒的第一性质及其作用能力。第二性质并非虚假，而是对象真实具有的致感能力。
 
 ## A2 — 触发场景
+评估者把“看起来很亮”“听起来刺耳”等感受直接当成对象的独立客观属性，或反过来认为第二性质完全不真实。
 
-把个人感受当成客观指标。
+## E — 执行步骤
+1. 写明正在讨论的属性。
+2. 判断它是否属于物体不可分离的第一性质。
+3. 若涉及颜色、声音、味道等，分析其致感能力及感知条件。
+4. 检查该性质是否是物体改变其他物体的能力。
+5. 区分对象的性质、对象的能力和主体实际获得的观念。
+6. 根据区分重述判断。
 
-## E — 可执行步骤
-
-1. 写下争议的属性
-2. 类一：不依赖感知的性质
-3. 类二：依赖感知的性质
-4. 标混同处
-5. 分别给出判断
-6. 按此改一次评议
-
-**预期产出**：属性、两类、混同、两判、改评议。
-
-**判停条件**：须依计量标准出具检测结论的事项，按标准。
+**预期产出**：属性分类、对象基础、致感能力、感知观念及修正结论。
 
 ## B — 边界
+- 第二性质不是“纯主观幻觉”；洛克把它们解释为对象真实具有的能力。
+- 第一性质也不是说我们能直接认识物体微观结构的全部真实状态。
+- 不能把这一分类直接等同于现代物理学对主客观性质的完整划分。
 
-此区分现代亦有争议：解析只作框架；故本卡要求标依据（第二卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二卷第八章 的转述。
-- 须两类各一条。
-- 须一处混同。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-simple-complex`
-- `cangjie-locke-essay-concerning-human-understanding-substance-unknown`
-- `cangjie-locke-essay-concerning-human-understanding-words-and-ideas`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapter VIII.
