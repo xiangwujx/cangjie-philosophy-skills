@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-slide-of-reading
 description: |
-  当你（或团队）学一套成功模板时只看其工整、不看它在别处如何变形时使用：回读法——先读正版，再读其失败或悔过记录，然后回读正版找滑移点；判据是「一处滑移＋一句修正」。适用于经验学习、制度借鉴、案例教学、理论研读。不适用于须快速套用的操作手册（按手册）。英文触发： re-read after the confession.
+  当比较同一作者不同时期的理论文本，想判断思想转变、延续或内在张力时使用：跨文本回读——分别复原两部作品的时间、问题和论证，再逐项比较核心概念；判据是“一个连续点＋一个变化点＋各自文本证据”。适用于思想史与跨作品研究。英文触发： compare across the author's works.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 项目级跨文本回读工具；结合P145《作为忏悔道的哲学》与P146目标论文
 tags: [tanabe, reading, cangjie]
