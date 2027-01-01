@@ -3,7 +3,7 @@ name: cangjie-tanabe-logic-of-species-three-moves
 description: |
   当你分析一套「个体—群体—普遍」的论述（政策、宣传、学术、商业叙事），需要快速看清它的构造时使用：三招拆解——查它用了几阶、把什么当中介、是否把关系当层级；判据是「三招各一条＋一处问题」。适用于材料审读、理论批评、文案评估、课程讲授。不适用于须依文本原意作法律解释的场合（按解释规则）。英文触发： three moves to dissect a discourse.
 source_book: 田边元《种的逻辑的世界图式》
-source_chapter: 一 第 4 层；二 全节
+source_chapter: 项目级结构分析综合；参照「種の論理と世界図式」第1–2节
 tags: [tanabe, method, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-logic-read-with-politics, cangjie-tanabe-logic-of-species-practice-as-medium]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## R — 原文 / 原著方法论资源
 
-本书三招：以阶次代实体、以媒介代直观、以辩证代分类；三招皆有解释力，也皆可为「以群体吞个体」提供形式上的正当性（一 第 4 层）。
+“以阶次代实体、以媒介代直观、以辩证代分类”是旧解析稿对原著的项目级压缩，不是田边在目标论文中明示的三条方法。可将其作为阅读提示，但须回到原文检查概念、推论与政治含义。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把三招判为第 4 层须掌握的方法（第 4 层）。
+本卡是项目级分析框架；不得将“三招”称为田边原著的固定方法或原文结构。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## E — 可执行步骤
 
-1. 取一段论述
-2. 查阶次（几层、各是什么）
-3. 查中介（把什么当必经环节）
-4. 查是否把循环写成层级
-5. 写一处由此产生的问题
-6. 改写一句更准的表述
+1. 取一段关于个、种、类或世界图式的论述
+2. 重建其概念区分与推论关系
+3. 标出直接态、否定契机与媒介环节
+4. 检查是否把相互媒介误写成线性层级
+5. 另行检查该结构承载的社会与政治规范判断
+6. 写出文本支持的结论及仍属解释的部分
 
 **预期产出**：论述、阶次、中介、层级错置、问题、改述。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## B — 边界
 
-三招也可害人：解析明示其可提供形式正当性；故本卡要求写出问题（第 4 层）。
+三招是项目级压缩模型；分析原著时应以其实际论证顺序为准，不能先套框架再把文本削成三招。
 
 ### 使用纪律
 
