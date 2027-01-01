@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-jtb-not-enough
 description: |
   当你要认定某人「确实知道」一件事，却只凭「他说得对且他有理由」时使用：葛梯尔式复核——查这个理由是偶然撞上的还是真把它托住的；判据是「一处真＋一处理由＋一次偶然性检验」。适用于事实核查、责任认定、调研结论、纠纷调解。不适用于须依证据规则认定事实的司法程序（按证据规则）。英文触发： justified true belief may still fail.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 三问 第一问；二 可核验章节 第 1—3 章
+source_chapter: Ch.2–3: Traditional Analysis and Modifying the Traditional Analysis; Gettier 1963
+provenance: author_exposition_of_jtb_and_gettier_problem_plus_project_level_accidental_truth_check
 tags: [feldman, knowledge, cangjie]
 related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epistemology-well-foundedness, cangjie-feldman-epistemology-standard-view]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## R — 原文 / 原著方法论资源
 
-葛梯尔 1963 年以两个反例表明「得到辩护的真信念」不必然是知识，使知识分析成为问题域（一 时代背景；第 1—2 章）。
+第二章讨论传统的有理由真信念分析，第三章讨论其反例与修正。Gettier反例由Edmund Gettier于1963年提出；Feldman在教材中加以分析。本卡的“偶然性检验”是项目级应用，不是Feldman原创方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## A1 — 原著中的应用
 
-解析稿把葛梯尔挑战判为全书第一组问题（第 1—3 章）。
+第三章通过Gettier式案例检验传统知识分析；本卡将其迁移为事实判断的偶然性复核。
 
 ## A2 — 触发场景
 
