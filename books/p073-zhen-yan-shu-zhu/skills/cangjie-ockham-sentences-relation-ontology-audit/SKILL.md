@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -41,6 +41,27 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
+
+### 补充：神学关系名称不能自动推出理智关系实体或关系实体（Ordinatio I, d.15 q.1、d.18 q.1）
+
+**d.15 q.1：*mittere* 与 *mitti* 的语义不对称。** 奥卡姆讨论“每一位格是否都能派遣与被派遣”。他拒绝把 *mittere*、*mitti* 解释为由名称本身引入的理智关系（*respectus rationis*）。其定义将派遣表达分解为：一位格由另一位格真实产生，并通过在理性受造物中的新存在方式显明；“被派遣”与“派遣”所 connoted 的生产关系及显明条件并不对称。*mitti* 表示某位格由另一位格产生，并在理性受造物中以某种确定方式显明；*mittere* 则表示已产生的位格通过其在理性受造物中的新存在而显明。不能因为两个动词在语法上构成相对表达，就推断它们必然引入一对完全对称的真实关系实体或理智关系实体。
+
+**d.18 q.1：*donum* 的两种含义与“属性”的两种判准。** 奥卡姆区分：
+1. *donum* 作为由爱所产生、呈现所爱对象相似性的产物；在三位一体论证中，圣灵可以按此意义被说成父与子彼此相赠的礼物。
+2. *donum* 作为自由授予某人、转入其占有或支配的对象；按此意义，圣灵被赐予理性受造物，而不是被自由赐予父或子。
+
+他进一步区分“属性”作为一项真实地、独有地属于某位格的东西，与“属性”作为仅能真实地谓述于某位格的名称或谓词。某谓词即使只适用于圣灵，也不因此就是构成圣灵位格的内在真实项。奥卡姆还否认“赐予”这一名称必然表示上帝与受造物之间的真实关系或理智关系；表达可以依赖受造物中发生的效果与既定语用方式，而不因此在上帝一侧增加一个关系实体。
+
+**执行步骤：**
+1. 先列出关系词/相对词的不同含义，区分产生、显明、赠予、占有等不同语义，不从词形推断关系结构。
+2. 检查该词是否表示真实生产关系、受造物中的效果，还是仅表示某种谓述或表达方式。
+3. 对相对动词分别定义主项与宾项，不能因语法相对就假定其所表示的关系完全对称。
+4. 区分“唯一可谓述的属性”与“真实且内在的构成属性”；只有后者才可能承担本体构成角色。
+5. 当神学名称指向上帝与受造物时，分别检验受造物一侧是否发生真实效果、上帝一侧是否存在真实关系；不能由名称的相对形式直接推出上帝一侧有关系实体。
+
+**边界：**d.15与d.18的论证受三位一体及圣灵派遣/赐予教义约束。此处可提炼的是语义层级、关系项与谓述属性的区分；不能把其神学结论直接推广为所有关系都是非真实的，也不能据此否认受造物之间确实存在的真实关系。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.15 q.1, resource *wo8uy7-d1e984*, Lyon 1495, pp.185v–186r；d.18 q.1, resource *wo8uy7-d1e1124*, Lyon 1495, pp.200v–201v。
 
 ### 补充：矛盾谓词的先后真值变化，不必自动推出新增实体
 
