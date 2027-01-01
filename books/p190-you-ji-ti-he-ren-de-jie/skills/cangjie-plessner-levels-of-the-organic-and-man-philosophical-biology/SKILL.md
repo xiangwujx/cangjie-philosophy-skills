@@ -5,7 +5,7 @@ description: |
 source_book: 赫尔穆特·普列斯纳《有机体和人的阶段》
 source_chapter: 类型判定；第一章（Ziel und Gegenstand）
 tags: [plessner, method, cangjie]
-related_skills: [cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder, cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin, cangjie-plessner-levels-of-the-organic-and-man-not-life-philosophy]
+related_skills: [cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder, cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin, cangjie-plessner-levels-of-the-organic-and-man-three-anthropological-laws]
 ---
 
 # 先问「活着是什么意思」，再谈方法
@@ -55,7 +55,7 @@ related_skills: [cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder
 
 - `cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder`
 - `cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin`
-- `cangjie-plessner-levels-of-the-organic-and-man-not-life-philosophy`
+- `cangjie-plessner-levels-of-the-organic-and-man-three-anthropological-laws`
 
 ## 审计信息
 
