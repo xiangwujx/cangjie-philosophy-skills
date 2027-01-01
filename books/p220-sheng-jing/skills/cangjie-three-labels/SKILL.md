@@ -2,17 +2,17 @@
 name: cangjie-three-labels
 description: |
   当整理宗教文本材料时使用：三步——把陈述分为〔文本〕（文本说了什么）、【推断】（据材料重建）、〔史实〕（可由外部史料佐证），逐句加帽、最后不让推断冒充文本；判据是「三类列举一句＋逐句加帽一句＋不冒充一句」。不适用于纯引文汇编。英文触发：three kinds of statements.
-source_book: 《圣经》
-source_chapter: 0 审查立场
+source_book: 仓颉项目级工具（P220《圣经》研究协议）
+source_chapter: 证据分层
 tags: [bible, method, honesty, cangjie]
-related_skills: [cangjie-bracket-metaphysics, cangjie-sy-wy-double]
+related_skills: []
 ---
 
 # 三类陈述：文本说了、我推断、史料可证
 
 ## R — 原文 / 原著方法论资源
 
-解析稿据合规说明指出：文中区分三类陈述——〔文本〕文本说了什么；【推断】分析者据材料重建；〔史实〕可由外部史料佐证的年代与事件（0 节·审查立场）。
+仓颉项目研究协议规定：分析时区分三类陈述——〔文本〕文本说了什么；【推断】分析者据材料重建；〔史实〕可由外部史料佐证的年代与事件（0 节·审查立场）。
 
 — 以上为解析稿对应章节的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-bracket-metaphysics, cangjie-sy-wy-double]
 
 ## A1 — 原著中的应用
 
-解析稿明列三类陈述的定义（0 节）。
+项目研究协议明列三类陈述的定义。
 
 ## A2 — 触发场景
 
