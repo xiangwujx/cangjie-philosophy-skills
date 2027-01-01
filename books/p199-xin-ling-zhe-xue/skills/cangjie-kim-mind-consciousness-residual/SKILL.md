@@ -2,7 +2,7 @@
 name: cangjie-kim-mind-consciousness-residual
 description: 当物理或功能解释已说明信息处理、行为和因果机制，却仍未解释主观体验时使用；明确已解释内容与现象意识残余问题。
 source_book: Jaegwon Kim, Philosophy of Mind (2011)
-source_chapter: Chapters 8–9, What Is Consciousness?; Consciousness and the Mind-Body Problem
+source_chapter: Chapters 9–10, What Is Consciousness?; Consciousness and the Mind-Body Problem
 source_edition: 3rd edition, Westview Press, 2011
 provenance: author-argument
 tags: [kim, consciousness, qualia, explanatory-gap]
