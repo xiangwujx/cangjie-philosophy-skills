@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue
 description: |
   当你必须评价一次道歉、一次自我清算是否真诚彻底，而各方结论相反时使用：两造并列——把「变相维护」与「罕见自批」两种读法的证据各列三条；判据是「两造证据＋一句存疑表态」。适用于舆情研判、历史评价、干部考察、公共事件复盘。不适用于须依纪法作出定性结论的审查处理（按纪法）。英文触发： hold both readings.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 合规说明 四；基本原则 一
+source_chapter: 二手研究比较工具；非田边原著章节
 tags: [tanabe, judgement, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession, cangjie-tanabe-philosophy-as-metanoetics-absolute-critique, cangjie-tanabe-philosophy-as-metanoetics-war-responsibility]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## R — 原文 / 原著方法论资源
 
-围绕本书忏悔是否彻底存在两造对立评价：中文早期研究认为其变相维护旧哲学，日文与英语研究多视为罕见的自我批判之作；解析并列两造，不作立场宣示（合规说明 四）。
+本卡处理的是对田边战后思想转变的二手研究分歧，不是作者原著方法。可检验的比较维度包括：懺悔道是否构成对前期自力哲学的根本断裂；它与此前种的逻辑、国家哲学之间是批判、延续还是重构。不能未经逐项查证就按中文研究与日英研究划分阵营。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## A1 — 原著中的应用
 
-解析稿把两造并列判为合规要求（合规说明 四）。
+本卡依据二手研究比较的需要；应分别列出具体作者、文本和证据，不把概括性学界标签当作事实。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明、基本原则 的转述。
+- 本卡是二手研究比较工具，不属于田边原著方法；每种解释须标明具体研究来源。
 - 须两造证据。
 - 须一句存疑表态。
 
