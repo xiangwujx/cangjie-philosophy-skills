@@ -1003,3 +1003,25 @@ Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁
 方法处置：不纳入P073原始Reportatio核心Skill，不把它当作第二卷q.8的核心问次。若未来研究神圣能力与世界永恒性，可作为奥卡姆名下的附加文本另行研究；须明确区分“作者归属可信”与“属于原始课堂报告”这两个不同判断。
 
 来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–5；其引述里昂版Reportatio II, q.8及手稿异文。
+
+
+## 63. OTh V Reportatio II, q.11：天使持续时间的度量（新增二手定位，仍未逐问结案）
+
+本轮取得Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” 收入Tobias Hoffmann编 *A Companion to Angels in Medieval Philosophy*（Brill, 2012）, pp.117–147。该章在讨论中明确引用奥卡姆 *Reportatio* II, q.11，并给出批判版定位：
+
+- OTh V, p.234：注76引用q.11；
+- OTh V, p.236：注77引用q.11；
+- Cross转引奥卡姆的结论：“Speaking of the measure of duration, I say that angels are measured by time and not by the aevum, because the aevum is nothing.”
+- Cross据此将奥卡姆的主张解释为关于天使时间的物理/运动度量问题，而非关于不变实体如何持续存在的纯形而上学问题。
+
+Cross同时说明，中世纪通常把aevum视为天使持续时间的度量，并认为天使由于认知、意志活动的先后及其在物理世界中的运动，也在某些方面受时间支配。奥卡姆的处理拒绝把aevum当作独立的持续时间度量，并把天使的持续时间归入时间度量。这里必须区分“实体如何持续存在”与“其活动或运动如何被计量”，不能将两种问题混成一个。
+
+**方法处置：** q.11与现有priority-relations Skill中的“先后关系、持续时间与测量关系”有直接关联，继续并入现有Skill，不另建卡。可补充的操作纪律是：先确认被测对象究竟是实体持续、活动次序还是运动过程，再识别所采用的度量概念；不得因传统上给某类实体配置了专门度量名称，就未经论证地把该名称实体化或视为独立时间流。
+
+**证据边界：** Cross的章节提供了明确问次、批判版页码及作者主张的引文，但它仍是二手研究者的引用与解释。本轮未直接取得OTh V q.11的完整拉丁原文扫描，也未逐段核对该问全部论证。因此，q.11从“仅有零散引文”推进到“问次、主题及关键结论已有可靠二手定位”，但仍不能标记为逐问审计完成。不得将Cross的整体解释全部归给奥卡姆。
+
+**q.4与q.9状态复核：** 本轮补充检索未取得足以把跨标qq.3–4的因果引文独立归属于核心q.4的新增证据；q.9仍只有手稿异文及缺文范围线索，尚未建立完整题目、批判版页码与论证链。两问继续保持未完成，不根据相邻问次或相似论题补写结论。
+
+来源：
+- Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” in Tobias Hoffmann (ed.), *A Companion to Angels in Medieval Philosophy* (Leiden and Boston: Brill, 2012), pp.117–147，尤其关于奥卡姆的引文及注76–77。
+- William of Ockham, *Reportatio* II, q.11, ed. Gedeon Gál and Rega Wood, *Opera Theologica* V (1981), pp.232–250；Cross所引定位为pp.234、236。
