@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-care-and-dependency
 description: |
   当制度或家庭把需要照护的人当作「特殊个案」，把照护者当作「顺便帮忙」时使用：依赖重估——把照护与受照护视为人生常态阶段，据此改一项安排；判据是「一处常态认定＋一项改法」。适用于养老、残障服务、基层治理、家庭分工。不适用于须按资格条件核定的救助审批（按政策）。英文触发： dependency is the human norm.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 5 层；结语
+source_chapter: Part III Ch.12 Relational Goods; cross-work extension to Frontiers of Justice and Creating Capabilities
+provenance: cross_work_extension_from_relational_goods_to_dependency_and_care_policy
 tags: [nussbaum, care, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-nussbaum-fragility-of-goodness-analogy-limits]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## R — 原文 / 原著方法论资源
 
-解析提示：脆弱性命题可迁移到残障照护、灾后重建、基层治理等场景，须说明迁移条件并指出类比失效处（一 第 5 层）。
+本书Part III第12章讨论关系性善，为理解依赖和照护的伦理意义提供基础；但“依赖是人类常态”及残障照护制度分析主要属于Nussbaum后期能力方法的延伸。本卡的照护政策步骤是跨著作项目应用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## A1 — 原著中的应用
 
-解析稿把照护场景列为第 5 层迁移的测试场（一 第 5 层）。
+本书讨论关系性善；将其迁移到残障照护、灾后重建和基层治理，需要结合Nussbaum后期能力理论及当地制度证据，不能只凭本书推出具体政策。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-n
 
 ## B — 边界
 
-迁移须标失效处：解析明示类比失效处要写明；故本卡要求指出一处不适用（一 第 5 层）。
+照护政策必须依据当事人的真实需要、法律权利、资源条件和专业评估；古希腊伦理文本不能直接替代现代政策证据。
 
 ### 使用纪律
 
