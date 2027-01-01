@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-invented-not-eternal
 description: |
   当你把某个概念（人格、智力、素质、心理素质）当作自古以来就有的自然对象来测量和争论时使用：概念谱系——查它何时被造出来、解决什么当时的麻烦；判据是「一个年代＋一个当时的用途」。适用于概念史写作、指标设计、干部考核、教育评价。不适用于须依现行标准定义术语的规范性文件（按标准）。英文触发： invented, not discovered.
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 第一节 1.1；前言 核心形态
+source_chapter: Ch.1 The Invention of the Mind
+provenance: author_historical_reconstruction_of_the_modern_mind_concept_plus_project_level_genealogy
 tags: [rorty, genealogy, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions, cangjie-rorty-philosophy-mirror-nature-two-pillars, cangjie-rorty-philosophy-mirror-nature-vocabulary-invention]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ## R — 原文 / 原著方法论资源
 
-「心灵」与「知识论」不是永恒问题，而是十七世纪的意外发明：笛卡尔立心灵为确定性法庭，洛克把知识变为心理过程，康德系统化为框架探寻（前言 核心形态；1.1）。
+第一章追溯现代哲学中“心”作为内在表象场所和知识论基础的历史形成，重点是笛卡尔、洛克、康德的理论构造。它不意味着意识或心理活动本身是虚构，也不能泛化为所有人格、智力或素质概念都是发明。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ## A1 — 原著中的应用
 
-解析稿把镜像谱系判为本书第一部分的论证任务（前言；第 1—3 章）。
+第一章以历史重构分析现代“心”的概念。本卡把这一方法迁移到概念史与指标设计，属于项目应用，须逐一找到概念出现和制度化的证据。
 
 ## A2 — 触发场景
 
