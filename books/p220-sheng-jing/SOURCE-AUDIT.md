@@ -717,3 +717,15 @@
 - **文本边界**：36:32称重新记录原卷全部内容并增加许多类似的话，不能据此断言第二卷与第一卷完全相同，也不能把这段叙事当作《耶利米书》最终文本编纂史的完整实证。马所拉文本与七十士译本在篇章次序和长度上存在差异，本卡以WLC为底本。
 - **原文与研究核对**：WLC《耶利米书》36章 https://www.biblegateway.com/passage/?search=Jeremiah+36&version=CSB%3BWLC%3BGW%3BOJB；NET Bible https://classic.net.bible.org/passage.php?passage=Jer+36%3A1-32；Susan Niditch, “Cutting and Burning a Scroll: Jeremiah 36,” *Social Theory and the Study of Israelite Religion*相关章节 https://www.sbl-site.org/wp-content/uploads/2024/11/Olyan_SocialTheory.pdf；《希伯来圣经导论》 https://www.sbl-site.org/wp-content/uploads/2024/10/IntrotoHebrewBible_FP.pdf。
 - **结论**：新增1张文本方法卡，P220由29张增至30张，项目级工具仍为4张。
+
+
+### 《列王纪上》21:1–16拿伯事件的司法程序俘获风险核验（2027-01-02）
+
+本轮核对 WLC《列王纪上》21:1–16，将其作为 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：耶洗别以王名发出命令，组织禁食和公开集会，安排两名匪徒作证指控拿伯；地方长老执行程序，拿伯被处死后，亚哈取得葡萄园。
+- **方法补充**：除核对证人数量和案件权限外，还要审查指控发起者、命令真伪、证人独立性、被告回应机会、裁判者是否串通，以及裁决后实际受益者。
+- **与《申命记》17章的关系**：申命记17章提供调查、多证人门槛和疑难上送规范；列王纪上21章以叙事展示这些程序形式可能被权力俘获。它补充程序失败模式，不是另一套正向司法程序。
+- **解释边界**：该叙事没有完整记录审判过程的每一步，不能据此断言所有地方官员均参与每项密谋；受益关系是调查线索，不单独构成串谋证据。
+- **原文与研究核对**：WLC《列王纪上》21章 https://www.biblegateway.com/passage/?search=1+Kings+21&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=1Ki+21%3A1-16；Stephen C. Russell, “The Hierarchy of Estates in Land and Naboth’s Vineyard,” *Journal for the Study of the Old Testament* 38.4 (2014), 453–469 https://journals.sagepub.com/doi/full/10.1177/0309089214536489；司法程序失灵研究 https://scripturecentral.org/archive/books/book-chapter/judicial-proceduresinbiblicaltimes。
+- **结论**：不新增Skill，P220维持30张文本方法卡和4张项目级工具；司法证据卡增加程序被权力俘获的风险检查。
