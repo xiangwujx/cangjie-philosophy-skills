@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-death-ontology-critique
 description: |
   当你的分析框架只从「静止、失效、失败」出发，看不见事物如何自己维持时使用：起点审查——问这个框架的样本取自活物还是死物、取自常态还是崩溃；判据是「一处起点判定＋一次换样本重看」。适用于组织诊断、医学思维、教育评价、制度设计。不适用于须依失效模式做安全设计的工程场景（按工程）。英文触发： does your ontology start from the corpse?
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 1.2 思想层；0 类型判定
+source_chapter: "First Essay: Life, Death, and the Body in the Theory of Being"
 tags: [jonas, ontology, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas-phenomenon-of-life-inwardness-continuum]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## R — 原文 / 原著方法论资源
 
-现代哲学长期把「死亡」当作本体论的常态：笛卡尔把动物还原为机器，把心灵留给思维实体；约纳斯要问的是——若生命本身就是具内在性与关切的存在方式，本体论还能否继续从尸体出发（1.2 思想层）。
+约纳斯批评近代本体论常以无生命的物质为默认模型，再把生命理解为需要额外解释的复杂现象。他从生命、身体和死亡的关系重新提出本体论问题；“从尸体出发”是本卡的概括性表达，不是作者原句。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 - R 段为解析稿对 1.2、0 的转述。
 - 须一处起点判定。
 - 须换样本。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
