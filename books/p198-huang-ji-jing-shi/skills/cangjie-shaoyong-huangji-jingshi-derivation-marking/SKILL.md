@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-derivation-marking
 description: |
   当一份分析里有一部分是原书内容、一部分是你自己补的推演，交出去时读者分不清时使用：推演核——凡自加的计算与推断单独标出；判据是「一处推导标记＋一条原文与推演的分界」。适用于文献解析、数据复核、方案测算、注释工作。不适用于须依原文照录的事项（按原文）。英文触发： mark your own derivations.
 source_book: 邵雍《皇极经世》
-source_chapter: 合规说明（标记体系）
+provenance: project-tool
+source_chapter: 全书版本、卷次、篇次与后世注释
 tags: [shaoyong, citation, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-anchor-by-system-name, cangjie-shaoyong-huangji-jingshi-system-premise-unprovable]
 ---
 
 # 我算的，标我算的
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述标记体系：〔命题·作者〕〔模型·重建〕〔推导〕〔批判〕【转述·推断】——凡计算为我所加者标〔推导〕（合规说明）。
+研究《皇极经世》时，至少区分：〔邵雍正文·观物内篇〕、〔观物外篇·传统上为门人记录〕、〔四库馆臣序〕、〔张行成《索隐》〕、〔王植《书解》〕、〔现代整理／导读〕、〔项目重建〕、〔自行计算〕和〔批判〕。同时记录《道藏》十二卷本与《四库》十四卷本的卷篇锚点。任何自行推算的年数、卦序或历史对应都必须标为推导，不得写成原文。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
