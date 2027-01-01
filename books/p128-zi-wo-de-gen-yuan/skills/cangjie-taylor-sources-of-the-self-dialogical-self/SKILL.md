@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 
 ## A1 — 原著中的应用
 
-二手学术研究将“webs of interlocution”明确定位于1989年本书第二章p.36。需区分本书的身份关系性论述与1992年《The Politics of Recognition》的政治承认理论；二者相关，但不能互相替代。
+Taylor在1989年第二章将自我置于语言共同体与“webs of interlocution”之中；2020年学术论文明确引述该论点并定位于pp.35–36，尤其p.36。此处是关于身份的语言与关系条件的哲学论证，不等于一套完整的经验性人格发展模型。还须区分本书的身份关系性论述与1992年《The Politics of Recognition》的政治承认理论；二者相关，但不能互相替代。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,8 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 
 ### 使用纪律
 
-- R段仍为解析稿转述；第二章pp.35–39目前只有学术二手引文定位，原文待直接核验。
+- R段仍为解析稿转述；第二章pp.35–36有学术文献明确引文定位，1989年原著正文尚未取得合法直接核验。
+- Taylor提供的是身份的语言/关系构成论，不是完整的经验性社会化机制或操作流程；本卡的关系网盘点与对话步骤属于项目应用。
 - 对话对象不限于现实中的反对者，也包括共同语言、传统、文本及已故思想家。
 - “三位反驳者”不是原著规定的数量要求；核心是识别并理解构成自我定义的关系网络。
 
