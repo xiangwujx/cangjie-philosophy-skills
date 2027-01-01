@@ -3,7 +3,8 @@ name: cangjie-gadamer-truth-and-method-application-is-understanding
 description: |
   当你引用一条旧规定、一段经典、一句老话，只顾考据原意而不管今天怎么用，结果无人能用时使用：三合一检验——解释（它说什么）、理解（我懂什么）、应用（此处怎么做）三段齐全；判据是「三段俱全＋一个当下动作」。适用于政策落地、经典研读、家风传承、法律适用。不适用于须严格依原文表述的法律条文（按原文）。英文触发： application is part of understanding.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 应用；合规说明 五
+source_chapter: Part II: The Hermeneutical Problem of Application
+provenance: hegel_textual_application_as_part_of_understanding_plus_project_level_workflow
 tags: [gadamer, application, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-hermeneutic-circle, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-bildung-sensus]
 ---
