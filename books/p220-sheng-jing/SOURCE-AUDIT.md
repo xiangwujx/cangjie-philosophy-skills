@@ -508,3 +508,16 @@
 - **迁移限制**：方言、预言和启示属于早期基督教宗教语境；现代应用仅类比轮次管理、可理解性和主张评估，不把现代意见等同于经文中的恩赐，也不以秩序压制举报、异议或少数意见。
 - **原文与研究核对**：SBLGNT《哥林多前书》14章 https://www.biblegateway.com/passage/?search=1+Corinthians+14&version=SBLGNT；Michelle V. Lee, *Paul, the Stoics, and the Body of Christ*, chs. 5–7, Cambridge University Press；Charles H. Talbert, *Reading Corinthians: A Literary and Theological Commentary*；NET Bible注释与文本异文说明 https://classic.net.bible.org/passage.php?passage=1Co+14%3A26-40&theme=false；Wachtel与Holmes关于文本传抄的研究 https://www.sbl-site.org/wp-content/uploads/2024/11/WachtelHolmes.pdf。
 - **结论**：新增1张文本方法卡，P220由25张增至26张，项目级工具仍为4张。该卡专门处理共同聚会中的有序表达，不与言语伦理或正式集体决策程序合并。
+
+
+### 《创世记》41:33–57与47:13–26储备治理及权力后果复核（2027-01-02）
+
+本轮回到 WLC 希伯来文及相关注释，复核此前列为批判性候选的约瑟粮食储备与埃及土地／劳动力集中叙事。结论：**不新增 Skill**。
+
+- **《创世记》41章文本结构**：41:33–36提出选任有智慧和判断力的管理者、设置监督者、在丰年集中储粮并存入各城，以应对随后饥荒；41:47–49记载丰年储粮；41:53–57进入饥荒，开启粮仓并出售粮食，外地人也来购粮。
+- **《创世记》47:13–26文本结构**：饥荒持续，埃及人与迦南人先以钱购买粮食；钱用尽后以牲畜交换；再后以土地和自身劳动力换取食物与种子；约瑟将土地归入法老名下，保留祭司土地特例，并规定收成五分之一归法老，其余留作种子和家庭食物。该段既呈现粮食供给和农业生产延续，也呈现危机中财产、土地与劳动力向王权集中。
+- **解释分歧**：研究者对约瑟政策的责任归属、47:13–26的叙事层次及其与41章的关系存在不同解释。有研究强调约瑟原初储粮方案与法老后续政策之间的区别；另有研究指出文本最终呈现了埃及土地和劳动力集中于法老的结果。不能把其中一种现代重建冒充经文明说，也不能仅抽取“储备效率”而忽略权力与分配后果。
+- **独立Skill判断**：41章可识别出预测、储备、分仓和危机供给的政策结构，但其操作细节嵌入特定王权、古代农业和叙事神学语境；47章又使这套安排的社会代价和权力后果变得复杂。现有文本不足以支持一套边界清楚、可脱离历史制度稳定迁移的单一管理方法。把它提炼成现代供应链、财政或宏观经济Skill会过度操作化。
+- **审计处理**：保留为政治经济叙事与权力后果的批判性阅读材料；若用于经济学或治理研究，须同时分析粮食安全、分配规则、危机中的议价能力、财产转移、劳动力依附及豁免特权，不可只评价储备政策效率。
+- **原文与研究核对**：WLC／NET《创世记》47章 https://www.biblegateway.com/passage/?search=בראשית+47&version=WLC%3BNET%3BGNT；NET Bible《创世记》41:37–57、47:13–26 https://classic.net.bible.org/passage.php?mode=print&passage=gen+41%3A37-57%3B47%3A13-26；Moshe Soller, “Joseph and the Enslavement of the Egyptians,” *Jewish Bible Quarterly* 47:1 (2019), 39–44 https://www.jewishbible.org/articles/joseph-and-the-enslavement-of-the-egyptians/；Bill T. Arnold, *Genesis: New Cambridge Bible Commentary*相关章节；Gary F. Daught, *Reclaiming the Old Testament*相关讨论 https://www.cmu.ca/docs/cmupress/CMU-Reclaiming-the-Old-Testament.pdf。
+- **结论**：不新增 Skill。该段落适合进行文本解释、古代政治经济和权力批判，不适合被简化为一套可直接调用的正向管理流程。
