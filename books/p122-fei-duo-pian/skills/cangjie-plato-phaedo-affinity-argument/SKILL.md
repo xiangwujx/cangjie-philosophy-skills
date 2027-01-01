@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-life-form-argument, cangjie-plato-phaedo-f
 
 「同类的都那样」——先看同类在哪几点。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把第三证与第四证的区别列为复述最容易失败的两处之一（一 Recite）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-life-form-argument, cangjie-plato-phaedo-f
 - `cangjie-plato-phaedo-recollection-test`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据78b–95a强调亲缘论证是相似性推论，并纳入Simmias/Cebes反驳。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
