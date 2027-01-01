@@ -239,7 +239,7 @@
 | 231 | 马丁·海德格尔《关于技术的追问》 | 19 张 | `books/p209-guan-yu-ji-shu-de-zhui/` |
 | 232 | 马丁·海德格尔《存在与时间》 | 15 张 | `books/p210-cun-zai-yu-shi-jian-2/` |
 | 233 | 马丁·海德格尔《形而上学导论》 | 8 张 | `books/p211-xing-er-shang-xue-dao/` |
-| 234 | 马丁·海德格尔《林中路》 | 15 张 | `books/p212-lin-zhong-lu/` |
+| 234 | 马丁·海德格尔《林中路》 | 7 张 | `books/p212-lin-zhong-lu/` |
 | 235 | 马克·贝道、卡罗尔·克莱兰《The Nature of Life》 | 17 张 | `books/p213-thenatureoflife/` |
 | 236 | 马克斯·舍勒《宇宙中的人类位置》 | 17 张 | `books/p214-yu-zhou-zhong-de-ren-lei/` |
 | 237 | 马可·奥勒留《沉思录》 | 18 张 | `books/p215-chen-si-lu/` |
