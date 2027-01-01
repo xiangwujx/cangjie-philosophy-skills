@@ -3,7 +3,7 @@ name: cangjie-boethius-consolation-wheel-of-fortune
 description: |
   当有人因一次得失就断定「我完了」或「我稳了」时使用：轮盘换框——把这次得失放进「它本来就会变」的序列里，再问：轮子转走时你还剩什么；判据是「一次换框＋一条剩下清单」。适用于挫折安慰、成功警醒、投资心态、任期心态。不适用于须依合同或法律主张权利的场合（按法定）。英文触发： the wheel turns.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: Book II Prosa 1–8: Fortune and the Wheel
+source_chapter: Book II Prosa I–II, especially Prosa II: Fortune's speech and the Wheel
 provenance: author_fortune_allegory_plus_project_level_loss_inventory
 tags: [boethius, fortune, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-forgot-who-you-are, cangjie-boethius-consolation-true-happiness]
@@ -13,7 +13,7 @@ related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-co
 
 ## R — 原文 / 原著方法论资源
 
-卷二为「轻药」：好运不值得哀哭——命运之轮本就要转，所得皆可失；哲学的劝慰不是否认损失，而是把损失放回它本来的可变性（卷二；前言）。
+Book II Prosa I–II先辨析囚徒对昔日好运的依恋，继而让命运女神发言。Prosa II明确以旋转之轮说明福分的升降变动；这一论证要求重新理解外在福分的可变性，不等于否认损失或放弃现实权利。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
