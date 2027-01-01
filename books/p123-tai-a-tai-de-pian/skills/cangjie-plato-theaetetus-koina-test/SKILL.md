@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-perception-not-knowledge, cangjie-plat
 
 「看见」里已经藏了一个不是看见的判断。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿要求能举反例「判断这是同一物已超出视觉」并说明概念不是什么（一 层2）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-perception-not-knowledge, cangjie-plat
 - `cangjie-plato-theaetetus-transfer-to-judgment`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据184b–187a区分感官材料与灵魂对共同项的判断，不把感官作用一概否定。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
