@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 # 读完忏悔再回读逻辑，才看见那处滑移
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本卡是P145与P146之间的跨文本比较工具，不是田边在P146中提出的阅读程序。先分别复原《作为忏悔道的哲学》的自我批判与《种的逻辑与世界图式》的社会逻辑，再比较两者对自力、他力、共同体和国家的处理是否发生转变、延续或张力。不能预设P145已经推翻P146。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 先看它怎么坏，再看它怎么好。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 这是跨文本项目工具；必须分别核对两部作品的时间、语境和论证对象，不能用后作一句话替代前作的具体论证。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-AUDIT.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
