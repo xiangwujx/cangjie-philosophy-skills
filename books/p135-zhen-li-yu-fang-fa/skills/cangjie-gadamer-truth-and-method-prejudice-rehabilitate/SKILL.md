@@ -16,11 +16,11 @@ related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangj
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 没有前见，你连门都找不到。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 解析稿把「前见」列为从洪汉鼎译本的关键译名之一（合规说明 五）。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangj
 
 要求调研者「完全空白地进村」；要求评审者「毫无倾向」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非伽达默尔原著步骤）
 
 1. 写下你带入的前见（三条）
 2. 判：哪条提供入口
@@ -47,6 +47,8 @@ related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangj
 
 ### 使用纪律
 
+- I段为基于原著思想的项目提炼，不代表伽达默尔提出了同名操作方法。
+- E段为仓颉项目设计的执行流程，不得归为作者原著步骤。
 - R 段为解析稿对 二部、合规说明 五 的转述。
 - 须两类各一例。
 - 须检验。
