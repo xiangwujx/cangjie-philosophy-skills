@@ -3,7 +3,7 @@ name: cangjie-sandel-limits-obligations-beyond-contract
 description: 当道德责任被认为只来自自愿承诺或明确契约时使用；检查身份、共同历史和构成性归属是否产生非自愿但可辩护的义务。
 source_book: Michael J. Sandel, Liberalism and the Limits of Justice
 source_chapter: Chapters 1–2 and 4
-source_edition: 2nd edition, Cambridge University Press, 1998
+source_edition: 1998 second edition (shared main text with 1982 first edition)
 provenance: author-argument
 tags: [sandel, obligation, contract, community, membership]
 ---
