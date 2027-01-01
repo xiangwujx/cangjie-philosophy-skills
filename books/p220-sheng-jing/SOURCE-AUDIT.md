@@ -840,3 +840,13 @@
 本轮比较 `main` 与 `rebuild/philosophy-originals`：GitHub比较结果为分支分叉，`rebuild/philosophy-originals` 相对 `main` ahead 1,267 commits、behind 6,987 commits，比较结果涉及约300个文件。另核实 `main` 当前 README 仍列出23项书目，且不存在 `books/p220-sheng-jing/` 路径；P220及本轮哲学原著重建内容目前仅在重建分支。
 
 **处理决定**：不直接向 `main` 创建合并请求或执行合并，避免把整条长期重建分支的其他书目变更一并带入，也避免大规模历史分叉造成不可控冲突。继续在 `rebuild/philosophy-originals` 完成 P220 和其他既定重建任务；待整个重建范围完成后，再统一设计整合路径。`xiangwujx/cangjie-index` 全库总索引暂不更新，避免索引指向尚未进入目标分支的内容。
+
+
+### 《传道书》4:9–12互助格言的筛查结论（2027-01-02）
+
+本轮复核 WLC《传道书》4:9–12及相关注释，**不新增Skill**。
+
+- **文本观察**：经文以共同劳作、跌倒时扶助、寒夜取暖、面对袭击时互相防卫，以及三股绳不易折断等例子说明同伴协作优于孤立行动。
+- **方法判断**：段落提供合作与互助的原则性智慧观察，但没有形成独立的责任分配、沟通、执行或复核程序；其应用已分别由差异化关怀、跨边界即时救助、威胁下项目连续性等现有卡覆盖。
+- **结论**：保留为协作原则的经文参照，不因“三股绳”意象而另建方法卡；避免把一个格言机械扩写成完整管理流程。
+- **原文与研究核对**：WLC《传道书》4章 https://www.biblegateway.com/passage/?search=Ecclesiastes+4&version=CJB%3BWLC；R. N. Whybray, *Ecclesiastes* (NCB)关于4:9–12的解释 https://biblicalstudies.org.uk/pdf/e-books/whybray_r-n/ecclesiastes_new-century-bible_whybray.pdf；NET Bible注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/ecc.pdf。
