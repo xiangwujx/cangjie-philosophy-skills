@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-inverted-world
 description: |
   当你推行一项措施，结果恰好与其初衷相反时使用：颠倒检验——写下初衷、实际结果、反过来的机制（激励反了、口径反了、责任反了）；判据是「一处反转机制＋一处校正」。适用于政策评估、考核改革、教育措施、安全管理。不适用于须依上级决定继续执行的既定部署（按部署）。英文触发： the inverted world.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 第四章 转折点；质控说明
+source_chapter: A.III Consciousness: Force and Understanding; Appearance and the Inverted World
+provenance: hegel_textual_dialectical_concept_plus_project_level_policy_transfer
 tags: [hegel, inversion, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique, cangjie-hegel-phenomenology-of-spirit-morality-ought-gap, cangjie-hegel-phenomenology-of-spirit-spirit-ethical-world]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## R — 原文 / 原著方法论资源
 
-第四章被黑格尔自认为全书最重要的转折点：意识在此发现自己的根据在自身之外，出现「颠倒的世界」——表象与本质互相倒转（质控说明 第四章的地位）。
+“颠倒的世界”出现在A.III“力与知性”对现象与超感性世界的论述中，涉及规律、现象及其反转关系。把它迁移为政策初衷与实际效果的反转检查，是项目级类比，不等同于原文概念的完整含义。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## A1 — 原著中的应用
 
-解析稿明载黑格尔自视第四章为全书转折点（质控说明）。
+A.III通过力、规律、现象与超感性世界的关系展开辩证分析；本卡只借用“表面解释与实际结构可能相反”的分析提醒，不将政策评估流程说成黑格尔的原文方法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## B — 边界
 
-反转不等于全错：解析稿所述为意识结构；故本卡要求只改一处（第四章）。
+“颠倒的世界”不是所有政策失败的通用标签；现代应用必须具体指出激励、统计口径或责任机制如何造成反向结果，不能只凭结果不佳就套用该概念。
 
 ### 使用纪律
 
