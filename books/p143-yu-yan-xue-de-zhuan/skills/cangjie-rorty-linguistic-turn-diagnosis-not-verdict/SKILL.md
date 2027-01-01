@@ -11,7 +11,7 @@ related_skills: [cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-lin
 
 # 只说「困难」，不说「错误」
 
-## R — 原文 / 原著方法论资源
+## R — 来源与项目工具归属
 
 解析批评 1967 年的罗蒂「只敢说困难，不敢说错误」——循环的诊断被包裹在同情的总结里，勇气的迟到是历史的玩笑（1.4 批判 ①）。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-lin
 
 ## A1 — 原著中的应用
 
-解析稿把「诊断的温和性」判为本书第一项软肋（1.4）。
+“困难/局限/错误”分级是项目级批评表达工具，不是Rorty固定程序。
 
 ## A2 — 触发场景
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-lin
 
 ### 使用纪律
 
-- R 段为解析稿对 1.4 的转述。
+- R段依据Rorty导论、选集编排或明确标注的1992年追记作中文概括，不是逐字引文。
 - 须一档定位。
 - 须一条证据。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-lin
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1967年选集导论及1992年增补文本定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《语言学的转向》（解析稿：理查德·罗蒂《语言学的转向》Y.md）
+- **底本**：Richard Rorty (ed.), The Linguistic Turn: Recent Essays in Philosophical Method（1967）；1992年版增收两篇追记。原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
