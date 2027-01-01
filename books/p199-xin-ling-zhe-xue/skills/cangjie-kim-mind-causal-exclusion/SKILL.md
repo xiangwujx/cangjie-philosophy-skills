@@ -28,4 +28,4 @@ Kim的排他论证围绕三个主张展开：物理因果封闭、心理事件�
 - 不把心理解释的有用性直接等同于心理原因具有独立因果力。
 
 ## Sources
-- Kim, *Philosophy of Mind*, 3rd ed. (2011), ch. 6.
+- Kim, *Philosophy of Mind*, 3rd ed. (2011), ch. 7, especially pp. 214–220.
