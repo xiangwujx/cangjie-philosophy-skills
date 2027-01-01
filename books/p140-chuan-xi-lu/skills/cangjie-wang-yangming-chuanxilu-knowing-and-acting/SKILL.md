@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-knowing-and-acting
 description: |
   当有人（或自己）说「道理我都懂，就是做不到」时使用：知行核账——查这个「懂」是否包含在具体情境下会怎么做、是否已在小事上做过；判据是「一处情境化＋一次小行动」。适用于作风建设、培训落地、家庭教育、自我管理。不适用于须依考核结果认定的能力评价（按考核）。英文触发： not knowing is why not doing.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 3、4 层；三说
+source_chapter: Upper and Lower Volumes: 知行合一问答; relevant sayings on 知行本体
+provenance: author_doctrine_plus_project_level_action_audit
 tags: [wangyangming, action, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangming-chuanxilu-practice-in-affairs]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-知行合一：知与行本体合一，知而不行只是未知；其意在纠「先知后行」之弊（一 第 3 层 逻辑重建；三说）。
+王阳明以知行本体不二反对把知与行割裂为先后两件事。“知而不行，只是未知”强调真正的道德之知必然包含行动倾向；但现实中未能行动也可能受能力、制度、资源和风险限制，不能一概归因于“不懂”。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把「知行之本体合一」判为可重建论证链的一环（一 第 3 层）。
+上卷及下卷相关问答都讨论知行合一。本卡的“情境化理解＋一次小行动”是项目级核账工具，不是王阳明原文规定的六步法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## B — 边界
 
-知行合一易生道德焦虑：解析稿指出此风险；故本卡要求最小行动（一 第 4 层 难点）。
+知行合一不能被用来羞辱行动受阻者；应先区分认知不足、技能不足、资源约束、制度障碍和合理风险，再决定如何改进。
 
 ### 使用纪律
 
