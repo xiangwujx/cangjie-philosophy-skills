@@ -20,7 +20,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 「有意义」和「是真的」不是一回事。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 实用主义准则见§II；现实与真理的讨论见§IV。本文区分意义澄清与真理判断，但两者都在本文中出现。
 
