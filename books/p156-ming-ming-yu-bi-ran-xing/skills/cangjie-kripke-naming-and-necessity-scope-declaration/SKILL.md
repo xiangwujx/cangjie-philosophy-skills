@@ -1,66 +1,46 @@
 ---
 name: cangjie-kripke-naming-and-necessity-scope-declaration
 description: |
-  当你必须在材料不足的情况下给出判断，又怕日后被追问依据时使用：边界先行——材料、性质、限度三段写清；判据是「三段声明＋一条限缩」。适用于调研报告、评审意见、理论研究、风险评估。不适用于须作全面认定的法定调查（按法定）。英文触发： declare your materials first.
-source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 〇 材料范围；〇 材料限制
-tags: [kripke, citation, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-relations-not-content, cangjie-kripke-naming-and-necessity-three-lectures-order, cangjie-kripke-naming-and-necessity-description-not-definition]
----
+  当研究报告依赖不同版本、部分正文或二手资料时使用：先声明实际取得的文本，再限定可支持的结论。此为项目级研究规范，不是克里普克提出的哲学方法。
+source_book: P156项目级证据管理工具（《命名与必然性》）
+source_chapter: "项目级工具；不对应作者原著方法"
+provenance: project-tool
+tags: [kripke-project, scope, evidence, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-relations-not-content, cangjie-kripke-naming-and-necessity-new-preface-check, cangjie-kripke-naming-and-necessity-three-lectures-order]
 
-# 先交代手里有什么，再谈判断
+# 先声明文本范围，再限定结论
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析先交代材料范围与三处记载的不同性质，并明示未获正文（〇 材料范围；材料限制）。
+本书有1970年讲演、1972年首次发表文本和1980年单行本。对不同层次的文本必须分别说明实际取得范围；这是项目级文献规范，不是克里普克的理论方法。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+材料范围先于结论强度。
 
-先说手里有什么，再说结论。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把材料交代判为开篇第一事（〇）。
+本轮已取得1972年三讲文本；1980年版序言和Addenda另行记录，不将其冒充为1970年讲演原文。
 
 ## A2 — 触发场景
 
-结论写满，依据一句没有。
+报告声称完成“全书原著核验”，却只核对了其中三讲或某一译本。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 列材料三项
-2. 逐项标性质（对读任务／定位／背景）
-3. 写合起来能支撑什么
-4. 写不能支撑的三点
-5. 限缩结论
-6. 请人复核
+1. 列出实际使用的版本和来源。
+2. 区分原讲、首次发表、后续单行本和新增材料。
+3. 记录已读章节与未取得部分。
+4. 将每项结论对应到具体文本范围。
+5. 删除超出材料范围的概括。
+6. 新材料取得后更新范围和结论。
 
-**预期产出**：三材料、性质、支撑、不能、限缩、复核。
-
-**判停条件**：须作全面认定的法定调查，按法定程序。
+**预期产出**：版本表、已核范围、未核范围、证据映射和结论边界。
 
 ## B — 边界
 
-声明会显底气不足：解析宁显不足；故本卡坚持（〇）。
+- 范围声明不能替代正文核读。
+- 不能因有三讲全文就声称1980年序言和附录也已逐页核验。
+- 本工具属于项目级研究规范，不归属克里普克。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须三段声明。
-- 须一条限缩。
-
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-relations-not-content`
-- `cangjie-kripke-naming-and-necessity-three-lectures-order`
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
