@@ -41,7 +41,7 @@ P137现有卡片没有注明中文译者和版次。本轮不臆定中文底本�
 
 - 12张卡均保留RIA++六段。
 - 每张卡补充Book/Prosa/Metrum定位及provenance。
-- related_skills仅指向本书现存卡片；完成回读后记录断链检查结果。
+- 12/12卡片回读通过：RIA++六段齐全，source_chapter与provenance各有且仅有一项，related_skills全部指向本书现存卡片，无断链。
 - README原卡片数“11”与索引“12”不一致，已统一为12张。
 - 原始中文Y.md及实际采用的中文译本未找到，不声称逐行核对。
 
