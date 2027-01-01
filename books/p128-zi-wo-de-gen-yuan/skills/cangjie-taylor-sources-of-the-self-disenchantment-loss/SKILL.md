@@ -8,7 +8,7 @@ tags: [taylor, meaning, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-taylor-sources-of-the-self-identity-as-orientation]
 ---
 
-# 意义变薄，不是信息太少，是根断了
+# 意义感下降，先盘点背景资源
 
 ## R — 项目综合工具（非作者明示方法）
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 ## I — 方法论骨架
 
-不是没事干，是不知道为谁干。
+意义感下降可能涉及价值信念、关系、制度或现实条件，先盘点再判断。
 
 ## A1 — 原著中的应用
 
