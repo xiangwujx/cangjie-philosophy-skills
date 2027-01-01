@@ -109,3 +109,34 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 - <https://ubcgcu.org/2019/10/29/identity-in-community-charles-taylor-in-dialogue-with-michel-foucault/>
 
 本轮仍未取得第二章合法原文，故不将此项记为直接原文核验完成。
+
+
+## 九、身份定向与叙事身份的第二章定位（2027-01-01）
+
+本轮补查学术研究，发现identity-as-orientation与narrative-identity均有明确的1989年原著页码引证，原先只写“候选ch.2”过于笼统。
+
+### 1. identity-as-orientation
+
+- 学术研究引用Taylor（1989, pp.27–30），将“知道自己是谁”解释为知道自己在道德空间中站在哪里；身份由承诺和认同所构成的框架/视野界定。
+- 相关来源包括：Notre Dame教育研究论文引用p.27；De Gruyter章节概述本书第一部分将身份与善的关系作为核心论证；SciELO论文亦将身份理解为道德空间中的定向。
+- 因此，identity-as-orientation的原著来源线索较强，候选定位修正为第二章pp.27–30。原卡“答不出即定向丧失”过度诊断，已改为检查承诺、价值视野、决策联系及其冲突；不能把暂时表达困难等同于身份丧失。
+
+### 2. narrative-identity
+
+- 学术研究引用Taylor（1989, pp.47–51），将身份理解与时间性、自我如何成为现在的自己、过去—现在—未来的联系相连。
+- Salamanca大学期刊论文直接引述Taylor关于“what I am”与“what I have become / project to become”的论述（1989, p.47），并讨论身份叙事与善的关系；Wiley期刊研究亦将Taylor的叙事身份讨论定位于1989年p.47以下。
+- 因此，narrative-identity并非只能归于MacIntyre；Taylor在本书第二章确有自己的时间性身份与叙事论述。但应区分Taylor的道德定向叙事与MacIntyre的实践传统/人生叙事统一理论。
+- 原卡“履历是条目，故事才是人”、固定“三件经历＋一次转折＋一次代价”的训练，过度简化Taylor的理论。已改为过去—现在—未来的身份叙事，要求说明价值方向，同时允许断裂、矛盾和未完成，不强制单一线性故事。
+
+### 风险调整
+
+- identity-as-orientation：由“中高、正文未取得”调整为“中等、学术页码引证较明确，仍待合法原文直接核验”。
+- narrative-identity：由“中高、理论来源待核”调整为“中等、原著时间性/叙事论述有较强学术引证，仍待合法原文直接核验”。
+- 两项均不得升级为直接原文核验完成。二手研究只能帮助定位、辨析概念，不能替代1989年HUP原版正文。
+
+二手来源：
+- <https://maplab.nd.edu/assets/484983/varieties_of_character_education_and_the_moral_formation_of_personsv16.pdf>
+- <https://www.degruyterbrill.com/document/doi/10.1515/9780791488669-003/html>
+- <https://www.scielo.br/scielo.php?lng=en&nrm=iso&pid=S0103-65642020000100201&script=sci_arttext&tlng=en>
+- <https://revistas.usal.es/tres/index.php/1130-3743/es/article/download/teri.25970/26607?inline=1>
+- <https://srcd.onlinelibrary.wiley.com/doi/full/10.1111/j.1756-6547.2012.00167.x>
