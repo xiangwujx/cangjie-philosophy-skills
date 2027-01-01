@@ -518,7 +518,7 @@ Marilyn McCord Adams在“Powers versus Laws: God and the Order of the World”�
 
 Hagedorn英译选本收录d.44 q.un.节选，OTh IV, pp.650–655、660–661。奥卡姆先澄清“世界”的不同含义，再区分“更好”的实质/实体善与偶性善；随后分别考察更好世界是否在种类上不同、仅在数目上不同，或只在偶性方面更好。关于种类不同且实质更好的世界，奥卡姆明确保留疑问，并使结论依赖于是否承认受造实体的完善程度存在上限。
 
-方法处置：其程序是先澄清比较对象，再区分评价维度与差异类型，最后分别作出判断；但原著讨论的是神学上的世界创造可能性，且该程序目前仅见于单一专题问答，尚不足以构成独立、可广泛迁移的作者方法。记录为阅读工具，不新建Skill，也不把“更好世界”转化成普遍的社会规划或最优化方法。
+方法处置：已将其有限的比较程序并入priority-relations Skill：先界定世界/比较对象，再区分实体完善、种类、数目与偶性秩序，最后检查是否存在受造实体完善程度的上限。该方法只作为比较维度拆分工具，不宣称奥卡姆提出普遍的社会规划或数学优化方法，也不另建Skill。
 
 来源：John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221；Marilyn McCord Adams, “Powers versus Laws: God and the Order of the World”；Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.9, pp.116–123, corresponding to d.44 q.un.; Carlo Altini, *Potenza come potere* (2012), discussion of d.43–44.
 
