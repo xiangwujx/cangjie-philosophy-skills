@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctio II, quaestiones IV–VIII；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV, quaestiones IV–VIII, d.4 qq.1–2；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -25,6 +25,33 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 3. **实体承诺**：论证是否因此额外承诺一个外在的普遍实体。
 
 “可述说多个”说明概念的功能，不自动证明有一个独立的普遍对象。
+
+## 补充：先确定词项的涵摄方式，再判断命题真值与本体承诺（Ordinatio I, d.4, qq.1–2）
+
+《Ordinatio》I, d.4, q.1先区分词项涵摄的对象与方式。奥卡姆将涵摄对象的差异分为：
+- **简单涵摄（suppositio simplex）**：词项在命题中代表概念本身，例如“人是种”。
+- **物质涵摄（suppositio materialis）**：词项代表自身的语言表达，例如“人是一个名称”。
+- **个人涵摄（suppositio personalis）**：词项代表其所指的个体/实体，例如“人是动物”。
+
+这一区分不应与“同一词项以不同方式代表同一对象”混为一谈。奥卡姆还区分抽象词与具体词：抽象词依其语言设定，通常直接涵摄其所表示的事物；具体词通常在正位（*in recto*）表示主体，在斜位（*in obliquo*）表示形式或其他内涵项，因此具体词通常涵摄定义中正位所指的主体，而非斜位所指的形式。例如“白”涵摄白色主体，不直接涵摄白度。
+
+词项的涵摄还可能因附加成分而改变。若一个词项依其设定本来涵摄A，而因特定附加项在某些语境中转而涵摄B，命题可能需要按不同涵摄方式区分；但这不是说分析者任意改变自己的理解就能改变命题真值。应说明同一词项在不同命题结构中分别代表什么对象，以及相应谓词为何对该对象成立或不成立。
+
+d.4 q.1用“上帝生上帝”（*Deus generat Deum*）说明：对词项*Deus*的涵摄判断必须结合其语义设定、附加的关系性谓词及神学语境。奥卡姆区分词项本身的指称方式与特定谓词对位格/本质的适用方式；不能仅凭表面相同的词形，就推断两个位置的词项必定涵摄同一个对象，也不能把语法形式直接当作本体论结论。
+
+d.4 q.2进一步讨论“上帝是父、子、圣灵”（*Deus est Pater et Filius et Spiritus Sanctus*）。奥卡姆区分“某谓词首先适用于某物”在现实层面与在述谓层面的含义：在述谓层面，一个共同词项可以首先对其所有个体适用，而不意味着共同词项本身是一个能行动的实体；在现实层面，则须检验是否有一个真实主体先于其他主体承担该谓词。不能从“对共同词项作全称述谓”推断存在一个共同实体作为独立行动者。
+
+**执行步骤：**
+1. 标出命题中的每个关键词项，区分它是抽象词还是具体词，并写出其正位/斜位所表示的内容。
+2. 判断该词项在当前命题中是简单、物质还是个人涵摄；若有歧义，分别写出各读法。
+3. 检查附加词、谓词及命题结构是否改变涵摄对象；说明变化发生于语言表达还是现实对象。
+4. 区分词项的第一指称、命题中的实际涵摄对象与谓词的适用对象。
+5. 检验从命题真值到实体存在的推论是否有效；尤其避免把共同词项的述谓功能实体化。
+6. 对形式推论，说明推论依赖的是逻辑结构，还是特定词项的涵摄关系；不能只凭表面词形相同判定推论有效。
+
+**边界：**本段方法提炼自奥卡姆对三位一体命题的语义分析，例证受神学语境约束。可迁移的是词项涵摄、命题结构与本体承诺的分层；不能把*Deus*在此处的特殊语义直接套用到所有具体名词或现代自然语言。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.4 q.1, resource *wo8uy7-d1e568*, Lyon 1495, pp.139r–140r；d.4 q.2, resource *wo8uy7-d1e580*, Lyon 1495, pp.140r–140v。
 
 ## A1 — 原著中的应用
 
@@ -57,7 +84,7 @@ related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-oc
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；尤其 q.7。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
