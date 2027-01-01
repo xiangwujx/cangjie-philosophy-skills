@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 材料里有两个相反结论，后面说什么都不算数。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第5章围绕自指悖论及其逻辑后果展开；Priest的弗协调立场要求区分矛盾与平庸化。本卡的材料核查步骤是项目级工具，必须先确认采用经典逻辑还是弗协调逻辑。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 报告里既说「需求旺盛」又说「市场萎缩」，还据此要钱。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 找出材料里的两个相反判断
 2. 并列写出（A／非A）
