@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-strongest-version-first
 description: |
   当你要批评一种观点、一套做法，对方总说「你误解了我的意思」时使用：最强版本法——先用对方认可的话复述其主张，再提出批评；判据是「一段复述＋对方点头」。适用于评审、辩论、学术批评、组织内讨论。不适用于须快速处置的现场决断（按应急）。英文触发： restate it at its strongest.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 基本原则；7 批判
+source_chapter: Project-level interpretation principle; no direct author method in this book
+provenance: project_level_principle_of_charitable_reconstruction
 tags: [mou, charity, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
 ---
