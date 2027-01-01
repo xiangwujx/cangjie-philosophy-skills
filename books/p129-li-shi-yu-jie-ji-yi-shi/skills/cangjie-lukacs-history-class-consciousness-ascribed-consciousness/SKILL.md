@@ -4,11 +4,10 @@ description: |
   当分析者需要区分群体成员的现实想法与特定阶级位置所对应的“被赋予的阶级意识”时使用：从典型生产位置和社会总体出发，重建客观可能的意识反应，再与经验中的实际意识比较；判据是“阶级位置＋客观可能性＋现实差距”。这不是道德意义上的“他们本该知道”。英文触发： how is imputed class consciousness reconstructed?
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
 source_chapter: "《阶级意识》第一节"
-tags: [lukacs, organization, cangjie]
-related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-check, cangjie-lukacs-history-class-consciousness-party-as-form, cangjie-lukacs-history-class-consciousness-standpoint-question]
----
+tags: [lukacs, class-consciousness, imputed-consciousness, cangjie]
+related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-check, cangjie-lukacs-history-class-consciousness-standpoint-question, cangjie-lukacs-history-class-consciousness-party-as-form]
 
-# 「应有的认识」不能代替「实际的认识」
+# 区分现实意识与被赋予的阶级意识
 
 ## R — 作者的理论依据
 
@@ -42,14 +41,12 @@ related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-
 
 ## 相关 Skills
 
-- `cangjie-lukacs-history-class-consciousness-false-consciousness-check`
-- `cangjie-lukacs-history-class-consciousness-party-as-form`
-- `cangjie-lukacs-history-class-consciousness-standpoint-question`
+- `cangjie-lukacs-history-class-consciousness-false-consciousness-check`：分析现实意识如何在历史总体中形成及其客观作用。
+- `cangjie-lukacs-history-class-consciousness-standpoint-question`：分析社会位置与认识立场。
+- `cangjie-lukacs-history-class-consciousness-party-as-form`：分析组织如何中介意识与实践。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
-- **蒸馏日期**：2026-12-23。
+Georg Lukács, “Class Consciousness,” section 1, in *History and Class Consciousness*, trans. Rodney Livingstone. 在线章节文本见 CUNY Manifold 项目。
+
+蒸馏日期：2027-01-01。
