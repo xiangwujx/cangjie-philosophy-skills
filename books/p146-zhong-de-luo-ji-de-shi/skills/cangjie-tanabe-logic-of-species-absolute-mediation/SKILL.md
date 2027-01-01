@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- R段依据《種の論理と世界図式》第1–2节；A到C流程核查属于项目级迁移。
 - 须一处不可绕环节。
 - 须一次验证。
 
