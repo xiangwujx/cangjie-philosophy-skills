@@ -41,7 +41,7 @@
 
 - 12张卡保留RIA++六段结构。
 - 每张卡补充实际原著部分/章节定位及provenance。
-- related_skills仅指向本书现存12张卡；完成回读后记录断链检查结果。
+- 12/12卡片回读通过：RIA++六段齐全，source_chapter与provenance各有且仅有一项，related_skills全部指向本书现存卡片，无断链。
 - 原始中文LY.md未找到，不声称逐行核对。
 
 ## 五、结案边界
