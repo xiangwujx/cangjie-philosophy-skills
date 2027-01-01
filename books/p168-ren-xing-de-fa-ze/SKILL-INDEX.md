@@ -5,7 +5,7 @@
 - 首版：Viking / Penguin Random House, 2018
 - 主要证据：授权版导言与第一章节选、2020年简明版目录、图书馆目录
 - 原文覆盖：有限核验；未取得全书正文
-- 卡片数：13（7项作者论证资源＋1项作者结构资源＋5项项目级工具）
+- 卡片数：13（7项作者论证资源＋6项项目级工具）
 
 ## 作者论证资源（7项）
 
@@ -19,13 +19,11 @@
 | 6 | `cangjie-greene-laws-of-human-nature-group-pull` | 抵抗群体从众的下行拉力 | Chapter 14 |
 | 7 | `cangjie-greene-laws-of-human-nature-farsighted-check` | 从即时反应转向长时段视角 | Chapter 6 |
 
-## 作者结构资源（1项）
+## 
 
 | # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 8 | `cangjie-greene-laws-of-human-nature-chapter-template` | 识别各章的共同结构与内部差异 | Introduction; chapter architecture |
-
-## 项目级工具（5项）
+## 项目级工具（6项）
 
 | # | Skill | 名称 | 用途 |
 |---|---|---|---|
@@ -34,6 +32,7 @@
 | 11 | `cangjie-greene-laws-of-human-nature-descriptive-normative` | 区分人性描述与规范判断 | 伦理审查 |
 | 12 | `cangjie-greene-laws-of-human-nature-boundaries-not-manipulation` | 将影响策略限定在伦理边界内 | 策略使用约束 |
 | 13 | `cangjie-greene-laws-of-human-nature-integrated-person` | 综合自我觉察与人格整合 | 跨章节项目综合 |
+| 14 | `cangjie-greene-laws-of-human-nature-chapter-template` | 复原章节的共同结构，同时保留内部差异 | 项目级结构分析 |
 
 ## 使用纪律
 
