@@ -1,66 +1,52 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation
 description: |
-  当一个讨论一上来就要建模型、下定义、给框架，而没人先把「我们平时怎么用这个词」说清时使用：概念考察核——先做用法梳理再谈理论；判据是「一处用法清单＋一条由此得的结论」。适用于政策概念争论、管理术语、教研、写作。不适用于须依国家标准术语定义的事项（按国标术语）。英文触发： conceptual investigation, not theory building.
+  当哲学争论因概念含混而无法推进时，使用概念考察与语义上行：先辨认关键语词的用法、语法位置和问题背景，再判断是否需要把对象层争论转成语词层讨论，最后回到原问题。不可把一切事实争论都改写成词义问题。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 1.1 学科定位
-tags: [chenjiaying, language, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-semantic-ascent, cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-from-what-is-to-how-used]
+source_chapter: 第1章§1、§5；第2章§6
+provenance: author_method_resource
+tags: [chenjiaying, conceptual-analysis, semantic-ascent, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning, cangjie-chen-jiaying-brief-philosophy-of-language-use-theory, cangjie-chen-jiaying-brief-philosophy-of-language-fact-value-in-language]
 ---
 
-# 哲学不造理论，它把凝结在话里的道理穷尽
+# 概念考察与语义上行：先澄清问题，再推进论证
 
-## R — 原文 / 原著方法论资源
+## R — 原著方法论资源
 
-解析述本书的方法定位：陈嘉映以「概念考察」为核心方法——哲学不是建立关于世界的理论，而是穷究凝结在语言之中的关于世界的种种道理；其界定为「语言哲学的中心问题是意义问题和语言与现实的关系问题」（1.1）。
+陈嘉映在导论中说明语言哲学关注意义问题及语言与现实的关系，并介绍语言转向和语义上行。语义上行与蒯因的哲学策略有关：当对象层的争论难以直接处理时，可以转而考察相关语词、命题和表达方式。但这是一种澄清问题的途径，不意味着哲学只研究词语，也不意味着经验事实可以被语义讨论取代。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
-
-先看这词怎么用，再谈它是什么。
+界定原问题 → 找出关键概念 → 梳理用法与语法位置 → 判断是否需要语义上行 → 分析语词层问题 → 回到对象层检验。
 
 ## A1 — 原著中的应用
 
-解析稿把概念考察判为本书的核心方法（1.1）。
+本书先讨论语言哲学的历史背景和常见概念，再介绍意义理论、哲学家及具体主题。这个结构展示了概念澄清如何帮助推进哲学问题，但不能据此断言陈嘉映认为哲学“不建构理论”。
 
 ## A2 — 触发场景
 
-定义没弄清就建模。
+- 争论双方使用同一个词，却没有说明各自含义。
+- 一个问题被表述为“X究竟是什么”，但关键分歧可能在表达方式和语法位置。
+- 抽象概念争论陷入循环，尚未厘清其使用条件。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 挑出关键术语
-2. 记三种日常用法
-3. 标用法差异
-4. 写一条由此得的结论
-5. 改原有定义
-6. 复核
+1. 写出原始问题，暂不改写。
+2. 标出其中关键语词及其语法位置。
+3. 收集这些语词在不同语境中的实际用法。
+4. 区分词义分歧、事实分歧、概念分歧和规范分歧。
+5. 只有当对象层问题确实依赖表达方式时，才进行语义上行。
+6. 分析语词层问题后，返回原始问题，检查是否真正推进了判断。
 
-**预期产出**：术语、用法、差异、结论、定义、复核。
-
-**判停条件**：须依国家标准术语定义的事项，按国标术语。
+**预期产出**：原问题、关键语词、用法清单、分歧类型、语义上行结果及回到对象层后的结论。
 
 ## B — 边界
 
-只查用法会显得不做理论：解析视为方法；故本卡要求结论（1.1）。
+- 语言转向是哲学史上的研究重心变化，不等于人类绝无可能接触现实。
+- 语义上行不能替代实验、观察、法律事实认定或历史考证。
+- 概念考察不是拒绝理论建构；它是理论分析的重要准备和组成部分。
+- 不能把蒯因提出的策略全部归为陈嘉映原创。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 1.1 的转述。
-- 须一处用法清单。
-- 须一条由此得的结论。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-semantic-ascent`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-from-what-is-to-how-used`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+每次语义上行后都要回到原问题；如果语词分析没有改变对象层的理解，就不能声称问题已经解决。
