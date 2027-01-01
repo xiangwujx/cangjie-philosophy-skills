@@ -5,7 +5,7 @@ description: |
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
 source_chapter: 6.4—6.421；6.41
 tags: [wittgenstein, ethics, cangjie]
-related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-tractatus-say-show-limit, cangjie-wittgenstein-tractatus-philosophy-as-clarification]
+related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-tractatus-philosophy-as-clarification, cangjie-wittgenstein-tractatus-interpretive-boundary]
 ---
 
 # 价值不在事实清单里，但不等于没有
