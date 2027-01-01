@@ -148,3 +148,11 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
   https://archive.org/download/naturemunroe00emerrich/naturemunroe00emerrich.pdf
 - 该地址与Commons文件页所列来源一致；书目身份仍为Emerson, *Nature*, Boston: James Munroe and Company, 1836。Commons记录原PDF为110页、4.22 MB，标注美国公有领域。
 - 本次补充的是第二个官方馆藏下载入口，不代表已成功下载或写入用户本地目录。P112待办状态不变，须以实际文件落盘验证为准。
+
+
+## 12. 2027-01-01补充：Open Library书目交叉确认与直链访问边界
+
+- Open Library书目记录将1836年版列为Boston: James Munroe and Company出版，页数95，并将Internet Archive标识符指向`naturemunroe00emerrich`。该记录与Commons原始扫描的书目身份相互印证。
+- Commons文件页仍是原始扫描文件元数据的主要依据：PDF、110个扫描影像页、4.22 MB；扫描来源为Internet Archive / California Digital Library馆藏。
+- 本次再次通过网页访问器直接打开Internet Archive PDF下载URL，工具返回不可访问；该结果只说明当前网页访问通道无法读取该PDF，不代表馆藏文件失效。
+- 现有可执行路径仍是由用户浏览器打开SOURCE-ACCESS.md所列Internet Archive或Commons直链，保存文件到`D:\\Users\\原著\\Nature_1836_Emerson.pdf`。本次没有产生本地文件，不改变P112待结案状态。
