@@ -1,14 +1,14 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-concern-and-value
 description: |
-  当有人主张「价值只是人主观赋予的、自然界本无意义」时使用：关切检验——指出凡自我维持者都已有「对它自己而言要紧」的结构，故价值不是事后添加；判据是「一处关切证据＋一句限定」。适用于生态伦理、医学伦理、AI 伦理、教育目的讨论。不适用于须依法律认定权利义务的场合（按法定）。英文触发： concern precedes valuation.
+  当有人主张价值完全由人主观赋予时使用：依据生命的自我维持与内在目的性，检视价值是否完全依赖外在赋予；“关切”是项目概括，不直接推出完整道德规范。判据是“一处原著依据＋一句边界”。适用于生态伦理、医学伦理、AI 伦理、教育目的讨论。不适用于须依法律认定权利义务的场合（按法定）。英文触发： concern precedes valuation.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 第三篇：Is God a Mathematician? The Meaning of Metabolism；结语：Nature and Ethics（跨篇概念综合）
 tags: [jonas, value, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis]
 ---
 
-# 有关切，才有价值可言
+# 生命的自我关切，为价值问题提供起点
 
 ## R — 原著论述资源
 
