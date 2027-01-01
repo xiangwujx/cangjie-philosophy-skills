@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 
 让你最爽的那件事，往往也是让你最空的。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这一细节判为全篇主题的隐喻预告，并列为浏览第二点（一 Survey）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 - `cangjie-plato-phaedo-argument-to-action`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据60b–61c将脚镣场景限定为具体观察，不作快乐/痛苦普遍定律。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
