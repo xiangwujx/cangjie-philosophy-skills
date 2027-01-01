@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.11 q.2, d.13 q.1, d.14 q.2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.11 q.2, d.13 q.1, d.14 q.2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -41,6 +41,27 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
+
+### 补充：区分行动者、行动原则与构成主体的关系（Ordinatio I, d.7, qq.1–2）
+
+Lyon 1495的d.7 qq.1–2讨论“父的生成能力究竟是绝对项还是关系项”“生成能力是神圣本质按本质而言，还是按某种属性而言”。奥卡姆要求把三个角色分开：
+
+- **行动者/主体（quod agit）**：谁在行动。此处是作为位格的父。
+- **行动原则（quo agit）**：行动者凭什么行动。奥卡姆认为神圣本质是生成与发出的绝对原则；它是“凭之行动者”，不是另一个与父并列的行动者。
+- **构成位格的关系**：父性等关系构成或区分位格，但不因此自动成为产生行动的有效原则。不能从“某关系构成行动者”直接推出“行动者凭该关系行动”。
+
+奥卡姆还区分实体性名称与属性性名称的内涵：*essentia*、*intellectus*、*voluntas*等名称在神学语境中并不必然表示上帝内部的不同现实实体；有些名称指称同一神圣本质，却因不同内涵或伴随概念而有不同述谓条件。因此，不能仅凭“理智/意志/本质”名称不同，就推断行动原则在现实中有多个不同实体；也不能因名称共指本质，就把所有谓词不加区别地互换。
+
+**执行步骤：**
+1. 对每个行动命题分别标出行动者（谁）、行动原则（凭什么）及构成/区分关系（什么使主体成为该主体）。
+2. 检验行动原则是否被误当作行动者，或把构成关系误当成有效因。
+3. 区分“X是行动者”与“X是行动者凭之行动的原则”；不从一个角色推出另一个角色。
+4. 对不同属性名称，先检查其所指是否为同一现实项，再检查它们是否具有不同内涵、伴随概念或谓述条件。
+5. 只有当文本提供真实区分证据时，才设定多个现实行动原则；不能由术语差异直接推导本体差异。
+
+**边界：**该分析针对三位一体中的生成与发出。可迁移的是行动者、原则与构成项的角色区分，以及指称与内涵的分层；不能将其神学结论直接套用为一般自然因果理论。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.7 q.1, resource *wo8uy7-d1e658*; d.7 q.2, resource *wo8uy7-d1e670*, Lyon 1495. OTh III逐行对应待核。
 
 ### 补充：以真实关系的差异检验主体能否被区分（Ordinatio I, d.11 q.2）
 
