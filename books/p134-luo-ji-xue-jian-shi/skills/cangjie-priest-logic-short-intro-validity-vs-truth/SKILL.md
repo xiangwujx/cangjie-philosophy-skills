@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 形式有效只保证「前真则后真」。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第1章区分有效推理与前提真值，第2章说明命题联结词的真值函数。本卡据此把形式有效性与前提证据分开检查，不把有效性误当成事实正确。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 「逻辑上必然」当作事实成立；因结论荒唐就说推理错。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 写下推理
 2. 轴一：形式是否有效（举一反例试）
