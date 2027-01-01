@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-civil-society-invention
 description: |
   当你用道德号召去解决本属利益协调的问题（价格、用工、供需）时使用：领域分辨——这是需要体系（分工交换、贫富分化）的问题，还是伦理共同体的问题；判据是「一处领域判定＋一条对应手段」。适用于产业政策、合作社运营、基层经济、公益项目。不适用于须依市场价格机制决策的经营事项（按经营）。英文触发： needs system, not moral appeal.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 2 理论革新；3 第四环 市民社会
+source_chapter: Civil Society §§182–208; §§209–256
+provenance: hegel_textual_concept_plus_project_level_mechanism_analysis
 tags: [hegel, civil-society, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-hegel-philosophy-of-right-poverty-dialectic, cangjie-hegel-philosophy-of-right-institution-as-carrier]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-h
 
 ## A1 — 原著中的应用
 
-解析稿把「市民社会的理论发明」判为本书两项理论革新之一，并指其启发马克思（2）。
+§182将市民社会界定为特殊个人目的与普遍相互依赖的结构；§§189–208展开需要体系、劳动和交换。本卡把“机制问题与伦理问题分开处理”作为项目应用，不将其归为黑格尔的明示操作步骤。
 
 ## A2 — 触发场景
 
