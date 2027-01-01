@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones II, IV–V, VIII, XXII q.1, XXIX q.1, XXXII qq.1–2, XXXVI q.1, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV–V, VIII, XXII q.1, XXIX q.1, XXXII qq.1–2, XXXVI q.1, XXXVII q.1, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -95,6 +95,20 @@ d.8 qq.1–6进一步检验属、种差与定义。奥卡姆反对把亚里士�
 **边界：**这些论证处于奥卡姆对亚里士多德范畴论、定义理论及神学简单性问题的讨论中。可迁移的是定义结构与层级冗余检验；不能据此认为所有分类都必须采用经院属差树，也不能把神学简单性直接等同于现代系统的不可分解性。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.8 qq.1–6, resources *wo8uy7-d1e700*, *wo8uy7-d1e712*, *wo8uy7-d1e724*, *wo8uy7-d1e736*, *wo8uy7-d1e749*, *wo8uy7-d1e761*, Lyon 1495, pp.154v–166r。
+
+## 补充：普遍词项的谓词可以为真，但其真值由个体涵摄承担（Ordinatio I, d.37 q.1）
+
+d.37 q.1讨论“人无处不在”或“人就在这里”一类表达时，奥卡姆提醒：普遍词项在命题中可以因其所涵摄的个体而被验证，但这不表示普遍概念本身在该地点。若某个具体人就在这里，那么“人就在这里”可以为真，因为“人”在该命题中代表其下的个体；但不能因此推出“普遍的人本身就在这里”或“共相实体具有局部位置”。
+
+**执行步骤：**
+1. 先判断普遍词项在当前命题中是否个人涵摄，即代表其下的某个或某些个体。
+2. 确认谓词究竟对普遍词项本身成立，还是对其所代表的个体成立。
+3. 若命题为真，说明其真值是否由某个个体满足，而非由一个独立共相实体满足。
+4. 不从“普遍词项可被述谓为在此处”推出“共相本身在此处”；同样，不从“某个个体在此处”推出“所有个体都在此处”。
+
+**边界：**此处用于解释普遍词项的涵摄与局部位置述谓。可迁移的是词项述谓与个体涵摄的区分；不能把这一例子理解为普遍概念具有空间位置。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.37 q.1, resource *wo8uy7-d1e1663*, Lyon 1495, pp.260r–261r。
 
 ## 补充：区分“某物是善的原因”与“某物就是一切善”（Ordinatio I, d.36 q.1）
 
@@ -215,7 +229,7 @@ d.32 q.2进一步指出，“父与子以圣灵彼此相爱”不能按与“父
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；d.22, q.1；d.29, q.1；d.32, qq.1–2；d.36, q.1；尤其d.2 q.7与d.4 q.1。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；d.22, q.1；d.29, q.1；d.32, qq.1–2；d.36, q.1；d.37, q.1；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
