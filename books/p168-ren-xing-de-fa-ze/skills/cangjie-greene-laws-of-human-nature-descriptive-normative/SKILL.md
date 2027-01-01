@@ -2,8 +2,8 @@
 name: cangjie-greene-laws-of-human-nature-descriptive-normative
 description: |
   当有人用「现实就是这样」为由，为一项不当做法开脱时使用：两分核查——把描述性命题与规范性主张分开；判据是「一条描述＋一条规范＋一处跳步」。适用于制度设计、风气治理、伦理讨论、案例教学。不适用于须依法认定行为合法性的执法事项（按法定）。英文触发： is does not imply ought.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Project-level ethical analysis; no single original chapter"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Project-level philosophical audit; no single chapter anchor."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
 provenance: project-tool
 tags: [greene, ethics, cangjie]
@@ -14,8 +14,9 @@ related_skills: [cangjie-greene-laws-of-human-nature-boundaries-not-manipulation
 
 ## R — 原著依据与来源边界
 
-本卡区分对人性倾向的描述与对行为方式的规范建议。这是项目级伦理审查工具，不应归为格林在书中明确提出的哲学方法。它用于检查从“人通常如何行动”到“人应当如何行动”之间是否存在未经论证的跳跃。
+《人性的法则》同时包含对人性倾向的描述和面向读者的策略建议。将“作者声称人通常如何行动”与“读者应当如何行动”分开，是本项目的哲学审计工具，不是Greene在书中提出的独立方法。
 
+以上为对原著主题的概括，不是逐字引文；本轮未取得全书，未能逐页核验所有小节。
 ## I — 方法论骨架
 
 「人就是这样」后面，常常偷偷接了「所以就该这样」。
