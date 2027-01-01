@@ -5,6 +5,7 @@
 - 原著审计：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 - 作者方法Skill：5张
 - 项目级工具：3项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)
+- 状态：实用验收通过，5张作者方法Skill保留
 
 | # | Skill | 方法 | 原著锚点 | 何时用 |
 |---|---|---|---|---|
