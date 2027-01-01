@@ -1,66 +1,52 @@
 ---
 name: cangjie-rickert-cultural-science-historical-individual
 description: |
-  当你需要为一件独一无二的事（一个村的历史、一次事故、一个人的一生）确立研究价值，别人却说「样本只有一个不算研究」时使用：个体论证——说明它在哪些方面不可重复、为何这些不可重复之处正值得研究；判据是「三处不可重复＋一句价值」。适用于个案研究、村史、传记、事故复盘。不适用于须依统计显著性判断的量化研究（按统计）。英文触发： a historical individual.
+  当研究对象是一次性、不可重复的历史事件或独特文化过程时使用：说明其独特形态为何与某项文化价值相关，并据此选择真正承载文化意义的特征。判据是“独特对象＋文化意义＋价值相关特征”。适用于个案史、传记、地方史和历史研究。英文触发： construct a historical individual.
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
-source_chapter: 一 第 2 层；三 六步论证
-tags: [rickert, individual, cangjie]
+source_chapter: "Abschnitt VII, pp.45–48"
+tags: [rickert, historical-individual, idiographic, cangjie]
 related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-objectivity-via-values]
----
 
-# 「历史个体」：一次就够独特的东西
+# 按文化价值重建历史个体
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-历史个体：个别化研究以其独特性构成整体，独特性不是缺陷而是对象本身的规定（一 第 2 层 概念；三 六步论证）。
+李凯尔特指出，历史文化科学关注个别对象的独特形态，但不能把对象所有细节都无差别地记录下来。历史研究首先选择那些本身体现文化价值、或与文化价值相关的对象，再从对象的多样特征中选出真正承载其文化意义的部分。历史个体因此既有独特性，也有明确的选择原则。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+保留对象的独特历史形态，同时只呈现与文化意义相关的关键特征。
 
-只有一个，不等于不算数。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把「历史个体」列入须掌握的概念组（一 第 2 层）。
-
-## A2 — 触发场景
-
-村史被批「没有代表性」。
+个案研究被质疑“只有一个样本”，或研究者把大量细节堆在一起，却没有说明哪些细节构成对象的历史意义。
 
 ## E — 可执行步骤
 
-1. 写下那个个案
-2. 不可重复处一：时间与情境
-3. 不可重复处二：人物组合
-4. 不可重复处三：后果链
-5. 写一句它为何值得研究
-6. 据此定写作重点
+1. 界定一个独特的历史对象及其时间、空间和过程边界。
+2. 说明该对象自身体现或关联的文化价值。
+3. 从全部材料中选择与这一文化意义直接相关的特征。
+4. 按对象自身的历史顺序和关系重建其独特过程。
+5. 保留解释所需的背景，不把所有偶然细节都纳入正文。
+6. 明确该个案能够说明什么，不能代表哪些总体。
 
-**预期产出**：个案、三处、价值、重点。
+**预期产出**：历史对象、文化意义、关键特征、过程重建、解释边界。
 
-**判停条件**：须依统计显著性判断的量化研究，按统计方法。
+## B — 边界与使用纪律
 
-## B — 边界
-
-个案不能推全体：解析稿区分两类概念形成；故本卡要求不作普遍推广（一 第 4 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 一、三 的转述。
-- 须三处不可重复。
-- 须不作推广。
+- 独特性本身不足以使对象成为历史文化研究对象；还要说明它与文化价值的关系。
+- 个案研究不能自动推出总体规律，也不意味着统计研究没有价值。
+- “三处不可重复”是旧卡的项目级检查法，不是作者提出的固定标准；已改为根据文化意义选择特征。
+- 历史个体不是对全部细节的无差别复制。
 
 ## 相关 Skills
 
-- `cangjie-rickert-cultural-science-generalizing-idiographic`
-- `cangjie-rickert-cultural-science-value-relevance`
-- `cangjie-rickert-cultural-science-objectivity-via-values`
+- `cangjie-rickert-cultural-science-generalizing-idiographic`：判断何时采用个别化方法。
+- `cangjie-rickert-cultural-science-value-relevance`：明确文化价值视角。
+- `cangjie-rickert-cultural-science-objectivity-via-values`：说明价值原则与客观性。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：海因里希·李凯尔特《文化科学和自然科学》（解析稿：海因里希·李凯尔特《文化科学和自然科学》.md）
-- **蒸馏日期**：2026-12-23。
+Heinrich Rickert, *Kulturwissenschaft und Naturwissenschaft* (1899), Abschnitt VII, pp.45–48.
+
+蒸馏日期：2027-01-01。
