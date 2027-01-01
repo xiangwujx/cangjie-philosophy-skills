@@ -2,7 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-toleration-limits
 description: |
   当把洛克《宽容书简》概括成无条件普遍宽容时使用。依据原文结尾：洛克明确排除主张宗教特权或不宽容他人的教派、把成员置于外国君主管辖下的教会，以及无神论者；这些条款须按历史语境批判性呈现。
-source_book: John Locke, Epistola de Tolerantia
+source_book: John Locke, *Epistola de Tolerantia* (Gouda, 1689); auxiliary translation: William Popple, *A Letter Concerning Toleration* (London, 1689).
 source_chapter: "Concluding exceptions and limits of toleration"
 source_edition: "1689 Latin original; compare Popple's English translation"
 provenance: author-argument
