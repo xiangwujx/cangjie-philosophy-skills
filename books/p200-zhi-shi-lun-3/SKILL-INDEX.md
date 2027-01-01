@@ -4,7 +4,7 @@
 - 主要版本：商务印书馆1983年版两册；1996年商务印书馆重印本
 - 原文：中文
 - 证据范围：官方书目、作者前言、17章目录、1983年馆藏记录、作者1943—1944年早期论文及学术研究中的原文引述；未取得全书合法数字正文
-- 卡片数：12（8项作者论证资源＋1项理论应用＋2项项目分析工具＋1项来源控制）
+- 卡片数：12（6项作者论证资源＋1项作者理论的项目应用＋4项项目分析工具＋1项来源控制）
 - 重蒸馏日期：2027-01-01
 
 | # | Skill | 名称 | 来源／何时用 |
@@ -13,7 +13,7 @@
 | 2 | `cangjie-jinyuelin-theory-of-knowledge-normal-perception` | 用正觉与类观建立客观呈现的基准 | 作者论证，第3、5章；合并正常呈现与类观客观性。 |
 | 3 | `cangjie-jinyuelin-theory-of-knowledge-given-is-object` | 所与不是外物的影子：先辨明呈现与对象关系 | 作者论证，第3章；区分呈现、所与和外物。 |
 | 4 | `cangjie-jinyuelin-theory-of-knowledge-concept-describes-and-regulates` | 意念既摹状所与，也以规律组织所与 | 作者论证，第7章及1943年同名论文。 |
-| 5 | `cangjie-jinyuelin-theory-of-knowledge-fact-as-mixture` | 分清事实中的所与、意念与解释框架 | 作者论证＋项目操作化，第3、14章；合并硬料／软框分析。 |
+| 5 | `cangjie-jinyuelin-theory-of-knowledge-fact-as-mixture` | 分清事实中的所与、意念与解释框架 | 作者理论的项目应用，第3、14章；合并硬料／软框分析。 |
 | 6 | `cangjie-jinyuelin-theory-of-knowledge-fact-only-past` | 事实与预测分开：标明已然、正在与将然 | 项目工具，第14、16章；区分事实陈述与预测。 |
 | 7 | `cangjie-jinyuelin-theory-of-knowledge-truth-not-correctness` | 把意念引用的正误与命题真假分开 | 作者论证，第16—17章。 |
 | 8 | `cangjie-jinyuelin-theory-of-knowledge-correspondence-via-fact` | 以事实为中介理解命题与实在的符合 | 项目级结构重建，第14、16—17章。 |
@@ -24,9 +24,10 @@
 
 ## 来源分层
 
-- 作者论证资源：第1—4、7、9项。
+- 作者论证资源：第1—4、7、9项（共6项）。
 - 作者理论的项目应用：第5项。
-- 项目级分析工具：第6、8、10—11项。
+- 作者理论的项目应用：第5项。
+- 项目级分析工具：第6、8、10—11项（共4项）。
 - 项目级来源控制：第12项。
 
 ## 合并与退役
