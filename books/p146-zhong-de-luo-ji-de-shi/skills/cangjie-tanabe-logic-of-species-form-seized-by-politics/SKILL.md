@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-species-as-subject-risk, cangji
 
 ### 使用纪律
 
-- R 段为解析稿对 一、合规说明 的转述。
+- R段依据第一篇及第二篇关于国家、社会与政治的论述；责任链审计属于项目级工具。
 - 须一处易征用点。
 - 须一条限定。
 
