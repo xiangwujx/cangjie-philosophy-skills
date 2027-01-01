@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-forgot-who-you-are
 description: |
   当一个人陷入长久的自我否定与身份崩塌（被免职、被误解、退休、失亲）时使用：失忆诊断——请他复述三件「我本来在做什么、我凭什么、我为谁」；判据是「三句复述＋一处恢复」。适用于干部谈心、失意者陪伴、退休适应、家庭危机。不适用于临床抑郁与创伤后应激（按医疗）。英文触发： the cure begins with memory.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 前言；一·6
+source_chapter: Book I Prosa 6: Philosophy's diagnosis of Boethius
+provenance: author_textual_motif_plus_project_level_identity_reflection
 tags: [boethius, identity, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-providence-vs-fate]
 ---
