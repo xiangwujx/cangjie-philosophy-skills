@@ -1,8 +1,7 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-epistle-genre
 description: |
-  当分析或撰写一篇以书信形式展开的哲学论证时使用。此卡为项目级文体分析工具：识别受众、争议问题、概念界定、论证推进、反驳和结论，不把书信体本身说成作者的普遍方法。
-source_book: Project-level genre analysis of John Locke's Epistola de Tolerantia
+  分析《宽容书简》的受众、争议背景、核心定义、论证顺序和例外条款。判据是“受众＋问题＋论证结构＋文体作用”。书信形式不预设比论文更有说服力。
 source_chapter: "Rhetorical structure of the letter"
 source_edition: "Project tool"
 provenance: project-tool
