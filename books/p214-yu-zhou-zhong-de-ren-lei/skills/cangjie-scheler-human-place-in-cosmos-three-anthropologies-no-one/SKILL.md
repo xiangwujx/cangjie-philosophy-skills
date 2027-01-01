@@ -5,7 +5,7 @@ description: |
 source_book: 马克斯·舍勒《人在宇宙中的位置》
 source_chapter: "Introduction, E.1–E.2"
 tags: [scheler, method, cangjie]
-related_skills: [cangjie-scheler-human-place-in-cosmos-lecture-expanded-not-system, cangjie-scheler-human-place-in-cosmos-layer-not-stage, cangjie-scheler-human-place-in-cosmos-type-critique-presupposition]
+related_skills: [cangjie-scheler-human-place-in-cosmos-layer-not-stage, cangjie-scheler-human-place-in-cosmos-type-critique-presupposition]
 ---
 
 # 三套人论互不关心，于是「人」没有一
