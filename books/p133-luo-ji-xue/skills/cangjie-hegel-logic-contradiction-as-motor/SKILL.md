@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-contradiction-as-motor
 description: |
   当一个分析四平八稳、找不出问题也提不出下一步时使用：矛盾定位——找出该事物内部两个同时成立又互相拉扯的规定，看它如何推动变化；判据是「一对矛盾＋一处推动」。适用于组织诊断、政策分析、人物研究、文本细读。不适用于须平息冲突的现场调解（按调解）。英文触发： locate the contradiction that moves it.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 合规说明；全书结构
+source_chapter: Science of Logic: Doctrine of Being and Doctrine of Essence; contradiction and determinate negation
+provenance: hegel_textual_contradiction_plus_project_level_conflict_analysis
 tags: [hegel, dialectics, cangjie]
 related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-necessity-claim-audit, cangjie-hegel-logic-measure-quantity-quality]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-necess
 
 ## R — 原文 / 原著方法论资源
 
-辩证运动以内在矛盾为动力：范畴在其自身规定中产生对立，并在对立中推进到更高规定（合规说明 结构；1.1）。
+黑格尔逻辑中的矛盾不是外部两方意见不合，而是某一规定在自身内容中产生不相容的规定，并由此暴露其限度、推动规定性变化。把它用于组织或政策冲突，是项目级迁移。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-necess
 
 ## A1 — 原著中的应用
 
-解析稿把「范畴之间的内在过渡」判为全书重建任务，即由矛盾推动的过渡（1.1）。
+本质论通过同一与差异、肯定与否定、根据等规定展开其内在关系；本卡要求先证明两项规定属于同一对象或结构内部，再讨论其如何推动变化。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-necess
 
 ## B — 边界
 
-矛盾不是找茬：解析稿所述为范畴运动；故本卡要求两者同时成立（全书结构）。
+不能把任何争执、利益分歧或互相矛盾的陈述都称为黑格尔式矛盾；必须指出其内在规定关系及其逻辑后果。
 
 ### 使用纪律
 
