@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-hypothesis-method, cangjie-plato-phaedo-fo
 
 没人挑错，论证就停在原地。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「论证的真正驱动力来自反对者」写入浏览预设，并把「西米亚斯和克贝的反驳为什么强」列为第三提问（一 Survey；一 Question 问题三）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-hypothesis-method, cangjie-plato-phaedo-fo
 - `cangjie-plato-phaedo-second-voyage`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：按85e–100c明确Simmias与Cebes两项反驳及回应；“对手驱动”标为解释性提炼。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
