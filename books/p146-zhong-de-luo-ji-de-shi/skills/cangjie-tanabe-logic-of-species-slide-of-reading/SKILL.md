@@ -8,7 +8,7 @@ tags: [tanabe, reading, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangjie-tanabe-logic-of-species-form-seized-by-politics, cangjie-tanabe-logic-of-species-species-as-subject-risk]
 ---
 
-# 读完忏悔再回读逻辑，才看见那处滑移
+# P145/P146跨文本回读：连续、变化与张力
 
 ## R — 来源依据与归属层级
 
