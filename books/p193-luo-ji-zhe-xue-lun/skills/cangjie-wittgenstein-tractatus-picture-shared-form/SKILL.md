@@ -3,7 +3,7 @@ name: cangjie-wittgenstein-tractatus-picture-shared-form
 description: |
   当你用模型、图纸、流程图表达现实，却说不清它凭什么能代表现实时使用：形式核——检查元素对应、关系配置、与实际是否相符三项；判据是「三项各一条答复」。适用于做规划图、数据模型、流程图、沙盘、方案示意。不适用于须依制图标准出图的事项（按制图标准）。英文触发： picture and pictured share a form.
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
-source_chapter: 2.4 核心立论三
+source_chapter: 2.1—2.225；2.18
 tags: [wittgenstein, logic, cangjie]
 related_skills: [cangjie-wittgenstein-tractatus-world-is-facts-not-things, cangjie-wittgenstein-tractatus-sense-before-truth, cangjie-wittgenstein-tractatus-say-show]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-wittgenstein-tractatus-world-is-facts-not-things, cangj
 
 ## R — 原文 / 原著方法论资源
 
-解析述核心立论三：图像本身是事实，其元素的配置对应对象可能的配置；图像与所描绘者必须共享表征形式，才能对错无关地先具有涵义；是否与现实一致则另需比较——命题不是心理画面的副本，而是可感记号处在对世界的投射关系之中（2.4）。
+图像是现实的模型；图像元素以一定方式相互关联，其配置代表可能事态。图像能够描绘现实，关键在于图像与现实共享逻辑形式；图像是否为真，还须比较其所描绘的可能事态与现实（2.1—2.225，尤其2.18）。这里的“图像”不是单指视觉图片或心理表象，现代模型、流程图只能作为迁移案例。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据德文原文命题所作的中文转述，不是逐字引文；当代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-wittgenstein-tractatus-world-is-facts-not-things, cangj
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以德文原文命题编号定位，并对照1922年作者校订版；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：路德维希·维特根斯坦《逻辑哲学论》（解析稿：路德维希·维特根斯坦《逻辑哲学论》Y.md）
+- **底本**：Ludwig Wittgenstein, *Logisch-philosophische Abhandlung* (1921)，对照 *Tractatus Logico-Philosophicus* (1922)
 - **蒸馏日期**：2026-12-23。
