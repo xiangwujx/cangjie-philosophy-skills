@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-remorse
 
 # 他力：承认自己托不住，才托得住
 
-## R — 原文 / 原著方法论资源
+## R — 原文 / 作者概念与论证资源
 
 田边以亲鸾净土真宗的他力思想为核心资源，将绝对他力转译为哲学转化的条件。序言明确说，促使自我放弃并使其转向、复活的力量不是自我所能发动的自力。这里的他力具有特定宗教语境，不能泛化为任何外部帮助、制度或他人代为接管。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-remorse
 
 先承认托不住，才可能被托住。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
 序言pp.4–5、8及第一章相关论证构成原文依据；将他力转成“找一个人或机制接管”的应用属于项目级迁移，且可能造成概念误用。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-remorse
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：依据日文样本序言节选与全书目录；完整文本范围见 SOURCE-ACCESS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
