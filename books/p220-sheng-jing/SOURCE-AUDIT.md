@@ -521,3 +521,16 @@
 - **审计处理**：保留为政治经济叙事与权力后果的批判性阅读材料；若用于经济学或治理研究，须同时分析粮食安全、分配规则、危机中的议价能力、财产转移、劳动力依附及豁免特权，不可只评价储备政策效率。
 - **原文与研究核对**：WLC／NET《创世记》47章 https://www.biblegateway.com/passage/?search=בראשית+47&version=WLC%3BNET%3BGNT；NET Bible《创世记》41:37–57、47:13–26 https://classic.net.bible.org/passage.php?mode=print&passage=gen+41%3A37-57%3B47%3A13-26；Moshe Soller, “Joseph and the Enslavement of the Egyptians,” *Jewish Bible Quarterly* 47:1 (2019), 39–44 https://www.jewishbible.org/articles/joseph-and-the-enslavement-of-the-egyptians/；Bill T. Arnold, *Genesis: New Cambridge Bible Commentary*相关章节；Gary F. Daught, *Reclaiming the Old Testament*相关讨论 https://www.cmu.ca/docs/cmupress/CMU-Reclaiming-the-Old-Testament.pdf。
 - **结论**：不新增 Skill。该段落适合进行文本解释、古代政治经济和权力批判，不适合被简化为一套可直接调用的正向管理流程。
+
+
+### 《使徒行传》4:32–5:11共同体共享与捐助诚信的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《使徒行传》4:32–5:11，将其作为 `cangjie-bible-equitable-mutual-aid-allocation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：4:32–35将共同体合一与财产共享联系起来，出售田地或房屋所得交由使徒管理，并按各人需要分配；4:36–37以巴拿巴出售田产并交付所得为例。5:1–11以亚拿尼亚和撒非喇形成反例，焦点是隐瞒部分价款并作虚假陈述。
+- **自愿边界**：5:4彼得指出，财产未出售时属于当事人，出售后所得也在其处分范围内。故不能把4章共享叙事解释成所有成员必须出售财产或交出全部所得。研究者对共同财产、私人所有权与持续共享实践的关系有讨论，但“自愿分享”有5:4直接支持。
+- **方法处理**：不新增Skill；在既有互助资源配置卡中补入“以实际需要分配”“尊重自愿处分”“如实披露捐助金额与用途”三项检查。明确部分捐助本身不构成欺骗，虚报捐助比例才触及诚信问题。
+- **与《哥林多后书》8–9章的区别**：《使徒行传》呈现耶路撒冷共同体持续共享和个案叙事；《哥林多后书》处理跨地区专项援助、按能力筹集、按缺口调配及多人经办。两者互补，不应合并为一种募捐制度。
+- **惩罚边界**：亚拿尼亚和撒非喇的死亡属于叙事中的神学审判，不得被现代组织转化为惩戒授权或强制捐助依据。
+- **原文与研究核对**：SBLGNT《使徒行传》4–5章；Steve Walton, “Sharing Possessions in the Earliest Christian Communities” https://bnts.org.uk/wp-content/uploads/2019/08/Sharing-possessions-BNTS-2019_Walton.pdf；Craig S. Keener, *Acts: An Exegetical Commentary*, vol. 2 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/Acts-an-exegetical-commentary.-2-3-1-14-28-Craig-S.-Keener-by-Keener-Craig-S.-z-lib.org_.pdf；Daniel Marguerat, *The First Christian Historian: Writing the Acts of the Apostles*。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；互助配置卡增加共同体共享和捐助诚信维度，同时保留自愿与反强制边界。
