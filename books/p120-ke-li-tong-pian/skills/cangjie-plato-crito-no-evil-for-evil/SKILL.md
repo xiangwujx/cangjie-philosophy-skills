@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## R — 原文 / 原著方法论资源
 
-逻辑链：不可作恶→不可以恶报恶→逃走即作恶→故不可逃——「不可以恶报恶」是承上启下的一环（一 层3）。
+苏格拉底先重申不应以恶还恶，即使自己受到不义对待也不应反过来作恶（49a–49e）；随后将此原则用于逃狱问题，认为逃走会违背正义承诺并损害法律与判决效力（49e–50b）。“逃走即作恶”是对本案的论证结论，不是说任何形式的离开或逃离都构成恶。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 他错在先，不等于我可以错在后。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「不可作恶→不可以恶报恶→逃走即作恶→故不可逃」列为须重建的逻辑链（一 层3）。
+49a–50b显示一般伦理原则如何被应用于具体逃狱情境；必须重建中间论证，不能把“不以恶报恶”直接等同于无条件服从法律。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## B — 边界
 
-不以恶报恶不等于不抵抗：解析稿指出后半另有「说服或服从」之路；故本卡要求给替代而非沉默（一 层3）。
+不以恶报恶不等于不抵抗，也不意味着任何国家命令都正当。苏格拉底的结论依赖他对法律、判决效力和既有承诺的具体论证；现代追责与救济须依法进行（49a–50b）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 - `cangjie-plato-crito-consistency-with-own-life`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据49a–50b区分一般“不以恶报恶”原则与其在逃狱案件中的具体应用。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
