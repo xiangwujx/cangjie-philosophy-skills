@@ -8,8 +8,8 @@
 | 1 | `cangjie-taylor-sources-of-the-self-inescapable-framework` | 没有人能站在框架之外看世界 | 当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明 |
 | 2 | `cangjie-taylor-sources-of-the-self-strong-evaluation-map` | 把「好坏轻重」的用词列成一张表 | 当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不 |
 | 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当个人或组织需要澄清身份定位、价值承诺和决策依据时使用：梳理核心承诺、价值视野及其与具体判断的联系。 |
-| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 解释现代身份观念时，分别检查内在性、日常生活肯定、表现主义自然观三条历史主线，并分析其交汇或张力。 |
-| 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 比较奥古斯丁、笛卡尔、洛克的内在性形态，辨认道德资源、主体结构和自我控制观念的历史变化。 |
+| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 追踪内在性与日常生活肯定如何交织，并分析建立在两者之上的表现主义转向及其历史张力。 |
+| 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 追溯奥古斯丁的灵性内转远源，区分笛卡尔代表的自我控制与蒙田开启的自我探索，并辨认洛克的历史位置。 |
 | 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 分析劳动、生产、婚姻和家庭等普通生活活动如何进入现代道德评价，以及这种肯定的历史边界。 |
 | 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 分析现代真实性与自我表达观念时，辨认自然、内在深度、表达形式和共享价值背景之间的关系。 |
 | 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义感下降，先盘点背景资源（项目综合工具） | 当个人或组织意义感下降时，盘点价值信念、传统、关系共同体及现实生活条件，找出可检验的资源缺口与修复行动；非Taylor明示方法。 |
@@ -24,7 +24,8 @@
 - 1989年Harvard University Press原版书目与五部分目录已核对。
 - Perlego授权电子书第一章公开预览已读取；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
 - 12张卡中，recognition-struggle已隔离，暂停作为P128 Skill调用；disenchantment-loss已降级为项目综合工具；identity-as-orientation、dialogical-self、narrative-identity及三条历史主线相关卡片已根据学术页码引证修正来源定位和方法边界，但仍待1989年原著对应章节直接核验。
-- 当前状态：**部分核验、未结案**。尚未取得可由本项目直接读取的授权全文或合法章节扫描件；取得合法可读取的其余章节正文后继续；不转入P129。
+- 新增作者本人1994年全书自述：直接确认内在性的两种现代方向、日常生活肯定的历史起点，以及表现主义转向与前两项变化的结构关系；详见SOURCE-ACCESS.md第20节。
+- 当前状态：**部分核验、未结案**。1994年作者自述是第一手辅助材料，不等于1989年原著全文；第一章授权预览部分直接核验，其余章节仍需合法原文。后续优先在线来源，不重复安排日本闭馆期间的馆藏操作；不转入P129。
 - 原文访问：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
