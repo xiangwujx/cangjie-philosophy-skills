@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-inwardness-continuum
 description: |
   当有人把「有心灵」与「无心灵」划成截然两截，争论 AI 或动物有没有意识时使用：层级比较——按「内在性程度」排序（代谢—运动—感觉—图像—概念），指出争论对象落在哪一级；判据是「一个层级定位＋一句说明」。适用于 AI 伦理、动物伦理、教育阶段判断、医学判断。不适用于须依法律界定主体资格的场合（按法定）。英文触发： a continuum of inwardness.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 0 论证主线；2 概念 内在性
+source_chapter: "Third Essay: Is God a Mathematician?; Fourth Essay: To Move and to Feel; Seventh Essay: Image-making and the Freedom of Man"
 tags: [jonas, mind, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-jonas-phenomenon-of-life-image-and-theory]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## R — 原文 / 原著方法论资源
 
-论证主线：代谢是自我维持 → 自由与必然的辩证法 → 关切与价值 → 自由阶梯 → 心灵被预先勾画（0 逻辑重建）。
+全书以代谢、运动、感觉、图像和人的理论活动等主题，讨论生命内在性和自由如何逐步展开。本卡将这些论述整理为连续性框架；具体层级是项目级概括，不应理解为作者给出的严格量表。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 - R 段为解析稿对 0、2 的转述。
 - 须层级定位。
 - 须写缺失。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
