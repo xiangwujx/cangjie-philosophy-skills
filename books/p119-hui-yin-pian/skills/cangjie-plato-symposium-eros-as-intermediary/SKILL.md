@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 ## R — 原文 / 原著方法论资源
 
-爱若斯是「居间者」（metaxy）：既不神也不人，是神与人之间的传递者与桥梁——苏格拉底借第俄提玛之口推翻前五篇「爱神是神」的共同前提（一 层2 概念；一 Question 问题一）。
+第俄提玛称厄洛斯为daimon，处于神与凡人之间；其功能是传递双方的信息、祈祷与回报，使整体彼此联结（202d–203a）。这是一种神话—哲学意义上的中介者，不应直接等同于现代组织中的调解岗位。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 既缺又不全的位置，才做得了中间人。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「居间者」列为本篇五个核心概念之一，并把「爱神是神还是精灵」列为第一提问（一 层2；一 Question）。
+第俄提玛借“神与凡人之间的daimon”重新界定厄洛斯的存在方式与沟通功能（202d–203a）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 ## B — 边界
 
-居间者不被承认：解析稿指出前五篇均设爱神为神；故本卡要求说明为何要引入居间（一 层3 驳论）。
+daimon不是简单的“半神”标签，而是解释神与凡人如何发生沟通的中介类别。现代组织角色迁移只能作类比，不能据此推导具体制度安排。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 - `cangjie-plato-symposium-platonic-love-original`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据202d–203a，明确daimon中介属性及其传递/联结功能。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
