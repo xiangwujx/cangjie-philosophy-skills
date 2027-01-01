@@ -1,7 +1,7 @@
 ---
 name: cangjie-kim-philosophy-of-mind-dilemma-craft
 description: |
-  当一个争议看似路子很多，实际只有两条能站住时使用：两难核——把选项列全，逐条查其前提是否可同时成立；判据是「选项清单＋一条不可共存说明」。适用于方案比选、制度设计、路线讨论、伦理两难。不适用于须依评估程序择优的事项（按评估程序）。英文触发： build the dilemma.
+  当争议被说成“只有两条路”或候选方案彼此冲突时使用：两难检验——列全候选项，检查是否穷尽、是否互斥、前提能否共存；判据是「完整选项表＋穷尽性与相容性判断」。适用于方案比选、制度设计、路线讨论、伦理争议。不适用于须依正式评估程序择优的事项（按评估程序）。英文触发： test a dilemma.
 source_book: 金在权《心灵哲学》
 provenance: project-tool
 source_chapter: 3rd ed., especially Chapters 4 and 7
@@ -9,17 +9,17 @@ tags: [kim, method, cangjie]
 related_skills: [cangjie-kim-mind-causal-exclusion, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
 ---
 
-# 两难构造术：四条路，堵三条
+# 两难检验：列全选项，审查前提
 
 ## R — 原著依据与边界
 
-Kim's treatment of mental causation and physicalism repeatedly isolates competing commitments and examines the consequences of accepting them together. This card turns that argumentative practice into a project-level tool: list the available positions, state their premises, test compatibility, and identify which commitment must be revised. It is not claimed as a named technique invented by Kim.
+Kim's treatment of mental causation and physicalism isolates competing commitments and examines the consequences of accepting them together. This card turns that argumentative practice into a project-level checking tool: list candidate positions, test whether the list is exhaustive, examine whether the positions are mutually exclusive or compatible, and identify which commitments require revision. It is not claimed as a named technique invented by Kim.
 
 — 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
-路看着多，能同时走的只有两条。
+先查选项是否列全，再查它们能否共存。
 
 ## A1 — 原著中的应用
 
@@ -33,24 +33,25 @@ Kim's treatment of mental causation and physicalism repeatedly isolates competin
 
 1. 列出所有选项
 2. 标各选项的前提
-3. 查哪些前提不能同时成立
-4. 写一条不可共存说明
-5. 指出仅存的路
-6. 复核
+3. 检查选项是否穷尽，补入遗漏的中间项或混合方案
+4. 检查各选项的前提是否互斥、是否能够共存
+5. 判断是否构成真正两难；若构成，说明必须修订的承诺
+6. 复核结论是否依赖未经证明的前提
 
-**预期产出**：选项、前提、冲突、说明、仅存、复核。
+**预期产出**：候选选项表、前提清单、穷尽性判断、相容性判断和结论。
 
 **判停条件**：须依评估程序择优的事项，按评估程序。
 
 ## B — 边界
 
-两难化会压缩中间方案空间：解析要求说明；故本卡要求不可共存理由（2.1）。
+不得预设选项只有两条，也不得为了制造两难而删除中间项；只有证明选项穷尽且关键前提不可共存，才可称为真正两难。
 
 ### 使用纪律
 
 - R 段为解析稿对 前言、2.1 的转述。
-- 须选项清单。
-- 须一条不可共存说明。
+- 须完整候选选项表。
+- 须穷尽性与相容性判断。
+- 若称为两难，须说明关键前提为何不可共存。
 
 ## 相关 Skills
 
