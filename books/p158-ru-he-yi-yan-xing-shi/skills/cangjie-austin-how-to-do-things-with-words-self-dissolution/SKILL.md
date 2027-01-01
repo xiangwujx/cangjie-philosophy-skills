@@ -1,66 +1,46 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-self-dissolution
 description: |
-  当你写报告或讲课时，只给结论、听众不知道你怎么走到这一步、因而半信半疑时使用：过程透明——把「先立后拆」的思路完整讲出；判据是「一段过程叙述＋一次听众追问」。适用于教学讲授、研究报告、评审答辩、方法培训。不适用于须以定论形式对外发布的正式文稿（按发布规范）。英文触发： show the demolition too.
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅺ—Ⅻ讲；全书文体
-tags: [austin, writing, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-dichotomy-dissolved, cangjie-austin-how-to-do-things-with-words-total-speech-situation, cangjie-austin-how-to-do-things-with-words-convention-or-intention]
----
+  当一个理论在论证过程中修正或放弃最初的核心区分时使用：记录初始模型、反例、修订步骤和新框架。此为项目级论证审查工具，受Austin从施为/陈述二分转向一般言语行为分析的论证推进启发，不是Austin提出的通用方法。
+source_book: P158项目级论证审查工具（受Austin《如何以言行事》的论证推进启发）
+source_chapter: "项目级工具；参考讲演五至十二"
+provenance: project-tool
+tags: [austin-project, theory-revision, argument-audit, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-dichotomy-dissolved, cangjie-austin-how-to-do-things-with-words-three-layers, cangjie-austin-how-to-do-things-with-words-total-speech-situation]
 
-# 把论证的过程也一起交出来
+# 检查理论是否需要修正最初的核心区分
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析评本书文体的独特处：不仅教结论，而且教「如何让一个精致的区分在压力下融化」——它同时是教程与方法示范（第Ⅺ—Ⅻ讲；全书文体）。
+Austin从施为话语与陈述话语的初始区分出发，逐步发现二分难以维持，并转向更一般的言语行为分析。把这一论证轨迹抽象成“初始模型—反例—修订”的审查流程，是项目级工具，不是Austin在书中提出的通用研究程序。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+保留初始理论的提出过程，也保留它遇到反例后如何被修订。
 
-把路怎么走的也讲出来，人才信。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把「自我拆解」判为本书的文体特征（全书文体）。
+某项分类在前几章看似清楚，后续却不断出现交叉案例；研究者应说明分类为何调整，而不是删掉早期版本或假装从未发生变化。
 
 ## A2 — 触发场景
 
-只报结论，被一问就散。
+理论报告只呈现最终框架，掩盖最初定义无法解释的案例。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下你的最终结论
-2. 写你最初的那个区分
-3. 写三条压力（反例）
-4. 写你如何修订
-5. 按此序讲一遍
-6. 记录听众追问
+1. 写出理论的初始区分和判据。
+2. 列出初始区分解释不了的案例。
+3. 分析问题来自定义、边界还是证据。
+4. 记录修订后的概念和结构。
+5. 说明新框架保留了什么、放弃了什么。
+6. 标注仍未解决的问题。
 
-**预期产出**：结论、初分、三压力、修订、讲序、追问。
-
-**判停条件**：须以定论形式对外发布的正式文稿，按发布规范。
+**预期产出**：初始模型、反例、修订理由、新框架和残余问题。
 
 ## B — 边界
 
-过程透明会削弱权威感：解析视为优点；故本卡要求保留（全书文体）。
+- 不能为了显得开放而不断推翻理论；修订须由反例和论证驱动。
+- Austin的论证轨迹不等于任何理论都必须自我瓦解。
+- 本卡属于项目级论证审查工具，不归属Austin方法。
 
-### 使用纪律
-
-- R 段为解析稿对 第Ⅺ—Ⅻ讲、全书文体 的转述。
-- 须一段过程叙述。
-- 须一次听众追问。
-
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-dichotomy-dissolved`
-- `cangjie-austin-how-to-do-things-with-words-total-speech-situation`
-- `cangjie-austin-how-to-do-things-with-words-convention-or-intention`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
