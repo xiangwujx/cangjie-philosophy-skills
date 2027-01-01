@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense
 description: |
-  当有人用「这是信仰」「说不清但就是对的」为自己的说法免检时使用：荒谬辨析——区分「理性到极限后的跃」与「拒绝讲理的托词」；判据是「一句辨析＋一处仍须交代的内容」。适用于信念讨论、宣传话语、家庭教育、思想工作。不适用于须依证据认定事实的调查与诉讼（按证据规则）。英文触发： absurd is not nonsense.
+  当解释问题二中的“荒谬”（det Absurde）时使用：区分信仰悖论与任意胡说，检查该概念是否仍放在信仰、有限理性和绝对关系的论证中。不得将“荒谬”用作免除事实核查或拒绝论证的口号。
 source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 问题二；质控说明
-tags: [kierkegaard, concept, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-knight-of-faith, cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
----
+source_chapter: "问题二；问题三"
+provenance: author-concept
+tags: [kierkegaard, absurd, paradox, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-knight-of-faith, cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-single-individual]
 
-# 「荒谬」不是「胡说」
+# “荒谬”不是任意胡说
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析标关键术语 det Absurde：指理性推演到尽头后仍被持守者，非指任意胡说（问题二；质控说明）。
+问题二讨论绝对义务与上帝的关系，问题三继续分析信仰者的沉默。书中“荒谬”（det Absurde）指信仰悖论的规定：个体在绝对关系中成为信仰者，不能由普遍伦理或中介推理把这一关系化约。它不是“我说不清，所以我正确”的通行证。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先确认悖论的具体结构，再判断“荒谬”是否仍有明确的神学语境和论证对象。
 
-「荒谬」是推到头的边界，不是不讲的借口。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「荒谬」判为须依原文标注的关键术语（质控说明）。
+问题一至三将“荒谬”与信仰骑士、绝对义务、个体与普遍的关系联系起来；它不是独立于全书论证的口号。
 
 ## A2 — 触发场景
 
-「这是信仰问题，不用讨论」。
+现实中的人用“这是信仰”“不可理喻”阻止任何质疑，并要求别人因此接受其决定。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 抄下那句「荒谬」表述
-2. 写它之前的推演（三步）
-3. 查是否推到了边界
-4. 写仍须交代的内容（事实、代价）
-5. 作一句辨析
-6. 据此改一次说法
+1. 写出被称为“荒谬”的具体命题。
+2. 标明它所依赖的信仰前提。
+3. 区分逻辑矛盾、证据不足与作者所说的信仰悖论。
+4. 追踪它与个体、普遍伦理和绝对关系的连接。
+5. 检查是否有人把“荒谬”用作逃避责任或事实核查的借口。
+6. 说明该概念在本书论证中的限定范围。
 
-**预期产出**：表述、三步、边界、交代、辨析、改说。
-
-**判停条件**：须依证据认定事实的调查与诉讼，按证据规则。
+**预期产出**：命题、信仰前提、悖论结构、论证边界。
 
 ## B — 边界
 
-辨析易伤感情：解析只作术语界定；故本卡要求对事不对人（问题二）。
+- 荒谬不等于任何不合逻辑的主张。
+- 本书的信仰悖论不能用来否定科学证据、法律程序或公共问责。
+- 不得将“因荒谬而信”简化为“拒绝讲理”。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 问题二、质控说明 的转述。
-- 须一句辨析。
-- 须一处仍须交代的内容。
+*Frygt og Bæven* (1843), Problema II–III；SKS Bd. 4, pp.160–207。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-knight-of-faith`
-- `cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics`
-- `cangjie-kierkegaard-fear-and-trembling-silence-of-faith`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
