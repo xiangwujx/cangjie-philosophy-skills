@@ -1,7 +1,7 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-image-and-theory
 description: |
-  当你要解释「人为什么不满足于看见，还要建模、还要理论」时使用：三层递进——感觉（当下的刺激）、图像（可留存的印象）、理论（可推演的结构）；指出卡在哪一层；判据是「三层定位＋一处跃迁条件」。适用于认知设计、教学、产品界面、调研方法。不适用于须依操作手册执行的设备使用（按手册）。英文触发： from sense to image to theory.
+  当你要解释感知、图像制作与理论活动的关系时使用：结合第七、八篇做项目综合，区分感觉、图像和理论结构；三层递进不是作者明示的固定阶段模型。适用于认知设计、教学、产品界面、调研方法。不适用于须依操作手册执行的设备使用（按手册）。英文触发： from sense to image to theory.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 第七篇：Image-making and the Freedom of Man；第八篇：The Practical Uses of Theory（项目综合）
 tags: [jonas, cognition, cangjie]
