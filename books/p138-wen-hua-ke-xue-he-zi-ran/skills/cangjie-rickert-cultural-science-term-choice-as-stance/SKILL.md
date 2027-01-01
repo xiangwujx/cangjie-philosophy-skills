@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-term-choice-as-stance
 description: |
-  当你发现同一件事在不同文件里叫法不同（文化科学／精神科学、群众／村民、治理／管理）时使用：术语审计——列出叫法差异、各自动作含义、由谁在用什么场合说；判据是「三处差异＋一句立场判断」。适用于政策解读、文稿校核、跨部门沟通、学术写作。不适用于须依法定术语表述的正式文件（按法定）。英文触发： a term is a stance.
+  当一个术语可能混淆研究对象或方法边界时使用：先澄清词语的历史语境、概念内涵和分类后果，再判断是否需要换词。Rickert对Geisteswissenschaften的批评有特定语境，不代表每次改名都等于立场变化。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版序言（第六、七版）；III. Der Hauptgegensatz；IV. Natur und Kultur
 tags: [rickert, terms, cangjie]
