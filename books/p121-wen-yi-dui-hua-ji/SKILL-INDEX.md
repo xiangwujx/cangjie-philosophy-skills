@@ -1,19 +1,28 @@
 # 柏拉图《文艺对话集》 · Skill 索引
 
-- 源稿：`柏拉图《文艺对话集》Y.md`
+- 源稿：`柏拉图《文艺对话集》Y.md`（本轮未在GitHub本书目录或Library中找到）
+- 资料性质：多篇柏拉图对话的主题性编选，不是单一古希腊原著
 - 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-plato-arts-dialogues-magnet-chain` | 磁石传环：灵感是一环一环传下来的 | 当一段话、一个说法、一种手艺被反复转述，你想查它失真了多少时使用：沿链条回溯——每一环问「他从谁那儿听来、他添了什么」， |
-| 2 | `cangjie-plato-arts-dialogues-definition-failure-as-proof` | 说不出定义，反而证明它存在 | 当一场讨论把每个候选定义都驳倒，众人以为「这概念是空的」时使用：反用失败——若所有可感答案都破产，说明所指不在任何具体属 |
-| 3 | `cangjie-plato-arts-dialogues-eros-as-engine` | 上升要有引擎：靠什么一直在往上走 | 当一份成长计划只有台阶没有动力来源，执行两周就停时使用：找引擎——是什么匮乏感在推你、它能否持续、何时会耗尽；判据是「引 |
-| 4 | `cangjie-plato-arts-dialogues-four-frenzies` | 「不理性」也分四种，别一概否定 | 当一次冲动、灵感、直觉、痴迷被人一句「不理性」打发时使用：做四分类——预言式（预见）、秘仪式（净化）、诗式（灵感）、爱式 |
-| 5 | `cangjie-plato-arts-dialogues-soul-chariot` | 灵魂马车：驭手、良马、劣马 | 当你在自我管理上只会「硬压」或「放任」时使用：三方结构——驭手（判断）、良马（向上的气性）、劣马（欲望与恐惧），各给一套 |
-| 6 | `cangjie-plato-arts-dialogues-rhetoric-needs-truth` | 不知真理的修辞，只是诡辩 | 当一套话术（营销、宣讲、汇报技巧）说得很顺，但你怀疑它不真时使用：做真值审计——问它能否说清事实、能否回答追问、能否承担 |
-| 7 | `cangjie-plato-arts-dialogues-rhetoric-by-soul-type` | 对什么人，说什么话 | 当你用同一套说法对所有人讲同一件事，效果悬殊时使用：按对象配法——先判对方是哪一类听众（重事实、重情面、重利害），再选入 |
-| 8 | `cangjie-plato-arts-dialogues-writing-vs-dialogue` | 写下来的字是死的，问答才是活的 | 当你依赖书面材料（文件、报告、说明书）去解决需要理解与协商的问题时使用：补活口——凡关键处安排一次当面问答，把「读者的疑 |
-| 9 | `cangjie-plato-arts-dialogues-pleasure-scale` | 快感没有尺度，得配着理智称 | 当一项安排（活动、产品、生活）只按「爽不爽」来评价时使用：做配比称量——纯快感（无边界的刺激）与理智之乐（有结构的满足） |
-| 10 | `cangjie-plato-arts-dialogues-art-legitimacy-court` | 法庭模型：这东西对人到底做了什么 | 当你需要评价一件文化产品（剧、短视频、畅销书、展览）却只会说「好看／不好看」时使用：上法庭——问它对受众做了什么（喂养激 |
-| 11 | `cangjie-plato-arts-dialogues-mimetic-two-layers` | 摹仿隔两层：别把影子当本原 | 当你依据二手再现（照片、汇报、样片、模型）作判断时使用：数层数——本原、实物、再现，各隔一层；问自己现在看的是第几层，缺 |
-| 12 | `cangjie-plato-arts-dialogues-anachronism-check` | 别把今天的词，塞回两千年前 | 当你用现代概念（艺术、审美、创新、效率）去解释古代文本或异域实践时使用：做时代错置检查——问这个概念在当时是否存在、当时 |
+| 1 | `cangjie-plato-arts-dialogues-magnet-chain` | 磁石传环：灵感如何传导 | 区分神灵启示、诗人/诵诗者与听众；现代信息溯源只能作类比，不能预设逐环失真。 |
+| 2 | `cangjie-plato-arts-dialogues-definition-failure-as-proof` | 定义屡次失败：保留未决问题 | 比较候选定义的失败原因，保留aporia；定义失败不证明理念必然存在。 |
+| 3 | `cangjie-plato-arts-dialogues-eros-as-engine` | 爱欲作为上升动力 | 从匮乏走向善、持续占有、在美中生育与爱的阶梯；成长计划应用属项目迁移。 |
+| 4 | `cangjie-plato-arts-dialogues-four-frenzies` | 神圣迷狂的四种类型 | 区分预言、秘仪/净化、诗性与爱欲迷狂；另行解释爱欲迷狂的最高地位。 |
+| 5 | `cangjie-plato-arts-dialogues-soul-chariot` | 灵魂马车：驭手与两匹马 | 分析理性引导、良马与劣马的冲突；现代心理管理只是类比。 |
+| 6 | `cangjie-plato-arts-dialogues-rhetoric-needs-truth` | 修辞必须以真理和灵魂知识为基础 | 检查真理知识、辩证法与灵魂知识；事实/追问/责任表是项目级工具。 |
+| 7 | `cangjie-plato-arts-dialogues-rhetoric-by-soul-type` | 按灵魂类型安排言说 | 了解听众灵魂并选择表达方式；三类听众模型是项目级启发式。 |
+| 8 | `cangjie-plato-arts-dialogues-writing-vs-dialogue` | 文字提醒与活的辩证言说 | 区分文字的提醒功能与能回应问题的活言说，不把原文简化为废弃写作。 |
+| 9 | `cangjie-plato-arts-dialogues-pleasure-scale` | 快乐、理智与尺度的混合 | 区分纯粹快乐、混合快乐与无限欲求；纯粹快乐不等于无边界刺激。 |
+| 10 | `cangjie-plato-arts-dialogues-art-legitimacy-court` | 模仿性诗歌的正当性审查 | 限定《理想国》第十卷的批判对象，并与《伊安篇》《斐德若篇》的诗性灵感论并读。 |
+| 11 | `cangjie-plato-arts-dialogues-mimetic-two-layers` | 摹仿的三层距离：理念、器物与图像 | 以理念之床、工匠之床、画家之床还原三层结构，不笼统写成现实模仿理念。 |
+| 12 | `cangjie-plato-arts-dialogues-anachronism-check` | 古代技艺与现代艺术概念的时代差异 | 区分technē、poiēsis、mousikē与现代自主艺术范畴，概念史结论须另引文献。 |
+
+## 原著核验状态（2027-01-01）
+
+- 已取得《伊安篇》《会饮篇》《斐德若篇》《斐利布斯篇》《理想国》第十卷的Burnet希腊文数字文本；《大希庇阿斯篇》以Burnet 1903书目记录和可读取希腊文文本交叉核对。
+- 12张Skill已完成本轮概念与来源归属修订；重点纠正定义失败推论、四种迷狂排序、纯粹快乐定义、艺术批判范围、摹仿层级与古代艺术概念错置。
+- 本项目为跨对话主题编选；跨篇综合解释与项目级操作化不冒充柏拉图在单一著作中提出的体系或方法。
+- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
