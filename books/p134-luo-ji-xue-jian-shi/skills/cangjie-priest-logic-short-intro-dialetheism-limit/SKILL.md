@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 「矛盾」这词有两种用法，别混。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第5章讨论自指悖论及真矛盾问题。本卡把矛盾分为事实口径冲突、普通张力和可能的真矛盾，是项目级辨析；只有在明确的逻辑理论与论证下，才讨论真矛盾论。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 
 「这事就是矛盾的，所以都合理」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 抄下那句矛盾论
 2. 分辨：是张力还是同时真假
