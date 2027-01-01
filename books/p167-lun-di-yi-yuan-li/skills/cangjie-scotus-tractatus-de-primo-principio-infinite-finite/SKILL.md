@@ -1,66 +1,41 @@
 ---
 name: cangjie-scotus-tractatus-de-primo-principio-infinite-finite
 description: |
-  当有人用「更大更多更强」来理解「无限」，越说越离谱时使用：范畴分辨——把量的多少与存在方式的差别分开；判据是「一处范畴错置＋一条改述」。适用于理论写作、概念教学、宣传表述、哲学讨论。不适用于须依计量标准比较大小的事项（按标准）。英文触发： infinite is not merely more.
-source_book: 约翰·邓斯·司各脱《论第一原理》
-source_chapter: 第四章（无限性）
-tags: [scotus, concept, cangjie]
-related_skills: [cangjie-scotus-tractatus-de-primo-principio-univocity-of-being, cangjie-scotus-tractatus-de-primo-principio-simplicity, cangjie-scotus-tractatus-de-primo-principio-necessary-being]
----
+  当“无限”被误解为数量无穷或空间无限时使用。依据司各脱第四章：第一原理的无限性是强度与完满性的无限，涉及无限理智、意志、能力和善。
+source_book: John Duns Scotus, Tractatus de Primo Principio
+source_chapter: "Chapter IV, arguments for the infinity of the first nature"
+source_edition: "Latin critical text; compare Wolter 1966 and Porro 2008"
+provenance: author-argument
+tags: [scotus, infinity, perfection, intellect, will]
+related_skills: [cangjie-scotus-tractatus-de-primo-principio-simplicity, cangjie-scotus-tractatus-de-primo-principio-three-primacies, cangjie-scotus-tractatus-de-primo-principio-natural-reason]
+# 区分强度无限与数量无限
 
-# 无限与有限，不是量的差别
+## R — 原著依据
+司各脱第四章从第一原理的理智、意志、能力和善等属性论证其无限性。这里的无限不是空间延展或数量不断累加，而是完满性不受有限程度限制。第一原理的理智能够认识一切可理解者，意志和能力也不受有限对象或有限程度所限制。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+讨论无限时，先确定无限所指的维度，再判断它是数量/延展上的无限，还是完满性和能力强度上的无限；不能把不同意义混为一谈。
 
-解析标本书第四章论题：第一是者的简单性、无限性与精神性——无限非量的累加（第四章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-无限不是「比有限再多一点」。
-
-## A1 — 原著中的应用
-
-解析稿把无限性判为第四章的三论题之一（第四章）。
+## A1 — 原著中的论证
+第四章从理智对可理解对象的认识能力、第一原理作为全部知识的最高对象、意志和能力的完满性，以及第一原理的简单性等方面展开论证。文本还区分同时拥有无限能力与连续产生无限多个结果，不能把时间上的无限序列直接等同于无限能力。
 
 ## A2 — 触发场景
+讨论者把“无限”理解为体积巨大、数量无穷，或把无限能力等同于已经连续产生了无限多个结果。
 
-把「无限」讲成越来越大。
+## E — 执行步骤
+1. 明确无限概念所指的对象和维度。
+2. 区分数量、延展、持续时间与完满性强度。
+3. 确定相关属性是理智、意志、能力、善还是存在。
+4. 说明有限程度为何构成限制。
+5. 检查论证是否从属性的无限性跳到不相关的数量结论。
+6. 将结论限定为文本实际论证的属性范围。
 
-## E — 可执行步骤
-
-1. 写下那句「无限」表述
-2. 查它是否按量的方式理解
-3. 标范畴错置处
-4. 写一句改述
-5. 请人复述含义
-6. 据复述再改
-
-**预期产出**：表述、量的理解、错置、改述、复述、再改。
-
-**判停条件**：须依计量标准比较大小的事项，按标准。
+**预期产出**：无限概念的维度、属性依据、论证路径和结论边界。
 
 ## B — 边界
+- 不要把司各脱的“无限”简单等同于现代数学无穷集合。
+- 连续发生的无限序列与同时具有无限能力不是同一概念。
+- 不应把第四章对理智、意志和能力的论证扩展成“意志优先于理智”；本书并未建立这一一般命题。
 
-范畴分辨易玄：解析要求落表述；故本卡以复述检验（第四章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第四章 的转述。
-- 须一处范畴错置。
-- 须一条改述。
-
-## 相关 Skills
-
-- `cangjie-scotus-tractatus-de-primo-principio-univocity-of-being`
-- `cangjie-scotus-tractatus-de-primo-principio-simplicity`
-- `cangjie-scotus-tractatus-de-primo-principio-necessary-being`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·邓斯·司各脱《论第一原理》（解析稿：约翰·邓斯·司各脱《论第一原理》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Scotus, *Tractatus de Primo Principio*, Chapter IV.
