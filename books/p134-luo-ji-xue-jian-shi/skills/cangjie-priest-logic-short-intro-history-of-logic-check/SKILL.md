@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 逻辑也有历史，会改、会长。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 作者在书末提供简短历史回顾和延伸阅读。本卡将其迁移为核查“逻辑学从未变化”这类绝对说法的工具；具体史实仍须引用可靠的逻辑史资料。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 「逻辑就那几条，几千年没变」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 抄下那句「自古如此」
 2. 史实一：19 世纪的数学化
