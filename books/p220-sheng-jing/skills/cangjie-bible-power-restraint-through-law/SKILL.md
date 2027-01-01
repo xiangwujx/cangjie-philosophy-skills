@@ -35,6 +35,14 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 该段为本卡补充**权力的积极保护义务**：约束掌权者不自利、不支配之外，还要检查其是否主动寻找被遗漏者、扶助弱者、修复伤害并保障群体基本福祉。领导责任应按被治理者的实际处境和照护结果检验。
 
+
+
+### 比较文本：《马可福音》10:42–45的非支配式领导
+
+耶稣指出外邦统治者常以权力辖制他人，随后明确要求门徒群体不采取这种方式；追求成为大者的人应作服事者，居首者应作众人的仆人。第45节以人子来服事并舍命作为这一领导观的根据。
+
+该段与《彼得前书》5:1–4的不可辖制、《以西结书》34章对失职牧者的责备互相呼应，补强本卡的领导方式约束：权力的正当性应通过服务和保护被治理者体现，不能以地位、支配或索取作为领导绩效。
+
 ## I — 方法论骨架
 
 **权力岗位必须受到外部规范和资源边界的约束；掌权者应持续接触共同规则，并以此抑制自我膨胀和任意偏离。**
@@ -94,6 +102,8 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 - 《以西结书》34章以牧者和羊群的先知性比喻批判失职领导，并描写上帝的牧养行动；现代应用可提炼领导者的积极照护责任，但不能把古代神学意象直接等同现代公共管理职位或福利制度。
 
+- 《马可福音》10:42–45针对门徒群体中的领导抱负和权力方式，强调服事与不辖制；不能把“作众人的仆人”解释为取消专业职责、组织授权或保护边界，也不能要求受害者无条件服从领导者。
+
 ## 审计信息
 
 - **原文锚点**：WLC，《申命记》17:14–20；比较 WLC《撒母耳记上》8:10–18、SBLGNT《彼得前书》5:1–4、WLC《箴言》31:1–9。
@@ -106,3 +116,4 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - **蒸馏日期**：2027-01-02
 - **比较文本**：WLC《以西结书》34:1–16 https://www.biblegateway.com/passage/?search=Ezekiel+34&version=WLC。
 - **研究辅助**：Daniel I. Block, *The Book of Ezekiel, Chapters 25–48* (NICOT), 34:1–16；Leslie C. Allen, *Ezekiel 20–48* (WBC)；关于牧者比喻与领导责任的研究 https://repository.sbts.edu/bitstream/handle/10392/5270/Ashley_sbts.pdp_0207A_10284.pdf。
+- **比较文本**：SBLGNT《马可福音》10:42–45 https://www.biblegateway.com/passage/?search=Mark+10%3A42-45&version=CSB%3BSBLGNT%3BKJV；NET Bible注释 https://classic.net.bible.org/passage.php?passage=Mar+10%3A42-45。
