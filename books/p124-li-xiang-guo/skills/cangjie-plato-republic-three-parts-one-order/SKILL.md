@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-republic-four-virtues, cangjie-plato-republic-big
 
 乱，往往不是规矩少，是位置错。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「各做各的事」判为核心结论，并把「正义即灵魂健康」列为最底层的价值命题（三 阶段二 卷四；一 核心立论）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-republic-four-virtues, cangjie-plato-republic-big
 - `cangjie-plato-republic-tyrannical-soul`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据435b–441c补入激情作为理性的盟友，并限定灵魂三分为功能分析。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
