@@ -22,7 +22,7 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 ## A1 — 原著内容与项目迁移
 
-解析稿把书名误读判为致命：此读一错，全书即成「反科学之书」（作者第二版前言）。
+作者在第二版前言澄清，其问题不在方法对立，而在认识目标及理解的先行条件（作者第二版前言）。
 
 ## A2 — 触发场景
 
@@ -49,7 +49,7 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 - I段为基于原著思想的项目提炼，不代表伽达默尔提出了同名操作方法。
 - E段为仓颉项目设计的执行流程，不得归为作者原著步骤。
-- R 段为原著相关论述的中文转述 第二版前言与本项目的方法归属规则 的转述。
+- R段为原著相关论述的中文转述，非逐字引文；版本边界见本书AUDIT.md。
 - 须一句辨读。
 - 须写边界。
 
@@ -61,8 +61,8 @@ related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-g
 
 ## 审计信息
 
-- **V1 来源定位**：以原著章节与概念定位定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：依据1965年德文第二版目录、前言及正文定位；R段为中文转述或转述·推断，非逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：汉斯-格奥尔格·伽达默尔《真理与方法》（解析稿：汉斯-格奥尔格·伽达默尔《真理与方法》LY.md）
+- **原文材料**：Hans-Georg Gadamer, *Wahrheit und Methode*，1965年德文第二版（增补版，Bard College Library托管PDF）；1960年初版尚未取得。
 - **蒸馏日期**：2026-12-23。
