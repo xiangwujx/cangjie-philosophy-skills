@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-three-questions-preface
 description: |
-  当你读完一本书、开完一次会，说不出「这对我有什么用」时使用：三问收束——它说什么、能否知道、与我何干；判据是「三问各一句＋一个动作」。适用于读书会、理论学习、培训复盘、自我教育。不适用于须依知识清单考核的学习测评（按测评）。英文触发： what has this to do with me?
+  当阅读《哲学片段》的核心问题时使用：准确复述题名页提出的三个问题，并追踪各章如何回应。判据是“三个原问题＋章节回应”。不把它改写成一般读书会的“这对我有什么用”三问。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 绪言 三问；一 1.1
-tags: [kierkegaard, reading, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-indirect-communication, cangjie-kierkegaard-philosophical-fragments-leap-not-inference]
----
+source_chapter: "题名页；第一章命题"
+provenance: author-structure
+tags: [kierkegaard, questions, structure, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-against-system]
 
-# 绪言三问：这份知识与我何干
+# 题名页三问：历史起点能否关涉永恒幸福
 
-## R — 原文 / 原著方法论资源
+## R — 原著问题依据
 
-解析以绪言三问为锚：本书能教给人什么、能否据此知道、这与我何干——三问构成阅读入口（绪言三问；一 1.1）。
+1844年题名页提出三个相互关联的问题：能否为永恒意识提供一个历史起点？这样的事件如何能够具有超出历史知识本身的意义？能否把永恒幸福建立在历史知识之上？这三问限定了全书思想实验的范围，不是一般的阅读反思问卷。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从三个问题出发，追踪“历史事件—个体关系—永恒幸福”之间的逻辑连接。
 
-不知道与自己何干，就等于没读。
+## A1 — 原著结构
 
-## A1 — 原著中的应用
-
-解析稿把绪言三问判为正文起点（绪言）。
+第一章比较苏格拉底式回忆与新的假设；第二、三章讨论教师、悖论与理智；第四、五章分析同时代者和后世门徒的关系。
 
 ## A2 — 触发场景
 
-读完写一篇摘抄了事。
+读者把题名页的三问改写成“书说什么、能否知道、与我何干”，导致原著问题被替换。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下三问的答案（各一句）
-2. 标出答不上的那一问
-3. 为它找一个例子
-4. 定一个本周可做的动作
-5. 做完记一句体会
-6. 写一句「与我何干」
+1. 原样记录题名页三个问题的含义。
+2. 将第一问对应到第一章的两种学习假设。
+3. 将第二问对应到历史事件与信仰关系。
+4. 将第三问对应到历史知识能否支撑永恒幸福。
+5. 检查第四、五章如何处理同时者和后世者。
+6. 总结全书对三个问题的假设性回答及其前提。
 
-**预期产出**：三答、缺项、例子、动作、体会、关系。
-
-**判停条件**：须依知识清单考核的学习测评，按测评。
+**预期产出**：三个原问题、章节映射、论证链、神学前提。
 
 ## B — 边界
 
-三问会流于空谈：解析要求假名式自推；故本卡要求落到动作（绪言）。
+- 三问不是通用读书法，也不是作者对任何知识学习提出的三个实用问题。
+- 全书以基督教假设为中心；不能删去该前提后把论证直接普遍化。
+- “历史知识”不等于所有历史研究无效；问题是它能否独自构成永恒幸福的根据。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 绪言、一 的转述。
-- 须三问各一句。
-- 须一个动作。
+*Philosophiske Smuler eller En Smule Philosophi* (1844), title page; chap. I, “Propositio”；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth`
-- `cangjie-kierkegaard-philosophical-fragments-indirect-communication`
-- `cangjie-kierkegaard-philosophical-fragments-leap-not-inference`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
