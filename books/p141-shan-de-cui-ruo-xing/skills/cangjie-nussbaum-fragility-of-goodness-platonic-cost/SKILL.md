@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-platonic-cost
 description: |
   当你想设计一套「不受外部干扰」的方案（制度、流程、人生规划）时使用：代价核算——列出为排除运气而必须放弃的东西；判据是「一项排除＋一项放弃」。适用于制度设计、风险对冲、教育规划、组织治理。不适用于须依法保障基本权利的底线事项（按法定）。英文触发： what immunity costs.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 柏拉图两章；一 第 3 层
+source_chapter: Part II Ch.4–7: Plato and Goodness without Fragility
+provenance: author_critique_of_platonic_immunity_to_luck_plus_project_level_cost_audit
 tags: [nussbaum, critique, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-independence, cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-nussbaum-fragility-of-goodness-thick-theory]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## R — 原文 / 原著方法论资源
 
-柏拉图式方案以排除运气、追求完全自足为务；解析指出其代价是削减爱、依赖与具体关系（柏拉图两章）。
+Part II重建并批判柏拉图试图使善摆脱脆弱性与运气影响的方案。Nussbaum认为，这种追求完满与免疫的理想可能牺牲具体关系、爱和外部善；本卡的“代价核算表”是项目级迁移。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## A1 — 原著中的应用
 
-解析稿把柏拉图两章判为「对自足理想的反面参照」（一 第 3 层；柏拉图两章）。
+第4—7章分别分析《普罗泰戈拉篇》《理想国》《会饮篇》《斐德罗篇》，展示柏拉图方案的不同面向。本卡将其迁移为制度设计中的代价审计，不等于所有理性设计都反人性。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## B — 边界
 
-代价说非否定理性设计：解析稿的立场是对运气开放而非放任；故本卡要求保底（柏拉图两章；二）。
+对运气保持开放不等于放弃风险管理；仍可设计制度保障，但须公开说明为排除脆弱性付出的关系、自由和参与代价。
 
 ### 使用纪律
 
