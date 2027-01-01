@@ -22,7 +22,7 @@
 ## 原著核验状态（2027-01-01）
 
 - 1989年Harvard University Press原版书目与五部分目录已核对。
-- Perlego授权电子书第一章公开预览已读取；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
+- Perlego授权电子书第一章公开预览已读取；inescapable-framework所需的“不可脱离框架”强论证定位在第二章pp.31–32，目前仅有学术引文支持；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
 - 12张卡中，recognition-struggle已隔离，暂停作为P128 Skill调用；disenchantment-loss已降级为项目综合工具；identity-as-orientation、dialogical-self、narrative-identity及三条历史主线相关卡片已根据学术页码引证修正来源定位和方法边界，但仍待1989年原著对应章节直接核验。
 - 新增作者本人1994年全书自述：直接确认内在性的两种现代方向、日常生活肯定的历史起点，以及表现主义转向与前两项变化的结构关系；详见SOURCE-ACCESS.md第20节。
 - 当前状态：**部分核验、未结案**。1994年作者自述是第一手辅助材料，不等于1989年原著全文；第一章授权预览部分直接核验，其余章节仍需合法原文。后续优先在线来源，不重复安排日本闭馆期间的馆藏操作；不转入P129。
