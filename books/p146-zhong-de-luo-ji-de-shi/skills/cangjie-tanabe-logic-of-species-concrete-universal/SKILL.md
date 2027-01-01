@@ -8,7 +8,7 @@ tags: [tanabe, concept, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-form-seized-by-politics, cangjie-tanabe-logic-of-species-practice-as-medium]
 ---
 
-# 普遍不是抽象的人类，是在某处实现的
+# “具体普遍”的比较性解释边界
 
 ## R — 来源依据与归属层级
 
