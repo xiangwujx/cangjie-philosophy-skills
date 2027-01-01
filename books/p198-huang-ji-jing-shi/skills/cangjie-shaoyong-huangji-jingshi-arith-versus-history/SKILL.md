@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-arith-versus-history
 description: |
   当一份材料把可算的部分与推断的结论混着写，读者误以为全都有据时使用：分层核——先分「数的结构」与「史的断言」；判据是「一张两栏对照表＋一条标注规则」。适用于数据报告、规划文本、投资分析、史志编纂。不适用于须依统一格式报送数据的事项（按格式）。英文触发： separate arithmetic from history.
 source_book: 邵雍《皇极经世》
-source_chapter: 导言（五层表第 1 层）
+provenance: project-tool
+source_chapter: 元会运世表；观物外篇上；后世《索隐》《书解》
 tags: [shaoyong, reading, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-derivation-marking, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth]
 ---
 
 # 哪段是算术，哪段是史论
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述五层模型第一层：信息识别——区分「数的结构」与「史的断言」；达成标准：能指出哪部分是算术，哪部分是历史主张（导言 表 1）。
+《皇极经世》同时包含数字结构、时间配置和历史叙述。分析时必须分开三层：算式是否正确、模型内部是否一致、历史事件是否确实按该模型发生。周期长度和历史对应需要独立证据；数目整齐、表格完整或能够事后配卦，都不能单独证明历史周期真实。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
