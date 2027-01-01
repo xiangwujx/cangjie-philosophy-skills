@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「图像」「技术性理论」列为须能解释并举例的概念（项目级概念理解）。
+第七篇讨论图像制作与人的自由，第八篇讨论理论的实践用途；把二者编排成三层认知链条属于项目综合。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-
 
 ## B — 边界
 
-理论也有代价：本项目此前分析理论生成须回到实践检验（第八篇 理论的实践用途）；故本卡要求回检（0）。
+理论与实践关系不能简化为工具有效性；第八篇还区分理论活动自身价值、现代技术用途及其伦理目的。
 
 ### 使用纪律
 
