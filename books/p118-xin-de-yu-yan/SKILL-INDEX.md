@@ -2,6 +2,8 @@
 
 - 原著：Jerry A. Fodor, *The Language of Thought* (1975)
 - 当前卡片：9张（原12张合并修订）
+- 结构验收：9/9均含R、I、A1、A2、E、B六段，source_chapter齐全，related_skills无断链
+- 状态：按现有证据范围结案；1975年原著完整正文未取得，来源边界已明确记录。
 - RIA++结构：9/9均含R、I、A1、A2、E、B六段
 - 原著来源与访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
