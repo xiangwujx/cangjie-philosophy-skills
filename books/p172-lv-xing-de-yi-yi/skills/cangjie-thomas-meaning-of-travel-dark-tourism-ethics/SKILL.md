@@ -1,66 +1,43 @@
 ---
 name: cangjie-thomas-meaning-of-travel-dark-tourism-ethics
 description: |
-  当一项参观、体验项目涉及他人苦难（遗址、灾区、贫困村落）时使用：伦理预审——查这次到访对当地人意味着什么；判据是「一条当地人视角＋一条限制条款」。适用于红色教育、灾区探访、贫困村体验、遗址参观。不适用于须依文物保护法规执行的事项（按法规）。英文触发： the ethics of dark tourism.
-source_book: 艾米莉·托马斯《旅行的意义》
-source_chapter: 第六章（末日旅游与伦理）
-tags: [thomas, ethics, cangjie]
-related_skills: [cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-observer-not-tourist, cangjie-thomas-meaning-of-travel-place-not-backdrop]
----
+  当旅行或参观涉及正在消失、受损或濒危的自然与文化地点时使用。依据第十一章“末日旅游伦理”：检查到访行为的环境影响、当地利益和观看苦难的伦理边界。
+source_book: Emily Thomas, The Meaning of Travel: Philosophers Abroad
+source_chapter: "Chapter 11, The Ethics of Doom Tourism, p. 178 ff."
+source_edition: "First edition, Oxford University Press, 2020"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [thomas, doom-tourism, ethics, environment]
+related_skills: [cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-space-view-shift]
+# 末日旅游：在濒危地点审查旅行伦理
 
-# 有些地方，去了要付伦理代价
+## R — 原著依据
+第十一章标题为“The Ethics of Doom Tourism”。出版社简介以濒危冰川和珊瑚礁为例，说明旅行者前往正在消失或受威胁的地点，会产生值得讨论的伦理问题。原书将这类旅行放在旅游伦理而非单纯景观消费的框架中。
 
-## R — 原文 / 原著方法论资源
-
-解析述本书的伦理线索：旅行触及苦难与死亡之地（末日旅游）时，伦理学问题随之而来（1.1；第六章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-去看别人的难处，得先问人家愿不愿意。
+## I — 方法骨架
+到访一个受威胁地点时，不能只计算旅行者获得了什么体验，还要评估到访对地点、生态系统、当地居民和公共认知造成的影响。
 
 ## A1 — 原著中的应用
-
-解析稿把伦理学线索判为全书的交汇点之一（1.1）。
+Thomas把前往濒危冰川和珊瑚礁的旅行作为“末日旅游”伦理问题。它同时涉及环境变化、游客动机、地点脆弱性以及旅行是否会加剧被观看对象的损害。
 
 ## A2 — 触发场景
+组织灾区、贫困地区、濒危生态地或受损遗址参观，只强调体验和传播价值，没有评估到访成本。
 
-把贫困当景观拍照。
+## E — 项目级执行步骤
+1. 明确地点正在面临的生态、文化或社会风险。
+2. 评估游客到访可能增加的压力和损害。
+3. 了解当地居民、管理者和保护机构的立场。
+4. 判断参观是否具有必要的教育或公共价值。
+5. 设定人数、路线、拍摄、消费和行为限制。
+6. 若损害风险超过公共价值，调整或取消活动。
 
-## E — 可执行步骤
-
-1. 写下那个参观点
-2. 写当地人的三种处境
-3. 写这次到访对他们的意义
-4. 定三条限制（拍照、进入、消费）
-5. 向当地人确认
-6. 按确认执行
-
-**预期产出**：参观点、三处境、意义、三限制、确认、执行。
-
-**判停条件**：须依文物保护法规执行的事项，按法规。
+**预期产出**：风险说明、利益相关者意见、访问限制和是否开展的决定。
 
 ## B — 边界
+- 本卡的六步伦理预审是现代项目工具，不是Thomas在书中逐条列出的程序。
+- 不能把所有濒危地点访问一概判为不道德；需结合实际影响和保护措施判断。
+- 保护法规、当地许可和安全要求优先于体验价值。
 
-限制会削弱体验：解析仍以伦理为先；故本卡要求确认（第六章）。
-
-### 使用纪律
-
-- R 段为解析稿对 1.1、第六章 的转述。
-- 须一条当地人视角。
-- 须一条限制条款。
-
-## 相关 Skills
-
-- `cangjie-thomas-meaning-of-travel-otherness-core`
-- `cangjie-thomas-meaning-of-travel-observer-not-tourist`
-- `cangjie-thomas-meaning-of-travel-place-not-backdrop`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：艾米莉·托马斯《旅行的意义》（解析稿：艾米莉·托马斯《旅行的意义》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Thomas, *The Meaning of Travel: Philosophers Abroad* (2020), Chapter 11, “The Ethics of Doom Tourism”.
+- OUP official book description: https://global.oup.com/academic/product/the-meaning-of-travel-9780198835417
