@@ -130,3 +130,13 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - 已新建Y.md研究底稿，内容依据1836年第一版重建；它不是缺失的原始中文源稿的恢复副本。
 - 当前环境未能将原始PDF写入用户Windows的`D:\Users\原著`，因此不声称已完成本地保存。原始PDF可从上述Wikimedia Commons页面访问；本轮也未生成可验证的本地PDF下载副本。
 - 9张卡的全目录结构与交叉引用复验已完成，全部RIA++段落齐全，相关Skill引用无断链。当前唯一未完成事项是将原始PDF保存到用户Windows的D:\\Users\\原著；本环境无法直接写入该本地路径，因此P112暂不作完整结案，不转入P113。
+
+
+## 10. 2027-01-01原始PDF下载复试
+
+- 已重新打开并核对Wikimedia Commons的1836年第一版PDF文件页：`Nature (IA naturemunroe00emerrich).pdf`。
+- 原始PDF直链（已由Commons页面的Original file链接实际打开）：https://upload.wikimedia.org/wikipedia/commons/0/08/Nature_%28IA_naturemunroe00emerrich%29.pdf
+- 文件元数据：PDF，110页，4.22 MB；书目信息为Ralph Waldo Emerson, *Nature*, Boston: James Munroe and Company, 1836。Commons文件页标注美国公有领域。
+- 本次再次尝试将PDF下载到当前会话工作目录`/mnt/data/Nature_1836_Emerson.pdf`，下载器返回失败；随后用Python标准库直接请求同一地址，因当前容器DNS解析失败（Temporary failure in name resolution）而无法建立连接。
+- 因此本次仍未生成可验证的本地PDF文件，也无法写入用户Windows目录`D:\\Users\\原著`。不得将网页可访问等同于本地保存完成。
+- 用户可通过上述直链打开原始PDF，并保存为`D:\\Users\\原著\\Nature_1836_Emerson.pdf`。保存动作完成前，P112唯一未完成事项仍为原始PDF本地保存；9张Skill的原著核验与结构验收不需重做。
