@@ -1,66 +1,50 @@
 ---
 name: cangjie-searle-mind-language-society-truth-independent-of-us
 description: |
-  当讨论滑向「你说你的、我说我的，各有各的真」时使用：独立性核查——把「陈述的真」与「我们的立场」分开；判据是「一条独立判据＋一处可核事实」。适用于舆情回应、争议调解、调查结论、理论争论。不适用于须依证据规则认定事实的诉讼裁判（按证据规则）。英文触发： truth is independent of us.
+  当争论把现实是否独立存在与我们如何知道现实混为一谈时使用：区分外部实在论、符合论真理和认识论证据。判据是“世界是否独立存在＋陈述如何为真＋我们如何知道”。适用于形而上学和科学知识讨论。
 source_book: 约翰·塞尔《心灵、语言和社会》
-source_chapter: 第 7 章
-tags: [searle, truth, cangjie]
-related_skills: [cangjie-searle-mind-language-society-social-construction-critique, cangjie-searle-mind-language-society-meaning-from-intentionality, cangjie-searle-mind-language-society-three-ontologies]
----
+source_chapter: "第一章《基本形而上学：现实与真理》"
+provenance: author-concept
+tags: [searle, external-realism, correspondence-truth, cangjie]
+related_skills: [cangjie-searle-mind-language-society-level-confusion, cangjie-searle-mind-language-society-social-construction-critique, cangjie-searle-mind-language-society-six-chapters-map]
 
-# 真理不随我们的说法转移
+# 外部实在论与符合论真理
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析述塞尔对罗蒂式相对主义的正面回击：真理是与独立实在的符合，相对主义错在否认实在的独立性（第 7 章）。
+第一章把两项默认立场区分开来：外部实在论认为存在一个独立于人类经验、思想和语言的真实世界；符合论真理认为陈述之所以为真，是因为世界中的事实确实如此。塞尔进一步区分本体论问题（什么存在）与认识论问题（我们如何知道），反对把验证困难直接当成现实不存在的证据。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先判断世界是否独立存在，再判断陈述如何对应事实，最后分析我们获得知识的证据路径。
 
-事实不因谁的说法而改变。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把第 7 章判为对相对主义的正面回应（第 7 章）。
+第一章以日常行动、科学研究和旅行温度判断说明：我们通常预设一个独立世界，并认为陈述真伪取决于事实，而不是我们的选择或语言偏好。
 
 ## A2 — 触发场景
 
-「各有各的说法，别争了」。
+有人因知识具有理论负载或存在多种描述框架，就断言不存在独立于我们的现实。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下争议陈述
-2. 写一条可核的判据
-3. 去核一次（查档／到场／问人）
-4. 写核出的结果
-5. 区分「事实」与「看法」
-6. 据此回应
+1. 写出争论中的现实主张。
+2. 区分对象是否独立存在与我们是否能够认识它。
+3. 写出相关陈述及其真值条件。
+4. 指明使陈述为真的事实。
+5. 区分证据不足、理论不确定和现实不存在。
+6. 对反实在论论证逐项检查其推论是否成立。
 
-**预期产出**：陈述、判据、核验、结果、区分、回应。
-
-**判停条件**：须依证据规则认定事实的诉讼裁判，按证据规则。
+**预期产出**：本体论主张、真值条件、事实依据和认识论限制。
 
 ## B — 边界
 
-符合论也有争论：解析并陈罗蒂之辩；故本卡只要求可核判据（第 7 章）。
+- “外部实在论”不是说所有关于世界的描述都简单或无争议。
+- 符合论真理不等于我们总能直接、无误地获得事实。
+- 不能把塞尔的实在论立场说成已经解决所有怀疑论问题。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第 7 章 的转述。
-- 须一条独立判据。
-- 须一处可核事实。
+John R. Searle, *Mind, Language and Society* (1998), ch. 1, “Basic Metaphysics: Reality and Truth”.
 
-## 相关 Skills
-
-- `cangjie-searle-mind-language-society-social-construction-critique`
-- `cangjie-searle-mind-language-society-meaning-from-intentionality`
-- `cangjie-searle-mind-language-society-three-ontologies`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·塞尔《心灵、语言和社会》（解析稿：约翰·塞尔《心灵、语言和社会》Y.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
