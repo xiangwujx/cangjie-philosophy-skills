@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-second-voyage, cangjie-plato-phaedo-oppone
 
 立场谈不拢，就先谈它推出来的结果。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「假设—检验」列为可迁移的方法，并定为内化层任务（一 层6）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-second-voyage, cangjie-plato-phaedo-oppone
 - `cangjie-plato-phaedo-four-proofs-audit`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据99e–102a撤销“共同假设协商法”的原文归属，恢复最强假设、后果一致性与上溯更高假设。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
