@@ -33,3 +33,9 @@
 
 - 第一章两张基础卡已按Perlego授权预览修订：strong-evaluation-map的强评价定义有直接原文节选支持；inescapable-framework的背景图景与道德本体论联系有部分原文支持，但“不可脱离框架”的完整论证仍待后续正文核验。
 - diagnose-not-restore已降级为项目综合工具：双栏盘点和“只补一项”流程不归于Taylor原著方法。disenchantment-loss同样为项目综合工具；recognition-struggle则已隔离，暂停P128调用。
+
+
+- **2027-01-01新增第一手辅助材料：**Taylor本人《Précis of Sources of the Self》（*Philosophy and Phenomenological Research*, 54(1), 1994, pp.185–186）全文可读取。它直接说明内在性两种现代方向（笛卡尔的自我控制、蒙田开启的自我探索）、日常生活肯定从宗教改革开始，以及表现主义转向如何建立在前两项变化之上。详见[SOURCE-ACCESS.md](SOURCE-ACCESS.md)第20节及审计文件第十四节。
+- **本轮结构性修订：**three-sources-genealogy、inwardness-lineage、ordinary-life-affirmation、expressivism-voice四张卡已依据Taylor本人摘要重写来源说明和方法步骤。特别纠正“奥古斯丁—笛卡尔—洛克三种并列类型”的误读：奥古斯丁为远源，笛卡尔代表自我控制，蒙田开启自我探索；洛克仍是原著第二部分重要专章节点。
+- **证据边界：**1994年摘要属于作者本人第一手全书自述，能够直接确认全书结构和作者对其论证的概括；但它不能代替1989年原著第二至第五部分正文。P128仍部分核验、未结案。
+- **执行边界：**日本新年闭馆期间不再安排日本馆藏联系、预约或到馆操作；后续优先使用可合法在线读取的作者本人文本、出版社材料和学术来源。已知闭馆信息不再重复作为待办。
