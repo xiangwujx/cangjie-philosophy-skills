@@ -22,7 +22,7 @@ related_skills: [cangjie-boethius-consolation-consolation-three-steps, cangjie-b
 
 ## A1 — 原著内容与项目迁移
 
-本项目原有分析把「无基督之名」判为千年悬案，并称此书站在两个时代门槛上（前言）。
+本卡把文本神学前提与可迁移洞见区分；“无基督之名”是历史研究问题，不能简化成无神论或纯世俗文本。
 
 ## A2 — 触发场景
 
@@ -43,11 +43,11 @@ related_skills: [cangjie-boethius-consolation-consolation-three-steps, cangjie-b
 
 ## B — 边界
 
-不可移植部分仍有价值：本项目原有分析不否定其神学面相；故本卡只作场合区分（前言）。
+不可迁移部分仍有思想史价值；项目工具只用于标记依赖条件，不做整体去神学化。
 
 ### 使用纪律
 
-- R 段为本项目原有分析对 前言、本项目使用纪律 的转述。
+- R段为拉丁文原著相关论述的中文转述，非逐字引文；具体原文位置见source_chapter与AUDIT.md。
 - 须两条可分。
 - 须声明。
 
