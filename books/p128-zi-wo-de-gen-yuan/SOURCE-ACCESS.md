@@ -94,3 +94,37 @@ Charles Taylor, *Sources of the Self: The Making of the Modern Identity*.
 - 当前仓库README提及源稿“查尔斯·泰勒《自我的根源》.md”，本轮在GitHub本书目录和Library均未找到该文件。
 - 本轮只记录已实际取得的原文预览、书目与目录；不声称已取得或逐章核验全书。
 - 本轮无法直接写入用户Windows本地目录D:\Users\原著；Perlego也不允许外部下载，不能声称已完成本地保存。
+
+
+## 7. 新增合法获取路径核查（2027-01-01）
+
+本轮未重复检索此前已排除的开放扫描站，而是补查正规电子书发行渠道及日本馆藏。
+
+### 7.1 正规授权电子书
+
+已确认同一著作存在Harvard University Press授权发行的电子书版本（电子版发行记录为1992年，不能直接标记为1989年初版数字扫描）：
+
+- Google Play Books：<https://play.google.com/store/books/details/Charles_Taylor_Sources_of_the_Self?id=GXILEAAAQBAJ>。页面列明作者、Harvard University Press、1992年电子版及购买/免费样章入口。
+- Rakuten Kobo：<https://www.kobo.com/ww/en/ebook/sources-of-the-self>。电子书ISBN 9780674257047，EPUB2、Adobe DRM，可购买并在Kobo阅读器/应用中阅读。
+- VitalSource：<https://www.vitalsource.com/ie/products/sources-of-the-self-charles-taylor-v9780674257047>。电子书ISBN 9780674257047，Harvard University Press发行，可购买终身eTextbook许可。
+- Perlego：<https://www.perlego.com/book/2094983/sources-of-the-self-the-making-of-the-modern-identity-pdf>。授权订阅阅读，完整阅读需订阅，不能下载为外部PDF/EPUB。
+
+**版本边界：**以上为授权电子发行渠道，所列电子版发行日期为1992年。它们可作为同一著作的合法全文阅读渠道，但在未逐项核对版权页、版次说明和文本差异前，不将其称为1989年初版扫描件，也不擅自断言分页与1989年纸本完全一致。若以其继续核验，应将电子版ISBN、平台和访问日期作为独立版本信息记录。
+
+### 7.2 1989年英文纸本馆藏与合法章节复制路径
+
+- CiNii Books书目记录确认1989年Harvard University Press英文版，601页，ISBN 0674824253 / 9780674824263；记录显示日本大学图书馆合计165馆有藏：<https://ci.nii.ac.jp/ncid/BA07651984>。
+- 该馆藏清单中可见东京大学总合图书馆及多个研究科图书室的1989年英文纸本记录；另有东京外国语大学、东京学艺大学、东京经济大学等馆藏记录。具体开放状态、校外阅览和馆际复制条件须以各馆OPAC及服务规则为准。
+- 这为通过所属图书馆的馆际借阅或合规章节复制取得1989年英文纸本内容提供了可执行路径；目前只确认馆藏记录，尚未确认任何一馆已同意复制或实际交付章节扫描件。
+
+### 7.3 日本国立国会图书馆数字资源的边界
+
+- NDL另有2010年日文译本《自我の源泉》的校对文本与EPUB数字资源；记录注明仅限国立国会图书馆馆内公开，并属于面向印刷障碍者的数字资料服务：<https://ndlsearch.ndl.go.jp/en/books/R100000002-I000010973883>。
+- 该资源是日文译本，不是1989年英文原著；其数字访问限制也不构成一般公众可远程下载的英文原文来源。本项目不以其替代英文原著。
+
+### 7.4 当前结论与下一步
+
+1. 已找到可购买/订阅的正规授权英文电子书渠道；这是目前可确认的合法全文阅读路径。
+2. 已确认1989年英文纸本在日本多所大学图书馆有藏，东京地区也有馆藏；可通过馆际借阅或合规章节复制取得。
+3. 尚未取得可由本项目直接读取的授权全文文件或合法交付的章节扫描件；未将任何受版权限制或来源不明的网络扫描件当作原著底本。
+4. 本轮未下载到可保存的合法原著文件，因此未声称已保存至用户本地目录。取得可合法下载/交付的文件后，再按要求保存到 `D:\\Users\\原著`，并记录版本、来源网址和获取日期。
