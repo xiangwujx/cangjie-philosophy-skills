@@ -8,7 +8,7 @@ tags: [tanabe, concept, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-practice-as-medium, cangjie-tanabe-logic-of-species-species-as-subject-risk]
 ---
 
-# 绝对媒介：绕不过去的中间环节
+# 绝对媒介：否定即肯定的辩证结构
 
 ## R — 原文 / 作者概念与论证资源
 
