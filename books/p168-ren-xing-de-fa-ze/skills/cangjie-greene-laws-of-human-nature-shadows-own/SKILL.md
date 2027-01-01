@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-shadows-own
 description: |
   当你对某类人特别反感，反应强度超出事件本身时使用：投射核查——查这份反感是否连着自己的某处；判据是「一处投射线索＋一条自审」。适用于自我检视、干部自律、团队冲突、家庭矛盾。不适用于须依诊疗规范处理心理问题的事项（按诊疗）。英文触发： own your shadow.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 二（回溯与审计自我）
+source_chapter: "Chapter 9: Confront Your Dark Side — The Law of Repression"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: author-argument
 tags: [greene, psychology, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-empathy-over-judgement, cangjie-greene-laws-of-human-nature-integrated-person, cangjie-greene-laws-of-human-nature-second-language]
 ---
 
 # 先认自己的阴影，才看得清别人
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析述本书的自我审计要求：理想型是能容纳自身阴影的人——先看见并承认自己的非理性与面具（二；一 任务设定）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+导言指出，人会压抑不愿承认的欲望和冲动，并通过借口与合理化掩盖它们；第九章以“面对自己的黑暗面”（Law of Repression）为主题。本卡的自我审查步骤是项目操作化，核心依据是作者要求识别自身被压抑的动机和反复出现的负面模式。
 
 ## I — 方法论骨架
 
