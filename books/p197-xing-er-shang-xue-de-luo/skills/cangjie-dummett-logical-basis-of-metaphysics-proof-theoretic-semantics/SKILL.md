@@ -3,18 +3,19 @@ name: cangjie-dummett-logical-basis-of-metaphysics-proof-theoretic-semantics
 description: |
   当一句断言的价值只被「它对不对」衡量，而忽略了它凭什么成立时使用：证明核——按证明或证成方式说明意义；判据是「一条证成路径＋一条意义说明」。适用于论证写作、政策说理、技术方案、教学讲解。不适用于须依检测数据判定的事项（按检测）。英文触发： proof-theoretic semantics.
 source_book: 迈克尔·达米特《形而上学的逻辑基础》
-source_chapter: 1.3（proof-theoretic semantics）
+provenance: author-argument
+source_chapter: Chapters 8–9 and 11
 tags: [dummett, logic, cangjie]
 related_skills: [cangjie-dummett-logical-basis-of-metaphysics-constructive-existence, cangjie-dummett-logical-basis-of-metaphysics-meaning-decides-metaphysics, cangjie-dummett-logical-basis-of-metaphysics-manifestation-argument]
 ---
 
 # 意义看证明，不看真值
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述术语：proof-theoretic semantics／证明论语义学——以证明／证成而非真值说明意义（1.3）。
+达米特讨论逻辑法则的证明论正当化，关注逻辑常项的意义如何与推理规则相联系，尤其是引入规则、消去规则及其和谐性。证明论语义学不等于“有证明就一定为真”；它要求解释规则为何构成对逻辑表达式意义的说明，以及规则系统是否存在不对称或循环性问题（第8—9、11章）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据现有可核原著材料所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-dummett-logical-basis-of-metaphysics-constructive-exist
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1991年版章节标题和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：迈克尔·达米特《形而上学的逻辑基础》（解析稿：迈克尔·达米特《形而上学的逻辑基础》LY.md）
