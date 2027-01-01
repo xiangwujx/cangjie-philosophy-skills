@@ -6,7 +6,7 @@ source_book: 阿兰·巴迪欧《存在与事件》
 source_chapter: 导论及全书思想史对话；具体段落待原文核验
 provenance: project_tool
 tags: [badiou, reading, intellectual-history, cangjie]
-related_skills: [cangjie-badiou-being-and-event-four-procedures, cangjie-badiou-being-and-event-meditation-number-uncertain, cangjie-badiou-being-and-event-theory-stress-test]
+related_skills: [cangjie-badiou-being-and-event-four-procedures, cangjie-badiou-being-and-event-meditation-number-uncertain, cangjie-badiou-being-and-event-self-membership-retreat]
 ---
 
 # 先核对思想谱系，再贴哲学标签
@@ -57,4 +57,4 @@ related_skills: [cangjie-badiou-being-and-event-four-procedures, cangjie-badiou-
 
 - `cangjie-badiou-being-and-event-four-procedures`
 - `cangjie-badiou-being-and-event-meditation-number-uncertain`
-- `cangjie-badiou-being-and-event-theory-stress-test`
+- `cangjie-badiou-being-and-event-self-membership-retreat`
