@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-nine-diagnostics, cangjie-fodor-modula
 
 ## R — 原文 / 原著方法论资源
 
-强制性运作：输入系统的加工不能被意志中止、不能被已有信念任意修改，只能拿到最终结果（三 2 前提二；一 层2）。
+强制运作指相关刺激出现时，输入系统自动启动并运行，不受主体有意识意志直接控制（Fodor 1983；Fodor 1985 Précis）。它与信息封装、有限中央可及性是不同特征，虽可能彼此关联，不应合并为同一判据。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-fodor-modularity-nine-diagnostics, cangjie-fodor-modula
 
 停不下来的，通常是底层在跑。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「强制性」列为输入系统的稳定经验特征之一，并指出封装解释强制性（三 2 前提二、三）。
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-fodor-modularity-nine-diagnostics, cangjie-fodor-modula
 ## E — 可执行步骤
 
 1. 选一个反应（看到红点想点、听到响动回头）
-2. 试三次叫停
-3. 记录能否停、停多久
-4. 找一例能停的对照
-5. 按结果分类（封装／可控）
-6. 对封装类改用设计手段（去掉诱因）
+2. 记录刺激出现后加工是否自动启动、是否可由意志直接阻止
+3. 区分“自动启动”与“能否改变后续判断/行为”
+4. 找到不同任务或不同阶段的对照
+5. 暂时判断强制性证据，不据此直接判定信息封装
+6. 将叫停观察仅作为项目级辅助探查，不作为单一诊断
 
 **预期产出**：反应、叫停结果、对照、分类、设计改动。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-fodor-modularity-nine-diagnostics, cangjie-fodor-modula
 
 ## B — 边界
 
-强制性有例外：解析稿强调程度问题；故本卡要求三次试验而非一次定论（三 2）。
+强制运作不等于绝对无法抑制，也不等于信息封装。叫停试验是有限的项目级观察工具，不能单独判定模块性。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-nine-diagnostics, cangjie-fodor-modula
 - `cangjie-fodor-modularity-isotropy-test`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
