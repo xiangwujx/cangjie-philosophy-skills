@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-self-examination
 description: |
   当你想改掉一个长期毛病（拖延、急躁、爱面子），靠下决心反复失败时使用：省察克治——只挑一个毛病、只在念头上抓、抓到了就换一个动作；判据是「一个毛病＋七天记录」。适用于自我修养、干部作风、家庭教育、习惯养成。不适用于临床心理与成瘾治疗（按医疗）。英文触发： examine and overcome, one at a time.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 4 层；一 第 5 层
+source_chapter: Upper and Lower Volumes: 省察、克治、致良知相关问答
+provenance: author_self-cultivation_practice_plus_project_level_habit_record
 tags: [wangyangming, practice, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-wang-yangming-chuanxilu-extend-liangzhi, cangjie-wang-yangming-chuanxilu-practice-in-affairs]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-省察克治：于念虑萌动处省察，逐一克治；以「必有事焉」代静坐，即事即学（一 第 4 层 三种操作）。
+《传习录》多处讨论省察、克治与致良知，强调在念虑发动处察觉偏差并及时克治。“每日挑一个毛病、七天记录”是项目级习惯训练，不是王阳明原文规定的周期；“必有事焉”也不能解释为简单废除静坐。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把「一念自省（省察克治）」判为第 4 层须掌握的三种操作之一（一 第 4 层）。
+省察克治属于王阳明的修养工夫。本卡把它转成小步记录流程，目的是降低操作负担，不应把记录表当作原著方法本身。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-one-thought-is-action, cangjie-
 
 ## B — 边界
 
-内省过度会自责：解析稿提示道德焦虑风险；故本卡要求只记出现不评判（一 第 4 层）。
+省察不等于反复自责或压抑念头；若出现持续痛苦、强迫性自我检查或临床问题，应停止自助流程并寻求专业帮助。
 
 ### 使用纪律
 
