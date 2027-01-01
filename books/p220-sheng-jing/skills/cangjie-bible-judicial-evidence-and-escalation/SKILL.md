@@ -3,7 +3,7 @@ name: cangjie-bible-judicial-evidence-and-escalation
 description: |
   当处理涉及严重指控、事实争议或复杂案件，且需要明确证据门槛与裁决权限时使用：先充分调查，再要求多名证人支持关键指控；疑难事项提交具备制度权限的裁判者，按其裁决处理。依据《申命记》17:2–13。此卡描述古代以色列法律文本中的制度安排，不可直接当作现代法律程序或普遍司法规范。
 source_book: 《圣经》
-source_chapter: 《申命记》17:2–13
+source_chapter: 《申命记》17:2–13；比较《民数记》35:9–34
 tags: [bible, deuteronomy, law, evidence, adjudication, escalation]
 related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-delegation-and-escalation]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 - **17:8–11**：地方难以裁决的案件，提交中央指定地点的祭司与当时的审判者，查明法律判断后按其裁决执行。
 - **17:12–13**：规定对拒不服从裁决者的处理，并以此维护该制度的权威。
 
-本段的结构重点是：调查核实、证据门槛、案件分流、权威裁决与执行。它处于古代以色列盟约法律和宗教—司法制度之中，不能脱离其历史制度背景。
+本段的结构重点是：调查核实、证据门槛、案件分流、权威裁决与执行。它处于古代以色列盟约法律和宗教—司法制度之中，不能脱离其历史制度背景。\n\n**比较文本：《民数记》35:9–34。** 该段为非故意致死案件设置庇护城，使涉事者在会众审判前免受血亲复仇；并区分故意与非故意致死，要求由会众按证据判断。它补充了“先保护人身安全、阻止私力报复，再进入裁决”的程序环节。两段法律文本的制度背景和具体规则不同，不应拼接成一套无差异的统一法典。
 
 ## I — 方法论骨架
 
@@ -68,9 +68,9 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》17:2–13。
-- **原文可核范围**：希伯来文数字底本；本次重点核对17:4、17:6–11及17:12–13的连续程序。
+- **原文锚点**：WLC，《申命记》17:2–13；比较文本《民数记》35:9–34。
+- **原文可核范围**：希伯来文数字底本；重点核对《申命记》17:4、17:6–11及17:12–13的连续程序，并以《民数记》35:9–34补充审判前庇护和故意／非故意区分。
 - **来源层级**：调查、多证人门槛、疑难上送和裁判执行来自文本；现代独立调查、利益回避、申诉与纠错是当代程序正义的操作化补充，不归为原文明确规定。
-- **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm
+- **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm\n- **比较文本**：https://www.sefaria.org/Numbers.35.9-34
 - **辅助核对**：https://www.blueletterbible.org/wlc/deu/17/8/s_170008
 - **蒸馏日期**：2027-01-02
