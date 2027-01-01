@@ -1,66 +1,46 @@
 ---
 name: cangjie-foucault-order-of-things-scope-statement
 description: |
-  当你只能拿到二手材料却要写一份判断性文本时使用：边界先行——先写清材料、再写结论强度；判据是「一句边界＋一条限缩」。适用于调研报告、评审意见、理论研究、风险评估。不适用于须作出全面认定的法定调查（按法定）。英文触发： state the boundary first.
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 材料限制；〇 锚点制度
-tags: [foucault, citation, cangjie]
-related_skills: [cangjie-foucault-order-of-things-no-quotes-without-text, cangjie-foucault-order-of-things-no-quotes-chain, cangjie-foucault-order-of-things-episteme-periods]
----
+  当研究材料只有目录、摘要、部分原文或二手研究时使用：先声明材料范围，再按证据强度限定结论。适用于研究报告、评审和理论综述；不把有限材料包装成全书核验。
+source_book: P153项目级研究工具（原著获取与证据管理）
+source_chapter: "项目级工具；不对应福柯原著章节"
+provenance: project-tool
+tags: [foucault-project, scope, evidence, cangjie]
+related_skills: [cangjie-foucault-order-of-things-no-quotes-without-text, cangjie-foucault-order-of-things-no-quotes-chain, cangjie-foucault-order-of-things-version-gap]
 
-# 三处材料，能撑起多少话
+# 先声明材料范围，再限定结论强度
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析先交代材料边界：未获正文，所据为库内三处材料；章次划分不在本篇列出，标【待核实】（〇 材料限制；锚点制度）。
+本工具用于管理原著获取不完整时的研究边界。它依据研究诚信与证据分层要求，不是福柯在《词与物》中提出的方法。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+材料能支持什么，结论就说到哪里。
 
-三份材料，写三份的话。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把材料边界判为开篇第一件事（〇）。
+本项目可确认《词与物》1966年法文原作、两部分十章目录及部分法文关键段落；未取得连续法文正文，因此可以校正核心概念，不声称完成全书逐页核验。
 
 ## A2 — 触发场景
 
-凭二手材料下全面判断。
+研究者依据少量摘录或二手资料，准备对整部著作作无保留判断。
 
 ## E — 可执行步骤
 
-1. 列出材料与来源
-2. 写每份支撑什么
-3. 写不能支撑的三点
-4. 把结论限缩
-5. 标待核项
-6. 请人复核
+1. 列出实际取得的材料、版本和日期。
+2. 区分直接核读、目录核对、书目记录、二手解释和项目推断。
+3. 逐项说明材料能支持的判断。
+4. 列出材料不能支持的结论。
+5. 按证据强度调整措辞。
+6. 新材料出现时只修订相关结论，不重复低收益检索。
 
-**预期产出**：材料、支撑、不能、限缩、待核、复核。
-
-**判停条件**：须作出全面认定的法定调查，按法定程序。
+**预期产出**：材料清单、证据层级、可支持结论、不能支持项、待核范围。
 
 ## B — 边界
 
-限缩显保守：解析宁保守；故本卡坚持（〇）。
+- 声明范围不是降低标准，而是防止过度主张。
+- 目录能支持结构判断，不能替代正文论证。
+- 本工具属于项目级研究管理方法，不归属福柯。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须一句边界。
-- 须一条限缩。
-
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-no-quotes-without-text`
-- `cangjie-foucault-order-of-things-no-quotes-chain`
-- `cangjie-foucault-order-of-things-episteme-periods`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
