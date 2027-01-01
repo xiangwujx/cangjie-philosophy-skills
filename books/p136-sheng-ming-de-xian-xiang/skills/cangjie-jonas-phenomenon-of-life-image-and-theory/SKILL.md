@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-image-and-theory
 description: |
   当你要解释「人为什么不满足于看见，还要建模、还要理论」时使用：三层递进——感觉（当下的刺激）、图像（可留存的印象）、理论（可推演的结构）；指出卡在哪一层；判据是「三层定位＋一处跃迁条件」。适用于认知设计、教学、产品界面、调研方法。不适用于须依操作手册执行的设备使用（按手册）。英文触发： from sense to image to theory.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 0 论证主线；2 概念 图像、技术性理论
+source_chapter: "Seventh Essay: Image-making and the Freedom of Man; Eighth Essay: The Practical Uses of Theory"
 tags: [jonas, cognition, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-practice-of-theory, cangjie-jonas-phenomenon-of-life-freedom-ladder]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-论证主线由运动、感觉推进到图像与理论的生成：图像使在场者得以留存，理论则以可推演的结构超出当下（0 逻辑重建）。
+约纳斯分别讨论感觉、视觉、图像制作和理论活动，分析人如何超出当下刺激形成可保持、可操作和可推演的表象。本卡的“感觉—图像—理论”三层结构是对相关论述的整理，不代表作者提出严格的心理发展阶段表。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-
 - R 段为解析稿对 0、2 的转述。
 - 须三层。
 - 须跃迁动作。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
