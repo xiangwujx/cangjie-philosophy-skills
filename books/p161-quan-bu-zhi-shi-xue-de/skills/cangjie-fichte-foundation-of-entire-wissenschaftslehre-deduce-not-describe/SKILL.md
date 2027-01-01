@@ -1,66 +1,50 @@
 ---
 name: cangjie-fichte-foundation-of-entire-wissenschaftslehre-deduce-not-describe
 description: |
-  当你的报告只是把现象列了一遍，读的人问「所以为什么会这样」时使用：演绎补齐——从一条起点推出该现象为何必然出现；判据是「一条起点＋一条必然环节」。适用于调研报告、病理分析、案例写作、理论文章。不适用于须依统计方法作描述性分析的报告（按统计）。英文触发： deduce, do not merely describe.
-source_book: 约翰·戈特利布·费希特《全部知识学的基础》
-source_chapter: 1.1
-tags: [fichte, method, cangjie]
-related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-act-not-fact, cangjie-fichte-foundation-of-entire-wissenschaftslehre-first-principle, cangjie-fichte-foundation-of-entire-wissenschaftslehre-system-ambition]
----
+  当重建《全部知识学的基础》的论证方法时使用：从意识和经验的必要条件出发，演绎其先验结构，而非把心理现象或经验事实直接当作最终根据。判据是“起点＋必要条件＋演绎关系”。不声称本书已经完成全部理论知识的完整系统。
+source_book: J. G. Fichte《全部知识学的基础》
+source_chapter: "Erster Theil, §§1–3；Dritter Theil, §§5–11"
+provenance: author-structure
+tags: [fichte, transcendental-deduction, method, cangjie]
+related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-tathandlung-first-principle, cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles, cangjie-fichte-foundation-of-entire-wissenschaftslehre-context-1794]
 
-# 哲学不是描述世界，是演绎世界
+# 从必要条件演绎意识结构
 
-## R — 原文 / 原著方法论资源
+## R — 原著结构依据
 
-解析述本书的任务定位：哲学的任务不是描述世界，而是演绎世界——把表象、感觉、知性、理性、时间、因果全部推导为同一本原行动的展开环节（1.1）。
+《全部知识学的基础》以自我自设及其与非我的关系为出发点，演绎意识和经验的必要结构。它不把经验心理现象或外部事实当成最终根据，而追问这些现象何以可能。已刊文本包括第一部的基本原理和第三部的实践科学基础；理论部分另有1795年《知识学特有性质纲要》作补充，不能声称本书单独完成了全部理论系统。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从不可再还原的先验起点出发，逐步推导意识和经验的必要条件。
 
-只列现象，回答不了「为什么必然」。
+## A1 — 原著中的论证结构
 
-## A1 — 原著中的应用
-
-解析稿把「演绎而非描述」判为本书的方法定位（1.1）。
+第一部§§1–3提出知识学原理；第三部§§5–11展开实践科学基础。1795年另有《知识学特有性质纲要》讨论理论能力，不能把它混入本书而不注明。
 
 ## A2 — 触发场景
 
-报告列十条现象，一条原因没有。
+研究者用“人们通常这样想”或“经验中经常如此”作为最终根据，却没有解释这些经验结构为何可能。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下核心现象
-2. 找一条能生成它的起点
-3. 写三步推演
-4. 标哪一步是必然的
-5. 写一句「为何必然如此」
-6. 请人挑一处推不出
+1. 写出待解释的意识或经验结构。
+2. 追问它成立所需的先验条件。
+3. 找出知识学基本原理中的起点。
+4. 标明每一步推导依赖的前提。
+5. 区分原著已完成的演绎与其他作品补充的部分。
+6. 检查结论是否超出文本实际论证范围。
 
-**预期产出**：现象、起点、三步、必然步、为何、挑剔。
-
-**判停条件**：须依统计方法作描述性分析的报告，按统计。
+**预期产出**：问题、先验条件、原理起点、推导链和文本边界。
 
 ## B — 边界
 
-演绎易过度自信：解析亦记其危险；故本卡要求接受挑剔（1.1）。
+- 先验演绎不是经验归纳，也不是从一个命题直接推出所有经验事实。
+- 本书已刊文本没有完整展开全部理论部分。
+- 不能把后续著作的论证倒灌进1794/95文本。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 1.1 的转述。
-- 须一条起点。
-- 须一条必然环节。
+Fichte, *Grundlage der gesammten Wissenschaftslehre* (1794/95), Erster Theil, §§1–3 and Dritter Theil, §§5–11; compare *Grundriss des Eigenthümlichen der Wissenschaftslehre in Rücksicht auf das theoretische Vermögen* (1795).
 
-## 相关 Skills
-
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-act-not-fact`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-first-principle`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-system-ambition`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·戈特利布·费希特《全部知识学的基础》（解析稿：约翰·戈特利布·费希特《全部知识学的基础》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
