@@ -1,66 +1,44 @@
 ---
 name: cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading
 description: |
-  当你读一份材料分不清哪些是定义、哪些是分类、哪些是主张时使用：三层分读——逐段标出它在做哪件事；判据是「逐段三层标注＋一条总结」。适用于读理论、读政策、读方案、备课。不适用于须依条文逐条执行的办理事项（按条文）。英文触发： read in three layers.
-source_book: 西周《百一新论》
-source_chapter: 合规说明·三；表1 第1层
-tags: [nishi, reading, cangjie]
-related_skills: [cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic, cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-two-column-check]
----
+  当研究《百一新论》时，需要避免只摘取“哲学”一词或把全书压缩成单一政治观点时使用。以术语、知识结构和规范应用三个层次组织阅读；这是研究者的综合框架，不是作者自述的三层理论。
+source_book: Nishi Amane, Hyakuichi Shinron (百一新論)
+source_chapter: "Project synthesis across Volume I and Volume II"
+source_edition: "Meiji 7 (1874)"
+provenance: project-synthesis
+application_type: reading-framework
+tags: [nishi-amane, reading-framework, terminology, knowledge-structure, institutions]
+related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching]
+# 三层阅读：术语、知识结构与规范应用
 
-# 读它要分三层：造词、分科、论政
+## R — 来源依据
+这是对《百一新论》文本主题的项目级综合，不是西周明确提出的三层理论。全书涉及多种教门与中国思想史，末尾出现“哲学”一词，并将物理、心理、天道人道和教法联系起来；卷上还区分法与教。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+阅读近代思想文本时，同时考察术语如何形成、知识如何组织、规范如何进入制度和实践。三个层次相互关联，但不能互相替代。
 
-解析述：读它须分清「译名之立」「学科之分」「政教之判」三层——能指出某段是造词、某段是分科、某段是论政（合规说明·三；表1 第1层）。
+## A1 — 项目级阅读框架
+1. **术语层**：考察“哲学”“物理”“心理”“法”“教”等词在文本中的历史含义。
+2. **知识结构层**：考察物理与心理、观门与行门之间的关系，以及作者如何组织知识。
+3. **规范应用层**：考察人道、教法、法与教如何进入具体社会秩序。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+注意：关于“学属于观门、术属于行门，学先术后”的明确表述，见西周另一文本《知说三》，不能未经核验就归入《百一新论》。
 
-## I — 方法论骨架
+## E — 项目级阅读步骤
+1. 为关键术语建立历史语义表。
+2. 按文本顺序梳理概念之间的关系。
+3. 标出自然知识、心理研究和规范教化之间的连接。
+4. 区分原文明确论述与研究者归纳的结构。
+5. 检查某个局部命题是否被过度提升为全书总论。
+6. 形成分层但相互关联的解释。
 
-先分清它在做什么，再判断它做得对不对。
-
-## A1 — 原著中的应用
-
-解析稿把三层分读判为第1层检验标准（表1 第1层）。
-
-## A2 — 触发场景
-
-把定义当主张来反驳。
-
-## E — 可执行步骤
-
-1. 取一份材料的前五段
-2. 逐段标层（造词／分科／论政）
-3. 标混层的段落
-4. 分别评价
-5. 写一条总结
-6. 请人复核一段
-
-**预期产出**：五段、标注、混层、评价、总结、复核。
-
-**判停条件**：须依条文逐条执行的办理事项，按条文。
+**预期产出**：术语表、概念结构图、规范应用分析和证据边界。
 
 ## B — 边界
+- 三层框架是研究者的整理工具，不是西周原文中的固定体系。
+- 不将《知说三》的“学／术”定义直接归入《百一新论》。
+- 不以卷末三次出现的“哲学”一词取代对全书主体的阅读。
 
-分层会切碎文气：解析以辨为要；故本卡要求总结（合规说明·三）。
-
-### 使用纪律
-
-- R 段为解析稿对 合规说明·三、表1 第1层 的转述。
-- 须逐段三层标注。
-- 须一条总结。
-
-## 相关 Skills
-
-- `cangjie-nishi-amane-hyakuichi-shinron-text-is-polemic`
-- `cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume`
-- `cangjie-nishi-amane-hyakuichi-shinron-two-column-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：西周《百一新论》（解析稿：西周《百一新论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Nishi Amane, *Hyakuichi Shinron* (1874), Volumes I–II.
+- Harimoto Takafumi, “西周の『哲学』再考,” *国際哲学研究* 8 (2019), pp. 131–141.
