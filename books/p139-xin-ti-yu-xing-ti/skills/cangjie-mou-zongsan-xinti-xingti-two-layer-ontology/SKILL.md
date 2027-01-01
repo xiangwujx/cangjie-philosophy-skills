@@ -2,8 +2,9 @@
 name: cangjie-mou-zongsan-xinti-xingti-two-layer-ontology
 description: |
   当你要区分「被建构出来的现象」与「不依建构的实相」时使用：两层定位——问该对象是否依主体执取而成、去掉执取后还剩什么；判据是「一处定位＋一个检验」。适用于理论辨析、心理观察、教育反思、艺术评论。不适用于须依客观标准检测的物理测量（按标准）。英文触发： two layers of being.
-source_book: 牟宗三《心体与性体》
-source_chapter: 0 概念理解；3 结构
+source_book: 牟宗三《现象与物自身》《佛性与般若》等后期著作（跨著作理论延伸）
+source_chapter: Cross-work extension: 牟宗三《现象与物自身》《佛性与般若》等后期文本; not a direct chapter method in 《心体与性体》
+provenance: cross_work_theoretical_framework_plus_project_level_ontology_check
 tags: [mou, ontology, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mo
 
 ## R — 原文 / 原著方法论资源
 
-两层存有论：依执而成的现象层与不依执的实相层须分辨，前者非虚妄而后者非另一世界（0 概念理解；3 结构）。
+“执/无执两层存有论”的成熟系统表述主要见于牟宗三后期《现象与物自身》《佛性与般若》等著作。无执层关联自由无限心与智的直觉，执层关联有限识心与现象经验；两者不是两个彼此隔绝的世界，而是同一对象在不同主体活动方式中的不同存有层次。此卡属于跨著作理论延伸，不是《心体与性体》直接提出的完整方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mo
 
 ## A1 — 原著中的应用
 
-解析稿把「两层」判为概念类型学的一部分（0 第 2 层；4 方法）。
+后期研究指出，两层存有论的成熟表述晚于《心体与性体》，主要见于《现象与物自身》《佛性与般若》。本卡将其迁移为主体认识方式分析，必须注明跨著作来源。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mo
 
 ## B — 边界
 
-两层说有其语境：解析稿保留义理框架；故本卡只作辨析（0）。
+不能把“执/无执”简化为“主观建构/客观实在”，也不能把无执理解为普通心理上的不执着；须说明自由无限心、智的直觉与有限识心的理论前提。
 
 ### 使用纪律
 
