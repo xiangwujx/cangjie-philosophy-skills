@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.11 q.2, d.13 q.1, d.14 q.2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.11 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -167,6 +167,27 @@ q.9还提出几项重要限定：
 **证据边界：**SCTA/LombardPress的拉丁转录将该文本标识为 *Reportatio* II, q.9（*wo-b2q9*），并明确记录其唯一见证为Lyon 1495，原书页297v–299v；该转录由Jeffrey C. Witt负责转录与TEI编码，版本状态标为draft，许可为CC BY-NC-SA 4.0。它足以支持本问的方法筛查，但尚未与1981年OTh V批判版逐行校勘。里昂版印刷问号XI与SCTA所标Reportatio问次q.9之间存在编号差异，引用时应同时注明，不可只写“Questio XI”而误认问次。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 9, resource *wo8uy7-d1e2003*, witness Lyon 1495, pp.297v–299v；https://reader.lombardpress.org/text/wo8uy7/wo8uy7-d1e2003。
+
+### 补充：区分永恒生产与在受造物中的时间性显现（Ordinatio I, d.14 q.1）
+
+Lyon 1495的d.14 q.1讨论圣灵是否有双重发出：永恒发出与时间性发出。奥卡姆指出，这一困难在很大程度上来自“发出/进程”（processio）一词的语义用法，而不是来自上帝内部发生了两次不同的生产。
+
+他区分：
+- **永恒的被动生产**：一个神圣位格由另一位格永恒地产生。
+- **带有受造物中新存在方式的时间性发出**：同一位格在某个理性受造物中以确定方式新显现/存在。此处的新颖性在受造物及其与该位格的关系情形，不意味着上帝内部新增加一个绝对实体或真实关系实体。
+
+奥卡姆允许按圣徒的用语，把“时间性发出”称为真实的；但“真实”在这里表示圣灵确实在时间中向受造物显现或以新方式存在，不表示“时间性发出”本身是一个新实体或一个新关系偶性。类似地，说上帝真实地创造、真实地支配，并不意味着“创造”或“支配”必然是上帝内部新增的独立实体。
+
+**执行步骤：**
+1. 遇到“发出/进程/派遣/显现”等过程名称，先区分它指生产关系、受造物中的新效果，还是两者兼有。
+2. 标出变化发生在哪一端：上帝/行动者一侧，还是受造物/接受者一侧。
+3. 若新颖性发生在受造物一侧，不要自动推断行动者内部新增了一个真实关系或绝对实体。
+4. 区分“事件真实发生”与“事件名称指称一个独立实体”；过程可以真实，而不必成为一个额外实体。
+5. 检查同一过程名称是否在不同语境中有不同的约定用法；不能把词语的外延变化当成现实中多出一次生产。
+
+**边界：**此方法用于三位一体中的圣灵永恒发出与时间性使命/显现。可迁移的是过程词、受造效果与行动者内部本体承诺的区分；不能把其神学结论直接推广为所有因果过程都不在原因一侧产生真实关系。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.14 q.1, resource *wo8uy7-d1e954*, Lyon 1495, pp.184v–185v。OTh III逐行映射待核。
 
 ### 补充：区分位格本身的赐予与受造恩赐的赐予（Ordinatio I, d.14 q.2）
 **版本映射限制：**此处的d.14 q.2明确指Lyon 1495转录资源 *wo8uy7-d1e966*，讨论圣灵是否以自身位格被赐予。OTh III批判版d.14 q.2（pp.425–432）在现有审计材料中对应的是“上帝有时以更多中介完成本可用更少中介完成之事”的另一问文。两者同属第一卷第十四辨，但不能仅凭相同q编号视为同一文本。当前Skill只把Lyon 1495问文作为方法来源，不把“更多中介”论证归入本节。
