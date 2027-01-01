@@ -11,7 +11,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 # 这是一张经过筛选的地图
 
-## R — 原文 / 原著方法论资源
+## R — 来源与项目工具归属
 
 本书以标准观点和证据主义为组织轴心，选取若干主要理论和挑战构成知识论导论。把它标注为一张有筛选轴心、篇幅取舍和时代边界的“地图”，是项目级教材审读工具。
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ### 使用纪律
 
-- R 段为解析稿对 一 的转述。
+- R段依据2003年原版对应章节作中文概括，不是逐字引文。
 - 须三处标注。
 - 须一条补图计划。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2003年原版九章目录及关键概念定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·费尔德曼《知识论》（解析稿：理查德·费尔德曼《知识论》SY.md）
+- **底本**：Richard Feldman, Epistemology, Prentice Hall, 2003, ISBN 0-13-341645-3；原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
