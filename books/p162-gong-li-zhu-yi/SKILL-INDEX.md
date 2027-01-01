@@ -1,43 +1,39 @@
-# 约翰·斯图亚特·密尔《功利主义》· Skill 索引
+# John Stuart Mill《功利主义》· Skill 索引
 
 - 原著：*Utilitarianism*
-- 作者：John Stuart Mill
-- 本轮底本：1879年伦敦Longmans, Green, and Co.第七版
-- 数字文本：Project Gutenberg #11224，完整英文文本
-- 全书结构：五章
-- 卡片数：10（8项作者方法资源＋2项项目级工具）
+- 本项目主要底本：London, Parker, Son, and Bourn, 1863（首个单行本）
+- 首次连载：1861年*Fraser's Magazine*三篇文章
+- 卡片数：10（8项作者概念资源＋2项项目级工具）
 
-## 作者方法资源（8项）
+## 作者概念资源（8项）
 
 | # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-mill-utilitarianism-quality-of-pleasure` | 快乐的质与量：胜任评者比较法 | 第二章 |
-| 2 | `cangjie-mill-utilitarianism-greatest-happiness` | 最大幸福原则：无偏地衡量所有相关者 | 第二章 |
-| 3 | `cangjie-mill-utilitarianism-motive-irrelevant` | 区分动机、意图与行为者品格 | 第二章及脚注B |
-| 4 | `cangjie-mill-utilitarianism-rules-middle-level` | 次级原则：以经验规则指导行动，并在冲突时回到第一原则 | 第二章 |
-| 5 | `cangjie-mill-utilitarianism-sanction-internal` | 道德制裁：外部约束、良心与社会感情 | 第三章 |
-| 6 | `cangjie-mill-utilitarianism-no-proof-but-test` | 终极目的的论证：证明边界与经验依据 | 第一、四章 |
-| 7 | `cangjie-mill-utilitarianism-virtue-as-part-of-happiness` | 德性成为幸福的组成部分：联想、欲望与习惯 | 第四章 |
-| 8 | `cangjie-mill-utilitarianism-justice-as-part` | 正义分析：从权利、应得与安全感追溯效用 | 第五章 |
+| 1 | `cangjie-mill-utilitarianism-quality-of-pleasure` | 快乐有质的差异：胜任评者与高等快乐 | Chapter II |
+| 2 | `cangjie-mill-utilitarianism-greatest-happiness` | 最大幸福原则：将所有相关者的幸福纳入同一标准 | Chapter II |
+| 3 | `cangjie-mill-utilitarianism-rules-middle-level` | 以次级原则处理日常行动，冲突时回到功利原则 | Chapter II |
+| 4 | `cangjie-mill-utilitarianism-sanction-internal` | 外部制裁与内在良心：道德动机的两种来源 | Chapter III |
+| 5 | `cangjie-mill-utilitarianism-no-proof-but-test` | 功利原则的证明：欲求证据与推论边界 | Chapters I, IV |
+| 6 | `cangjie-mill-utilitarianism-virtue-as-part-of-happiness` | 德性成为幸福的组成部分：联想、欲望与习惯 | Chapter IV |
+| 7 | `cangjie-mill-utilitarianism-justice-as-part` | 正义与功利：权利和安全的特殊地位 | Chapter V |
+| 8 | `cangjie-mill-utilitarianism-motive-irrelevant` | 区分行为意图、动机与行为者品格 | Chapter II脚注 |
 
 ## 项目级工具（2项）
 
 | # | Skill | 名称 | 用途 |
 |---|---|---|---|
-| 9 | `cangjie-mill-utilitarianism-bentham-vs-mill` | 比较边沁与密尔：从原文差异而非标签出发 | 跨文本比较 |
-| 10 | `cangjie-mill-utilitarianism-quality-citation` | 《功利主义》版本与引文管理 | 版本管理 |
+| 9 | `cangjie-mill-utilitarianism-bentham-vs-mill` | 比较边沁与密尔的功利主义 | 跨文本比较 |
+| 10 | `cangjie-mill-utilitarianism-quality-citation` | 引用《功利主义》，先锁定版本 | 版本与引文管理 |
 
 ## 使用纪律
 
-1. 第二章的快乐质差异必须连同胜任评者条件解释；不得把它转成专家身份等级。
-2. 最大幸福原则指向所有相关者的幸福，且须区分道德标准与行动动机。
-3. “动机无涉”不能误写为“意图无涉”；密尔在脚注B明确区分 motive 与 intention。
-4. 次级原则是经验形成的中间规则；密尔并未在本书中提出后世完整的规则功利主义体系。
-5. 第三章区分外部制裁与内部良心，并以社会感情解释功利道德的最终制裁。
-6. 第四章的可欲性论证须作为有争议的心理—经验论证重建，不得说成无争议的演绎证明。
-7. 德性可通过联想成为幸福的组成部分；意志可经习惯获得稳定性。
-8. 第五章须保留权利、应得、守信、公正、平等、惩罚感与安全利益之间的论证结构。
-9. 作者方法资源与项目级比较/版本工具必须分层标注。
+1. 1863年单行本是本项目主要底本；1879年Gutenberg文本是第七版，不得冒充初版。
+2. 快乐质量通过胜任评者对两种体验的比较判断，不以阶层或学科身份替代。
+3. 最大幸福原则要求无偏考虑所有相关者，不等于多数票。
+4. 正义分析须处理权利、对应义务和安全，不可简化成短期效率。
+5. 区分意图与动机；密尔没有主张行为评价“只看结果”。
+6. 第四章提出的是一种终极目的证明，不是“无需证明”；其推论存在可讨论的争议。
+7. 实际目录为10张卡；旧索引中的幽灵条目已清除。
 
-- 原著获取、版本与文本范围：SOURCE-ACCESS.md
-- 原著对照与来源归属审计：SOURCE-AUDIT.md
+- 原著版本与文本定位：SOURCE-ACCESS.md
+- 来源归属与验收：SOURCE-AUDIT.md
