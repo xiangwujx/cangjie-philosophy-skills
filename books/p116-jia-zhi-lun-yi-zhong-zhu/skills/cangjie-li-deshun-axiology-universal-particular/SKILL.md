@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-universal-particular
 description: |
   当有人说「各地情况不同，别拿一套标准来」，或反过来「必须一刀切」时使用：三问定位——这套标准管的是什么层面、差异是否影响该层面、有无不可让的底线；判据是「三问＋一条底线」。适用于政策落地、经验推广、跨文化合作、行业规范制定。不适用于有明文统一要求的执行事项（按统一）。英文触发： universal or particular, and where is the floor?
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 第十章；2.2 现实启发
+source_chapter: "第三篇第十章第三节“普遍主义与特殊主义”"
 tags: [li-deshun, norm, cangjie]
 related_skills: [cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-deshun-axiology-nonhuman-subject, cangjie-li-deshun-axiology-two-scales]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-de
 
 差异要认，底线也要有。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「普遍主义与特殊主义」列为第十章议题，并指出本书要回答「价值多元而不滑向相对主义」（1.3；2.2）。
 
