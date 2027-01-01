@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-abstract-word-audit
 description: |
   当文件或讲话里满是抽象动词（加强、优化、提升、高度重视），实际无人知道该干什么时使用：逐词落地——每个抽象词后必须跟一个「谁在何时做什么、做到什么算完成」；判据是「每个词一条可查动作」。适用于公文修改、会议纪要、任务分派、绩效指标。不适用于纯表态性文字（按表态）。英文触发： translate abstractions into actions.
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 前言 应用；2 核心形态
+source_chapter: 项目级应用；依据初刊 §I–II
 tags: [peirce, writing, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie-peirce-how-to-make-ideas-clear-definition-not-enough, cangjie-peirce-how-to-make-ideas-clear-clarity-as-cost]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-本文的操作化启示是「意义的审查」：遇抽象概念不问它指什么，而问它在实践中带来什么可观察的差别（前言 应用）。
+将抽象词转成“谁、何时、做什么、如何判完成”是现代公文与组织管理应用。其理论依据是Peirce要求澄清概念对象可能具有的实践后果与行动习惯（初刊§I–II），但原文没有要求每个抽象词都必须改写成岗位动作。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 抽象词后面必须站一个动作。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把该问法判为个人清晰化思考与组织沟通审计的共同第一课（前言 应用）。
+抽象词动作化是项目级工具，依据初刊§I–II的实践后果准则。
 
 ## A2 — 触发场景
 
