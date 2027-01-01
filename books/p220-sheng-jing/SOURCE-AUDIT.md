@@ -792,3 +792,15 @@
 - **边界**：36章的支派土地与婚姻限制属于古代制度，不移植为现代婚姻或财产权规则。27章与36章的法律叙事关系、编纂层次及其历史背景存在学术讨论，不把它简化为现代立法听证。
 - **原文与研究核对**：WLC／Sefaria《民数记》27:1–11 https://www.sefaria.org/Numbers.27.1-11?lang=bi；《民数记》36:1–12 https://www.sefaria.org/Numbers.36.1-12?lang=bi；Eryl W. Davies, *Numbers*相关注释 https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century_bible_commentary_davies.pdf；《民数记》法律叙事研究 https://www.degruyterbrill.com/document/doi/10.1515/9783110707014-004/html。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；群体申诉与补偿卡补入个案推动规则修订及二阶后果复核。
+
+
+### 《以赛亚书》58:1–12敬虔实践与社会修复的交叉核对（2027-01-02）
+
+本轮核对 WLC《以赛亚书》58:1–12，将其作为 `cangjie-bible-prophetic-justice-audit` 的比较文本，不新增独立Skill。
+
+- **文本观察**：58:1–5指出群体一面禁食祷告，一面追求自身利益、压迫工人、争吵和动武；58:6–7说明所要求的禁食包括解除不义束缚、释放受压迫者、分享食物、接纳无家者、给赤身者衣服；58:12将结果指向修补破口、重建街道。
+- **方法补充**：将公共伦理审查扩展到劳动关系、食物、住所、衣物、解除制度性束缚和公共环境修复，避免只检查礼仪或身份声明。
+- **与《以赛亚书》1章的关系**：1:10–17强调停止作恶、学习行善、寻求公正、保护孤儿和寡妇；58章更具体地呈现劳动压迫、资源分享和社会重建。两段互补，不新增重复卡。
+- **边界**：58章批判禁食与压迫并存的特定实践，不是否定所有禁食或礼仪；现代应用须核实实际劳动关系和资源分配，不能仅凭宗教活动形式作事实指控。
+- **原文与研究核对**：WLC《以赛亚书》58章 https://www.biblegateway.com/passage/?search=Isaiah+58&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=isa+58%3A1-12；Working Preacher, “Commentary on Isaiah 58:1–12” https://www.workingpreacher.org/commentaries/revised-common-lectionary/ash-wednesday/commentary-on-isaiah-581-12-4；Cambridge Bible for Schools and Colleges https://biblehub.com/commentaries/cambridge/isaiah/58.htm。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；先知性公共伦理卡补入劳动关系、基本生活资源和社会修复的检查维度。
