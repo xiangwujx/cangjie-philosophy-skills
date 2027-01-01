@@ -1,7 +1,7 @@
 ---
 name: cangjie-plato-symposium-frame-of-retelling
 description: |
-  当你读一份转述材料（会议记录、二手汇报、访谈整理）时使用：先画转述框架——谁说给谁听、隔了几道手；再逐段标「作者—转述者—发言者」三层；判据是「框架图＋三层标注」。适用于读对话体经典、查干部汇报、核实传闻、整理访谈。不适用于一手现场记录（按现场）。英文触发： a report of a report.
+  当你读一份多层转述材料时使用：先画主叙述链，再标出旁支传闻和交叉核验；逐段注明亲历者、转述者与当前叙述者，避免把不同来源压成单线。判据是「来源图＋核验关系」。适用于读对话体经典、查干部汇报、核实传闻、整理访谈。不适用于一手现场记录（按现场）。英文触发： a report of a report.
 source_book: 柏拉图《会饮篇》
 source_chapter: 一 Survey；一 层1
 tags: [plato, reading, cangjie]
@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-symposium-symposium-rules, cangjie-plato-symposiu
 
 ## R — 原文 / 原著方法论资源
 
-本篇是「框套框」的叙事：阿波罗多洛斯→阿里斯托得莫斯→阿波罗多洛斯→朋友，我们读到的是回忆的回忆，此为柏拉图匠心（一 Survey 三重转述框架；一 层1）。
+本篇的叙述来源并非单线三层：阿波罗多洛斯向同伴复述；他主要依据宴会亲历者阿里斯托得莫斯的叙述；阿波罗多洛斯还向苏格拉底核问部分内容，苏格拉底确认与阿里斯托得莫斯的说法相符。与此同时，同伴此前听过一份来自腓尼克斯的旁支传闻（172a–173c）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-symposium-symposium-rules, cangjie-plato-symposiu
 
 隔了几道手，话就不只是说话人的话。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把三重转述框架列为浏览第一个看点，并把它定为说明制作意图的证据（一 Survey 表）。
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-plato-symposium-symposium-rules, cangjie-plato-symposiu
 
 ## E — 可执行步骤
 
-1. 画转述链条（谁→谁）
-2. 标出每一跳可能丢失的东西
-3. 逐段贴三层标签
-4. 找一处「转述者加成」的痕迹
-5. 改写为「某人据某人说……」
-6. 判断该结论能否直接使用
+1. 画主叙述链：阿里斯托得莫斯→阿波罗多洛斯→当前同伴
+2. 另画旁支传闻：腓尼克斯→当前同伴此前听到的版本
+3. 标出阿波罗多洛斯向苏格拉底核问的交叉验证
+4. 逐段标注亲历叙述、转述、核验和当前复述
+5. 找出来源间一致、差异或未经核验之处
+6. 改写为带来源限定的表述，并判断证据强度
 
 **预期产出**：链条图、丢失项、三层标注、加成痕迹、改写、可用性判断。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-symposium-symposium-rules, cangjie-plato-symposiu
 
 ## B — 边界
 
-转述未必失真：解析稿指出框架是匠心而非疏漏；故本卡要求分层后照读（一 Survey）。
+多重来源不自动意味着失真；阿波罗多洛斯的核问构成交叉验证，但只涉及部分内容。不能把苏格拉底的确认扩大为对整场宴会逐字背书（172a–173c）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-symposium-symposium-rules, cangjie-plato-symposiu
 - `cangjie-plato-symposium-alcibiades-interruption`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：根据Burnet 1901希腊文172a–173c，修正为主叙述、旁支传闻与交叉核验三部分。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
