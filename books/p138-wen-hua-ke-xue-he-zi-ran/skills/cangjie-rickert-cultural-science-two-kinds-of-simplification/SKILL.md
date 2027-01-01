@@ -1,14 +1,14 @@
 ---
 name: cangjie-rickert-cultural-science-two-kinds-of-simplification
 description: |
-  当你要判断一项研究如何形成概念时使用：区分普遍化与个别化两种主要方向，说明它如何处理对象的共同性与独特性；两者是方法论极端，实际研究常混合使用。判据是“一处路线判断＋一条选取原则”。
+  当你要解释科学概念如何处理现实的异质性时使用：区分把异质性转化为同质连续体，或通过划分形成异质离散结构；同时说明概念化保留了什么、舍弃了什么。这是概念形成机制分析，不是学科二分判定。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：V. Begriff und Wirklichkeit；VI. Die naturwissenschaftliche Methode；VII. Natur und Geschichte
 tags: [rickert, method, cangjie]
 related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-heterogeneous-continuum]
 ---
 
-# 任何研究都是简化，先看它按哪条路简化
+# 概念如何把现实变得可理解
 
 ## R — 原著论述资源
 
