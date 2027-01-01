@@ -13,7 +13,7 @@
 | 2 | `cangjie-kim-mind-causal-exclusion` | 重建心理因果排斥论证 | 作者论证，第7章；检查物理因果封闭、因果排他和系统性过度决定。 |
 | 3 | `cangjie-kim-mind-multiple-realization` | 检查多重实现能否支持心理层级自主性 | 作者论证，第5章；区分实现多样性与因果自主性。 |
 | 4 | `cangjie-kim-mind-consciousness-residual` | 区分意识解释与现象体验残余 | 作者论证，第9—10章；区分现象意识、通达意识、解释鸿沟和物理主义限度。 |
-| 5 | `cangjie-kim-philosophy-of-mind-dilemma-craft` | 两难构造术：列全选项，检验前提 | 项目级论证工具；防止遗漏选项或制造假两难。 |
+| 5 | `cangjie-kim-philosophy-of-mind-dilemma-craft` | 两难检验：列全选项，审查前提 | 项目级论证工具；防止遗漏选项或制造假两难。 |
 | 6 | `cangjie-kim-philosophy-of-mind-strongest-opponent-first` | 先公平重构，再识别作者立场 | 项目级阅读工具；区分作者立场与对替代理论的公平呈现。 |
 | 7 | `cangjie-kim-philosophy-of-mind-apply-to-ai` | 把心身检验迁移到AI问题 | 项目级应用；将随附性、功能主义和因果排斥用于AI心智分析。 |
 | 8 | `cangjie-kim-philosophy-of-mind-chapter-anchor-version` | 固定2011第三版，再核对章节与引文 | 项目级来源控制；记录版本、章次、页码和引文核验状态。 |
