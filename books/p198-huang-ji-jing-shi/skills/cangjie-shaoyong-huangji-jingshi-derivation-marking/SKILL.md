@@ -55,8 +55,8 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-
 ## 相关 Skills
 
 - `cangjie-shaoyong-huangji-jingshi-arith-versus-history`
-- `cangjie-shaoyong-huangji-jingshi-anchor-by-system-name`
-- `cangjie-shaoyong-huangji-jingshi-system-premise-unprovable`
+- `cangjie-shaoyong-huangji-jingshi-two-readings-of-text`
+- `cangjie-shaoyong-huangji-jingshi-mixed-radix-time`
 
 ## 审计信息
 
