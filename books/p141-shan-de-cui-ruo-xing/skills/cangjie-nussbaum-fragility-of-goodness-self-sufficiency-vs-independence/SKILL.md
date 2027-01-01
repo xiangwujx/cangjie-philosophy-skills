@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-independence
 description: |
   当有人（或方案）宣称「不依赖任何人、任何条件」才算好，你把这种强硬当美德时使用：自足辨析——分清「不被人支配」与「不需要任何外部条件」；判据是「一句辨析＋一个反例」。适用于人格评价、组织设计、养老照护、家庭教育。不适用于须按法律界定独立法人资格的场合（按法定）。英文触发： self-sufficiency is not independence.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 2 层；二 通俗而准确
+source_chapter: Ch.1 Luck and Ethics; Part III Ch.11–12
+provenance: author_conceptual_analysis_of_autarkeia_plus_project_level_contrast
 tags: [nussbaum, concept, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-nussbaum-fragility-of-goodness-care-and-dependency, cangjie-nussbaum-fragility-of-goodness-platonic-cost]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-autarkeia（自足）与「独立」须分辨：自足指不被人支配、活动自身完备；非指不需任何外部善（一 第 2 层；二 通俗而准确）。
+autarkeia（自足）指一种完整、值得选择且不再缺少关键构成要素的生活；在亚里士多德框架中，它包含朋友、家庭和共同体关系。它不等于孤立、不受任何人支配或不需要外部善。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ autarkeia（自足）与「独立」须分辨：自足指不被人支配、活�
 
 ## A1 — 原著中的应用
 
-解析稿把「自足与独立的差别并举反例」列为第 2 层的可检验标准（一 第 2 层）。
+Nussbaum在讨论亚里士多德幸福论时强调自足生活与关系性善并不矛盾。本卡的反例检查是项目级概念澄清工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ autarkeia（自足）与「独立」须分辨：自足指不被人支配、活�
 
 ## B — 边界
 
-辨析不等于否定自足：解析稿保留自足为有价值的理想；故本卡只限缩不加贬（一 第 2 层）。
+自足并非无价值；要避免的是把它误读成不需要朋友、家庭或外部条件的孤立自主。
 
 ### 使用纪律
 
