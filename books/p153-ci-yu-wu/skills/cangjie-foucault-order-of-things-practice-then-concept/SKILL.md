@@ -1,66 +1,46 @@
 ---
 name: cangjie-foucault-order-of-things-practice-then-concept
 description: |
-  当某人先做出了成果、后补理论，你因为「他说不清方法」而否定他时使用：先后核账——查实践完成时间与概念成型时间；判据是「一处时间差＋一条据此改评」。适用于经验总结、项目验收、人才评价、方法引进。不适用于须先有资质或方案才能开展的活动（按资质）。英文触发： practice first, concept later.
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 类型判定；1.1
-tags: [foucault, method, cangjie]
-related_skills: [cangjie-foucault-order-of-things-same-concern-different-method, cangjie-foucault-order-of-things-episteme-periods, cangjie-foucault-order-of-things-scope-statement]
----
+  当研究者试图仅凭作者何时明确说明方法来判断其早期研究是否有方法时使用：区分研究实践、方法自觉和事后理论化的时间。适用于学术史与方法史研究；不据此推断所有实践都先于理论。
+source_book: P153项目级研究工具（跨著作方法史比较）
+source_chapter: "项目级工具；不对应《词与物》的作者自述方法"
+provenance: project-tool
+tags: [foucault-project, methodology-history, chronology, cangjie]
+related_skills: [cangjie-foucault-order-of-things-same-concern-different-method, cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-version-gap]
 
-# 先有实践，概念后到
+# 区分研究实践、方法自觉与理论化时间
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析引载：本书是考古学方法的奠基性实践，方法概念在《词与物》《知识考古学》中才系统阐明（〇；1.1）。
+这是研究方法史时使用的时间核查工具。不能仅凭后来的方法论文本倒推早期作品的全部实际做法，也不能把“实践先于概念”写成福柯本人提出的普遍规律。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+分别记录研究实践发生、方法被明确说明、方法被后续理论化的时间。
 
-活先干成了，说法才跟上。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把「实践先行、概念后到」判为福柯方法的成型方式（〇）。
+比较《词与物》与《知识考古学》时，分别核对作品出版时间、作者对方法的说明和后续研究者的解释，不把后一本书的术语无条件回投到前一本书。
 
 ## A2 — 触发场景
 
-「他说不出方法论，成果不算」。
+因作者在早期作品中没有给出完整方法说明，就断言该作品没有方法；或用晚期理论替早期作品补写自我说明。
 
 ## E — 可执行步骤
 
-1. 写下那项成果的完成时间
-2. 写作者方法说明的成文时间
-3. 标时间差
-4. 查期间他实际靠什么做判断
-5. 写一句改评
-6. 补一份事后方法说明
+1. 列出研究成果及其出版时间。
+2. 找出作者明确说明方法的文本及时间。
+3. 区分当时实践、作者自述和后世重构。
+4. 比较三者之间的时间差与内容差异。
+5. 写出可以成立的有限判断。
+6. 将无法证明的因果关系标为推测。
 
-**预期产出**：成果、说明、时间差、实际依据、改评、补说明。
-
-**判停条件**：须先有资质或方案才能开展的活动，按资质。
+**预期产出**：时间线、实践材料、作者自述、后世解释、有限结论。
 
 ## B — 边界
 
-后补说明会美化：解析要求以文本核；故本卡要求对照实际做法（〇）。
+- 时间先后不自动证明因果关系。
+- 不能把后来的理论术语直接当成早期作品的原始概念。
+- 本工具属于项目级方法史核查，不归属福柯。
 
-### 使用纪律
-
-- R 段为解析稿对 〇、1.1 的转述。
-- 须一处时间差。
-- 须一条据此改评。
-
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-same-concern-different-method`
-- `cangjie-foucault-order-of-things-episteme-periods`
-- `cangjie-foucault-order-of-things-scope-statement`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
