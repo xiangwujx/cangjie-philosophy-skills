@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## B — 边界
 
-起点审查非否定机械论：解析稿保留欧陆语境不作翻译；故本卡只作补充（0）。
+起点审查非否定机械论：本卡不否定机械论的局部解释力，只要求分析框架补充对生命自我维持过程的说明。
 
 ### 使用纪律
 
