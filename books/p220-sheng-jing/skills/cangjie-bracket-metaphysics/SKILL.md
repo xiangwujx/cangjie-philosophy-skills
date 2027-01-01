@@ -2,17 +2,17 @@
 name: cangjie-bracket-metaphysics
 description: |
   当讨论涉及信仰真伪时使用：三步——声明对「神是否真实存在、启示是否真实」悬置判断（方法论加括号）、只做文本、逻辑、方法与接受史的审查、最后把神学真伪判断排除在论证之外；判据是「悬置一句＋审查范围一句＋排除一句」。不适用于护教或宣教文本。英文触发：bracketing the metaphysical question.
-source_book: 《圣经》
-source_chapter: 0 审查立场
+source_book: 仓颉项目级工具（P220《圣经》研究协议）
+source_chapter: 可选研究立场
 tags: [bible, method, neutrality, cangjie]
-related_skills: [cangjie-three-labels, cangjie-canon-not-one-book]
+related_skills: [cangjie-three-labels]
 ---
 
 # 形而上学加括号：只审文本，不判真伪
 
 ## R — 原文 / 原著方法论资源
 
-解析稿据合规说明指出：本解析只做文本、逻辑、方法与接受史的审查，对「神是否真实存在、启示是否真实」这一形而上学问题悬置判断（方法论上的「加括号」）；凡神学真伪判断，不进入论证（0 节·审查立场）。
+仓颉项目的一种可选研究立场：本任务只做文本、逻辑、方法与接受史的审查，对「神是否真实存在、启示是否真实」这一形而上学问题悬置判断（方法论上的「加括号」）；凡神学真伪判断，不进入论证（0 节·审查立场）。
 
 — 以上为解析稿对应章节的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-three-labels, cangjie-canon-not-one-book]
 
 ## A1 — 原著中的应用
 
-解析稿明列形而上学悬置与审查范围（0 节·审查立场）。
+项目研究协议将形而上学悬置列为可选研究立场。
 
 ## A2 — 触发场景
 
