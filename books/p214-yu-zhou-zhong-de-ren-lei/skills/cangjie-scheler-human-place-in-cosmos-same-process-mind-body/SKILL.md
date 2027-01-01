@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-same-process-mind-body
 description: |
   当「身体拖累了精神」或「心理问题就是身体问题」这类二分说法妨碍处理时使用：同一核——把身心看作同一过程的两面，把真张力放到别处；判据是「一条同过程描述＋一条真张力定位」。适用于健康管理、压力干预、教育与训练、组织状态。不适用于须依医学诊断分类处置的事项（按医学诊断）。英文触发： one process, two sides.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.1 附录线；5.1–5.7；3.2 定理九
+source_chapter: "Section V, 5.2–5.7"
 tags: [scheler, concept, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-person-as-order-of-acts, cangjie-scheler-human-place-in-cosmos-layer-not-stage, cangjie-scheler-human-place-in-cosmos-over-rationalized-culture]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-person-as-order-of-acts, 
 - R 段为解析稿对 3.2 的转述。
 - 须一条同过程描述。
 - 须一条真张力定位。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
