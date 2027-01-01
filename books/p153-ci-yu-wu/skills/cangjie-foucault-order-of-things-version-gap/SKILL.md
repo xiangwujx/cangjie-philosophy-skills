@@ -1,66 +1,46 @@
 ---
 name: cangjie-foucault-order-of-things-version-gap
 description: |
-  当你引一本外文著作却只读过中译或节本，据此断言全书观点时使用：版本核账——查原著结构、译本删节、页码差异；判据是「一处结构差异＋一条限缩」。适用于引注规范、教材审读、理论学习、书评。不适用于须依原版校勘的版本学研究（按校勘）。英文触发： which version did you read?
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 所用版本；〇 锚点制度
-tags: [foucault, version, cangjie]
-related_skills: [cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-three-audit-reading, cangjie-foucault-order-of-things-no-quotes-without-text]
----
+  当研究外文著作却使用译本、节本或不同重印版时使用：记录底本、译本、删节、章节和页码差异，并据此限定引用。适用于跨语言研究和版本管理；不替代专业版本校勘。
+source_book: P153项目级研究工具（版本与引证管理）
+source_chapter: "项目级工具；不对应福柯原著章节"
+provenance: project-tool
+tags: [foucault-project, edition, translation, citation, cangjie]
+related_skills: [cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-no-quotes-without-text, cangjie-foucault-order-of-things-three-audit-reading]
 
-# 中译与原著，结构与篇幅都可能不同
+# 原著、译本与重印版分开核账
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析标明：本书中译版本、译者、印次、页码【待核验】；章次划分未获正文，不作列出（〇 所用版本；锚点制度）。
+本工具来自跨语言研究中的版本管理需求，不是福柯提出的文本分析方法。其目的在于避免将不同版本的章节结构、页码和增补材料混为一谈。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先确定实际使用的文本版本，再决定引文、页码和结论范围。
 
-读的是节本，说的是全书。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把版本与页码状态单列标明（〇）。
+《词与物》应区分1966年法文初版、1970年英译本、1990/1992年Tel版、2015年Pléiade收录本，以及2008年其他著作的增补文本；不同版本的页码不得混用。
 
 ## A2 — 触发场景
 
-按中译页码标注原著。
+引用外文著作时只记得中文译本页码，或把后出的增补文章当成初版正文。
 
 ## E — 可执行步骤
 
-1. 写下所据版本
-2. 查原著部章结构
-3. 查译本有无删节说明
-4. 写三处差异
-5. 给结论加限缩
-6. 改引注方式
+1. 记录原著作者、书名、出版社、年份和版次。
+2. 记录译者、译本年份及实际使用版本。
+3. 比较目录、章节、增补和删节说明。
+4. 分开记录原文页码、译本页码和电子版定位。
+5. 引用时注明实际使用版本。
+6. 版本未核时使用章节定位并明确说明。
 
-**预期产出**：版本、结构、删节、差异、限缩、引注。
-
-**判停条件**：须依原版校勘的版本学研究，按校勘。
+**预期产出**：版本表、结构差异、页码映射、引用说明。
 
 ## B — 边界
 
-核账成本高：解析以标待核处理；故本卡允许标待核（〇）。
+- 不同版本的差异未必影响论证；只处理会影响文本范围和结论的差异。
+- 版本核账不能替代原文理解，也不能自动证明译文错误。
+- 本工具属于项目级文献管理，不归属福柯。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须一处结构差异。
-- 须一条限缩。
-
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-scope-statement`
-- `cangjie-foucault-order-of-things-three-audit-reading`
-- `cangjie-foucault-order-of-things-no-quotes-without-text`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
