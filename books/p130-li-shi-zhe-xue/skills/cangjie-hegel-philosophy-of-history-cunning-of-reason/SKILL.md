@@ -5,6 +5,7 @@ description: |
 source_book: 格奥尔格·黑格尔《历史哲学》
 source_chapter: Introduction: The Means Spirit Uses to Realize Its Idea; World-Historical Individuals
 provenance: hegel_textual_concept_plus_project_level_causal_analysis_tool
+provenance: hegel_textual_concept_plus_project_level_causal_analysis_tool
 tags: [hegel, cunning, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-great-men-passion, cangjie-hegel-philosophy-of-history-reason-rules-history, cangjie-hegel-philosophy-of-history-world-spirit-stage]
 ---
