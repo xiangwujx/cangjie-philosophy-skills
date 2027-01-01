@@ -8,7 +8,7 @@ tags: [taylor, genealogy, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-taylor-sources-of-the-self-ordinary-life-affirmation, cangjie-taylor-sources-of-the-self-expressivism-voice]
 ---
 
-# 今天的自我，是三股源流叠出来的
+# 现代身份的三条历史线索如何交织
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
