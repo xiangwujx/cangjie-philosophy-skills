@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 # 绝对无：只能以行动信证
 
-## R — 原文 / 原著方法论资源
+## R — 原文 / 作者概念与论证资源
 
 序言将绝对无放在自力被绝对否定、主体经他力转化而复活的论证中，并以“无即爱”“大非即大悲”表达其宗教意义。绝对无不是一般意义上的空白、不可知，也不是“无法用数据证明的信念”这一认识论类别。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 有些东西不能证明，只能拿行动兑。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
 序言pp.4–5直接呈现绝对无、绝对否定与转化复活的关系。三档信念归类和行动观察期限属于项目级工具，不是田边原文方法。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：依据日文样本序言节选与全书目录；完整文本范围见 SOURCE-ACCESS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
