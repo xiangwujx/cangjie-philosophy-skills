@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: outer-text-recorded-by-disciples
 source_chapter: 观物外篇上；一生二、二生四、四生八等数列
 tags: [shaoyong, number, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-everything-has-a-scale, cangjie-shaoyong-huangji-jingshi-generate-not-enumerate, cangjie-shaoyong-huangji-jingshi-value-typology-first]
+related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-value-typology-first, cangjie-shaoyong-huangji-jingshi-observe-things-through-their-patterns]
 ---
 
 # 一分为二，二分为四
