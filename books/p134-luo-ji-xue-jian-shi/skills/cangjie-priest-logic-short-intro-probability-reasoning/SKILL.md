@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-decision-under-uncertainty, ca
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 先说基准率，再说这条消息。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第11、12章分别讨论概率与逆概率问题。本卡把参照类、基准率和新证据的作用整理成操作步骤；这不是Priest原文规定的固定三问。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-decision-under-uncertainty, ca
 
 「十有八九会出问题」；「这个项目成功率很高」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 写下那个判断
 2. 问一：基准率多少
