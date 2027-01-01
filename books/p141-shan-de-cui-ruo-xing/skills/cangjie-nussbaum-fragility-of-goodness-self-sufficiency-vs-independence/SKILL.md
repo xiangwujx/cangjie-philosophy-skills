@@ -9,7 +9,7 @@ tags: [nussbaum, concept, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-external-goods, cangjie-nussbaum-fragility-of-goodness-care-and-dependency, cangjie-nussbaum-fragility-of-goodness-platonic-cost]
 ---
 
-# 自足不是独立
+# 自足包含关系，不等于孤立
 
 ## R — 原文 / 原著方法论资源
 
@@ -48,7 +48,7 @@ Nussbaum在讨论亚里士多德幸福论时强调自足生活与关系性善并
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- R段依据所标注的原著章节主题作中文概括，不是逐字引文。
 - 须一句辨析。
 - 须一个反例。
 
@@ -60,8 +60,8 @@ Nussbaum在讨论亚里士多德幸福论时强调自足生活与关系性善并
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2001年第二版目录和章节锚点定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：玛莎·努斯鲍姆《善的脆弱性》（解析稿：玛莎·努斯鲍姆《善的脆弱性》.md）
+- **底本**：Martha C. Nussbaum, The Fragility of Goodness（1986年第一版；2001年第二版）。中文译本实际底本未确认，2007/2018版页码不混用；原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
