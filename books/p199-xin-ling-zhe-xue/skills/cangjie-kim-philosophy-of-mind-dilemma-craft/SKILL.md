@@ -4,7 +4,7 @@ description: |
   当争议被说成“只有两条路”或候选方案彼此冲突时使用：两难检验——列全候选项，检查是否穷尽、是否互斥、前提能否共存；判据是「完整选项表＋穷尽性与相容性判断」。适用于方案比选、制度设计、路线讨论、伦理争议。不适用于须依正式评估程序择优的事项（按评估程序）。英文触发： test a dilemma.
 source_book: 金在权《心灵哲学》
 provenance: project-tool
-source_chapter: 3rd ed., especially Chapters 4 and 7
+source_chapter: 3rd ed., Chapters 1, 4, and 7; project-level derivation
 tags: [kim, method, cangjie]
 related_skills: [cangjie-kim-mind-causal-exclusion, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
 ---
@@ -23,7 +23,7 @@ Kim's treatment of mental causation and physicalism isolates competing commitmen
 
 ## A1 — 原著中的应用
 
-解析稿把两难构造判为全书定调（2.1）。
+项目解析将这种论证结构操作化为候选项完整性和前提相容性检查；这不是Kim命名的技巧。
 
 ## A2 — 触发场景
 
@@ -48,7 +48,7 @@ Kim's treatment of mental causation and physicalism isolates competing commitmen
 
 ### 使用纪律
 
-- R 段为解析稿对 前言、2.1 的转述。
+- R 段依据第三版论证结构作项目级转述与操作化，不作为作者明言的方法。
 - 须完整候选选项表。
 - 须穷尽性与相容性判断。
 - 若称为两难，须说明关键前提为何不可共存。
