@@ -1,7 +1,7 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-freedom-ladder
 description: |
-  当你要评估一次「放权」「自主」「松绑」会带来什么时使用：阶梯核算——每升一级自由，列出新增的能力与新增的风险（暴露、依赖、责任）；判据是「一级＋两栏核算」。适用于基层放权、企业管理、育儿、技术自治。不适用于须依上级授权范围执行的事项（按授权）。英文触发： each rung costs something.
+  当你要评估一次「放权」「自主」「松绑」会带来什么时使用：以约纳斯关于生命自由与需要的跨篇论述为参照，核算能力提升伴随的脆弱性和依赖；阶梯表属于项目综合，不是作者原著图表。适用于基层放权、企业管理、育儿、技术自治。不适用于须依上级授权范围执行的事项（按授权）。英文触发： each rung costs something.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 第三篇：Is God a Mathematician? The Meaning of Metabolism；第四篇：To Move and to Feel: On the Animal Soul；第七篇：Image-making and the Freedom of Man（跨篇综合）
 tags: [jonas, freedom, cangjie]
