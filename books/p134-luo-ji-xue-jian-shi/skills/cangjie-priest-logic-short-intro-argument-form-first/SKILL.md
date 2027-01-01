@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-argument-form-first
 description: |
   当一场争论靠语气、权威、举例多少决胜负时使用：骨架化——把双方话里的前提与结论分列，去掉修饰，写成「因为……所以……」；判据是「两方骨架＋一处缺口」。适用于会议争论、辩论、公文辩理、家庭分歧。不适用于情绪安抚为主的沟通场景（按沟通）。英文触发： lay out the argument form.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 一 类型分流；1.2 思想线
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.1 Validity: What follows from what?
+provenance: author_topic_plus_project_level_argument_mapping
 tags: [priest, argument, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-priest-logic-short-intro-counterexample-method, cangjie-priest-logic-short-intro-conditional-trap]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## R — 原文 / 原著方法论资源
 
-本书重点不在记住符号，而在学会把含混争论转化为可检验的推理结构（一 类型分流）。
+第1章以“有效性：什么能从什么推出？”引入逻辑推理，重点是区分前提、结论及推理形式。本卡把这一基础内容迁移为会议争论中的前提—结论拆分工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## A1 — 原著中的应用
 
-解析稿把「把含混争论转化为可检验的推理结构」判为本书的首要方法论目标（一 类型分流）。
+第1章从有效性问题出发，展示一个论证是否成立取决于其推理形式。本卡的双方骨架表是项目级沟通工具，不是Priest独创的论证方法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## B — 边界
 
-骨架化会漏掉修辞作用：解析稿所述为澄清工具；故本卡要求保留原话记录（一）。
+论证骨架不能取代对语境、修辞和情绪的理解；保留原话，并把逻辑分析与关系处理分开。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
