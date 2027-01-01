@@ -38,6 +38,16 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 两段为本卡补充**专项互助的筹集节奏与交付治理**：按能力确定捐助，提前安排，受助对象和交付渠道明确，代表由捐助群体认可，并以书面凭据和多人同行降低资金交付的信任风险。注意《哥林多前书》16:2描述个人预先留存，并不必然意味着资金当时已进入统一公共账户。
 
+
+
+### 比较文本：《提摩太前书》5:3–16的家庭与共同体照护责任
+
+《提摩太前书》5:3–8、16将寡妇照护放在家庭网络与共同体资源之间讨论：有子孙的家庭成员应先承担照护责任；真正孤立、缺少支持网络者由共同体承担；若信徒家庭中有寡妇，应先由家庭提供帮助，使共同体资源能够用于确实缺乏支持者。
+
+该段补充本卡的**照护责任识别与资源分层**：核实受助者是否有实际可用的家庭支持，再判断共同体应承担的缺口。家庭责任不能只按名义亲属关系判断，必须核实亲属是否有能力、是否愿意且是否安全；家暴、虐待、遗弃、控制和家庭贫困等情况，不能以“家庭应负责”为由拒绝必要救助。
+
+5:9–10关于“登记名单”的对象和功能存在解释分歧，可能涉及接受持续资助者，也可能涉及承担特定服务的寡妇群体。本卡不把其年龄、婚姻和行为条件直接移植为现代救助资格标准。
+
 ## I — 方法论骨架
 
 **以自愿意愿启动互助，按实际能力筹集资源，按真实缺口进行调配，不把救助负担转嫁给捐助者；资金经办采用多人参与和可核查安排。**
@@ -55,6 +65,10 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 
 **比较文本：《使徒行传》11:27–30、《哥林多前书》16:1–4。** 前者记载门徒按各人能力决定救济，并由巴拿巴和扫罗交给长老；后者安排每周按个人境况预先留存捐助，避免负责人抵达后临时筹款，并由共同体认可的代表携带书信交付。两段补足资源筹集的时间安排、代表认可和交付凭据。
+
+
+
+**比较文本：《提摩太前书》5:3–16。** 经文将家庭成员的照护责任与共同体对真正孤立者的支持联系起来：家庭有能力且关系安全时，应先承担照护；缺乏实际支持网络者由共同体承接。5:9–10名单的具体功能存在解释争议，不将其年龄和婚姻条件直接作为现代救助资格标准。
 
 ## A2 — 触发场景
 
@@ -99,6 +113,16 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - **为跨组织交付提供凭据**：使用书面授权、交接记录和收款确认，明确金额、交付对象与责任链。
 - **安排必要的共同陪同**：大额或跨地区交付可由多人共同承担，降低单人经手和后续争议风险。
 
+
+
+### 家庭与共同体照护责任的补充检查
+
+- **核实实际支持网络**：了解受助者是否有可联系的家庭成员、亲属或其他稳定支持者。
+- **评估支持的真实能力**：确认亲属是否有经济、时间和照护能力，不能只凭亲属身份推定其能够承担。
+- **评估关系安全**：核实是否存在暴力、虐待、遗弃、控制或报复风险；不安全的家庭关系不能被强行指定为照护来源。
+- **明确共同体补位责任**：当家庭支持缺失、不足或不安全时，按真实缺口安排共同体救助，不让受助者在责任转移过程中失去基本生活保障。
+- **定期复核支持变化**：家庭能力、受助者状况和可用资源发生变化时，重新评估分担方式。
+
 ## B — 边界
 
 - 本卡源于《哥林多后书》8–9章为耶路撒冷贫困信徒筹集援助的具体历史情境，不是普遍税制、福利制度或社会财富分配理论。
@@ -116,6 +140,9 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - 《哥林多前书》16:1–4中的预先留存安排不必然表示每周已将款项交入统一账户；不要把现代集中式募捐账户制度反向写成原文要求。
 - 代表认可、书信交付和保罗可能同行属于该次跨地区教会援助安排；现代应用须根据资金规模、法规和风险设计相称的交接凭据，不机械复制古代方式。
 
+- 《提摩太前书》5:3–16处于古代家庭和共同体经济网络中；家庭优先责任不能被现代组织用来推卸照护义务，也不能在亲属无力、不愿或关系不安全时拒绝救助。
+- 5:9–10“登记名单”的对象和用途存在学术争议；不得把其中年龄、婚姻状态或特定生活规范直接转化为现代福利项目的排除标准。
+
 ## 审计信息
 
 - **原文锚点**：SBLGNT，《哥林多后书》8:1–24；9:5–7。
@@ -127,3 +154,5 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - **比较文本**：《使徒行传》4:32–5:11（SBLGNT；共同体共享、按需分配与捐助诚信）。
 - **比较研究**：Steve Walton, “Sharing Possessions in the Earliest Christian Communities” (2019)；Craig S. Keener, *Acts: An Exegetical Commentary*, vol. 2；Daniel Marguerat, *The First Christian Historian: Writing the Acts of the Apostles*。
 - **比较文本**：《使徒行传》11:27–30；SBLGNT《哥林多前书》16:1–4 https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/matters-of-christian-business-107。
+- **比较文本**：SBLGNT，《提摩太前书》5:3–16 https://www.biblegateway.com/passage/?interface=print&search=1+Timothy+5&version=NABRE%3BSBLGNT%3BNKJV。
+- **比较研究**：John M. G. Barclay, “Household Networks and Early Christian Economics: A Fresh Study of 1 Timothy 5.3–16,” *New Testament Studies* 66.2 (2020), 268–287 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/household-networks-and-early-christian-economics-a-fresh-study-of-1-timothy-5316/A70135551F9E8952CBAC154096C8F333；IVP New Testament Commentary https://www.biblegateway.com/resources/commentaries/IVP-NT/1Tim/Proper-Recognition-Widows-Need。
