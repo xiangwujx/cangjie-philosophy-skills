@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-editing-as-argument
 description: |
   当你编排汇报、课程、展览或培训模块，只在内容上下功夫而忽略顺序的说服力时使用：顺序设计——让两派、两案、两版对位排列，使分歧自我显形；判据是「一组对位＋一处自我显形」。适用于课程设计、成果展示、案例教学、议题编排。不适用于须按固定体例排列的公文（按体例）。英文触发： the order is the argument.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.1；前言
+source_chapter: 1967 anthology editorial arrangement; project-level editorial analysis
+provenance: project_level_editorial_arrangement_analysis
 tags: [rorty, editing, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-two-camps, cangjie-rorty-linguistic-turn-meta-circularity]
 ---
