@@ -59,7 +59,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：已确认该卡核心理论归属Taylor 1992年独立论文《The Politics of Recognition》；不作为P128原著Skill调用。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：查尔斯·泰勒《The Politics of Recognition》（1992）；当前文件原属P128，已标记来源隔离，待迁移
