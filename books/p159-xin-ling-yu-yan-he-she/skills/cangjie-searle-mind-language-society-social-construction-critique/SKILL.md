@@ -1,66 +1,50 @@
 ---
 name: cangjie-searle-mind-language-society-social-construction-critique
 description: |
-  当有人说「制度是人造的，所以是假的、可以随便改」时使用：建构与实在双查——查它是被建构的，同时查它是否真实起作用；判据是「一处建构＋一处实在效力」。适用于制度批评、改革方案、舆论应对、理论辨析。不适用于须依法定程序变更制度的事项（按程序）。英文触发： constructed yet real.
+  当“社会建构”被误解为“社会事实只是个人意见”或“所有现实都由话语创造”时使用：区分观察者独立事实、观察者依赖事实和制度事实的客观性。判据是“存在依赖关系＋公共承认＋可客观判定”。适用于社会本体论分析。
 source_book: 约翰·塞尔《心灵、语言和社会》
-source_chapter: 第 5 章；第 7 章
-tags: [searle, critique, cangjie]
-related_skills: [cangjie-searle-mind-language-society-counts-as-y, cangjie-searle-mind-language-society-collective-intentionality, cangjie-searle-mind-language-society-truth-independent-of-us]
----
+source_chapter: "第五章《社会宇宙的结构》；第一章"
+provenance: author-concept
+tags: [searle, social-reality, observer-dependence, cangjie]
+related_skills: [cangjie-searle-mind-language-society-collective-intentionality, cangjie-searle-mind-language-society-counts-as-y, cangjie-searle-mind-language-society-deontic-powers]
 
-# 「被建构」不等于「不真实」
+# 社会建构的事实仍然可以客观存在
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析述塞尔对社会建构论的批判：社会实在被建构，但仍然是实在的——本体论上主观，认识论上客观（第 5 章）。
+塞尔区分观察者独立的物理事实与依赖观察者的社会/制度事实。货币、财产、婚姻和政府等制度事实依赖集体意向性、地位功能和构成性规则；但它们并非个人任意想象。社会事实可以在本体论上依赖人类承认，同时在认识论上具有客观性。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+判断一个事实依赖什么而存在，再判断它是否能被公共、客观地确认。
 
-人造的，也是真的在起作用。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把此批判判为第 5 章的主线（第 5 章）。
+第五章以货币为例：纸张的物理属性本身不足以使它成为货币，但在制度规则和集体承认下，它具有客观的社会功能和制度后果。
 
 ## A2 — 触发场景
 
-「都是编出来的」——然后谁也不敢改。
+一方说“货币是社会建构的，所以它不真实”；另一方说“它是真实的，所以必须像石头一样独立于人类”。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下被指「建构」的东西
-2. 查它由什么规则造出
-3. 列它实际产生的三种效力
-4. 写一句「建构但实在」
-5. 评估改动代价
-6. 给出可行改法
+1. 明确争议中的事实或对象。
+2. 判断其是否依赖观察者或集体承认。
+3. 区分本体论依赖与认识论客观性。
+4. 找出维持该事实的制度规则和地位功能。
+5. 检查其是否产生公共可识别的权利、义务和因果后果。
+6. 说明它既非纯物理事实，也非私人意见。
 
-**预期产出**：对象、规则、三效力、表述、代价、改法。
-
-**判停条件**：须依法定程序变更制度的事项，按程序。
+**预期产出**：事实类型、依赖关系、制度规则、客观性和现实后果。
 
 ## B — 边界
 
-此辨析易被用来护旧：解析只作本体论分辨；故本卡要求评估代价（第 5 章）。
+- 社会建构不等于虚构，也不等于所有事实都由社会建构。
+- 观察者依赖的制度事实与观察者独立的物理事实不能混为一谈。
+- 集体承认不意味着每个成员都能任意改变制度事实。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第 5、7 章 的转述。
-- 须一处建构。
-- 须一处实在效力。
+John R. Searle, *Mind, Language and Society* (1998), ch. 5; compare ch. 1 on external realism.
 
-## 相关 Skills
-
-- `cangjie-searle-mind-language-society-counts-as-y`
-- `cangjie-searle-mind-language-society-collective-intentionality`
-- `cangjie-searle-mind-language-society-truth-independent-of-us`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·塞尔《心灵、语言和社会》（解析稿：约翰·塞尔《心灵、语言和社会》Y.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
