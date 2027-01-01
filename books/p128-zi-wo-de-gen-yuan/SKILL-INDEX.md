@@ -15,7 +15,7 @@
 | 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了 | 当一个组织或一个人「什么都有、就是没劲」时使用：根源诊断——查它原先靠什么背景支撑意义（信念、传统、共同体、土地），现在 |
 | 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把自我成长理解为「独自想清楚」而回避与人对话时使用：对话检验——列出三个能真正反驳你的对话者，各约一次；判据是「三位 |
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你面试、述职、做自我陈述时说不清自己的经历有何连贯性时使用：叙事检验——把经历写成「从……到……」的一段，含一次转折与 |
-| 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗 | 当一个群体（村民、职工、少数民族、外来者）反复要求「被看见」而你只当它是情绪时使用：承认分析——查它要的是什么承认（存在 |
+| 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗（来源隔离） | **暂停作为P128 Skill调用。** 该框架主要来自Taylor 1992年独立论文《The Politics of Recognition》，待迁移到独立来源项目。 |
 | 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去 | 当有人（或你自己）把对现代问题的批评变成「还是从前好」时使用：双栏法——左栏写现代失去什么，右栏写现代得到什么，再问「能 |
 
 
@@ -63,3 +63,9 @@
 其余Skill也需将作者论点、解析稿综合、项目级执行步骤分层。完整分项见[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)。在取得足够原文前，不擅自重写卡片，也不将它们整体标为核验通过。
 - 跨文本书目补证：Taylor的《The Politics of Recognition》作为独立文本于1992年由Princeton University Press出版，1994年收入扩展版 *Multiculturalism*；它与1989年《Sources of the Self》是不同作品。`recognition-struggle`当前把承认政治的系统论述归入1989年原著，存在跨文本混入风险。该结论只要求分开核验，不预断1989年原著完全没有承认/主体间性内容。书目见审计文件第七节。
 - Skill卡片标签修正：12张卡片的R段标题已统一改为“原著论点的解析稿转述（待原文核验）”，避免把解析稿转述误标成已核验原文；方法步骤与内容主张暂未改动。
+
+## 跨文本隔离项（2027-01-01）
+
+- 第11项recognition-struggle已从P128的原著方法来源中隔离。其核心理论框架主要对应Taylor 1992年独立论文《The Politics of Recognition》，包括政治承认、误认伤害和群体身份诉求；不得再以1989年《自我的根源》为来源调用。
+- 1989年《自我的根源》第二章的“对话关系之网”仍保留在dialogical-self卡中；不能因两者相关就把1992年政治承认理论整体倒灌进1989年作品。
+- 本项目暂保留该卡文件以便追踪和迁移，但索引明确标记暂停调用；P128剩余11张卡仍按各自证据等级审计。
