@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.35 q.4, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.34 q.1, d.35 q.4, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -58,6 +58,24 @@ d.24 q.2讨论圣言与人性的结合。奥卡姆区分**结合关系（unio）
 **边界：**此论证用于基督论中圣言与人性的结合。可迁移的是关系、基础与终项的分层；不能由此推断所有抽象关系都是真实实体，也不能把“受造物可以终止依存关系”推广为所有依存关系都可任意互换终项。
 
 来源：Ockham, *Ordinatio* I, d.24 q.2, OTh IV, pp.106–111；拉丁关键段落见OTh VI, vol.6, *Introductio*中对该问的引录，并注明OTh IV, pp.109–110。
+
+### 补充：由构成项的真实同一/差异，检验构成整体的真实同一/差异（Ordinatio I, d.34 q.1，Lyon 1495见证）
+
+Lyon 1495的d.34 q.1讨论位格是否在现实中与神圣本质同一。奥卡姆使用一个关于构成项与被构成整体的推论原则：若构成项彼此在现实中同一，则由它们构成的整体也在现实中与每一构成项同一；反过来，若构成项在现实中彼此不同，则被构成整体也会与每一构成项真实不同。该问据此论证：父性与神圣本质虽然不形式同一，却都与父这一位格在现实中同一。
+
+奥卡姆同时提醒，**真实同一不等于形式同一**。同一对象可以在现实中同一，却在形式上不相同；因此，不能从“位格与本质真实同一”推出“位格与本质在所有意义上完全相同”，也不能从“形式不同”推出“现实中是两个实体”。
+
+**执行步骤：**
+1. 先明确构成项、被构成整体及其构成关系。
+2. 分别判断构成项之间是真实同一还是真实差异，不要只看名称或概念是否不同。
+3. 若构成项真实同一，检验被构成整体是否因此与各构成项真实同一。
+4. 若构成项真实不同，检验整体与构成项之间是否存在相应的真实差异。
+5. 再单独检验形式同一/形式差异；不要把真实同一与形式同一合并。
+6. 对特殊神学对象，明确结论是否依赖三位一体的独特前提，不将其直接推广到所有复合实体。
+
+**边界：**该原则在此用于三位一体中位格与本质的关系。可迁移的是构成项—整体之间的真实同一/差异推论，以及真实同一与形式同一的分层；不能把神学中的“一个本质、多个位格”结构推广为一般复合物的普遍定律。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.34 q.1, resource *wo8uy7-d1e1548*, Lyon 1495；该资源XML未提供可读原书页码。
 
 ### 补充：用排除条件构造“位格/假体”的名义定义（Ordinatio I, d.23, q. unica）
 
