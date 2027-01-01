@@ -1,66 +1,51 @@
 ---
 name: cangjie-foucault-order-of-things-no-quotes-chain
 description: |
-  当一份判断层层引用、最后无人能追溯原据，出问题时说不清责任时使用：链条追责——标出每一手的转述者与其依据；判据是「一条三手链＋一处断点」。适用于政策解读、经验材料、宣传稿、史料整理。不适用于须依司法解释逐级适用法律的裁判文书（按法律）。英文触发： who said it first?
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 一处须特别标明；〇 材料限制
-tags: [foucault, citation, cangjie]
-related_skills: [cangjie-foucault-order-of-things-no-quotes-without-text, cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-same-concern-different-method]
----
+  当一项理论判断经过多层转引、无法确认原始依据时使用：追踪每一层转述者、材料和推论，标出证据链断点。适用于文献综述、政策研究和史料整理；不替代法律文书的法定引证规则。
+source_book: P153项目级研究工具（围绕《词与物》的来源审计）
+source_chapter: "项目级工具；不对应福柯原著章节"
+provenance: project-tool
+tags: [foucault-project, citation, provenance, cangjie]
+related_skills: [cangjie-foucault-order-of-things-no-quotes-without-text, cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-version-gap]
 
 # 转述的转述，责任在谁
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析特别标明：某篇解析所称「方法概念在《词与物》《知识考古学》中才系统阐明」系依版本资料与学界通说所作判断，非据正文核对所得（〇 一处须特别标明）。
+本工具来自本项目对二手解析、研究文献和原著证据进行分层的需要。它要求追踪一项判断的来源链，不是福柯在《词与物》中提出的研究程序，也不应在引用时署名为福柯的方法。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+把判断拆成来源链，区分原文、转引、解释和推论。
 
-三手转述，谁都说不清原话。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把「判断非据正文」单列标明（〇）。
+若一篇综述称“学界公认某概念出自《词与物》”，应追查其依据究竟是福柯原文、译者说明、研究者解释，还是另一篇综述的转述。
 
 ## A2 — 触发场景
 
-层层转引，最后写成「学界公认」。
+一项判断层层引用，最终无法说明原始材料是什么。
 
 ## E — 可执行步骤
 
-1. 挑一句你在用的判断
-2. 追三个转述环节
-3. 标每环的依据与限度
-4. 找断点
-5. 断点处改标「据通说」
-6. 告知使用者
+1. 选定需要使用的一项判断。
+2. 逐层列出转述者、文献和所引用的依据。
+3. 区分直接原文、间接引文、学术解释和项目推断。
+4. 标出无法继续追溯的断点。
+5. 将断点处的表述降级为“某研究者认为”或“据二手材料转述”。
+6. 不把未核实的判断写成作者原话或学界共识。
 
-**预期产出**：判断、三环节、依据、断点、改标、告知。
-
-**判停条件**：须依司法解释逐级适用法律的裁判文书，按法律。
+**预期产出**：判断、来源链、材料层级、断点、修订后的表述。
 
 ## B — 边界
 
-追责会伤协作：解析只要求标明；故本卡要求对事不对人（〇）。
+- 追踪来源是证据管理工具，不是对转述者进行人身追责。
+- 来源链完整不代表内容正确；仍须检验原文是否支持该判断。
+- 本工具属于项目级方法，不归属福柯。
+- 不得用它替代学科规定的引注格式。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 〇 的转述。
-- 须一条三手链。
-- 须一处断点。
+任何二手概括都不得自动升级为原著原话；无法核验时应明确降级。
 
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-no-quotes-without-text`
-- `cangjie-foucault-order-of-things-scope-statement`
-- `cangjie-foucault-order-of-things-same-concern-different-method`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
