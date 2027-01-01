@@ -1,66 +1,50 @@
 ---
 name: cangjie-kripke-naming-and-necessity-description-not-definition
 description: |
-  当你用一串特征来界定一个对象（好干部、贫困村、重点企业），特征变化后不知它还是不是时使用：名实分离——查名称是否随描述改变而改变；判据是「一句分离判断＋一个反例」。适用于政策对象界定、评比标准、身份认定、术语管理。不适用于须依政策文件定义认定对象资格的事项（按政策）。英文触发： descriptions are not definitions.
+  当有人把名称与一组描述性特征等同，或把“描述用于找到对象”误当成“描述就是名称的意义”时使用：区分意义、指称和指称固定。适用于概念分析、命名和身份讨论；不替代法定定义。
 source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 讲演一；讲演二
-tags: [kripke, concept, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-causal-chain, cangjie-kripke-naming-and-necessity-possible-world-check]
----
+source_chapter: "讲演一；讲演二"
+provenance: author-concept
+tags: [kripke, names, descriptions, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-causal-chain]
 
-# 描述对了，不等于就是定义
+# 描述可以帮助确定指称，但不必构成名称的意义
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析指出本书所反对的内涵语义学一侧：名称的指称不由一组描述性特征的总和决定（讲演一、二；〇 材料限制）。
+克里普克区分两种描述理论：描述可以被当作名称的同义定义，也可以只用于确定名称指向哪个对象。即使某描述曾帮助我们找到对象，也不意味着该描述就是名称的意义，更不意味着对象在所有可能情形中必须满足该描述。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+把“描述如何帮助找到对象”与“名称在语义上意味着什么”分开。
 
-特征变了，名字还是那个名字。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「描述非定义」判为本书的论辩要点（讲演一、二）。
+亚里士多德例子区分“亚里士多德就是师从柏拉图的最伟大人物”这一同义定义，与“用该描述找到亚里士多德”这一指称固定方式。
 
 ## A2 — 触发场景
 
-条件一变，就说「这不算了」。
+对象的一项常见特征发生变化，讨论者便认为名称不再指向原对象。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下那个名称
-2. 列常用来界定它的三条特征
-3. 设想其中两条变化
-4. 问它还是不是原来的对象
-5. 写一句分离判断
-6. 据此改一处认定办法
+1. 写出名称及其常用描述。
+2. 说明该描述是在给出名称意义，还是仅帮助找到对象。
+3. 设想对象不再满足该描述时会怎样。
+4. 检查名称是否仍指向原来的对象。
+5. 区分描述性定义、指称固定和对象的本质属性。
+6. 结论中避免把识别线索写成对象的必要属性。
 
-**预期产出**：名称、三特征、变化、仍是与否、判断、改法。
-
-**判停条件**：须依政策文件定义认定对象资格的事项，按政策。
+**预期产出**：名称、描述、语义角色、反事实检验和结论。
 
 ## B — 边界
 
-分离说会致身份模糊：解析依通说；故本卡要求给出认定办法（讲演二）。
+- 不能由“描述不是意义”推出描述永远无关紧要；描述可以在初始指称固定中发挥作用。
+- 某些专名的使用仍可能依赖描述或簇状理论，需按具体案例分析。
+- 法律、行政或工程术语如有正式定义，仍按适用规范处理。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 讲演一、二、〇 的转述。
-- 须一句分离判断。
-- 须一个反例。
+* Naming and Necessity*, Lecture I–II; discussion of names, description clusters and reference-fixing.
 
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-rigid-designator`
-- `cangjie-kripke-naming-and-necessity-causal-chain`
-- `cangjie-kripke-naming-and-necessity-possible-world-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
