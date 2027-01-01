@@ -3,7 +3,7 @@ name: cangjie-sandel-limits-constituted-self
 description: 当制度理论把个人设定为先于一切身份、关系和目的的独立选择者时使用；检查人的归属和价值承诺是否构成其自我理解。
 source_book: Michael J. Sandel, Liberalism and the Limits of Justice
 source_chapter: Chapter 1, Justice and the Moral Subject
-source_edition: 2nd edition, Cambridge University Press, 1998
+source_edition: 1998 second edition (shared main text with 1982 first edition)
 provenance: author-argument
 tags: [sandel, unencumbered-self, constitutive-attachments, identity]
 ---
