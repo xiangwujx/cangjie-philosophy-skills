@@ -1,9 +1,9 @@
 ---
 name: cangjie-taylor-sources-of-the-self-narrative-identity
 description: |
-  当你面试、述职、做自我陈述时说不清自己的经历有何连贯性时使用：叙事检验——把经历写成「从……到……」的一段，含一次转折与一次代价；判据是「一段叙事＋一处转折」。适用于述职、面试、个人陈述、口述史、乡村记忆整理。不适用于须按格式填表的履历（按格式）。英文触发： orient yourself by telling the story.
+  当一个人理解自己时只罗列经历、无法说明过去如何塑造现在及未来方向时使用：时间性身份叙事——梳理过去的形成、当下的价值位置和正在成为的方向，并检查它们与善的关系。判据是「过去—现在—未来的联系＋价值判断」。适用于述职、面试、个人陈述、口述史、乡村记忆整理。不适用于须按格式填表的履历（按格式）。英文触发： orient yourself by telling the story.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F3；2 立论二
+source_chapter: 第二章 The Self in Moral Space, 约pp.47–51（学术研究引文定位；原著正文待直接核验）
 tags: [taylor, narrative, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-inescapable-framework, cangjie-taylor-sources-of-the-self-dialogical-self]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, can
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-定向总以叙事形式被把握：自我理解是在时间中被叙述出来的定向，而非一份静态清单（3 F3；2 立论二）。
+Taylor讨论身份时引入时间性：理解“我是谁”需要理解自己如何成为现在的自己、从何而来以及正在走向何处。学术研究将相关论述定位于第二章约pp.47–51；本轮尚未取得该章合法原文直接核对。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, can
 
 ## A1 — 原著中的应用
 
-解析稿在框架 F3 的结论中明示「定向总以叙事形式被把握」（3 F3 表）。
+学术研究引用Taylor（1989, pp.47–51）讨论身份、时间性和叙事之间的关系；叙事是理解自我变化与道德方向的资源，不应被简化为把履历包装成一条顺畅故事。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, can
 
 ## B — 边界
 
-叙事可修饰但不可编造：解析稿所述为构成关系；故本卡要求真事（3 F3）。
+叙事不能被强行整理成单一、线性、圆满的成长故事。它应帮助理解变化及其价值方向，也要允许断裂、矛盾和未完成状态。
 
 ### 使用纪律
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, can
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）；第二章约pp.47–51目前由学术二手文献定位，尚待合法原文直接核验
 - **蒸馏日期**：2026-12-23。
