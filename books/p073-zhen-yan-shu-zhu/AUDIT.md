@@ -500,7 +500,7 @@ John Kilcullen定位d.40 q.un. OTh IV, pp.594–595：有些命题不能先真�
 
 ### d.41 q. unica：恩宠与坚持
 
-John Kilcullen在《Ockham’s Philosophical Theology》注释220–221定位d.41 q.un. OTh IV, p.600及pp.606–607，讨论恩宠、爱德与是否会失去爱德等问题。当前可核证据是二手研究的主题与页码引用，尚未取得完整问文和奥卡姆论证链。故只记录定位，不提炼Skill，不把研究者的伦理体系解释写成奥卡姆原著方法。 另需区分Lyon 1495见证d.41 q.1（资源*wo8uy7-d1e1736*）：其题目是被预定者/被弃绝者是否有预定/弃绝原因，内容讨论现实因果与命题推论意义上的“原因”。两者同属第41辨，但问文不同；Lyon 1495 q.1的方法已分别补入priority-relations与will-conformity Skill，不替代OTh IV q.un.的恩宠/坚持问题。
+John Kilcullen在《Ockham’s Philosophical Theology》注释220–221定位d.41 q.un. OTh IV, p.600及pp.606–607。其概括指出：未处于恩宠状态者可先作善行准备接受恩宠；这些行为在某种意义上可成为上帝赐予恩宠的理由，但不赚得恩宠，上帝若不赐予也不构成不公，因为上帝不是受造者的债务人。大多数情形下，预定的理由是上帝预见某人在死亡时处于爱德状态；圣母等有特殊恩宠的例外。该方法已补入will-conformity Skill，区分准备行为、功德、自由赐予与最终坚持。证据仍为有精确批判版页码的二手概括，未取得d.41 q.un.完整拉丁问文，故不宣称整问原典核验。 另需区分Lyon 1495见证d.41 q.1（资源*wo8uy7-d1e1736*）：其题目是被预定者/被弃绝者是否有预定/弃绝原因，内容讨论现实因果与命题推论意义上的“原因”。两者同属第41辨，但问文不同；Lyon 1495 q.1的方法已分别补入priority-relations与will-conformity Skill，不替代OTh IV q.un.的恩宠/坚持问题。
 
 ### d.42 q. unica：即时原因的判准
 
