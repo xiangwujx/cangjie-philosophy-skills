@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom
 description: |
-  当「只要努力就能改变」的说法被人当成空话，或因处境限制而放弃时使用：处境自由核——查哪些条件已定、哪些还能动；判据是「三条既定条件＋一条可动处」。适用于帮扶工作、职业规划、教育引导、团队激励。不适用于须依政策条件认定资格的事项（按政策）。英文触发： freedom is situated.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 三·3（自由）
-tags: [merleau-ponty, ethics, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference, cangjie-merleau-ponty-phenomenology-of-perception-temporality-lived, cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject]
----
+  当自由被理解为完全不受条件限制的任意选择，或被理解为环境和历史决定的机械结果时使用。依据第三部分第三章：自由始终在具体处境、历史和既有生活计划中展开。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Part III, Chapter III, La liberté, pp. 496–520"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [merleau-ponty, freedom, situation, facticity]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-temporality-lived, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+# 处境中的自由：选择既有条件，也创造意义
 
-# 自由是有处境的，不是想怎样就怎样
+## R — 原著依据
+第三部分第三章讨论自由。作者批判“自由要么完全、要么全无”的二分法，指出行动和选择总是在具体处境中发生；主体并非从零开始选择，也不能被既有条件完全决定。自由体现为主体如何承担、回应和重新组织自己的处境。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析选择时，同时考察主体继承的条件、当前处境和实际行动。自由既不是脱离世界的任意意志，也不是对历史和环境的被动服从。
 
-解析述第三部分收束：自为存在被改写为「向世存在」——自由不是无条件的任意，而是在既定处境中的筹划（三·3）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-能不能动，得看站在哪儿。
-
-## A1 — 原著中的应用
-
-解析稿把向世存在判为全书的收束（第三部分）。
+## A1 — 原著中的论证
+作者讨论阶级、历史处境、既有生活计划和主体行动之间的关系，指出意义并非完全由主体凭空赋予，也不是由客观条件自动决定。主体在处境中行动，并通过行动改变处境的意义。
 
 ## A2 — 触发场景
+决策讨论陷入“都是个人选择”或“环境决定一切”的二选一。
 
-「你不努力」——不问处境。
+## E — 项目级执行步骤
+1. 列出主体无法立即改变的条件。
+2. 列出主体已经形成的习惯、承诺和生活计划。
+3. 找出当前仍然存在的行动空间。
+4. 分析不同选择如何回应并改变处境。
+5. 说明选择承担的后果和责任。
+6. 根据行动结果重新评估自由空间。
 
-## E — 可执行步骤
-
-1. 写下这个人的处境
-2. 列三条已定条件
-3. 找一个还能动的地方
-4. 定一步小行动
-5. 一个月后回看
-6. 记录结果
-
-**预期产出**：处境、三条件、可动处、一步、回看、结果。
-
-**判停条件**：须依政策条件认定资格的事项，按政策。
+**预期产出**：处境条件、行动空间、选择后果和责任说明。
 
 ## B — 边界
+- 处境限制不等于决定论，也不能成为逃避责任的理由。
+- 自由不是无条件选择；不能把贫困、压迫或制度约束浪漫化为个人成长机会。
+- 上述步骤是项目级决策分析，不是原著提出的决策算法。
 
-处境论易滑向宿命：解析仍留筹划；故本卡要求可动处（三·3）。
-
-### 使用纪律
-
-- R 段为解析稿对 第三部分、三·3 的转述。
-- 须三条既定条件。
-- 须一条可动处。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference`
-- `cangjie-merleau-ponty-phenomenology-of-perception-temporality-lived`
-- `cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part III, Chapter III, pp. 496–520.
