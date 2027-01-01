@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-simple-complex
 description: |
   当复合概念被当作不可分析的整体，或不同概念层次混杂时使用。依据洛克第二卷：简单观念构成思想材料，心灵通过组合、比较和抽象形成复杂观念。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book II, especially Chapters II and XII"
 source_edition: "1700 fourth edition"
 provenance: author-method
