@@ -76,7 +76,7 @@ Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 3. **Commodity**：自然对人的物质供给与实用价值。
 4. **Beauty**：自然形式之美、精神/道德之美、智性与艺术创造之美；作者明确以三重方式讨论美。
 5. **Language**：自然事实与精神事实的象征关系，语言和自然之间的联系。
-6. **Discipline**：自然通过空间、时间、劳动、气候、食物、动物和机械力量训练理解力与意志；自然是知识和道德教育的场域。
+6. **Discipline**：自然通过空间、时间、劳动、气候、食物、动物和机械力量训练理解力与理性，并通过社会、劳动和道德经验影响判断与行动意志；自然是知识和道德教育的场域。
 7. **Idealism**：讨论自然作为外在实体或心灵现象的认识论问题；强调对自然规律稳定性的信赖与对自然绝对存在的哲学怀疑可以并存。
 8. **Spirit**：自然与普遍精神的关系。
 9. **Prospects**：人应通过精神和行动建立自己的世界。
@@ -89,14 +89,14 @@ Ralph Waldo Emerson, *Nature*. Boston: James Munroe and Company, 1836.
 - Nature’s four uses (Commodity, Beauty, Language, Discipline)：Chapter II, p.15；后续章节分别展开。
 - Beauty’s threefold aspects：Chapter III, pp.19–31。
 - Nature as signs/symbols of spiritual facts：Chapter IV, pp.32–45。
-- Nature as a discipline of understanding and will：Chapter V, pp.46–58。
+- Nature as a discipline of understanding and reason, with moral influence on judgment and action：Chapter V, pp.46–58。
 - Idealism and the status of external nature：Chapter VI, pp.59–75。
 - “create my own world through the purification of my soul”：Chapter VII, pp.76–81；这是精神净化与创造能力的关联。
 - “Every spirit builds itself a house; and beyond its house, a world”及“Build, therefore, your own world”：Chapter VIII, pp.82–95；这是将精神创造展开为生活史反思与世界建构的劝告。两处相关但不可混写为同一句或同一章节。
 
 ## 6. 当前材料缺口
 
-- 用户仓库README提到的源稿《拉尔夫·沃尔多·爱默生〈论自然〉Y.md》目前不在本书GitHub目录；Library检索也未找到该Markdown文件。当前审计以可核验的1836年英文第一版为底本，不能声称已经逐行比对该中文解析稿。
+- 用户仓库README提到的原始中文源稿《拉尔夫·沃尔多·爱默生〈论自然〉Y.md》未在GitHub目录或Library检索到。2027-01-01新建的同名Y.md是依据1836年第一版重建的研究底稿，不是原始源稿的恢复副本；不能声称已逐行比对缺失的中文解析稿。
 - 本轮已取得完整合法公有领域的1836年第一版文本；不需要再以第三方未授权扫描作为底本。
 - 1849年版只作版本比较，不能替代1836年第一版。
 
@@ -119,3 +119,14 @@ Emerson在本章明确把理想论称为一种“有用的初步假设”，其�
 这一区分纠正了原卡将理想论说成“思维体操、用完即拆脚手架”的表述。更准确的提炼是：将理想论作为初步假设揭示自然观的认识论前提，再检验其解释限度，并说明Emerson如何以Spirit继续建构自己的超验主义自然观。
 
 Chapter VIII pp.82–95继续把精神、行动和“build your own world”联系起来；其中还明确建议，在重要人生转折点比较日常生活史与观念在心灵中的兴起和发展。该方法已纳入build-your-own-world Skill。需与Chapter VII区分：Chapter VII的“create my own world through the purification of my soul”强调精神净化是创造世界的内在根源；Chapter VIII的“Build, therefore, your own world”则将这一主张推进到人生史、思想发展与生活实践。
+
+
+## 9. 2027-01-01重新核验与项目状态
+
+- 本轮用户要求继续P112；此前2026-12-31的结案记录不再作为当前状态。项目现处于重蒸馏与来源验收阶段，不转入P113。
+- 1836年第一版原始扫描已在Wikimedia Commons核验：110页扫描，书名页明确为Boston: James Munroe and Company, 1836；Commons标注公有领域。扫描链接：https://commons.wikimedia.org/wiki/File:Nature_(IA_naturemunroe00emerrich).pdf。
+- Wikisource逐页转录与扫描文本相互核对，八章及Introduction的关键论证均已直接读取；1836年第一版仍为唯一主底本，1849年版只作版本比较。
+- 现有9张卡已逐卡复核。已修正两处细节：`use-then-transcend`把物用的媒介性与更高目的定位回Chapter II pp.15–18，不再误归Chapter V；`train-by-field`将直接训练对象改为理解力与理性，行动意志作为道德经验的延伸；`adult-blindness`补明“成年人看不见自然”是修辞性哲学诊断，不是经验统计。
+- 已新建Y.md研究底稿，内容依据1836年第一版重建；它不是缺失的原始中文源稿的恢复副本。
+- 当前环境未能将原始PDF写入用户Windows的`D:\Users\原著`，因此不声称已完成本地保存。原始PDF可从上述Wikimedia Commons页面访问；本轮也未生成可验证的本地PDF下载副本。
+- 下一步：完成9张卡的全目录交叉引用与结构复验，补齐审计记录，之后再决定P112结案；不得提前转入P113。
