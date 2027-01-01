@@ -5,15 +5,23 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-plato-crito-justice-before-feasibility` | 先问正当不正当，再问能不能办 | 当一个决定在「能不能办成」上争论很久，却没人问「该不该办」时使用：换序——先定正当性（是否伤害、是否失信、是否违程序）， |
-| 2 | `cangjie-plato-crito-majority-views-count` | 多数人怎么想，值不值得在意 | 当「别人会怎么说」成为决策主要理由时使用：分两问——多数人的意见（评价）与多数人能否造成实质伤害（能力）；前者不决定对错 |
-| 3 | `cangjie-plato-crito-no-evil-for-evil` | 不可以恶报恶：先断这一条 | 当你要对不义之举作出回应，且第一反应是「以牙还牙」时使用：先过一条闸——不以恶报恶（哪怕对方先错）；过了再谈具体回应方式 |
-| 4 | `cangjie-plato-crito-default-consent` | 默认同意：住在这儿，就算答应了？ | 当有人用「你既然享受了，就该服从」为规则辩护时使用：查默认同意的条件——是否知情、是否能退出、是否有过明示；三者缺一，默 |
-| 5 | `cangjie-plato-crito-persuade-or-obey` | 「说服或服从」：不是绝对服从 | 当规则被说成「只能服从，不许质疑」时使用：还原两个选项——尽力说服（提出修改、走渠道），不成则服从或承担后果；判据是「说 |
-| 6 | `cangjie-plato-crito-law-personification` | 让制度开口说话：一种论证装置 | 当你要让抽象的规则、章程、制度被听进去时使用：拟人化装置——让「制度」以第一人称陈述它给了你什么、要求什么、你若违反而它 |
-| 7 | `cangjie-plato-crito-two-halves-speaker` | 先看清是谁在说话 | 当你读一段对话、听一场汇报，分不清哪句是当事人主张、哪句是「替制度说」时使用：分层标注——本人说／代他人说／代制度说，三 |
-| 8 | `cangjie-plato-crito-escape-consequences` | 逃走之后：把连带后果摆出来 | 当一个人（或你自己）想用一次「出走」解决困境时使用：列连带后果——家人、朋友、协助者、原单位、你自己今后处境；判据是「五 |
-| 9 | `cangjie-plato-crito-public-vs-private-harm` | 公开的判决，与私下的了断 | 当有人想「私下解决」一个已经进入公开程序的问题时使用：分两种损害——对具体人的损害（可私了）与对公共规则的损害（不能私了 |
-| 10 | `cangjie-plato-crito-consistency-with-own-life` | 别为了活下去，推翻自己一辈子的话 | 当你要做一个会推翻自己长期主张的决定时使用：做自洽检验——列出你公开说过、做过、教过人的三条，看新决定是否与之相悖；相悖 |
-| 11 | `cangjie-plato-crito-two-dialogues-tension` | 两篇对话打架：让张力并存 | 当你发现同一个作者（或同一制度）在两处说法相反，被人指为「自相矛盾」时使用：做张力分析——标出两处的语境与对象（对神／对 |
-| 12 | `cangjie-plato-crito-voice-internalized` | 如闻笛声：说服到最后不必再说 | 当一个决定你已经反复论证过，却仍想找人「再确认一下」时使用：做内化检查——理由是否能背出三条、是否与你的长期主张一致、是 |
+| 1 | `cangjie-plato-crito-justice-before-feasibility` | 先问正当不正当，再问能不能办 | 从最佳论证出发，先判断逃走是否正义，再讨论能否办成；两栏表是项目级操作化。 |
+| 2 | `cangjie-plato-crito-majority-views-count` | 多数人怎么想，值不值得在意 | 区分多数人的评价、懂得正义者的判断与多数人的外在强制能力；不把舆论一概排除。 |
+| 3 | `cangjie-plato-crito-no-evil-for-evil` | 不可以恶报恶：先断这一条 | 检验是否以恶还恶；再区分一般原则与逃狱这一具体案件中的应用。 |
+| 4 | `cangjie-plato-crito-default-consent` | 默认同意：住在这儿，就算答应了？ | 检查知情、现实退出机会与长期留居；不把明示同意当作默示同意的必要条件，并评估退出成本。 |
+| 5 | `cangjie-plato-crito-persuade-or-obey` | 「说服或服从」：不是绝对服从 | 区分说服城邦与履行要求；该论证不等于无条件服从。 |
+| 6 | `cangjie-plato-crito-law-personification` | 让制度开口说话：一种论证装置 | 分析苏格拉底拟构的法律发言；现代制度宣讲脚本属项目级迁移。 |
+| 7 | `cangjie-plato-crito-two-halves-speaker` | 先看清是谁在说话 | 区分现实发言者、直接引语与假想/拟构声音；法律发言仍由苏格拉底代拟。 |
+| 8 | `cangjie-plato-crito-escape-consequences` | 逃走之后：把连带后果摆出来 | 还原克力同的现实劝逃理由，并与苏格拉底的正义标准区分；五方清单属项目级迁移。 |
+| 9 | `cangjie-plato-crito-public-vs-private-harm` | 公开的判决，与私下的了断 | 区分对个人的损害与对法律程序/判决效力的影响；是否和解须依现行法律，不能泛化。 |
+| 10 | `cangjie-plato-crito-consistency-with-own-life` | 让决定接受最好的论证检验 | 回到此前认可的论证，检查是否出现更好的理由；一致性不是机械维护旧口号。 |
+| 11 | `cangjie-plato-crito-two-dialogues-tension` | 两篇对话打架：让张力并存 | 比较命令来源、对象、行动条件与理由；检验语境能否化解冲突，不能预设无矛盾。 |
+| 12 | `cangjie-plato-crito-voice-internalized` | 如闻笛声：法律论辩在心中回响 | 检查论辩是否真正说服决策者；区分理由回响与因压力停止表达异议。 |
+
+## 原著核验状态（2027-01-01）
+
+- 已取得Burnet 1900年希腊文完整数字文本（Stephanus 43a–54e）。
+- 12张Skill已完成来源归属审查；重点修正默示同意、法律拟人化的发言层次、最佳论证与个人一致性、《申辩篇》对读张力及“如闻笛声”比喻。
+- 会议管理、制度宣讲、五方后果表等均标为项目级操作化，不冒充柏拉图原著方法。
+- 原文访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
