@@ -5,7 +5,7 @@ description: |
 source_book: 牟宗三《心体与性体》
 source_chapter: 项目级学术讨论纪律（非牟宗三原著章节）
 tags: [mou, charity, cangjie]
-related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
+related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
 ---
 
 # 先替对手把话说得最强
