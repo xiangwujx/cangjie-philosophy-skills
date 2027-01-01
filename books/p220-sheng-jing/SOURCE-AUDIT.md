@@ -692,3 +692,15 @@
 - **历史与文本边界**：经文未明确指出发现的“律法书”就是现存《申命记》或完整摩西五经；学界对其身份、编纂层次及约西亚改革叙事的历史可靠性存在讨论，不把传统重建写成确定事实。
 - **原文与研究核对**：WLC《列王纪下》22–23章 https://www.biblegateway.com/passage/?search=2+Kings+22-23&version=WLC；Thomas Römer关于发现律法书叙事与改革报告的讨论 https://api.unil.ch/iris/server/api/core/bitstreams/658cc87c-1c98-4d26-bd75-1da964c145bb/content；Ernest Nicholson, *Deuteronomy and the Judaean Diaspora* https://academic.oup.com/book/9405；Michael Pietsch, “Prophetess of Doom” https://www.sbl-site.org/assets/pdfs/Michael_Pietsch.pdf。
 - **结论**：不新增Skill，P220维持29张文本方法卡和4张项目级工具；公共阅读卡补入文本核验、权威解释、公开承诺与制度实施的比较维度。
+
+
+### 《申命记》31:9–13周期性公共诵读的交叉核对（2027-01-02）
+
+本轮核对 WLC《申命记》31:9–13，将其作为 `cangjie-bible-public-reading-and-comprehension` 的比较文本，不新增独立Skill。
+
+- **文本观察**：经文规定每七年周期结束、豁免年和住棚节时公开宣读律法；参与者包括男人、女人、儿童和寄居者，目的在于使其听见、学习、敬畏并遵行；未曾认识律法的儿童也通过公共诵读进入学习。
+- **方法补充**：为共同规范设置周期性复习机制，并检查不同年龄和身份成员是否实际参与；分别评估听见、理解和遵行，不以出席人数替代学习效果。
+- **与《尼希米记》8章的关系**：《申命记》31章给出规范性的周期安排与参与范围；《尼希米记》8章叙述一次公共阅读、解释和理解回应。两者互补，不新增重复卡。
+- **边界**：七年周期、住棚节和具体参与范围属于古代盟约制度；现代应用仅借鉴周期性复习和参与覆盖，不把七年设为现代培训的固定最佳周期。
+- **原文与研究核对**：WLC《申命记》31:9–13 https://www.sefaria.org/Deuteronomy.31.10-13?aliyot=1&lang=bi；NET／ESV文本对照 https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A9-13&version=NRSVUE%3BCEB%3BNIV；关于周期性公开诵读与律法学习的研究 https://www.arievanderkooij.org/downloads/Arie_van_der_Kooij-0109.pdf。
+- **结论**：不新增Skill，P220维持29张文本方法卡和4张项目级工具；公共阅读卡补入周期性复习与参与覆盖的比较维度。
