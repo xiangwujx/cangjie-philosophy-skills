@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-reality-as-resistance
 description: |
   当一个方案之所以「不真实」，是因为没人真正被它挡过、没人付出代价时使用：阻抗核——找那股被挡回的经验；判据是「一处阻抗经验＋一条据此调整的判断」。适用于可行性判断、调研作风、风险预判、基层实感。不适用于须依数据模型测算的事项（按模型测算）。英文触发： reality is resistance.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.2 第六步；3.2 定理五
+source_chapter: "Section II, 2.11–2.12; Section III, 3.3"
 tags: [scheler, method, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality, cangjie-scheler-human-place-in-cosmos-environment-vs-world, cangjie-scheler-human-place-in-cosmos-spirit-powerless]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality,
 - R 段为解析稿对 3.2 的转述。
 - 须一处阻抗经验。
 - 须一条据此调整的判断。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
