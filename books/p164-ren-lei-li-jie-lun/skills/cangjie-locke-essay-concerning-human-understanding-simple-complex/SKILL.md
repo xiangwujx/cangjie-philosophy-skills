@@ -38,5 +38,7 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-t
 - 心灵不能凭空创造新的简单观念，但可以形成未曾直接经验过的复杂组合。
 - 不要把洛克的观念分析直接等同于现代概念工程或系统分解法。
 
+- 简单观念由感觉或反省被动接受；复杂观念由心灵主动组合、比较和抽象，不能把复杂观念整体说成直接来自感觉。
+
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapters II and XII.
