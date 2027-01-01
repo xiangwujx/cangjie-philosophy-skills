@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-disenchantment-loss, cangjie
 
 # 诊断现代性，不等于要回到过去
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 泰勒对现代性既诊断又不弃疗：治疗不在于复古而在于重新接通根源；现代认同是一份不能被一笔勾销的多重遗产（1 问题意识；2 终极命题）。
 
