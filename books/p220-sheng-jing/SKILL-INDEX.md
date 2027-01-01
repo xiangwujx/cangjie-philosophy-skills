@@ -25,7 +25,7 @@
 | 12 | `cangjie-bible-cost-before-commitment` | 承诺前核算代价：先确认能否承担，再决定是否开始 | 《路加福音》14:25–33 | 比喻中的预先估算与能力匹配 |
 | 13 | `cangjie-bible-hear-both-sides-before-judgment` | 先听后判：用第二方陈述检验第一份叙述 | 《箴言》18:13、18:17 | 智慧文学中的延迟判断与双边核验 |
 | 14 | `cangjie-bible-judicial-evidence-and-escalation` | 证据查验与疑难上送：古代法律文本中的司法程序 | 《申命记》17:2–13；比较《民数记》35:9–34、《出埃及记》23:1–9 | 法律文本中的调查、证据门槛与管辖层级 |
-| 15 | `cangjie-bible-power-restraint-through-law` | 以共同规范约束权力：限制积累与持续自我校准 | 《申命记》17:14–20 | 古代王权规范中的资源边界与规范约束 |
+| 15 | `cangjie-bible-power-restraint-through-law` | 以共同规范约束权力：限制积累与持续自我校准 | 《申命记》17:14–20；比较《撒母耳记上》8:10–18、《彼得前书》5:1–4、《箴言》31:1–9 | 古代王权规范中的资源边界、社会成本与保护义务 |
 | 16 | `cangjie-bible-self-examination-before-correction` | 先自我检查，再纠正他人：以谦抑和温柔约束批评 | 《马太福音》7:1–5；《加拉太书》6:1–5 | 福音书与书信中的自我检视和温柔恢复 |
 | 17 | `cangjie-bible-equitable-mutual-aid-allocation` | 互助资源的公平配置：按能力筹集、按缺口调配并保持透明 | 《哥林多后书》8:1–24；9:5–7；比较《使徒行传》4:32–5:11 | 书信中的自愿互助、资源均衡与共同监督；叙事中的按需共享与捐助诚信 |
 | 18 | `cangjie-bible-conscience-disagreement-accommodation` | 良心分歧的接纳与调适：不轻视、不定罪、避免使人跌倒 | 《罗马书》14:1–23；15:1–7 | 书信中的非核心实践分歧与共同体和平 |
