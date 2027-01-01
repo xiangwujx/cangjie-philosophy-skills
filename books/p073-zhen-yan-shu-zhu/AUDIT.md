@@ -1273,3 +1273,26 @@ SCTA资源 *wo8uy7-d1e1021*、*wo8uy7-d1e1033*、*wo8uy7-d1e1045*分别对应Lyo
 **证据边界：**SCTA转录为Lyon 1495单一见证，状态draft；足以支持该见证中的方法筛查，但尚未与OTh III批判版逐问校勘。d.14 q.2的TEI页面标记未提供可读原书页码，需扫描页后补核。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.10 q.2 (*wo8uy7-d1e846*), d.14 q.2 (*wo8uy7-d1e966*), d.17 qq.1–3 (*wo8uy7-d1e1021*, *wo8uy7-d1e1033*, *wo8uy7-d1e1045*), witness Lyon 1495。
+
+
+## 76. Ordinatio I, d.7, qq.1–3：生成能力、行动原则与位格关系（Lyon 1495转录）
+
+本轮取得SCTA/LombardPress的d.7 qq.1–3完整拉丁转录，均为Lyon 1495单一见证。
+
+### q.1：生成能力是绝对项还是关系项
+
+资源 *wo8uy7-d1e658*，Lyon 1495, pp.148v–152r。题目为“父的生成能力是某个绝对项还是关系项”。奥卡姆区分作为行动者的位格、凭之行动的原则与构成位格的关系：父作为位格是生成者；神圣本质是生成的绝对原则（*quo agit*）；父性关系构成父这一位格，但不因此自动成为有效行动原则。将“构成生成者的关系”与“生成者凭之行动的原则”混同，会导致把关系实体化为生产原因。该区分已并入relation-ontology-audit Skill。
+
+### q.2：生成能力是本质按本质而言，还是按属性而言
+
+资源 *wo8uy7-d1e670*，Lyon 1495, pp.152r–154r。奥卡姆认为生成能力以神圣本质按本质而言为原则；“理智”“意志”等属性名称可能指称同一神圣本质，但由于不同内涵/伴随概念而具有不同的谓述条件。不能仅凭术语差异推断上帝内部存在多个现实行动原则；也不能因其共指同一现实项，就把所有谓词任意互换。该区分已并入relation-ontology-audit Skill。
+
+### q.3：生成能力是否可以传递给圣子
+
+资源 *wo8uy7-d1e682*，Lyon 1495, pp.154r–154v。奥卡姆讨论圣子能否再生成另一位圣子。相关论证检验“同种形式只能凭质料而数目区分”的原则，指出同种的习性、理智活动及某些形式可以在没有质料差异的情况下数目不同；因此，不能把质料当作所有形式数目差异的唯一可能根据。奥卡姆最终强调，圣子不能再生成另一位圣子的结论主要依赖圣经/教会权威；他明确承认所列理性论证只是劝服性理由，不足以单独证明结论。
+
+**方法处置：**q.1–2已并入relation-ontology-audit Skill；q.3仅记录为反驳“形式只能凭质料数目区分”的方法候选，不另建Skill。其主要结论属于三位一体教义，不把它推广为一般形式个体化定律。
+
+**证据边界：**三问均为SCTA/LombardPress所录Lyon 1495转录，状态draft；尚未与OTh III批判版逐问映射。引用时须注明Lyon 1495见证，不得仅凭同号问次声称已核验OTh III对应文本。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.7 qq.1–3, resources *wo8uy7-d1e658*, *wo8uy7-d1e670*, *wo8uy7-d1e682*, witness Lyon 1495。
