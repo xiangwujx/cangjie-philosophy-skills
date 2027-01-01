@@ -555,7 +555,7 @@ OTh IV, pp.152–157。研究指出奥卡姆曾提出“绝对属性”解释，
 
 ### d.27与d.28的材料边界
 
-d.27 q.3已在第24节完成方法筛选并补入认识论Skill。当前未取得d.28完整问文及足以核对的独立论证链；不从其他作者的同辨内容推断奥卡姆立场，不建卡。
+d.27 q.3已在第24节完成方法筛选并补入认识论Skill。d.28 q. unica现取得Luciano Cova的研究定位：OTh IV, pp.270.21–271.14。Cova将该段用于说明奥卡姆在三位一体教义语境中承认神圣本质与位格/假体之间的形式非同一，并将其与神圣本质和关系/属性的地位区分联系起来。这是受信仰前提约束的特殊神学论证，不能推广为受造物的一般本体论规则，也不能把Cova的系统重建直接当作奥卡姆逐字提出的方法。当前只有精确页行定位和二手解释，尚未取得d.28 q.un.完整问文及拉丁扫描页；因此只补充为relation-ontology-audit Skill的神学边界证据，不新建Skill，不宣称完成本问审计。
 
 来源：Magali Roques, *Les catégories chez Guillaume d’Ockham*（d.19 q.1）；Jenny Pelletier关于d.22 q.1的研究；Fabrizio Amerini关于助范畴概念的研究；John Kilcullen, *Ockham’s Philosophical Theology*；《British Academy》在线哲学神学研究；相关OTh IV页码均已在本节逐项注明。
 
