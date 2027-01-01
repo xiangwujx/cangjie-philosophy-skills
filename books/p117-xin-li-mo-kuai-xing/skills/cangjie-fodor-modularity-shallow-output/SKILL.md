@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-forced-not-voluntary, cangjie-fodor-mo
 
 ## R — 原文 / 原著方法论资源
 
-输出浅、速度快：输入系统只处理特定输入域，速度极快且输出简单——浅输出是其判别特征之一（三 2 前提二；一 层2）。
+浅表输出指系统产出的表征在计算深度与信息抽象/特异程度上相对浅，不等于系统只向使用者展示结论或隐藏内部过程。Fodor讨论视觉识别等输出可达到基本层级概念，但不涉及界面信息披露设计（Fodor 1983, pp.86–97；SEP 2025）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-fodor-modularity-forced-not-voluntary, cangjie-fodor-mo
 
 界面交结果，不交过程。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「浅输出」列为九条诊断特征之一，并指出领域特异性解释速度与浅输出（三 2 前提三）。
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-fodor-modularity-forced-not-voluntary, cangjie-fodor-mo
 ## E — 可执行步骤
 
 1. 写下这个接口的使用者
-2. 定输出三要素（结论、依据、下一步）
-3. 圈出可收进里层的中间项
-4. 把中间项移到二级页面或附件
-5. 请一位真实使用者试一次
-6. 按卡壳处再收一层
+2. 描述该认知系统输出的表征是什么
+3. 判断输出是否需要大量推导或高度理论化概念
+4. 与同类系统的输出深度作比较
+5. 记录输出信息的抽象程度及计算负担
+6. 若迁移到界面设计，另行标注为“浅输出”概念的项目类比，不得称为Fodor原方法
 
 **预期产出**：使用者、三要素、收口项、移位、试用、再收。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-fodor-modularity-forced-not-voluntary, cangjie-fodor-mo
 
 ## B — 边界
 
-浅不等于瞒：解析稿指出内部不可通达是特征而非主张隐瞒；故本卡要求保留可查通道（一 层2）。
+认知意义上的浅表输出与组织透明度、界面披露无直接等同关系。把它用于界面设计只能作为类比，且不得据此主张隐藏决策过程。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-forced-not-voluntary, cangjie-fodor-mo
 - `cangjie-fodor-modularity-nine-diagnostics`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
