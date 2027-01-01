@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-providence-vs-fate
 description: |
   当你要区分「整体安排」与「具体遭遇」时使用：两层分辨——天意（整体秩序中的安排）与命运（落到个体身上的展开）；判据是「两层各一句＋一处不可推知」。适用于挫折解释、历史理解、组织变革、命运话题。不适用于须依客观因果分析事故的场合（按技术）。英文触发： providence and fate.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷四；卷五
+source_chapter: Book IV Prosa 6: Providence and Fate; Book V Prosa 6
+provenance: author_metaphysical_distinction_plus_project_level_explanatory_tool
 tags: [boethius, providence, cangjie]
 related_skills: [cangjie-boethius-consolation-evil-and-providence, cangjie-boethius-consolation-foreknowledge-and-freedom, cangjie-boethius-consolation-forgot-who-you-are]
 ---
