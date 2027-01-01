@@ -680,3 +680,15 @@
 - **解释边界**：但以理拒绝王膳和酒的具体原因没有被经文明说，不把洁净律法、偶像祭物或宫廷身份等某一种解释定为唯一答案。十天后的身体状况属于叙事报告，不构成现代营养学实验，也不能推出素食必然更健康。
 - **原文与研究核对**：WLC《但以理书》1章 https://www.biblegateway.com/passage/?search=Daniel+1&version=WLC；NET Bible《但以理书》1:8–16 https://classic.net.bible.org/passage.php?passage=Dan+1%3A8-16；Allan M. Harman, *A Study Commentary on Daniel*相关注释 https://www.christianstudylibrary.org/files/pub/book_previews/Allan-M-Harman_A-Study-Commentary-on-Daniel_The-Setting-in-Babylon.pdf。
 - **结论**：新增1张文本方法卡，P220由28张增至29张，项目级工具仍为4张。
+
+
+### 《列王纪下》22:8–23:3文本核验与制度回应的交叉核对（2027-01-02）
+
+本轮核对 WLC《列王纪下》22–23章，将其作为 `cangjie-bible-public-reading-and-comprehension` 的比较文本，不新增独立Skill。
+
+- **文本观察**：22:8记载祭司希勒家发现律法书，书记沙番宣读给王；王听后派遣使者向女先知户勒大求问；23:1–3王召集长老和民众，公开宣读书卷并立约；23章随后叙述改革措施。
+- **方法补充**：公共阅读若要引发制度变化，须增加文本身份核验、独立解释、向受影响群体公开、明确承诺、行动责任分配和改革后果复核。
+- **与《尼希米记》8章的区别**：尼希米记侧重公开宣读、解释、理解确认和共同分享；列王纪下侧重文本发现、权威解释、公开立约和制度改革。两者互补，不新增重复卡。
+- **历史与文本边界**：经文未明确指出发现的“律法书”就是现存《申命记》或完整摩西五经；学界对其身份、编纂层次及约西亚改革叙事的历史可靠性存在讨论，不把传统重建写成确定事实。
+- **原文与研究核对**：WLC《列王纪下》22–23章 https://www.biblegateway.com/passage/?search=2+Kings+22-23&version=WLC；Thomas Römer关于发现律法书叙事与改革报告的讨论 https://api.unil.ch/iris/server/api/core/bitstreams/658cc87c-1c98-4d26-bd75-1da964c145bb/content；Ernest Nicholson, *Deuteronomy and the Judaean Diaspora* https://academic.oup.com/book/9405；Michael Pietsch, “Prophetess of Doom” https://www.sbl-site.org/assets/pdfs/Michael_Pietsch.pdf。
+- **结论**：不新增Skill，P220维持29张文本方法卡和4张项目级工具；公共阅读卡补入文本核验、权威解释、公开承诺与制度实施的比较维度。
