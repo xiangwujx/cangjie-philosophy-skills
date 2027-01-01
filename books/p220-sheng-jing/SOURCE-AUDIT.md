@@ -123,7 +123,8 @@
 | `cangjie-bible-eager-reception-and-source-verification` | 《使徒行传》17:10–12 | 积极接收信息，同时每日回到原始经文核验其主张 | 已写入；现代应用所需证据类型与经文内部核验已区分 |
 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36 | 限制抵押取用、及时支付贫困雇工工资、保护弱势者权利并保留收割剩余 | 已写入；古代律法与现代担保、劳动和社会保障制度已分层 |
 | `cangjie-bible-public-grievance-and-restitution-process` | 《尼希米记》5:1–19 | 汇集群体申诉、公开问责、停止不当索取、恢复资源并核查承诺 | 已写入；古代省长与共同体程序同现代申诉问责制度已分层 |
-| `cangjie-bible-differentiated-community-care` | 《帖撒罗尼迦前书》5:12–15 | 对失序者提醒、对灰心者鼓励、对软弱者扶持，并对所有人保持耐心 | 已写入；共同体劝勉与现代专业支持边界已分层 |\n| `cangjie-bible-speech-governance-and-wisdom-test` | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 检查发言责任、言语扩散后果、言行一致，并以智慧品质和受压回应检验表达 | 已写入；言语治理与举报、异议及安全保护边界已分层 |
+| `cangjie-bible-differentiated-community-care` | 《帖撒罗尼迦前书》5:12–15 | 对失序者提醒、对灰心者鼓励、对软弱者扶持，并对所有人保持耐心 | 已写入；共同体劝勉与现代专业支持边界已分层 |
+| `cangjie-bible-speech-governance-and-wisdom-test` | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 检查发言责任、言语扩散后果、言行一致，并以智慧品质和受压回应检验表达 | 已写入；言语治理与举报、异议及安全保护边界已分层 |
 
 
 
