@@ -5,7 +5,7 @@
 - 原著：*Einführung in die Metaphysik*
 - 原始讲课：弗赖堡大学，1935年夏季学期
 - 首次出版：1953年，Max Niemeyer；由海德格尔本人修订出版
-- 本轮状态：原著结构核验与核心方法重蒸馏已完成，8张核心卡
+- 本轮状态：8张核心卡已重蒸馏；德文原版扫描已定位，但未完成全页逐行校勘，详见来源审计
 - 本轮优先版本：Martin Heidegger Gesamtausgabe, Bd. 40，Petra Jaeger编；2020年第2版
 - 索引：[SKILL-INDEX.md](SKILL-INDEX.md)
 - 来源审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
