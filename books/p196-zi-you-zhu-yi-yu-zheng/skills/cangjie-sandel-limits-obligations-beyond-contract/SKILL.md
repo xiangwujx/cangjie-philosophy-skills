@@ -29,3 +29,6 @@ tags: [sandel, obligation, contract, community, membership]
 
 ## Sources
 - Sandel, *Liberalism and the Limits of Justice*, chs. 1–2 and 4.
+
+## 版本边界
+本卡提炼的是1982年第一版主体论证所代表、并由1998年第二版主体正文延续的理论资源；不以1998年新增序言或新增回应章作为本卡的原始依据。涉及桑德尔对“社群主义”标签的后期澄清或对《政治自由主义》的回应，须调用对应的项目级版本工具。
