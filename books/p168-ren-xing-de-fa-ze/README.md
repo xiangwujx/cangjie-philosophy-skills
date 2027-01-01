@@ -4,7 +4,7 @@
 - 作者：Robert Greene
 - 编号：P168
 - 首版：Viking / Penguin Random House, 2018
-- 卡片：13项（7项作者论证资源＋1项作者结构资源＋5项项目级工具）
+- 卡片：13项（7项作者论证资源＋6项项目级工具）
 - 原著获取与文本范围：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源归属与质量审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 
