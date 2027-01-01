@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-defeater-check
 description: |
   当你依据一条信息做了判断，后来出现可能推翻它的新情况，却仍按原判断行事时使用：反证核查——列出可能推翻它的三类新信息，一出现就重估；判据是「三类反证＋一次重估」。适用于应急处置、项目决策、事实核查、信访处理。不适用于须依既定程序继续执行到节点的事项（按程序）。英文触发： check for defeaters.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 三问 第二问；第 108—119 页 梦境论证（可核验）
+source_chapter: Ch.4, especially pp.74–75 on defeated beliefs; Ch.6–7 Skepticism
+provenance: author_discussion_of_defeaters_plus_project_level_reassessment_protocol
 tags: [feldman, evidence, cangjie]
 related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epistemology-internal-vs-external, cangjie-feldman-epistemology-skepticism-as-one-objection]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## R — 原文 / 原著方法论资源
 
-解析所述本书框架：知识与辩护随证据变化；怀疑论论证（如梦境论证）被作为对标准观点的反对之一加以评估（第 108—119 页；三问）。
+第四章讨论温和基础主义时，要求信念既是经验的恰当反应，也未被主体拥有的其他证据击败；第六、七章另行讨论怀疑论。将新信息分成三类反证并触发重估，是项目级流程。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## A1 — 原著中的应用
 
-解析稿把怀疑论论证判为知识分析的检验场（一 时代背景）。
+梦境论证是怀疑论挑战之一；反证检查则是对信念是否仍被证据支持的项目级复核。
 
 ## A2 — 触发场景
 
