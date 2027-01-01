@@ -1,66 +1,40 @@
 ---
 name: cangjie-mill-utilitarianism-quality-citation
 description: |
-  当你引用一部有多版本、多译本的经典，却发现页码与措辞对不上时使用：版本核对——锁定版次、译者、章节；判据是「一条版本信息＋一处页码核对」。适用于学术写作、宣讲稿、教材编写、书评。不适用于须依原文校勘比对异文的版本学研究（按原文）。英文触发： name your edition.
-source_book: 约翰·斯图亚特·密尔《功利主义》
-source_chapter: 版本信息
-tags: [mill, citation, cangjie]
-related_skills: [cangjie-mill-utilitarianism-bentham-vs-mill, cangjie-mill-utilitarianism-no-proof-but-test, cangjie-mill-utilitarianism-objection-from-pig]
----
+  当引用《功利主义》而不同版次、译本或电子文本的章节、措辞和页码不一致时使用。先锁定所据版本，再使用该版本自身的章节或页码锚点。
+source_book: Project-level bibliographic tool for John Stuart Mill, Utilitarianism
+source_chapter: "Edition and citation management"
+provenance: project-tool
+tags: [mill, bibliography, citation]
+related_skills: [cangjie-mill-utilitarianism-no-proof-but-test, cangjie-mill-utilitarianism-justice-as-part, cangjie-mill-utilitarianism-bentham-vs-mill]
+# 《功利主义》版本与引文管理
 
-# 引这本书，先说清是哪一版
+## R — 项目级依据
+《功利主义》先以论文形式发表，后有单行本及多次修订印行。Project Gutenberg #11224所据为伦敦Longmans, Green, and Co. 1879年第七版。不同版本和译本的页码不能混用。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+先确定文本身份和版次，再选择与该版本匹配的章节、段落或页码锚点；不能确认的引文降级为转述。
 
-解析标本书版本：1861 年连载、1863 年单行本；中译徐大建（上海人民 2008／商务 2014、2017、2019 多版），另有叶建新、欧阳瑾译本（版本信息）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-版本没说清，页码一定对不上。
-
-## A1 — 原著中的应用
-
-解析稿把多版本情况单列标明（版本信息）。
+## A1 — 本项目应用
+本项目采用1879年第七版英文文本，按五章结构定位。Gutenberg电子文本的章节锚点可追溯至对应版本，但电子行号不是原书页码。
 
 ## A2 — 触发场景
+引用名句时发现中译本页码与英文电子文本页码不一致，或把1861年连载、1863年单行本与1879年第七版混为一谈。
 
-引一句名言，页码来自另一个译本。
+## E — 执行步骤
+1. 记录作者、书名、版次、出版地、出版社和年份。
+2. 记录电子文本来源及获取日期。
+3. 以章节和段落定位论证。
+4. 若引用页码，确认页码属于哪一具体印本。
+5. 区分逐字引文、译文和中文转述。
+6. 无法确认版本时不提供虚构页码。
 
-## E — 可执行步骤
-
-1. 写下要引的句子
-2. 标版本：版次／译者／章节
-3. 核页码
-4. 不能核的改为转述
-5. 写一条版本说明
-6. 请人复核
-
-**预期产出**：引句、版本、页码、转述、说明、复核。
-
-**判停条件**：须依原文校勘比对异文的版本学研究，按原文。
+**预期产出**：规范书目、版本边界、可复核文本锚点。
 
 ## B — 边界
+- Gutenberg电子文本不能替代对其他版次的逐字校勘。
+- 本项目不声称已完成1861、1863、1871及1879版本的全面异文校勘。
+- 不能将网页行号当作原书页码。
 
-版本繁琐但必要：解析逐版列出；故本卡要求至少标一版（版本信息）。
-
-### 使用纪律
-
-- R 段为解析稿对 版本信息 的转述。
-- 须一条版本信息。
-- 须一处页码核对。
-
-## 相关 Skills
-
-- `cangjie-mill-utilitarianism-bentham-vs-mill`
-- `cangjie-mill-utilitarianism-no-proof-but-test`
-- `cangjie-mill-utilitarianism-objection-from-pig`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·斯图亚特·密尔《功利主义》（解析稿：约翰·斯图亚特·密尔《功利主义》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Project Gutenberg, *Utilitarianism*, eBook #11224, https://www.gutenberg.org/ebooks/11224 (text identifies the 1879 seventh edition).
