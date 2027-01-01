@@ -8,7 +8,7 @@ tags: [boethius, identity, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-providence-vs-fate]
 ---
 
-# 他不是难过，他是忘了自己是谁
+# 你忘了你是谁
 
 ## R — 原著论述资源
 
