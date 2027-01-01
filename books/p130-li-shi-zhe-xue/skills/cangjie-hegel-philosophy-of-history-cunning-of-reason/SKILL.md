@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-history-cunning-of-reason
 description: |
   当你要理解一段历史或一次组织变革为何结果与当事人意图不符时使用：狡计识别——写下各方追的私利，再写这些私利合力造成了什么谁也没想要的结果；判据是「三方动机＋一个意外结果」。适用于改革复盘、政策评估、家族史、行业变迁。不适用于须追究个人责任的问责调查（按法定）。英文触发： whose passion produced this outcome?
 source_book: 格奥尔格·黑格尔《历史哲学》
-source_chapter: 绪论；质控说明 概念表
+source_chapter: Introduction: The Means Spirit Uses to Realize Its Idea; World-Historical Individuals
+provenance: hegel_textual_concept_plus_project_level_causal_analysis_tool
 tags: [hegel, cunning, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-great-men-passion, cangjie-hegel-philosophy-of-history-reason-rules-history, cangjie-hegel-philosophy-of-history-world-spirit-stage]
 ---
@@ -12,17 +13,17 @@ related_skills: [cangjie-hegel-philosophy-of-history-great-men-passion, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-理性的狡计（List der Vernunft）：世界精神利用个体的激情与民族的兴衰来实现自身目的——个体以为在追自己的目标，实际成了更大过程的工具（质控说明 概念表第 10 条；绪论）。
+理性的狡计（List der Vernunft）指个体追求特殊目的、受激情驱动的行动，可能在其主观意图之外成为更普遍历史目的的媒介。它说明特殊利益与普遍历史进程之间的中介关系，不等于所有意外结果都必然服务于理性。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-谁都没想要这个结果，结果还是来了。
+个体追求特殊目的，行动结果却可能进入更广阔的历史进程。
 
 ## A1 — 原著中的应用
 
-解析稿把「理性的狡计」列在库内《法哲学原理》篇所载的概念表第 10 条中（质控说明）。
+黑格尔在导论讨论精神实现其目的的手段及世界历史个人，说明激情与特殊利益如何参与普遍历史进程。本卡的“三方动机＋意外结果”是项目级因果分析表。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-history-great-men-passion, cangjie-
 
 ## B — 边界
 
-狡计说易滑向宿命论：解析稿提示其为概念运动而非因果解释；故本卡要求写出预防点（绪论）。
+不得把“理性的狡计”当作对任何历史结果的万能解释，也不得由结果反推某个行动者必然承担某种历史使命；个体责任与可预防后果仍须独立评估。
 
 ### 使用纪律
 
