@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-history-reason-rules-history
 description: |
   当你要写一份长时段回顾（十年、百年、一个项目全程），却只按时间罗列事件时使用：假设先行——先写下你的核心假设（历史/过程由什么推动），再让材料去检验它；判据是「一句假设＋三处支持与一处反例」。适用于志书编写、项目复盘、组织史、个人十年总结。不适用于须逐条如实登记的台账（按台账）。英文触发： state the hypothesis before the chronicle.
 source_book: 格奥尔格·黑格尔《历史哲学》
-source_chapter: 绪论；一 阅读指引；质控说明
+source_chapter: Introduction: Philosophical History; Reason Governs the World
+provenance: hegel_textual_thesis_plus_project_level_historical_writing_tool
 tags: [hegel, history, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-cunning-of-reason, cangjie-hegel-philosophy-of-history-lecture-text-caution, cangjie-hegel-philosophy-of-history-four-kingdoms-periodization]
 ---
@@ -12,17 +13,17 @@ related_skills: [cangjie-hegel-philosophy-of-history-cunning-of-reason, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-「理性统治世界」是本书的引导假设：世界历史是精神在时间中的展开，理性通过历史实现自身目的（绪论；据库内《法哲学原理》篇所载概念表第 10 条 世界精神）。
+「理性统治世界」是黑格尔哲学史的核心前提之一：哲学的世界史将世界历史理解为理性/精神在时间中的展开。该命题属于黑格尔的哲学解释框架，不是现代经验科学意义上可直接证伪的单一假设。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-没有假设的历史，只是账本。
+黑格尔先提出哲学史的理性前提，再以历史进程展开论证；本卡的“假设＋材料检验”是当代历史写作操作化。
 
 ## A1 — 原著中的应用
 
-解析稿指出「绪论」是全书理论性最强的部分，所有关键引文多出于此（质控说明 绪论的地位）。
+黑格尔在导论中区分原始历史、反思历史与哲学的世界史，并以理性作为哲学史理解世界历史的前提。把这一结构转成“一句假设、支持材料与反例”的写作流程，是本项目的方法设计，不是黑格尔原文给出的步骤。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-history-cunning-of-reason, cangjie-
 
 ## B — 边界
 
-假设先行有削足风险：解析稿引库内批评「强行将经验材料纳入先验框架」；故本卡要求必找反例（质控说明 批评条）。
+哲学史的理性前提可能造成目的论筛选风险。现代写作应用必须允许材料反驳自己的解释；反例检验属于本项目的质量控制，不应倒称为黑格尔明示的方法。
 
 ### 使用纪律
 
