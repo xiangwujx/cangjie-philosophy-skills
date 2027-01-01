@@ -1,66 +1,51 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics
 description: |
-  当有人用「特殊情况」「上级要求」「大局需要」为自己破例开脱时使用：悬置核查——查这次例外是否承担了全部代价与责任，还是只免了约束；判据是「一项承担＋一处不可推卸」。适用于特事特办、应急决策、例外审批、纪律审查。不适用于须依法一律办理的行政许可（按法定）。英文触发： suspension is not exemption.
+  当分析问题一“伦理的目的论悬置”时使用：重建伦理普遍者与信仰绝对关系之间的悖论，不将“悬置”误解为道德豁免、特事特办或个人获得规则例外。适用于哲学与神学文本研读；不用于现实制度授权。
 source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 问题一；质控说明 术语
-tags: [kierkegaard, concept, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-single-individual, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-knight-of-faith]
----
+source_chapter: "问题一《是否存在伦理的目的论悬置？》"
+provenance: author-concept
+tags: [kierkegaard, ethics, teleological-suspension, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-single-individual, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
 
-# 「悬置」不是「豁免」
+# “目的论悬置伦理”：悖论，不是道德豁免
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析辨明：「目的论悬置伦理」不等于道德豁免——悬置者须独自承担全部责任与无可辩解（问题一；术语 det teleologiske suspension af det etiske）。
+问题一先把伦理规定为普遍者：个体的伦理任务是进入普遍者并在其中表达自己。随后作者提出信仰悖论：个体作为个体与绝对者建立绝对关系时，可能高于普遍者。亚伯拉罕的行动因此不能在伦理普遍者中得到中介说明。这个命题是宗教悖论，不是一般的例外审批规则。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先说明伦理普遍者的约束，再准确重建信仰悖论为何声称不能被普遍者中介。
 
-破例可以，责任不能转手。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「悬置≠豁免」判为问题一的关键分辨（问题一）。
+问题一讨论悲剧英雄与信仰骑士的差别；悲剧英雄为普遍者牺牲自己，信仰骑士则在与绝对者的关系中处于无法公开中介的悖论位置。
 
 ## A2 — 触发场景
 
-「特事特办」变成谁都不用负责。
+现实中的人以“特殊使命”“上级要求”或“信仰”为由，要求免除法律、伦理或公共问责。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下这次例外
-2. 写它悬置了哪条规则
-3. 查代价由谁承担
-4. 查有无可推卸的空间
-5. 写一句责任归属
-6. 决定是否继续
+1. 写出作者对伦理普遍者的定义。
+2. 说明个体在普遍伦理中的通常任务。
+3. 对照悲剧英雄与信仰骑士。
+4. 找出“悬置”所依赖的绝对关系前提。
+5. 说明为何这一关系不能由结果或个人自称证明。
+6. 将作者的神学悖论与现实制度例外严格分开。
 
-**预期产出**：例外、规则、代价、推卸、责任、决定。
-
-**判停条件**：须依法一律办理的行政许可，按法定。
+**预期产出**：普遍伦理、悲剧英雄、信仰骑士、绝对关系和不可中介性。
 
 ## B — 边界
 
-悬置说会被滥用为特权：解析仅作概念分辨；故本卡要求责任不可转手（问题一）。
+- 悬置不等于豁免，更不等于“目的正当即可不择手段”。
+- 本书没有授权现实中的个人自行宣布伦理或法律暂停。
+- 不能以亚伯拉罕为伤害他人、逃避责任或规避审查辩护。
+- 不得把神学悖论改造成行政、组织或商业决策流程。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 问题一、质控说明 的转述。
-- 须一项承担。
-- 须一处不可推卸。
+*Frygt og Bæven* (1843), Problema I, “Gives der en teleologisk Suspension af det Ethiske?”；SKS Bd. 4, pp.148–159。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-single-individual`
-- `cangjie-kierkegaard-fear-and-trembling-abraham-story`
-- `cangjie-kierkegaard-fear-and-trembling-knight-of-faith`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
