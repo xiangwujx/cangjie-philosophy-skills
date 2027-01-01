@@ -6,7 +6,7 @@ source_book: 金在权《心灵哲学》
 provenance: project-tool
 source_chapter: 3rd ed., Chapters 1, 5–7 and 9–10; project application
 tags: [kim, application, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-multiple-realization-trap, cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness]
+related_skills: [cangjie-kim-mind-supervenience-analysis, cangjie-kim-mind-causal-exclusion, cangjie-kim-mind-multiple-realization, cangjie-kim-mind-consciousness-residual]
 ---
 
 # 这套检验也能用在 AI 上
@@ -54,9 +54,10 @@ Kim's framework can be applied to questions about artificial systems, but AI cas
 
 ## 相关 Skills
 
-- `cangjie-kim-philosophy-of-mind-two-check-protocol`
-- `cangjie-kim-philosophy-of-mind-multiple-realization-trap`
-- `cangjie-kim-philosophy-of-mind-no-neutral-textbook`
+- `cangjie-kim-mind-supervenience-analysis`
+- `cangjie-kim-mind-causal-exclusion`
+- `cangjie-kim-mind-multiple-realization`
+- `cangjie-kim-mind-consciousness-residual`
 
 ## 审计信息
 
