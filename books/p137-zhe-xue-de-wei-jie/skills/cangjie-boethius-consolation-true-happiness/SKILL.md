@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-true-happiness
 description: |
   当一个人把全部幸福押在会被拿走的东西上（职位、名声、财富、某个人的认可）时使用：目标分级——区分可被剥夺的善与不可被剥夺的善，并把日常投入按比例重排；判据是「一张分级表＋一处重排」。适用于职业规划、家庭教育、干部心态、退休准备。不适用于须依组织安排服从岗位调整的场合（按安排）。英文触发： aim at what cannot be taken.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷三；前言
+source_chapter: Book III Prosa 2–12, especially Prosa 10: The Highest Good
+provenance: author_argument_about_summum_bonum_plus_project_level_value_reassessment
 tags: [boethius, happiness, cangjie]
 related_skills: [cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-false-goods, cangjie-boethius-consolation-providence-vs-fate]
 ---
