@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-habit-association
 description: |
   当某些观念因习惯、教育或偶然经历而被不合理地固定联结时使用。依据洛克第四版新增的第二卷第三十三章：区分自然联结与习得联结，检查错误联结如何影响判断和行为。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book II, Chapter XXXIII, Of the Association of Ideas"
 source_edition: "1700 fourth edition; chapter added in this edition"
 provenance: author-concept
