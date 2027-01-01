@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-textbook-not-neutral
 description: |
   当你把一本教材、一份综述、一套培训讲义当作中立全景，据以形成判断时使用：立场定位——查出作者本人的主张与详略安排，标出哪些是「学界结论」哪些是「作者选择」；判据是「一处作者主张＋一处详略失衡」。适用于教材选用、理论学习、材料编写、知识管理。不适用于须依指定教材统一教学的课程（按指定）。英文触发： a textbook has a stance.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 纠偏；一 变体判定
+source_chapter: Whole book: the author's evidentialist and standard-view commitments
+provenance: project_level_textbook_stance_and_coverage_audit
 tags: [feldman, reading, cangjie]
 related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangjie-feldman-epistemology-standard-view, cangjie-feldman-epistemology-one-map-not-the-map]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangj
 
 ## R — 原文 / 原著方法论资源
 
-解析纠偏：本书虽为教材，却以良好奠基与证据主义为骨架，对可靠主义的处理带论战性；当综述读会错过论证骨架（一 纠偏）。
+Feldman的教材以标准观点和证据主义为主要论证框架，也介绍非证据主义竞争方案。把作者立场、篇幅分配和竞争理论呈现方式分开审读，是项目级教材审计工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把「教材型导论亦非中立汇编」判为关键纠偏（一 纠偏）。
+教材不等于无立场汇编；本卡要求识别作者主张与内容取舍，但不因此预设其论证不公平或不可靠。
 
 ## A2 — 触发场景
 
