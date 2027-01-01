@@ -12,7 +12,7 @@
 | 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 当有人把「听从内心」「扪心自问」当作不言自明的做法时使用：查这条路的来历——奥古斯丁的内转、笛卡尔的退后式理性、洛克的个 |
 | 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 当你（或他人）习惯性地把「有意义」只归于大事、英雄、非凡成就，而瞧不起日常劳作与家庭生活时使用：日常肯定检验——为一件普 |
 | 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 当你把「表达」（写作、说话、手艺、创作）当成可有可无的附加项时使用：表达检验——为一个被压住的表达找出口，观察表达后本人 |
-| 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了 | 当一个组织或一个人「什么都有、就是没劲」时使用：根源诊断——查它原先靠什么背景支撑意义（信念、传统、共同体、土地），现在 |
+| 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了（项目综合工具） | 当个人或组织意义感下降时，盘点价值信念、传统、关系共同体及现实生活条件，找出可检验的资源缺口与修复行动；非Taylor明示方法。 |
 | 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把身份理解为完全由个人独立生成时使用：识别形成自我定义的早期交谈者、当前对话对象及相关文本传统。 |
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你只罗列经历却无法说明过去如何塑造现在及未来方向时使用：梳理过去—现在—未来的身份叙事与价值判断。 |
 | 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗（来源隔离） | **暂停作为P128 Skill调用。** 该框架主要来自Taylor 1992年独立论文《The Politics of Recognition》，待迁移到独立来源项目。 |
@@ -57,7 +57,7 @@
 优先风险：
 - **recognition-struggle：已隔离。** 核心框架主要来自Taylor 1992年“The Politics of Recognition”，暂停作为P128 Skill调用，待迁移到独立来源项目。
 - **dialogical-self：中等风险。** 学术研究将“webs of interlocution”定位于1989年第二章pp.35–39；已修正原著位置和方法步骤，仍待合法原文直接核验。
-- **disenchantment-loss：高风险。** 四根支撑清单及其修复流程属于项目级工具；当前因果表述需要原文核验。
+- **disenchantment-loss：项目综合工具。** 四类背景资源及修复流程不归于Taylor原文；卡片已降级为项目级诊断工具，作者理论支撑仍待核验。
 - **identity-as-orientation / narrative-identity：中等风险。** 学术研究分别将身份定向定位于pp.27–30、时间性叙事定位于约pp.47–51；方法边界已修订，仍待合法原文直接核验。
 
 其余Skill也需将作者论点、解析稿综合、项目级执行步骤分层。完整分项见[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)。在取得足够原文前，不擅自重写卡片，也不将它们整体标为核验通过。
