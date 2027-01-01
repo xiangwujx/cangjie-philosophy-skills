@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-case-labels
 description: |
   当汇报或文章里把设想的情形写得像真发生过，或把个案当普遍事实时使用：三类标注——逐条标〔书中案例〕〔现实案例〕〔假设案例〕；判据是「三类分明＋一处纠正」。适用于调研报告、宣传稿、培训案例、学术写作。不适用于须依事实认定责任的调查文书（按调查）。英文触发： label your cases.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 合规说明 案例标注制度
+source_chapter: Project-level case provenance and evidence-writing protocol
+provenance: project_level_case_provenance_labeling_protocol
 tags: [feldman, evidence, cangjie]
 related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feldman-epistemology-one-map-not-the-map, cangjie-feldman-epistemology-jtb-not-enough]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## R — 原文 / 原著方法论资源
 
-解析立三类标注：书中转述的哲学案例、以公开事实为据的当代实例、为演示迁移而构造的假设，三类不得混用，尤其不得把假设写成现实发生（合规说明）。
+把书中哲学案例、现实案例和假设案例分别标注，是本项目的证据写作规范，不是Feldman在《知识论》中提出的三类方法。其目的在于防止把思想实验或假设情形误写成现实发生。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## A1 — 原著中的应用
 
-解析稿把案例标注制度判为合规要求之一（合规说明）。
+本卡是现代研究与报告写作中的案例来源审计工具。
 
 ## A2 — 触发场景
 
