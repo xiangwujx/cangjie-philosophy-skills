@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-republic-three-parts-one-order, cangjie-plato-rep
 
 分错了人，勤快也白搭。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「正义源于分工」列为卷二核心论点（四 1 分卷表）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-republic-three-parts-one-order, cangjie-plato-rep
 - `cangjie-plato-republic-philosopher-king`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据369b–370c及433a–434c区分城邦严格分工原则与现代能力匹配迁移。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
