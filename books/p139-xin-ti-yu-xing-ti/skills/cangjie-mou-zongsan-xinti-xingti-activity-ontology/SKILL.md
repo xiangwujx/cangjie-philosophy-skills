@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-activity-ontology
 description: |
   当你要分辨两种看似相近的理论（都讲本体、都讲理）到底差在哪时使用：活动性判别——问这个本体是只作为根据存在，还是本身即活动、即创生；判据是「一处判别＋两例对读」。适用于理论比较、学术评论、课程讲授、方案辨析。不适用于须依技术指标比较设备的场合（按指标）。英文触发： being that is also activity.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 概念理解；3 判准
+source_chapter: Vol. I, Part I, Ch.2 §1; especially pp.58–63
+provenance: author_core_metaphysical_distinction
 tags: [mou, ontology, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-moral-metaphysics]
 ---
