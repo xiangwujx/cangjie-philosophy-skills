@@ -742,3 +742,14 @@
 - **边界**：经文未说明以斯帖延后请求的唯一原因，宫廷礼仪和宴席策略存在不同解释；不能把分阶段表达转化为操纵、欺骗或拖延紧急保护的许可，也不能要求其他人复制以斯帖承担的个人风险。
 - **原文与研究核对**：WLC《以斯帖记》4–7章 https://www.biblegateway.com/passage/?search=Esther+4-7&version=WLC；David Firth, *Esther: An Introduction and Commentary* https://www.thegospelcoalition.org/commentary/Esther/；Gregory R. Goswell, “Keeping God out of the Book of Esther” https://wp.ces.org.tw/wp-content/uploads/2023/04/Goswell-Gregory-R-EQ-82-2010-99-110-Keeping-God-out-of-the-book-of-Esther.pdf；“Feasting and Fasting: Hybridity in the Book of Esther” https://journals.co.za/doi/full/10.17159/2312-3621/2021/v34n1a5。
 - **结论**：新增1张文本方法卡，P220由30张增至31张，项目级工具仍为4张。
+
+
+### 《加拉太书》2:1–14正式认可与实际执行偏差的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《加拉太书》2:1–14，将其作为 `cangjie-bible-communal-deliberation-and-resolution` 的比较文本，不新增独立Skill。
+
+- **文本观察**：2:1–10记载保罗与耶路撒冷领袖沟通，提多未被强迫受割礼，领袖认可不同宣教分工，并要求记念穷人；2:11–14记载彼得到安提阿后因惧怕某些人而退出与外邦人的共同进餐，其他人受到影响，保罗公开指出其行为与所宣认的福音不一致。
+- **方法补充**：集体决定形成后，必须检查领导者和关键成员的实际行为是否与决定一致；识别执行倒退的原因，必要时公开提出纠正，并检查弱势群体是否真正获得平等参与。
+- **事件关系边界**：《加拉太书》2:1–10与《使徒行传》15章是否记载同一次会议存在学术争论；安提阿冲突也不能简单断言为对《使徒行传》15章某条具体决议的直接违背。保留两部文本各自的叙事和论战语境。
+- **原文与研究核对**：SBLGNT《加拉太书》2章 https://www.biblegateway.com/passage/?search=Galatians+2%3A1-14&version=CSB%3BSBLGNT%3BKJV；Douglas J. Moo, *Galatians* (BECNT)关于Gal 2:1–10与Acts 15的比较 https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Galatians-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Douglas-J.-Moo-z-lib.org_.epub_.pdf；Thomas R. Schreiner, *Galatians* (ZECNT)相关讨论 https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Galatians-Zondervan-Exegetical-Commentary-on-the-New-Testament-ZECNT-by-Schreiner-Thomas-RArnold-Clinton-E-z-lib.org_.pdf。
+- **结论**：不新增Skill，P220维持31张文本方法卡和4张项目级工具；共同审议卡补入决议执行一致性与领导者行为复核。
