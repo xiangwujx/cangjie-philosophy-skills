@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-six-questions
 description: |
   当你读完一本理论书只记住一句金句、说不出它反对谁时使用：六问清单——说了什么、为何说、依据什么、推理成立否、何时成立、我接受否；判据是「六问都有答＋一句最弱环节」。适用于读书会、理论学习、研究报告、课程考核。不适用于须快速浏览取信息的检索性阅读（按检索）。英文触发： six questions while reading.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 二 六问随行；一 阅读质量
+source_chapter: Project-level reading protocol; no direct six-question method in the book
+provenance: project_level_six_question_reading_protocol
 tags: [nussbaum, reading, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nussbaum-fragility-of-goodness-emotion-as-judgement]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## R — 原文 / 原著方法论资源
 
-解析立「六问随行」：作者说了什么、为何这样说、依据是什么、推理是否成立、何时成立、我是否接受（二 六问随行）。
+“主张—理由—证据—推理—适用条件—个人判断”六问是本项目的阅读流程，不是Nussbaum在《善的脆弱性》中明示的六问法。它用于将本书的跨文本论证读成可检验的论证结构。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## A1 — 原著中的应用
 
-解析稿把六问判为本次解析实际执行的约束之一（二）。
+本书的文学与哲学互读需要读者重建作者的主张、理由和文本证据；本卡六问清单是项目级阅读约束。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## B — 边界
 
-六问是分析者框架：解析明示「五步流程」等为重建；故本卡要求标为框架（合规说明 分析者立场）。
+六问不能替代细读，也不能把复杂论证压成表格；须保留原文语境、反方观点和未解决问题。
 
 ### 使用纪律
 
