@@ -8,11 +8,11 @@ tags: [plato, education, cangjie]
 related_skills: [cangjie-plato-republic-noble-lie, cangjie-plato-republic-sun-analogy, cangjie-plato-republic-philosopher-king]
 ---
 
-# 教育不是往里灌，是让人转身
+# 教育不是灌输，是转动灵魂的认识方向
 
 ## R — 原文 / 原著方法论资源
 
-卷七：教育是灵魂从黑暗洞穴转向光明太阳的强制旅程——认知即「转向」（περιαγωγή），是从影像向实在的存在论位移（四 1 分卷表 卷七；四 6 洞穴隐喻）。
+卷七以洞穴寓言描写从影像转向实在的认识过程（514a–517a）；苏格拉底随后明确说教育不是把视力放进盲眼，而是转动灵魂已有的认识能力（518b–d）。被释放者在寓言中被拖向洞外，但这不等于现实教育应强迫学习者；哲人见到善后还须返回洞穴承担治理责任（519c–521b）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-republic-noble-lie, cangjie-plato-republic-sun-an
 
 讲了不等于转了。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「转向」判为洞穴隐喻的核心，并称教育是灵魂转向的强制旅程（四 6；四 1）。
+洞穴寓言与教育转向见514a–521b；“转向”是灵魂认识能力的重新定向，不是对学习者施压的培训技术。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-republic-noble-lie, cangjie-plato-republic-sun-an
 
 ## B — 边界
 
-转向需要强制：解析稿用「强制旅程」一词，也提示其代价；故本卡要求给情境而非施压（四 1 卷七）。
+寓言中的“被拖出洞穴”是叙事情节，不构成现实强制教育的规范。柏拉图强调教育转动灵魂的能力；现代教育应尊重学习者、安全与自主性（518b–d）。哲人返回洞穴的义务属于理想城邦的治理安排（519c–521b）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-republic-noble-lie, cangjie-plato-republic-sun-an
 - `cangjie-plato-republic-philosopher-king`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据518b–d纠正“教育是强制旅程”，区分寓言中的强制情节与教育的灵魂转向。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
