@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 中间那一段，才是真正要处理的。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第10章以模糊性及边界问题为主题。本卡将其迁移为行政分类时的分档、阈值和边界规则，不能把这种管理办法说成Priest对语义模糊性的理论解决。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 为一条界线吵半天；边界个案年年上访。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 写下要划的那条线
 2. 指出中间地带的具体情形
