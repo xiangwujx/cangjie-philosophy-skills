@@ -63,3 +63,12 @@ Charles Sanders Peirce, “The Fixation of Belief.”
 - 当前仓库README提及源稿“查尔斯·桑德斯·皮尔士《信念的确立》Y.md”，本轮在GitHub本书目录与Library均未找到该文件；现有Library检索到的是书目分类表，不是Y.md全文。
 - 本轮记录书目信息、版本、来源网址和获取日期（2027-01-01），供后续复用。
 - 当前会话无法直接写入用户Windows本地目录D:\Users\原著；不能声称已在该目录保存原文文件。
+
+
+## 6. 相关跨篇文本（仅供辨析，不替代1877年初刊）
+
+Peirce, “How to Make Our Ideas Clear,” *Popular Science Monthly*, vol. 12 (January 1878), pp. 286–302。
+- 原文全文：https://www.peirce.org/writings/p119.html
+- Arisbe文本：https://cspeirce.com/menu/library/bycsp/ideas/id-main.htm
+- “The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth”这一经典表述见1878年文章§V，CP 5.408；不是1877年《信念的确立》的逐字定义。
+- “思想的功能是产生信念”及其与行动习惯的完整阐释也见1878年文章；1877年本文§III已讨论信念的行动习惯，但不应混用原文措辞。
