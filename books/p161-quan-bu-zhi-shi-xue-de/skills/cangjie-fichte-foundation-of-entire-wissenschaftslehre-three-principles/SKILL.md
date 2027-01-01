@@ -1,66 +1,54 @@
 ---
 name: cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles
 description: |
-  当你需要从一个起点推出整套安排（谁定、定什么、怎么相互约束）时使用：三原理搭架——正题（设定自身）／反题（设定对立）／合题（相互限制）；判据是「三句各一条＋一处限制」。适用于制度框架、方案结构、理论建模、组织设计。不适用于须依既定法规层级适用的事项（按法定）。英文触发： thesis, antithesis, synthesis.
-source_book: 约翰·戈特利布·费希特《全部知识学的基础》
-source_chapter: 1.1；三原理演绎
-tags: [fichte, structure, cangjie]
-related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-thesis-antithesis-synthesis, cangjie-fichte-foundation-of-entire-wissenschaftslehre-first-principle, cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation]
----
+  当重建《全部知识学的基础》的三个基本原理时使用：分别说明自我自设、非我对立地被设定、以及可分割的自我与非我相互限制。判据是“原理次序＋无条件/有条件地位＋推导关系”。不将其简化为黑格尔式正反合。
+source_book: J. G. Fichte《全部知识学的基础》
+source_chapter: "Erster Theil, §§1–3"
+provenance: author-structure
+tags: [fichte, three-principles, wissenschaftslehre, cangjie]
+related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-tathandlung-first-principle, cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation, cangjie-fichte-foundation-of-entire-wissenschaftslehre-deduce-not-describe]
 
-# 三句话搭起整套体系
+# 知识学的三个基本原理
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述本书的演绎路径：从自我→非我→二者的相互限制，把表象、感觉、知性、理性乃至行动规范全部推导为本原行动的展开环节（1.1）。
+第一部§§1–3依次提出三个原理：
+1. 第一原理：自我绝对地设定自身；它在内容和形式上都无条件。
+2. 第二原理：自我设定与自身相对立的非我；该原理在形式上无条件、在内容上有条件。
+3. 第三原理：自我在自我中设定一个可分割的自我，与一个可分割的非我相对立；该原理在形式上有条件。
+第三原理通过可分割性和相互限制处理前两原理的对立。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+按原理的条件地位和推导顺序重建体系，不把三个原理当作三个经验事实或时间阶段。
 
-正、反、合，三句就能搭起架子。
+## A1 — 原著中的结构
 
-## A1 — 原著中的应用
-
-解析稿把三原理判为全书的演绎骨架（1.1）。
+§1说明自我自设；§2说明非我对立地被设定；§3说明可分割的自我和非我在自我中相互限制，并由此推进理论能力的说明。
 
 ## A2 — 触发场景
 
-方案只有一堆并列条目，没有骨架。
+读者把三个原理记成“正题、反题、合题”，却无法解释它们各自的无条件性和条件性。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下正题一句（谁在设定）
-2. 写反题一句（什么与之对立）
-3. 写合题一句（如何相互限制）
-4. 标限制的具体方式
-5. 把三条挂上现有条目
-6. 请人按架复述
+1. 写出第一原理的原文命题及其无条件地位。
+2. 写出第二原理，并标明其内容受第一原理制约。
+3. 写出第三原理，并标明其形式受前两原理制约。
+4. 解释第三原理如何通过可分割性和相互限制处理对立。
+5. 区分原理之间的逻辑依赖与时间顺序。
+6. 检查后续论证是否确实从这些原理推出。
 
-**预期产出**：三句、限制、挂条、复述。
-
-**判停条件**：须依既定法规层级适用的事项，按法定。
+**预期产出**：三个原理、条件地位、推导关系和论证结构图。
 
 ## B — 边界
 
-三段式易套壳：解析以演绎为实；故本卡要求写限制方式（三原理）。
+- Fichte没有把三个原理正式命名为“正题—反题—合题”。
+- 不能将其等同于黑格尔式辩证法公式。
+- 三个原理不是经验心理事件，也不是三个独立实体。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 1.1、三原理演绎 的转述。
-- 须三句各一条。
-- 须一处限制。
+Fichte, *Grundlage der gesammten Wissenschaftslehre* (1794/95), Erster Theil, §§1–3; compare 1802 improved edition as reprinted in *Sämmtliche Werke*, vol. I (1845).
 
-## 相关 Skills
-
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-thesis-antithesis-synthesis`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-first-principle`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·戈特利布·费希特《全部知识学的基础》（解析稿：约翰·戈特利布·费希特《全部知识学的基础》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
