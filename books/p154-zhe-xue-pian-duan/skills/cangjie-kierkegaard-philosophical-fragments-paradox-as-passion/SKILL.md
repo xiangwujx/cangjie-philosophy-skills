@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-paradox-as-passion
 description: |
-  当遇到一个越想越绕、无法用道理讲通的问题（生死、信仰、爱与忠诚），你想绕开时使用：悖论定位——承认它不可解，同时看它能推出什么行动；判据是「一句不可解＋一项由此的行动」。适用于信念讨论、纪念与仪式、重大抉择、文学阅读。不适用于须依证据与逻辑作出结论的技术判断（按技术）。英文触发： the paradox fuels passion.
+  当分析理智的能力边界时，需要理解“悖论为何构成思想的激情”这一命题时使用。判据是“思想试图把握的对象＋理智边界＋悖论关系”。不用于把任何难题都宣布为不可理解。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 第三章；一 1.1
-tags: [kierkegaard, concept, cangjie]
+source_chapter: "第三章《绝对悖论》"
+provenance: author-concept
+tags: [kierkegaard, paradox, reason, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-offense-of-paradox, cangjie-kierkegaard-philosophical-fragments-leap-not-inference, cangjie-kierkegaard-philosophical-fragments-the-moment]
----
 
-# 悖论不是障碍，是激情的源头
+# 悖论是思想的激情
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析撮述全书主旨：思想的最高悖论是思考它所不能思考的东西；悖论是思想者激情的源泉（第三章；金句核验）。
+第三章明确提出“悖论是思想的激情”（Paradoxet er Tankens Lidenskab），并将思想的最高悖论表述为：思想试图发现某种它自身不能思考的东西。作者不是简单赞美矛盾，而是在分析理智的最高冲动及其边界。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+考察思想为何要触及自身不能完全把握的对象，以及理智在何处遭遇边界。
 
-想不通的地方，往往正是人最较真的地方。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把悖论判为第三章的核心（第三章）。
+第三章从苏格拉底对自我认识的限度谈起，继而讨论理智试图发现其不能思考之物，以及绝对悖论与冒犯的关系。
 
 ## A2 — 触发场景
 
-非要把不可解的讲成可解的。
+把“悖论”误解为任意矛盾，或把一切无法解决的技术问题都包装成哲学悖论。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下那个绕不开的问题
-2. 写三句试图解它的说法
-3. 指出为何都解不了
-4. 承认它不可解（一句）
-5. 写它促使你做什么
-6. 做一次并记录
+1. 写出文本所讨论的具体对象。
+2. 说明理智通常如何理解或处理它。
+3. 找出作者指出的不可化约之处。
+4. 区分逻辑矛盾、认识限度与神学悖论。
+5. 追踪悖论如何引出冒犯或信仰的不同回应。
+6. 保留作者论证的宗教语境，不把它改成普遍反理性口号。
 
-**预期产出**：问题、三说法、不可解、承认、行动、记录。
-
-**判停条件**：须依证据与逻辑作出结论的技术判断，按技术。
+**预期产出**：对象、理智路径、边界、悖论类型、回应关系。
 
 ## B — 边界
 
-悖论说易滑向反智：解析保留理性边界；故本卡要求仍作推演（第三章附录）。
+- “悖论是思想的激情”不意味着逻辑和证据可以被任意抛弃。
+- 不是所有难题都是绝对悖论；本书的核心论证涉及基督教启示与历史存在。
+- 不得把该命题迁移成技术问题不需要求证的理由。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第三章、一 的转述。
-- 须一句不可解。
-- 须一项由此的行动。
+*Philosophiske Smuler*, chap. III, “Det absolute Paradox”，SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-offense-of-paradox`
-- `cangjie-kierkegaard-philosophical-fragments-leap-not-inference`
-- `cangjie-kierkegaard-philosophical-fragments-the-moment`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
