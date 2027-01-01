@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-second-voyage, cangjie-plato-phaedo-argume
 
 讲道理到头了，还得讲个故事让人愿意走。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「结尾以神话收束」列为浏览要点，并把神话功能列为第五提问（一 Survey；一 Question）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-second-voyage, cangjie-plato-phaedo-argume
 - `cangjie-plato-phaedo-four-proofs-audit`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据107d–115a及114d明确神话的伦理想象与“美好风险”性质，不将其作为形式证明。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
