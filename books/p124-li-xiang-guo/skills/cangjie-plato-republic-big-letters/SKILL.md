@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-republic-three-parts-one-order, cangjie-plato-rep
 
 自己那点事看不清，就先看一个放大版。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「大字小字」判为第二阶段的方法起点，并称城邦为认知灵魂的方法论中介（三 第二阶段）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-republic-three-parts-one-order, cangjie-plato-rep
 - `cangjie-plato-republic-cave-turning`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据368c–369a明确大字/小字是研究类比，不是城邦与个人完全同构。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
