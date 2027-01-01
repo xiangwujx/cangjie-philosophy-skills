@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-heterogeneous-continuum
 description: |
-  当你要解释为什么不同学科看同一件事会得出完全不同的结论时使用：连续体说明——实在本身连续无限，学科的分界不是自然的裂缝，而是概念切法；判据是「一句连续体说明＋两种切法对照」。适用于跨学科沟通、教材编写、科普、评审争论。不适用于须依标准分类编码的数据管理（按标准）。英文触发： the continuum is cut by concepts.
+  当你要解释科学概念为何无法穷尽现实的丰富性时使用：说明现实的异质连续性，以及概念通过同质化或划分形成可处理对象；概念选择有方法根据，不等于任意切割。判据是“一处连续体说明＋一种概念形成方式”。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：V. Begriff und Wirklichkeit
 tags: [rickert, continuum, cangjie]
