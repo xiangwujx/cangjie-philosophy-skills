@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR，OTh V页码待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -41,6 +41,21 @@ Reportatio II, q.18讨论天界物体与地界物体是否具有同一种质料�
 Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运动者与运动终点之外增加一个绝对实体。奥卡姆反对把运动当作一个必须额外加入世界的绝对事物；分析运动时，应先识别运动者、其位置或状态的变化，以及运动终点，再判断是否有独立证据要求增加一个与这些项目不同的运动实体。
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
+
+### 补充：运动与变化不必成为持存事物之外的额外实体（q.9暂定材料）
+
+1495年里昂版 *Quaestiones et decisiones* 中的 *Questio IX* 讨论：主体与其所接受形式之间的关系，是否即使没有运动仍可持续。该段与Boehner所记Reportatio II, q.9手稿H的缺文起句相合，故可暂作为q.9的旧版文本见证。OCR显示，奥卡姆在该问中讨论主体、所接受形式、施动者及其关系，并检验变化（*mutatio*）和运动（*motus*）是否需要在持存事物之外增加新的绝对实体或关系实体。
+
+该文本的论证方向是：运动与变化可以通过持存事物、形式的连续/相继获得、主体与施动者之间的关系，以及先后结构来说明；不应仅凭“运动发生”就增加一个独立运动实体。它还讨论运动过程中先后获得的形式部分及相关关系能否在运动停止后继续存在。由于OCR识别质量较差，关于具体关系类型及其真实/理智地位的细节暂不作强断言。
+
+执行时补充：
+1. 列出持存主体、被接受的形式、施动者及其发生的状态变化。
+2. 区分形式在主体中的内在关系、形式与施动者的关系，以及由先后次序表达的关系。
+3. 分别判断过程是否发生、相关关系是否成立、关系是否在过程停止后继续；三者不能互相替代。
+4. 检查运动/变化能否由持存项、形式的相继获得及其关系说明；只有在这些项目不足以解释现象且有独立证据时，才增加过程实体。
+5. 对“真实关系”继续检验关系项与基础是否客观存在；不要把一个可述谓的关系自动实体化。
+
+证据边界：本条依据1495年里昂版公开数字文本的OCR，以及Boehner关于q.9手稿H缺文的文本传统记录。旧版文本与q.9的对应关系有较强线索，但尚未取得OTh V批判版的精确页码，也未能回看扫描页；因此本条是方法方向的暂定补充，不作为逐字原典核验或q.9全问审计完成的证明。引用和实际使用时须保留这一限制。
 
 ### 补充：在特定神学关系中，奥卡姆也承认区别于关系项的真实关系
 
