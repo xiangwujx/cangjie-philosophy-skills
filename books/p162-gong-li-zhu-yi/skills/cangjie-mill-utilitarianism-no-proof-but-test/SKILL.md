@@ -6,7 +6,7 @@ source_book: John Stuart Mill, Utilitarianism
 source_chapter: "Chapter I and Chapter IV, proof of ultimate ends"
 provenance: author-method
 tags: [mill, proof, moral-philosophy, empiricism]
-related_skills: [cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-secondary-principles]
+related_skills: [cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-rules-middle-level]
 # 终极目的的论证：证明边界与经验依据
 
 ## R — 原著依据
