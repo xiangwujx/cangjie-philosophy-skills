@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-one
 description: |
   当同一件事被三套互不相通的解释体系各说一套，实务上谁也用不上谁时使用：统一核——先诊断分裂，再提一个共同焦点；判据是「一条三套并列＋一条共同问题」。适用于概念混乱、多头管理、学科壁垒、政策口径不一。不适用于须依既有分工各自负责的事项（按现有分工）。英文触发： three anthropologies, no unity.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 1.2 时代压力·思想层；2.2 第一步
+source_chapter: "Introduction, E.1–E.2"
 tags: [scheler, method, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-lecture-expanded-not-system, cangjie-scheler-human-place-in-cosmos-layer-not-stage, cangjie-scheler-human-place-in-cosmos-type-critique-presupposition]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-lecture-expanded-not-syst
 - R 段为解析稿对 1.2 的转述。
 - 须一条三套并列。
 - 须一条共同问题。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
