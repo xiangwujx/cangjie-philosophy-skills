@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-major
 
 ## R — 原文 / 原著方法论资源
 
-克力同的四项劝告：舆论、家庭、可行、判罚不义——其中「家庭」与「可行」正是把逃走的连带后果摆到台面上（一 Survey 克力同四项劝告；一 层3）。
+克力同在44b–46a提出多项现实劝逃理由：担心公众误以为朋友不肯花钱营救、担心协助者遭追责或损失财产、可以筹到钱并在外地安置、苏格拉底的孩子需要抚养教育，以及不逃会显得怯懦。将这些归纳为“舆论、家庭、资源/可行性、名誉/责任”是项目级分类。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-major
 
 跑了以后，账不全在你身上。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「克力同的四项劝告」判为世俗理性的完整队列（一 Survey 表）。
+克力同的劝说集中于现实后果；苏格拉底随后将这些理由置于正义判断之下，说明后果清单不能替代是否作恶的检验（44b–48c）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-major
 
 ## B — 边界
 
-后果不是唯一标准：解析稿指出苏格拉底最终以正当性定夺；故本卡要求后接正当性判断（一 Survey 转折）。
+后果评估只能呈现现实代价，不能单独决定正义与否。苏格拉底在48b–49e将决策标准转向善好地生活与不作恶；五方清单是项目级迁移。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-major
 - `cangjie-plato-crito-consistency-with-own-life`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：以44b–46a还原克力同的实际劝逃理由；“四项”归纳标为项目级分类。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
