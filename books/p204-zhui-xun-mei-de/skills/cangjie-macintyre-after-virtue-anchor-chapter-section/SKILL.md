@@ -6,7 +6,7 @@ source_book: 阿拉斯代尔·麦金太尔《追寻美德》
 source_chapter: 全书书目、版本及引证控制
 provenance: project_source_control
 tags: [macintyre, source-control, editions, translation, citation, cangjie]
-related_skills: [cangjie-macintyre-after-virtue-disquieting-suggestion, cangjie-macintyre-after-virtue-author-self-revision]
+related_skills: [cangjie-macintyre-after-virtue-disquieting-suggestion, cangjie-macintyre-after-virtue-philosophy-presupposes-sociology]
 ---
 
 # 版本、译名与引文证据控制
