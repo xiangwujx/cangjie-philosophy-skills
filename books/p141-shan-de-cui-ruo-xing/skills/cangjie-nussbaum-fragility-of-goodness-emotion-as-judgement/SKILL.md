@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-emotion-as-judgement
 description: |
   当有人把情绪当作「不理性的杂音」要求压下去，结果判断频频失真时使用：情感读判——把一种情绪拆成它包含的判断（对谁、什么重要、是否被侵犯）；判据是「一种情绪＋三句所含判断」。适用于沟通冲突、群众工作、心理疏导、谈判。不适用于须按医学标准诊断情绪障碍的临床场景（按医疗）。英文触发： emotions carry judgements.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 四 论点与方法；《诗学》章
+source_chapter: Interlude 2: Luck and the Tragic Emotions; cross-work extension to Upheavals of Thought
+provenance: cross_work_extension_from_tragic_emotion_analysis_to_cognitive_emotion_theory
 tags: [nussbaum, emotion, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nussbaum-fragility-of-goodness-care-and-dependency, cangjie-nussbaum-fragility-of-goodness-six-questions]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nu
 
 ## R — 原文 / 原著方法论资源
 
-情感认知论：情感含判断（关于重要性与价值的评估），故阅读悲剧能训练伦理感知（四 论点与方法；《诗学》章）。
+本书在“运气与悲剧情感”插曲中分析情感与价值、脆弱性和悲剧经验的关系。把情绪系统概括为认知性评价判断，尤其把它作为一般情感理论，是Nussbaum后期《情感的动荡》等著作更系统展开的跨著作延伸。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nu
 
 ## A1 — 原著中的应用
 
-解析稿把「情感含判断」判为《诗学》章的论证要点（一 第 4 层；四）。
+本书对悲剧情感的讨论为后期情感认知理论提供思想背景；本卡把情绪拆成对象、重要性和责任判断，是项目级沟通工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nu
 
 ## B — 边界
 
-情感含判断不等于情感总对：解析稿要求区分文本事实与价值判断；故本卡要求查错（二 准确而不武断）。
+情绪中包含的评价可能正确，也可能错误；不能把情绪当成事实证据或临床诊断，须核对对象、事实和价值前提。
 
 ### 使用纪律
 
