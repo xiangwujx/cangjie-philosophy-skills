@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-experience-two-sources
 description: |
   当追问某个观念从何而来，或把先天观念、外部观察和内在思维混为一谈时使用。依据洛克第二卷：感觉与反省是观念的两种经验来源；简单观念由心灵接受，复杂观念由心灵进一步加工。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book II, Chapters I–II and related chapters"
 source_edition: "1700 fourth edition"
 provenance: author-concept
