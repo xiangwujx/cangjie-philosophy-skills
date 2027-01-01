@@ -11,7 +11,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, 
 
 # 专家的客观话语，也可能是权力话术
 
-## R — 原文 / 原著方法论资源
+## R — 2008年增补文本与项目工具来源
 
 “The Philosopher as Expert”是Princeton 2008年三十周年版另收的Rorty未发表文章，不属于1979年八章正文。该文可作为专家角色问题的补充来源；本卡将其迁移为专家话语的制度审查工具，不能把它误归原版正文。
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, 
 
 ### 使用纪律
 
-- R 段为解析稿对 1.2、1.4 的转述。
+- R段依据1979年原著对应章节或明确标注的增补文本作中文概括，不是逐字引文。
 - 须一项受益方。
 - 须一条验证路径。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, 
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1979年原著章节及2008年增补文本边界定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《哲学与自然之镜》（解析稿：理查德·罗蒂《哲学与自然之镜》Y.md）
+- **底本**：Richard Rorty, “The Philosopher as Expert”，收于2008年《哲学与自然之镜》三十周年增补版；不属于1979年正文。
 - **蒸馏日期**：2026-12-23。
