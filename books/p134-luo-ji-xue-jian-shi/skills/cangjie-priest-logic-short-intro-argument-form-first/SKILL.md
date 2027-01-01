@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 话讲得漂亮，不代表推得通。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 第1章从有效性问题出发，展示一个论证是否成立取决于其推理形式。本卡的双方骨架表是项目级沟通工具，不是Priest独创的论证方法。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 会上靠嗓门定结论；汇报靠词藻代替论证。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 记下双方原话
 2. 各列前提（三条内）
