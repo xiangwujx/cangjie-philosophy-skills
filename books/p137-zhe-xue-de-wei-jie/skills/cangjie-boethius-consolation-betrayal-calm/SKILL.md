@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-betrayal-calm
 description: |
   当一个人被亲近者或同僚诬陷、告发，情绪与判断混在一起时使用：三分处理——事实层（能证与不能证）、制度层（走什么程序）、心态层（什么不能被夺走）；判据是「三层各一条＋一个当周动作」。适用于被诬告、内部举报、家族纠纷、名誉受损。不适用于须依司法程序处理的案件（按法定）。英文触发： separate fact, procedure, and self.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷一；1.2 个人压力
+source_chapter: Book I Prosa 4: Boethius's accusation and political situation; project-level response tool
+provenance: author_narrative_evidence_plus_project_level_fact_procedure_emotion_triage
 tags: [boethius, betrayal, cangjie]
 related_skills: [cangjie-boethius-consolation-forgot-who-you-are, cangjie-boethius-consolation-evil-and-providence, cangjie-boethius-consolation-wheel-of-fortune]
 ---
