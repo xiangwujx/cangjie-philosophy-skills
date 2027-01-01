@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-true-opinion-not-knowledge, cangjie-pl
 
 对的答案，来源可能是猜的。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这一迁移定为第五层认知内化的可检验标准（一 层5）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-true-opinion-not-knowledge, cangjie-pl
 - `cangjie-plato-theaetetus-perception-not-knowledge`
 
 ## 审计信息
+
+- **2027-01-01来源核验修订**：明确报告/专家/算法评估是项目级迁移，不归于柏拉图原文。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
