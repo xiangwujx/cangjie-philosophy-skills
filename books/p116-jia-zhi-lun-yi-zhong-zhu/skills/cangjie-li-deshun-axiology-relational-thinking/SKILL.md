@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-relational-thinking
 description: |
   当你陷在给事物定性（是什么、属于哪类）而推不动事情时使用：改用关系思维——把对象放进「与谁、在什么条件、产生什么效果」的三角里说；判据是「三角陈述＋一处改写」。适用于基层调研、纠纷调解、产品设计、教学解释。不适用于须严格分类的法定登记（按登记）。英文触发： think in relations, not substances.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 三 1.2 作者处境；3 关系思维
+source_chapter: "第一篇第一章《价值的基础》第二节；解析稿锚点：三1.2作者处境"
 tags: [li-deshun, method, cangjie]
 related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-deshun-axiology-two-scales, cangjie-li-deshun-axiology-value-fact]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-d
 
 先定性质，往往定死了办法。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把关系思维追溯至作者十年基层经历的方法论后果（三 1.2）。
 
