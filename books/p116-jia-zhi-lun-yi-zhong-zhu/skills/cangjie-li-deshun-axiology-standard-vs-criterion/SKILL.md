@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-standard-vs-criterion
 description: |
   当一场争论在「按标准来」处卡住，而双方标准不同时使用：追问三层——用什么标准评（价值标准）、按什么尺度定这个标准（评价标准）、这个尺度本身凭什么；追到第三层须给出理由或承认是选择；判据是「三层追问＋一处停留理由」。适用于考核办法、评奖规则、政策依据、家规校规。不适用于已有法定标准的执行（按法定）。英文触发： a standard behind the standard.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 二 三组区分；2.2 认知贡献
+source_chapter: "第二篇第六章《评价标准与价值标准》；解析稿锚点：二三组区分"
 tags: [li-deshun, norm, cangjie]
 related_skills: [cangjie-li-deshun-axiology-value-vs-value-idea, cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie-li-deshun-axiology-universal-particular]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-value-vs-value-idea, cangjie-li-desh
 
 说「按标准」，先问标准凭什么。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「价值标准／评价标准」列为三组关键区分之一，并把「评价标准何以合理化」列为意识论任务（二；三 2.1 逻辑链）。
 
