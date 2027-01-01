@@ -1,66 +1,42 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-toleration-limits
 description: |
-  当「要包容」被无限扩张，连明显危害也被要求容忍时使用：边界声明——写清哪些行为不在宽容之列、理由是什么；判据是「一条排除条项＋一条理由」。适用于社群治理、舆论应对、组织纪律、校园管理。不适用于须依法律规定处置违法行为的执法事项（按法定）。英文触发： toleration has limits.
-source_book: 约翰·洛克《论宽容》
-source_chapter: §45—§52
-tags: [locke, toleration, cangjie]
-related_skills: [cangjie-locke-letter-concerning-toleration-boundary-analysis, cangjie-locke-letter-concerning-toleration-atheist-exclusion, cangjie-locke-letter-concerning-toleration-toleration-harms]
----
+  当把洛克《宽容书简》概括成无条件普遍宽容时使用。依据原文结尾：洛克明确排除主张宗教特权或不宽容他人的教派、把成员置于外国君主管辖下的教会，以及无神论者；这些条款须按历史语境批判性呈现。
+source_book: John Locke, Epistola de Tolerantia
+source_chapter: "Concluding exceptions and limits of toleration"
+source_edition: "1689 Latin original; compare Popple's English translation"
+provenance: author-argument
+tags: [locke, toleration, historical-limits, atheism, political-allegiance]
+related_skills: [cangjie-locke-letter-concerning-toleration-toleration-harms, cangjie-locke-letter-concerning-toleration-two-societies, cangjie-locke-letter-concerning-toleration-section-anchor]
+# 宽容的历史边界：排除条款及其批判性阅读
 
-# 宽容也有边界，而且要说出来
+## R — 原著依据
+洛克并未主张无条件宽容。他排除几类对象：主张宗教团体拥有凌驾于他人的民事特权或管辖权者；不承认对其他宗教宽容义务者；其成员因此服从外国君主、在本国建立外国管辖权的教会；以及否认上帝存在的无神论者。洛克对无神论者的理由是，承诺、契约和誓言作为社会纽带，在其论证中失去约束基础。外国君主条款在当时主要关联罗马教廷的跨国权威，但原文以政治效忠和外国管辖权表述。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+阅读宽容理论时，既要重建其普遍原则，也要逐条记录作者设置的例外；区分原文明确说出的理由、历史语境中的指涉和后世研究者的解释，不能只摘取支持宽容的段落。
 
-解析述本书最著名的两个限定：无神论者「完全不应被宽容」，天主教徒因对外国君主的效忠亦被排除——宽容文献史上最诚实的边界声明（§45—§52）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-说宽容，得同时说清不宽容什么。
-
-## A1 — 原著中的应用
-
-解析稿把排除条款判为本书的诚实处（前言）。
+## A1 — 原著中的论证
+洛克认为，若某教派要求自己享有超越其他公民的权力，或把成员交由外国君主保护和支配，就可能威胁本国公民政府；他还明确表示，不应宽容否认上帝存在的人。
 
 ## A2 — 触发场景
+文章或政策论证引用洛克支持宗教自由，却省略他对无神论者和外国效忠教会的排除。
 
-「都要包容」——然后什么都不管。
+## E — 执行步骤
+1. 先概括洛克提出的互相宽容原则。
+2. 单独列出原文结尾的排除条款。
+3. 对每条排除记录原文给出的理由。
+4. 区分原文的政治效忠表述与后世对罗马天主教的历史解释。
+5. 说明这些例外与普遍宽容原则之间的张力。
+6. 将洛克的历史立场与现代宽容理论分开评价。
 
-## E — 可执行步骤
-
-1. 写下那项被要求容忍的行为
-2. 查它是否危害他人权利或公共秩序
-3. 写一条排除条项
-4. 写排除理由
-5. 写处置办法
-6. 公开说明
-
-**预期产出**：行为、危害、条项、理由、处置、说明。
-
-**判停条件**：须依法律规定处置违法行为的执法事项，按法定。
+**预期产出**：宽容原则、例外条款、作者理由、历史语境和批判性评价。
 
 ## B — 边界
+- 不能把洛克的外国君主条款简单写成“所有天主教徒都因宗教身份而被排除”；原文的直接理由是服从外国君主和建立外国管辖权。
+- 无神论者排除是洛克明确主张，不能用现代自由主义观点替作者删改。
+- 本卡呈现历史文本及其限制，不为这些排除条款背书。
+- “不宽容者不应被宽容”的论证本身有张力，须保留其规范争议。
 
-边界会被滥用为排斥：解析亦记其历史局限；故本卡要求写理由（§45—§52）。
-
-### 使用纪律
-
-- R 段为解析稿对 §45—§52 的转述。
-- 须一条排除条项。
-- 须一条理由。
-
-## 相关 Skills
-
-- `cangjie-locke-letter-concerning-toleration-boundary-analysis`
-- `cangjie-locke-letter-concerning-toleration-atheist-exclusion`
-- `cangjie-locke-letter-concerning-toleration-toleration-harms`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《论宽容》（解析稿：约翰·洛克《论宽容》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *Epistola de Tolerantia* (Gouda, 1689), concluding passages; Popple translation, 1689.
