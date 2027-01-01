@@ -11,10 +11,10 @@
 | 4 | `cangjie-wang-yangming-chuanxilu-xin-ji-li` | 「心即理」的理，不是道理 | 当有人把「跟着心走」理解为「随心所欲」，或把讲理理解为讲道理时使用：词义校正——这里的「理」指内在于人的天理（是非之则） |
 | 5 | `cangjie-wang-yangming-chuanxilu-knowing-and-acting` | 知而不行，只是未知 | 当有人（或自己）说「道理我都懂，就是做不到」时使用：知行核账——查这个「懂」是否包含在具体情境下会怎么做、是否已在小事上 |
 | 6 | `cangjie-wang-yangming-chuanxilu-one-thought-is-action` | 一念发动，就已经在行动了 | 当你只在意外在行为、忽视念头积累带来的偏移时使用：念头发动检查——记录一天里反复出现的一个念头，看它是否已在悄悄改变你的 |
-| 7 | `cangjie-wang-yangming-chuanxilu-gewu-as-rectifying` | 格物不是研究万物，是正事 | 当你把「格物致知」理解为「多读书多考察」，却发现知识与做人两张皮时使用：格物新解——格物即正心正事，把意念用在具体事上纠 |
+| 7 | `cangjie-wang-yangming-chuanxilu-gewu-as-rectifying` | 格物：正其不正以归于正 | 当你把「格物致知」理解为「多读书多考察」，却发现知识与做人两张皮时使用：格物新解——格物即正心正事，把意念用在具体事上纠 |
 | 8 | `cangjie-wang-yangming-chuanxilu-extend-liangzhi` | 致良知：把知道的是非推到手头的事上 | 当你明知一件事不对，却因情境复杂而一再拖延时使用：致良知三步——先认那个是非（不辩理由）、再定一件可做的事、最后在事上做 |
 | 9 | `cangjie-wang-yangming-chuanxilu-self-examination` | 省察克治：每天挑一个毛病下手 | 当你想改掉一个长期毛病（拖延、急躁、爱面子），靠下决心反复失败时使用：省察克治——只挑一个毛病、只在念头上抓、抓到了就换 |
-| 10 | `cangjie-wang-yangming-chuanxilu-practice-in-affairs` | 事上磨：别等静下来再修 | 当你说「等忙完这阵再好好修身/再系统学习」时使用：即事即学——把当下这件麻烦事当成练习场，定一个要在此事上练的能力；判据 |
+| 10 | `cangjie-wang-yangming-chuanxilu-practice-in-affairs` | 事上磨炼：在事务中修养，并与静处体悟配合 | 当你说「等忙完这阵再好好修身/再系统学习」时使用：即事即学——把当下这件麻烦事当成练习场，定一个要在此事上练的能力；判据 |
 | 11 | `cangjie-wang-yangming-chuanxilu-four-sentences` | 四句教：一套总纲，也是一处争点 | 当你要为一条修养路线写一句总纲，又怕它被简化成口号时使用：总纲＋争点——写出四句纲领，同时注明后人由此分出的两条解释路径 |
 | 12 | `cangjie-wang-yangming-chuanxilu-internal-check` | 内化过度，会拿自证当终审 | 当一个人（或团队）凡事「我心里过得去就行」，拒绝外部核对时使用：双检机制——保留自省，同时设一项外部检验（他人意见、数据 |
 
