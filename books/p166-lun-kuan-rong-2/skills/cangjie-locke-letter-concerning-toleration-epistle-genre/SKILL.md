@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-epistle-genre
 description: |
-  当你要写一份说服性材料，写成学术论文没人读、写成口号又没人信时使用：书简体——用「致读者的一封信」的口吻，一段一个论据；判据是「一个收信对象＋一段一论」。适用于公开信、内刊评论、倡议书、宣讲稿。不适用于须依公文格式行文的正式文件（按公文）。英文触发： the letter form.
-source_book: 约翰·洛克《论宽容》
-source_chapter: 前言（文体）；§1
-tags: [locke, writing, cangjie]
-related_skills: [cangjie-locke-letter-concerning-toleration-definition-driven, cangjie-locke-letter-concerning-toleration-boundary-analysis, cangjie-locke-letter-concerning-toleration-atheist-exclusion]
----
+  当分析或撰写一篇以书信形式展开的哲学论证时使用。此卡为项目级文体分析工具：识别受众、争议问题、概念界定、论证推进、反驳和结论，不把书信体本身说成作者的普遍方法。
+source_book: Project-level genre analysis of John Locke's Epistola de Tolerantia
+source_chapter: "Rhetorical structure of the letter"
+source_edition: "Project tool"
+provenance: project-tool
+tags: [locke, epistolary-form, rhetoric, project-tool]
+related_skills: [cangjie-locke-letter-concerning-toleration-boundary-analysis, cangjie-locke-letter-concerning-toleration-section-anchor]
+# 书信体论证结构分析
 
-# 一封书简，为什么比论文有力
+## R — 项目级依据
+《宽容书简》采用书信形式，围绕宗教宽容问题展开论证。书信形式本身不证明论证更有说服力；它提供的是明确受众和回应争议的语境。本卡把文本结构转化为文体分析工具。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+从受众和问题出发，识别作者如何界定争议对象、提出核心区分、展开理由、回应反对意见并处理例外。
 
-解析述本书文体：一封致读者的拉丁文书简——不是宽容的颂歌，也不是权利宣言，而是一份「权力划界的法律意见书」（前言）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-写成信，人才读得下去。
-
-## A1 — 原著中的应用
-
-解析稿把书简体判为本书的形态特征（前言）。
+## A1 — 项目级分析
+可以按以下顺序阅读：写作缘起与受众；公民政府定义；教会定义；强制不能产生信仰；教会与个人的互相宽容；例外条款；总结性结论。
 
 ## A2 — 触发场景
+研究者把一篇书信当作系统论著，忽略其受众、争论背景和修辞推进。
 
-写成论文，谁都不看。
+## E — 执行步骤
+1. 确认文本的写作对象和争议背景。
+2. 标出核心问题及作者的基本立场。
+3. 识别关键定义和概念区分。
+4. 追踪论证顺序及反对意见。
+5. 单独标记例外、让步和限定。
+6. 评价书信形式如何影响论证呈现，而不预设其优越性。
 
-## E — 可执行步骤
-
-1. 写下要说服的事
-2. 定一个收信对象
-3. 拆成三段论据
-4. 每段写一个具体例子
-5. 按信的口吻通读
-6. 请一人读并反馈
-
-**预期产出**：事、对象、三论据、例子、通读、反馈。
-
-**判停条件**：须依公文格式行文的正式文件，按公文。
+**预期产出**：受众、问题、论证结构、反驳和文体作用分析。
 
 ## B — 边界
+- 本卡是项目级文体分析工具，不是洛克提出的写作方法。
+- 不得断言书信天然比论文更有说服力。
+- 不把书信结构误当作原文的正式章节结构。
 
-书信体易失严谨：解析仍以定义立论；故本卡要求每段有定义或例子（前言）。
-
-### 使用纪律
-
-- R 段为解析稿对 前言、§1 的转述。
-- 须一个收信对象。
-- 须一段一论。
-
-## 相关 Skills
-
-- `cangjie-locke-letter-concerning-toleration-definition-driven`
-- `cangjie-locke-letter-concerning-toleration-boundary-analysis`
-- `cangjie-locke-letter-concerning-toleration-atheist-exclusion`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《论宽容》（解析稿：约翰·洛克《论宽容》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Project-level genre analysis of Locke, *Epistola de Tolerantia* (1689).
