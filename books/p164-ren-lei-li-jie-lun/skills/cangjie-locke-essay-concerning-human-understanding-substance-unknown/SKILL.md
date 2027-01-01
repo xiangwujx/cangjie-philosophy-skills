@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-substance-unknown
 description: |
   当人们把可观察属性直接等同于对象的终极本质时使用。依据洛克第二卷第二十三章：我们把共同存在的性质归属于某种支撑者，但对实体作为支撑者本身并没有清晰观念。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book II, Chapter XXIII"
 source_edition: "1700 fourth edition"
 provenance: author-concept
