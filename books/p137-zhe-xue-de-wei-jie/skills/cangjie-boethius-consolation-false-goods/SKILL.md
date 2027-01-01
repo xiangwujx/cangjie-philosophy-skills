@@ -8,7 +8,7 @@ tags: [boethius, goods, cangjie]
 related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-evil-and-providence]
 ---
 
-# 赝品善：越追越不够的那些东西
+# 你以为在追幸福，其实在追假货
 
 ## R — 原著论述资源
 
