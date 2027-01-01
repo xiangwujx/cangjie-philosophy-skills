@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-the-moment
 description: |
-  当一次培训、一次谈话、一次整顿被期待「慢慢就好了」，你也相信渐变时使用：瞬间核查——查是否真有那个「前后不同」的转折点；判据是「一个转折点＋一处前后差别」。适用于思想工作、戒断帮扶、团队转向、教育转化。不适用于须依疗程渐进评估的医疗康复（按医疗）。英文触发： is there a moment of change?
+  当分析第一章的“瞬间”（Øieblikket）时使用：区分苏格拉底式回忆中的时间契机与基督教假设中具有决定意义的瞬间。判据是“此前状态＋瞬间发生的变化＋永恒与历史的关系”。不用于一般行为改变或培训效果评估。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 一 1.1；第一章
-tags: [kierkegaard, concept, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-leap-not-inference, cangjie-kierkegaard-philosophical-fragments-paradox-as-passion]
----
+source_chapter: "第一章《思想计划》"
+provenance: author-concept
+tags: [kierkegaard, moment, time, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-teacher-as-giver, cangjie-kierkegaard-philosophical-fragments-contemporaneity]
 
-# 「瞬间」：改变不是渐进的
+# 瞬间：永恒与历史相遇的决定性时刻
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析把「瞬间」判为三个枢纽概念之一：真理的获得不是渐进积累，而是在某一刻由外部给予的转变（一 1.1；第一章）。
+第一章比较苏格拉底式回忆与新的基督教假设。在苏格拉底式模式中，时间中的教师和起点只是契机；在新假设中，学习者此前处于非真理状态，必须在时间中的某个瞬间获得真理与理解条件。作者因此赋予“瞬间”决定性意义：永恒进入历史，不只是渐进知识积累。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+判断一个时间点是否只是学习的外在契机，还是在论证假设中承担决定性意义。
 
-有些改变，是一下子的事。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「瞬间」判为枢纽概念（一 1.1）。
+第一章A部分讨论回忆与时间起点；B部分讨论决定性瞬间、此前状态、教师和学习条件。
 
 ## A2 — 触发场景
 
-以为多谈几次就自然通了。
+读者把“瞬间”泛化成任何突然改变、灵感或人生转折。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下你想促成的那次改变
-2. 查此前渐进努力的效果
-3. 找或造一个转折点（一次关键对话、一次事件）
-4. 记录转折前后的具体差别
-5. 写一句判断（渐进／瞬间）
-6. 固化转折后的新做法
+1. 识别作者正在比较哪一种学习模式。
+2. 描述瞬间之前学习者的状态。
+3. 确认瞬间是否带来新的真理与理解条件。
+4. 区分时间中的事件与永恒意义。
+5. 说明为何该瞬间在这一假设中不可被普通时间累积替代。
+6. 不把神学概念泛化为一般心理变化模型。
 
-**预期产出**：改变、渐进效果、转折点、差别、判断、固化。
-
-**判停条件**：须依疗程渐进评估的医疗康复，按医疗。
+**预期产出**：前态、决定性事件、给予内容、时间与永恒的关系。
 
 ## B — 边界
 
-瞬间说易浪漫化：解析以假名推演为限；故本卡要求具体差别（第一章）。
+- “瞬间”不是一般意义上的突然顿悟，也不意味着学习和实践不需要时间。
+- 不可将其作为培训、戒断或医疗康复的效果模型。
+- 其决定性意义依赖本书的基督教假设。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 一、第一章 的转述。
-- 须一个转折点。
-- 须一处前后差别。
+*Philosophiske Smuler*, chap. I, “Tanke-Projekt”，尤其A、B两部分；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth`
-- `cangjie-kierkegaard-philosophical-fragments-leap-not-inference`
-- `cangjie-kierkegaard-philosophical-fragments-paradox-as-passion`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
