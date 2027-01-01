@@ -1,66 +1,41 @@
 ---
 name: cangjie-scotus-tractatus-de-primo-principio-mind-elevated
 description: |
-  当一项研究或学习被问「有什么用」，你只有实用回答、说不出对人的意义时使用：目的申明——写清这项工作对人的认知与品性的作用；判据是「一条认知作用＋一条品性作用」。适用于课题申报、课程设计、读书会、宣讲。不适用于须依绩效指标考核的事项（按指标）。英文触发： the mind is elevated.
-source_book: 约翰·邓斯·司各脱《论第一原理》
-source_chapter: 第一章（第一原理使心灵升华）
-tags: [scotus, purpose, cangjie]
-related_skills: [cangjie-scotus-tractatus-de-primo-principio-proof-audit, cangjie-scotus-tractatus-de-primo-principio-two-translations, cangjie-scotus-tractatus-de-primo-principio-simplicity]
----
+  当自然理性论证与信仰命题的证据范围混淆时使用。依据司各脱第一章开篇和结尾：尽可能以自然理性论证形而上学命题，同时承认启示信仰有不同的根据和确定性来源。
+source_book: John Duns Scotus, Tractatus de Primo Principio
+source_chapter: "Chapter I, opening prayer; final paragraphs on natural reason and articles of faith"
+source_edition: "Latin critical text; compare Porro 2008 and Wolter 1966"
+provenance: author-argument
+tags: [scotus, natural-reason, faith, epistemic-boundary]
+related_skills: [cangjie-scotus-tractatus-de-primo-principio-proof-audit, cangjie-scotus-tractatus-de-primo-principio-necessary-being, cangjie-scotus-tractatus-de-primo-principio-two-translations]
+# 区分自然理性论证与信仰命题的范围
 
-# 研究第一原理，是为了让心往上走
+## R — 原著依据
+司各脱在开篇祈求理解和表达第一原理，并明确提出研究自然理性能够在多大程度上认识真实存在。结尾回顾本书尝试以自然理性推出形而上学命题，同时指出后续将讨论信仰内容；这些信仰命题对信徒具有更高确定性，其根据是神圣真理，而不是人类理智自身的证明能力。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+研究神学或形而上学问题时，区分自然理性能够证明的命题与依赖启示的信仰命题；明确论证的证据来源和适用边界，不用信仰权威冒充自然证明，也不因自然理性有限就否定信仰命题的不同根据。
 
-解析标本书第一章论题：第一原理使心灵升华，并讨论证明的可能性（第一章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-除了有用，还得说它对人有什麼用。
-
-## A1 — 原著中的应用
-
-解析稿把「心灵升华」判为第一章论题（第一章）。
+## A1 — 原著中的论证
+本书先尝试从“存在者”及本质秩序出发，以自然理性论证第一原理及其属性；结尾则说明，后续信仰命题的确定性来自神圣真理，而人类理智在许多问题上有限并会动摇。
 
 ## A2 — 触发场景
+论证者把启示信仰当成自然理性证明的前提，或反过来要求自然理性证明每一条信仰命题。
 
-「这有什么用」——答不上来。
+## E — 执行步骤
+1. 明确待讨论的命题。
+2. 判断它属于自然理性研究对象，还是启示信仰内容。
+3. 若属自然理性范围，列出概念、前提和推理步骤。
+4. 若依赖启示，说明其权威来源，不伪装成哲学证明。
+5. 对自然理性无法达到的部分标出认识边界。
+6. 保留两种证据路径的差异，避免混用。
 
-## E — 可执行步骤
-
-1. 写下那项研究或学习
-2. 写一条认知上的作用
-3. 写一条品性上的作用
-4. 各配一个可观察迹象
-5. 用于一次申报或讲授
-6. 记录听者反应
-
-**预期产出**：工作、两作用、迹象、应用、反应。
-
-**判停条件**：须依绩效指标考核的事项，按指标。
+**预期产出**：命题类型、证据来源、自然论证链及信仰边界。
 
 ## B — 边界
+- 本卡不是鼓励放弃理性论证；本书主体正是在展示自然理性能够达到的形而上学结论。
+- 不得将作者的基督教信仰立场转写为所有哲学研究都必须接受的前提。
+- “信仰更确定”是司各脱在其神学语境中的主张，不是现代公共论证中的通用证据规则。
 
-目的申明易空：解析要求配迹象；故本卡要求可观察（第一章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第一章 的转述。
-- 须一条认知作用。
-- 须一条品性作用。
-
-## 相关 Skills
-
-- `cangjie-scotus-tractatus-de-primo-principio-proof-audit`
-- `cangjie-scotus-tractatus-de-primo-principio-two-translations`
-- `cangjie-scotus-tractatus-de-primo-principio-simplicity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·邓斯·司各脱《论第一原理》（解析稿：约翰·邓斯·司各脱《论第一原理》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Scotus, *Tractatus de Primo Principio*, Chapter I and final paragraphs (Porro 2008 edition).
