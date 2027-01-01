@@ -296,3 +296,15 @@ NDL书目记录及权限字段：<https://ndlsearch.ndl.go.jp/en/books/R10000000
 本轮也修正了两张Skill的应用边界：
 1. identity-as-orientation不再把“答不出自己朝什么好”直接判定为身份丧失，而是检查身份承诺、价值视野、实际决策及其冲突。
 2. narrative-identity不再强制把履历整理成单一线性故事，也不强制要求“一次转折＋一次代价”；改为分析过去—现在—未来的联系，允许断裂、矛盾和未完成状态。
+
+
+## 17. 1992年《The Politics of Recognition》与P128的来源隔离（2027-01-01）
+
+Taylor的《The Politics of Recognition》是1992年独立论文/文本，收入Amy Gutmann编 *Multiculturalism and “The Politics of Recognition”*。其政治承认框架涉及身份如何受承认或误认影响、误认可能造成的伤害，以及少数群体、民族主义、女性主义和多元文化政治中的承认诉求。
+
+本轮核对了该论文文本及书目，确认P128原第11张recognition-struggle的核心论述主要对应1992年论文，而不是1989年《Sources of the Self》已核验的原著方法。已将该卡标记为跨文本来源隔离，暂停作为P128 Skill调用，待迁移至独立来源项目。
+
+必须保留的区分：
+- 1989年《Sources of the Self》第二章有身份关系性、“webs of interlocution”等论述线索。
+- 1992年《The Politics of Recognition》将承认问题系统展开为现代政治与群体身份问题。
+- 两者存在理论联系，但不能将1992年论文的完整政治承认框架倒灌到1989年原著。
