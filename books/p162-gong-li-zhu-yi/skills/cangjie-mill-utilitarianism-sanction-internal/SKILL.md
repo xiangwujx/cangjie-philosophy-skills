@@ -1,66 +1,41 @@
 ---
 name: cangjie-mill-utilitarianism-sanction-internal
 description: |
-  当一项制度只靠考核奖惩维系，一旦无人监督就失效时使用：制裁两栏——外在制裁（奖惩、舆论）与内在制裁（良心、自我尊重）分别设计；判据是「两栏各一条＋一处缺口」。适用于作风建设、行业自律、家风建设、团队文化。不适用于须依纪律条规作出处分的事项（按条规）。英文触发： external and internal sanctions.
-source_book: 约翰·斯图亚特·密尔《功利主义》
-source_chapter: 第三章
-tags: [mill, motivation, cangjie]
-related_skills: [cangjie-mill-utilitarianism-justice-as-part, cangjie-mill-utilitarianism-motive-irrelevant, cangjie-mill-utilitarianism-education-makes-possible]
----
+  当分析一种道德标准如何获得约束力时使用。依据密尔第三章，分别考察外部制裁、良心的内部制裁，以及社会感情和教育如何培育对共同幸福的关切。
+source_book: John Stuart Mill, Utilitarianism
+source_chapter: "Chapter III, ultimate sanction of the principle of utility"
+provenance: author-method
+tags: [mill, moral-sanction, conscience, social-feelings]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-justice-as-part]
+# 道德制裁：外部约束、良心与社会感情
 
-# 外在的罚有用，内在的良心更管用
+## R — 原著依据
+密尔将道德制裁分为外部与内部两类。外部制裁包括他人的赞许或责难、同情与情感联系，以及宗教信念中的奖惩期待；内部制裁则是违反义务时产生的内在痛苦和良心不安。密尔认为，功利原则并不缺少其他道德标准所拥有的制裁来源。其进一步的社会心理论证以人类的社会感情、与他人利益的联结、教育和制度环境为基础。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+分析道德标准的约束力，须区分外部压力与内在良心；再追问内在良心如何形成、与何种社会感情相联，以及教育和制度如何强化或扭曲它。
 
-解析述本书第三章：功利原则的约束力分外在制裁（奖惩、舆论、神意）与内在制裁（良心、自我责备）（第三章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-没人看着的时候，靠的是心里那杆秤。
-
-## A1 — 原著中的应用
-
-解析稿把制裁分内外两栏判为第三章的结构（第三章）。
+## A1 — 原著中的论证
+密尔认为道德感情可以通过培养而发展，并不必然是先天固定的。社会生活、合作经验、同情和教育能够增强个体与他人利益的联结；但教育和外部制裁也可能把错误观念培育成强烈的良心感。
 
 ## A2 — 触发场景
+制度只靠奖惩维持，或组织把成员服从某种规范的原因简单归结为天性、信仰或外部压力。
 
-考核一停，事就停。
+## E — 执行步骤
+1. 明确所分析的道德规范。
+2. 分别列出外部制裁与内部制裁。
+3. 判断内部良心感包含哪些社会、情感和成长经历。
+4. 检查教育、舆论和制度正在强化何种行为倾向。
+5. 区分对共同幸福有益的培育与可能制造盲从的灌输。
+6. 评估这些机制是否形成稳定、可反思的道德动机。
 
-## E — 可执行步骤
-
-1. 写下那项要求
-2. 栏一：外在制裁三条
-3. 栏二：内在制裁三条
-4. 标现有一栏空着
-5. 补一条内在培育办法
-6. 三月后回看
-
-**预期产出**：要求、外三、内三、空栏、培育、回看。
-
-**判停条件**：须依纪律条规作出处分的事项，按条规。
+**预期产出**：制裁结构图、良心形成机制、教育与制度影响、潜在扭曲风险。
 
 ## B — 边界
+- 密尔没有把内部制裁简单说成“比外部惩罚更有效”；两者是不同来源。
+- 良心的主观感受不自动证明其内容正确。
+- 道德情感可被错误教育塑造，不能把强烈内疚直接当作正当性证据。
+- 本卡整理的是密尔第三章的心理与社会论证，不是现代组织激励设计的现成处方。
 
-良心论易空：解析以教育为条件；故本卡要求配培育办法（第三章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第三章 的转述。
-- 须两栏各一条。
-- 须一处缺口。
-
-## 相关 Skills
-
-- `cangjie-mill-utilitarianism-justice-as-part`
-- `cangjie-mill-utilitarianism-motive-irrelevant`
-- `cangjie-mill-utilitarianism-education-makes-possible`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·斯图亚特·密尔《功利主义》（解析稿：约翰·斯图亚特·密尔《功利主义》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Mill, *Utilitarianism*, 7th ed. (1879), Chapter III.
