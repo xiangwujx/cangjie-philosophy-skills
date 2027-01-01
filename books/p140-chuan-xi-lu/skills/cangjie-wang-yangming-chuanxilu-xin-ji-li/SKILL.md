@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-xin-ji-li
 description: |
   当有人把「跟着心走」理解为「随心所欲」，或把讲理理解为讲道理时使用：词义校正——这里的「理」指内在于人的天理（是非之则），不是外部道理的堆积；判据是「一句校正＋一处误读对照」。适用于经典研读、道德教育、干部作风、家庭教养。不适用于须依法律条文判断是非的场合（按法定）。英文触发： principle in the heart, not opinion.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 2 层；合规说明
+source_chapter: Upper Volume: sayings on 心即理 and the moral mind
+provenance: author_core_conceptual_claim_plus_project_level_semantic_correction
 tags: [wangyangming, mind, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-wang-yangming-chuanxilu-extend-liangzhi, cangjie-wang-yangming-chuanxilu-knowing-and-acting]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-
 
 ## R — 原文 / 原著方法论资源
 
-「心即理」之「理」不是「道理」，而是「天理之在人心」；以「主观唯心」一语概之，即失其「天理」义（一 五层模型 第 2 层）。
+“心即理”的“心”指道德本心/良知，不是任意情绪、个人偏好或未经检验的主观意见；“理”指天理和是非之则。把它概括为“心里怎么想就怎么对”会误读王阳明的命题。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-
 
 ## B — 边界
 
-内在于心不等于无标准：解析稿强调其「天理」义；故本卡要求经他人质问（一 第 2 层）。
+“心即理”不取消事实核查、法律规范或专业知识；其核心语境是道德本心与天理的关系，不是经验判断的万能授权。
 
 ### 使用纪律
 
