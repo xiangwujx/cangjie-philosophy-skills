@@ -13,7 +13,7 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shao
 
 ## R — 原典依据与来源边界
 
-《观物外篇上》有“一生二为夬，二生四为大壮，四生八为泰”，继而八生十六、十六生三十二、三十二生六十四等序列。此处确有按数的生成关系展开卦数的做法；但外篇传统上属于门人记录的谈话，不能不加区分地视为邵雍亲笔。原文不是逐字写作“一分为二，二分为四”，应按实际文本引用。
+《观物外篇上》至少有两处相关表达：一处为“一生二为夬，二生四为大壮，四生八为泰”，强调数与卦名的对应；另一处为“是故一分为二，二分为四，四分为八，八分为十六……”直接呈现分化序列。两处均见四库本卷十三，语境和表述不同，应分别引用。外篇传统上属于门人记录的谈话，不宜无差别视为邵雍亲笔。将其迁移为现代分类设计步骤，是本项目的操作化，不是作者明言的普遍分类方法。
 
 — 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
@@ -54,9 +54,9 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shao
 
 ## 相关 Skills
 
-- `cangjie-shaoyong-huangji-jingshi-everything-has-a-scale`
-- `cangjie-shaoyong-huangji-jingshi-generate-not-enumerate`
+- `cangjie-shaoyong-huangji-jingshi-mixed-radix-time`
 - `cangjie-shaoyong-huangji-jingshi-value-typology-first`
+- `cangjie-shaoyong-huangji-jingshi-observe-things-through-their-patterns`
 
 ## 审计信息
 
