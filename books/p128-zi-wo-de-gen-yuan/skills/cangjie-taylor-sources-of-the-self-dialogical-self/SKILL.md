@@ -3,14 +3,14 @@ name: cangjie-taylor-sources-of-the-self-dialogical-self
 description: |
   当你把身份理解为完全由个人独立生成，忽略关系、语言和共同体的塑造时使用：对话关系网检验——识别形成自我定义的早期交谈者、当前对话对象及相关文本传统，再通过对话澄清自我理解。判据是「关系网＋关键语言＋一处经对话澄清的判断」。适用于干部成长、学术写作、家庭教育、心理咨询对谈。不适用于须独立完成的保密判断（按保密）。英文触发： the self is dialogical.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 第二章 The Self in Moral Space, pp.35–39（学术研究引用；原著正文待直接核验）
+source_chapter: 第二章 The Self in Moral Space, pp.35–36（学术研究直接引述/定位；原著正文待直接核验）
 tags: [taylor, dialogue, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-recognition-struggle]
 ---
 
 # 一个人对着自己说，成不了自己
 
-## R — 原著论点的解析稿转述（待原文核验）
+## R — 二手研究所引原著论点的转述（原文待直接核验）
 
 自我定义依赖“对话关系之网”（webs of interlocution）：形成自我定义的早期交谈者、维持自我理解的当下交谈者，以及共同语言和所属共同体，都会参与构成身份。此论点的学术引文定位于本书第二章pp.35–39，尤其p.36；本轮尚未取得该章合法原文直接核对，故此处仍标为待核。
 
