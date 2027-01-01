@@ -28,4 +28,4 @@ tags: [kim, multiple-realization, functionalism, reduction]
 - 不把反驳简单类型同一论当作已经解决心理因果问题。
 
 ## Sources
-- Kim, *Philosophy of Mind*, 3rd ed. (2011), chs. 4–6.
+- Kim, *Philosophy of Mind*, 3rd ed. (2011), ch. 5, especially pp. 130–138; compare chs. 6–7.
