@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.11 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -43,6 +43,8 @@ Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运�
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
 
 ### 补充：区分行动者、行动原则与构成主体的关系（Ordinatio I, d.7, qq.1–2）
+
+这一角色区分可由Lyon 1495的d.10 q.1进一步限定：奥卡姆在讨论圣灵是否由意志作为生产原则时，称意志是圣灵发出的生产原则；但“意志”作为属性名称不能因此被理解为一个与神圣本质并列的独立实体。它可以指称神圣本质，同时内涵意愿活动及其特定生产方式。因而应同时保留两点：不同生产方式（自然/理智与意志）在论证上有区别；其原则名称不必对应多个现实绝对实体。来源：SCTA/LombardPress, *Ordinatio* I, d.10 q.1, resource *wo8uy7-d1e834*, Lyon 1495, pp.172v–174r。
 
 Lyon 1495的d.7 qq.1–2讨论“父的生成能力究竟是绝对项还是关系项”“生成能力是神圣本质按本质而言，还是按某种属性而言”。奥卡姆要求把三个角色分开：
 
