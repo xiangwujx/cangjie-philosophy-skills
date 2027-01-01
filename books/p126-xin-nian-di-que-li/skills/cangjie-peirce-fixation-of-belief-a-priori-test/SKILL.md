@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-a-priori-test
 description: |
-  当一个论证的依据是「这显然合理」「正常人都这么想」时使用：做口味检验——查这条「合理」在三十年前、在别的行业、在别的国家是否也被视为合理；若随时代而变，它就不是证据；判据是「三处对照＋判定」。适用于方法论争论、政策辩护、行业规则、道德判断。不适用于数学与形式逻辑推演（按形式）。英文触发： is your reason just the taste of the age?
+  当一个论证主要依靠「这显然合理」「正常人都这么想」时使用：检查其理由是否有外部事实和推理支持，还是主要依赖时代趣味或群体偏好。跨时代、跨行业、跨地区比较可提示进一步核查，但差异本身不能证明主张错误。英文触发： is your reason just the taste of the age?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §V；CP 5.382–5.383（辅助定位）
 tags: [peirce, rationality, cangjie]
