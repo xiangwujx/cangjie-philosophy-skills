@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「关切」列为须能举正反例的核心概念（项目级概念理解）。
+将“关切”作为生命价值分析概念，是本项目提炼；须以自我维持与内在目的性等原著论述为依据，不应当作作者专门术语。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## B — 边界
 
-防止拟人化：本项目此前分析不得把「有关切」误读为「有意识」（项目级信息识别）。
+生命的内在目的性不自动推出反思意识或道德主体资格；这是本项目设置的概念边界。
 
 ### 使用纪律
 
