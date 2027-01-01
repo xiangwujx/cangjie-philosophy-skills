@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-strategic-misreading
 description: |
   当你要用历史论证支撑一个当下主张，却可能为了叙事顺畅而简化前人时使用：误读自查——标出你对每位前人的简化处，说明简化服务于什么论证；判据是「三处简化＋一处服务说明」。适用于思想史写作、理论综述、汇报引用、培训讲史。不适用于须依校勘与考据下结论的学术史研究（按考据）。英文触发： whose history did you simplify?
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 1.4 批判 ③；第 1—3 章
+source_chapter: Ch.1–6 historical reconstructions; project-level critical audit of Rorty's readings
+provenance: project_level_audit_of_historical_reconstruction
 tags: [rorty, history, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, cangjie-rorty-philosophy-mirror-nature-two-pillars, cangjie-rorty-philosophy-mirror-nature-fourth-question]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, ca
 
 ## R — 原文 / 原著方法论资源
 
-解析指出软肋：谱系学论证依赖对笛卡尔、洛克、康德的「战略性误读」，专业哲学史家集体抗议（1.4 批判 ③）。
+Rorty对笛卡尔、洛克、康德等人的历史重构具有鲜明论战目的。把它称为“战略性误读”是对其解释策略的批判性概括，不是Rorty自称的方法；应逐处核对原作者文本与Rorty的转述。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, ca
 
 ## A1 — 原著中的应用
 
-解析稿把「哲学史的漫画」列为本书第三项软肋（1.4）。
+本卡是对Rorty历史重构的项目级审计工具；不预设其误读成立，须逐项对照原典和可靠研究。
 
 ## A2 — 触发场景
 
