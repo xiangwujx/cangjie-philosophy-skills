@@ -47,7 +47,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou
 
 ### 使用纪律
 
-- R 段为本项目此前分析对 0、5 的转述。
+- R段为牟宗三原著相关论述的中文转述或学术引文定位，非逐字引文；全书材料边界见AUDIT.md。
 - 须三问。
 - 须过渡一步。
 
