@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-conditional-trap
 description: |
   当有人用条件句作承诺或威胁（「你要是真重视，就会同意」）时使用：条件句检查——问这个条件是否真能推出结论、有无前提为真而结论为假的情形；判据是「一个反例＋一句改述」。适用于谈判、家庭教育、合同约定、政策解读。不适用于须依合同条款判定违约的法律事项（按法定）。英文触发： test the conditional.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.2 思想线；第 2 章
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.7 Conditionals: What's in an if?
+provenance: author_conditional_semantics_plus_project_level_argument_check
 tags: [priest, conditional, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-priest-logic-short-intro-counterexample-method, cangjie-priest-logic-short-intro-probability-reasoning]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-条件句问题被列为经典逻辑精确却不够充分的例证之一：条件句的真值条件须单独检验（1.2 思想线）。
+第7章专门讨论条件句。物质条件句有明确的真值函数，但自然语言中的条件句并不总能不加说明地等同于物质蕴涵；前件与后件之间的关联需要具体分析。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把条件句问题与说谎者悖论、模糊性并列，作为经典假设失灵的例证（1.2）。
+第7章讨论“如果……那么……”的逻辑解释。本卡将其迁移为谈判和政策语句中的隐藏前提检查，反例测试是项目级应用。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## B — 边界
 
-反例也可能被否认：解析稿提示条件句须单独检验；故本卡要求对方确认改述（1.2）。
+自然语言条件句可能涉及语境、因果、相关性或反事实条件；物质条件句真值表不能自动解决所有日常条件句。改述时须保留说话者原本的语用意图。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
