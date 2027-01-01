@@ -1,7 +1,7 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-practice-of-theory
 description: |
-  当你要向别人说明一套理论、模型、方法的价值，却只能讲它「很深刻」时使用：用途核账——列出该理论让人做出的三个不同判断（原先会怎么判、现在怎么判）；判据是「三组判断对比＋一处局限」。适用于方案汇报、理论培训、学术评审、咨询交付。不适用于须纯学术考据的文本研究（按学术）。英文触发： what judgements does it change?
+  当你要说明理论与实践的关系时使用：依据第八篇区分理论活动自身价值、现代技术性知识的用途及其伦理方向；三组判断对比只是项目操作化，不代表作者的方法。适用于方案汇报、理论培训、学术评审、咨询交付。不适用于须纯学术考据的文本研究（按学术）。英文触发： what judgements does it change?
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 第八篇：The Practical Uses of Theory（2001年重印版正文，约pp.188–210）
 tags: [jonas, theory, cangjie]
