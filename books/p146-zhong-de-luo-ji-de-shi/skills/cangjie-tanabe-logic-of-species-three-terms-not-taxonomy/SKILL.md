@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- R段依据《種の論理と世界図式》第1–2节及第一篇相关段落；现代组织层级示例属于项目级迁移。
 - 须一个中项。
 - 须说明为何在中间。
 
