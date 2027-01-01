@@ -558,3 +558,15 @@
 - **解释边界**：该段语境是对百姓要求“像列国一样的王”的警告；不宜把它概括为对一切公共权力或所有王制的无差别否定。关于“王的权利／做法”文本的历史背景与政治立场，研究中存在讨论。
 - **原文与研究核对**：WLC《撒母耳记上》8章 https://www.biblegateway.com/passage/?search=1+Samuel+8&version=WLC；SBL关于古代以色列王权的研究材料 https://www.sbl-site.org/wp-content/uploads/2024/12/Dietrich_Monarchy.pdf；Jonathan Kaplan, “1 Samuel 8:11–18 as ‘A Mirror for Princes’,” *Journal of Biblical Literature* 131.4 (2012), 625–642；相关注释 https://www.thegospelcoalition.org/commentary/1-samuel/。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；权力约束卡增加对资源攫取和社会成本转嫁的审查维度，并修正原有执行步骤编号缺项。
+
+
+### 《使徒行传》11:27–30与《哥林多前书》16:1–4专项互助筹集和交付的交叉核对（2027-01-02）
+
+本轮核对两段经文，将其作为 `cangjie-bible-equitable-mutual-aid-allocation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：《使徒行传》11:27–30记载门徒按各人能力决定向犹太地提供救济，并由巴拿巴和扫罗交给长老；《哥林多前书》16:1–4要求各人在每周固定时间按自己的境况预先留存捐助，避免保罗到达后才临时筹集；教会认可的代表携带书信交付，必要时保罗同行。
+- **方法补充**：在既有互助卡中加入预先筹集节奏、按能力累积、由参与群体认可经办代表、书面授权和交接凭据、必要时多人共同交付等步骤。
+- **语义边界**：《哥林多前书》16:2的希腊文描述各人预先留存和积累，不必然意味着款项已进入统一公共账户；不能将现代集中式募捐账户制度反向写成原文规定。
+- **与《哥林多后书》8–9章的关系**：哥林多前书16章侧重筹集时间安排、代表认可和交付；哥林多后书8–9章侧重自愿意愿、按能力捐助、按缺口调配及共同经办。两段互补，未形成相互重复的独立方法。
+- **原文与研究核对**：SBLGNT《哥林多前书》16:1–4希腊文 https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/matters-of-christian-business-107；《使徒行传》11:27–30及相关互助经文 https://www.biblegateway.com/passage/?search=Acts+11%3A29-30%3B+Rom.+15%3A25-28%3B+1+Cor.+16%3A1-4%3B+2+Corinthians+8%3A1-4&version=ESV%3BNIV%3BNASB；保罗募捐背景研究 *Dictionary of Paul and His Letters*相关条目。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；互助资源配置卡增加了预先筹集、代表认可和书面交付的操作维度。
