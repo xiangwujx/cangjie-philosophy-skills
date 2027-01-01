@@ -1,20 +1,48 @@
-# 罗伯特·格林《人性的法则》 · Skill 索引
+# 罗伯特·格林《人性的法则》· Skill 索引
 
-- 源稿：`罗伯特·格林《人性的法则》.md`
-- 卡片数：13
+- 原著：*The Laws of Human Nature*
+- 作者：Robert Greene
+- 首版：Viking / Penguin Random House, 2018
+- 主要证据：授权版导言与第一章节选、2020年简明版目录、图书馆目录
+- 原文覆盖：有限核验；未取得全书正文
+- 卡片数：13（7项作者论证资源＋1项作者结构资源＋5项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者论证资源（7项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-greene-laws-of-human-nature-second-language` | 读「第二语言」：人嘴上不说，身上在说 | 当一次沟通中对方嘴上说「没问题」，你却觉得不对、又说不出哪里不对时使用：信号解码——把非言语信号、矛盾行为、情绪模式分开 |
-| 2 | `cangjie-greene-laws-of-human-nature-observe-decode-translate` | 三步：看懂、回看自己、再动手 | 当你处理一个人际难题，只做了「判断对方是什么人」就下结论、结果办砸时使用：三步法——观察解码他人→回溯审计自己→转译为有 |
-| 3 | `cangjie-greene-laws-of-human-nature-pattern-not-law` | 「法则」是倾向，不是定律 | 当有人拿一条「人性规律」为某个决定背书（「人都是这样，所以只能这样」）时使用：概率核查——把「法则」还原为倾向陈述，标出 |
-| 4 | `cangjie-greene-laws-of-human-nature-narrative-persuasion-risk` | 故事讲得好，不等于结论对 | 当一份材料靠几个生动案例说服了全场，但你心里不踏实、说不出为什么时使用：证据分级——把事例归纳与受控检验分开评估；判据是 |
-| 5 | `cangjie-greene-laws-of-human-nature-descriptive-normative` | 「人就是这样」推不出「就该这样」 | 当有人用「现实就是这样」为由，为一项不当做法开脱时使用：两分核查——把描述性命题与规范性主张分开；判据是「一条描述＋一条 |
-| 6 | `cangjie-greene-laws-of-human-nature-boundaries-not-manipulation` | 策略要先过「边界」这一关 | 当一项人际技巧有效但让你不舒服（制造缺席、间接施压）时使用：边界过滤——在采用前写清它侵入了谁的什么；判据是「一条侵入清 |
-| 7 | `cangjie-greene-laws-of-human-nature-empathy-over-judgement` | 用理解替代评判，才谈得下去 | 当一个人反复做错事，你反复批评却毫无改变时使用：同理替代——先把他行为的来由说清，再谈要求；判据是「一段来由叙述＋一条要 |
-| 8 | `cangjie-greene-laws-of-human-nature-shadows-own` | 先认自己的阴影，才看得清别人 | 当你对某类人特别反感，反应强度超出事件本身时使用：投射核查——查这份反感是否连着自己的某处；判据是「一处投射线索＋一条自 |
-| 9 | `cangjie-greene-laws-of-human-nature-integrated-person` | 整合的人：不做两张脸 | 当一个人在不同场合判若两人、团队因此不信他时使用：整合核查——查公开形象与私下行为差在哪；判据是「一处差异＋一条收敛做法 |
-| 10 | `cangjie-greene-laws-of-human-nature-play-role-cost` | 角色扮演的代价：面具会粘在脸上 | 当一个人长期维持某种人设（能干、强硬、好说话），越来越累、越来越假时使用：角色成本核——查维持人设的开销与失真处；判据是 |
-| 11 | `cangjie-greene-laws-of-human-nature-group-pull` | 群体往下拉：合群的压力 | 当一个团队里没人说真话、人人跟着表态，你想弄清怎么会这样时使用：拉力识别——查从众、沉默、极化的具体表现；判据是「三处表 |
-| 12 | `cangjie-greene-laws-of-human-nature-farsighted-check` | 短视不是品格问题，是结构问题 | 当一项工作只顾季度指标、长期代价无人过问时使用：短视体检——查考核周期、反馈速度、指标口径如何塑造了短视；判据是「一条结 |
-| 13 | `cangjie-greene-laws-of-human-nature-chapter-template` | 十八章一个模板：看他怎么写 | 当你读一本模板化写成的书，读完记不住各章、只记住故事时使用：模板复原——把每章的「叙事—模式—钥匙—策略」四段拆出来；判 |
+| 1 | `cangjie-greene-laws-of-human-nature-second-language` | 把非语言线索作为识人材料 | Chapter 3: The Second Language |
+| 2 | `cangjie-greene-laws-of-human-nature-pattern-not-law` | 把“法则”理解为可重复的人性倾向 | Introduction |
+| 3 | `cangjie-greene-laws-of-human-nature-empathy-over-judgement` | 从自恋倾向转向同理心 | Chapter 2 |
+| 4 | `cangjie-greene-laws-of-human-nature-shadows-own` | 识别并面对自身阴影 | Chapter 9 |
+| 5 | `cangjie-greene-laws-of-human-nature-play-role-cost` | 识别角色面具及其非语言泄露 | Chapter 3 |
+| 6 | `cangjie-greene-laws-of-human-nature-group-pull` | 抵抗群体从众的下行拉力 | Chapter 14 |
+| 7 | `cangjie-greene-laws-of-human-nature-farsighted-check` | 从即时反应转向长时段视角 | Chapter 6 |
+
+## 作者结构资源（1项）
+
+| # | Skill | 名称 | 原著锚点 |
+|---|---|---|---|
+| 8 | `cangjie-greene-laws-of-human-nature-chapter-template` | 识别各章的共同结构与内部差异 | Introduction; chapter architecture |
+
+## 项目级工具（5项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 9 | `cangjie-greene-laws-of-human-nature-observe-decode-translate` | 观察—解码—转化 | 跨章节综合流程 |
+| 10 | `cangjie-greene-laws-of-human-nature-narrative-persuasion-risk` | 防止故事叙述替代证据 | 批判性阅读 |
+| 11 | `cangjie-greene-laws-of-human-nature-descriptive-normative` | 区分人性描述与规范判断 | 伦理审查 |
+| 12 | `cangjie-greene-laws-of-human-nature-boundaries-not-manipulation` | 将影响策略限定在伦理边界内 | 策略使用约束 |
+| 13 | `cangjie-greene-laws-of-human-nature-integrated-person` | 综合自我觉察与人格整合 | 跨章节项目综合 |
+
+## 使用纪律
+
+1. 格林明确说明，书中“法则”指人受深层心理力量影响时表现出的相对可预测倾向，不是物理定律或个体行为的确定预测。
+2. 作者导言说明各章以历史人物故事展示人性力量，提供观念与策略，并以积极转化该力量收束；各章内部小节仍有差异。
+3. 第三章的“第二语言”指非语言线索；具体信号分类和操作步骤属于项目应用。
+4. 同理心、阴影、角色面具、群体从众和短视等资源按对应章节定位；本轮未取得这些章节的完整正文，不能宣称逐章全文核验。
+5. 叙事证据审查、描述/规范区分、反操纵伦理边界及跨章节人格综合均标记为项目级工具。
+6. 本书是大众心理学与历史案例综合著作，不能把作者提出的“法则”直接当作已由实验研究证明的普遍定律。
+
+- 原著获取与文本范围：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 来源归属与质量审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
