@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-pattern-not-law
 description: |
   当有人拿一条「人性规律」为某个决定背书（「人都是这样，所以只能这样」）时使用：概率核查——把「法则」还原为倾向陈述，标出它的反例；判据是「一条倾向改写＋一个反例」。适用于管理决策、政策论证、宣传教育、人事安排。不适用于须依客观规律计算的技术事项（按技术）。英文触发： a tendency, not a law.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 二（核心立论·注）
+source_chapter: "Introduction: the author's definition of the 18 'laws'"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: author-argument
 tags: [greene, critique, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-narrative-persuasion-risk, cangjie-greene-laws-of-human-nature-descriptive-normative, cangjie-greene-laws-of-human-nature-second-language]
 ---
 
 # 「法则」是倾向，不是定律
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析特别强调：此处的「法则」是描述性的倾向陈述，不是物理意义上的必然律——用 law 一词是修辞也是教学装置（二 核心立论）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+格林在导言中解释，他把这些规律称为“法则”，是因为人在深层心理力量影响下会以相对可预测的方式反应。这里的“法则”是对反复出现的人性倾向的概括，不是物理定律，也不意味着个体行为可以被机械预测。
 
 ## I — 方法论骨架
 
