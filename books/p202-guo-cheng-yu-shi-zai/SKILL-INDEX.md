@@ -14,7 +14,7 @@
 | 3 | `cangjie-whitehead-process-and-reality-creative-advance` | 创造性进展：多形成新的统一体 | 作者概念资源；Part I, Ch. II, pp.31–32；Ch. III, p.53。新颖性不等于线性进步。 |
 | 4 | `cangjie-whitehead-process-and-reality-eternal-objects` | 永恒对象：纯潜能及其实现 | 作者概念资源；Part I, Ch. II, pp.70–73。区分纯潜能与实际实现。 |
 | 5 | `cangjie-whitehead-process-and-reality-nexus` | 联结与社会：从相互摄受到有序连续体 | 作者概念资源；Part I, Chs. II–III, pp.32–53、137–138。合并联结与有机整体解释。 |
-| 6 | `cangjie-whitehead-process-and-reality-speculative-scheme-testing` | 思辨图式：构造、应用、检验、修订 | 作者方法；Part I, Ch. I, pp.4–15。经验观察、想象性概括、体系构造和回检。 |
+| 6 | `cangjie-whitehead-process-and-reality-speculative-scheme-testing` | 思辨图式：构造、应用、检验、修订 | 作者方法；Part I, Ch. I, Sections I–VI, pp.4–17。观察、想象性概括、连贯图式、跨领域应用与经验回检；描述性概括是主要方法，演绎是辅助检验。 |
 | 7 | `cangjie-whitehead-process-and-reality-event-vs-experience` | 事件、实际契机与经验：先对齐概念再比较 | 项目比较工具；与柏格森进行概念对读，避免事件／经验二分。 |
 | 8 | `cangjie-whitehead-process-and-reality-no-quotes-from-paraphrase` | 版本、章节、页码与引文证据控制 | 项目来源控制；管理1929原版、1978校正版和多个中译本。 |
 
@@ -32,4 +32,11 @@
 - 「过程消解确定性」并入思辨图式方法的边界：过程哲学反对教条终局，不等于含糊或逃避确定判断。
 - 「事件与经验」保留为项目比较工具，纠正事件与经验的假二分。
 - 版本、页码、引文、材料范围和悬置引用核查合并为来源控制卡。
-- 原书结构纠正为五编25章，旧卡的「五编13章」删除。
+- 原书结构纠正为五编25章，各编3、10、5、5、2章；第一编第一章为六节。旧来源卡的「五编13章」及方法卡Sections I–IV锚点已纠正。
+
+## 项目文档
+
+- [理论框架](FRAMEWORK.md)
+- [原书结构与版本说明](BOOKS.md)
+- [原著获取记录](SOURCE-ACCESS.md)
+- [原典及Skill审计](SOURCE-AUDIT.md)
