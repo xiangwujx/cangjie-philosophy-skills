@@ -1,20 +1,42 @@
-# 约翰·塞尔《心灵、语言和社会》 · Skill 索引
+# 约翰·塞尔《心灵、语言和社会》· Skill 索引
 
-- 源稿：`约翰·塞尔《心灵、语言和社会》Y.md`
-- 卡片数：13
+- 原著：*Mind, Language and Society: Philosophy in the Real World*（1998）
+- 版本：Basic Books, 1998
+- 结构：引言＋六章
+- 本轮原文范围：第一章全文；第五、六章有限摘录；其余章节按目录和可得原文片段交叉核验
+- 卡片数：12（10项作者概念资源＋2项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者概念资源（10项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-searle-mind-language-society-three-ontologies` | 先问：这是物理的、制度的，还是心里的 | 当一场争论把三类东西混为一谈（把制度当物理、把感受当物理），越争越离谱时使用：本体三分——把对象归入物理事实／制度事实／ |
-| 2 | `cangjie-searle-mind-language-society-counts-as-y` | 「X 在情境 C 中算作 Y」 | 当你需要把一个普通东西变成有制度效力的东西（一块地成为承包地、一张纸成为凭证），却说不清靠什么成立时使用：构成性规则拆解 |
-| 3 | `cangjie-searle-mind-language-society-collective-intentionality` | 「我们一起相信」这件事，先于语言 | 当一项制度或约定明明人人照做，却无人说得清它靠什么维系时使用：集体意向核查——查是否存在「我们共同承认」这一层；判据是「 |
-| 4 | `cangjie-searle-mind-language-society-deontic-powers` | 制度给人「权利、义务、权限」这些看不见的东西 | 当你设计一个岗位或一项授权，只写了职责清单，没写它凭什么让人服从时使用：道义权力核查——列该位置附带的权、责、禁三类；判 |
-| 5 | `cangjie-searle-mind-language-society-biological-naturalism` | 意识是自然的，但不是能还原掉的 | 当有人把主观感受（疼、怕、累）当作「指标可替代」的干扰项，或反之当作超自然之物时使用：双重否定核查——既不接受取消，也不 |
-| 6 | `cangjie-searle-mind-language-society-first-person-ontology` | 第一人称的那一面，不能交给第三人称 | 当一份报告全部由外部数据构成，读的人说「看不出活人」时使用：第一人称补位——在数据之外补一段当事人的自述与处境；判据是「 |
-| 7 | `cangjie-searle-mind-language-society-chinese-room` | 句法不等于语义：会走流程，不等于懂 | 当一套流程或系统按规则运转得很好，你怀疑它「其实不懂」时使用：语义核查——查它是否有真正的理解与意向，还是只按句法操作； |
-| 8 | `cangjie-searle-mind-language-society-meaning-from-intentionality` | 意义是从心里借来的 | 当一句话被当成有固定客观含义，而说者与听者的意图完全不同时使用：意义溯源——先找说话人的意向，再看语言约定；判据是「一处 |
-| 9 | `cangjie-searle-mind-language-society-social-construction-critique` | 「被建构」不等于「不真实」 | 当有人说「制度是人造的，所以是假的、可以随便改」时使用：建构与实在双查——查它是被建构的，同时查它是否真实起作用；判据是 |
-| 10 | `cangjie-searle-mind-language-society-truth-independent-of-us` | 真理不随我们的说法转移 | 当讨论滑向「你说你的、我说我的，各有各的真」时使用：独立性核查——把「陈述的真」与「我们的立场」分开；判据是「一条独立判 |
-| 11 | `cangjie-searle-mind-language-society-golden-age-claim` | 「我这门学问正在进步」——这话怎么用 | 当你要为一个被质疑的领域或专业做辩护，只有情绪没有凭据时使用：进步举证——把「有进展」落实为具体解决过的问题；判据是「三 |
-| 12 | `cangjie-searle-mind-language-society-level-confusion` | 把「解释的层次」搞错，问题就永远解不开 | 当一场争论中，一方谈机制、一方谈体验，互相指责对方「没回答问题」时使用：层次分辨——把机制层与体验层分开，各答各的；判据 |
-| 13 | `cangjie-searle-mind-language-society-seven-chapters-map` | 七章一张图：心灵—社会—语言—真理 | 当你读一本综合性的理论书，读完记不住各章关系时使用：章图复原——按「宣言→心灵→社会→语言→真理」串成一条链；判据是「五 |
+| 1 | `cangjie-searle-mind-language-society-truth-independent-of-us` | 外部实在论与符合论真理 | 第一章 |
+| 2 | `cangjie-searle-mind-language-society-biological-naturalism` | 生物自然主义：意识是生物现象 | 第二、三章 |
+| 3 | `cangjie-searle-mind-language-society-first-person-ontology` | 第一人称本体论：意识的存在方式具有主体性 | 第二、三章 |
+| 4 | `cangjie-searle-mind-language-society-level-confusion` | 区分解释层次，同时说明它们如何相互联系 | 第一至五章 |
+| 5 | `cangjie-searle-mind-language-society-chinese-room` | 中文屋：句法操作本身不足以保证语义理解 | 第四章；原始论证见1980年论文 |
+| 6 | `cangjie-searle-mind-language-society-meaning-from-intentionality` | 语言意义依赖心灵意向性，但不等于私人意图 | 第四、六章 |
+| 7 | `cangjie-searle-mind-language-society-collective-intentionality` | 集体意向性：不可化约为个人意向的简单相加 | 第五章 |
+| 8 | `cangjie-searle-mind-language-society-counts-as-y` | X在情境C中算作Y：制度地位如何形成 | 第五章；与1995年著作对读 |
+| 9 | `cangjie-searle-mind-language-society-deontic-powers` | 制度地位会生成义务性权力 | 第五章 |
+| 10 | `cangjie-searle-mind-language-society-social-construction-critique` | 社会建构的事实仍然可以客观存在 | 第一、五章 |
+
+## 项目级工具（2项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 11 | `cangjie-searle-mind-language-society-six-chapters-map` | 全书六章结构地图 | 阅读结构整理 |
+| 12 | `cangjie-searle-mind-language-society-three-domains-one-world` | 三个现实领域，同一个世界 | 项目级教学整合图 |
+
+## 使用纪律
+
+1. 本书是引言加六章，不是七章。
+2. Searle明确反对把现实分成两个或三个独立世界；“三个领域、一个世界”是项目级分析图，不是作者的“三种本体论”。
+3. 中文屋论证原始发表于1980年论文，1998年第四章是回顾和应用。
+4. “X counts as Y in C”的经典系统阐述见1995年《社会实在的建构》；1998年书第五章作总结和应用。
+5. 集体意向性不等于多数意见或个人意向简单相加。
+6. 第一人称本体论不等于只能依靠自我报告；须区分本体论主体性与认识论客观性。
+7. 现有原文覆盖范围有限，不能声称全书逐页核验。
+
+- 原著获取与文本定位：SOURCE-ACCESS.md
+- 来源归属与验收：SOURCE-AUDIT.md
