@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-being-essence-concept
 description: |
   当你分析一个事物（一个制度、一段关系、一种情绪）只停在表面或只停在背后原因时使用：三段定位——它直接呈现为什么、它背后的根据是什么、它作为概念如何自我维持；判据是「三段各一句＋一处过渡」。适用于案例研究、诊断、教学、文艺评论。不适用于须快速处置的现场情况（按应急）。英文触发： being, essence, concept.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 合规说明；一 1.2；全书结构
+source_chapter: Science of Logic: Doctrine of Being; Doctrine of Essence; Doctrine of the Concept
+provenance: hegel_textual_three_books_plus_project_level_analogy
 tags: [hegel, logic, cangjie]
 related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic-reflection-grounds, cangjie-hegel-logic-concept-universal-particular]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## R — 原文 / 原著方法论资源
 
-存在—本质—概念的递进式闭环：从直接性（存在）经反思中介（本质）到自返的具体（概念）（合规说明 结构；1.1）。
+大逻辑由有论、本质论和概念论构成；本质是存在的真理，概念则是存在与本质运动的更具体统一。这是全书逻辑结构，不意味着任何现实对象都必须按三步诊断。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## A1 — 原著中的应用
 
-解析稿以「存在—本质—概念的递进式闭环」为全书副标题式定调（文本首行；合规说明）。
+有论以直接规定为起点，本质论展开反思与中介，概念论则讨论概念自身的普遍性、特殊性和个别性。将其迁移为“呈现—机制—自我维持”三段，是项目级分析类比。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-categories-not-catalog, cangjie-hegel-logic
 
 ## B — 边界
 
-三段非固定格式：解析稿强调范畴内在运动；故本卡允许次序回跳（1.1）。
+不能把存在、本质、概念当成三个经验层次或固定模板；黑格尔讨论的是逻辑范畴的内在展开，具体对象的经验分析可能需要不同结构。
 
 ### 使用纪律
 
