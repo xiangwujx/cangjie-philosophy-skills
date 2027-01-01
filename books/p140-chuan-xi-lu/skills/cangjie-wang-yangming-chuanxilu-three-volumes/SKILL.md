@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-three-volumes
 description: |
   当你引用一本由弟子记录、书信、晚年杂录合成的书时使用：分层读法——分清亲笔、亲炙弟子所记、后学杂录；判据是「三层归属＋一处前后差异」。适用于经典研读、思想史写作、培训选材、编辑整理。不适用于须依校勘本定字的文本研究（按校勘）。英文触发： which layer of the record?
 source_book: 王阳明《传习录》
-source_chapter: 合规说明 版本；一 第 1 层
+source_chapter: Editorial history 1512–1572; Upper, Middle and Lower Volumes
+provenance: textual_compilation_history_plus_project_level_source_layering
 tags: [wangyangming, source, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-prescription-not-system, cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-wang-yangming-chuanxilu-four-sentences]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-prescription-not-system, cangji
 
 ## R — 原文 / 原著方法论资源
 
-上卷为徐爱等所录（1518 刻）、中卷为亲笔论学书信（1524 刻）、下卷为诸门人所录（1555 后刻）；不分层，则见阳明前后不一（合规说明 版本；一 第 1 层）。
+《传习录》有层累编纂史：徐爱于1512年前后编订早期材料，薛侃1518年刊刻语录；南大吉1524年选编九篇论学书信，构成中卷主要内容；下卷主要由钱德洪等于1555—1556年整理门人记录，1572年《王文成公全书》刊行后通行本大体定型。三卷差异首先是材料与编纂层级差异，不可直接等同思想成熟度。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-prescription-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿把三卷之别判为第 1 层信息识别的首要动作（一 五层模型）。
+上卷、中卷在王阳明生前刊刻并经本人过目；下卷主要为身后门人采录、删订。分层阅读是项目级文本审计工具，须分别标明编者、材料类型、年代和可靠性。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-prescription-not-system, cangji
 
 ## B — 边界
 
-分层不判高下：解析稿只要求不失其序；故本卡不预设哪层更真（一 第 1 层）。
+不能因下卷较晚就自动判为更成熟或更不可靠；具体条目须结合记录者、上下文、异文和其他文献核验。
 
 ### 使用纪律
 
