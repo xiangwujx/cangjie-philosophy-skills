@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-read-with-downstream
 description: |
   当你读一本奠基之作觉得空泛、不知它有何用，需要看它被谁用、用成了什么时使用：对读法——选一本明确继承或反对它的下游著作，各取一章对照，写出继承点与改造点；判据是「一对章节＋一处改造」。适用于理论学习、研究入门、课程设计、读书会。不适用于须按统一教材顺序讲授的教学（按教材）。英文触发： read it with its descendants.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明 馆藏对读；一 阅读指引
+source_chapter: Project-level downstream reading method; modern reception of Hegel
+provenance: project_level_downstream_reading_method
 tags: [hegel, reading, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangjie-hegel-phenomenology-of-spirit-translator-headings, cangjie-hegel-phenomenology-of-spirit-experience-of-consciousness]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## R — 原文 / 原著方法论资源
 
-库内三篇下游解析（《逻辑学》《美学》《法哲学原理》）皆以本书为源头：如《美学》以建筑为喻给出其体系位置，《法哲学原理》承其承认理论（质控说明 馆藏对读关系）。
+本卡不是黑格尔原著方法，而是项目级阅读策略：选择有明确文本证据的后续著作，分别考察其继承、修正或批判了《精神现象学》的哪些命题。不能仅凭同一作者或概念相似就断言直接继承。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿以表格列出库内三篇对本书的定位，并称本书为四篇的入口（质控说明）。
+1807年出版公告将本书定位为科学体系第一部分；后续著作与思想家对它的接受属于现代思想史研究。本卡要求为每一条继承或批判关系提供具体章节证据。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## B — 边界
 
-对读不等于附会：解析稿所列对读关系有据；故本卡要求标明章节（质控说明）。
+不能把同一作者的其他著作自动视为本书的“下游”；必须证明具体概念、论证或结构关系，并区分继承、改造与反对。
 
 ### 使用纪律
 
