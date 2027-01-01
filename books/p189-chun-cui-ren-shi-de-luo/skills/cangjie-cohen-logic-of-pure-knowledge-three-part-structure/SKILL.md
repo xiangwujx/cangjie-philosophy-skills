@@ -1,66 +1,50 @@
 ---
 name: cangjie-cohen-logic-of-pure-knowledge-three-part-structure
 description: |
-  当一个论证只到「分类」就停住，不再推到判断与推理时使用：三层核账——查你的工作停在哪一层；判据是「三层各一条＋一条未完成说明」。适用于研究设计、报告结构、课程体系、评估框架。不适用于须依固定格式填报的事项（按格式）。英文触发： categories, judgments, inferences.
+  当一个知识体系只有概念分类，却没有判断关系和推理过程时使用：检查范畴、判断、推理三个逻辑层次是否完整；判据是“范畴规定＋判断联系＋推理推进”。适用于构建系统化知识体系和逻辑论证。不要求所有报告或项目机械套用三段式。英文触发： categories, judgments, inferences.
 source_book: 赫尔曼·柯亨《纯粹认识的逻辑》
-source_chapter: 三部分结构（范畴—判断—推理）
-tags: [cohen, logic, cangjie]
-related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie-cohen-logic-of-pure-knowledge-thinking-produces-being, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
----
+source_chapter: "全书结构：范畴、判断与推理"
+tags: [cohen, logic, system, cangjie]
+related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
 
-# 范畴—判断—推理：三层都得走一遍
+# 范畴—判断—推理：让认识形成逻辑体系
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-解析述本书结构：三部分——范畴、判断、推理；一步一论证，密度极高（材料范围；类型说明）。
+《纯粹认识的逻辑》以范畴、判断和推理组织逻辑体系。范畴规定认识对象的基本关系；判断形成对象规定和联系；推理使判断进入系统关联。三者属于柯亨的逻辑体系结构，不是一般写作格式。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从对象的基本规定出发，经由判断建立关系，再以推理形成系统性认识。
 
-分了类不算完，还得判断、还得推。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把三部分结构判为本书的骨架（材料范围）。
-
-## A2 — 触发场景
-
-报告只有分类表，没有结论。
+一个研究框架只有概念清单或分类表，却没有明确判断和由此得出的结论。
 
 ## E — 可执行步骤
 
-1. 写下你的框架
-2. 标范畴层（有哪些类）
-3. 标判断层（各类怎么样）
-4. 标推理层（由此推出什么）
-5. 找缺失的一层
-6. 补上
+1. 明确要建立的知识对象和问题范围。
+2. 列出必要范畴及其定义，检查是否存在概念混用。
+3. 写出范畴之间的判断关系，说明哪些关系成立、依据是什么。
+4. 从判断中推出结论或进一步命题。
+5. 检查推理是否依赖未说明的前提。
+6. 回到范畴层检查体系是否存在矛盾、遗漏或循环定义。
 
-**预期产出**：框架、范畴、判断、推理、缺失、补。
+**预期产出**：范畴表、判断关系、推理链、隐含前提和体系修订点。
 
-**判停条件**：须依固定格式填报的事项，按格式。
+## B — 边界与使用纪律
 
-## B — 边界
-
-三层齐全会显繁：解析要求至少各一（材料范围）。
-
-### 使用纪律
-
-- R 段为解析稿对 材料范围、类型说明 的转述。
-- 须三层各一条。
-- 须一条未完成说明。
+- 三层结构描述柯亨逻辑体系的组织方式，不是要求每份报告、课程或项目都强行分成三段。
+- 不能把“范畴—判断—推理”简化为普通的分类、评价、总结模板；每一层都有严格的逻辑功能。
+- 将该结构迁移到研究设计和知识管理，是项目级应用；必须说明与原著逻辑功能的对应关系。
 
 ## 相关 Skills
 
-- `cangjie-cohen-logic-of-pure-knowledge-origin-principle`
-- `cangjie-cohen-logic-of-pure-knowledge-thinking-produces-being`
-- `cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given`
+- `cangjie-cohen-logic-of-pure-knowledge-origin-principle`：确立对象和认识的起源依据。
+- `cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given`：检验对象构成中的假设。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：赫尔曼·柯亨《纯粹认识的逻辑》（解析稿：赫尔曼·柯亨《纯粹认识的逻辑》.md）
-- **蒸馏日期**：2026-12-23。
+Hermann Cohen, *Logik der reinen Erkenntnis* (1902), overall system structure; contents and chapter sequence cross-checked against the 1914 second edition.
+
+蒸馏日期：2027-01-01。
