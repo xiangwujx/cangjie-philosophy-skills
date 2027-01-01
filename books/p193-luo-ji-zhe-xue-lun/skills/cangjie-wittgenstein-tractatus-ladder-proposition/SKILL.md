@@ -5,7 +5,7 @@ description: |
 source_book: 路德维希·维特根斯坦《逻辑哲学论》
 source_chapter: 6.54
 tags: [wittgenstein, reading, cangjie]
-related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-tractatus-philosophy-as-clarification, cangjie-wittgenstein-tractatus-two-readings]
+related_skills: [cangjie-wittgenstein-tractatus-say-show, cangjie-wittgenstein-tractatus-philosophy-as-clarification, cangjie-wittgenstein-tractatus-interpretive-boundary]
 ---
 
 # 梯子命题：读完要把它放下
