@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-therapy-no-cure
 description: |
   当有人把工作定位为「帮人解开心结、消除困惑」，却无法说明何时算治好时使用：疗效界定——为治疗式工作写下三条可观察的完成标志；判据是「三条标志＋一次核对」。适用于思想工作、心理疏导、咨询顾问、教育培训。不适用于须按临床诊断标准判定疗效的医疗行为（按医疗）。英文触发： what counts as cured?
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 前言；1.2 思想压力
+source_chapter: Rorty Introduction: linguistic philosophy as a way to resolve/dissolve philosophical problems
+provenance: author_discussion_of_therapeutic_aim_plus_project_level_efficacy_audit
 tags: [rorty, practice, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-two-camps, cangjie-rorty-linguistic-turn-meta-circularity, cangjie-rorty-linguistic-turn-second-preface]
 ---
