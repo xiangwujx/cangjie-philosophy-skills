@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-repentance-not-remorse
 description: |
   当有人（或自己）用一份检讨、一次道歉就宣布「已经悔过了」，行为却毫无改变时使用：忏悔辨析——查他是否承认「靠自己改不了」并转向外部力量；判据是「一句辨析＋一个正例一个反例」。适用于警示教育、组织复盘、公共道歉、家风教育。不适用于须依纪依法给予处分的审查程序（按纪法）。英文触发： metanoia is not remorse.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 范式落地 第 2 层；合规说明 三
+source_chapter: 序言 pp.3–5；第一章「懺悔道の哲学的意義」pp.17–45（Chisokudō文本版页码）
 tags: [tanabe, concept, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession, cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 ## R — 原文 / 原著方法论资源
 
-忏悔不是道德悔恨：忏悔的起点是承认自己无能力悔改，并在此无能处转向他力（范式落地 第 2 层）。
+田边在序言中将懺悔描述为：悔其既往过失、承担其罪之难偿、意识到自身无力，并在绝望中抛弃自力。懺悔并非停留于消极悔恨；其转化由他力促成，进而成为行信证的过程。此处是作者的宗教哲学概念，不应压缩成一般道德心理学的“承认改不了”。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 ## A1 — 原著中的应用
 
-解析稿把「忏悔不是后悔做了错事」判为第 2 层的可检验标准（范式落地 第 2 层）。
+序言pp.3–5直接说明懺悔的内容及其与自力、他力转化的关系。卡片的六步辨析是项目级阅读操作，不是田边原文步骤。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-other-power, cangjie-t
 
 ### 使用纪律
 
-- R 段为解析稿对 范式落地、合规说明 的转述。
+- R段依据Chisokudō日文样本序言节选；现代六步辨析属于项目级操作化。
 - 须一句辨析。
 - 须一正一反两例。
 
