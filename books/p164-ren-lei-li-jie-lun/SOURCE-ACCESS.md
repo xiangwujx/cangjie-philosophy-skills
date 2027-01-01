@@ -2,7 +2,7 @@
 
 ## 1. 作品与版次
 
-中文题名除《人类理解论》外，也见《论人类的认识》；两者均指向同一英文原著 *An Essay Concerning Human Understanding*，不是两部独立作品。P165重复条目已并入本项目。
+中文题名除《人类理解论》外，也见《论人类的认识》；两者均指向同一英文原著 *An Essay Concerning Human Understanding*，不是两部独立作品。
 
 - 作者：John Locke（1632–1704）。
 - 作品：*An Essay Concerning Humane Understanding*（早期标题拼写为Humane）。
@@ -43,16 +43,18 @@
 1. 1689年12月实际发行，标题页年份为1690；不能把实际发行时间与标题页年份混成一个未加说明的年份。
 2. 1694年第二版增加身份与差异相关章节，并有大量修订。
 3. 1700年第四版新增两章：Book II, Chapter XXXIII “Of the Association of Ideas”；Book IV, Chapter XIX “Of Enthusiasm”。
-4. 1700年第四版还修订了术语使用，多处以“determinate/determined”替代“clear and distinct”，并增加其他说明。
-5. 1706年第五版及1710年第六版为后续版本；第六版新增或改动较少，但不能与1700年版自动视为逐字相同。
+4. **观念联结的版本分层补充**：1690年初版Book II, Chapter XI, §13已谈到疯狂者错误地联结观念；1700年新增Book II, Chapter XXXIII则对自然联系、偶然/习惯联结及其认知后果作系统论述。不得把“专章新增”误写成“相关问题意识首次出现”。
+5. 1700年第四版还修订了术语使用，多处以“determinate/determined”替代“clear and distinct”，并增加其他说明。
+6. 1706年第五版及1710年第六版为后续版本；第六版新增或改动较少，但不能与1700年版自动视为逐字相同。
 
 ## 4. 本轮核读范围与卡片定位
 
 - **Book I, Chapters II–IV**：反天赋原则，普遍赞同论证及儿童/缺乏理性者的反例；区分天赋能力与实际知识。
 - **Book II, Chapters I–II**：感觉与反省两种来源；简单观念的接受及复杂观念的形成。
 - **Book II, Chapter VIII**：第一性质、第二性质及第三类能力。
+- **Book II, Chapter XI, §13**：疯狂者错误联结观念的早期论述；该段在1690年初版已存在。
 - **Book II, Chapter XXIII**：实体观念、性质集合及未知支撑者。
-- **Book II, Chapter XXXIII**：观念联结；此章属于1700年第四版新增内容。
+- **Book II, Chapter XXXIII**：观念联结；此专章属于1700年第四版新增内容。
 - **Book III, Chapters I–XI**：词语作为观念记号、一般名称、词语不完善/滥用及补救。
 - **Book III, Chapters III and VI**：名义本质、实在本质与种类划分。
 - **Book IV, Chapters I–III**：知识的性质、知识范围和知识等级。
