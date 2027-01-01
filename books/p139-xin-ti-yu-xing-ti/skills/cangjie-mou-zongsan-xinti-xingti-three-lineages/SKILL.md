@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-three-lineages
 description: |
   当你要梳理一个学派、一条传统内部的流派，按人名与师承越分越乱时使用：义理分系——先定一条判别标准（如「本体是否即活动」），再按标准归系，最后才排人物；判据是「一条标准＋三系归属」。适用于思想史写作、学派梳理、课程设计、理论综述。不适用于须按行政隶属与师承谱系登记的事项（按谱系）。英文触发： divide by doctrine, not by person.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 五层模型；3 判准—疏解—分系
+source_chapter: Vol. I, Part I, Ch.1 §4: 宋明儒之分系; Ch.2
+provenance: author_normative_historical_classification_framework
 tags: [mou, lineage, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-zhu-biezi]
 ---
