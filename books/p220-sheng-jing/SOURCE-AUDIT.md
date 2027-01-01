@@ -889,3 +889,14 @@
 - **与《路加福音》10章的关系**：好撒玛利亚人比喻呈现个体遇见受伤者后的即时救助与持续照护链；马太25章列出更广泛的基本需要类别。两者互补，不新增重复卡。
 - **原文与研究核对**：SBLGNT《马太福音》25章 https://www.thekoinebible.com/text/sblgnt/matthew/25.html；Working Preacher关于“最小的弟兄”指涉争论 https://www.workingpreacher.org/commentaries/narrative-lectionary/last-judgment-2/commentary-on-matthew-2531-46-9；古代款待和基本需要研究 https://www.sbl-site.org/wp-content/uploads/2025/01/Arterbury_Entertaining.pdf。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；差异化共同体关怀卡补入基本需要识别维度。
+
+
+### 《诗篇》22篇、88篇对13篇哀歌表达路径的边界复核（2027-01-02）
+
+本轮对读 WLC《诗篇》13、22、88篇，确认 `cangjie-bible-lament-structured-complaint` 不应被解释为固定哀歌模板；不新增Skill。
+
+- **《诗篇》22篇**：长篇申诉中穿插对上帝作为的回忆和多次请求，后段转入会众赞美及向列国宣告；结构比13篇更复杂，转折占有较大篇幅。
+- **《诗篇》88篇**：持续表达痛苦、孤立和质问，结尾停留在黑暗，没有常见的信靠或赞美转折。研究者常将其视为缺少典型转折的哀歌范例。
+- **方法修正**：13篇的“呼告／处境—请求—紧迫理由—信靠”是一个文本样例，不是所有哀歌的必经顺序。使用者可以停留在申诉、疑问和未解决状态，不得强制加入积极结尾。
+- **原文与研究核对**：WLC《诗篇》22篇 https://ebible.org/hebwlc/PSA022.htm；88篇 https://ebible.org/hebwlc/PSA088.htm；Psalm 22结构研究 https://worship.calvin.edu/resources/articles/when-we-feel-forsaken-psalm-22；Psalm 88无转折研究 https://www.scielo.org.za/scielo.php?pid=S1010-99192014000100010&script=sci_arttext；Anja Marschall, “Local and Social Assignment to the Deceased in Psalm 88” https://www.degruyterbrill.com/document/doi/10.1515/zaw-2024-2006/pdf。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；哀歌卡强化非固定模板与不强制积极结尾的边界。
