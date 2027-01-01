@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「虚无主义诊断与自然伦理」判为论证主线的落点（项目分析框架）。
+第九篇以诺斯替主义、存在主义与虚无主义为题展开思想比较；本卡的“本体论账目诊断”是项目迁移，不是原著方法。
 
 ## A2 — 触发场景
 
