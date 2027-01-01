@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-probability-opinion
 description: |
   当结论达不到确定知识，却仍需要作出判断时使用。依据洛克第四卷第十四至十八章：区分知识与判断，分析概率依据、证言、经验和类比，并按证据强弱调节同意程度。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book IV, Chapters XIV–XVIII"
 source_edition: "1700 fourth edition"
 provenance: author-method
