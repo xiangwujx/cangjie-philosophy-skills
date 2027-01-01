@@ -617,3 +617,14 @@
 - **边界**：该段是角色化伦理劝勉，不是完整税制、军纪或现代行政执法规范；不得将古代税吏和士兵的情境直接等同现代职业制度。
 - **原文与研究核对**：SBLGNT《路加福音》3:10–14 https://www.biblegateway.com/passage/?search=Luke+3%3A10-14&version=NRSVUE%3BNIV；NET Bible词义说明 https://classic.net.bible.org/passage.php/xml/passage.php?passage=Luk+3%3A10-14；士兵与税吏在古代社会中的角色研究 https://tuhat.helsinki.fi/ws/portalfiles/portal/123555394/Soldiers_Leuven_Huttunen.pdf。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；日常经济保障卡增加了有余者分享、征收者限权和掌权者反敲诈的角色化比较维度。
+
+
+### 《申命记》16:18–20裁判者公正与反贿赂原则的交叉核对（2027-01-02）
+
+本轮核对 WLC《申命记》16:18–20，将其作为 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：16:18要求在各城设立审判者和官员；16:19禁止扭曲司法、偏袒和收受贿赂，指出贿赂会蒙蔽判断并扭曲正直者的陈述；16:20强调追求公义。
+- **方法补充**：在案件证据程序之外，增加裁判者任命授权、利益冲突、偏袒、贿赂、外部施压和证言扭曲的审查。
+- **与《申命记》17章的区别**：16:18–20侧重司法公正原则和裁判者行为边界；17:2–13侧重严重案件调查、多证人门槛和疑难案件上送。两者互补，不合并为一个无差别程序。
+- **原文与研究核对**：WLC／NET《申命记》16:18–20 https://classic.net.bible.org/passage.php/passage.php?passage=Deu+16%3A18-20；相关学术研究“By everyone and for everyone: The principles underlying justice in Deuteronomy 16:18–20” https://scielo.org.za/scielo.php?pid=S2305-08532021000300001&script=sci_arttext；《申命记》司法行政结构研究 https://api.pageplace.de/preview/DT0400.9783161528255_A27131208/preview-9783161528255_A27131208.pdf。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；司法证据卡补入裁判者独立性与反贿赂检查。
