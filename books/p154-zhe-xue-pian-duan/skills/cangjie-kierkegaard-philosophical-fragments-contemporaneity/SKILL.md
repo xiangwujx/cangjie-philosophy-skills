@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-contemporaneity
 description: |
-  当你研究历史人物、先进典型或过往事件，只站在后人位置评价，抓不住当时的处境时使用：同时性还原——还原当事人当时知道什么、不知道什么；判据是「一份当时信息清单＋一条据此改评」。适用于典型宣传、历史研究、事故复盘、传记写作。不适用于须依现行标准评价历史行为的正式结论（按标准）。英文触发： stand in their moment.
+  当讨论《哲学片段》第四章时，需要区分“历史上亲眼见过”与“信仰意义上的同时性”时使用。判据是“即时历史接触的限度＋信仰关系中的同时性”。不用于一般历史人物评价或历史情境还原。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 第四章；一 1.1
-tags: [kierkegaard, history, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-second-hand-follower, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-indirect-communication]
----
+source_chapter: "第四章《同时代门徒的处境》；第五章"
+provenance: author-concept
+tags: [kierkegaard, contemporaneity, faith, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-second-hand-follower, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
 
-# 「同时」：跟当事人站在同一刻
+# 同时性：历史上的同时，不等于信仰中的同时
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列第四章为「与主同时的信徒的处境」：同时性不是时间上的同代，而是与事件本身的直接关系（第四章；一 1.1）。
+第四章讨论“同时代门徒的处境”。直接与基督同处一个历史时段，只能提供历史接触和观察的机会，不能自动使人成为门徒；在本书的基督教假设中，真正的同时性取决于个体是否在信仰中与那位教师建立关系。第五章进一步说明，后世门徒也不因时间距离而在本质上处于次等位置。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分日历时间上的同时、历史知识上的接近与信仰关系中的同时性。
 
-先弄清他当时知道什么。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「同时性」判为三个枢纽概念之一（一 1.1）。
+第四章区分直接同时者与非同时者的外在处境，并指出直接同时性只是“契机”；第五章讨论后世门徒如何在本质上与第一代门徒相同。
 
 ## A2 — 触发场景
 
-用今天的资讯量评价当年的决定。
+把亲眼见过某一事件、离事件更近或拥有更多历史资料，直接等同于拥有更深的信仰关系。
 
-## E — 可执行步骤
+## E — 阅读与分析步骤
 
-1. 选一个历史决定
-2. 列当时可获得的信息（五项）
-3. 列当时不可能知道的
-4. 按当时信息重推一遍
-5. 写一句改评
-6. 注明评价所据位置
+1. 标出文本中“同时者”指哪一种时间关系。
+2. 区分历史目击、历史知识与信仰关系。
+3. 检查直接同时性在论证中只是契机还是决定条件。
+4. 对照第四章与第五章的论证。
+5. 说明时间距离为何不构成信仰资格的等级。
+6. 保留其基督教神学前提，不将其改写为一般历史方法。
 
-**预期产出**：决定、五信息、不可知、重推、改评、位置。
-
-**判停条件**：须依现行标准评价历史行为的正式结论，按标准。
+**预期产出**：三种“同时性”区分、章节对照和神学前提说明。
 
 ## B — 边界
 
-还原不等于免责：解析只论处境；故本卡要求同时保留今日评价（第四章）。
+- 这里的同时性是关于基督事件与信仰的神学概念，不是一般历史学的“站回当时处境”方法。
+- 不得推导出历史事实、见证和文献考证毫无价值；作者讨论的是它们不能替代信仰。
+- 不得把“历史上的同时者”当成天然更有信仰优势。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第四章、一 的转述。
-- 须一份当时信息清单。
-- 须一条据此改评。
+*Philosophiske Smuler*, chap. IV, “Den samtidige Discipels Forhold”; chap. V, “Discipelen paa anden Haand”。SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-second-hand-follower`
-- `cangjie-kierkegaard-philosophical-fragments-the-moment`
-- `cangjie-kierkegaard-philosophical-fragments-indirect-communication`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
