@@ -1,22 +1,45 @@
-# 约翰·洛克《人类理解论》 · Skill 索引
+# 约翰·洛克《人类理解论》· Skill 索引
 
-- 源稿：`约翰·洛克《人类理解论》LY.md`
-- 卡片数：15
+- 原著：*An Essay Concerning Humane Understanding*
+- 作者：John Locke
+- 本轮主要底本：1700年第四版（洛克生前最后出版版）
+- 版本对照：1690年初版、1694年第二版、1695年第三版
+- 卡片数：13（11项作者方法/思想资源＋2项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者方法与思想资源（11项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-locke-essay-concerning-human-understanding-no-innate-ideas` | 先别假定「天生就知道」 | 当一个说法靠「人人都懂」「这是常识」支撑，却拿不出它从何而来时使用：来源追问——查这个观念是人何时、从哪里得到的；判据是 |
-| 2 | `cangjie-locke-essay-concerning-human-understanding-experience-two-sources` | 观念只有两个来路：感觉与反省 | 当你要核实一个判断的根据，发现它既非观察也非自省、只是转述时使用：双源核查——把观念归到感觉（外部）或反省（内部）两源； |
-| 3 | `cangjie-locke-essay-concerning-human-understanding-simple-complex` | 简单的拼成复杂的，别倒过来 | 当你分析一个问题，把复合概念当成不可再分的整体来争，越争越乱时使用：拆解次序——先把复合观念拆成简单观念，再看如何组合； |
-| 4 | `cangjie-locke-essay-concerning-human-understanding-primary-secondary` | 东西的属性，有两种不一样 | 当一场争论把「客观上就是这样」与「我们感受到这样」混为一谈时使用：性质分辨——把对象自身的性质与依赖感知的性质分开；判据 |
-| 5 | `cangjie-locke-essay-concerning-human-understanding-substance-unknown` | 「它到底是什么」，可能答不上来 | 当有人追问一件事的终极本质，你被逼着给一个确定答案时使用：界限承认——区分「我们知道的属性」与「支撑属性的东西」；判据是 |
-| 6 | `cangjie-locke-essay-concerning-human-understanding-nominal-real-essence` | 分类靠的是「名义本质」 | 当一场分类争论（什么算贫困户、什么算非遗）僵持不下，双方都以为是「按事物本身」在分时使用：分类还原——指出分类依据的是我 |
-| 7 | `cangjie-locke-essay-concerning-human-understanding-words-and-ideas` | 词是观念的记号，别拿词当物 | 当一场争论其实是词语之争（同一个词各指不同事），却当成事实之争时使用：词语体检——查双方用的词是否指同一观念；判据是「一 |
-| 8 | `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge` | 知道自己的灯照多远 | 当你被要求对一个超出掌握范围的问题下结论时使用：界限声明——划出可知区与不可知区，只在可知区下判断；判据是「一条可知边界 |
-| 9 | `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge` | 知识分三等：直观、论证、感觉 | 当一项结论的确定度被含糊对待（都说「确定」，其实程度不同）时使用：等级标注——按直观／推理／感知三级标定确定度；判据是「 |
-| 10 | `cangjie-locke-essay-concerning-human-understanding-probability-opinion` | 够不上知识，就叫「意见」 | 当你要在一个无法确证的问题上表态，又怕日后被当成定论追责时使用：意见标注——把结论降格为意见并写明依据与概率；判据是「一 |
-| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 习惯把两个观念绑在一起 | 当某人坚持一个毫无根据的联想（一看到某类人就想到某结果），说不通却改不掉时使用：联结溯源——找出这个联结最初是怎么被建立 |
-| 12 | `cangjie-locke-essay-concerning-human-understanding-education-habit` | 教育管的不是记问，是习惯 | 当一场培训或教育投入很大，效果只体现在考试分数上时使用：习惯落点——把目标从「知道了」改成「形成了哪个习惯」；判据是「一 |
-| 13 | `cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate` | 两篇解析打架，别自己裁 | 当你手上有两份材料对同一件事说法不一，需要出结论时使用：交叉核校——并列两说、标明分歧、标出可核项，而不擅自裁断；判据是 |
-| 14 | `cangjie-locke-essay-concerning-human-understanding-version-note` | 1690 还是 1689，得写清 | 当你引用一部版本情况复杂的经典，被追问「哪一版、哪一年」时使用：版本说明——标署名年与实际问世年、译本与学术版；判据是「 |
-| 15 | `cangjie-locke-essay-concerning-human-understanding-no-text-no-quote-locke` | 没通读全书，就把话说小 | 当你只能凭二手材料写作，却担心被当成通读全书的权威时使用：限度声明——明示未获全文、材料范围与不擅裁断的立场；判据是「一 |
+| 1 | `cangjie-locke-essay-concerning-human-understanding-no-innate-ideas` | 不把普遍赞同当作天赋证据 | Book I, II–IV |
+| 2 | `cangjie-locke-essay-concerning-human-understanding-experience-two-sources` | 从感觉与反省追溯观念来源 | Book II, I–II |
+| 3 | `cangjie-locke-essay-concerning-human-understanding-simple-complex` | 从简单观念分析复杂观念 | Book II, II, XII |
+| 4 | `cangjie-locke-essay-concerning-human-understanding-primary-secondary` | 区分对象的原初性质与感知效力 | Book II, VIII |
+| 5 | `cangjie-locke-essay-concerning-human-understanding-substance-unknown` | 承认实体观念的认识限度 | Book II, XXIII |
+| 6 | `cangjie-locke-essay-concerning-human-understanding-nominal-real-essence` | 区分名义本质与实在本质 | Book III, III, VI |
+| 7 | `cangjie-locke-essay-concerning-human-understanding-words-and-ideas` | 以观念定词义并检查语言滥用 | Book III, I–XI |
+| 8 | `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge` | 先查理解力的范围再展开问题 | Book I, I; Book IV, I–III |
+| 9 | `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge` | 区分直观、论证与感官知识 | Book IV, II |
+| 10 | `cangjie-locke-essay-concerning-human-understanding-probability-opinion` | 把知识、判断与或然性分开 | Book IV, XIV–XVIII |
+| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 识别观念联结的自然与习惯来源 | Book II, XXXIII（1700新增） |
+
+## 项目级工具（2项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 12 | `cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate` | 原文、解析稿与版本材料交叉核校 | 来源归属与证据范围 |
+| 13 | `cangjie-locke-essay-concerning-human-understanding-version-note` | 《人类理解论》版本核验与引文管理 | 版次与增补控制 |
+
+## 使用纪律
+
+1. 本轮以1700年第四版为主要底本；引用时须写明卷、章、节及版次。
+2. 1689年12月实际发行，标题页标注1690年；两种年份说法须解释清楚。
+3. 1694年第二版增加身份与差异章节；1700年第四版新增“观念的联结”和“狂热”两章。
+4. “观念的联结”不得归入1690年初版。
+5. 《教育漫话》的教育习惯论不得冒充《人类理解论》原著方法。
+6. 简单观念来自感觉与反省；复杂观念由心灵组合、比较和抽象，不得把心灵说成完全被动。
+7. 名义本质与实在本质的关系须区分实体和混合样式。
+8. 知识、判断和概率须分层，不把洛克的概率理论改写成现代数值概率。
+9. 作者方法资源与项目级版本、来源审计工具必须分开。
+
+- 原著获取、版本与文本范围：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 原著对照与来源归属审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
