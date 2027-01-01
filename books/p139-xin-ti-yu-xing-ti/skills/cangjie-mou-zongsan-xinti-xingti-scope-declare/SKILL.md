@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-scope-declare
 description: |
   当你依据二手文献、目录、选介写一份解析或讲义时使用：限度声明——写明据哪些材料、哪些为转引、哪些待核实；判据是「三层材料＋一处待核标注」。适用于读书报告、培训讲义、文献综述、审稿。不适用于须以原典为准的考据研究（按原典）。英文触发： declare what you actually read.
 source_book: 牟宗三《心体与性体》
-source_chapter: 合规声明；0 基本原则
+source_chapter: Project-level scope and transfer boundary; no direct author method in this book
+provenance: project_level_scope_declaration_protocol
 tags: [mou, scholarship, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-wenxian-guishu, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
 ---
