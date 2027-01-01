@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-history-lecture-text-caution
 description: |
   当你要引用一部由讲稿、笔记、录音整理成的书（或引用领导讲话整理稿）时使用：三层交代——谁讲的、谁整理的、据哪个版本；判据是「三层交代＋一处异文提示」。适用于学术写作、理论学习、培训教材、档案引用。不适用于须以正式发布文本为准的场合（按正式文本）。英文触发： whose notes, which edition?
 source_book: 格奥尔格·黑格尔《历史哲学》
-source_chapter: 质控说明 版本；阅读指引
+source_chapter: Editorial history of the posthumous lecture text; not a Hegel-authored chapter
+provenance: project_level_textual_criticism_tool_based_on_editorial_history
 tags: [hegel, textual-criticism, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-four-kingdoms-periodization, cangjie-hegel-philosophy-of-history-reason-rules-history, cangjie-hegel-philosophy-of-history-eurocentrism-audit]
 ---
@@ -12,17 +13,17 @@ related_skills: [cangjie-hegel-philosophy-of-history-four-kingdoms-periodization
 
 ## R — 原文 / 原著方法论资源
 
-本书非黑格尔生前亲手出版：1822 年起讲授，后由学生与友人据原稿及听讲笔记整理，1837 年初版、1840 年由其子重订；中译有王造时译本与商务 2015 年《历史哲学讲演录》新译，书名与页码均不通用（质控说明 版本与译本信息）。
+本书不是黑格尔生前亲自定稿出版的专著。其柏林课程从1822/23至1830/31先后讲授五次；1837年Eduard Gans编出初版，1840年Karl Hegel修订扩充。两版均综合不同年份的手稿与学生笔记。2015年中文《世界史哲学讲演录1822—1823》则依据第一次课程的学生笔记，不能与1840综合本混用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-整理本的力量和软肋，都在「整理」二字。
+讲演整理本既保存了课堂思想，也包含编者对手稿和学生笔记的选择、编排与整合。
 
 ## A1 — 原著中的应用
 
-解析稿把「引用须注明所据版本」判为本书第一要务，并列出两种通行中译的差异（质控说明）。
+引用这类讲演文本时，必须同时注明讲授者、记录/编订者、文本版本和译者。版本交代是本项目的文献学规范，不是黑格尔本人提出的哲学方法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-history-four-kingdoms-periodization
 
 ## B — 边界
 
-整理本仍有价值：解析稿只要求交代；故本卡不否定其可用（质控说明）。
+不同整理本都具有研究价值，但不能把编者整合文本不加说明地称作黑格尔亲笔定稿；Sibree英译与王造时中译的版次谱系也须注明。
 
 ### 使用纪律
 
