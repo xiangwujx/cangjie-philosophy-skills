@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique
 description: |
   当有人以「我亲眼所见」「现场就是这样」为最终依据、拒绝进一步分析时使用：直接性检验——追问这个「看见」里已经带进了哪些概念（时间、位置、类别、因果）；判据是「一处所见＋三个已带进的概念」。适用于调研、证词评估、事故复盘、教学。不适用于须依现场记录与物证认定的调查（按法定）。英文触发： the sensed particular is not yet knowledge.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明 第一章标题；第四章 转折点
+source_chapter: A.I Consciousness: Sense-Certainty
+provenance: hegel_textual_analysis_plus_project_level_observation_check
 tags: [hegel, perception, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangjie-hegel-phenomenology-of-spirit-experience-of-consciousness, cangjie-hegel-phenomenology-of-spirit-inverted-world]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿把第一章标题的两种译法并列列出，并指出黑格尔自认第四章为全书转折点（质控说明）。
+在感性确定性中，意识试图把“这一个”“此时”“此地”把握为纯粹个别；但一旦说出或指认，它们就表现为可重复的普遍表达。原著论证的重点是直接性自身的失败，不是简单否定感官证据。
 
 ## A2 — 触发场景
 
