@@ -16,6 +16,8 @@ related_skills: [cangjie-li-deshun-axiology-relational-thinking, cangjie-li-desh
 
 作者2012年《价值论研究的几个疑点辨析》进一步以“关系—实践”思维分析价值问题，并将现实的人作为价值主体。两篇作者本人材料共同支持本Skill的方法方向，但不能据此声称已核验2013年版第九章正文。
 
+授权英译本第三篇“History and Value”（pp.257–291）的作者章节摘要进一步说明，可以从价值论视角重新考察生活实践的历史及历史观本身。这使本方法的对象不仅是把价值判断放回历史语境，也包括反过来检视历史叙述和历史观所采用的价值前提。该摘要较简短，不能据此推演整章论证细节。
+
 ## I — 方法论骨架
 
 从抽象价值判断回到具体历史主体及其生活实践：主体处于什么历史条件、参与何种实践、与哪些主体形成何种关系，这些关系如何产生并改变价值现象。
@@ -52,6 +54,7 @@ related_skills: [cangjie-li-deshun-axiology-relational-thinking, cangjie-li-desh
 
 1. 李德顺：《关于我们的价值哲学研究》，《吉首大学学报（社会科学版）》2006年第27卷第2期，第1—5页。当前核验依据为期刊官网正式摘要；全文尚未取得。论文页面：https://skxb.jsu.edu.cn/CN/abstract/abstract1392.shtml
 2. 李德顺：《价值论研究的几个疑点辨析》，《吉首大学学报（社会科学版）》2012年第33卷第5期，第1—10页。作者本人全文PDF：https://skxb.jsu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=2212
-3. 李德顺《价值论：一种主体性的研究》第3版第九章：仅有目录定位，中文正文尚未取得；本卡不得标记为该章原文已核验。
+3. Deshun Li, “History and Value,” in *Value Theory: A Research into Subjectivity*, Springer, 2014, pp.257–291, DOI: https://doi.org/10.1007/978-3-642-25617-2_10。作者章节摘要：https://www.researchgate.net/publication/300426484_History_and_Value 。摘要提出从价值论视角重新考察生活实践的历史及历史观；仅核读摘要，未取得完整章节。
+4. 李德顺《价值论：一种主体性的研究》第3版第九章：中文正文尚未取得；本卡不得标记为该章原文已核验。
 
 蒸馏日期：2027-01-01。
