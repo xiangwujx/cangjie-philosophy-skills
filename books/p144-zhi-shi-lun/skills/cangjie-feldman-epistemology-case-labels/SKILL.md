@@ -11,7 +11,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 # 书中案例、现实案例、假设案例，别混
 
-## R — 原文 / 原著方法论资源
+## R — 项目方法来源（非作者方法）
 
 把书中哲学案例、现实案例和假设案例分别标注，是本项目的证据写作规范，不是Feldman在《知识论》中提出的三类方法。其目的在于防止把思想实验或假设情形误写成现实发生。
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明 的转述。
+- R段依据项目级证据写作/议事协议作中文概括，不是Feldman原文方法。
 - 须三类分明。
 - 须一处纠正。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feld
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级证据写作/议事协议；非Feldman原著步骤。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·费尔德曼《知识论》（解析稿：理查德·费尔德曼《知识论》SY.md）
+- **底本**：Richard Feldman, Epistemology, Prentice Hall, 2003, ISBN 0-13-341645-3；本卡为项目级工具，原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
