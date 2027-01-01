@@ -1025,3 +1025,27 @@ Cross同时说明，中世纪通常把aevum视为天使持续时间的度量，�
 来源：
 - Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” in Tobias Hoffmann (ed.), *A Companion to Angels in Medieval Philosophy* (Leiden and Boston: Brill, 2012), pp.117–147，尤其关于奥卡姆的引文及注76–77。
 - William of Ockham, *Reportatio* II, q.11, ed. Gedeon Gál and Rega Wood, *Opera Theologica* V (1981), pp.232–250；Cross所引定位为pp.234、236。
+
+
+## 64. OTh V Reportatio II, q.9：1495年里昂版文本新线索（主题已初步识别，批判版映射待核）
+
+本轮在比斯开地区图书馆公开的1495年里昂版 *Quaestiones et decisiones in quattuor libros Sententiarum* 数字文本中，定位到标为 *Questio IX* 的段落。其题旨可读为：主体与其所接受形式之间的关系，是否即使在没有运动时仍能持续（*Respectu subiecti receptui ad formam receptam permanere etiam si nullus motus sit*）。该段与Boehner讨论手稿H在II, q.9所省略的文字相呼应；起句与Boehner所引缺文“*Quia omnis respectus subiecti potest manere*”相合。因此它是q.9文本的重要候选见证，较此前仅有异文记录前进了一步。
+
+OCR可辨识的论证轮廓包括：
+
+1. 区分主体与形式、形式与施动者，以及形式与先前认识之间的关系；并非所有关系都具有同等的实在地位。
+2. 讨论变化（*mutatio*）与运动（*motus*）是否在持存事物之外增加一个新的绝对实体或关系实体。
+3. 论证倾向于认为，变化与运动不必是超出持存事物的另一项正面实体；运动可从形式的连续/相继获得、主体与施动者之间的关系，以及先后否定等方面说明。
+4. 以形式的部分可无限分割及连续获得为背景，讨论运动过程中先后部分及相关关系是否能够在运动结束后继续存在。
+
+方法候选：与现有relation-ontology-audit Skill直接相关。分析过程或运动时，分别列出持存主体、被获得的形式、施动者、各关系项及先后结构；再检验是否有必要额外设定一个独立的“运动实体”或“变化实体”。同时必须区分关系事实是否成立、关系是否为真实关系，以及是否需要一个区别于关系项的额外实体。现阶段只列为并入既有关系/过程本体审查方法的候选，不新增Skill。
+
+证据边界：
+- 1495年里昂版扫描件的馆藏记录确认书目身份，但该馆藏副本本身不完整，且本轮只能读取OCR文本，网页端未能成功显示对应扫描页；OCR中存在大量缩写展开和识别错误。
+- Boehner关于II, q.9手稿H缺文的记载，与该旧版q.9的起句相互印证；但仍须核对该段在1981年OTh V批判版中的具体页码、问次边界及异文。
+- 因此可以初步识别q.9的论题和方法方向，但不能宣称完成拉丁原文校勘或逐问审计，也不能把OCR中每个细节直接归为奥卡姆的准确表述。
+
+来源：
+- Bilbao/Bizkaia图书馆馆藏数字本：Guillelmus de Ockham, *Quaestiones et decisiones in quattuor libros Sententiarum. Centilogium theologicum* (Lugduni: Johannes Trechsel, 10 November 1495)，馆藏号R-6268；数字文本中 *Questio IX*，尤其开头及论证段。
+- Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), 关于II, q.9手稿H缺文及手稿M补入异议摘要的讨论。
+- 数字文本入口：https://liburutegibiltegi.bizkaia.eus/bitstream/handle/20.500.11938/69032/b10776801.pdf?isAllowed=y&sequence=1
