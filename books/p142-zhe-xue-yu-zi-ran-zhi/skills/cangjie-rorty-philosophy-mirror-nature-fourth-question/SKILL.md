@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-fourth-question
 description: |
   当你成功拆掉一个旧框架、旧标准后，团队陷入「什么都行」的失序时使用：拆后补规——在拆的同时说明新的约束来自哪里（习惯、共同体、程序）；判据是「一项新约束＋一处来源」。适用于机构改革、标准重订、评审改制、教学改革。不适用于须依法保留的强制性规范（按法定）。英文触发： after demolition, where do norms come from?
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 前言 应用；第一节 1.4 批判
+source_chapter: Ch.7 From Epistemology to Hermeneutics; Ch.8 Philosophy without Mirrors; project-level normativity question
+provenance: project_level_normative_gap_audit
 tags: [rorty, critique, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions, cangjie-rorty-philosophy-mirror-nature-conversation-not-court, cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ## R — 原文 / 原著方法论资源
 
-解析指出本书最常被攻击的缺口：殡葬之后规范何以存——「保持会话」的对话伦理从何处获得约束力（前言 应用；1.4 批判）。
+Rorty主张放弃认识论作为终极裁判的角色，并转向解释学和持续对话；“拆除基础之后规范从何而来”是对其立场提出的项目级批判问题，不是Rorty自己给出的结论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ## A1 — 原著中的应用
 
-解析稿把「规范性的缺口」列为本书四大软肋之首（1.4 批判）。
+第7—8章提供了对话、解释学和教化哲学的方向，但这些资源是否足以支持公共规范，仍是可争论的问题。本卡用于审计，不把批评预先当成定论。
 
 ## A2 — 触发场景
 
