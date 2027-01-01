@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-knight-of-faith
 description: |
-  当你已经做好「最坏打算、什么都不要了」的心理准备，却停在那儿不再行动时使用：两步核查——先看是否真弃绝，再看有没有「因荒谬而重新拿回」的一步；判据是「一次弃绝＋一个再行动」。适用于创业与转岗、重病陪护、项目止损后再启、感情与家庭。不适用于须依医学方案持续治疗的临床情境（按医疗）。英文触发： renounce, then receive again.
+  当分析“无限弃绝骑士”与“信仰骑士”的差别时使用：辨认弃绝、有限生活和信仰之间的悖论关系。判据是“弃绝运动＋重新获得有限者的信仰关系”。不将其转化为现实项目的止损后再启动技巧。
 source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 问题三；骑士与骑士
-tags: [kierkegaard, decision, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
----
+source_chapter: "《亚伯拉罕颂》；问题三"
+provenance: author-concept
+tags: [kierkegaard, knight-of-faith, resignation, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense, cangjie-kierkegaard-fear-and-trembling-single-individual]
 
-# 无限弃绝之后，还要再走一步
+# 无限弃绝骑士与信仰骑士
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析区分「无限弃绝骑士」与「信仰骑士」：前者已放弃一切仍保留痛苦，后者在弃绝之后再凭荒谬重新获得（问题三）。
+《亚伯拉罕颂》及问题三区分无限弃绝与信仰。无限弃绝骑士通过放弃有限之物表达无限关系；信仰骑士则在弃绝之后，凭信仰“因荒谬”重新获得有限生活。二者不能被简化为“先放弃，再努力拿回来”的心理技巧。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分无限弃绝的运动与信仰对有限者的重新关系，保留二者之间的悖论。
 
-放下之后，还要再伸手。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把两类骑士之差判为问题三的关键（问题三）。
+作者以骑士形象区分无限弃绝骑士和信仰骑士，并以亚伯拉罕作为信仰骑士的典型；信仰并非单纯的悲壮牺牲。
 
 ## A2 — 触发场景
 
-「我早就看开了」——然后什么都不做。
+读者把信仰骑士理解为意志坚强、敢于冒险或“放下后再拿回来”的成功学人物。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下你已弃绝的那件事
-2. 查弃绝是否彻底（三条）
-3. 查是否仍在反复诉苦
-4. 定一个「再行动」的小步骤
-5. 做一次
-6. 记录心态与结果
+1. 说明无限弃绝骑士放弃有限者的方式。
+2. 说明其无限关系如何维持。
+3. 说明信仰骑士与无限弃绝骑士的不同。
+4. 分析“因荒谬重新获得有限者”在文本中的含义。
+5. 回到亚伯拉罕案例检验这一差异。
+6. 标明这一论证依赖的信仰前提。
 
-**预期产出**：事、三查、诉苦、小步、行动、记录。
-
-**判停条件**：须依医学方案持续治疗的临床情境，按医疗。
+**预期产出**：两种骑士对照、弃绝运动、有限者关系和信仰前提。
 
 ## B — 边界
 
-再获得不等于强求：解析以「荒谬」为条件；故本卡要求小步试而非孤注（问题三）。
+- 信仰骑士不是现实中的冒险家、企业家或情绪韧性典型。
+- “因荒谬”不能成为不计后果、拒绝证据或伤害他人的借口。
+- 本卡是宗教哲学概念辨析，不是项目管理步骤。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 问题三 的转述。
-- 须一次弃绝。
-- 须一个再行动。
+*Frygt og Bæven* (1843), “Lovtale over Abraham”及Problema III；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics`
-- `cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense`
-- `cangjie-kierkegaard-fear-and-trembling-silence-of-faith`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
