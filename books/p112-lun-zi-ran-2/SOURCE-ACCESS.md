@@ -156,3 +156,10 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - Commons文件页仍是原始扫描文件元数据的主要依据：PDF、110个扫描影像页、4.22 MB；扫描来源为Internet Archive / California Digital Library馆藏。
 - 本次再次通过网页访问器直接打开Internet Archive PDF下载URL，工具返回不可访问；该结果只说明当前网页访问通道无法读取该PDF，不代表馆藏文件失效。
 - 现有可执行路径仍是由用户浏览器打开SOURCE-ACCESS.md所列Internet Archive或Commons直链，保存文件到`D:\\Users\\原著\\Nature_1836_Emerson.pdf`。本次没有产生本地文件，不改变P112待结案状态。
+
+
+## 13. 2027-01-01补充：可在线逐页阅读的完整扫描副本
+
+- 新发现的在线阅读入口：https://sourcelibrary.org/book/nature-ralph-waldo-emerson。页面将该书标为1836年Boston: James Munroe and Company版，说明馆藏来源为University of California Libraries、扫描来自Internet Archive，提供110页扫描图像及约85% OCR文本。
+- 该入口可用于在线逐页复核原版页面，作为Internet Archive直链暂时无法由当前访问通道读取时的辅助阅读来源。其OCR属于检索和阅读辅助，涉及关键措辞仍应以扫描页为准。
+- 本次仅确认在线页面与扫描页数信息；未下载PDF，未保存至用户Windows目录。因此本地原始PDF待办及P112未结案状态不变。
