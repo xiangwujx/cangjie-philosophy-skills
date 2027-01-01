@@ -9,10 +9,10 @@
 | # | Skill | 名称 | 来源定位与身份 |
 |---|---|---|---|
 | 1 | `cangjie-emerson-nature-original-relation` | 从继承他人的判断转向与对象建立原创关系 | Introduction p.5作者主张；写作步骤是项目迁移 |
-| 2 | `cangjie-emerson-nature-use-then-transcend` | 先识别自然的物用，再看它的其他价值 | Chapter II与V作者价值框架；评估清单是项目迁移 |
+| 2 | `cangjie-emerson-nature-use-then-transcend` | 物质用途只是自然价值的一层 | Chapter II物用的媒介性与Chapter V自然教育功能；多维评估清单是项目迁移 |
 | 3 | `cangjie-emerson-nature-beauty-three` | 从形式之美、德性之美到智性与艺术之美 | Chapter III明确三重面向；评价表是项目迁移 |
 | 4 | `cangjie-emerson-nature-natural-symbolic-correspondence` | 从自然事实中理解精神象征与表达关系 | Chapter IV作者象征框架；对应表是项目迁移 |
-| 5 | `cangjie-emerson-nature-train-by-field` | 让自然经验训练理解力与意志 | Chapter V作者论证；现场教学流程是项目迁移 |
+| 5 | `cangjie-emerson-nature-train-by-field` | 让自然经验训练理解力与理性 | Chapter V关于自然训练理解力与理性的作者论证；现场教学流程是项目迁移 |
 | 6 | `cangjie-emerson-nature-idealism-as-gymnastics` | 把唯心论作为初步假设，再检验它的解释限度 | Chapter VI–VII作者哲学论证；分析流程是项目迁移 |
 | 7 | `cangjie-emerson-nature-transparent-eyeball` | 暂时松开自我中心，体验人与自然的关联 | Chapter I作者精神经验；体验流程是项目设计 |
 | 8 | `cangjie-emerson-nature-adult-blindness` | 重新看见熟悉的自然 | Chapter I作者观察；知觉复位流程是项目迁移 |
