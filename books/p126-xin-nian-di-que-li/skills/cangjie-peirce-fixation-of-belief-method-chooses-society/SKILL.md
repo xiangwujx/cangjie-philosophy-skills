@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-method-chooses-society
 description: |
-  当你要设计一套让组织「形成共识」的机制时使用：反向看方法的社会后果——靠压制（固执）、靠权威、靠辩论（先验）、靠外部证据（科学），各会造出不同的组织气候；判据是「方法→气候对照＋一次选择」。适用于制度建设、决策机制、班子文化、学校与家庭规则。不适用于须依上级统一规定的机制（按统一）。英文触发： each method builds its own community.
+  当你设计组织共识机制时使用：比较固执、权威、先验与科学方法可能形成的不同组织气候。此“方法塑造社会”的映射是项目级综合，不是Peirce原文命名的定理。英文触发： each method builds its own community.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 项目级综合；依据初刊 §V（CP 5.377–5.384辅助定位）
 tags: [peirce, institution, cangjie]
