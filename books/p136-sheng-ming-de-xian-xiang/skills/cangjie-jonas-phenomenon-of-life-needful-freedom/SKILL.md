@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「被需要的自由」判为本书原创核心概念之一（项目分析框架；2）。
+约纳斯在第三、第四篇论述生命自由与生存需要、运动与感知的关系；“被需要的自由”是本项目对相关概念的中文提炼，须按原文语境解释。
 
 ## A2 — 触发场景
 
