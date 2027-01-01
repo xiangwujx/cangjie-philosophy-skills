@@ -2,7 +2,7 @@
 name: cangjie-kim-mind-multiple-realization
 description: 当同一心理状态可由不同物理结构实现时使用；检查多重实现对类型同一论、功能主义和因果自主性的实际影响。
 source_book: Jaegwon Kim, Philosophy of Mind (2011)
-source_chapter: Chapters 4–6, Mind as a Computing Machine; Mind as a Causal System; Mental Causation
+source_chapter: Chapter 5, Mind as a Computing Machine; compare Chapters 6–7
 source_edition: 3rd edition, Westview Press, 2011
 provenance: author-argument
 tags: [kim, multiple-realization, functionalism, reduction]
