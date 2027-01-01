@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctiones XVII qq.1–3, XLI q.1, XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctiones XVII qq.1–3, XLI q.1, XLI q.un., XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -137,6 +137,27 @@ Lyon 1495的d.17 qq.1–3讨论：受造仁爱/爱德（charitas）是否必须�
 **边界：**该方法来自神学恩宠与功德问题。可迁移的是区分事实秩序、绝对可能性、主体习性与行为责任；不能把“神圣接纳”直接等同于现代组织奖惩、法律责任或心理动机。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.17 qq.1–3, resources *wo8uy7-d1e1021*, *wo8uy7-d1e1033*, *wo8uy7-d1e1045*, Lyon 1495, pp.186v–190v。转录状态draft，尚未与OTh III逐行映射。
+
+## 补充：区分预备恩宠的行为、功德与最终坚持（Ordinatio I, d.41 q. unica，OTh IV批判版）
+
+OTh IV d.41 q.un.讨论受造者是否能通过善行准备自己接受恩宠，以及恩宠是否因人的功德而成为上帝必须给予的报酬。John Kilcullen对该问的定位与概括指出，奥卡姆允许人在没有恩宠状态时先做某些善行，作为接受恩宠的准备；这些行为在某种意义上可以成为上帝赐予恩宠的理由，但它们并不赚得（earn）恩宠。上帝若不赐予恩宠，也不因此构成不公，因为上帝不是任何受造者的债务人。
+
+Kilcullen还指出，奥卡姆认为在大多数情形下，预定的理由是上帝预见某人在死亡时将处于爱德状态；但也存在特殊恩宠，例如圣母所受的特殊恩宠，使她不致失去爱德。由此必须区分：
+- **准备行为**：使接受恩宠成为适当或有序的准备，但不产生对恩宠的权利；
+- **功德行为**：在特定恩宠与神圣接纳秩序中具有功德；
+- **恩宠本身**：由上帝自由赐予，不是上帝偿还受造者债务；
+- **最终坚持**：在多数情形中与被预见的死亡时爱德状态相关，但也有特殊恩宠例外。
+
+**执行步骤：**
+1. 判断行为是为接受恩宠作准备，还是已经在恩宠状态中作出的功德行为。
+2. 检查行为是否只构成适当的准备理由，还是被主张为足以赚得恩宠的功德；两者不可混同。
+3. 区分“上帝赐予恩宠有某种理由”与“上帝因债务而必须赐予恩宠”；前者不推出后者。
+4. 讨论预定时，区分一般秩序中的预见性理由与特殊恩宠的例外。
+5. 将“死亡时处于爱德状态”视为该理论中的关键条件，不把它解释为对恩宠或永生的自然权利。
+
+**边界：**该论证属于奥卡姆的恩宠、功德与预定神学。可迁移的是准备条件、功德、自由给予与权利义务之间的区分；不能把神学恩宠直接等同于现代组织奖励、法律利益或绩效报酬。
+
+来源：Ockham, *Ordinatio* I, d.41 q. unica, OTh IV, p.600及pp.606–607；John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221。
 
 ## 补充：区分预定的对象、效果与受造者的功德（Ordinatio I, d.41 q.1，Lyon 1495见证）
 
