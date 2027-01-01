@@ -1,20 +1,40 @@
-# 约翰·戈特利布·费希特《伦理学体系》 · Skill 索引
+# 约翰·戈特利布·费希特《伦理学体系》· Skill 索引
 
-- 源稿：`约翰·戈特利布·费希特《伦理学体系》LY.md`
-- 卡片数：13
+- 原著：*Das System der Sittenlehre nach den Principien der Wissenschaftslehre*
+- 初版：Jena und Leipzig, 1798
+- 本轮底本：1798年德文初版数字扫描
+- 全书结构：导论＋三个主要部分；第三部含三节
+- 卡片数：11（8项作者概念/结构资源＋3项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者概念与结构资源（8项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-fichte-system-of-ethics-freedom-and-responsibility` | 承认自由，就不能再推给环境 | 当一个人（或一个单位）一边说「我自己做决定」，一边把后果归给环境、上级、条件时使用：同体核查——把自由承认与责任归属放在 |
-| 2 | `cangjie-fichte-system-of-ethics-morality-not-command` | 道德不是外加的律令 | 当一项要求只能靠「上面规定」「必须如此」支撑，一遇质疑就空时使用：内生核查——查这条要求能否从当事人自己的自由活动里长出 |
-| 3 | `cangjie-fichte-system-of-ethics-three-principles-transfer` | 把三条原理搬到道德领域 | 当一套方法论在别的领域好用，你想迁移到本领域却只搬了词、没搬结构时使用：原理迁移——写清原领域三原理各自对应本领域的什么 |
-| 4 | `cangjie-fichte-system-of-ethics-self-vs-empirical` | 绝对的自我，不是「我这个人的脾气」 | 当讨论「做自己」「忠于自我」被理解成任性、随性时使用：双层自我分辨——把纯粹的自我活动与经验层面的性格偏好分开；判据是「 |
-| 5 | `cangjie-fichte-system-of-ethics-conscience-verdict` | 良心：不是感觉，是审判 | 当有人把「我心里过得去」当作正当性依据，而实际上只是自我安慰时使用：良心核查——查这个判断是按原则自审的结果，还是事后自 |
-| 6 | `cangjie-fichte-system-of-ethics-duty-system` | 义务不是一个，是一套 | 当你要落实一项职业要求，只讲了一条「要负责」就说完时使用：义务分层——按对己／对他人／对职业／对共同体分栏列义务；判据是 |
-| 7 | `cangjie-fichte-system-of-ethics-deduction-not-example` | 靠演绎立住，不靠例子堆 | 当你的方案只有一串成功案例、被问「凭什么能推而广之」时使用：演绎补位——写清从原则到做法的推理链；判据是「三步推理＋一处 |
-| 8 | `cangjie-fichte-system-of-ethics-fichte-vs-kant` | 跟康德比：从「形式」走到「活动」 | 当你要说明自己与某个权威做法「同源但不同路」时使用：分野对照——按「出发点／判据／落点」三栏对照两方；判据是「三栏对照＋ |
-| 9 | `cangjie-fichte-system-of-ethics-drive-structure` | 冲动也要有体系，不能一条条压 | 当你要处理一个人的多种欲望与需求，只会用「忍住」「不许」来管时使用：驱力分层——把冲动按「自然的／应当培养的／应当抑制的 |
-| 10 | `cangjie-fichte-system-of-ethics-no-unexplained-authority` | 说不清凭什么，就别拿它当理由 | 当一项要求只剩「历来如此」「上面说的」，无法给出可理解的理由时使用：理由追问——要求提出者给出可被理解的根据，否则不进入 |
-| 11 | `cangjie-fichte-system-of-ethics-two-stage-service` | 道德要求：先做得到，再说应当 | 当一项道德要求提得很高，但没人做得到，于是无人当真时使用：可行性前置——查该要求是否在人的实际能力范围之内；判据是「一条 |
-| 12 | `cangjie-fichte-system-of-ethics-jena-vs-berlin` | 1798 年的他，和后来的他不是一回事 | 当你引用一位思想家的观点，却发现不同年代著作互相矛盾时使用：分期核查——标清所引属哪一期、后期有无变化；判据是「一处分期 |
-| 13 | `cangjie-fichte-system-of-ethics-no-text-no-quote-fichte` | 没核到原文，就只写「他大意如此」 | 当你引用一本未获原文的著作，只能凭他人解析转述时使用：转述纪律——不置引号、不标页码、逐处标推断；判据是「一处标注＋一条 |
+| 1 | `cangjie-fichte-system-of-ethics-transcendental-deduction` | 从自我活动到道德原则的先验演绎 | 导论、第一部§1–§3、pp.66–70 |
+| 2 | `cangjie-fichte-system-of-ethics-morality-not-command` | 道德原则：自我规定自由，而非外部命令 | 第一部§3、pp.66–67 |
+| 3 | `cangjie-fichte-system-of-ethics-self-vs-empirical` | 纯粹自我活动与经验主体 | 导论、第一部、第三部§15–§16 |
+| 4 | `cangjie-fichte-system-of-ethics-freedom-and-responsibility` | 自由、性格与责任 | 第三部§16、§18 |
+| 5 | `cangjie-fichte-system-of-ethics-conscience-verdict` | 良心：对具体义务的直接确证 | 第三部§15、pp.225–230 |
+| 6 | `cangjie-fichte-system-of-ethics-no-unexplained-authority` | 道德义务不能仅凭外部权威成立 | 第三部§15、p.230 |
+| 7 | `cangjie-fichte-system-of-ethics-drive-structure` | 自然驱力与绝对自立的驱力 | 第三部§18、pp.280–294 |
+| 8 | `cangjie-fichte-system-of-ethics-duty-system` | 义务体系：从形式条件到具体义务 | 第三部§14–§33 |
+
+## 项目级工具（3项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 9 | `cangjie-fichte-system-of-ethics-two-stage-service` | 道德要求的现实可行性检查 | 实践条件检查 |
+| 10 | `cangjie-fichte-system-of-ethics-fichte-vs-kant` | 对读Fichte与Kant的伦理学论证 | 跨文本比较 |
+| 11 | `cangjie-fichte-system-of-ethics-jena-vs-berlin` | 区分1798年耶拿文本与后期柏林时期作品 | 版本与思想史管理 |
+
+## 使用纪律
+
+1. 本书的道德原则须按1798年初版pp.66–67表述，不简化为“自由意识”。
+2. 良心是对特定义务的直接意识；判断力提供义务内容，良心提供确证。
+3. 义务体系按第三部三节和§19–§33重建，不采用现代四栏替代原著分类。
+4. §18的驱力结构不能简化成“自然、培养、压抑”三类。
+5. 本书不是把知识学三原理机械移入伦理学；须追踪先验演绎。
+6. 1798年作品是耶拿/莱比锡初版，不存在据此可推定的“柏林版”。
+
+- 原著版本与文本定位：SOURCE-ACCESS.md
+- 来源归属与验收：SOURCE-AUDIT.md
