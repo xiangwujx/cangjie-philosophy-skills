@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctiones XXX, XXXV, quaestiones I et IV；Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR，OTh V页码待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.281–317, 470–473；V (1981)
+source_chapter: I, distinctiones XXVIII, XXX, XXXV, quaestiones unica, I et IV；Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR，OTh V页码待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–317, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -64,6 +64,20 @@ Reportatio III, q.1（OTh VI, pp.1–43）讨论圣子是否独自将人性联�
 该问还给出一组反证：如果联合只是一个不增加任何东西的名称，只表示两端的存在，那么凡是同一理性下的其他个体也应以同样方式被联合；但这会推出并非所有人性个体都与圣言联合的错误结论。并且，人性可以在不发生自身形式或位置变化的情况下被解除联合，说明联合不能仅由两端的绝对性质说明。奥卡姆由此承认特定真实关系。
 
 这与d.30 q.1的普通关系分析构成边界互证：一般相似关系不必增加独立实体，但基督论的联合关系在教义前提下被判定为真实且区别于两端。分析时应先检查普通关系是否可由关系项及其性质说明；若特殊论证显示仅靠两端无法解释关系的成立与解除，再检验是否必须承认真实关系。
+
+### 补充：三位一体语境中的形式非同一是特殊例外
+
+Ordinatio I, d.28, q. unica, OTh IV, pp.270.21–271.14，Luciano Cova将其作为奥卡姆三位一体论证的重要文本锚点：在信仰教义约束下，奥卡姆承认神圣本质与位格/假体之间存在形式上的非同一，并讨论神圣本质与关系/属性的地位。该例不能被用来推翻他在自然理性范围内对受造关系实体的审查；它说明必须区分自然理性可确立的本体论结论与由圣经/教会信仰前提约束的神学判断。
+
+使用时必须区分：
+1. **真实同一**：神圣本质与每一位格在现实中同一；
+2. **形式非同一**：本质与位格并非在形式上可互相替代或完全同一；
+3. **真实关系**：某些神学关系在教义论证中被承认为真实且区别于关系两端；
+4. **额外实体**：不能仅由上述区分自动推出一个与关系项相分离的第三实体。
+
+因此，不能把“形式非同一”直接等同于“存在两个彼此独立的实体”，也不能把自然哲学中的关系分析不加限制地推广到三位一体。该材料目前依据Cova对OTh IV页行的二手定位，尚未直接回看批判版扫描页；保留为神学边界补充，不把Cova的整体重建当作奥卡姆逐字方法。
+
+来源：Luciano Cova, “Universale e singolare, natura e persona: dibattiti sul termine ‘Deus’ nel corso del Trecento,” in *Forme e oggetti della conoscenza nel XIV secolo* (Micrologus’ Library 61, 2014), pp.305–335；其引用Ockham, Ordinatio I, d.28, q. unica, OTh IV, pp.270.21–271.14。
 
 ### 补充：数量、密度与稀疏不必对应新的绝对实体
 
