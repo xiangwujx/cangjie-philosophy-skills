@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-measure-quantity-quality
 description: |
   当一项投入（加班、指标、投入资金、用药、管教）不断加码，你想知道到哪里会变性质时使用：度定位——写下当前的量、维持的性质、越界的关节与征兆；判据是「一个关节＋两个征兆」。适用于绩效管理、健康管理、教育惩戒、生态承载。不适用于须依剂量规范执行的医疗与安全操作（按规范）。英文触发： find the measure.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 合规说明 结构；1.1
+source_chapter: Science of Logic: Doctrine of Being; Measure (Maß)
+provenance: hegel_textual_measure_concept_plus_project_level_threshold_application
 tags: [hegel, measure, cangjie]
 related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-contradiction-as-motor, cangjie-hegel-logic-reflection-grounds]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-contra
 
 ## R — 原文 / 原著方法论资源
 
-度（Maß）是质与量的统一：量的增减在某个关节上改变事物的质（合规说明 结构；1.1 范畴过渡）。
+尺度（Maß）是质与量的统一；量的变化在一定关系和界限中具有质的意义，量的变化可能导致质的转变。这是逻辑范畴，不是现代指标管理的阈值公式。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-contra
 
 ## A1 — 原著中的应用
 
-解析稿把「存在—本质—概念」的范畴过渡判为须重建的对象，度即其中关节（合规说明）。
+在有论的尺度论中，黑格尔分析质与量如何形成有规定的统一，并讨论量变与质变的关系。本卡把它迁移为风险阈值识别，停止线和征兆是项目级操作化。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-sublation-three, cangjie-hegel-logic-contra
 
 ## B — 边界
 
-关节难精确：解析稿所述为范畴运动；故本卡要求配征兆（1.1）。
+逻辑上的尺度关系不自动给出现实系统的精确数值阈值；现代应用须用数据、行业规范和安全标准另行确定，不能凭哲学概念推算剂量或安全边界。
 
 ### 使用纪律
 
