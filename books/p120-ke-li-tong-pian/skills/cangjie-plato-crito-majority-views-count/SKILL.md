@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## R — 原文 / 原著方法论资源
 
-金句「多数人的意见不值得在意」为可多源交叉核验的两条之一；克力同以「舆论」为首项劝告，苏格拉底则以「多数人能造成的最大伤害是有限的」回应（质控 金句核验；一 Survey 克力同四项劝告）。
+苏格拉底区分多数人的意见与懂得正义者的判断：对正义与不义，应重视有知识者及真理，而非多数人的评价（46b–48a）。他同时承认多数人能处死、剥夺财产等外在伤害，但认为这不能决定一个人的正义之魂是否败坏（47c–48a）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 他们在背后说，和在前面拦，是两回事。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「多数人的意见为什么可以被无视、这个论证在现代是否成立」列为第二提问，并把该金句标注为可核验（一 Question；质控 金句核验）。
+本篇并未主张多数人毫无力量；它区分外在强制能力与判断正义的资格。现代应用须具体评估实际风险，不能把舆论一概排除（46b–48a）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## B — 边界
 
-多数也重要：解析稿未主张轻民；故本卡只把「议论」与「实害」分开（一 Question）。
+多数人的评价不决定正义，但多数人可能造成真实外在损害。不能把“不要服从多数意见”误读为“无需评估公众、制度或群体的实际影响”（47c–48a）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 - `cangjie-plato-crito-escape-consequences`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据46b–48a区分多数意见、专家判断、真理与多数人的外在强制能力。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
