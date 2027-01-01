@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-justice-and-good-life
 description: |
   当一项公共决策试图只谈程序、回避价值，结果谁都不服时使用：中立核——查这项中立是否可能、是否反而掩盖了某种价值；判据是「一处中立失效＋一条把价值摆明的方式」。适用于公共设施、文化活动、教育内容、乡风建设。不适用于须依规定保持政治中立表述的事项（按规定）。英文触发： justice and the good life.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 第 10 章（公正与共同善）
+provenance: author-argument
+source_chapter: 第 10 章；作者官方课程第 23—24 讲
 tags: [sandel, justice, cangjie]
-related_skills: [cangjie-sandel-justice-common-good, cangjie-sandel-justice-teleological-thinking, cangjie-sandel-justice-loyalty-and-obligation]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-loyalty-and-obligation, cangjie-sandel-justice-teleological-thinking]
 ---
 
 # 公正能不能不谈「什么是好日子」
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述第 10 章与库内参照：公正与共同善——对中立性的渴望、公正与良善生活、共同善的政治；他始终拒绝给「正义优先性」以免检权，坚持追问程序所预设的善（Survey 篇目；第 10 章；库内参照）。
+第10章讨论公正与共同善，质疑政治能否对各种良善生活观念保持完全中立。桑德尔认为，公民对权利和制度的 deliberation 常常不可避免地涉及目的、价值和共同生活；公共讨论应允许公民说明并相互检验这些道德理由。共同善不能等同于多数偏好、既有传统或政府命令，必须接受公开论证和批判（第10章；哈佛官方课程第23—24讲）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者公开材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-common-good, cangjie-sandel-justice-tele
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以正式目录、授权节选及作者官方课程材料定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
