@@ -2,6 +2,8 @@
 
 ## 1. 作品与版次
 
+中文题名除《人类理解论》外，也见《论人类的认识》；两者均指向同一英文原著 *An Essay Concerning Human Understanding*，不是两部独立作品。P165重复条目已并入本项目。
+
 - 作者：John Locke（1632–1704）。
 - 作品：*An Essay Concerning Humane Understanding*（早期标题拼写为Humane）。
 - 初版实际发行：1689年12月；标题页标注1690年。
