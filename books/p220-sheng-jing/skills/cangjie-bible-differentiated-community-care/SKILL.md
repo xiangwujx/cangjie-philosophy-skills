@@ -20,6 +20,14 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 本段没有要求对所有困难使用同一种干预方式，而是根据成员所处状态区分回应，同时以普遍耐心和不报复原则约束整个过程。
 
+
+
+### 比较文本：《马太福音》25:31–46的基本需要清单
+
+末世审判场景以六类实际行动作为区分：给饥饿者食物、给口渴者水、接纳陌生人、给赤身者衣服、照顾病者、探望监狱中的人。该段补充本卡的**需要识别维度**：共同体照护不能只处理内部纪律、灰心或软弱，也要留意基本生活资源、陌生人接纳、疾病和监禁等处境。
+
+“这些最小的弟兄”究竟主要指耶稣的门徒／宣教者，还是更广泛的贫困和脆弱者，学界存在解释争议。本卡不把其中一种解释当作定论；六类行动可作为文本呈现的照护项目，但不能直接变成现代福利资格或资源分配规则。
+
 ## I — 方法论骨架
 
 **先辨认成员当前面对的具体困难，再选择与之相称的回应：失序行为需要提醒，灰心需要鼓励，软弱需要扶持；所有回应都须保持耐心，避免报复和羞辱。**
@@ -55,6 +63,17 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 **判停条件**：若问题涉及暴力、虐待、犯罪、严重精神或身体健康风险，或存在明显权力胁迫，应优先启动安全保护和专业／正式程序，不以一般共同体劝勉代替。
 
+
+
+### 基本生活需要的补充检查
+
+在识别成员处境时，可增加以下需要类别：
+- **食物与饮水**：是否缺乏基本营养和安全饮水。
+- **接纳与临时安置**：是否因陌生身份、迁移或社会排斥而缺乏安全住所和支持网络。
+- **衣物与基本物资**：是否缺少维持健康、尊严和安全所需的衣物。
+- **疾病照护**：是否需要医疗、探访、陪伴或转介。
+- **监禁与隔离**：是否因监禁、拘留或其他隔离处境而失去基本联系和必要支持。
+
 ## B — 边界
 
 - 本卡依据《帖撒罗尼迦前书》5:12–15的共同体劝勉提炼，不是现代心理治疗、医学诊断或人力资源管理标准。
@@ -65,6 +84,9 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 - 与《马太福音》18章分阶段冲突处理卡不同：后者处理具体成员冲突的程序升级；本卡处理不同困难状态下的回应匹配。
 - 与《马太福音》7章自我检查后温柔纠正卡不同：后者约束纠正者的自我盲点和介入姿态；本卡重点在于识别对象需要并匹配支持方式。
 
+- 《马太福音》25:31–46中“最小的弟兄”的指涉存在解释争议，可能强调耶稣门徒／宣教者，也有解释扩展到更广泛的贫困和脆弱者；不可将其中一种解释写成唯一结论。
+- 六类行动是审判场景中的伦理标准，不是完整福利资格审查、救助流程或资金分配制度；现代资源配置仍需依据具体需要、证据和公平程序。
+
 ## 审计信息
 
 - **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14。
@@ -73,3 +95,5 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 - **底本入口**：https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
 - **辅助核对**：https://www.biblegateway.com/passage/?search=1+Thessalonians+5&version=SBLGNT
 - **蒸馏日期**：2027-01-02
+- **比较文本**：SBLGNT《马太福音》25:31–46 https://www.thekoinebible.com/text/sblgnt/matthew/25.html。
+- **研究辅助**：关于“最小的弟兄”指涉争论，参见 Working Preacher https://www.workingpreacher.org/commentaries/narrative-lectionary/last-judgment-2/commentary-on-matthew-2531-46-9；关于款待与基本需要的古代社会背景 https://www.sbl-site.org/wp-content/uploads/2025/01/Arterbury_Entertaining.pdf。
