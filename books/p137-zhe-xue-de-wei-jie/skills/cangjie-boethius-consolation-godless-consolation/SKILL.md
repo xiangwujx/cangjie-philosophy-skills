@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-godless-consolation
 description: |
   当你要把一部有宗教背景的经典（或一套带价值预设的方法）用到公共场合时使用：可移植性检验——区分哪些论证依赖神学前提、哪些可独立成立，使用时标明；判据是「两条可分＋一处声明」。适用于公共宣讲、群众工作、跨文化沟通、教材编写。不适用于须依政策口径表述的宣讲（按口径）。英文触发： what survives without the theology?
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 前言；合规说明；1.3 接受史
+source_chapter: Whole work; Book III Prosa 10 and Book V Prosa 6; modern reception
+provenance: project_level_secular_translation_of_theological_argument
 tags: [boethius, translation, cangjie]
 related_skills: [cangjie-boethius-consolation-consolation-three-steps, cangjie-boethius-consolation-eternity-now, cangjie-boethius-consolation-providence-vs-fate]
 ---
