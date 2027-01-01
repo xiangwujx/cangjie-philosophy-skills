@@ -2,7 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-cannot-force-belief
 description: |
   当政府或组织试图用惩罚、威胁和强制仪式改变人的信念时使用。依据洛克《宽容书简》：真正的宗教信仰依赖内在确信，外在强制不能制造这种确信。
-source_book: John Locke, Epistola de Tolerantia
+source_book: John Locke, *Epistola de Tolerantia* (Gouda, 1689); auxiliary translation: William Popple, *A Letter Concerning Toleration* (London, 1689).
 source_chapter: "Arguments against the magistrate's power over salvation and inward persuasion"
 source_edition: "1689 Latin original; compare Popple's English translation"
 provenance: author-argument
