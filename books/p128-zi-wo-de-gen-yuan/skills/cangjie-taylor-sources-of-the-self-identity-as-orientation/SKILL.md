@@ -18,7 +18,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## I — 方法论骨架
 
-说得出朝哪走，才说得出我是谁。
+身份由重要承诺及其价值视野定位。
 
 ## A1 — 原著中的应用
 
