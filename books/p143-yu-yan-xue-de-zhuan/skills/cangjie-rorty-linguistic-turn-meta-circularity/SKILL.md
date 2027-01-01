@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-meta-circularity
 description: |
   当你提出一条覆盖全局的方法论主张（一切问题都是X问题、所有管理都是人性管理），却无法用它检验自己时使用：自指检验——问这条主张本身算不算它所说的那类问题；判据是「一次自指＋一个两难出口」。适用于理论建构、方法论宣讲、改革纲领、培训口号。不适用于须依操作规范直接执行的现场作业（按规范）。英文触发： does the claim apply to itself?
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 前言 核心形态；罗蒂长序
+source_chapter: Rorty Introduction: Metaphilosophical Difficulties of Linguistic Philosophy
+provenance: author_meta_philosophical_problem_plus_project_level_self_reference_audit
 tags: [rorty, logic, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-two-camps, cangjie-rorty-linguistic-turn-second-preface]
 ---
