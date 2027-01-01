@@ -40,7 +40,7 @@ Richard Rorty, Philosophy and the Mirror of Nature，Princeton University Press,
 
 - 12张卡均保留RIA++六段。
 - 每张卡补充1979年正文章节或明确标注项目级/2008年增补来源。
-- related_skills仅指向本书现存12张卡；完成回读后记录断链检查结果。
+- 12/12卡片回读通过：RIA++六段齐全，source_chapter与provenance各有且仅有一项，related_skills全部指向本书现存卡片，无断链。
 - 原始中文解析稿未找到，不声称逐行核对。
 
 ## 五、结案边界
