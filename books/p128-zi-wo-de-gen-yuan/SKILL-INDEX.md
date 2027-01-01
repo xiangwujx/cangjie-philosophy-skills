@@ -17,3 +17,13 @@
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你面试、述职、做自我陈述时说不清自己的经历有何连贯性时使用：叙事检验——把经历写成「从……到……」的一段，含一次转折与 |
 | 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗 | 当一个群体（村民、职工、少数民族、外来者）反复要求「被看见」而你只当它是情绪时使用：承认分析——查它要的是什么承认（存在 |
 | 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去 | 当有人（或你自己）把对现代问题的批评变成「还是从前好」时使用：双栏法——左栏写现代失去什么，右栏写现代得到什么，再问「能 |
+
+
+## 原著核验状态（2027-01-01）
+
+- 1989年Harvard University Press原版书目与五部分目录已核对。
+- Perlego授权电子书第一章公开预览已读取；完整全书需要登录/订阅，且不可下载为外部文件。
+- 12张Skill目前只完成来源初审，尚未逐章核验；特别需要核对dialogical self、narrative identity、recognition struggle是否混入后期作品或其他作者理论。
+- 当前状态：**部分核验、未结案**。取得合法可读取的其余章节正文后继续；不转入P129。
+- 原文访问：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
