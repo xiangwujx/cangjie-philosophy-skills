@@ -17,7 +17,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架（基于原著内容的项目提炼）
+## I — 方法论骨架（基于原著内容的项目提炼）（基于原著内容的项目提炼）
 
 「你要是……就……」多半藏着一个假前提。
 
