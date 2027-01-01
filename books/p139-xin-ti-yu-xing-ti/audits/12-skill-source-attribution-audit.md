@@ -42,8 +42,8 @@ Library中找到的用户哲学方法论汇总文档属于二手项目摘要，�
 
 - 12张卡保留RIA++六段结构。
 - 每张卡补充准确的册/部/章定位或跨著作来源层级，以及provenance。
-- related_skills仅指向本书现存卡片；完成回读后记录断链检查结果。
-- 现有8作者方法+4项目工具的统计不再准确；应按实际内容重分类为作者理论/比较框架、项目工具和跨著作延伸，避免把理论命题直接算作方法Skill。
+- 12/12卡片回读通过：RIA++六段齐全，source_chapter与provenance各有且仅有一项，related_skills全部指向本书现存卡片，无断链。
+- 12项分类为：5项作者理论/比较框架（three-lineages、activity-ontology、moral-metaphysics、autonomy-heteronomy、panjiao-method）；6项项目级工具（one-root-two-roots、zhu-biezi、wenxian-guishu、strongest-version-first、adopt-modify-doubt、scope-declare）；1项跨著作理论延伸（two-layer-ontology）。
 
 ## 五、结案边界
 
