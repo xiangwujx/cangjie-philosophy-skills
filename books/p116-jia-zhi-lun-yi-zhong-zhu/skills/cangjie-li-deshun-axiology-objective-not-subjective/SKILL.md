@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-objective-not-subjective
 description: |
   当有人说「价值都是主观的，谁爱怎么说就怎么说」时使用：分开两词——主体性（需要与能力是客观存在的）与主观性（想怎么说就怎么说）；判据是「一词分辨＋一条客观依据」。适用于价值争论、政策辩护、评审答辩、教学。不适用于纯个人趣味的表达（按趣味）。英文触发： subject-dependence is not arbitrariness.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 三 2.1 命题二；2.2 理论革新
+source_chapter: "第一篇第二章《价值的本性》第二、三节；解析稿锚点：三2.1命题二"
 tags: [li-deshun, objectivity, cangjie]
 related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-deshun-axiology-value-vs-value-idea, cangjie-li-deshun-axiology-standard-vs-criterion]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-d
 
 「因人而异」说的是有依据的差异，不是随便说。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「客观」重定义为「不以人的意识为转移」而非「与人无关」，并称此为概念重新分配式的革新（2.2 理论革新）。
 
