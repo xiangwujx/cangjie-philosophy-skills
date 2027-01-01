@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctio XLVIII, quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctiones XVII qq.1–3, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -113,6 +113,30 @@ Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大�
 
 证据边界：现有二手研究将该拉丁段落定位于qq.3–5，并引OTh VII p.45及p.55；尚未逐问核实q.3、q.4、q.5各自的完整问题标题和论证分工。因此本补充只提炼该组问次中有明确引文支持的规范秩序区分，不将其扩张为三问各自的完整结论，也不把它写成所有道德规范都可任意改变的主张。
 
+## 补充：区分神圣接纳、受造习性与现实功德秩序（Ordinatio I, d.17, qq.1–3，Lyon 1495见证）
+
+Lyon 1495的d.17 qq.1–3讨论：受造仁爱/爱德（charitas）是否必须作为一个绝对的受造习性形式内在地赋形灵魂，才使灵魂蒙上帝悦纳；没有该习性时，意志行为能否成为有功德的行为；以及事实上每个有功德行为是否都预设受造爱德。
+
+奥卡姆区分三个层次：
+
+1. **爱德的两种含义**：一是上帝特别接纳某人、视其为配得永生的恩宠关系；二是一个绝对的受造习性，内在地赋形灵魂并倾向于爱德行为。前者不能简单等同于后者。
+2. **绝对能力与当前秩序**：按上帝的绝对能力，上帝可以在没有受造爱德习性的情况下，接纳一个由意志自由发出的善行为，并使其成为有功德的行为；但在实际上帝所设定的秩序中，每个有功德行为都预设受造爱德习性。
+3. **行为功德与习性作用**：功德首先依赖行为是行动者自愿、自由地发出并处于其能力范围内，同时依赖上帝的接纳；习性可以使行动更容易、更稳定、更愉悦，但不能因此被当作自由行动或功德的唯一来源。
+
+因此，不能从“事实上每个有功德行为都伴随受造爱德”推出“没有受造爱德就不可能有功德行为”；也不能从“上帝绝对能力下可以不借受造习性”推出“当前秩序中习性没有作用”。
+
+**执行步骤：**
+1. 先区分“被上帝接纳/蒙恩”与“灵魂中具有某个受造习性”，不将二者视为同一实体。
+2. 判断问题问的是当前实际秩序（de facto）还是上帝绝对能力下的可能性（de potentia absoluta）。
+3. 检查所讨论的行为是否由意志自由发出、是否处于行动者的能力范围；不要把习性倾向当作自由行为本身。
+4. 分别记录习性的作用：提供倾向、使行动容易、增加愉悦，还是构成功德的必要条件。不要由前几项直接推出最后一项。
+5. 区分“当前秩序中事实上必要”与“在绝对能力下一切可能情形中都必要”。
+6. 在报告结论时，明确说明习性在现实秩序中的必要性与其在绝对可能性中的非必要性并不矛盾。
+
+**边界：**该方法来自神学恩宠与功德问题。可迁移的是区分事实秩序、绝对可能性、主体习性与行为责任；不能把“神圣接纳”直接等同于现代组织奖惩、法律责任或心理动机。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.17 qq.1–3, resources *wo8uy7-d1e1021*, *wo8uy7-d1e1033*, *wo8uy7-d1e1045*, Lyon 1495, pp.186v–190v。转录状态draft，尚未与OTh III逐行映射。
+
 ## A1 — 原著中的应用
 
 奥卡姆以“受造意志是否有义务符合神圣意志”为问题背景。初始异议指出，如果把符合仅理解为意愿同一对象，就会出现某人履行对父母的义务、却因上帝并不意愿该对象而被判为不符合的困难。三分法使问题变得精确：对象相同、上位意志对行动者的指令、以及行动者是否以同一方式意愿，是不同判断。
@@ -145,7 +169,7 @@ Reportatio IV, qq.10–11（OTh VII, pp.195–198、208–210、220）讨论大�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5、qq.10–11；q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制；OTh VII, pp.45、55（qq.3–5组内规范秩序引文）、195–198、208–210、220（qq.10–11），340–361（附加问题q.16）。
+- 原典锚点：Ordinatio I, d.17, qq.1–3（神圣接纳、受造爱德与功德秩序）；d.48, q. unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5、qq.10–11；q.16（附加争辩文本，不计入核心Reportatio）；OTh IV, pp.686–691，三分法见p.687；OTh V, pp.343–353，道德义务与行为评价见p.353；OTh VI, pp.149–161，涉及感性倾向与意志控制；OTh VII, pp.45、55（qq.3–5组内规范秩序引文）、195–198、208–210、220（qq.10–11），340–361（附加问题q.16）。
 - 不把对象相同直接推成动机相同、指令服从或价值认同。
 - 先判定实际/习惯，再判定直接/间接倾向。
 
