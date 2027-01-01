@@ -1,9 +1,9 @@
 ---
 name: cangjie-taylor-sources-of-the-self-disenchantment-loss
 description: |
-  当一个组织或一个人「什么都有、就是没劲」时使用：根源诊断——查它原先靠什么背景支撑意义（信念、传统、共同体、土地），现在哪一根断了；判据是「一根断根＋一处重新接通」。适用于士气低落、单位空转、个人倦怠、乡村文化建设。不适用于临床抑郁与 burnout 的治疗（按医疗）。英文触发： meaning thinned because the roots were cut.
+  当个人或组织出现意义感下降、行动失去方向时使用：背景资源盘点——梳理其价值信念、传统、关系共同体及现实生活条件，判断哪些资源仍然有效、哪些发生断裂。判据是「具体缺口＋一项可检验的修复行动」。适用于士气低落、单位空转、个人倦怠、乡村文化建设。不适用于临床抑郁与 burnout 的治疗（按医疗）。英文触发： meaning thinned because the roots were cut.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F8 本体论背景；2 立论五、六
+source_chapter: 项目综合工具；参考Part I“背景图景/道德来源”及Part V“现代性冲突”主题，具体原文段落待核
 tags: [taylor, meaning, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-taylor-sources-of-the-self-identity-as-orientation]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把本体论背景与充盈判为八框架之末，并指出治疗在于重新接通而非复古（3 F8；2 立论六）。
+本卡是项目级应用：将价值信念、传统、关系和现实生活条件作为检查维度；这些维度不是Taylor在本书中提出的固定分类。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 ## B — 边界
 
-复古不是解：解析稿明示治疗非复古；故本卡要求重新接通而非照搬（2 立论六 转述）。
+本卡不能把“重新接通”冒充Taylor原文提出的治疗方案；不得把四项资源清单当作作者的穷尽分类，也不得以单一文化解释取代对心理、组织、经济和制度因素的检查。
 
 ### 使用纪律
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **理论参照**：Taylor《自我的根源》中关于道德来源、背景图景及现代性冲突的主题；本卡步骤为项目级综合，尚未完成对应章节原文核验
 - **蒸馏日期**：2026-12-23。
