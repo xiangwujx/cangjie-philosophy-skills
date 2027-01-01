@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-pseudonym-distance
 description: |
-  当你必须谈一个有争议的题目，直接以本人口气讲会引来立场之争时使用：距离化写作——用一个不预设结论的叙述者来推演；判据是「一个叙述者设定＋一次读者自判」。适用于内刊评论、教学案例、理论写作、研讨材料。不适用于须以机关名义正式表态的公文（按公文）。英文触发： distance through a narrator.
+  当阅读《恐惧与战栗》时，需要区分Johannes de silentio的叙述立场与历史作者克尔凯郭尔时使用。判据是“假名叙述者自我定位＋其理解边界＋历史作者归属边界”。不把假名直接等同于作者的自传式自白。
 source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 一 1.1 提问 1；质控说明
-tags: [kierkegaard, writing, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense, cangjie-kierkegaard-fear-and-trembling-single-individual]
----
+source_chapter: "题名页；序言；《亚伯拉罕颂》；跋"
+provenance: author-structure
+tags: [kierkegaard, pseudonymity, authorship, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-story-vs-argument, cangjie-kierkegaard-fear-and-trembling-abraham-story]
 
-# 假名写作：把结论留给读者
+# Johannes de silentio：假名叙述者的理解边界
 
-## R — 原文 / 原著方法论资源
+## R — 原著文本结构
 
-解析提出第一个追问：为何用一个「不能信仰」的假名来谈信仰——假名使作者与结论保持距离（一 1.1 提问 1）。
+1843年初版题名页标示“af Johannes de silentio”（由Johannes de silentio撰写）。序言和正文以该假名叙述者发言；他反复表达对亚伯拉罕的敬仰，同时承认自己不能理解亚伯拉罕，也不能成为信仰骑士。阅读时须区分假名叙述者的自我定位与历史作者克尔凯郭尔的整体思想。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
-
-换个口气说，争论就少了。
+先确认文本是谁在说话，再判断某一判断属于假名角色、作品论证还是历史作者的其他文本。
 
 ## A1 — 原著中的应用
 
-解析稿把假名策略判为进入本书的首要追问（一 1.1）。
+序言说明叙述者并不自称哲学家或体系建构者；《亚伯拉罕颂》和三个问题以“不能理解亚伯拉罕”的叙述立场展开。
 
 ## A2 — 触发场景
 
-内刊文章一律用「我们认为」。
+把Johannes de silentio的每句话直接写成“克尔凯郭尔认为”，或将叙述者的无能理解为作者没有信仰。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下争议题目
-2. 设定叙述者（身份、立场）
-3. 按其立场推演五句
-4. 写一句留给读者的判断空间
-5. 请一人读并说出他的结论
-6. 据反馈修改
+1. 核对题名页的假名署名。
+2. 标出序言中叙述者对自身知识和能力的说明。
+3. 区分敬仰、描述、假设和作者式论证。
+4. 记录叙述者明确承认不能理解的地方。
+5. 如需判断克尔凯郭尔本人的立场，另查其署名作品、日记或其他假名作品。
+6. 引用时写明“Johannes de silentio在本书中的论述”。
 
-**预期产出**：题目、叙述者、推演、留白、他判、修改。
-
-**判停条件**：须以机关名义正式表态的公文，按公文规范。
+**预期产出**：叙述者身份、理解边界、文本主张和作者归属范围。
 
 ## B — 边界
 
-距离化会被指推责：解析仍设「出版责任人」；故本卡要求标明作者（一 1.1）。
+- 假名叙述者不等于历史作者的完整自我表达。
+- 不能仅凭假名角色说“我不能理解信仰”就断言历史作者本人不信仰。
+- 本书的假名策略不是任何争议写作都可照搬的技巧。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 一、质控说明 的转述。
-- 须一个叙述者设定。
-- 须一次读者自判。
+*Frygt og Bæven: Dialektisk Lyrik* (1843), title page, Forord, “Lovtale over Abraham”, Efterskrift；Johannes de silentio。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-four-versions`
-- `cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense`
-- `cangjie-kierkegaard-fear-and-trembling-single-individual`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
