@@ -1,66 +1,60 @@
 ---
 name: cangjie-diogenes-laertius-lives-anecdote-vs-fact
 description: |
-  当你用一则趣闻、金句、轶事来证明一个事实判断时使用：用途限定——轶事只用于说明风气、性格、时代氛围；判据是「一句用途限定＋一处改用」。适用于宣讲、家风故事、培训开场、文化读本。不适用于须依证据认定事实的调查与诉讼（按证据规则）。英文触发： anecdote illustrates, not proves.
+  当用哲学家的趣闻、机智回答或轶事证明其真实言行时使用：轶事功能判别——区分事实主张、人物形象、思想接受和文学塑造；判据是“一则轶事＋一个明确用途＋一项独立核查”。适用于古代传记、思想史和文化传播研究。不适用于把所有轶事一概判为虚构或只允许轶事说明风气。英文触发： distinguish anecdote, representation and fact.
 source_book: 第欧根尼·拉尔修《名哲言行录》
-source_chapter: 一 第 1、5 层；卷六 6.38
-tags: [laertius, evidence, cangjie]
-related_skills: [cangjie-diogenes-laertius-lives-distrust-uniform-story, cangjie-diogenes-laertius-lives-three-questions-for-material, cangjie-diogenes-laertius-lives-four-layers-of-material]
+source_chapter: 项目级轶事审查工具；参照全书人物条目
+tags: [laertius, anecdote, evidence, cangjie]
+related_skills: [cangjie-diogenes-laertius-lives-four-layers-of-material, cangjie-diogenes-laertius-lives-three-questions-for-material, cangjie-diogenes-laertius-lives-variant-reading]
 ---
 
-# 轶事能说明风气，不能当证据
+# 轶事能说明什么：区分事实、形象与接受史
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
-卷六多条为无源轶事（如 6.38、6.41）；解析要求判断哪些条目可作史实、哪些只能作轶事（一 第 1、5 层）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+《名哲言行录》保存大量机智回答、奇闻、死亡故事和生活细节。它们可能反映人物形象如何被建构、某种哲学立场如何被记忆，也可能包含历史事实；不能预先限定轶事只能说明风气，更不能自动将其当作事实证据。
 
 ## I — 方法论骨架
 
-故事讲风气可以，讲事实不行。
+先判断轶事在文本中承担什么功能，再评估它能支持何种历史主张。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
-解析稿把「轶事与史实之分」判为第 5 层的证据要求（第 5 层）。
+全书各人物条目中的轶事与言行材料，适合用来研究传记传统、哲学形象和思想接受；若要证明具体行为，仍须寻找独立证据。
 
 ## A2 — 触发场景
 
-「他当年一句话就让全场服气」——当作史实。
+培训、论文或演讲用一则哲学家轶事证明某种性格、教义或历史事件。
 
 ## E — 可执行步骤
 
-1. 写下你用的轶事
-2. 标它说明什么（风气／性格／氛围）
-3. 标它不能说明什么
-4. 改写引导语（「据说」「相传」）
-5. 若须证事实，补一条硬证据
-6. 定稿
+1. 记录轶事的卷、节和叙述来源。
+2. 区分直接引语、作者转述、匿名传闻和后世改写。
+3. 判断其功能是证明事实、塑造人物、说明教义还是表达文学效果。
+4. 查找其他古代来源或现代研究是否独立支持。
+5. 将“可确认事实”“传记传统”“形象材料”分开表述。
+6. 若无法核实，保留其接受史价值，不把它升级为事实。
 
-**预期产出**：轶事、能说明、不能说明、引导语、补证、定稿。
+**预期产出**：轶事来源、文本功能、事实核查、结论范围。
 
-**判停条件**：须依证据认定事实的调查与诉讼，按证据规则。
+**判停条件**：研究目标仅为分析后世人物形象时，不必强行裁定事件是否真实，但须标明研究对象。
 
 ## B — 边界
 
-轶事也不是废料：解析保留其编纂价值；故本卡只限用途（一 第 5 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 一、卷六 的转述。
-- 须一句用途限定。
-- 须一处改用。
+- 轶事不等于事实，也不等于虚构。
+- 即使轶事不可靠，它仍可能是研究哲学形象与接受史的重要材料。
+- 本卡是现代史料分析工具，不是第欧根尼原著方法。
 
 ## 相关 Skills
 
-- `cangjie-diogenes-laertius-lives-distrust-uniform-story`
-- `cangjie-diogenes-laertius-lives-three-questions-for-material`
 - `cangjie-diogenes-laertius-lives-four-layers-of-material`
+- `cangjie-diogenes-laertius-lives-three-questions-for-material`
+- `cangjie-diogenes-laertius-lives-variant-reading`
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：第欧根尼·拉尔修《名哲言行录》（解析稿：第欧根尼·拉尔修《名哲言行录》.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：全书人物条目，引用时须精确到卷、节。
+- **V2 可执行性**：含来源、功能、独立核查和表述等级。
+- **V3 归属纪律**：明确为现代史料工具。
+- **底本**：Hicks 1925希腊文数字文本；详见 SOURCE-ACCESS.md。
+- **蒸馏日期**：2027-01-01。
