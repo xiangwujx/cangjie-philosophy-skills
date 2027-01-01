@@ -2,10 +2,10 @@
 name: cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge
 description: |
   当不同结论被一概称为“确定”时使用。依据洛克第四卷第二章：知识有直观、论证和感官三种证据方式，须按具体命题判断其确定性，不能机械地按学科标签划分。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book IV, Chapter II; compare Chapters III and XIV–XVIII"
 source_edition: "1700 fourth edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, knowledge, certainty, epistemology]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-substance-unknown]
 # 区分直观、论证与感官知识
