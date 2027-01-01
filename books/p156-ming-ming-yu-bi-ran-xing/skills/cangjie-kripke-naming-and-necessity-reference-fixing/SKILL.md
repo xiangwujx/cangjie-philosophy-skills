@@ -1,66 +1,50 @@
 ---
 name: cangjie-kripke-naming-and-necessity-reference-fixing
 description: |
-  当你用一个描述去找对象（「那个穿蓝衣服的」「那个最穷的村」），找到后就一直用这个描述代替对象时使用：固定与描述分离——找到后改用专名或编号，描述只作线索；判据是「一个固定标识＋一条描述退位」。适用于数据核对、对象识别、案例追踪、台账管理。不适用于须依唯一编码管理的法定登记业务（按登记）。英文触发： fix the reference, drop the description.
+  当描述被用来确定专名所指时使用：区分“用描述找到对象”与“名称等同于描述”。判据是“指称固定方式＋反事实下名称是否仍指向同一对象”。适用于语言分析和名称史；现实对象管理中的编号流程属于项目迁移。
 source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 讲演一；讲演二
-tags: [kripke, method, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-description-not-definition, cangjie-kripke-naming-and-necessity-speaker-reference, cangjie-kripke-naming-and-necessity-rigid-designator]
----
+source_chapter: "讲演一；讲演二"
+provenance: author-concept
+tags: [kripke, reference-fixing, names, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-description-not-definition, cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-causal-chain]
 
-# 先靠特征找到它，再把它固定下来
+# 描述可以固定指称，但不必成为名称的定义
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析概述：描述可用来确定指称（reference-fixing），但不构成名称的意义（讲演一、二）。
+克里普克区分同义定义与指称固定。某描述可以在最初命名时帮助确定名称指向哪个对象；一旦所指固定，名称在反事实情形中仍指向该对象，不必把对象的所有属性都写进名称意义。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先问描述在命名中承担什么作用，再问名称在反事实情形中如何指称。
 
-靠特征找到，之后别再靠特征认。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「确定指称」与「构成意义」之分判为本书要点（讲演一）。
+“一米”以标准杆S在t₀时的长度固定指称；“Hesperus”可通过当时在天空中某一位置看到的天体固定指称。固定指称不等于把描述变成同义定义。
 
 ## A2 — 触发场景
 
-台账全靠「那个最困难的」，一换人就找不到。
+某描述帮助识别对象后，研究者便认为该对象在任何可能情形中都必须满足这段描述。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下你用描述指的对象
-2. 给它一个固定标识（编号、全名）
-3. 查现有材料是否仍靠描述
-4. 把描述改为线索并附标识
-5. 请一人按标识检索
-6. 记录是否一次找到
+1. 写出名称和最初用于识别对象的描述。
+2. 判断描述是在固定指称还是给出同义定义。
+3. 固定所指对象。
+4. 构造对象不满足该描述的反事实情形。
+5. 检查名称是否仍指向原对象。
+6. 将“识别线索”与“必要属性”分开记录。
 
-**预期产出**：对象、标识、现状、改写、检索、结果。
-
-**判停条件**：须依唯一编码管理的法定登记业务，按登记。
+**预期产出**：名称、描述、固定方式、反事实检验和属性区分。
 
 ## B — 边界
 
-固定标识也会错配：解析要求核指称；故本卡要求一次检索验证（讲演一）。
+- 并非所有描述都能成功固定指称；循环描述和错误识别仍会失败。
+- 不能由指称固定推出对象必然具有描述中的属性。
+- 将这一概念迁移为档案编号或数据台账流程，是项目应用，不是克里普克原著步骤。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 讲演一、二 的转述。
-- 须一个固定标识。
-- 须一条描述退位。
+* Naming and Necessity*, Lecture I, discussion of “one meter” and reference-fixing; Lecture II, discussion of names and communication.
 
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-- `cangjie-kripke-naming-and-necessity-speaker-reference`
-- `cangjie-kripke-naming-and-necessity-rigid-designator`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
