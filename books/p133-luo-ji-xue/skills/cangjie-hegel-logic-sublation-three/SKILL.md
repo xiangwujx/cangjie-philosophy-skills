@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-sublation-three
 description: |
   当你要处理旧做法、旧制度、旧观念，争论总是「全废」还是「全留」时使用：三分处理——哪一部分明确取消、哪一部分必须保存、哪一部分被抬到新层次；判据是「三栏清单＋一处新形态」。适用于制度改革、文化传承、教材修订、家庭规矩。不适用于须依法废止或保留的规范性文件（按法定）。英文触发： cancel, preserve, raise.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 合规说明；全书结构
+source_chapter: Science of Logic: Doctrine of Being, Becoming and Sublation; cross-book movement
+provenance: hegel_textual_aufheben_concept_plus_project_level_three_column_tool
 tags: [hegel, sublation, cangjie]
 related_skills: [cangjie-hegel-logic-contradiction-as-motor, cangjie-hegel-logic-measure-quantity-quality, cangjie-hegel-logic-concept-universal-particular]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-contradiction-as-motor, cangjie-hegel-logic
 
 ## R — 原文 / 原著方法论资源
 
-扬弃（Aufheben）兼有取消、保存与提升三义：旧规定在被否定中保留其真理环节，并被抬到更高规定（合规说明；全书结构）。
+扬弃（Aufheben）在黑格尔逻辑中包含取消与保存的双重意义，并与规定的提升/过渡相关。将其操作化为“取消、保存、形成新形态”三栏，是项目工具，不应说成黑格尔规定的固定三步流程。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-contradiction-as-motor, cangjie-hegel-logic
 
 ## A1 — 原著中的应用
 
-解析稿以「递进式闭环」描述范畴运动，其机制即扬弃（合规说明 结构）。
+有论讨论变及其扬弃；黑格尔在解释Aufheben时强调其保存与取消的双重含义。本卡将其迁移为制度改革的三栏清单，第三栏“形成新形态”是现代操作化。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-contradiction-as-motor, cangjie-hegel-logic
 
 ## B — 边界
 
-三义常被简化：解析稿要求保留哲学硬度；故本卡要求三栏同时写（1.1）。
+三栏清单不能代替对具体规定如何被否定、保存和转化的论证；有些情形并不存在值得保存的旧环节，不能为了凑齐三栏而虚构。
 
 ### 使用纪律
 
