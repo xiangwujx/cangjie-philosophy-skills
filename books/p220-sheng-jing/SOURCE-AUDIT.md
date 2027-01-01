@@ -850,3 +850,15 @@
 - **方法判断**：段落提供合作与互助的原则性智慧观察，但没有形成独立的责任分配、沟通、执行或复核程序；其应用已分别由差异化关怀、跨边界即时救助、威胁下项目连续性等现有卡覆盖。
 - **结论**：保留为协作原则的经文参照，不因“三股绳”意象而另建方法卡；避免把一个格言机械扩写成完整管理流程。
 - **原文与研究核对**：WLC《传道书》4章 https://www.biblegateway.com/passage/?search=Ecclesiastes+4&version=CJB%3BWLC；R. N. Whybray, *Ecclesiastes* (NCB)关于4:9–12的解释 https://biblicalstudies.org.uk/pdf/e-books/whybray_r-n/ecclesiastes_new-century-bible_whybray.pdf；NET Bible注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/ecc.pdf。
+
+
+### 《马可福音》10:42–45非支配式领导的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《马可福音》10:42–45，将其作为 `cangjie-bible-power-restraint-through-law` 的比较文本，不新增独立Skill。
+
+- **文本观察**：耶稣将外邦统治者辖制他人的权力方式与门徒群体应有的领导方式对照，要求追求成为大者者作服事者，居首者作众人的仆人，并以人子服事和舍命作为依据。
+- **方法补充**：领导者不得以地位、支配或索取作为权力正当性；应以服务、保护和被治理者实际福祉检验领导责任。
+- **与《彼得前书》5章及《以西结书》34章的关系**：马可福音给出不辖制、以服事定义领导的规范；彼得前书具体禁止辖制托付者；以西结书34章批判不照顾羊群的牧者。三者互补，不新增重复卡。
+- **边界**：服事型领导不等于取消专业职责、授权和必要保护边界，也不能要求受害者无条件服从领导者。
+- **原文与研究核对**：SBLGNT《马可福音》10:42–45 https://www.biblegateway.com/passage/?search=Mark+10%3A42-45&version=CSB%3BSBLGNT%3BKJV；NET Bible注释 https://classic.net.bible.org/passage.php?passage=Mar+10%3A42-45；领导学比较研究 https://www.regent.edu/acad/global/publications/jbpl/vol3no2/JBPL_Vol3No2_Crowther_pp60-76.pdf。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；权力约束卡补入福音书中的非支配式领导原则。
