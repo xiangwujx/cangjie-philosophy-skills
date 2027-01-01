@@ -1,66 +1,43 @@
 ---
 name: cangjie-merleau-ponty-visible-and-invisible-hyper-reflection
 description: |
-  当一个人分析自己或他人分析了很久，越分析越空、把事情说没了时使用：超反思——在分析之后回到被分析的经验，看还剩下什么；判据是「一次反省＋一次返场」。适用于自我复盘、心理咨询、矛盾调解、团队复盘。不适用于须依问卷量表作评估的事项（按量表）。英文触发： hyper-reflection.
-source_book: 莫里斯·梅洛-庞蒂《可见的与不可见的》
-source_chapter: 一（第4层：超反思）；3（方法论）
-tags: [merleau-ponty, method, cangjie]
-related_skills: [cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-intertwining, cangjie-merleau-ponty-visible-and-invisible-gap-analysis]
----
+  当反思把经验固定成概念，或用抽象本质抹去经验的生成、时间性和事实性时使用。依据原文“surréflexion”：反思必须认真对待自身的条件与限度。
+source_book: Maurice Merleau-Ponty, Le Visible et l'Invisible
+source_chapter: "Réflexion et interrogation, especially pp. 70–72"
+source_edition: "Gallimard, 1964; text established by Claude Lefort"
+provenance: author-method
+application_type: project-level-transfer
+tags: [merleau-ponty, hyper-reflection, reflection, facticity]
+related_skills: [cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-three-layer-source]
+# 超反思：反思自身的生成与限度
 
-# 反省过头，就看不见原来的事
+## R — 原著依据
+梅洛-庞蒂在讨论反思与本质时提出“surréflexion”（超反思），要求把终极问题认真纳入反思。紧接着他提醒：通过本质进行的反思未必能完成任务，也没有保证所有经验都能被固定为本质不变量；例如时间的存在可能要求从一开始就考虑事实性和超反思。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+反思不能只把经验对象化、分类和固定，还必须追问反思自身如何产生、依赖什么条件、遗漏了什么。尤其不能为了得到稳定定义而抹去时间性、事实性和经验的开放结构。
 
-解析述方法论之一：超反思——批判客观思想与反思哲学，要求回到前反思的经验（一·第4层；《探究与辩证法》）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-分析完，得回去看看原事还在不在。
-
-## A1 — 原著中的应用
-
-解析稿把超反思判为本书的三种方法之一（一·第4层）。
+## A1 — 原著中的论证
+作者指出，本质反思可能留下世界生成和反思性理想化的双重问题。超反思不是简单增加一层概念，而是把这些未解决的生成问题重新带入哲学思考。
 
 ## A2 — 触发场景
+研究者已经建立一套解释框架，却发现经验中总有无法纳入的部分；团队继续增加定义，反而使原始现象消失。
 
-分析得很透彻，事情本身没了。
+## E — 项目级执行步骤
+1. 写出当前解释所依赖的核心概念。
+2. 说明这些概念如何从经验中抽取出来。
+3. 检查概念化过程改变或遗漏了哪些经验特征。
+4. 特别检查时间性、身体性和具体情境是否被抽空。
+5. 把未能纳入的部分保留为理论问题，而非直接判为噪声。
+6. 修订解释，并说明修订仍有哪些限度。
 
-## E — 可执行步骤
-
-1. 写下分析过程
-2. 标其中把经验说没了的地方
-3. 回到当时的原始场景
-4. 补记三处被抹掉的细节
-5. 重写一句结论
-6. 问当事人认不认
-
-**预期产出**：分析、抹掉处、场景、三细节、结论、当事人。
-
-**判停条件**：须依问卷量表作评估的事项，按量表。
+**预期产出**：反思前提、经验残余、理论限度和修订后的解释。
 
 ## B — 边界
+- “超反思”不等于想得更多、反复自我分析或追求无限反省。
+- 不能把它简化为“分析后回到经验”的心理技巧。
+- 六步是现代研究操作化；原文没有给出固定的六步程序。
 
-返场可能推翻结论：解析视为应然；故本卡要求确认（方法论）。
-
-### 使用纪律
-
-- R 段为解析稿对 一·第4层、《探究与辩证法》 的转述。
-- 须一次反省。
-- 须一次返场。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-visible-and-invisible-perceptual-faith`
-- `cangjie-merleau-ponty-visible-and-invisible-intertwining`
-- `cangjie-merleau-ponty-visible-and-invisible-gap-analysis`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《可见的与不可见的》（解析稿：莫里斯·梅洛-庞蒂《可见的与不可见的》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Le Visible et l'Invisible* (1964), pp. 70–72.
+- Digital text: https://classiques.uqam.ca/classiques/merleau_ponty_maurice/visible_et_invisible/Le_visible_et_l_invisible.pdf
