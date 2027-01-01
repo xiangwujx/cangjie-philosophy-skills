@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-a-priori-test
 description: |
   当一个论证的依据是「这显然合理」「正常人都这么想」时使用：做口味检验——查这条「合理」在三十年前、在别的行业、在别的国家是否也被视为合理；若随时代而变，它就不是证据；判据是「三处对照＋判定」。适用于方法论争论、政策辩护、行业规则、道德判断。不适用于数学与形式逻辑推演（按形式）。英文触发： is your reason just the taste of the age?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: §4／CP 5.382—5.383；2.2 立论五
+source_chapter: 初刊 §V；CP 5.382–5.383（辅助定位）
 tags: [peirce, rationality, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirce-fixation-of-belief-science-method]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-先验法及其败亡：以「合乎理性」为标准——但形而上学流派的兴衰证明「合乎理性」只是时代的口味，各时代的「理性」互相矛盾（§4／CP 5.382—5.383；2.2 立论五）。
+先验法以“合乎理性/令人满意”作为固定信念的依据；Peirce指出，这种满意感可能受自然偏好、时代风尚和学派趣味影响，形而上学流派因此长期摇摆而难以形成稳定一致（初刊§V；CP 5.382–5.383）。这不是说一切理性论证都只是口味，而是批评以主观合意替代外部事实检验。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把「先验法败于合理论的任意性」列为立论五（2.2）。
+先验法的局限见初刊§V；三处时代/行业/地域对照是项目级检验启发式。
 
 ## A2 — 触发场景
 
@@ -34,8 +34,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 2. 查三十年前的说法
 3. 查别的行业的说法
 4. 查别国的说法
-5. 三处若不同：判为口味
-6. 另找可核的依据
+5. 比较差异来自证据变化、概念变化还是群体偏好
+6. 若主要依赖主观合意，补充外部事实与推理依据，不因观点变化就直接判为无效
 
 **预期产出**：原句、三处对照、判定、替代依据。
 
@@ -43,12 +43,12 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 
 ## B — 边界
 
-常识常有用：解析稿未否定常识；故本卡只查其可变性（§4）。
+先验法的批评对象是以“合乎理性”的感觉替代外部检验，不是所有常识、逻辑或数学推理。跨时代/跨文化差异只能提示进一步核查，不能单独证明一个判断错误（初刊§V）。
 
 ### 使用纪律
 
-- R 段为解析稿对 §4、2.2 的转述。
-- 须三处对照。
+- R 段依据1877年初刊§V；CP段落号仅作辅助定位。
+- 三处对照是项目级启发式，不能单独判定真伪。
 - 须另找依据。
 
 ## 相关 Skills
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-four-methods-audit, cangjie-p
 - `cangjie-peirce-fixation-of-belief-science-method`
 
 ## 审计信息
+
+- **2027-01-01初刊核验修订**：统一初刊§V定位，限定先验法批判对象，避免把理性论证整体贬为时代口味。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
