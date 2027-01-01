@@ -5,7 +5,7 @@ description: |
 source_book: 马克斯·舍勒《人在宇宙中的位置》
 source_chapter: "Sections III–V"
 tags: [scheler, method, cangjie]
-related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality, cangjie-scheler-human-place-in-cosmos-three-claims-separate]
+related_skills: [cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-one, cangjie-scheler-human-place-in-cosmos-same-process-mind-body, cangjie-scheler-human-place-in-cosmos-over-rationalized-culture]
 ---
 
 # 批评一种理论，先看它预设了什么
