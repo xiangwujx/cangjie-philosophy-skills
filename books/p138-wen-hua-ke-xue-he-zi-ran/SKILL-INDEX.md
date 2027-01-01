@@ -1,19 +1,46 @@
 # 海因里希·李凯尔特《文化科学和自然科学》 · Skill 索引
 
-- 源稿：`海因里希·李凯尔特《文化科学和自然科学》.md`
-- 卡片数：12
+- 书单顺序：P122（仓库目录沿用既有编号：P138）
+- 目标文本：1899年德文初版
+- 作者方法 Skills：6张
+- 项目级研究工具：5项，见 PROJECT-TOOLS.md
+
+## 作者方法 Skills
 
 | # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-rickert-cultural-science-two-kinds-of-simplification` | 任何研究都是简化，先看它按哪条路简化 | 当你要判断一份材料、一门学科、一个报告属于哪一类研究时使用：简化判定——实在无限，概念必然简化；问它把对象「压成普遍规律 |
-| 2 | `cangjie-rickert-cultural-science-generalizing-idiographic` | 找规律，还是讲这一件事 | 当团队对一份成果该「找共性规律」还是「讲清个案」争吵不下时使用：目的分辨——先定这份成果要给谁、做什么决定；给同类对象下 |
-| 3 | `cangjie-rickert-cultural-science-value-relevance` | 价值关联不是评价，是选题的理由 | 当有人指责你的研究「有价值预设所以不客观」时使用：概念澄清——价值关联指选取对象的相关性（为什么研究它），不是对它的褒贬 |
-| 4 | `cangjie-rickert-cultural-science-heterogeneous-continuum` | 实在是一团连续，全靠概念去切 | 当你要解释为什么不同学科看同一件事会得出完全不同的结论时使用：连续体说明——实在本身连续无限，学科的分界不是自然的裂缝， |
-| 5 | `cangjie-rickert-cultural-science-historical-individual` | 「历史个体」：一次就够独特的东西 | 当你需要为一件独一无二的事（一个村的历史、一次事故、一个人的一生）确立研究价值，别人却说「样本只有一个不算研究」时使用： |
-| 6 | `cangjie-rickert-cultural-science-objectivity-via-values` | 有选取，还能客观吗 | 当有人质疑「你既然有选取原则，结论就是主观的」时使用：客观性重述——客观性不在于没有选取，而在于选取原则可公开、可被同行 |
-| 7 | `cangjie-rickert-cultural-science-boundary-not-two-worlds` | 自然与历史不是两个世界，是两种看法 | 当有人把「自然科学」与「人文社科」当成两块互不通气的领地时使用：界限澄清——同一对象可用两种概念形成处理，界限在方法不在 |
-| 8 | `cangjie-rickert-cultural-science-three-layers-of-claim` | 分清：他继承的、他推进的、他拒绝的 | 当你读一本学术著作或一份政策文件，想把「谁说的」理清时使用：三层剥离——继承的问题框架、自己的推进、明确拒绝的术语或立场 |
-| 9 | `cangjie-rickert-cultural-science-citation-two-translations` | 同一本书两个译本，页码不通用 | 当你引用一本有多个中译本的著作，需要保证别人能查到原文时使用：三层标注——译者、版次、页码基准；判据是「三层标注＋一处对 |
-| 10 | `cangjie-rickert-cultural-science-scope-of-reading` | 没通读，就别装作通读 | 当你要基于二手文献与部分章节写一份解析、报告或讲义时使用：范围声明——写明据哪些材料、哪些为转引、哪些为推断；判据是「三 |
-| 11 | `cangjie-rickert-cultural-science-failure-cases` | 这套二分在哪里不灵 | 当你要用一套分类框架（自然／文化、定量／定性、理性／感性）去处理一个明显跨界的问题时使用：失效检验——列出三类不适用情形 |
-| 12 | `cangjie-rickert-cultural-science-term-choice-as-stance` | 换个词，就是换个立场 | 当你发现同一件事在不同文件里叫法不同（文化科学／精神科学、群众／村民、治理／管理）时使用：术语审计——列出叫法差异、各自 |
+|---:|---|---|---|
+| 1 | cangjie-rickert-cultural-science-two-kinds-of-simplification | 任何研究都会简化，关键是说明选择原则 | 当研究需要从复杂现实中选择对象和重要特征时，明确选择原则及其排除项。 |
+| 2 | cangjie-rickert-cultural-science-generalizing-idiographic | 判断研究要找规律，还是呈现独特过程 | 当需要选择普遍化或个别化概念形成方式时，明确研究目标和方法边界。 |
+| 3 | cangjie-rickert-cultural-science-value-relevance | 以文化价值视角选择历史研究对象 | 当需要说明历史对象为何值得研究，以及哪些特征具有文化意义时使用。 |
+| 4 | cangjie-rickert-cultural-science-historical-individual | 按文化价值重建历史个体 | 当研究一次性、不可重复的历史事件或独特文化过程时，选择承载文化意义的关键特征。 |
+| 5 | cangjie-rickert-cultural-science-objectivity-via-values | 以文化价值的普遍有效性支撑历史客观性 | 当研究者被质疑价值选择会损害客观性时，说明价值原则与史料约束的关系。 |
+| 6 | cangjie-rickert-cultural-science-boundary-not-two-worlds | 自然与历史是同一现实的不同方法视角 | 当自然科学与历史文化科学被误当成两个互不相通的现实领域时使用。 |
+
+## 项目级研究工具
+
+见 PROJECT-TOOLS.md，共5项：
+1. 作者继承、推进与拒绝的三层归属。
+2. 多译本引证和页码管理。
+3. 阅读范围与证据声明。
+4. 分类框架的失效检验。
+5. 术语选择的立场审计。
+
+## 合并与修订说明
+
+原有12张卡调整为6张作者方法Skill和5项项目工具：
+- “异质连续体”未在1899年文本中找到对应术语，删除独立卡；将作者关于现实无穷多样、科学选择与简化的论述并入第一张卡。
+- “价值关联”作为后来的常用概括保留其分析功能，但1899年文本直接使用的是Wertgesichtspunkt和Kulturwert。
+- 普遍化与个别化是作者用于分析的两种极端类型，实际研究存在中间形态和交叉。
+- “同行复核、公开、可重复”不是作者提出的三条客观性程序，改标为项目级操作化。
+- 历史个体的选择依据是文化价值及其相关特征，不是简单列出三个不可重复之处。
+
+## 使用纪律
+
+- 先明确研究对象和选择原则，再决定使用哪张方法卡。
+- 不把普遍化与个别化理解为互不相通的学科壁垒。
+- 不把文化价值视角等同于研究者个人偏好或道德褒贬。
+- 不把历史客观性简化为“没有价值选择”或“有同行复核就客观”。
+- 1899年文本中的“无穷多样性”不等于“异质连续体”这一后来的术语。
+
+- 来源记录：SOURCE-ACCESS.md
+- 实用验收：SOURCE-AUDIT.md
