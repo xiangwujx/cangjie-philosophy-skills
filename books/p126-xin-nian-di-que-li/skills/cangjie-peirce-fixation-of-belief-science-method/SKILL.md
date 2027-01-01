@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-science-method
 description: |
-  当你要做一次真正可靠的判断，却一直在自己的圈子里找支持时使用：设外部裁决——指定一项不受你意见影响的证据（第三方数据、盲评、异地样本、实测），并事先写明它说什么你就改什么；判据是「一项外部裁决＋预先承诺」。适用于决策、评估、研究、方案验收。不适用于无法取得外部证据的紧急决策（按应急）。英文触发： hand the verdict to something outside you.
+  当判断长期只在自己的圈子里获得支持时使用：引入独立于个人意见的外部材料、可重复经验和不同探究者的检验。单项外部指标与预先承诺是项目级操作化，不等于Peirce完整的科学方法。英文触发： hand the verdict to something outside you.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §V；CP 5.384（辅助定位）
 tags: [peirce, science, cangjie]
