@@ -8,11 +8,11 @@ tags: [plato, integrity, cangjie]
 related_skills: [cangjie-plato-apology-gadfly, cangjie-plato-apology-death-two-hypotheses, cangjie-plato-apology-unexamined-life]
 ---
 
-# 不服软的代价，先算清
+# 不以沉默换生路：坚持使命也要提出方案
 
 ## R — 原文 / 原著方法论资源
 
-在定罪后，苏格拉底拒绝提出替代刑罚，因为这等于承认自己有罪——哲学家不能为了求生而背叛真理（3 第四环；4 第四章）。
+定罪后，苏格拉底不愿提出沉默或流放作为替代，因为这意味着放弃哲学使命；他先提出自己更应获得公餐，随后在朋友担保下提出罚款三十明那（35e–38b）。因此，他拒绝的是放弃使命的方案，并非拒绝提出任何替代刑罚。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-plato-apology-gadfly, cangjie-plato-apology-death-two-h
 
 ## A1 — 原著中的应用
 
-解析稿把「存在论拒绝」判为第四环的逻辑转折，并称其立场为「不能为求生而背叛真理」（3 第四环）。
+35e–38b显示苏格拉底先提出公餐，再提出罚款方案；他拒绝以沉默或流放作为代价。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-plato-apology-gadfly, cangjie-plato-apology-death-two-h
 
 ## E — 可执行步骤
 
-1. 写下你要坚持的那条
-2. 账一：可能失去什么（具体）
-3. 账二：能保住什么
-4. 账三：这条立场对他人有什么用
-5. 三笔算完写决定
-6. 写下若失败的退路
+1. 写下不能放弃的原则或使命
+2. 列出哪些替代方案会迫使你违背该原则
+3. 评估坚持的现实代价与公共价值
+4. 寻找不违背原则、又能回应程序要求的替代方案
+5. 明确提出可执行方案及其依据
+6. 写下若方案不被接受时的合法退路；三笔账是项目级工具
 
 **预期产出**：立场、三笔账、决定、退路。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-apology-gadfly, cangjie-plato-apology-death-two-h
 
 ## B — 边界
 
-殉道不是标准答案：解析稿所述为极端处境；故本卡要求算账后自定（3 第四环）。
+苏格拉底并非拒绝一切替代刑罚；他提出了罚款方案。现代应用不能把坚持原则等同于拒绝协商、拒绝合法程序或追求殉道（35e–38b）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-apology-gadfly, cangjie-plato-apology-death-two-h
 - `cangjie-plato-apology-unexamined-life`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据35e–38b纠正“拒绝提出任何替代刑罚”，补入公餐提议及三十明那罚款。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
