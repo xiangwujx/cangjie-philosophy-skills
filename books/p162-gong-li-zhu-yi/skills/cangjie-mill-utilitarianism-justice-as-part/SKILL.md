@@ -6,7 +6,7 @@ source_book: John Stuart Mill, Utilitarianism
 source_chapter: "Chapter V, justice and utility"
 provenance: author-method
 tags: [mill, justice, rights, utility]
-related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-secondary-principles, cangjie-mill-utilitarianism-sanction-internal]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-rules-middle-level, cangjie-mill-utilitarianism-sanction-internal]
 # 正义分析：从权利、应得与安全感追溯效用
 
 ## R — 原著依据
