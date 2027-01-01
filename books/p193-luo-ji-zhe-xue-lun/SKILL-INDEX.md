@@ -1,34 +1,25 @@
 # 路德维希·维特根斯坦《逻辑哲学论》· Skill 索引
 
-- 原著：Ludwig Wittgenstein, *Logisch-philosophische Abhandlung*（1921）；书本版 *Tractatus Logico-Philosophicus*（1922）
-- 原文：德语；以1921年德文原刊数字文本为原始文本入口，并以1922年作者校订德英书本版对照
-- 卡片数：12（10项作者概念／论证资源＋2项项目级工具）
-- 来源审计：2027-01-01；原16张压缩重组，旧卡由中文解析稿锚点改为德文命题号
+- 原著：Ludwig Wittgenstein, *Logisch-philosophische Abhandlung / Tractatus Logico-Philosophicus*
+- 初刊：1921年，德文，*Annalen der Naturphilosophie*
+- 双语版：1922年，Kegan Paul，德英对照，含Bertrand Russell导言及Ogden／Ramsey英译
+- 原文：德语；Wittgenstein's Writings提供作者原稿文本，UMass提供德文与两种英译对照
+- 卡片数：10（7项作者理论／方法资源＋3项项目级工具）
 
-| # | Skill | 名称 | 来源／何时用 |
+| # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-wittgenstein-tractatus-world-is-facts-not-things` | 世界是事实的总和，不是东西的清单 | 作者论证，1—2；分析世界、事实、事态与对象的层次。 |
-| 2 | `cangjie-wittgenstein-tractatus-picture-shared-form` | 能画出来，是因为共用一套形式 | 作者论证，2.1—2.225；分析图像如何描绘可能事态及共同逻辑形式。 |
-| 3 | `cangjie-wittgenstein-tractatus-same-token-different-function` | 同一个词，在不同位置干不同的活 | 作者概念资源，3.32—3.325；区分记号与符号及其逻辑功能。 |
-| 4 | `cangjie-wittgenstein-tractatus-sense-before-truth` | 先能懂，才谈真假 | 作者论证，2.201—2.222、4.024；区分命题意义与真值。 |
-| 5 | `cangjie-wittgenstein-tractatus-sinnlos-unsinnig` | 无涵义、无意义、虚假：三个词别混 | 作者概念资源，4.461—4.466、6.54；区分sinnlos、unsinnig与假命题。 |
-| 6 | `cangjie-wittgenstein-tractatus-logic-is-tautology` | 逻辑不报告世界，它显示形式 | 作者论证，5.101、6.1—6.13；理解逻辑命题的重言式地位。 |
-| 7 | `cangjie-wittgenstein-tractatus-philosophy-as-clarification` | 哲学不添知识条目，只把话摆清 | 作者论证，4.003—4.112；理解哲学澄清活动及其边界。 |
-| 8 | `cangjie-wittgenstein-tractatus-say-show` | 说得出的与只能显示出来的 | 作者论证，4.12—4.1212、6.522；区分可说命题与显示的逻辑形式及边界。 |
-| 9 | `cangjie-wittgenstein-tractatus-ethics-not-fact` | 价值不在事实清单里，但不等于没有 | 作者论证，6.4—6.421；分析伦理价值与世界事实的关系。 |
-| 10 | `cangjie-wittgenstein-tractatus-ladder-proposition` | 梯子命题：读完要把它放下 | 作者命题与解释问题，6.54；研究全书的自我限定，不将其泛化为管理技巧。 |
-| 11 | `cangjie-wittgenstein-tractatus-edition-citation-control` | 固定版本、原词与命题号 | 项目级工具；控制1921/1922/1961文本层次、译词、命题号与自译标注。 |
-| 12 | `cangjie-wittgenstein-tractatus-interpretive-boundary` | 区分作者文本、接受史与后世解释 | 项目级工具；区分正文、Russell导言、维也纳学派接受和6.54解释争论。 |
+| 1 | `cangjie-tractatus-world-as-facts` | 从事实关系而非事物清单理解世界 | 当世界被描述成孤立事物清单时，区分对象、事态和成立事实。 |
+| 2 | `cangjie-tractatus-picture-theory` | 检查命题如何描绘现实 | 当命题或模型被问到凭什么代表现实，检查对象对应和逻辑形式。 |
+| 3 | `cangjie-tractatus-sense-truth-nonsense` | 区分命题有意义、真假与无意义表达 | 当“无意义”“虚假”“荒谬”混用时，区分真值条件、sinnlos和unsinnig。 |
+| 4 | `cangjie-tractatus-logic-tautology` | 让逻辑显示形式，而不是报告事实 | 当逻辑规律被当作经验事实时，分析重言式和逻辑形式。 |
+| 5 | `cangjie-tractatus-philosophy-clarification` | 用逻辑澄清哲学问题 | 当哲学讨论增加理论命题却未澄清问题时，检查语言的逻辑形式。 |
+| 6 | `cangjie-tractatus-say-show-ethics` | 区分可说的事实与显示出来的价值 | 当价值被当作经验事实或因不可事实陈述而被否定时，区分说、显和价值。 |
+| 7 | `cangjie-tractatus-ladder-self-elimination` | 按6.54检验理论自身的限度 | 当《逻辑哲学论》被当作永恒教条时，分析梯子比喻和命题地位。 |
+| 8 | `cangjie-tractatus-interpretive-readings` | 比较《逻辑哲学论》的主要诠释路线 | 当某一诠释被说成唯一正解时，并列文本依据和解释代价。 |
+| 9 | `cangjie-tractatus-editorial-source-control` | 分开作者文本、Russell导言与版本材料 | 引用本书时，区分1921年德文初刊、1922年双语版和Russell导言。 |
+| 10 | `cangjie-tractatus-numbering-translation-control` | 按命题层级定位并核对译词 | 引用命题时，记录编号层级、德文原词、译本和页码。 |
 
 ## 来源分层
-
-- 作者概念／论证资源：第1—10项。它们是原著命题的概念重建和方法资源，不意味着维特根斯坦亲自提出了这些现代执行流程。
-- 项目级工具：第11—12项。用于版本引用、文本归属和接受史管理，不归为作者方法。
-- 原著命题编号是主要定位锚点；讨论具体版本差异时仍须记录版次和页码。
-
-## 本轮合并与退役
-
-- 原“不可说不是不用谈”并入“说与显示”的边界说明。
-- 原“按命题号定位”“引文自己译”“两个英译对照”合并为版本、原词与引用控制。
-- 原“Russell导言分离”“两派读法并列”合并为作者文本、接受史与后世解释控制；不再预设所有读法同样成立。
-- 原16张压缩为12张；删除重复或通用卡，不按数量保留。
+- 作者理论／方法资源：前7项。
+- 项目级诠释与文献控制工具：第8–10项。
+- “世界是事实总和”“图像理论”“说与显”“梯子”均须按原命题号和上下文理解，不能改造成无边界的管理口号。
