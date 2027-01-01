@@ -1,19 +1,52 @@
 # 蒂莫西·威廉姆森《知识及其限度》 · Skill 索引
 
-- 源稿：`蒂莫西·威廉姆森《知识及其限度》Y.md`
-- 卡片数：12
+- 原著：Timothy Williamson, *Knowledge and Its Limits*
+- 出版：Oxford University Press, 2000；Oxford Academic线上书目记录为2002年10月10日上线
+- Print ISBN：978-0-19-925656-3
+- Online ISBN：978-0-19-159867-8
+- 源稿登记名：`蒂莫西·威廉姆森《知识及其限度》Y.md`（名著简牍 · 哲学卷；本轮未在Library或仓库中取得）
+- 卡片数：7（原12张压缩为7张）
+- 本轮审计：2027-01-01；依据OUP官方书目、全书摘要和可公开章节摘要校正主张归属
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-williamson-knowledge-and-its-limits-knowledge-first` | 别先定义知识，用知识去定义别的 | 当一个核心概念被反复打补丁定义、越补越乱（「能力＝技能＋态度」「治理＝……＋……」）时使用：起点调换——停止定义它，改用 |
-| 2 | `cangjie-williamson-knowledge-and-its-limits-gettier-industry` | 补丁打了三十年，说明路走错了 | 当一个方案连续多年靠追加条款维持（每次出事就加一条「须……」），条款越加越难执行时使用：补丁诊断——查这串补丁是否共享同 |
-| 3 | `cangjie-williamson-knowledge-and-its-limits-safety-not-justification` | 看知识，别只问理由够不够，问它会不会错 | 当你判断某人或某部门「是否真的知道」，只查流程与依据而忽略了出错的可能时使用：安全性检验——在临近情形中这个判断还成立吗 |
-| 4 | `cangjie-williamson-knowledge-and-its-limits-cold-sequence` | 清晨变暖的例子：内省不是万能的 | 当有人说「我自己什么状态我最清楚」、「数据我最懂」时使用：内省边界测试——在细微变化中检验你对自身状态的判断是否可靠；判 |
-| 5 | `cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state` | 知道是一种状态，不是一个结论 | 当工作中把「知道」当成一份报告、一次汇报、一个存档时使用：状态核账——查这个「知道」是否真在人的心智里起作用；判据是「一 |
-| 6 | `cangjie-williamson-knowledge-and-its-limits-assertion-norm` | 能说出口，得先够格知道 | 当信息未经核实就被转发、宣讲、上报，事后无法收场时使用：断言门槛——说话前先过「你知道了吗」这一关；判据是「一条核实记录 |
-| 7 | `cangjie-williamson-knowledge-and-its-limits-limits-of-infallibility` | 没有人对自己的状态绝对可靠 | 当一个人（包括你自己）坚信「我绝不会看错」，因而拒绝任何复核时使用：可靠性检查——设计一个能暴露偏差的小测试；判据是「一 |
-| 8 | `cangjie-williamson-knowledge-and-its-limits-intuition-not-oracle` | 直觉可以用，但不能当神谕 | 当讨论只剩「我觉得」对「你觉得」，无法推进时使用：直觉校准——把直觉当证据但要求互证与反例检验；判据是「三个人的直觉＋一 |
-| 9 | `cangjie-williamson-knowledge-and-its-limits-modal-epistemology` | 换成「假如差一点」，很多问题就清楚了 | 当判断只依据「实际发生了什么」，而忽略了「差一点就发生」的情形时使用：模态核查——把判断放进临近可能世界检验；判据是「三 |
-| 10 | `cangjie-williamson-knowledge-and-its-limits-no-definition-obsession` | 别犯「定义强迫症」 | 当一件事做了很久却从没被清楚说明「它到底是什么」时就急着上指标时使用：先清义后上量——把核心词说清再谈测量；判据是「一句 |
-| 11 | `cangjie-williamson-knowledge-and-its-limits-citation-tier` | 没核到原文，就把话降级 | 当你引用一部只见二手材料、译本差异大的著作，被要求给出原文依据时使用：引文分级——标明可核、措辞微异、转述推断三级；判据 |
-| 12 | `cangjie-williamson-knowledge-and-its-limits-framing-shift` | 换个框架，老问题自己消失 | 当一个老问题争了多年谁也说不动谁时使用：框架调换——查这个问题是否被某个错误预设制造出来；判据是「一处预设＋一次改问法」 |
+| 1 | `cangjie-williamson-knowledge-and-its-limits-knowledge-first` | 知识优先：以知识解释其他认识论概念 | 当认识论试图把知识还原为真、信念和正当化的组合时使用：把知识作为基本解释概念 |
+| 2 | `cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state` | 知识是一种事实性的、世界关联的心理状态 | 当知识被当作外部事实清单，或被认为只由头脑内部状态决定时使用 |
+| 3 | `cangjie-williamson-knowledge-and-its-limits-cold-sequence` | 反明证性：状态成立，不保证主体当下知道它成立 | 当主体被认为只要某个状态真实存在，就必然能够即时知道时使用 |
+| 4 | `cangjie-williamson-knowledge-and-its-limits-modal-epistemology` | 怀疑论论证审查：检查证据透明性假设 | 当怀疑论论证声称现实情形与怀疑情形中主体拥有相同证据时使用 |
+| 5 | `cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge` | 证据与知识：不要把证据等同于可随时报告的信息 | 当讨论主体拥有什么证据、证据是否透明以及正当化如何依赖证据时使用 |
+| 6 | `cangjie-williamson-knowledge-and-its-limits-assertion-norm` | 断言规范：只断言自己知道为真的内容 | 当判断是否可以把某个命题作为事实断言时使用 |
+| 7 | `cangjie-williamson-knowledge-and-its-limits-structural-unknowability` | 结构性不可知：真理与可知性不能简单等同 | 当论证假设所有真理原则上都可知，或把未知等同于暂时缺少信息时使用 |
+
+## 全书结构
+
+- Introduction
+- 1 A State of Mind
+- 2 Broadness
+- 3 Primeness
+- 4 Anti-Luminosity
+- 5 Margins and Iterations
+- 6 An Application
+- 7 Sensitivity
+- 8 Scepticism
+- 9 Evidence
+- 10 Evidential Probability
+- 11 Assertion
+- 12 Structural Unknowability
+- 6个附录（相关系数、知识迭代计数、形式模型、迭代概率、非对称认识模型、合取分布）
+
+## 合并与删除记录
+
+- “别先定义知识”“框架转换”并入“知识优先”，避免把知识优先误写成反对一切定义的通用方法。
+- “冷序列”和“无绝对自知”并入“反明证性”，保留渐变过程与辨别阈值论证。
+- 删除“Gettier产业”：将知识分析争论泛化成组织管理方法，原著依据不足。
+- 删除“安全性替代正当化”：混淆安全条件与Williamson的敏感性章节；不能把安全性说成该书的知识定义。
+- 删除“直觉不是神谕”：属于一般研究纪律，非本书独立方法。
+- 删除通用“引用层级”卡，避免与其他书目项目的来源管理工具重复。
+- 新增“证据与知识”和“结构性不可知”，补足全书第9、10、12章的重要论题。
+
+## 证据边界
+
+- 已核OUP官方全书摘要、完整目录，以及第2、3、4、8、11、12章的公开摘要。
+- 全书正文及第7章敏感性、第9—10章证据与概率的详细论证需要机构订阅；本轮未取得完整正文。
+- 不将章节标题或摘要扩写为未经核验的逐页论证；尤其不把敏感性与安全性混为一谈。
