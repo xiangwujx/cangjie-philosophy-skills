@@ -44,3 +44,11 @@ Fichte《全部知识学的基础》试图为知识和经验寻找一个无条�
 - 本卡是项目级比较工具，不归属Fichte原著方法。
 
 蒸馏修订：2027-01-01。
+
+## 比较材料来源
+
+- Fichte, *Grundlage der gesammten Wissenschaftslehre als Handschrift für seine Zuhörer* (1794/1795；本项目所用重印文本为1802年改进版收入I. H. Fichte编《Sämmtliche Werke》卷一，1845年版)。
+- Kant, *Kritik der reinen Vernunft* (1781/1787)。
+- Kant, *Kritik der praktischen Vernunft* (1788)。
+
+本卡属于项目级比较工具；Kant文本必须独立核读，不以Fichte的转述替代Kant原文。
