@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-game-as-truth
 description: |
   当你在一次活动（会议、排练、比赛、教学）中过度控制流程，结果人人敷衍时使用：游戏检验——看参与者是否进入「被事情带着走」的状态，而不是被安排着走；判据是「一处投入迹象＋一次减少控制」。适用于活动组织、课堂教学、团队建设、文艺排练。不适用于须严格按规程操作的安全作业（按规程）。英文触发： the game plays the players.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 一部 游戏说；合规说明 五
+source_chapter: 第一部：艺术作品的存在方式与游戏概念
 tags: [gadamer, play, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-language-as-horizon]
 ---
