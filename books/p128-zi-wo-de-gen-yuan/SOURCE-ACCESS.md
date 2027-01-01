@@ -364,3 +364,12 @@ Charles Taylor, “Précis of *Sources of the Self*,” *Philosophy and Phenomen
 - expressivism-voice：补入表现主义转向与前两项变化的结构联系，以及创造性想象、自然作为来源、真实性理想和赫尔德思想的关系。
 
 **核验边界：**此文是作者本人公开发表的全书摘要，可直接核验作者对全书结构的自我说明；它不能代替1989年原著第二至第五部分的逐章正文核验。本轮没有使用来源不明的扫描站点，也没有将其作为原著全文来源。
+
+
+## 21. 第二章身份、对话关系和时间叙事的学术定位补证（2027-01-01）
+
+1. Abbott 2020年论文全文：<https://onlinelibrary.wiley.com/doi/10.1111/jtsb.12258>。该文直接引述Taylor（1989, pp.27、30）的身份定向论点，并将“webs of interlocution”定位于pp.33、35–36。论文同时指出，Taylor强调自我由语言和对话关系构成，但没有充分解释互动过程如何具体形成身份；此批评可作为dialogical-self的适用边界。
+2. 开放获取论文：<https://revistas.usal.es/tres/index.php/1130-3743/es/article/download/teri.25970/26607?inline=1>，直接引述Taylor（1989, p.47）关于“我是谁”须联系“我如何成为现在的我”的论述，并讨论过去、当下和未来投向之间的叙事关系。
+3. 开放学术章节：<https://api.pageplace.de/preview/DT0400.9781845407162_A26060250/preview-9781845407162_A26060250.pdf>，将Taylor的“webs of interlocution”定位于p.36、身份叙事与时间性定位于pp.47–52，并提供相关二手分析。
+
+**边界：**以上为可读取的学术二手研究与原著页码引证，不是1989年原著正文。dialogical-self只据此保留语言/关系构成论，不声称Taylor提供完整经验性社会化机制；narrative-identity只据此保留身份时间性与叙事方向，不把Taylor与MacIntyre的理论合并。
