@@ -1,66 +1,51 @@
 ---
 name: cangjie-feuerbach-essence-of-christianity-species-being
 description: |
-  当一个个体被要求代表全部（一个人就是全部村民、一个干部就是全部政府），或反过来个体说自己只代表自己时使用：类核——查个体与「类」（全体、共同体）的关系；判据是「一处个体限度＋一条类的承担方式」。适用于群众工作、代表制、组织文化、职业伦理。不适用于须依职责权限办事的事项（按权限）。英文触发： species-being.
+  当你分析个人能力、人的共同本质或宗教中的神性属性时使用：区分个体有限能力与人类类本质的共同能力，检查理性、意志、爱等属性如何在不同个体和人与人的关系中得到实现；判据是“个体限度—共同能力—人际实现—宗教对象化”。适用于哲学人类学、教育和共同体关系分析，不用于抹平个体差异。英文触发： distinguish individual limits from species capacities.
 source_book: 路德维希·费尔巴哈《基督教的本质》
-source_chapter: 导论一；二（概念表）
-tags: [feuerbach, concept, cangjie]
-related_skills: [cangjie-feuerbach-essence-of-christianity-projection-and-restitution, cangjie-feuerbach-essence-of-christianity-reason-will-heart, cangjie-feuerbach-essence-of-christianity-who-controls-projection]
----
+source_chapter: "导论第一章第一节；第一部分第十六章"
+tags: [feuerbach, species-being, anthropology, cangjie]
+related_skills: [cangjie-feuerbach-essence-of-christianity-projection-and-restitution, cangjie-feuerbach-essence-of-christianity-dependence-feeling]
 
-# 「类本质」：个人穷尽不了人
+# 从个体限度理解人的类本质
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-解析述主链与概念表：人的本质是理性、意志、心 → 类本质个体无法穷尽 → 必设一对象承载类本质 → 该对象即上帝；须掌握本质（Wesen）、类（Gattung）等概念（二；三·1.3）。
+费尔巴哈把理性、意志和爱（情感）视为人的基本本质力量。个体的知识、意志和生命都有限，人的类本质则通过众多个体的差异、互补和共同生活得到更充分的实现。宗教把属于人类共同本质的能力和完满性集中为一个神圣的、个人化的存在。爱和人与人的关系，使类不只是抽象概念，而成为可感的现实关系。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+不要把个体的有限性误认为人类能力的边界；从个体与他人的互补关系中理解类本质。
 
-一个人装不下整个人类。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把类本质判为主链第二环（二）。
-
-## A2 — 触发场景
-
-把一个人的表现当成一群人的全部。
+讨论人的本性、个体与共同体的关系，或解释为什么宗教把智慧、爱、正义和全能等属性集中赋予一个神圣主体。
 
 ## E — 可执行步骤
 
-1. 写下这个个体
-2. 写他能代表什么
-3. 写他代表不了什么
-4. 写「类」由谁承担（制度、共同体、他人）
-5. 改一次表述或安排
-6. 记录效果
+1. 写出正在讨论的个体能力或属性。
+2. 区分该能力在个体身上的现实限度与人类共同生活中可能达到的范围。
+3. 识别不同个体在知识、意志、情感和实践上的差异与互补。
+4. 找出使这些能力得以共同实现的人际关系，如交流、友爱、合作和照料。
+5. 若分析宗教表象，检查它是否把类的共同能力集中为一个完满的神圣个体。
+6. 说明个体、他人和类本质之间的关系，避免把某个个人当成人类整体的完整代表。
 
-**预期产出**：个体、能代表、不能代表、类承担、改、效果。
+**预期产出**：个体能力、个体限度、类的共同能力、互补关系、宗教表象及解释。
 
-**判停条件**：须依职责权限办事的事项，按权限。
+## B — 边界与使用纪律
 
-## B — 边界
-
-类概念较抽象：解析要求落安排；故本卡要求改（二）。
-
-### 使用纪律
-
-- R 段为解析稿对 二、1.3 的转述。
-- 须一处个体限度。
-- 须一条类的承担方式。
+- “类”是费尔巴哈的人本学概念，不等同于生物分类或简单的多数意见。
+- 不能以类本质为理由抹平个体差异、压制个人权利，或要求某个个体牺牲自身来代表整体。
+- 理性、意志和爱是作者提出的人的基本本质力量；将它们转化为组织或教育评价表，是项目级应用，不是作者给出的管理量表。
+- 本卡解释的是费尔巴哈的哲学人类学，不是对所有宗教中“神性属性”的普遍经验定律。
 
 ## 相关 Skills
 
-- `cangjie-feuerbach-essence-of-christianity-projection-and-restitution`
-- `cangjie-feuerbach-essence-of-christianity-reason-will-heart`
-- `cangjie-feuerbach-essence-of-christianity-who-controls-projection`
+- `cangjie-feuerbach-essence-of-christianity-projection-and-restitution`：将宗教谓词还原为人的能力和关系。
+- `cangjie-feuerbach-essence-of-christianity-dependence-feeling`：进一步分析具体情感与需要。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：路德维希·费尔巴哈《基督教的本质》（解析稿：路德维希·费尔巴哈《基督教的本质》.md）
-- **蒸馏日期**：2026-12-23。
+Ludwig Feuerbach, *Das Wesen des Christentums* (1841), Introduction, Chapter I, §1; Part I, Chapter XVI. 参照George Eliot英译本第二德文版文本。
+
+蒸馏日期：2027-01-01。
