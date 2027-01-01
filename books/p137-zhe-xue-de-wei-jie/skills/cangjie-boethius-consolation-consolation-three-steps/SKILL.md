@@ -22,7 +22,7 @@ related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-co
 
 ## A1 — 原著内容与项目迁移
 
-本项目原有分析把三级换框判为可完整搬用到任何重大挫折现场的启示（前言 应用）。
+本卡将五卷论证归纳为三步阅读路线；该结构为项目综合，不能说成适用于任何重大挫折的作者方法。
 
 ## A2 — 触发场景
 
@@ -43,11 +43,11 @@ related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-co
 
 ## B — 边界
 
-换框非逃避：本项目原有分析要求不否认损失；故本卡第一步须承认损失（前言）。
+换框不是逃避损失：项目流程第一步必须准确承认损失和现实后果。
 
 ### 使用纪律
 
-- R 段为本项目原有分析对 前言 应用 的转述。
+- R段为拉丁文原著相关论述的中文转述，非逐字引文；具体原文位置见source_chapter与AUDIT.md。
 - 须三步各一句。
 - 须新动作。
 
