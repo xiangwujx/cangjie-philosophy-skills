@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-primary-secondary
 description: |
   当把对象自身的性质与对象引起的感受混为一谈时使用。依据洛克第二卷第八章：第一性质属于物体本身，第二性质是物体凭借第一性质产生感觉观念的能力。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book II, Chapter VIII"
 source_edition: "1700 fourth edition"
 provenance: author-concept
