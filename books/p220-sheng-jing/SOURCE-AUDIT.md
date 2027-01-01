@@ -119,7 +119,7 @@
 | `cangjie-bible-equitable-mutual-aid-allocation` | 《哥林多后书》8:1–24；9:5–7 | 自愿按能力筹集、按缺口调配，避免负担转嫁并由多人共同经办 | 已写入；特定教会救济情境与现代财务操作已分层 |
 | `cangjie-bible-conscience-disagreement-accommodation` | 《罗马书》14:1–23；15:1–7 | 对非核心实践分歧彼此接纳，尊重良心并避免使人跌倒 | 已写入；已限定侵害、强迫和公共安全事项的边界 |
 | `cangjie-bible-periodic-debt-release-and-land-restoration` | 《申命记》15:1–18；《利未记》25:8–55 | 周期性豁免债务、开放困难借贷、释放时给予资源并保留土地赎回路径 | 已写入；古代盟约法律与现代制度类比已分层 |
-| `cangjie-bible-status-bias-audit` | 《雅各书》2:1–9 | 比较相似情境下不同身份者的接待与待遇，识别地位偏待 | 已写入；合理差异化需要与身份歧视已区分 |
+| `cangjie-bible-status-bias-audit` | 《雅各书》2:1–9；比较《哥林多前书》11:17–34 | 比较相似情境下不同身份者的接待与待遇，识别地位偏待 | 已写入；合理差异化需要与身份歧视已区分 |
 | `cangjie-bible-eager-reception-and-source-verification` | 《使徒行传》17:10–12 | 积极接收信息，同时每日回到原始经文核验其主张 | 已写入；现代应用所需证据类型与经文内部核验已区分 |
 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 《申命记》24:10–22 | 限制抵押取用、及时支付贫困雇工工资、保护弱势者权利并保留收割剩余 | 已写入；古代律法与现代担保、劳动和社会保障制度已分层 |
 | `cangjie-bible-public-grievance-and-restitution-process` | 《尼希米记》5:1–19 | 汇集群体申诉、公开问责、停止不当索取、恢复资源并核查承诺 | 已写入；古代省长与共同体程序同现代申诉问责制度已分层 |
@@ -361,3 +361,14 @@
 - **原文核对**：WLC《尼希米记》5章 https://www.bible.com/bible/3585/NEH.5.WLC；WLC辅本文本 https://www.openbible.com/wlco/nehemiah/5.htm；相关研究 https://www.tyndalebulletin.org/article/30241-contextual-influences-in-readings-of-nehemiah-5-a-case-study/。
 - **来源边界**：现代申诉保护、独立核查、利益冲突管理和补偿追踪属于当代操作化；古代省长权力、祭司见证和共同体誓约不可直接移植。
 - **结论**：新增一张卡，P220文本方法卡总数由22增至23；项目级工具仍为4张。
+
+
+### 《哥林多前书》11章共同餐食与身份偏待卡的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《哥林多前书》11:17–34，未另建独立 Skill，而是将其作为身份偏待卡的比较文本：
+
+- **文本观察**：11:17–22批评共同聚会中的分裂与各自先顾自己的餐食，造成有人饥饿、有人过量，并使“没有的人”蒙羞；11:33要求聚集吃饭时彼此等候。
+- **与《雅各书》2章的关系**：《雅各书》以富人与穷人进入聚会时的差别接待为例；《哥林多前书》以共同餐食中的资源差异和羞辱为例。两段都能支持检查共同体内部的实际待遇，但场景和论证重点不同。
+- **方法处理**：不新建重复卡，将《哥林多前书》11:17–34纳入 `cangjie-bible-status-bias-audit` 的比较文本，补充“共同活动中是否有人被排除、饥饿或羞辱”的检查点。
+- **解释边界**：学界对当时聚餐形式、参与者到达时间及资源差异的具体社会史重建存在争论；卡片仅据文本明确批评的分裂、先顾自己、有人饥饿和羞辱“没有的人”提炼，不把某一具体重建写成确定事实。
+- **原文与研究**：SBLGNT文本 https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt；Cambridge研究摘要 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/if-anyone-hungers-an-integrated-reading-of-1-cor-111734/174EA078797795AEE1597696AC76722B；另一种解释视角 https://www.uibk.ac.at/iup/buch_pdfs/matthew_paul_others/10.152033187-66-5.pdf。
