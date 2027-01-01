@@ -8,9 +8,16 @@
 - 结构：五卷；散文与诗歌交替（prosimetrum），各卷由若干Prosa与Metrum组成。
 - 作品采用作者与哲学女神的对话形式。它是哲学文学作品，不是现代心理治疗手册。
 
-## 2. 拉丁文原典与批判版
+## 2. 拉丁文原典与版本记录
 
-剑桥大学Boethius项目推荐以下拉丁文版本：
+已确认两条可直接对应本书的拉丁文版本记录：
+
+- H. F. Stewart、E. K. Rand 编校，*The Theological Tractates; The Consolation of Philosophy*，1918年，拉丁文版本记录（Perseus CTS：`urn:cts:latinLit:stoa0058.stoa001.perseus-lat2`；另有 `opp-lat4` 记录）。
+- Wilhelm Weinberger 编校，*Anicii Manlii Severini Boethii Philosophiae Consolationis libri quinque*，CSEL 67，1934年，拉丁文版本记录（Perseus CTS：`urn:cts:latinLit:stoa0058.stoa001.opp-lat3`）。
+
+可连续阅读的数字拉丁文全文见 Ganino/O'Donnell 超文本版本；其页面声明文本据 Weinberger（Vienna, 1935）版本生成。该全文可作为五卷定位和关键段落阅读底本，但不应把它误称为对1918与1934两版逐字校勘后的合成本。
+
+剑桥大学Boethius项目推荐以下现代拉丁批判版：
 
 1. L. Bieler (ed.), Anicii Manlii Severini Boethii Philosophiae Consolatio, Corpus Christianorum Series Latina 94, Turnhout: Brepols, 1957; revised edition 1984。
 2. C. Moreschini (ed.), Boethius: De consolatione philosophiae, Bibliotheca Teubneriana, Munich/Leipzig: K. G. Saur, 2000; second edition 2005。
@@ -40,7 +47,7 @@ P137现有卡片未注明所据中文译本。本轮不擅自指定某一译本�
 
 | 卷 | 主题 | 关键位置 |
 |---|---|---|
-| Book I | 囚徒的哀歌、哲学女神诊断心灵疾病 | Prosa 1–6；Prosa 4叙述指控与政治遭遇；Prosa 6诊断三项精神疾病 |
+| Book I | 囚徒的哀歌、哲学女神诊断心灵疾病 | Prosa II诊断其暂时忘记自身；Prosa IV叙述指控与政治遭遇；Prosa VI进一步追问其对人的本性、世界目的与神治理的认识 |
 | Book II | 命运之轮与世俗福分的无常 | Prosa 1–8；尤其Prosa 1–2 |
 | Book III | 真幸福、至善与世俗假善 | Prosa 2–12；尤其Prosa 10关于至善/上帝 |
 | Book IV | 善恶、恶人的无力、天意与命运 | Prosa 2–7；尤其Prosa 6区分Providentia与Fatum |
@@ -50,8 +57,8 @@ P137现有卡片未注明所据中文译本。本轮不擅自指定某一译本�
 
 | Skill | 原著位置 | 来源判断与使用边界 |
 |---|---|---|
-| dose-by-stage | Book I Prosa 6；Books II–V整体论证次序 | Book I确实诊断三项心灵疾病；把五卷组织为三级安慰剂量是项目级叙事重建，不是作者明示的三阶段治疗法 |
-| forgot-who-you-are | Book I Prosa 6 | 女神指出Boethius暂时忘记了自身；“身份复述三问”是项目级迁移，不等同柏拉图式回忆说的完整论证 |
+| dose-by-stage | Book I Prosa II、Prosa VI；Books II–V整体论证次序 | Book I Prosa II出现“暂时忘记自己”的诊断；Prosa VI追问其对人的本性、世界目的及神治理的认识。将五卷安排为分阶段安慰流程属于项目级结构模型，不是作者明示的剂量协议 |
+| forgot-who-you-are | Book I Prosa II | 女神说Boethius暂时忘记自身（sui paulisper oblitus est）；“身份复述三问”是项目级迁移，不等同柏拉图式回忆说的完整论证 |
 | wheel-of-fortune | Book II Prosa 1–8 | 命运之轮及其无常有直接文本依据；“剩下清单”是项目工具 |
 | true-happiness | Book III Prosa 2–12，尤其Prosa 10 | 至善与真正幸福的论证有文本依据；不能把世俗善一概说成毫无价值，也不能把德性/至善简单等同职业目标 |
 | false-goods | Book III Prosa 2–8 | 财富、荣誉、权力、名声、快乐等不能单独构成完整幸福；“三项缺陷检查”是项目级分析 |
@@ -66,7 +73,7 @@ P137现有卡片未注明所据中文译本。本轮不擅自指定某一译本�
 ## 7. 关键概念边界
 
 1. **哲学治疗**：文本以哲学女神诊断并劝慰囚徒，是文学化哲学对话；不能直接等同临床心理治疗。
-2. **三项疾病与三级剂量**：Book I Prosa 6明确列出三项心灵疾病；“三级安慰剂量”是对全书结构的项目级归纳，不应说成作者提出的治疗协议。
+2. **遗忘诊断与分阶段安慰**：Book I Prosa II出现“暂时忘记自己”的表述；Book I Prosa VI进一步诊断其对人的本性、世界目的和神治理的认识混乱。全书分阶段安慰流程是项目级归纳，不是作者明示的治疗协议。
 3. **命运之轮**：强调外在福分的无常，不代表受害者应放弃合法权利或现实救济。
 4. **至善与世俗善**：世俗善不足以单独构成完整幸福，不等于财富、健康、关系和公共善在现实生活中毫无价值。
 5. **恶与苦难**：Boethius的神学解释不能被当作经验事实；不得对受苦者说“苦难必然使你更好”。
