@@ -43,7 +43,7 @@ related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangji
 
 ## B — 边界
 
-效果不可全知：解析稿未主张彻底透明；故本卡只求承认（二部）。
+效果历史反思不能使历史影响完全透明；本项目流程只要求识别并承认部分影响。
 
 ### 使用纪律
 
