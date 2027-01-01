@@ -3,7 +3,8 @@ name: cangjie-gadamer-truth-and-method-prejudice-rehabilitate
 description: |
   当有人要求你「完全客观、不带任何先入之见」去理解一个人、一个地方、一份材料时使用：前见分辨——区分使人盲目的前见（阻碍理解）与使人能听见的前见（提供入口）；判据是「两类前见各一例＋一处检验」。适用于调研、跨文化沟通、审稿、历史研究。不适用于须回避利益冲突的评审程序（按程序）。英文触发： prejudices that enable understanding.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 前见之 rehabilitate；合规说明 五 译名
+source_chapter: Part II: Prejudice and Tradition; the hermeneutic circle
+provenance: hegel_textual_prejudice_concept_plus_project_level_prejudice_review
 tags: [gadamer, prejudice, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangjie-gadamer-truth-and-method-horizon-fusion, cangjie-gadamer-truth-and-method-effective-history]
 ---
