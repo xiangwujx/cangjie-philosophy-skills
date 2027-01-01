@@ -8,7 +8,7 @@ tags: [boethius, fortune, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-forgot-who-you-are, cangjie-boethius-consolation-true-happiness]
 ---
 
-# 命运是个轮子，本来就要转
+# 命运之轮：先看它怎么转
 
 ## R — 原著论述资源
 
