@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-internal-check
 description: |
   当一个人（或团队）凡事「我心里过得去就行」，拒绝外部核对时使用：双检机制——保留自省，同时设一项外部检验（他人意见、数据、程序）；判据是「一项外部检验＋一次执行」。适用于干部自律、家庭教育、专业判断、组织决策。不适用于须独立完成的保密判断（按保密）。英文触发： self-check needs an outer check.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 5 层 难点；合规说明
+source_chapter: Project-level external verification safeguard; not a direct author method
+provenance: project_level_internal_external_review_safeguard
 tags: [wangyangming, check, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-extend-liangzhi, cangjie-wang-yangming-chuanxilu-self-examination, cangjie-wang-yangming-chuanxilu-four-sentences]
 ---
