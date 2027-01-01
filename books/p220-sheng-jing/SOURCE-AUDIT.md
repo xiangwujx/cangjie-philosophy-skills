@@ -804,3 +804,14 @@
 - **边界**：58章批判禁食与压迫并存的特定实践，不是否定所有禁食或礼仪；现代应用须核实实际劳动关系和资源分配，不能仅凭宗教活动形式作事实指控。
 - **原文与研究核对**：WLC《以赛亚书》58章 https://www.biblegateway.com/passage/?search=Isaiah+58&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=isa+58%3A1-12；Working Preacher, “Commentary on Isaiah 58:1–12” https://www.workingpreacher.org/commentaries/revised-common-lectionary/ash-wednesday/commentary-on-isaiah-581-12-4；Cambridge Bible for Schools and Colleges https://biblehub.com/commentaries/cambridge/isaiah/58.htm。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；先知性公共伦理卡补入劳动关系、基本生活资源和社会修复的检查维度。
+
+
+### 《以西结书》34:1–16领导者积极照护责任的交叉核对（2027-01-02）
+
+本轮核对 WLC《以西结书》34:1–16，将其作为 `cangjie-bible-power-restraint-through-law` 的比较文本，不新增独立Skill。
+
+- **文本观察**：34:2–6责备牧者只顾自身利益、取用羊群资源，却不喂养羊群；没有扶助软弱者、医治患病者、包扎受伤者、带回走失者或寻找失丧者，反而以强暴和严厉辖制；34:7–10宣告追究牧者责任；34:11–16描写上帝亲自寻找、聚集和照护羊群。
+- **方法补充**：权力约束不仅要审查自利、资源攫取和支配行为，还要审查掌权者是否履行积极保护义务：寻找被遗漏者、扶助弱者、修复伤害、保障群体基本福祉。
+- **与既有卡的关系**：《申命记》17章约束君王自我扩张；《撒母耳记上》8章警示王权对百姓的索取；《彼得前书》5章禁止辖制；《箴言》31章要求保护缺乏辩护能力者；《以西结书》34章补充牧者对群体的积极照护责任。各段文本语境不同，不拼成一套古代统一宪制。
+- **原文与研究核对**：WLC《以西结书》34章 https://www.biblegateway.com/passage/?search=Ezekiel+34&version=WLC；Daniel I. Block, *The Book of Ezekiel, Chapters 25–48* (NICOT)；Leslie C. Allen, *Ezekiel 20–48* (WBC)；领导者照护责任研究 https://repository.sbts.edu/bitstream/handle/10392/5270/Ashley_sbts.pdp_0207A_10284.pdf。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；权力约束卡补入领导者积极照护义务。
