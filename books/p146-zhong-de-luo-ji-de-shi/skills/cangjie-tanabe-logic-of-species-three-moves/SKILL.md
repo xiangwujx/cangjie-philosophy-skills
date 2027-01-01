@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- R段依据目标论文第1–2节；“三招”框架属于项目级综合。
 - 须三招各一条。
 - 须一处问题。
 
