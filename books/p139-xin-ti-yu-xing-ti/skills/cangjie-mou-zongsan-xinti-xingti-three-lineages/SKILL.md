@@ -5,7 +5,7 @@ description: |
 source_book: 牟宗三《心体与性体》
 source_chapter: 第一册：宋明儒学三系论（原著摘录页码约pp.47–49、58–63）
 tags: [mou, lineage, cangjie]
-related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou-zongsan-xinti-xingti-panjiao-method, cangjie-mou-zongsan-xinti-xingti-zhu-biezi]
+related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-zhu-biezi]
 ---
 
 # 分系不按人分，按义理分
@@ -54,7 +54,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-activity-ontology, cangjie-mou
 ## 相关 Skills
 
 - `cangjie-mou-zongsan-xinti-xingti-activity-ontology`
-- `cangjie-mou-zongsan-xinti-xingti-panjiao-method`
+- `cangjie-mou-zongsan-xinti-xingti-zhu-biezi`
 - `cangjie-mou-zongsan-xinti-xingti-zhu-biezi`
 
 ## 审计信息
