@@ -8,7 +8,7 @@ tags: [plato, desire, cangjie]
 related_skills: [cangjie-plato-symposium-eros-as-intermediary, cangjie-plato-symposium-refute-premise, cangjie-plato-symposium-beauty-as-generative]
 ---
 
-# 爱是对缺失的欲求：先查缺什么
+# 爱从匮乏出发，指向善的持有
 
 ## R — 原文 / 原著方法论资源
 
