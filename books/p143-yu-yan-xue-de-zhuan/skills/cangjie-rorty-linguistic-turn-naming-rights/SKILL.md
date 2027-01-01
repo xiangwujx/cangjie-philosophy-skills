@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-naming-rights
 description: |
   当一项工作、一个做法、一次经验在传播中被别人命名，含义被带走时使用：命名权——尽早为自己做的事定一个准确名字，并给出定义；判据是「一个姓名＋一句定义」。适用于经验推广、品牌与项目命名、基层创新、学科建设。不适用于须依上级统一口径命名的正式事项（按口径）。英文触发： whoever names, writes history.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.3 接受史；合规说明
+source_chapter: Rorty Introduction and the anthology title; term history of “linguistic turn”
+provenance: project_level_terminology_history_and_naming_audit
 tags: [rorty, history, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-second-preface, cangjie-rorty-linguistic-turn-missing-continent]
 ---
