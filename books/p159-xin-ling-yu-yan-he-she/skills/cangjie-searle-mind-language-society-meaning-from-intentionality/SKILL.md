@@ -1,66 +1,50 @@
 ---
 name: cangjie-searle-mind-language-society-meaning-from-intentionality
 description: |
-  当一句话被当成有固定客观含义，而说者与听者的意图完全不同时使用：意义溯源——先找说话人的意向，再看语言约定；判据是「一处意向＋一处约定差」。适用于公文用语、群众沟通、跨部门协作、合同解释。不适用于须依文本文义作法律解释的裁判（按解释规则）。英文触发： meaning derives from intentionality.
+  当解释语言意义的来源时使用：区分心灵的内在意向性与语言符号的派生意向性，并保留公共语言规则和交际情境的作用。判据是“心理状态的满足条件＋符号的派生意义＋语言惯例”。不把意义简化为说话者私人意图。
 source_book: 约翰·塞尔《心灵、语言和社会》
-source_chapter: 第 6 章
-tags: [searle, language, cangjie]
-related_skills: [cangjie-searle-mind-language-society-chinese-room, cangjie-searle-mind-language-society-counts-as-y, cangjie-searle-mind-language-society-truth-independent-of-us]
----
+source_chapter: "第四章《意向性》；第六章《语言如何运作》"
+provenance: author-concept
+tags: [searle, intentionality, meaning, cangjie]
+related_skills: [cangjie-searle-mind-language-society-chinese-room, cangjie-searle-mind-language-society-biological-naturalism, cangjie-searle-mind-language-society-collective-intentionality]
 
-# 意义是从心里借来的
+# 语言意义依赖心灵意向性，但不等于私人意图
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析述：语言建立在心灵的基础上——意义源于意向性，句法不能凭空产生语义（第 6 章）。
+塞尔区分心灵状态的内在意向性与语言符号的派生意向性。人的信念、愿望和意图具有内在的满足条件；语言符号之所以能表示某物，依赖使用者的意向性活动及公共语言规则。语言意义不能仅靠符号形式本身产生，也不能简化为说话者不受规则约束的私人意图。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+同时考察心理状态、符号表达、语言惯例和交际对象，解释意义如何形成。
 
-话的意思，是从人心里来的。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「意义源于意向」判为第 6 章的基本命题（第 6 章）。
+第四章讨论意向状态的结构、满足条件、意向因果和背景；第六章讨论言语行为、意义和交际，说明语言如何作为人类行动发挥作用。
 
 ## A2 — 触发场景
 
-「文件就是这么写的」——写的人不是这个意思。
+有人认为符号只要按规则排列就自动具有意义，或认为只要说话者心里有意图，表达就必然成功传达。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 抄下那句有歧义的话
-2. 写说话人自述的意图
-3. 写语言约定的一般理解
-4. 标两者差距
-5. 改写一句消除歧义
-6. 请对方确认
+1. 写出表达式及其语言使用情境。
+2. 确认说话者相关的信念、愿望或意图。
+3. 说明心理状态的满足条件。
+4. 检查表达式依赖的公共语言规则和惯例。
+5. 分析听者如何识别表达的意义和施事力量。
+6. 区分符号形式、说话者意图与实际交际效果。
 
-**预期产出**：原话、意图、约定、差距、改写、确认。
-
-**判停条件**：须依文本文义作法律解释的裁判，按解释规则。
+**预期产出**：心理状态、满足条件、语言规则、表达意义和交际关系。
 
 ## B — 边界
 
-意向说不能取代文义：解析并与奥斯汀/格赖斯之争对读；故本卡要求并列（第 6 章）。
+- 派生意向性不意味着语言意义只是私人心理状态。
+- 句法规则本身不足以保证语义理解。
+- 说话者意图不能脱离语言惯例和交际语境独立决定全部意义。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第 6 章 的转述。
-- 须一处意向。
-- 须一处约定差。
+John R. Searle, *Mind, Language and Society* (1998), ch. 4, “How the Mind Works: Intentionality”; ch. 6, “How Language Works”.
 
-## 相关 Skills
-
-- `cangjie-searle-mind-language-society-chinese-room`
-- `cangjie-searle-mind-language-society-counts-as-y`
-- `cangjie-searle-mind-language-society-truth-independent-of-us`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·塞尔《心灵、语言和社会》（解析稿：约翰·塞尔《心灵、语言和社会》Y.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
