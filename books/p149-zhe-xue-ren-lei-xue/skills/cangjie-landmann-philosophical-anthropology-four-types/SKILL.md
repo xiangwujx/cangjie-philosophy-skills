@@ -18,7 +18,7 @@ related_skills: [cangjie-landmann-philosophical-anthropology-three-uses-of-anthr
 
 ## I — 方法论骨架
 
-关于人的说法再多，也就四类。
+在本书的结构中，兰德曼以四种主要的人类自我解释组织哲学人类学讨论。
 
 ## A1 — 原著中的应用
 
