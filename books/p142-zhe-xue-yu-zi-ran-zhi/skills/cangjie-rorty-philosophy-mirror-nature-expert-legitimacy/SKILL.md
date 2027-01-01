@@ -2,8 +2,9 @@
 name: cangjie-rorty-philosophy-mirror-nature-expert-legitimacy
 description: |
   当「专家意见」「科学结论」被用来终止讨论、压制质疑时使用：合法性核查——查这条专业话语谁受益、能否被外行验证、有无反对的专业意见；判据是「一项受益方＋一条可验证路径」。适用于基层治理、公共卫生沟通、项目论证、媒体审读。不适用于须依专业规程处置的技术安全事项（按规程）。英文触发： expertise can serve power.
-source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 1.2 时代症候；1.4 批判 ④
+source_book: Richard Rorty, The Philosopher as Expert (supplementary essay in 2008 30th Anniversary Edition of Philosophy and the Mirror of Nature)
+source_chapter: 2008 30th Anniversary Edition supplementary essay: The Philosopher as Expert (not 1979 main text)
+provenance: cross_work_supplementary_essay_on_philosopher_as_expert_plus_project_level_institutional_audit
 tags: [rorty, politics, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie-rorty-philosophy-mirror-nature-strategic-misreading]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, 
 
 ## R — 原文 / 原著方法论资源
 
-解析指出反表象主义有其政治暗底：客观性话语曾为民主同盟，后成专家统治的护符；「专家知识与战争机器共谋」的合法性危机是其问题意识之一（1.2；1.4 批判 ④）。
+“The Philosopher as Expert”是Princeton 2008年三十周年版另收的Rorty未发表文章，不属于1979年八章正文。该文可作为专家角色问题的补充来源；本卡将其迁移为专家话语的制度审查工具，不能把它误归原版正文。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-conversation-not-court, 
 
 ## A1 — 原著中的应用
 
-解析稿把政治暗底判为本书问题意识的三股压力之一（1.2）。
+本卡主要依据2008年增补文章及Rorty更广泛的政治哲学问题意识，须与1979年正文分开标注。
 
 ## A2 — 触发场景
 
