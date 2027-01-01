@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-scope-of-reading
 description: |
-  当你要基于二手文献与部分章节写一份解析、报告或讲义时使用：范围声明——写明据哪些材料、哪些为转引、哪些为推断；判据是「三类材料＋一句不声称」。适用于读书报告、理论综述、培训讲义、审稿意见。不适用于须以原始档案为据的史学研究（按档案）。英文触发： declare your material base.
+  当你基于部分原文、二手研究或摘要撰写报告时使用：区分直接阅读、转引、摘要和推断，并说明未核验范围。这是仓颉项目的研究诚信工具，不是Rickert的方法。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 项目级阅读范围与证据声明（非Rickert原著章节）
 tags: [rickert, scholarship, cangjie]
