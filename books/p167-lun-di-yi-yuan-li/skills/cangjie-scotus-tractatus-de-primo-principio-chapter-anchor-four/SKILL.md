@@ -1,66 +1,44 @@
 ---
 name: cangjie-scotus-tractatus-de-primo-principio-chapter-anchor-four
 description: |
-  当你读一部结构严密但篇幅很短的论著，读完抓不住各章关系时使用：章线复原——按「可能性→存在概念→三重首要→属性」串成一条链；判据是「四环各一句＋一处承接」。适用于经典研读、读书会、课程设计、理论综述。不适用于须依原书章节顺序逐段精读的任务（按原序）。英文触发： four chapters, one line.
-source_book: 约翰·邓斯·司各脱《论第一原理》
-source_chapter: 质控说明（锚点制度：四章）
-tags: [scotus, structure, cangjie]
-related_skills: [cangjie-scotus-tractatus-de-primo-principio-three-primacies, cangjie-scotus-tractatus-de-primo-principio-univocity-of-being, cangjie-scotus-tractatus-de-primo-principio-simplicity]
----
+  当定位《论第一原理》的章节、结论或段落时使用。此卡为项目级结构工具：按四章论证进程定位，并注明所用校勘版的段落编号和页码。
+source_book: Project-level structure and citation tool for Scotus, Tractatus de Primo Principio
+source_chapter: "Four-chapter structure; edition-specific paragraph numbering"
+source_edition: "Porro 2008 Latin-Italian edition; compare Wolter 1966 and Mueller 1941"
+provenance: project-tool
+tags: [scotus, structure, citation, chapter-anchor]
+related_skills: [cangjie-scotus-tractatus-de-primo-principio-two-translations, cangjie-scotus-tractatus-de-primo-principio-proof-audit, cangjie-scotus-tractatus-de-primo-principio-necessary-being]
+# 按四章论证进程定位原文
 
-# 四章一条线：从可能到三重首要
+## R — 项目级依据
+《论第一原理》在现代校勘本中按四章组织，2008年Porro版将正文编号为段落1–95。不同版本的页码、段落编号和校勘符号可能不同，引用时必须注明具体版次。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+按章节确定论证主题，再用该版本的段落编号和页码定位；跨版本引用时保留章节与段落主题，不直接搬用另一版页码。
 
-解析列本书四章：第一章（心灵升华、证明的可能性）／第二章（存在概念的讨论）／第三章（三重首要性）／第四章（简单性、无限性、精神性）（质控说明·锚点）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-四章是一条线，不是四段话。
-
-## A1 — 原著中的应用
-
-解析稿把四章结构判为锚点制度的基础（质控说明）。
+## A1 — 四章结构
+1. **第一章**：本质秩序的四种划分及其分类基础。
+2. **第二章**：证明划分成员互斥、穷尽，并比较本质秩序。
+3. **第三章**：论证第一动力因、第一目的因和第一卓越者的三重优先性及其统一。
+4. **第四章**：论证第一自然的简单性、无限性、理智、意志和其他属性。
 
 ## A2 — 触发场景
+研究者引用“第35节”或“第4章”却不注明所用版本，导致不同译本的段落和页码无法对应。
 
-读完只记住几个术语。
+## E — 执行步骤
+1. 标明拉丁校勘本或译本。
+2. 先确定章节主题。
+3. 使用该版本的段落编号和页码。
+4. 对跨版本引文，核对段落首句或拉丁关键词。
+5. 记录译文与原文的术语差异。
+6. 不把2008年版的段落编号直接称为所有原始手稿的统一编号。
 
-## E — 可执行步骤
-
-1. 写四章各一句
-2. 标每章的核心术语
-3. 写一处承接关系
-4. 查是否漏掉一章
-5. 按线重讲一遍
-6. 请人复述
-
-**预期产出**：四句、术语、承接、漏章、重讲、复述。
-
-**判停条件**：须依原书章节顺序逐段精读的任务，按原序。
+**预期产出**：章节定位、段落编号、版本页码和跨版本对照信息。
 
 ## B — 边界
+- 四章结构以所用校勘版为定位框架；引用时仍需注明具体版本。
+- 2008年Porro版的1–95段编号不能未经核对就宣称为所有手稿共有的原始编号。
+- 章节定位工具不是司各脱提出的哲学方法。
 
-线化会削细节：解析以章为锚；故本卡要求每章配一例（质控说明）。
-
-### 使用纪律
-
-- R 段为解析稿对 质控说明 的转述。
-- 须四环各一句。
-- 须一处承接。
-
-## 相关 Skills
-
-- `cangjie-scotus-tractatus-de-primo-principio-three-primacies`
-- `cangjie-scotus-tractatus-de-primo-principio-univocity-of-being`
-- `cangjie-scotus-tractatus-de-primo-principio-simplicity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·邓斯·司各脱《论第一原理》（解析稿：约翰·邓斯·司各脱《论第一原理》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Scotus, *Tractatus de Primo Principio*, Porro ed. (2008), Chapters I–IV.
