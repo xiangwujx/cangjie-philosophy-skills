@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析此分辨判为第 1 层信息识别的关键（项目级信息识别）。
+本卡的三级分辨是项目概念边界工具，不是约纳斯明示的三阶分类法。
 
 ## A2 — 触发场景
 
