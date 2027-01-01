@@ -1,66 +1,55 @@
 ---
 name: cangjie-heidegger-question-concerning-technology-danger-expels-disclosure
 description: |
-  当一套解释框架（指标、模型、叙事）强势到让其他理解方式无法进入讨论时使用：驱逐核——查被挤掉的解蔽方式；判据是「一条独大的框架＋一条被挤掉的看法」。适用于绩效独大、单一叙事、舆论一律、学术范式垄断。不适用于须依统一口径对外表述的事项（按统一口径）。英文触发： danger expels other disclosures.
+  当一种解蔽方式强势到使其他显现方式失去空间时，使用海德格尔对技术危险与拯救的分析。危险不是机器本身，而是Ge-stell可能把一切解蔽都压缩为订置；拯救不是自动出现的技术修补，而需要沉思和对诗性、艺术性解蔽的开放。
 source_book: 马丁·海德格尔《关于技术的追问》
-source_chapter: 二·2.1 论点六；危险与拯救段
-tags: [heidegger, critique, cangjie]
-related_skills: [cangjie-heidegger-question-concerning-technology-enframing, cangjie-heidegger-question-concerning-technology-saving-grows-in-danger, cangjie-heidegger-question-concerning-technology-human-as-standing-reserve]
+source_chapter: Die Frage nach der Technik, 1954 Vorträge und Aufsätze, pp.28–40; compare GA7, pp.24–36
+provenance: author_argument
+tags: [heidegger, danger, saving, art, unconcealment, cangjie]
+related_skills: [cangjie-heidegger-question-concerning-technology-enframing, cangjie-heidegger-question-concerning-technology-not-anti-technology]
 ---
 
-# 真正的危险：别的看法都进不来了
+# 技术的危险与拯救：保持其他解蔽方式的可能
 
-## R — 原文 / 原著方法论资源
+## R — 原著论证
 
-解析述危险：座架作为强势解蔽会「驱逐其他一切解蔽可能」；危险是唯一解蔽方式的统治与人的被订造（2.1 论点六；危险与拯救段）。
+海德格尔明确指出，危险不在于技术机器本身，也不存在一个叫作“技术恶魔”的实体。真正的危险是Ge-stell把现实揭示为持存物，并可能驱逐其他解蔽方式，使人忘记解蔽本身也是一种发生。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+“危险所在，拯救亦生长”不是说危机自动产生解决方案。拯救必须从对技术本质的沉思中被看见和培育。文章结尾把艺术与诗性解蔽作为重要可能：艺术与技术本质相近，因为二者都涉及techne和解蔽；但艺术又与现代技术的促逼式订置根本不同。
 
-## I — 方法论骨架
+## I — 分析骨架
 
-不是它错了，是别的说法说不进来了。
+Ge-stell扩张 → 其他解蔽方式受排挤 → 人忘记解蔽本身 → 危险加深 → 沉思技术本质 → 培育诗性／艺术性解蔽的可能。
 
 ## A1 — 原著中的应用
 
-解析稿把驱逐判为危险之所在（论点六）。
+海德格尔分析Ge-stell如何遮蔽poiesis，并追问危险中是否蕴含拯救。结尾没有提出技术政策清单，而是将艺术和诗性重新带入技术问题，强调另一种解蔽可能。
 
 ## A2 — 触发场景
 
-「就这一个口径」。
+- 一套指标、模型或技术系统成为唯一合法的现实解释方式。
+- 其他理解方式被视为无效、低效或不可计算。
+- 危机被寄望于再增加一套技术控制工具来解决。
+- 艺术、诗歌或沉思被排除为与现实问题无关。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下独大框架
-2. 列被挤掉的看法
-3. 指出后果
-4. 留一个旁听位
-5. 试一次
-6. 复核
+1. 识别当前主导的解蔽方式。
+2. 指出它排挤了哪些其他显现方式。
+3. 说明危险如何作用于人的自由关系和真理经验。
+4. 检查所谓解决方案是否只是进一步强化订置。
+5. 分析是否存在与主导解蔽方式不同、但与真理发生相关的实践。
+6. 将艺术和诗性视为可能的解蔽领域，而非自动生效的救援工具。
 
-**预期产出**：框架、挤掉、后果、旁听位、试、复核。
-
-**判停条件**：须依统一口径对外表述的事项，按统一口径。
+**预期产出**：主导解蔽、被排挤的可能、危险机制、技术性补丁的限度及其他解蔽空间。
 
 ## B — 边界
 
-留旁听位会削弱统一：解析视为必要；故本卡要求（论点六）。
+- “危险中生长拯救”不等于危机必然带来进步。
+- 拯救不是自动发生，也不是一个可直接执行的技术方案。
+- 艺术并非天然免于制度和市场支配；本篇讨论的是其解蔽可能。
+- 不把“危险”简化为设备事故、网络风险或技术故障。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 2.1 论点六的转述。
-- 须一条独大的框架。
-- 须一条被挤掉的看法。
-
-## 相关 Skills
-
-- `cangjie-heidegger-question-concerning-technology-enframing`
-- `cangjie-heidegger-question-concerning-technology-saving-grows-in-danger`
-- `cangjie-heidegger-question-concerning-technology-human-as-standing-reserve`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《关于技术的追问》（解析稿：马丁·海德格尔《关于技术的追问》LY.md）
-- **蒸馏日期**：2026-12-23。
+必须指出危险如何使其他解蔽方式失去空间，并说明所谓拯救为何不等于增加控制手段。
