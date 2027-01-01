@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-counterexample-method
 description: |
   当你要检验一条规则或一个一般性说法（「凡……都……」）时使用：反例法——构造一个前提全真而结论为假的情形；构造得出则该说法不成立；判据是「一个反例＋一句修正」。适用于制度设计、经验总结、教学、逻辑训练。不适用于须凭统计分布判断的总体性问题（按统计）。英文触发： find one counterexample.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 第 2 章；1.2 思想线
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.1 Validity; Ch.2 Truth Functions
+provenance: standard_logical_test_presented_by_author_plus_project_level_training
 tags: [priest, counterexample, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-priest-logic-short-intro-paradox-recheck, cangjie-priest-logic-short-intro-fuzzy-boundary]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## R — 原文 / 原著方法论资源
 
-以真值表检验推理形式：凡出现前提真而结论假的情形，该形式无效——反例即检验手段（第 2 章）。
+对演绎论证，若能构造一个前提全真而结论为假的情形，就证明该推理形式无效。真值表为命题逻辑中的系统检验工具；把它迁移为一般主张的反例训练，是项目级应用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## A1 — 原著中的应用
 
-解析稿把第 2 章的真值表检验判为本书的检验起点（1.2 案例）。
+第1章讨论有效性，第2章介绍真值函数及真值表。本卡把形式反例迁移到一般性说法的审查；现实政策或总体统计问题还需相应证据，不能只靠一个虚构案例。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 
 ## B — 边界
 
-反例也可被硬造：解析稿强调须现实可能；故本卡要求检验情形（第 2 章）。
+逻辑反例须满足原论证的全部前提；对经验概括，还须判断反例是否现实可能、是否属于该概括的适用范围。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-validity-vs-truth, cangjie-pri
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
