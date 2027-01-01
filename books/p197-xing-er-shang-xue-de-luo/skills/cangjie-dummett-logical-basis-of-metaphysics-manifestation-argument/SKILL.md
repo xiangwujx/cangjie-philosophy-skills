@@ -3,18 +3,19 @@ name: cangjie-dummett-logical-basis-of-metaphysics-manifestation-argument
 description: |
   当一个判断「他懂了没有」只能凭感觉、拿不出可观察的显示时使用：显示核——要求把理解落成可观察的用法或操作；判据是「一处可显示的理解＋一条检验办法」。适用于培训考核、带教评估、术语教学、跨专业沟通。不适用于须依标准化考试评定的事项（按考试标准）。英文触发： the manifestation argument.
 source_book: 迈克尔·达米特《形而上学的逻辑基础》
-source_chapter: 1.3；2.1
+provenance: author-argument
+source_chapter: Chapter 4, Meaning, Knowledge, and Understanding
 tags: [dummett, language, cangjie]
 related_skills: [cangjie-dummett-logical-basis-of-metaphysics-acquisition-argument, cangjie-dummett-logical-basis-of-metaphysics-two-sides-different-understanding, cangjie-dummett-logical-basis-of-metaphysics-bivalence-limited]
 ---
 
 # 懂了就得显示出来
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述术语与关键一环：manifestation argument／显示论证——意义须能在用法中完全显示；若意义必须能在语言行为中完全显示，则某些理解无法被显示（1.3；2.1）。
+意义理论必须说明语言使用者如何理解表达式，以及这种理解如何在其语言能力和使用中得到体现。所谓显示要求，不是要求每个心理状态都必须有外在行为证明，而是要求理论解释理解如何在可识别的语言实践中显现，避免把意义理解成完全不可说明的私人实体（第4章）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据现有可核原著材料所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-dummett-logical-basis-of-metaphysics-acquisition-argume
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1991年版章节标题和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：迈克尔·达米特《形而上学的逻辑基础》（解析稿：迈克尔·达米特《形而上学的逻辑基础》LY.md）
