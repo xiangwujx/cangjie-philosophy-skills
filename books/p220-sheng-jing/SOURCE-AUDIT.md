@@ -495,3 +495,16 @@
 - **边界**：不得把撒该此前实施欺诈写成文本已无争议证明的事实；不得以慈善捐赠替代对具体受害者的补偿；不得以责任人自愿承诺取代合法调查、受害者权利和制度监督。
 - **原文与研究核对**：SBLGNT希腊文《路加福音》19章 https://www.biblegateway.com/passage/?search=Luke+19%3A1-10&version=SBLGNT；IVP New Testament Commentary, “Saving the Lost: Zacchaeus (19:1–10)” https://www.biblegateway.com/resources/ivp-nt/Saving-Lost-Zacchaeus；Sigurd Grindheim, “Luke, Paul, and the Law,” *Novum Testamentum* 56 (2014), 335–358 https://www.sigurdgrindheim.com/Luke%20Paul%20Law.pdf；“The Enthymeme in Luke 19:9 and the Salvation of Zacchaeus,” *Tyndale Bulletin* 73 (2022), 119–147 https://www.tyndalebulletin.org/article/38680-the-enthymeme-in-luke-19-9-and-the-salvation-of-zacchaeus。
 - **结论**：不新增Skill；P220维持25张文本方法卡和4张项目级工具。既有补偿卡从群体层面的制度纠正，增加个体层面的责任回应对照，同时明确两种情境不可互相替代。
+
+
+### 《哥林多前书》12–14章共同体恩赐与聚会秩序核验（2027-01-02）
+
+本轮对读 SBLGNT《哥林多前书》12–14章，确认14:26–33、39–40包含此前方法卡尚未覆盖的、可辨认的共同聚会发言程序，因此新增 `cangjie-bible-orderly-communal-speaking`。
+
+- **整体结构**：12:4–11强调多样恩赐指向共同益处；12:12–27以身体及肢体互赖说明成员差异和共同归属；13章以爱作为运用恩赐的规范尺度；14章讨论表达的可理解性与聚会秩序。
+- **核心程序**：14:26要求一切以共同建造为目标；27–28对方言发言设置人数、轮次和翻译条件；29–31限制预言发言数量，要求其他人评估，并允许新启示出现时先发言者让位；32–33强调发言者能够控制表达并以和平约束聚会；39–40既不禁止方言，也要求合宜有序。
+- **独立性判断**：既有“言语治理与智慧检验”卡审查发言者责任、言语后果和言行一致；“共同体争议的集体审议”卡处理跨群体争议如何形成正式决定；“差异化共同体关怀”卡按成员困难状态匹配支持。本段则提供聚会现场的轮次、数量、可理解性、内容评估和让位规则，触发场景与执行结构不同，新增一张卡有必要。
+- **文本争议与边界**：14:34–35女性沉默段落存在上下文解释和抄本位置差异；部分西方抄本将其置于40节之后，且须与11:5女性祷告和预言的记载并读。新卡不以该段作为限制女性发言权的操作依据，不将其扩大为女性不得参与讨论。
+- **迁移限制**：方言、预言和启示属于早期基督教宗教语境；现代应用仅类比轮次管理、可理解性和主张评估，不把现代意见等同于经文中的恩赐，也不以秩序压制举报、异议或少数意见。
+- **原文与研究核对**：SBLGNT《哥林多前书》14章 https://www.biblegateway.com/passage/?search=1+Corinthians+14&version=SBLGNT；Michelle V. Lee, *Paul, the Stoics, and the Body of Christ*, chs. 5–7, Cambridge University Press；Charles H. Talbert, *Reading Corinthians: A Literary and Theological Commentary*；NET Bible注释与文本异文说明 https://classic.net.bible.org/passage.php?passage=1Co+14%3A26-40&theme=false；Wachtel与Holmes关于文本传抄的研究 https://www.sbl-site.org/wp-content/uploads/2024/11/WachtelHolmes.pdf。
+- **结论**：新增1张文本方法卡，P220由25张增至26张，项目级工具仍为4张。该卡专门处理共同聚会中的有序表达，不与言语伦理或正式集体决策程序合并。
