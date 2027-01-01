@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-form-seized-by-politics
 description: |
-  当你设计的机制、口号、指标被上级或外部拿去作别的用途，你辩称「我本意并非如此」时使用：征用审计——查你的形式上哪一处最容易被改写用途，提前加限定；判据是「一处易征用点＋一条限定」。适用于制度设计、文案撰写、指标制定、模型发布。不适用于须按上级要求原样执行的指令（按指令）。英文触发： forms get requisitioned.
+  当评估一套直接讨论国家、民族、法律或社会秩序的哲学理论时使用：政治主张分层审计——区分作者原文的规范主张、其逻辑前提与后世传播使用；判据是“一个原著主张＋一条后世使用证据”。适用于思想史、政治哲学与理论责任研究。英文触发： authorial politics versus later appropriation.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 项目级政治责任审计；参照第一篇第6–7节及第二篇第2–6节
 tags: [tanabe, critique, cangjie]
