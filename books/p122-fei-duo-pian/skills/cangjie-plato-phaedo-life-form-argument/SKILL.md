@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-affinity-argument, cangjie-plato-phaedo-fo
 
 带来什么，就不能同时带着相反的那个。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿要求能说清第四证（生命形式）与第三证（亲和）的区别（一 Recite）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-affinity-argument, cangjie-plato-phaedo-fo
 - `cangjie-plato-phaedo-hypothesis-method`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：按105c–106e分开“灵魂不接受死亡→不朽”与“不朽→不灭”的论证。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
