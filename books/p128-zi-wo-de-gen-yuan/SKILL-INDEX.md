@@ -62,3 +62,4 @@
 
 其余Skill也需将作者论点、解析稿综合、项目级执行步骤分层。完整分项见[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)。在取得足够原文前，不擅自重写卡片，也不将它们整体标为核验通过。
 - 跨文本书目补证：Taylor的《The Politics of Recognition》作为独立文本于1992年由Princeton University Press出版，1994年收入扩展版 *Multiculturalism*；它与1989年《Sources of the Self》是不同作品。`recognition-struggle`当前把承认政治的系统论述归入1989年原著，存在跨文本混入风险。该结论只要求分开核验，不预断1989年原著完全没有承认/主体间性内容。书目见审计文件第七节。
+- Skill卡片标签修正：12张卡片的R段标题已统一改为“原著论点的解析稿转述（待原文核验）”，避免把解析稿转述误标成已核验原文；方法步骤与内容主张暂未改动。
