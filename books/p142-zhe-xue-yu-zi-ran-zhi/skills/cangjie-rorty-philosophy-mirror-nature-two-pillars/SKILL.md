@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-two-pillars
 description: |
   当你检查一套理论或制度的地基，想知道它靠哪几根柱子撑着时使用：拆柱检验——找出它默认的两条区分（感觉直接给材料、语言与事实可分），逐条查是否守得住；判据是「两根柱子＋一处失守」。适用于理论审查、方案评估、制度建设、数据分析。不适用于须依审计准则核查账目的财务审计（按准则）。英文触发： which pillars hold it up?
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 第一部分；第二部分 第 4—5 章
+source_chapter: Ch.3–5: Theory of Knowledge, Privileged Representations, Epistemology and Empirical Psychology
+provenance: project_level_synthesis_of_sellars_and_quine_arguments
 tags: [rorty, critique, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, cangjie-rorty-philosophy-mirror-nature-vocabulary-invention, cangjie-rorty-philosophy-mirror-nature-conversation-not-court]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, ca
 
 ## R — 原文 / 原著方法论资源
 
-认识论大厦的两根承重柱：塞拉斯批判「所与神话」（感觉材料不能自我证明）、奎因批判「分析／综合」二分（语言与事实之分是程度非界线）；两批判合流则认识论无对象（第 4—5 章）。
+Rorty借助Sellars对“所予神话”的批判，以及Quine对分析/综合区分的批判，动摇把知识建立在特权表象和基础性区分上的认识论方案。“两根承重柱”是本项目的概括，不是Rorty命名的完整二柱理论；两项论证也不能互相替代。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, ca
 
 ## A1 — 原著中的应用
 
-解析稿把「双拆」判为第二部分的执行任务（前言 核心形态）。
+第3—5章讨论知识论观念、特权表象及认识论与经验心理学的关系。本卡的“两柱检验”是项目级综合，必须分别追踪Sellars与Quine的原始论证。
 
 ## A2 — 触发场景
 
