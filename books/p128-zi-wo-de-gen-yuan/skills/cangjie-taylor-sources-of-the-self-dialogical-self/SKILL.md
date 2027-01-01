@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 
 # 一个人对着自己说，成不了自己
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 自我是对话性的：一个人只能在与他者的对话中成为自我，独白式的自我认同概念在概念上不成立（2 立论七；第五部分 黑格尔章）。
 
