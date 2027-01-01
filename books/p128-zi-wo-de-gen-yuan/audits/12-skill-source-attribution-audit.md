@@ -16,8 +16,8 @@ Charles Taylor, *Sources of the Self: The Making of the Modern Identity*, Harvar
 
 | # | Skill | 原著位置候选 | 当前判断 |
 |---|---|---|---|
-| 1 | inescapable-framework | ch.1, pp.3–24 | **部分直接核验**：第一章预览明确把现代身份与善/道德背景联系起来，并论证强评价框架对人类行动者不可或缺。需避免把“不可逃避”误写成个人永远不能修订任何具体框架。 |
-| 2 | strong-evaluation-map | ch.1, pp.3–24 | **部分直接核验**：第一章预览明确将strong evaluation界定为独立于个人欲望、倾向和选择的高低、好坏等标准。具体词汇表与训练步骤仍是项目级工具。 |
+| 1 | inescapable-framework | ch.1, pp.3–24 | **部分直接核验**：授权预览支持背景图景、道德本体论和强评价的关系；“完全不可脱离框架”的完整论证仍待本章后续正文。 |
+| 2 | strong-evaluation-map | ch.1, pp.3–24 | **部分直接核验**：授权预览直接呈现强评价独立于欲望/选择的定义；词表与协作步骤是项目应用。 |
 | 3 | identity-as-orientation | ch.2, pp.27–30 | **学术定位较明确**：身份与道德空间定向有具体页码引证；已修订过度诊断，原文待直接核验。 |
 | 4 | three-sources-genealogy | 序言及Part II–IV | **学术定位较明确**：Taylor在序言中明确提出三条现代身份主线；其非穷尽性及章节间关系仍需原著直接核验。 |
 | 5 | inwardness-lineage | Part II, chs.7–9, pp.127–176 | **学术定位较明确**：奥古斯丁、笛卡尔、洛克的内在性变化有学术研究支持；需直接核对作者对三者差异的具体论证。 |
@@ -27,7 +27,7 @@ Charles Taylor, *Sources of the Self: The Making of the Modern Identity*, Harvar
 | 9 | dialogical-self | ch.2, pp.35–39 | **学术定位较明确**：“webs of interlocution”被研究者定位于p.36；已修正章节与方法边界，原文待直接核验。 |
 | 10 | narrative-identity | ch.2, 约pp.47–51 | **学术定位较明确**：身份的时间性与叙事有具体页码引证；已修订线性叙事过度简化，原文待直接核验。 |
 | 11 | recognition-struggle | Taylor 1992年《The Politics of Recognition》 | **已隔离**：暂停作为P128 Skill调用；其政治承认框架待在独立来源项目中重新蒸馏。 |
-| 12 | diagnose-not-restore | 全书结论，尤其Part V/Conclusion | **书籍介绍支持基本方向**：Taylor明确为现代秩序辩护，反对将现代主体性简单归为虚无；“诊断而非恢复”是项目级总结，仍需结论正文确认边界。 |
+| 12 | diagnose-not-restore | 项目综合工具；参考序言与结论 | **作者方法归属不成立**：双栏盘点及“只补一项”流程是项目应用；Taylor对现代性复杂性的分析只是理论参照。 |
 
 ## 三、当前可确认的原著基础
 
@@ -189,3 +189,25 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 3. ordinary-life-affirmation以生产与再生产、劳动、婚姻、家庭的道德地位为核心，删除“现代道德默认底座”等过度概括。
 4. expressivism-voice区分内在自然、真实性和表达，删除“说不出来就还没有”等不准确口号。
 5. 以上均有学术二手文献的明确页码定位，但未取得1989年原著对应章节合法正文，故不升级为直接原文核验完成。
+
+
+## 十三、第一章授权预览与两项项目综合工具的边界（2027-01-01）
+
+### 第一章可直接读取的原文
+
+Perlego授权电子书公开预览本轮读取到第一章1.1及1.2开头部分。原文明确：
+- 现代身份的研究必须联系善与道德观念的历史变化；作者批评只讨论“应当做什么”而不讨论“何种生活值得过”的狭窄道德哲学。
+- strong evaluation涉及对错、好坏、高低等区分，其标准不由个人欲望、倾向或选择本身决定。
+- 道德反应不仅是感受，也隐含关于人的性质与地位的本体论判断；这些背景图景往往保持隐含，受到挑战时才被明确表达。
+- 道德论证不能完全站在中立立场之外，而需要在深层道德反应与背景图景中展开。
+
+来源：Perlego授权预览 <https://www.perlego.com/book/2094983/sources-of-the-self-the-making-of-the-modern-identity-pdf>，页面标示Harvard University Press、601页、英文；当前公开预览为第一章部分文本，电子版标注1992发行信息，不能冒称1989年初版数字扫描。
+
+### Skill处理
+
+1. strong-evaluation-map：保留强评价核心定义；把“每人十个词”等练习明确为项目级词表工具，不归于Taylor。
+2. inescapable-framework：背景图景与强评价的关系已有部分直接支持；但卡片中的“完全不可脱离框架”强命题仍须核验第一章后续段落，不提前升级为完整核验。
+3. diagnose-not-restore：双栏法及“只补一项”并非Taylor原著方法，降级为项目综合工具。
+4. disenchantment-loss：四类背景资源与“重新接通”流程同样是项目综合工具，不计入作者明示方法数量。
+
+因此，P128现阶段应区分：作者原著概念/论证、学术研究帮助定位的原著论点、项目级综合工具。不得把后两者混写成Taylor本人提出的操作方法。
