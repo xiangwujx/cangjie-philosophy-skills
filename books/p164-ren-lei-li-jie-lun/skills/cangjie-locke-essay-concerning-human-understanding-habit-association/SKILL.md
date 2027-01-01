@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book II, Chapter XXXIII, Of the Association of Ideas"
 source_edition: "1700 fourth edition; chapter added in this edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, association, habit, judgment]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-words-and-ideas, cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate]
 # 识别观念联结的自然与习惯来源
@@ -37,6 +37,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-probability-
 - 本章是1700年第四版新增内容，不得将其标为1690年初版已有章节。
 - 洛克没有主张所有习惯联结都是错误；自然联结和合理习惯也存在。
 - 不能把该理论直接当作现代临床心理学诊断或治疗方案。
+
+- Book II, Chapter XXXIII“Of the Association of Ideas”是1700年第四版新增章节，不能归入1690年第一版；其论述的是自然联系与偶然/习惯联结的区别。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapter XXXIII.
