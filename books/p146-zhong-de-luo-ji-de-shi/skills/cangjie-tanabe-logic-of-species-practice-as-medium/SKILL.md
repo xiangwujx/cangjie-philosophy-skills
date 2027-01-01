@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-practice-as-medium
 description: |
-  当你用开会、发文、讲课来解释「已经沟通过了」，实际做法却没变时使用：实践落点——把媒介从认识层面挪到具体作业流程上；判据是「一处流程改动＋一次执行」。适用于政策落地、跨部门协同、基层动员、培训转化。不适用于须先完成思想统一再行动的正式程序（按程序）。英文触发： medium in practice, not in mind.
+  当社会理论把个体视为脱离共同体的孤立主体，或把共同体当作静态环境时使用：实践媒介分析——重建个体如何以共同体为基体，又通过否定性实践成为主体并改变共同体；判据是“一条限定关系＋一条转化关系”。适用于社会存在论、主体性和历史实践分析。现代流程优化仅是有限迁移。英文触发： practice as negative mediation.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 「種の論理と世界図式」第2节；参照第一篇「社会存在の論理」第2–5节
 tags: [tanabe, practice, cangjie]
