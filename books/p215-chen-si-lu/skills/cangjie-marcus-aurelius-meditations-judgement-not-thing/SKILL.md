@@ -1,66 +1,59 @@
 ---
 name: cangjie-marcus-aurelius-meditations-judgement-not-thing
 description: |
-  当一件事本身不大，而反复的解读、揣测与自我叙述把它放大成困扰时使用：判核——把事与判分开；判据是「一条事的事实＋一条我加的义」。适用于情绪处理、舆情应对、冲突调解、批评承受。不适用于须依事实认定责任的事项（按事实认定）。英文触发： the judgement disturbs, not the thing.
-source_book: 马可·奥勒留《沉思录》
-source_chapter: 导读·纲其一；A2
-tags: [marcus, method, cangjie]
-related_skills: [cangjie-marcus-aurelius-meditations-three-split-event-judgement, cangjie-marcus-aurelius-meditations-hegemonikon, cangjie-marcus-aurelius-meditations-structure-psychologized]
+  检查印象并审慎给予判断同意。依据马可·奥勒留《沉思录》II.5、III.11、IV.7、V.2、VI.13、VII.29、VIII.29、IX.7、VIII.47–49。适用于斯多亚哲学实践、判断审查和伦理行动。
+source_book: Marcus Aurelius, Τὰ εἰς ἑαυτόν (Meditations)
+source_chapter: II.5、III.11、IV.7、V.2、VI.13、VII.29、VIII.29、IX.7、VIII.47–49
+tags: [marcus-aurelius, stoicism, practical-philosophy, cangjie]
 ---
 
-# 扰你的不是事，是你给事下的判
+# 检查印象并审慎给予判断同意
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述纲其一：扰我者非物，乃我对物之判；判在我，故我可在任何处境中守住自己；其法首句为「辨其判（此事于我究有何害）」（导读；A2）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+II.5、III.11、IV.7、V.2、VI.13、VII.29、VIII.29、IX.7、VIII.47–49。本卡以希腊文原著的卷—节锚点为主，Leopold 1908校勘本为数字文本底本。执行步骤是当代方法化转译，不是Marcus明示的标准程序。
 
 ## I — 方法论骨架
 
-事只一句，判能写三页。
+先区分外部发生的事、感官或心灵形成的印象（phantasia）、对印象作出的命题化判断，以及主体是否给予同意（synkatathesis）；再检查判断是否把外物误判为善恶，或把尚不清楚的印象当作事实。必要时先作物理拆解，辨认事物的材料与构成；再把对象放回自然与整体关系中重新评价。边界：不能把此法简化成“现实不存在”或“只要改想法就没有问题”；Marcus的目的还包括准确理解事物在整体中的价值与用途。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
-解析稿把判在我判为全书第一纲（导读）。
+《沉思录》是Marcus写给自己的私人哲学札记，旨在提醒并落实他希望实践的斯多亚原则；它没有明显的系统论著结构。阅读和迁移时必须结合具体札记的修习语境，不可把单句格言抽离为普遍命令。
 
 ## A2 — 触发场景
 
-把「我觉得」当「事情就是」。
+当外部事件引发强烈判断、行动犹豫、怨怼、恐惧或对责任的混淆时使用；也可用于日常自我校正，但不能替代现实问题处理。
 
 ## E — 可执行步骤
 
-1. 写下这件事
-2. 只写事实三条
-3. 写我加的义
-4. 标哪条义无据
-5. 写一句替代表述
-6. 复核
+1. 写明当前事件及可核实事实。
+2. 找到与本卡对应的希腊文卷—节原文，核对上下文。
+3. 区分印象、判断、意向、行动和外部结果。
+4. 按本卡方法骨架检查判断与行动。
+5. 选择一项符合理性、正义和共同体责任的具体行动。
+6. 复盘结果，区分可修正之处与不由自己决定的部分。
 
-**预期产出**：事、事实、义、无据、替代、复核。
+**预期产出**：事件记录、原文锚点、判断审查、行动选择、复盘结论及适用边界。
 
-**判停条件**：须依事实认定责任的事项，按事实认定。
+**判停条件**：若问题涉及现实伤害、制度不公、医疗/法律/安全风险或需要外部资源，应同步采取现实解决措施；不得仅用心态调整代替必要行动。
 
 ## B — 边界
 
-分开事与判会被指回避现实：解析要求事实三条；故本卡要求（导读）。
+- 本卡是对Marcus具体札记和斯多亚背景的当代转译。
+- 不将后世Hadot的“三种修习”、现代“控制二分法”或心理治疗术语直接归为Marcus原文。
+- 不把命运接纳解释为认命，不把无扰解释为无情。
+- 不把自我修养文本冒充公共治理、制度设计或政策方案。
 
 ### 使用纪律
 
-- R 段为解析稿对导读的转述。
-- 须一条事的事实。
-- 须一条我加的义。
-
-## 相关 Skills
-
-- `cangjie-marcus-aurelius-meditations-three-split-event-judgement`
-- `cangjie-marcus-aurelius-meditations-hegemonikon`
-- `cangjie-marcus-aurelius-meditations-structure-psychologized`
+- 原文引用以卷—节为锚；不同版本的页码不可混用。
+- 区分Marcus自己的表达、斯多亚学派背景和后世解释。
+- 对格言须恢复其修习语境，确认它要矫正的具体倾向。
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马可·奥勒留《沉思录》（解析稿：马可·奥勒留《沉思录》LY.md）
-- **蒸馏日期**：2026-12-23。
+- **原著**：Marcus Aurelius, *Τὰ εἰς ἑαυτόν*。
+- **数字底本**：J. H. Leopold (ed.), *M. Antoninus Imperator Ad Se Ipsum*, Oxford: Clarendon Press, 1908；经Perseus Digital Library数字化。
+- **章节锚点**：II.5、III.11、IV.7、V.2、VI.13、VII.29、VIII.29、IX.7、VIII.47–49。
+- **蒸馏日期**：2027-01-01。
