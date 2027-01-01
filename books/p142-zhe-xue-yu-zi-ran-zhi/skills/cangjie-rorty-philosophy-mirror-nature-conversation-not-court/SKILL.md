@@ -3,7 +3,8 @@ name: cangjie-rorty-philosophy-mirror-nature-conversation-not-court
 description: |
   当讨论被一个人（或一个部门）垄断为「谁对谁错」的裁决，其他人不再发言时使用：席位转换——把裁决句式改成参与句式（我先说我看到的，你怎么看）；判据是「一次句式改写＋一轮真实交换」。适用于会议主持、群众工作、家校沟通、评审座谈。不适用于须依职权作出裁决的行政与司法程序（按职权）。英文触发: from the bench to the conversation.
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 第三部分 第 7—8 章；2.1
+source_chapter: Ch.7 §1 From Epistemology to Hermeneutics; Ch.8 §5 Philosophy in Human Conversation
+provenance: author_hermeneutic_conversational_reorientation_plus_project_level_facilitation
 tags: [rorty, dialogue, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic, cangjie-rorty-philosophy-mirror-nature-fourth-question, cangjie-rorty-philosophy-mirror-nature-vocabulary-invention]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic, 
 
 ## R — 原文 / 原著方法论资源
 
-哲学的功能不再是「精确表象」的法官，而是「人类会话」的参与者：从认识论到解释学，从系统哲学到教化哲学（第 7—8 章；2.1）。
+第7章转向解释学，第8章将哲学放回人类谈话之中。Rorty反对把哲学设为知识的最终法庭，但这不等于取消事实核查、论证标准或依法作出的专业裁决。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic, 
 
 ## A1 — 原著中的应用
 
-解析稿把「从法官到参与者」判为全书的转型处方（2.1 定调）。
+从认识论裁判转向解释学和对话，是本书的重要方向。本卡的会议句式改写是项目级主持工具，不是Rorty规定的对话脚本。
 
 ## A2 — 触发场景
 
