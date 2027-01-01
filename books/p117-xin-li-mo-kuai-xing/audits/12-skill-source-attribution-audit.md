@@ -64,14 +64,12 @@ Jerry A. Fodor, *The Modularity of Mind: An Essay on Faculty Psychology*, MIT Pr
 
 ## 五、跨学科Skills调用
 
-本轮调用心理学库相关Skills：
-- M198 cognitive specificity triage：区分领域特异模块与后天习得的专门技能。
-- M214 module-or-learning：防止把自动化学习结果直接当作先天模块。
-- M252 architecture-content split：区分认知架构与任务内容。
-- M252 five-step cognitive diagnosis：用于检查认知加工环节的边界与依赖。
-- M243 perception-inference diagnosis：用于区分输入知觉加工与中央推理。
+本轮实际读取心理学仓库 `xiangwujx/cangjie-psych-skills` 中两张M214 Skill：
 
-这些Skills用于交叉审查和现代心理学对照，不作为Fodor原文证据。
+- `cangjie-m214-module-or-learning`（《心智探奇》）：把“领域特异性/通用性”与“先天规格/发展形成”分成两个独立维度，形成四格判断；提醒不能因能力领域特异就推断它必然先天，也不能把模块化直接等同于不可训练。用于审查Fodor九项特征中的发展速度与顺序，防止把发展特征简化为先天论。
+- `cangjie-m214-compatible-vs-supporting`（《心智探奇》）：区分预测性支持、判别性结构证据、相容性证据与事后叙事。用于审查Fodor模块论中的经验支持强度，避免把某现象“与模块假说相容”说成已证明模块存在。
+
+两张Skill属于Steven Pinker《心智探奇》的方法资源，不作为Fodor原著证据；本轮用于交叉审查。原审计中列出的M198认知特异性卡与本书模块论关系较弱，不再列为本轮实际调用依据。
 
 ## 六、当前处理决定
 
