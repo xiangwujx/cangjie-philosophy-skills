@@ -3,7 +3,7 @@ name: cangjie-sandel-limits-internal-critique
 description: 当批评一套成熟理论时使用；先重构其最强论证，再追踪其关于主体、权利和正义的前提如何相互依赖，并检验内部张力。
 source_book: Michael J. Sandel, Liberalism and the Limits of Justice (1982; 2nd ed. 1998)
 source_chapter: Introduction; chs. 1–4; Conclusion
-source_edition: 2nd edition, Cambridge University Press, 1998
+source_edition: 1998 second edition (shared main text with 1982 first edition)
 provenance: author-method
 tags: [sandel, immanent-critique, reconstruction, political-philosophy]
 ---
