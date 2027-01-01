@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-meaningless-vs-unknown
 description: |
   当你用「这说法没意义」一句话打发一个问题，可能把真问题一起打掉时使用：两分判定——它是无法设想任何观察后果（无内容），还是暂时无法取得证据（未知）；判据是「两分判定＋一条取证路径」。适用于评审、答辩、家长质疑、专业争论。不适用于须立即定性的应急处置（按应急）。英文触发： vacuous or merely unknown?
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 2 核心形态；〇 合规说明
+source_chapter: 项目级区分；依据初刊 §I、§IV
 tags: [peirce, judgment, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-test-by-consequences, cangjie-peirce-how-to-make-ideas-clear-observable-difference, cangjie-peirce-how-to-make-ideas-clear-clarity-as-cost]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-test-by-consequences, ca
 
 ## R — 原文 / 原著方法论资源
 
-以实践后果为意义标准，须与「暂时无证据」区分：前者关涉概念有无内容，后者关涉认知进程（2 核心形态；前言 应用）。
+Peirce指出，模糊观念可能“过于无意义，以至于不能被明确判为假”，并要求用可设想的实践后果澄清概念（初刊§I–II）。把“缺乏可设想内容”与“概念有意义但证据暂时不足”分开，是项目级辨析，不是原文明确提出的二分法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-test-by-consequences, ca
 
 ## A1 — 原著中的应用
 
-解析稿强调本文处理概念澄清而非真理论，故两者不可混（前言；〇 合规说明）。
+本文§IV也讨论现实与真理；本卡的两分法是为了防止把“暂时未知”误判为“无意义”，属于项目级操作化。
 
 ## A2 — 触发场景
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-test-by-consequences, ca
 - `cangjie-peirce-how-to-make-ideas-clear-clarity-as-cost`
 
 ## 审计信息
+
+- **2027-01-01来源核验修订**：将“无意义/未知”两分标为项目级解释，并纠正“本文不讨论真理”的误归属。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
