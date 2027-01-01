@@ -17,11 +17,11 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著内容的项目提炼）
 
 看不懂公式，可以看它说的是哪句人话。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 本书的通俗写法说明形式化并不必然排斥清晰表达；本卡的公式—日常语双向翻译是项目级沟通训练，不是作者明确提出的六步法。
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 汇报里塞公式压人；或一看到公式就跳过。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非作者原著步骤）
 
 1. 挑一条公式或形式化表述
 2. 翻译成一句日常话
