@@ -1,66 +1,50 @@
 ---
 name: cangjie-gert-definition-of-morality-harm-to-others-scope
 description: |
-  当有人把纯属个人好恶、私人生活方式的事也纳入「道德评价」时使用：关涉他人核——查该行为是否实际影响他人；判据是「一条影响核实＋一处划界」。适用于移风易俗、家风评议、文明创建、舆论回应。不适用于须依法律保护个人合法权益的事项（按法定）。英文触发： does it affect others?
-source_book: 约书亚·格特、伯纳德·格特《道德的定义》
-source_chapter: 1 节；5 节（适用范围）
-tags: [gert, scope, cangjie]
-related_skills: [cangjie-gert-definition-of-morality-three-contrast-domains, cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-why-be-moral]
----
+  当有人把“道德只管伤害他人”当作无争议定义时使用：分别检查描述义与规范义，并标明影响他人是否属于共同特征、争议性内容或定义条件。判据是“对象层次＋伤害范围＋争议说明”。不用于压缩个人权利或替代法律保护。
+source_book: Joshua Gert and Bernard Gert, “The Definition of Morality” (Stanford Encyclopedia of Philosophy, Spring 2025)
+source_chapter: "§2 Descriptive Definitions; §4.3 The Content of Morality"
+provenance: author-concept
+tags: [gert, harm, scope, cangjie]
+related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-three-contrast-domains, cangjie-gert-definition-of-morality-public-system-test]
 
-# 只关涉影响他人的行为，才进这一栏
+# 影响他人是重要边界，但不是无争议定义
 
-## R — 原文 / 原著方法论资源
+## R — 原文依据
 
-条目沿用旧版主轴中的一条：道德主要关涉影响他人的行为（1 节；纠偏段所列旧版要点；5 节）。
+2025年条目§4.3明确指出：规范义道德只管影响他人的行为，这一主张有争议，因而不宜直接算作定义性条件。康德式宽泛道德观还可能包括只影响行为者本人的义务。条目同时指出，当道德与宗教清楚区分时，道德规则似乎主要针对直接或间接伤害他人的行为；描述义道德则还可能包含不同群体的其他规范内容。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先区分描述义与规范义，再判断“伤害他人”在该理论中是共同特征、重要内容还是定义条件。
 
-不妨碍别人，就别拿道德压人。
+## A1 — 原文中的理论比较
 
-## A1 — 原著中的应用
-
-解析稿把「只关涉他人」列入须交代的旧版主轴（纠偏段）。
+条目讨论杀人、造成痛苦、欺骗、违背承诺等典型伤害行为，也讨论慈善行为通常受到鼓励却未必被要求；同时指出自我关涉行为是否属于道德范围存在争议。
 
 ## A2 — 触发场景
 
-谁家怎么过日子，也被拿来评议。
+有人以“这不影响别人”为由，直接断言某行为绝不属于道德讨论。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下被评议的行为
-2. 查是否有具体受影响的人
-3. 写影响的性质与程度
-4. 若无关他人，写一句划界
-5. 若有关，进入正当性讨论
-6. 据此改一次评议
+1. 标明讨论的是描述义还是规范义。
+2. 说明行为是否直接影响他人。
+3. 检查是否存在间接影响或伤害风险。
+4. 区分禁止伤害、要求帮助和鼓励慈善等不同规范地位。
+5. 标出该理论是否把自我关涉行为纳入道德。
+6. 明确“影响他人”在当前论证中是否只是常见内容，还是被主张为定义条件。
 
-**预期产出**：行为、受影响者、性质、划界、讨论、改评。
-
-**判停条件**：须依法律保护个人合法权益的事项，按法定。
+**预期产出**：对象层次、影响范围、规范类型、争议点和结论边界。
 
 ## B — 边界
 
-此界线也有争议：解析标其为旧版主轴；故本卡要求注出版本（纠偏段）。
+- 不能把“道德只管影响他人”当作无争议的普遍定义。
+- 不能据此否定自我关涉义务、个人权利或法律保护。
+- 描述义道德与规范义道德的内容不可混为一谈。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 1、5 节与纠偏段的转述。
-- 须一条影响核实。
-- 须一处划界。
+Joshua Gert and Bernard Gert, “The Definition of Morality,” *The Stanford Encyclopedia of Philosophy*, Spring 2025 edition, §§2, 4.3.
 
-## 相关 Skills
-
-- `cangjie-gert-definition-of-morality-three-contrast-domains`
-- `cangjie-gert-definition-of-morality-public-system-test`
-- `cangjie-gert-definition-of-morality-why-be-moral`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约书亚·格特、伯纳德·格特《道德的定义》（解析稿：约书亚·格特、伯纳德·格特《道德的定义》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
