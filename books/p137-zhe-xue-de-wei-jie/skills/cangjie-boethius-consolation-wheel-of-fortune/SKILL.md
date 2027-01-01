@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-wheel-of-fortune
 description: |
   当有人因一次得失就断定「我完了」或「我稳了」时使用：轮盘换框——把这次得失放进「它本来就会变」的序列里，再问：轮子转走时你还剩什么；判据是「一次换框＋一条剩下清单」。适用于挫折安慰、成功警醒、投资心态、任期心态。不适用于须依合同或法律主张权利的场合（按法定）。英文触发： the wheel turns.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷二；前言 三级换框
+source_chapter: Book II Prosa 1–8: Fortune and the Wheel
+provenance: author_fortune_allegory_plus_project_level_loss_inventory
 tags: [boethius, fortune, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-forgot-who-you-are, cangjie-boethius-consolation-true-happiness]
 ---
