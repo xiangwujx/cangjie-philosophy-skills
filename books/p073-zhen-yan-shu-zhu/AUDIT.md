@@ -1058,7 +1058,7 @@ Ernesto Perini-Santos在“Un supplément d’âne. La construction d’un parad
 
 方法处置：将q.4, OTh V, p.63, ll.19–21的实际/可能全部原因判准补入现有priority-relations Skill；与已有因果类型辨析、即时原因测试和部分原因分析协同使用，不新增Skill。执行时先确定讨论的是事实因果还是可能因果，再检验候选原因在排除其他条件后的充分性；若多个因素必须共同参与才足以产生效果，应将它们作为部分原因分析。
 
-证据边界：本轮取得的是二手研究对批判版拉丁文的精确页行引证，而非直接扫描页核读。q.4核心问次身份由Boehner的Reportatio文本传统清单支持；q.3–4跨标引文仍不能独占归给q.4。q.4其他论证、题目全貌及问内结构尚未逐段核验，因此仍不结案。
+证据边界：本节只处理q.4中*causa totalis*定义这一局部论证，依据二手研究对OTh V拉丁文的精确页行引证，而非直接扫描页核读。q.3–4跨标引文仍不能独占归给q.4。q.4整问的自然/自由行动方法筛查已由Lyon 1495完整转录完成，见第67节；本节的局部页行缺口不再阻止q.4的方法审计结案。
 
 来源：
 - Ernesto Perini-Santos, “Un supplément d’âne. La construction d’un paradoxe médiéval concernant la théorie de l’action,” pp.9–10，尤其注13；引用Ockham, *Reportatio* II, q.4, OTh V, p.63, ll.19–21；文章数字本：https://philarchive.org/archive/PERUSD-2
