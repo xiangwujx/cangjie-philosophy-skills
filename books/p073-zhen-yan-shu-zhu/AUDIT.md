@@ -1009,7 +1009,7 @@ Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁
 
 本轮取得Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” 收入Tobias Hoffmann编 *A Companion to Angels in Medieval Philosophy*（Brill, 2012）, pp.117–147。该章在讨论中明确引用奥卡姆 *Reportatio* II, q.11，并给出批判版定位：
 
-- OTh V, p.234：注76引用q.11；
+- OTh V, p.234：注76引用q.11。Cross转引的第一步论证是：凡某物的持续长短取决于它与较长或较短的先后/时间相共存，该物便由时间测量；天使持续也符合这一条件；
 - OTh V, p.236：注77引用q.11；
 - Cross转引奥卡姆的结论：“Speaking of the measure of duration, I say that angels are measured by time and not by the aevum, because the aevum is nothing.”
 - Cross据此将奥卡姆的主张解释为关于天使时间的物理/运动度量问题，而非关于不变实体如何持续存在的纯形而上学问题。
