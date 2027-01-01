@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-science-method
 description: |
   当你要做一次真正可靠的判断，却一直在自己的圈子里找支持时使用：设外部裁决——指定一项不受你意见影响的证据（第三方数据、盲评、异地样本、实测），并事先写明它说什么你就改什么；判据是「一项外部裁决＋预先承诺」。适用于决策、评估、研究、方案验收。不适用于无法取得外部证据的紧急决策（按应急）。英文触发： hand the verdict to something outside you.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: §5／CP 5.384；2.2 立论六
+source_chapter: 初刊 §V；CP 5.384（辅助定位）
 tags: [peirce, science, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirce-fixation-of-belief-a-priori-test, cangjie-peirce-fixation-of-belief-inquiry-community]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirc
 
 ## R — 原文 / 原著方法论资源
 
-科学法的幸存：把信念的决定权交给「某种不受我们思考影响的外在恒常物」——这是唯一其信念可能为错的方法（§5／CP 5.384；2.2 立论六）。
+科学法以外部实在为基本假设：存在不依赖我们意见的真实事物，它们按规律影响感官；不同探究者可通过经验与推理趋向同一结论（初刊§V；CP 5.384）。这不是把决定权交给单一指标，而是让信念接受公共、可重复的外部约束。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirc
 
 ## A1 — 原著中的应用
 
-解析稿把「外部恒常物」判为全书最重的词，并把它视为「实在」概念的胚胎（前言）。
+外部实在与公共可影响性见初刊§V；单项外部裁决和预先承诺是项目级操作化。
 
 ## A2 — 触发场景
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirc
 ## E — 可执行步骤
 
 1. 写下待判的问题
-2. 选一项外部裁决（数据、盲评、实测、异地）
-3. 事先写明判定标准（多少算过）
-4. 写明「结果说什么我就改什么」
-5. 执行裁决
-6. 按结果改
+2. 选择能够独立于个人意见的外部材料或经验检验
+3. 说明不同观察者如何重复或交叉检验
+4. 事先写明哪些结果会要求修订当前判断
+5. 执行检验并记录方法与数据
+6. 按结果修订判断；单一指标只是项目级工具，不能代表完整科学法
 
 **预期产出**：问题、裁决项、标准、预承诺、执行、修改。
 
@@ -43,12 +43,12 @@ related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirc
 
 ## B — 边界
 
-外部也会错：解析稿指出循环之软肋（实在定义与假设互相抵押）；故本卡要求写明标准（1.4 批判）。
+科学法也可能被错误运用，且外部数据需要测量、解释和方法审查；Peirce强调的是外部实在与公共检验，而不是任何第三方数字都自动正确（初刊§V）。
 
 ### 使用纪律
 
-- R 段为解析稿对 §5、2.2 的转述。
-- 须预承诺。
+- R 段依据1877年初刊§V；CP段落号仅作辅助定位。
+- 外部指标与预承诺是项目级操作化，不是原文完整程序。
 - 须真改。
 
 ## 相关 Skills
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirc
 - `cangjie-peirce-fixation-of-belief-inquiry-community`
 
 ## 审计信息
+
+- **2027-01-01初刊核验修订**：统一初刊§V定位，补入公共可影响性与共同探究，标明单项外部裁决为项目级工具。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
