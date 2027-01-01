@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-words-and-ideas
 description: |
   当争论因词语含义不清、概念不稳定或命题只在词语层面重复定义而陷入混乱时使用。依据洛克第三卷及第四卷第八章：明确词语对应的观念，识别语言滥用和琐屑命题，区分 verbal certainty 与 instructive knowledge。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book III, Chapters I–XI; Book IV, Chapter VIII"
 source_edition: "1700 fourth edition"
 provenance: author-method
