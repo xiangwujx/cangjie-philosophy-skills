@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-extend-liangzhi
 description: |
   当你明知一件事不对，却因情境复杂而一再拖延时使用：致良知三步——先认那个是非（不辩理由）、再定一件可做的事、最后在事上做到；判据是「一次认＋一件做」。适用于廉洁自律、医德师德、家庭责任、基层办事。不适用于须依程序报批的决策（按程序）。英文触发： extend the knowing of good and evil.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 3 层；三说
+source_chapter: Middle Volume: 答顾东桥书; Upper and Lower Volumes: 致良知 sayings
+provenance: author_liangzhi_doctrine_plus_project_level_action_protocol
 tags: [wangyangming, conscience, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangming-chuanxilu-self-examination, cangjie-wang-yangming-chuanxilu-gewu-as-rectifying]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangmin
 
 ## R — 原文 / 原著方法论资源
 
-致良知：良知自知善恶，致之即推致于事事物物；「良知」之知是知善知恶，非知识（一 第 3 层）。
+王阳明以良知为本心自知善恶的道德明觉，并要求把良知推致于具体事事物物。把它整理为“辨是非—确定行动—在事上落实”三步，是项目级行动协议，不是原文逐字步骤。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangmin
 
 ## A1 — 原著中的应用
 
-解析稿把「良知自知善恶 → 致良知于事事物物」判为论证链的关键环节（一 第 3 层）。
+中卷《答顾东桥书》及其他卷次多处讨论致良知。本卡的三步流程用于把道德判断落实为行动，须保留具体情境、理由和外部责任。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangmin
 
 ## B — 边界
 
-良知非直觉万能：解析稿提示内化过度会废外部检验；故本卡要求配外部核对（一 第 5 层 难点）。
+良知不能被解释为个人直觉自动正确；现代应用仍须接受事实核验、法律程序、专业知识和他人合理质疑。
 
 ### 使用纪律
 
