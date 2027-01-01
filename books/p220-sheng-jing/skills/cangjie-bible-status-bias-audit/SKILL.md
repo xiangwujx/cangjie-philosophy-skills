@@ -1,9 +1,9 @@
 ---
 name: cangjie-bible-status-bias-audit
 description: |
-  当组织或共同体按财富、衣着、身份、关系或社会地位差异化对待成员时使用：比较相似情境下不同身份者获得的接待、资源、发言和尊重，识别是否以外在地位替代正当标准，并按共同规则纠正差别待遇。依据《雅各书》2:1–9。此卡处理偏待与不公，不要求对不同能力、职责或合理需要实行机械同一待遇。
+  当组织或共同体按财富、衣着、身份、关系或社会地位差异化对待成员时使用：比较相似情境下不同身份者获得的接待、资源、发言和尊重，识别是否以外在地位替代正当标准，并按共同规则纠正差别待遇。依据《雅各书》2:1–9，并以《哥林多前书》11:17–34作共同体聚餐场景的比较文本。此卡处理偏待与不公，不要求对不同能力、职责或合理需要实行机械同一待遇。
 source_book: 《圣经》
-source_chapter: 《雅各书》2:1–9
+source_chapter: 《雅各书》2:1–9；比较《哥林多前书》11:17–34
 tags: [bible, james, impartiality, status-bias, fairness, justice]
 related_skills: [cangjie-bible-prophetic-justice-audit, cangjie-bible-equitable-mutual-aid-allocation, cangjie-bible-conscience-disagreement-accommodation]
 ---
@@ -22,6 +22,8 @@ related_skills: [cangjie-bible-prophetic-justice-audit, cangjie-bible-equitable-
 
 文本将身份差别、实际接待行为、判断标准和共同规范联系起来。
 
+**比较文本：《哥林多前书》11:17–34。** 保罗批评共同体聚餐中各人先顾自己的食物，结果有人饥饿、有人过量，并使“没有的人”蒙羞；11:33要求聚集吃饭时彼此等候。此处与《雅各书》2章同样揭示共同体聚会中的身份和资源差别，但场景重点是共同餐食中的实际参与与资源分配。学界对当时聚餐的具体安排及“先吃／先取”的细节存在不同重建，本卡不把某一种社会史解释写成无争议事实。
+
 ## I — 方法论骨架
 
 **不要只检查是否口头承认人人平等；要比较不同身份者在相同情境中实际获得的待遇，并检查财富或地位是否取代了正当规则。**
@@ -30,7 +32,7 @@ related_skills: [cangjie-bible-prophetic-justice-audit, cangjie-bible-equitable-
 
 ## A1 — 原著中的应用
 
-《雅各书》用富人和穷人进入聚会时受到的不同接待，展示共同体如何在实际行为中偏袒有地位者、贬低贫困者。作者以爱邻如己作为共同标准，指出这种按身份区别尊重的做法构成偏待。
+《雅各书》用富人和穷人进入聚会时受到的不同接待，展示共同体如何在实际行为中偏袒有地位者、贬低贫困者。作者以爱邻如己作为共同标准，指出这种按身份区别尊重的做法构成偏待。《哥林多前书》则把问题放在共同餐食中：各人先顾自己的食物，使部分成员饥饿并蒙羞，保罗要求聚会吃饭时彼此等候。两段文本共同支持对实际待遇与参与机会的检查，但具体场景和修辞论证不同。
 
 ## A2 — 触发场景
 
@@ -64,8 +66,9 @@ related_skills: [cangjie-bible-prophetic-justice-audit, cangjie-bible-equitable-
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《雅各书》2:1–9。
+- **原文锚点**：SBLGNT，《雅各书》2:1–9；比较《哥林多前书》11:17–34。
 - **来源层级**：富人和穷人的差别接待、偏待批评及爱邻规范为文本依据；可比场景记录、身份变量分析和持续抽查为项目操作化。
 - **底本入口**：https://www.biblegateway.com/passage/?search=James+2&version=SBLGNT
+- **比较文本**：https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt
 - **辅助核对**：https://sblgnt.com/download/revint/80-James.pdf
 - **蒸馏日期**：2027-01-02
