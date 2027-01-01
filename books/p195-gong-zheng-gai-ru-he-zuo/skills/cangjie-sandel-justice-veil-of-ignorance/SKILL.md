@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-veil-of-ignorance
 description: |
   当定规则的人只从自己的处境出发，规则自然偏向自己时使用：无知核——设想自己不知会落到哪一方，再定规则；判据是「一次位置假设＋一条由此改动的规则」。适用于村规民约、分配办法、考核细则、项目规则。不适用于须依上级规定制定细则的事项（按规定）。英文触发： veil of ignorance.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 第 6 章（罗尔斯）
+provenance: author-argument
+source_chapter: 第 6 章；作者官方课程第 14—16 讲
 tags: [sandel, rawls, cangjie]
-related_skills: [cangjie-sandel-justice-against-moral-desert, cangjie-sandel-justice-categorical-imperative, cangjie-sandel-justice-three-approaches]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-affirmative-action, cangjie-sandel-justice-justice-and-good-life]
 ---
 
 # 把自己放在不知道的位置上想
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述第 6 章：平等的理由／约翰·罗尔斯——无知之幕、两个正义原则、反对道德应得（Survey 篇目；第 6 章）。
+第6章介绍罗尔斯的原初状态与无知之幕：选择正义原则时，不知道自己将拥有何种天赋、阶层位置和社会角色。章节还讨论机会公平、差别原则及道德应得。必须区分罗尔斯的主张与桑德尔对其前提的质疑；“没人应得天赋”不等于努力、责任和制度激励都无关紧要（第6章；哈佛官方课程第14—16讲）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者官方课程材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -47,7 +48,7 @@ related_skills: [cangjie-sandel-justice-against-moral-desert, cangjie-sandel-jus
 
 ### 使用纪律
 
-- R 段为解析稿对 Survey、第 6 章 的转述。
+- R段依据第6章目录和作者官方课程第14—16讲。
 - 须一次位置假设。
 - 须一条由此改动的规则。
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-against-moral-desert, cangjie-sandel-jus
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2009年第一版目录、授权节选及作者官方课程讲次定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
