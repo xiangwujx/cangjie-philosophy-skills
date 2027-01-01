@@ -140,3 +140,11 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - 本次再次尝试将PDF下载到当前会话工作目录`/mnt/data/Nature_1836_Emerson.pdf`，下载器返回失败；随后用Python标准库直接请求同一地址，因当前容器DNS解析失败（Temporary failure in name resolution）而无法建立连接。
 - 因此本次仍未生成可验证的本地PDF文件，也无法写入用户Windows目录`D:\\Users\\原著`。不得将网页可访问等同于本地保存完成。
 - 用户可通过上述直链打开原始PDF，并保存为`D:\\Users\\原著\\Nature_1836_Emerson.pdf`。保存动作完成前，P112唯一未完成事项仍为原始PDF本地保存；9张Skill的原著核验与结构验收不需重做。
+
+
+## 11. 2027-01-01补充：Internet Archive原始馆藏直链
+
+- Wikimedia Commons文件页进一步确认该扫描的来源馆藏为Internet Archive，标识符`naturemunroe00emerrich`，并直接给出馆藏PDF下载地址：
+  https://archive.org/download/naturemunroe00emerrich/naturemunroe00emerrich.pdf
+- 该地址与Commons文件页所列来源一致；书目身份仍为Emerson, *Nature*, Boston: James Munroe and Company, 1836。Commons记录原PDF为110页、4.22 MB，标注美国公有领域。
+- 本次补充的是第二个官方馆藏下载入口，不代表已成功下载或写入用户本地目录。P112待办状态不变，须以实际文件落盘验证为准。
