@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-label-discomfort
 description: |
   当一个人（或一份材料）被贴上「某某主义者」标签，其实际主张被标签替代时使用：标签核——查他本人怎么定位、标签漏掉了什么；判据是「一处自陈引文＋一条标签限度说明」。适用于读书、书评、干部评价、理论讨论。不适用于须依既定分类归档的事项（按分类）。英文触发： resist the label.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 2.1 立场自陈
+provenance: project-tool
+source_chapter: 作者2012年Asan Memorial Lecture（非本书正文）
 tags: [sandel, reading, cangjie]
-related_skills: [cangjie-sandel-justice-common-good, cangjie-sandel-justice-approaches-not-answers, cangjie-sandel-justice-case-first-method]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-justice-and-good-life]
 ---
 
 # 别急着给人贴学派标签
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述判断：桑德尔本人对「社群主义者」标签「感到不舒服」，其自我定位是「对美式个人主义之过度的纠正」，而非共同体的辩护者（2.1）。
+在2012年Asan Memorial Lecture中，桑德尔说明自己对“社群主义者”标签有所保留：他反对不加批判地接受压迫性传统、权威或等级，但也批评英美社会过度个人主义、纯粹放任市场观和政治中立观，并主张公共政治认真讨论良善生活与共同善。这是作者后续公开讲座中的自我说明，不是《公正》正文中的作者方法，不能据此把桑德尔简单归类为传统社群主义者。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者公开材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-common-good, cangjie-sandel-justice-appr
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以正式目录、授权节选及作者官方课程材料定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
