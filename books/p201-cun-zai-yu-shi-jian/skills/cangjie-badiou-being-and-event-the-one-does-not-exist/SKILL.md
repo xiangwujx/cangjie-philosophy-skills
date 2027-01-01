@@ -6,7 +6,7 @@ source_book: 阿兰·巴迪欧《存在与事件》
 source_chapter: 沉思一；沉思三
 provenance: author_concept_with_project_application
 tags: [badiou, ontology, cangjie]
-related_skills: [cangjie-badiou-being-and-event-situation-and-state, cangjie-badiou-being-and-event-void-as-name, cangjie-badiou-being-and-event-theory-stress-test]
+related_skills: [cangjie-badiou-being-and-event-situation-and-state, cangjie-badiou-being-and-event-void-as-name, cangjie-badiou-being-and-event-self-membership-retreat]
 ---
 
 # 「一」不是起点：检查计为一的操作
@@ -57,4 +57,4 @@ related_skills: [cangjie-badiou-being-and-event-situation-and-state, cangjie-bad
 
 - `cangjie-badiou-being-and-event-situation-and-state`
 - `cangjie-badiou-being-and-event-void-as-name`
-- `cangjie-badiou-being-and-event-theory-stress-test`
+- `cangjie-badiou-being-and-event-self-membership-retreat`
