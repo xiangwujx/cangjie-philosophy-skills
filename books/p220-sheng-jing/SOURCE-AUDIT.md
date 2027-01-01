@@ -862,3 +862,15 @@
 - **边界**：服事型领导不等于取消专业职责、授权和必要保护边界，也不能要求受害者无条件服从领导者。
 - **原文与研究核对**：SBLGNT《马可福音》10:42–45 https://www.biblegateway.com/passage/?search=Mark+10%3A42-45&version=CSB%3BSBLGNT%3BKJV；NET Bible注释 https://classic.net.bible.org/passage.php?passage=Mar+10%3A42-45；领导学比较研究 https://www.regent.edu/acad/global/publications/jbpl/vol3no2/JBPL_Vol3No2_Crowther_pp60-76.pdf。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；权力约束卡补入福音书中的非支配式领导原则。
+
+
+### 《马太福音》25:31–46基本需要清单的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《马太福音》25:31–46，将其作为 `cangjie-bible-differentiated-community-care` 的比较文本，不新增独立Skill。
+
+- **文本观察**：审判场景列出六类行动：给饥饿者食物、给口渴者水、接纳陌生人、给赤身者衣服、照顾病者、探望监狱中的人。
+- **方法补充**：将基本需要清单补入共同体关怀识别：食物饮水、陌生人接纳与临时安置、衣物、疾病照护、监禁或隔离者的联系与支持。
+- **解释边界**：“这些最小的弟兄”究竟主要指耶稣门徒／宣教者，还是更广泛的贫困和脆弱者，学界存在争论；本轮不作唯一结论。六类行动不是完整福利资格或资源分配制度。
+- **与《路加福音》10章的关系**：好撒玛利亚人比喻呈现个体遇见受伤者后的即时救助与持续照护链；马太25章列出更广泛的基本需要类别。两者互补，不新增重复卡。
+- **原文与研究核对**：SBLGNT《马太福音》25章 https://www.thekoinebible.com/text/sblgnt/matthew/25.html；Working Preacher关于“最小的弟兄”指涉争论 https://www.workingpreacher.org/commentaries/narrative-lectionary/last-judgment-2/commentary-on-matthew-2531-46-9；古代款待和基本需要研究 https://www.sbl-site.org/wp-content/uploads/2025/01/Arterbury_Entertaining.pdf。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；差异化共同体关怀卡补入基本需要识别维度。
