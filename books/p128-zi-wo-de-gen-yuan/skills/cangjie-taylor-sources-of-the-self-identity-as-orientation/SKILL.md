@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 # 「我是谁」其实是「我朝哪儿走」
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 认同即定向：我是谁的问题本质是「我在道德空间中朝向何处」的问题，失去定向即失去自我（3 F3；2 立论二）。
 
