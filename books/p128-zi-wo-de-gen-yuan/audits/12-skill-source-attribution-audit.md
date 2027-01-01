@@ -140,3 +140,21 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 - <https://www.scielo.br/scielo.php?lng=en&nrm=iso&pid=S0103-65642020000100201&script=sci_arttext&tlng=en>
 - <https://revistas.usal.es/tres/index.php/1130-3743/es/article/download/teri.25970/26607?inline=1>
 - <https://srcd.onlinelibrary.wiley.com/doi/full/10.1111/j.1756-6547.2012.00167.x>
+
+
+## 十、recognition-struggle跨文本隔离处理（2027-01-01）
+
+经对照Taylor 1992年《The Politics of Recognition》的公开文本及书目记录，P128第11张recognition-struggle的核心理论内容——身份受承认/误认塑造、误认造成伤害、群体承认诉求与政治承认——应主要归属1992年独立论文，而非1989年《自我的根源》的已确认方法。
+
+处理结果：
+1. 将该卡的source_book改为Taylor 1992年《The Politics of Recognition》，source_chapter改为“1992年独立论文（非1989年《自我的根源》章节）”。
+2. 在description和索引中标记“来源隔离，暂停作为P128 Skill调用”，保留文件仅用于后续迁移与追踪。
+3. 明确区分1989年第二章关于身份关系性/对话关系之网的论述，与1992年论文关于政治承认、误认伤害和群体身份的系统框架。
+4. 该卡的四类承认分类、公开承认流程、三个月回看等步骤仍是项目应用工具，不能称为Taylor原文方法。
+
+书目与文本依据：
+- Stanford University课程页面所收Taylor《The Politics of Recognition》文本，正文明确将身份、对话性及承认诉求联系起来，并标明文章标题：<https://web.stanford.edu/class/polisci92n/readings/nov6.1.taylor.pdf>
+- 1992年Princeton版书目记录：<https://books.google.com/books/about/Multiculturalism_and_The_Politics_of_Rec.html?id=ms9yQgAACAAJ>
+- Cambridge书目将1989年《Sources of the Self》与《The Politics of Recognition》分别列项：<https://www.cambridge.org/core/books/abs/charles-taylor/bibliography/1160142CDD974F91027124864A4106F2>
+
+本次为来源归属纠正，不代表已完成该1992年论文的独立Skill蒸馏；该工作应在其独立来源项目中进行。
