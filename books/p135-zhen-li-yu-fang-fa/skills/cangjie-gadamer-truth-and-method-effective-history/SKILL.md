@@ -16,11 +16,11 @@ related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangji
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 你以为自己在当下判断，其实站在旧效果里。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
 解析稿把「效果历史」列为关键译名（合规说明 五）。
 
@@ -28,7 +28,7 @@ related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangji
 
 新领导以为全部推倒重来，其实沿用旧逻辑。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非伽达默尔原著步骤）
 
 1. 写下你当前的一个判断
 2. 影响一：哪条传统在起作用
@@ -47,6 +47,8 @@ related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangji
 
 ### 使用纪律
 
+- I段为基于原著思想的项目提炼，不代表伽达默尔提出了同名操作方法。
+- E段为仓颉项目设计的执行流程，不得归为作者原著步骤。
 - R 段为解析稿对 二部、合规说明 五 的转述。
 - 须三条影响。
 - 须承认。
