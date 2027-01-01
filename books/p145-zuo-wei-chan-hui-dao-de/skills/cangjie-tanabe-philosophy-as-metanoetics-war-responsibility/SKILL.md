@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 # 哲学替国家说话，事后怎么算账
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 序言直接记录田边对战时政治压制、知识分子沉默困境及自身思想责任的反省，并提出国家危机中的国民连带责任。序言本身不足以证明其此前“种的逻辑”如何为国家主义政策提供具体论证；这条责任链必须另核《社会存在の論理》等前期原著、政治文本和具体引用记录。不能把本书概括为已经完成了全面政治责任清算。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 理论给的那句话，后来变成了什么。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 序言pp.3–7可支持作者对战时处境和知识分子责任的自述；此前哲学与国家政策之间的影响链属于独立历史研究任务。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
