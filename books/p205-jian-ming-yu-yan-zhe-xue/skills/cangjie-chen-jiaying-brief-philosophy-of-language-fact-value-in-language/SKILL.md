@@ -1,66 +1,52 @@
 ---
 name: cangjie-chen-jiaying-brief-philosophy-of-language-fact-value-in-language
 description: |
-  当一个争议看似在争词义，实则卡在「语言能不能对上现实」上时使用：关系核——把词义争论上溯到语言与世界的关系；判据是「一条关系判断＋一条据此的处置」。适用于术语之争、政策概念、科学传播、翻译。不适用于须依文本校勘解决的分歧（按校勘）。英文触发： language and reality.
+  当一个语言问题涉及表达式如何区分、对应或指向现实，以及语言与思想如何关联时使用。以第十五章为依据分析语言与现实，不把它泛化成未经论证的事实—价值理论。
 source_book: 陈嘉映《简明语言哲学》
-source_chapter: 1.1 中心问题
-tags: [chenjiaying, language, cangjie]
-related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation, cangjie-chen-jiaying-brief-philosophy-of-language-verifiability-limit, cangjie-chen-jiaying-brief-philosophy-of-language-two-traditions-bridge]
+source_chapter: 第15章§§1–3
+provenance: author_conceptual_resource
+tags: [chenjiaying, language-reality, ontology, cangjie]
+related_skills: [cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation, cangjie-chen-jiaying-brief-philosophy-of-language-reference-theory-limit]
 ---
 
-# 意义问题背后，是语言与现实的关系
+# 语言与现实：区分、对应与本体论
 
-## R — 原文 / 原著方法论资源
+## R — 原著主题
 
-解析述中心问题：陈嘉映明确指出「语言哲学的中心问题是意义问题和语言与现实的关系问题」——这一界定既是对分析哲学核心议题的确认，也是对哲学本真任务的回归（1.1）。
+全书末章把语言哲学的讨论放回语言与现实的关系中，依次涉及信号与字词语言、区分与对应、本体论，以及语言与思想。语言表达如何区分现实、如何与对象发生关系，以及语言结构如何影响思想，是本章的核心问题。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 分析骨架
 
-## I — 方法论骨架
-
-词义争不出，往往是世界那头的账没算清。
+界定语言表达 → 确认其区分方式 → 分析表达与现实的对应关系 → 检查隐含的本体论前提 → 讨论语言与思想的关系。
 
 ## A1 — 原著中的应用
 
-解析稿把语言与现实关系判为本书中心问题（1.1）。
+第十五章不是把语言问题简单还原为词义问题，而是进一步追问语言如何参与我们对现实的区分和理解。它与导论提出的“语言与现实的关系”这一中心问题相互呼应。
 
-## A2 — 触发场景
+## A2 — 适用场景
 
-只改措辞，不改对现实的把握。
+- 争论表面上是术语问题，深层涉及对象如何被区分。
+- 某个理论把语言结构直接等同于世界结构。
+- 讨论语言、思想和现实之间的关系。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下词义分歧
-2. 问各方凭什么说它对上现实
-3. 写一条关系判断
-4. 据此定处置
-5. 改一处措辞
-6. 复核
+1. 写出需要分析的语言表达或概念。
+2. 明确它区分了现实中的什么对象或关系。
+3. 检查表达式如何指称、对应或组织对象。
+4. 标出其中隐含的本体论前提。
+5. 分析语言结构对思想和理解的影响。
+6. 区分语言表达的限制与现实本身的限制。
 
-**预期产出**：分歧、凭据、判断、处置、措辞、复核。
-
-**判停条件**：须依文本校勘解决的分歧，按校勘。
+**预期产出**：表达式、对象区分、对应关系、本体论前提及语言—思想分析。
 
 ## B — 边界
 
-上溯关系会让讨论变抽象：解析要求处置；故本卡要求（1.1）。
+- 不能将本章直接改写为一般事实—价值理论。
+- 不能因为语言参与现实理解，就断言现实完全由语言构造。
+- 不能把语言与现实的关系简化为一一对应。
+- 复杂问题仍须结合相关学科的经验和事实证据。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 1.1 的转述。
-- 须一条关系判断。
-- 须一条据此的处置。
-
-## 相关 Skills
-
-- `cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-verifiability-limit`
-- `cangjie-chen-jiaying-brief-philosophy-of-language-two-traditions-bridge`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：陈嘉映《简明语言哲学》（解析稿：陈嘉映‌《简明语言哲学》.md）
-- **蒸馏日期**：2026-12-23。
+必须分别说明语言如何表达、现实如何区分，以及二者如何关联；不能只用“语言影响思想”概括整章。
