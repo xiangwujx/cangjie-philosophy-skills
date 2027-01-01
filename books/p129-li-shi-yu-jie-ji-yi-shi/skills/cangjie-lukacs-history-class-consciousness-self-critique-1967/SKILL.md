@@ -3,7 +3,7 @@ name: cangjie-lukacs-history-class-consciousness-self-critique-1967
 description: |
   当你引用一套理论（或一套经验做法）为自己的立场背书时使用：自我修正核对——查作者后期是否作过自我批评、改了哪几处，引用时一并交代；判据是「三处修正＋一句说明」。适用于理论学习、经验推广、学术引用、政策沿革梳理。不适用于须以现行文本为准的法定引用（按现行）。英文触发： read the author's own revision.
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
-source_chapter: 版本史；二 基本原则 忠于文本
+source_chapter: "1967年新版序言“Preface to the New Edition (1967)”"
 tags: [lukacs, revision, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-orthodoxy-is-method, cangjie-lukacs-history-class-consciousness-totality-method, cangjie-lukacs-history-class-consciousness-false-consciousness-check]
 ---
