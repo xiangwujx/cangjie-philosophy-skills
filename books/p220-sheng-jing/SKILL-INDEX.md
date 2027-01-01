@@ -21,16 +21,13 @@
 | 8 | `cangjie-bible-apocalyptic-symbol-reading` | 启示异象的解释纪律：先读文本内部的解释 | 《但以理书》7:1–28 | 启示文学的象征解释与历史语境 |
 | 9 | `cangjie-bible-delegation-and-escalation` | 分层授权与疑难上收：从单点负荷转向共同承担 | 《出埃及记》18:13–27；《申命记》1:9–18；参照《民数记》11:16–30 | 叙事中的分工、授权与公正裁决 |
 
-## 二、旧项目工具卡（待归档）
+## 二、项目级研究工具（不计入文本方法卡）
 
-| # | Skill | 名称 | 初审归属 | 处理方向 |
-|---|---|---|---|---|
-| 1 | `cangjie-canon-not-one-book` | 正典不是一本书：先定范围再谈内容 | 项目级正典范围控制 | 保留为项目工具 |
-| 2 | `cangjie-verse-anchor` | 锚点：卷 章:节，不标页码 | 项目级引注规范 | 与 #7 合并 |
-| 3 | `cangjie-sy-wy-double` | 双标：思想原典兼文学原典 | 项目级文本分类框架 | 复核标签适用范围 |
-| 4 | `cangjie-bracket-metaphysics` | 形而上学加括号：只审文本，不判真伪 | 项目级可选研究立场 | 不强制所有任务采用 |
-| 5 | `cangjie-three-labels` | 三类陈述：文本说了、我推断、史料可证 | 项目级证据分层 | 保留为通用研究纪律 |
-| 6 | `cangjie-canon-boundary-stance` | 正典边界：谁定的，得说出来 | 项目级正典边界审查 | 与范围控制协同，避免重复 |
-| 7 | `cangjie-anchor-bible` | 锚点：和合本＋卷章:节 | 项目级引注规范 | 与 #2 合并 |
+| # | Skill | 名称 | 用途与边界 |
+|---|---|---|---|
+| 1 | `cangjie-bible-canon-scope-and-boundary` | 正典范围与边界：先说明采用什么整体 | 声明传统、范围、纳入／排除及整体框架代价 |
+| 2 | `cangjie-bible-citation-anchor` | 圣经引注与文本锚点：版本在前，卷章节定位 | 标明实际底本／译本并使用稳定锚点 |
+| 3 | `cangjie-three-labels` | 三类陈述：文本说了、我推断、史料可证 | 项目级证据分层；不是经卷作者的方法 |
+| 4 | `cangjie-bracket-metaphysics` | 形而上学加括号：只审文本，不判真伪 | 可选研究立场；不得强制所有任务采用 |
 
-旧卡数量不计入文本方法卡数量。新卡须继续按经卷和文本层次核验，不预设最终数量。
+旧项目工具归档映射见 [archive/legacy-project-tools-20261224.md](archive/legacy-project-tools-20261224.md)。项目级工具不计入文本方法卡数量。
