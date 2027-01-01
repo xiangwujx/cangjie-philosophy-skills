@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-truth-beyond-method
 description: |
   当你要论证一件「无法量化但确实重要」的事（一次谈话的分量、一段关系的信任、一件作品的好）时使用：三域理解——分别考察艺术经验、历史经验与语言经验中的真理经验；三域结构是对全书论述布局的项目归纳；判据是「三域各一例＋一句说明」。适用于文化工作、教育评价、干部识别、艺术评论。不适用于须依量化指标验收的项目（按指标）。英文触发： truth that method cannot exhaust.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 合规说明 六 体例之辨；一 部域
+source_chapter: 第一部艺术经验、第二部历史经验、第三部语言经验（全书结构归纳）
 tags: [gadamer, truth, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-name-not-against-method, cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer-truth-and-method-language-as-horizon]
 ---
