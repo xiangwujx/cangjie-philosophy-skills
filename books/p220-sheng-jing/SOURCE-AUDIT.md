@@ -445,3 +445,15 @@
 - **解释边界**：不能把《彼得前书》中的长老牧养责任直接等同现代行政管理、企业治理或宪政结构；文本中“牧长”与群体榜样属于其共同体语境。
 - **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-peter/05.html；Karen H. Jobes, *1 Peter*相关注释 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/1-Peter-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Karen-H.-Jobes-z-lib.org_.epub_.pdf；关于《彼得前书》长老领导角色的研究 https://scielo.org.za/scielo.php?pid=S0259-94222008000200001&script=sci_arttext。
 - **结论**：不新增Skill，P220仍为24张文本方法卡和4张项目级工具；权力约束卡增加了新约共同体领导实践的比较维度。
+
+
+### 《雅各书》3:1–18言语责任与智慧品质审查（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《雅各书》3:1–18，判断其包含一组此前24张文本方法卡尚未覆盖的独立操作结构，因此新增 `cangjie-bible-speech-governance-and-wisdom-test`：
+
+- **文本观察**：3:1提醒教师将受更严格判断；3:2–6以马嚼子、船舵和火种说明言语对整体行为及关系的放大影响；3:7–8强调舌头难以控制；3:9–12指出祝福与咒诅不应从同一张口发出，并用泉源和果树比喻检验输出一致性；3:13要求智慧由良好行为和温柔显明；3:14–18区分嫉妒争竞所导致的混乱与和平、公正、怜悯、真诚所结出的善果。
+- **独立性判断**：既有“先自我检查再纠正他人”卡关注批评他人前的自我检视；既有“差异化共同体关怀”卡关注按不同处境提供支持；本卡关注言语权威、传播后果、言行一致和智慧主张的行为验证，方法对象和执行链条不同，故新增一张卡。
+- **方法提炼**：发言责任识别—暂停高风险表达—事实与评价分离—传播后果评估—言行一致检查—智慧品质复核—行为验证—纠错修复。
+- **边界**：不能将谨慎言语变成压制举报、异议和揭露侵害的借口；和平不等于回避冲突，温柔不等于无条件接受意见；教师责任较重也不意味着其他人免除言语责任。
+- **原文核对**：SBLGNT全文 https://www.thekoinebible.com/text/sblgnt/james/03.html；SBLGNT异文辅助 https://adfonteslibrary.org/nt-james；Andrea L. Robinson, “Exegesis of James 3:1–12,” *Evangelical Review of Theology* 44-4 (2020) https://theology.worldea.org/wp-content/uploads/2020/10/ERT-44-4.pdf；智慧传统研究辅助 https://www.sbl-site.org/wp-content/uploads/2024/11/WrightWills.pdf。
+- **结论**：新增1张文本方法卡，P220从24张增至25张；项目级工具仍为4张。该卡是对《雅各书》3章论证结构的操作化，不把现代传播治理流程冒称为经文原有制度。
