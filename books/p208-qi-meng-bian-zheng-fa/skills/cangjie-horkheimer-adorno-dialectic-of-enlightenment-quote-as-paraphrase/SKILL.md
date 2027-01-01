@@ -1,66 +1,67 @@
 ---
 name: cangjie-horkheimer-adorno-dialectic-of-enlightenment-quote-as-paraphrase
 description: |
-  当你引一部只据通行译法、未掌逐字文本的译著时使用：引号核——去引号标转述，并注通行译法；判据是「一条转述标记＋一条不伪造页码声明」。适用于未获原文的外译著作、二手引文、讲课提纲。不适用于须依译本逐字校读的研究（按逐字校读）。英文触发： paraphrase, no quotation marks.
+  用于《启蒙辩证法》的版本、作者归属和引文证据控制。区分1944年早期文本、1947年Querido版和1969年S. Fischer重印本；标明1947年增补的最后一条反犹主义论题、前三条与洛文塔尔的共同写作，以及作者1969年的自我修订说明。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
-source_chapter: 质控说明·金句处理
-tags: [adorno, citation, cangjie]
-related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-anchor-by-essay-aphorism, cangjie-horkheimer-adorno-dialectic-of-enlightenment-fragments-not-system, cangjie-horkheimer-adorno-dialectic-of-enlightenment-founder-claim-caution]
+source_chapter: Vorrede, pp.1–8; Zur Neuausgabe, pp.IX–X
+provenance: project_source_control
+tags: [horkheimer, adorno, source-control, editions, citation, cangjie]
+related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-fragments-not-system, cangjie-horkheimer-adorno-dialectic-of-enlightenment-antisemitism-as-limit]
 ---
 
-# 没有译本逐字文本，就别打引号
+# 版本、作者归属与引文证据控制
 
-## R — 原文 / 原著方法论资源
+## R — 来源事实
 
-解析述金句处理：文中金句的中译文在不掌握译本逐字文本时，采用通行译法并标注【转述·推断】，不冒充渠敬东、曹卫东译本的逐字引文，不伪造页码；关键术语依通行原文标注（instrumentelle Vernunft、Kulturindustrie、Naturbeherrschung、Pseudo-Individualisierung 等）（质控说明）。
+《启蒙辩证法》1944年早期文本与1947年Querido版不能混为一谈。作者在1944／1947年序言中说明，1947年版唯一明确补入的正文内容是《反犹主义要素》的最后一条论题。该篇前三条论题由霍克海默、阿多诺与利奥·洛文塔尔共同写作。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+1969年S. Fischer新版序说明，作者并非对正文每一处说法都保持不变；部分表述已不完全适合当时现实，但他们没有大幅改写，主要校正印刷错误，使本书同时成为一份历史文献。1969年重印本保留1947年正文。
 
-## I — 方法论骨架
+## I — 控制骨架
 
-没见到那一行字，就不加引号。
+确认作品版本 → 记录实际印次 → 核对正文差异 → 标注共同作者 → 区分原文与转述 → 记录作者后期自我修订。
 
-## A1 — 原著中的应用
+## A1 — 项目应用
 
-解析稿把去引号判为本书引证纪律（质控说明）。
+本轮核读底本为版权页标1969年、扫描本为2006年第16版的S. Fischer重印本；它包含1947年正文及1969年新版序。另有1944年早期文本可作版本对照。2002年Stanford University Press英译本附文本异文说明，属于辅助校勘资料，不是德文原著。
 
-## A2 — 触发场景
+本轮完整德文重印本：  
+https://symboleigenschoepfung.wordpress.com/wp-content/uploads/2014/01/adorno-horkheimer-dialektik-d-aufklaerung.pdf
 
-把通行译法当译本原句。
+1944年早期文本：  
+https://viiper.at/Resources/Content/Adorno_1944.pdf
 
-## E — 可执行步骤
+S. Fischer官方2022年版：  
+https://www.fischerverlage.de/verlag/rights/book/max-horkheimer-theodor-w-adorno-dialektik-der-aufklaerung-9783103971521
 
-1. 列出手上金句
-2. 标是否掌逐字文本
-3. 非逐字的去引号
-4. 加转述标记与原文术语
-5. 写一条声明
-6. 请人抽核
+## A2 — 适用场景
 
-**预期产出**：金句、逐字否、去引号、标记、声明、抽核。
+- 引用1944、1947或1969版文本。
+- 讨论《反犹主义要素》的最后一条论题。
+- 需要说明某段文字的作者归属。
+- 引用1969年新版序或比较后期作者立场。
+- 引用中文译文或英文译文中的特定措辞。
 
-**判停条件**：须依译本逐字校读的研究，按逐字校读。
+## E — 执行步骤
+
+1. 记录所用版本、出版社、年份、印次和页码。
+2. 1944年文本与1947年文本分开标注。
+3. 引用最后一条反犹主义论题时注明1947年增补。
+4. 引用《反犹主义要素》前三条时保留洛文塔尔的共同写作信息。
+5. 区分正文、1969年新版序、札记与后续研究。
+6. 直接引文核对德文原文及具体译本；无法核实译文逐字措辞时，使用转述并注明版本。
+7. 不把本书说成“创立了批判理论”；批判理论的纲领性论述早于1947年出版。
+
+**预期产出**：版本记录、页码锚点、作者归属、异文说明、引文等级和后期立场记录。
 
 ## B — 边界
 
-去引号会削弱气势：解析视为诚实；故本卡坚持（质控说明）。
+- 1969年重印本不是1947年首次印刷本。
+- 1944年文本不能替代1947年增补后的完整正文。
+- 2002年英译本的编者说明不能冒充作者原文。
+- 作者1969年承认部分表述不再完全适合现实，不等于他们撤回全书所有核心论点。
+- 不把“开创批判理论”当作本书作者的自我声明。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对质控说明的转述。
-- 须一条转述标记。
-- 须一条不伪造页码声明。
-
-## 相关 Skills
-
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-anchor-by-essay-aphorism`
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-fragments-not-system`
-- `cangjie-horkheimer-adorno-dialectic-of-enlightenment-founder-claim-caution`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：霍克海默、阿多诺《启蒙辩证法》（解析稿：霍克海默、阿多诺《启蒙辩证法》LY.md）
-- **蒸馏日期**：2026-12-23。
+每条直接引文都要注明版本和页码；跨版本比较必须说明文本差异；作者归属不确定时标为待核，不得自行补足。
