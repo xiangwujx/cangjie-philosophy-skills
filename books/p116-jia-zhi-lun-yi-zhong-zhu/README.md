@@ -13,7 +13,7 @@
 - 2013年第3版正规电子书可购买/试读，Springer英文译本可作辅助；本轮未取得完整可读取的中文正文。
 - 当日尚未完成中文原著全文核验；后续已完成13张Skill实用性初审及相关修订，但中文正文逐章核验仍待取得目标版本全文。
 - 原著来源记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
-- 来源归属审计：[13项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
+- 来源归属审计：[17项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
 
 ## 2027-01-01实用性初审
