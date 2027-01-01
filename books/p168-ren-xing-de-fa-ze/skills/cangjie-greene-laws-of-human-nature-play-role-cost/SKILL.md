@@ -2,20 +2,21 @@
 name: cangjie-greene-laws-of-human-nature-play-role-cost
 description: |
   当一个人长期维持某种人设（能干、强硬、好说话），越来越累、越来越假时使用：角色成本核——查维持人设的开销与失真处；判据是「一项成本＋一条卸下面具的时机」。适用于青年干部、教师、管理者、服务岗位。不适用于须依职业规范保持特定形象的岗位要求（按规范）。英文触发： the mask sticks.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Chapter 3: See Through People's Masks — The Law of Role-playing"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Chapter 3, “See Through People’s Masks: The Law of Role-playing”."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-argument
+provenance: author-concept
 tags: [greene, psychology, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-integrated-person, cangjie-greene-laws-of-human-nature-shadows-own, cangjie-greene-laws-of-human-nature-group-pull]
 ---
 
-# 角色扮演的代价：面具会粘在脸上
+# 角色扮演与面具：识别印象管理
 
 ## R — 原著依据与来源边界
 
-第三章以角色扮演和面具为主题，讨论人如何呈现有利形象、隐藏不安全感和嫉妒，并通过非语言线索泄露真实情绪。作者导言也指出，人会戴上面具以隐藏不被群体接受的行为。本卡关于“面具成本”和何时适度真实表达的步骤属于项目应用。
+原著第三章讨论角色扮演、社会面具和印象管理。把社交媒体视为强化公开形象管理的环境，是本项目的现代延伸，不应反向归为2018年原著的直接论断。
 
+以上为对原著主题的概括，不是逐字引文；本轮未取得全书，未能逐页核验所有小节。
 ## I — 方法论骨架
 
 面具戴久了，就摘不下来。
