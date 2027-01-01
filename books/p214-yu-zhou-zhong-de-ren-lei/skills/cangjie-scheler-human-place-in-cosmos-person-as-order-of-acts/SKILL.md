@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-person-as-order-of-acts
 description: |
   当一个人的品性、一个组织的气质被当作固定实体去评估，因而改动无从下手时使用：秩序核——把人格看作行动的自我施行秩序；判据是「一条行动秩序描述＋一条可改动的环节」。适用于干部考察、组织文化、人格评价、团队诊断。不适用于须依固定档案认定的事项（按固定档案）。英文触发： person as an order of acts.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.1 主张二；2.13；3.2 定理四
+source_chapter: "Section II, 2.13"
 tags: [scheler, concept, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle, cangjie-scheler-human-place-in-cosmos-same-process-mind-body, cangjie-scheler-human-place-in-cosmos-spirit-powerless]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle, 
 - R 段为解析稿对 2.1 与 3.2 的转述。
 - 须一条行动秩序描述。
 - 须一条可改动的环节。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
