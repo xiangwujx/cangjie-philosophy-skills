@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-two-readings-of-text
 description: |
   当一部书（或一份文件）一半是道理、一半是表格推演，读者只取一半就以为读完了时使用：并用核——义理与表格各读一遍，再看二者如何咬合；判据是「两种读法各一条收获＋一条咬合说明」。适用于复合型文献、规划文本、年鉴、法规汇编。不适用于须依条文逐条执行的事项（按条文）。英文触发： read both halves.
 source_book: 邵雍《皇极经世》
-source_chapter: 1.1（文本类型与结构）
+provenance: project-tool
+source_chapter: 全书结构；观物篇一至六十二；观物外篇上下
 tags: [shaoyong, reading, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-generate-not-enumerate, cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-value-typology-first]
 ---
 
 # 一种书，两种读法得并用
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述文本类型与结构：本书不是一部连贯的论著，而是一个「总纲＋推演表」的复合体：《观物》诸篇立其义理，元会运世的图表行其推演；读它须两种读法并用——只读前者会把它当作语录，只读后者会把它当作历表（1.1）。
+《四库全书》本由元会运世表、声音律吕图、观物内篇和观物外篇组成。只读表格容易把它缩成历数系统，只读散文又会漏掉数字和图表的推演结构。还须区分观物内篇的作者论述、传统上归于门人记录的观物外篇、馆臣序文和后世注解；不同文本层次不能混读。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
