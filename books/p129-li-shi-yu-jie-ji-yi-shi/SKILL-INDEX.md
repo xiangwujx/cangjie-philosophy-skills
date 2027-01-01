@@ -1,19 +1,39 @@
 # 格奥尔格·卢卡奇《历史与阶级意识》 · Skill 索引
 
+- 书单顺序：P117（仓库目录沿用既有编号：P129）
 - 源稿：`格奥尔格·卢卡奇《历史与阶级意识》.md`
-- 卡片数：12
+- 卡片数：10
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-lukacs-history-class-consciousness-reification-diagnosis` | 看一件事怎样变成了「东西」 | 当你要分析一个原本由人做出来的安排（岗位、流程、指标、关系）被当成不可改变的自然事实时使用：物化诊断——问它由谁、在何时 |
-| 2 | `cangjie-lukacs-history-class-consciousness-totality-method` | 只看局部，永远看不清局部 | 当你对一个问题做过多次局部优化，整体反而更糟时使用：总体性方法——把该问题放回它所在的过程与关系中，问「这个局部在整体里 |
-| 3 | `cangjie-lukacs-history-class-consciousness-commodity-form-spread` | 交换的逻辑，会悄悄爬进别的地方 | 当评价方式（打分、排名、量化、按件计酬）从生产蔓延到教育、医疗、文化、亲情，你怀疑它变形时使用：追一条蔓延线——从哪一环 |
-| 4 | `cangjie-lukacs-history-class-consciousness-mediation-analysis` | 别从事实直接跳到结论，中间有中介 | 当你的分析从一堆现象直接推出大结论，说服不了人时使用：中介补链——找出把事实与结论连起来的中间环节（制度、组织、意识、利 |
-| 5 | `cangjie-lukacs-history-class-consciousness-quantity-to-quality` | 量变到一定程度，性质就换了 | 当一个指标不断提高、优化，你以为还在同一条路上，其实已经变了性质时使用：找转折点——写下量变积累到哪一步时，事情的性质不 |
-| 6 | `cangjie-lukacs-history-class-consciousness-standpoint-question` | 同一个事实，站在谁的立场看是两回事 | 当你确信自己的分析客观，却总有人反驳时使用：立场检查——把同一事实从三个位置（受益者、承担者、组织者）各看一遍，看结论差 |
-| 7 | `cangjie-lukacs-history-class-consciousness-false-consciousness-check` | 他真心这么想，但想的是被别人装进去的 | 当一个群体的想法与它的实际处境明显不匹配（自我贬低、认命、追错目标）时使用：三重核对——他的说法、他的处境、他若知情会怎 |
-| 8 | `cangjie-lukacs-history-class-consciousness-ascribed-consciousness` | 「应有的认识」不能代替「实际的认识」 | 当你用「他们本该明白」来推进工作，结果动员不起来时使用：两栏对照——应有的认识与实际的认识各写三条，找出差距的真实原因（ |
-| 9 | `cangjie-lukacs-history-class-consciousness-party-as-form` | 组织不是执行工具，是意识的形状 | 当你把组织（支部、班组、协会、合作社）只当执行机构，结果它只会上传下达、不能自我纠错时使用：组织形式检验——它能否形成自 |
-| 10 | `cangjie-lukacs-history-class-consciousness-orthodoxy-is-method` | 正统不在结论，在方法 | 当你为「谁更正确」争论不休，各方都在背结论时使用：方法优先——不比结论，比方法：是否把现象放回总体、是否交代中介、是否说 |
-| 11 | `cangjie-lukacs-history-class-consciousness-second-nature-critique` | 「本来就这样」是最需要查的一句话 | 当你在一个环境里听到「向来如此」「没办法」「这就是规矩」时使用：第二自然拆解——追问这条规矩解决了什么问题、代价由谁承担 |
-| 12 | `cangjie-lukacs-history-class-consciousness-self-critique-1967` | 作者后来自己改了哪几处 | 当你引用一套理论（或一套经验做法）为自己的立场背书时使用：自我修正核对——查作者后期是否作过自我批评、改了哪几处，引用时 |
+| 1 | `cangjie-lukacs-history-class-consciousness-reification-diagnosis` | 看一件事怎样变成了“东西” | 当历史形成的社会关系、制度安排或劳动过程被当成天然事实时，追查背后的关系、形成条件及其“第二自然”外观。 |
+| 2 | `cangjie-lukacs-history-class-consciousness-totality-method` | 只看局部，永远看不清局部 | 当局部优化无法解释整体问题时，把对象放回社会总体、过程与关系中分析。 |
+| 3 | `cangjie-lukacs-history-class-consciousness-commodity-form-spread` | 追踪商品形式如何从局部交换变成社会结构 | 当计价、量化和可计算逻辑扩展到其他领域时，判断它是否成为支配该领域的普遍原则，并识别质变后果。 |
+| 4 | `cangjie-lukacs-history-class-consciousness-mediation-analysis` | 别从事实直接跳到结论，中间有中介 | 当事实与结论之间缺少解释链条时，识别制度、组织、历史关系等中介环节。 |
+| 5 | `cangjie-lukacs-history-class-consciousness-standpoint-question` | 同一个事实，站在谁的立场看是两回事 | 当不同社会位置对同一事实形成不同理解时，检查立场、经验和总体关系如何影响认识。 |
+| 6 | `cangjie-lukacs-history-class-consciousness-false-consciousness-check` | 把现实意识放回阶级处境与社会总体 | 当研究者急于给群体贴“虚假意识”标签时，解释现实意识的形成条件、总体关系和历史功能。 |
+| 7 | `cangjie-lukacs-history-class-consciousness-ascribed-consciousness` | 区分现实意识与被赋予的阶级意识 | 当需要区分经验中的实际想法与特定阶级位置所对应的客观可能意识时使用；不是道德意义上的“本该知道”。 |
+| 8 | `cangjie-lukacs-history-class-consciousness-party-as-form` | 组织作为理论与实践的中介 | 当组织被简化为技术执行装置，无法解释理论判断、集体行动和实践反馈如何连接时使用；原著语境是无产阶级政党。 |
+| 9 | `cangjie-lukacs-history-class-consciousness-orthodoxy-is-method` | 正统不在结论，在方法 | 当理论争论沦为背诵结论时，回到辩证方法、对象和历史总体的关系。 |
+| 10 | `cangjie-lukacs-history-class-consciousness-self-critique-1967` | 作者后来自己改了哪几处 | 当引用早期著作时，同时检查作者1967年新版序言中的自我批评和思想修正。 |
+
+## 调用路由
+
+1. **制度和社会现象诊断**：先用“物化诊断”；只有涉及商品形式向其他领域扩展时，再追加“商品形式扩展”。
+2. **整体问题分析**：用“总体性方法”建立关系框架；事实到解释之间缺少环节时，再用“中介分析”。
+3. **阶级意识分析**：研究现实意识如何形成及其历史作用时，用“虚假意识分析”；重建典型阶级位置所对应的客观可能意识时，用“被赋予的阶级意识”。两者相关但不能互相替代。
+4. **组织与实践**：分析理论如何经由组织转化为集体行动，并接受实践反馈时，用“组织作为中介”。一般组织应用必须标明类比边界。
+5. **引用与方法判断**：判断方法是否忠于辩证法时用“正统即方法”；引用早期主张时追加“1967年自我批评核对”。
+
+**合并说明：** 原“第二自然拆解”并入“物化诊断”；原“量变到质变”并入“商品形式扩展”，因为两者分别是原卡核心概念的表现和特定分析环节，不再单独保留为重复卡。
+
+**调用纪律：** 每次先选一张主卡；仅当出现关联问题时追加其他卡，不要求全量调用。
+
+## 原著与来源状态
+
+- 1923年德文原著为目标作品；本轮以Rodney Livingstone英译本的在线全文作为主要可读文本，并核读作者1967年新版序言。
+- 已将Skill来源定位改为正式篇章标题；项目级执行步骤与作者理论主张分开标注。
+- 本轮为实用性重蒸馏和验收，不代表完成德文原文逐字校勘。
+
+- 来源记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 实用验收：[2027-01-01实用验收](audits/2027-01-01-practical-audit.md)
