@@ -33,6 +33,14 @@ related_skills: [cangjie-bible-periodic-debt-release-and-land-restoration, cangj
 
 这段是约翰对具体群体的伦理劝勉，不是完整税制、军纪或现代公共服务规范；不同角色的要求不能机械移植为现代法律条文。
 
+
+
+### 比较文本：《路得记》2:1–23的安全拾遗与实际可及性
+
+《路得记》2章以叙事展示拾遗制度如何落实：路得进入田间拾取遗落谷物；波阿斯要求她留在自己的田里、跟随女工，并命令男工不得骚扰她；她可以使用工人取来的水，参与用餐；波阿斯还要求工人从捆中抽出一些谷物留给她，并不得羞辱或责备她。
+
+这段叙事补足本卡的执行层：**法定资源入口必须转化为安全、可实际使用且不损害尊严的取得条件。** 只允许弱者进入田地，却不处理骚扰、饮水、休息、羞辱和实际收获障碍，仍可能使其无法真正获得制度承诺的资源。波阿斯的安排是叙事中的慷慨实践，不能反向宣称所有细节都是《申命记》或《利未记》的明文法定义务。
+
 ## I — 方法论骨架
 
 **在日常经济交易中限制强势一方的取用权，优先保障弱势者维持基本生活所需，并通过可直接取得的资源安排减少其生计断裂。**
@@ -46,6 +54,10 @@ related_skills: [cangjie-bible-periodic-debt-release-and-land-restoration, cangj
 
 
 **比较文本：《路加福音》3:10–14。** 约翰要求普通群众分享多余衣食，税吏不超额征收，士兵不以暴力或虚假指控敲诈并以薪酬为足。该段从角色责任角度补充日常经济关系中的资源分享、征收边界和反敲诈要求。
+
+
+
+**比较文本：《路得记》2:1–23。** 波阿斯不仅允许路得拾遗，还安排她在女工附近工作、禁止男工骚扰、提供饮水和用餐机会，并要求工人额外留下谷物且不得羞辱她。该叙事展示了资源取得权如何通过安全、可及和尊严保障落实。
 
 ## A2 — 触发场景
 
@@ -71,6 +83,16 @@ related_skills: [cangjie-bible-periodic-debt-release-and-land-restoration, cangj
 
 **判停条件**：若资源分配或交易规则没有明确责任人、取得方式和救济渠道，或执行结果仍使弱势者失去基本生活条件，应暂停将其认定为有效保护，先补足执行机制。
 
+
+
+### 资源取得安全与尊严的补充检查
+
+- **确认入口真实可用**：受助者是否知道可在哪里、何时、按什么方式取得资源，是否被任意拒绝或要求额外求情。
+- **保障人身安全**：识别工作、领取和使用资源过程中的骚扰、威胁、暴力与报复风险；明确禁止行为和责任人。
+- **提供必要配套**：检查饮水、休息、卫生、用餐、交通或其他必要条件是否阻碍受助者实际取得资源。
+- **消除羞辱性障碍**：禁止公开羞辱、嘲弄、无故责备或设置不必要的身份审查，使受助者能够有尊严地获得帮助。
+- **检查实际可得数量**：确认规则允许的资源最终确实到达受助者手中，不被管理者或执行人员截留、浪费或故意降低。
+
 ## B — 边界
 
 - 本卡依据《申命记》24:10–22的古代以色列盟约法律，不是现代劳动法、担保法、民事执行法或社会保障制度的完整方案。
@@ -84,6 +106,9 @@ related_skills: [cangjie-bible-periodic-debt-release-and-land-restoration, cangj
 
 - 《路加福音》3:10–14是约翰面向群众、税吏和士兵的角色化伦理劝勉，不是完整税制、军纪或现代行政执法规范；不得将其直接移植为现代法律条文。
 
+- 《路得记》2章是对拾遗实践的叙事描写，波阿斯提供饮水、用餐、额外谷物和防骚扰安排，不能将每项细节都写成《申命记》或《利未记》的明文法定义务。
+- 波阿斯的具体安排依赖其土地管理权和个人决定；现代制度应将安全、可及和尊严保障转化为稳定规则，不应依赖某位善意管理者的临时恩惠。
+
 ## 审计信息
 
 - **原文锚点**：WLC，《申命记》24:10–22；比较《利未记》19:9–18、19:33–36。本轮以 Sefaria 希伯来文《申命记》24章、Mechon-Mamre希伯来圣经文本及相关希伯来文本对照核查。
@@ -95,3 +120,5 @@ related_skills: [cangjie-bible-periodic-debt-release-and-land-restoration, cangj
 - **辅助研究**：https://www.sbl-site.org/wp-content/uploads/2025/01/EmotionsBiblicalLaw_Kazen_SPP.pdf
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT，《路加福音》3:10–14 https://www.biblegateway.com/passage/?search=Luke+3%3A10-14&version=NRSVUE%3BNIV；NET Bible词义注释 https://classic.net.bible.org/passage.php/xml/passage.php?passage=Luk+3%3A10-14。
+- **比较文本**：WLC《路得记》2章 https://www.biblegateway.com/passage/?interface=print&search=Ruth+2&version=WLC；WLC逐节文本 https://cnbible.com/wlco/ruth/2.htm。
+- **研究辅助**：Fortress Commentary on the Bible, “Ruth 2:1–23: In the Fields by Day” https://ms.augsburgfortress.org/downloads/9780800699161Ruthprototype.pdf；关于拾遗、保护和实际可及性讨论 https://prs.theologyofwork.org/resources/teaching-the-old-testament-ruth-and-faithful-care。
