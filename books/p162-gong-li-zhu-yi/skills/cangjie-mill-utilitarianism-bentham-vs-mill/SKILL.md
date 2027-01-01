@@ -6,7 +6,7 @@ source_book: Project-level comparison: Bentham and Mill
 source_chapter: "Comparative research tool; Mill, Utilitarianism (1879) and Bentham's primary texts"
 provenance: project-tool
 tags: [mill, bentham, comparative-philosophy]
-related_skills: [cangjie-mill-utilitarianism-quality-of-pleasure, cangjie-mill-utilitarianism-secondary-principles, cangjie-mill-utilitarianism-justice-as-part]
+related_skills: [cangjie-mill-utilitarianism-quality-of-pleasure, cangjie-mill-utilitarianism-rules-middle-level, cangjie-mill-utilitarianism-justice-as-part]
 # 比较边沁与密尔：从原文差异而非标签出发
 
 ## R — 项目级依据
