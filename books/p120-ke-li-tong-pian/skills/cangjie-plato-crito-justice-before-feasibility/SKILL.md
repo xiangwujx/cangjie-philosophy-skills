@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-consi
 
 ## R — 原文 / 原著方法论资源
 
-苏格拉底的转折：「先看这事正当与否」——从「是否可行」转向「是否正义」，把整场对话的轴心换掉（一 Survey 表；一 层6）。
+苏格拉底坚持只服从经审议后显得最好的论证（46b–46d）；在决定是否逃狱时，明确提出先判断此举是否正义：若正义则尝试，若不正义则放弃（48b–48c）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-consi
 
 能不能办成，是第二问。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把这一转折列为浏览路线的关键一点，并把「先问正当性再问可行性」定为第六层认知内化的落点（一 Survey 表；一 层6）。
+“正义优先于可行性”是对48b–48c论证顺序的概括；两栏表与决策闸门是项目级操作化，不是原文规定的固定流程。
 
 ## A2 — 触发场景
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-no-evil-for-evil, cangjie-plato-crito-consi
 - `cangjie-plato-crito-majority-views-count`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：以46b–48c补足“最佳论证”与“是否正义”的原文位置。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
