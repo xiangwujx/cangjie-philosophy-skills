@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: project-tool
 source_chapter: 元会运世表；观物外篇上；后世《索隐》《书解》
 tags: [shaoyong, reading, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-derivation-marking, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth]
+related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shaoyong-huangji-jingshi-derivation-marking, cangjie-shaoyong-huangji-jingshi-two-readings-of-text]
 ---
 
 # 哪段是算术，哪段是史论
