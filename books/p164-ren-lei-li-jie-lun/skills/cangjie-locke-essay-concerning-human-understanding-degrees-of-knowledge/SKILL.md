@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book IV, Chapter II"
 source_edition: "1700 fourth edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, knowledge, certainty, epistemology]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-substance-unknown]
 # 区分直观、论证与感官知识
@@ -36,6 +36,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-limits-of-kn
 - 三种知识不是现代统计学中的置信等级。
 - 感官知识虽属于知识，但不能据此推出所有未被感知的外部性质。
 - 不能把“推理得出”自动等同于“论证知识”；必须检查中间观念的联系。
+
+- 感官知识涉及当前外部个别事物的存在，其确定性低于直观知识和论证知识；洛克仍把它列为知识，但不能把三者说成确定程度完全相同。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book IV, Chapter II.
