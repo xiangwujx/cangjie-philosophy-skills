@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## B — 边界
 
-诊断非布道：解析稿保留欧陆语境；故本卡只作账目分析（0）。
+诊断非布道：第九篇的思想史比较不是通用心理诊断；本卡只将其迁移为分析框架。
 
 ### 使用纪律
 
