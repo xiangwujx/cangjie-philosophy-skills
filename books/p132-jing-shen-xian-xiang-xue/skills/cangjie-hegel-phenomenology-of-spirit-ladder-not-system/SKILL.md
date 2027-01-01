@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-ladder-not-system
 description: |
   当你把一本入门书、一套方法论当成最终结论照搬时使用：梯子检验——问它是不是只为把你带到一个能自己判断的位置，用过之后该拆；判据是「一处入口判断＋一次脱梯动作」。适用于读书法、培训、师徒传承、方法借用。不适用于须依正式标准执行的作业规程（按规程）。英文触发： a ladder, not a house.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明 书名与体系关系；一 阅读指引
+source_chapter: 1807 title page; Preface; Introduction; editorial history 1831–1832
+provenance: hegel_textual_system_position_plus_project_level_reading_metaphor
 tags: [hegel, reading, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique, cangjie-hegel-phenomenology-of-spirit-experience-of-consciousness, cangjie-hegel-phenomenology-of-spirit-master-slave-recognition]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## R — 原文 / 原著方法论资源
 
-本书是通往体系的「梯子」而非体系内含的部分：它把读者引入「科学」的立场（质控说明 本书与《逻辑学》的关系）。
+1807年初版题名将本书列为《科学体系》第一部分。黑格尔后来调整了它在体系中的位置，并计划修订再版；“梯子而非房子”是本项目的阅读比喻，不是黑格尔对本书的原文定位。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## A1 — 原著中的应用
 
-解析稿把「梯子」与「第一部分」两种读法并列列出，作为须标明的学界分歧（质控说明）。
+黑格尔1807年的出版公告明确称本书为科学体系第一部分；1831年他又计划修订再版。将它当作读者进入自主判断的“梯子”是项目级阅读策略，不能替代其原始体系定位。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique,
 
 ## B — 边界
 
-梯子也有用：解析稿不作贬抑；故本卡只要求能脱梯（质控说明）。
+本书有独立的哲学论证价值，不能因其具有体系入口功能就把它降为临时工具；“脱梯”只适用于读者停止依赖某种解读，不意味着可以跳过文本论证。
 
 ### 使用纪律
 
