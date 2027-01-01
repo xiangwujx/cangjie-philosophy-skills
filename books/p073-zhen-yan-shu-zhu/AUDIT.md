@@ -546,7 +546,7 @@ d.22 q.1的问文为“在世者能否设定一个名称，以区别地表示神
 
 ### d.23 q. unica：个体、数一与位格/假体
 
-研究定位d.23 q.un. OTh IV, pp.60–63，涉及个体与数一的关系，以及位格、假体和被支持（sustained/subsisted）等术语。该问题的神学语境及具体定义仍需结合完整问文核对，当前不把局部定义扩张为普遍个体化理论，不建Skill。
+研究定位d.23 q.un. OTh IV, pp.60–63。奥卡姆给出位格的名义定义：*natura intellectualis completa quae nec sustentificatur ab alio, nec est nata facere per se unum cum alio sicut pars*。四个限定语分别排除非理性/非智性对象、不完整的实体部分、由另一假体支持的人性，以及作为部分与他者构成自为整体的候选项。拉丁定义及逐项解释可在OTh VI, vol.6导论中核对，明确引用OTh IV, pp.61–63；另有西班牙语研究逐项引用OTh IV pp.61–68。方法已并入relation-ontology-audit Skill，作为“用不同排除条件构造名义定义”的例子；不将其扩张为普遍个体化理论。
 
 ### d.24 q.2：基督论中的结合关系
 
