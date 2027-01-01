@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctiones XVII qq.1–3, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctiones XVII qq.1–3, XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -137,6 +137,29 @@ Lyon 1495的d.17 qq.1–3讨论：受造仁爱/爱德（charitas）是否必须�
 **边界：**该方法来自神学恩宠与功德问题。可迁移的是区分事实秩序、绝对可能性、主体习性与行为责任；不能把“神圣接纳”直接等同于现代组织奖惩、法律责任或心理动机。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.17 qq.1–3, resources *wo8uy7-d1e1021*, *wo8uy7-d1e1033*, *wo8uy7-d1e1045*, Lyon 1495, pp.186v–190v。转录状态draft，尚未与OTh III逐行映射。
+
+## 补充：区分自然道德理由、积极法义务与救恩性功德（Ordinatio I, d.43 q.1）
+
+d.43 q.1讨论神圣命令、自然理性与道德价值之间的关系。Marilyn McCord Adams对OTh IV, pp.632–638的分析指出，奥卡姆将神圣命令视为积极法（positive law）：法律在严格意义上是针对能够理解、遵守或违背命令的自愿理性主体的法权概念；它不应被简单当作自然物规律的同义词。
+
+这一分析要求分开三个层次：
+1. **自然道德理由**：由自明的道德原则或可由其推出的推论支持，例如无害无辜者不应被杀害。
+2. **积极法义务**：由有权威的自愿立法者通过命令设立的义务；它可以针对特定状态、主体或救恩秩序。
+3. **救恩性功德/接纳**：行为是否在神圣秩序中被接纳为有功德、是否指向永生；这不自动由行为本身的自然道德价值推出。
+
+奥卡姆强调，受造者即使表现出高度道德完善，也不能仅凭其自然本性或自然行为就要求获得永生；在当前神学秩序中，救恩性功德与神圣积极法及神圣接纳有关。Adams进一步指出，奥卡姆讨论上帝是否可能发出与理性主体通常遵循的正当理性相冲突的命令，以凸显神圣自由与积极法的地位。该可能性不应被误读为现实中的命令任意无序；实际秩序中，神圣命令将功德与道德行为、圣事参与相联系。
+
+**执行步骤：**
+1. 先判断规范理由来自自然理性、积极法命令，还是特定救恩秩序。
+2. 对自然道德判断，写出自明原则或推论链，不把命令本身当作唯一理由。
+3. 对积极法义务，明确立法者、命令对象、适用状态与命令内容。
+4. 对功德或救恩结论，单独检查神圣接纳与积极法条件；不要从“自然上善”直接推出“必然获得永生”。
+5. 区分“某行为自然上有道德价值”“某行为在特定秩序中被命令/禁止”与“某行为具有救恩性功德”。
+6. 讨论神圣自由时，区分绝对可能性、实际颁布的命令与当前秩序；不要把反事实可能性当作现实命令。
+
+**边界：**该论证属于中世纪基督教的神圣命令与救恩理论。可迁移的是自然规范、制度性积极法与奖励/功德地位的分层；不能把神学中的神圣立法直接等同于现代国家法律，也不能据此推断人类权力可以任意推翻自然正当性。
+
+来源：Ockham, *Ordinatio* I, d.43 q.1, OTh IV, pp.632–638；Marilyn McCord Adams, “Powers versus Laws: God and the Order of the World According to Some Late Medieval Aristotelians,” in *The Divine Order, the Human Order, and the Order of Nature* (2013), especially the discussion citing OTh IV, pp.632–638.
 
 ## A1 — 原著中的应用
 
