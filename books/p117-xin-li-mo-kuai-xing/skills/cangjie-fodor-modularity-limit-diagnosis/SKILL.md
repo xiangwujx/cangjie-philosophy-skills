@@ -12,7 +12,7 @@ related_skills: [cangjie-fodor-modularity-quinean-test, cangjie-fodor-modularity
 
 ## R — 原文 / 原著方法论资源
 
-认知科学对中心系统目前没有可行的科学进路——这不是暂时困难，而是架构性限制（三 2 核心命题三，标【转述·推断】；三 2 认知贡献）。
+Fodor认为中央系统的整体性使其难以像模块那样被隔离并建立常规计算模型，并对高阶认知科学的解释前景持悲观态度（Fodor 1983, ch.4–5；Fodor 1985 Précis）。这不等于证明所有未来研究路线原则上不可能。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-fodor-modularity-quinean-test, cangjie-fodor-modularity
 
 「做不到」有两种，一种是还不会，一种是不能。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「认知科学的限度」判为本书的认知贡献，并提醒该结论依赖的前提可被质疑（三 2；三 三 进阶者 风险）。
+本卡把作者关于中央系统研究困难的论证转化为一般性限度诊断，属于项目级方法；应保留其前提、时代背景与可反驳性。
 
 ## A2 — 触发场景
 
@@ -32,10 +32,10 @@ related_skills: [cangjie-fodor-modularity-quinean-test, cangjie-fodor-modularity
 
 1. 抄下那句「做不到」
 2. 问：依据是方法不足还是架构不相容
-3. 列三条可能的新方法
-4. 若新方法能绕开，判为「暂时」
-5. 若不能，写明不相容的理由
-6. 给一条检验路径
+3. 列出可能的新方法、数据或模型路线
+4. 检查作者所说的限制究竟针对何种架构与解释标准
+5. 区分当前方法困难、对象整体性限制和真正逻辑不可能
+6. 提出可改变判断的研究条件或反例；此诊断框架是项目级工具
 
 **预期产出**：断言、依据、候选方法、判定、理由、检验路径。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-fodor-modularity-quinean-test, cangjie-fodor-modularity
 
 ## B — 边界
 
-作者本人也克制：解析稿称福多结论克制且依赖前提；故本卡要求标出前提（三 2）。
+Fodor对中央系统的研究困难提出强烈判断，但其论证依赖对整体性、信息封装与计算模型的前提。不能将其扩大成对所有未来认知科学研究的永久否定。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-fodor-modularity-quinean-test, cangjie-fodor-modularity
 - `cangjie-fodor-modularity-architecture-before-content`
 
 ## 审计信息
+
+- **2027-01-01来源修订**：已结合Fodor本人1985年Précis及SEP 2025年修订条目校正理论归属；项目级步骤不得冒充作者原方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
