@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-species-as-limit-and-passage
 description: |
-  当你认为「出身、地域、行业身份」只是束缚，或反过来只当作资源时使用：双面核账——写清它限制了什么、又开通了什么；判据是「两条限制＋两条通道」。适用于身份与职业分析、区域发展、组织定位、个人规划。不适用于须依户籍等法定条件认定资格的行政事项（按法定）。英文触发： limit and passage at once.
+  当社会理论把个体理解为脱离历史共同体的自由原子，或把共同体当作无边界的普遍整体时使用：种的结构分析——识别具体共同体的历史边界、强制性及其对个体与更广泛类的媒介作用；判据是“一项共同体边界＋一条否定性媒介关系”。适用于社会哲学与政治共同体研究，不可直接等同现代身份标签。英文触发： species as a bounded social mediator.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 「種の論理と世界図式」第2节；参照第一篇第1–5节
 tags: [tanabe, logic, cangjie]
