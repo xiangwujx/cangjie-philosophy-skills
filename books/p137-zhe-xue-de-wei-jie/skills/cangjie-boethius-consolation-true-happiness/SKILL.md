@@ -8,7 +8,7 @@ tags: [boethius, happiness, cangjie]
 related_skills: [cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-false-goods, cangjie-boethius-consolation-providence-vs-fate]
 ---
 
-# 把目标换到没人能没收的地方
+# 幸福不是一堆好东西，是一个完整的至善
 
 ## R — 原著论述资源
 
