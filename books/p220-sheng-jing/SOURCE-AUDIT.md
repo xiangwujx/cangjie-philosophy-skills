@@ -570,3 +570,16 @@
 - **与《哥林多后书》8–9章的关系**：哥林多前书16章侧重筹集时间安排、代表认可和交付；哥林多后书8–9章侧重自愿意愿、按能力捐助、按缺口调配及共同经办。两段互补，未形成相互重复的独立方法。
 - **原文与研究核对**：SBLGNT《哥林多前书》16:1–4希腊文 https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/matters-of-christian-business-107；《使徒行传》11:27–30及相关互助经文 https://www.biblegateway.com/passage/?search=Acts+11%3A29-30%3B+Rom.+15%3A25-28%3B+1+Cor.+16%3A1-4%3B+2+Corinthians+8%3A1-4&version=ESV%3BNIV%3BNASB；保罗募捐背景研究 *Dictionary of Paul and His Letters*相关条目。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；互助资源配置卡增加了预先筹集、代表认可和书面交付的操作维度。
+
+
+### 《提摩太前书》5:3–16家庭与共同体照护责任的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《提摩太前书》5:3–16，将其作为 `cangjie-bible-equitable-mutual-aid-allocation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：5:3–8要求共同体照顾真正缺乏支持的寡妇，同时强调子孙和家庭成员应承担家庭照护责任；5:16再次说明家庭有寡妇时应由家庭提供帮助，使共同体资源用于真正缺乏支持者。
+- **方法补充**：在资源分配前核实受助者是否存在实际可用的家庭支持网络，评估亲属的真实能力与关系安全，再确定共同体需要补足的缺口。不能仅凭亲属身份假定照护能力。
+- **解释争议**：5:9–10关于登记名单的对象和功能存在不同解释，可能是持续受助名单，也可能涉及特定服务群体；本轮不把其年龄、婚姻和行为条件转化为现代救助资格标准。
+- **边界**：古代家庭责任安排不能成为现代机构推卸救助责任的理由。若亲属无力、不愿、虐待、遗弃或关系不安全，应优先保障受助者安全和基本生活，不得强制其回到危险家庭环境。
+- **与既有卡的关系**：该段补足互助卡的照护责任识别和资源分层，不另建卡；与《帖撒罗尼迦前书》5:14差异化关怀卡不同，后者按困难状态匹配提醒、鼓励和扶持，本段聚焦家庭与共同体之间的经济照护责任。
+- **原文与研究核对**：SBLGNT《提摩太前书》5章 https://www.biblegateway.com/passage/?interface=print&search=1+Timothy+5&version=NABRE%3BSBLGNT%3BNKJV；John M. G. Barclay, “Household Networks and Early Christian Economics: A Fresh Study of 1 Timothy 5.3–16,” *New Testament Studies* 66.2 (2020), 268–287 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/household-networks-and-early-christian-economics-a-fresh-study-of-1-timothy-5316/A70135551F9E8952CBAC154096C8F333；IVP注释 https://www.biblegateway.com/resources/commentaries/IVP-NT/1Tim/Proper-Recognition-Widows-Need。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；互助资源配置卡增加家庭与共同体照护责任的分层检查，同时明确安全例外。
