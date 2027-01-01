@@ -6,7 +6,7 @@ source_book: P157项目级批判性阅读工具（基于SEP条目《The Definiti
 source_chapter: "项目级工具；参考§1、§4、§6"
 provenance: project-tool
 tags: [gert-project, critique, definition, cangjie]
-related_skills: [cangjie-gert-definition-of-morality-meta-not-substantive, cangjie-gert-definition-of-morality-scheme-variants, cangjie-gert-definition-of-morality-version-update-check]
+related_skills: [cangjie-gert-definition-of-morality-endorse-four-readings, cangjie-gert-definition-of-morality-meta-not-substantive, cangjie-gert-definition-of-morality-unified-or-not]
 
 # 检查定义是否预先写入特定立场
 
