@@ -1,39 +1,33 @@
 # 迈克尔·桑德尔《公正：该如何做是好？》· Skill 索引
 
 - 原著：Michael J. Sandel, *Justice: What's the Right Thing to Do?*
-- 底本目标：Farrar, Straus and Giroux，2009年第一版，ISBN 978-0-374-18065-2
-- 原著语言：英语
-- 证据范围：正式书目与10章目录、第一章授权节选、作者哈佛官方课程24讲、作者2012年公开讲座；未取得全书合法全文
-- 卡片数：12（11项作者论证／教学资源＋1项项目级作者立场工具）
-- 重蒸馏日期：2027-01-01
+- 初版：2009年，Farrar, Straus and Giroux，英语
+- 结构：10章；以公共争议、思想实验和哲学理论对话展开
+- 证据范围：出版社书目与节选、Google Books可见目录、哈佛Justice课程材料；未取得全书全文
+- 卡片数：11（2项作者方法＋9项项目应用／研究工具）
 
-| # | Skill | 名称 | 来源／何时用 |
+## 作者方法
+
+| # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-sandel-justice-three-approaches` | 判公正，有三条路 | 作者论证，第1、10章；用福利、自由、德性三种理由拆解争议，三条路不是现成答案。 |
-| 2 | `cangjie-sandel-justice-case-first-method` | 先讲案子，再讲道理 | 作者教学资源，第1章及官方课程；用案例显化直觉、追问原则、以反例检验。 |
-| 3 | `cangjie-sandel-justice-utility-two-objections` | 算总账的两处软肋 | 作者论证，第2章；检查个体权利和共同价值尺度问题，并呈现密尔回应。 |
-| 4 | `cangjie-sandel-justice-we-own-ourselves` | 「我的身体我做主」能推到哪里 | 作者论证，第3章；分析自我所有权、个人自由、税收与国家强制。 |
-| 5 | `cangjie-sandel-justice-market-moral-limits` | 市场有它管不着的地方 | 作者论证，第4章；区分公平、胁迫和市场化的腐化效应。 |
-| 6 | `cangjie-sandel-justice-motivation-not-consequence` | 看动机，不只看后果 | 作者论证，第5章；合并康德义务动机、绝对命令、普遍化和人格尊严。 |
-| 7 | `cangjie-sandel-justice-veil-of-ignorance` | 把自己放在不知道的位置上想 | 作者论证，第6章；合并无知之幕、机会公平、差别原则和道德应得争议。 |
-| 8 | `cangjie-sandel-justice-affirmative-action` | 补偿、校正、多样性：三条理由不一样 | 作者论证，第7章；分别审查平权行动的补偿、纠正和多样性理由。 |
-| 9 | `cangjie-sandel-justice-teleological-thinking` | 先问它是为什么的 | 作者论证，第8章；分析目的、功能、德性和荣誉分配。 |
-| 10 | `cangjie-sandel-justice-loyalty-and-obligation` | 我们对身边人负有什么义务 | 作者论证，第9章；分析成员义务、团结、忠诚与普遍责任的冲突。 |
-| 11 | `cangjie-sandel-justice-justice-and-good-life` | 公正能不能不谈「什么是好日子」 | 作者论证，第10章；合并政治中立、良善生活与共同善。 |
-| 12 | `cangjie-sandel-justice-label-discomfort` | 别急着给人贴学派标签 | 项目级工具；依据作者2012年公开讲座核对其对“社群主义者”标签的有条件接受和拒绝。 |
+| 1 | `cangjie-sandel-justice-case-based-inquiry` | 从具体案例推进道德推理 | 当道德讨论停留在抽象口号或直觉争执时，从案例、反例和理论检验推进。 |
+| 2 | `cangjie-sandel-justice-public-reasoning` | 把公共分歧转化为道德理由的公开讨论 | 当公共争议被压缩成偏好投票或利益折中时，追问权利、义务、善和共同生活。 |
+
+## 项目应用与研究工具
+
+| # | Skill | 名称 | 何时用 |
+|---|---|---|---|
+| 3 | `cangjie-sandel-justice-utilitarian-analysis` | 检查最大幸福原则的收益与代价 | 当政策以总效用为理由时，检查分配后果和个人权利。 |
+| 4 | `cangjie-sandel-justice-self-ownership-markets` | 检查自我所有权与市场交易的道德边界 | 当自愿交易被当作市场正当性的充分理由时，检查同意、强制和商品化。 |
+| 5 | `cangjie-sandel-justice-kantian-duty` | 用义务与动机检验行动正当性 | 当行动只按结果或偏好判断时，检验普遍化准则和人格尊严。 |
+| 6 | `cangjie-sandel-justice-rawlsian-fairness` | 用无知之幕检验制度规则的公平性 | 当既得利益者制定制度规则时，检验规则能否在不知道自身位置时被选择。 |
+| 7 | `cangjie-sandel-justice-aristotle-telos-desert` | 从实践目的讨论应得与荣誉 | 当分配标准只看贡献或资格时，先明确实践目的和相关德性。 |
+| 8 | `cangjie-sandel-justice-affirmative-action-test` | 分析平权措施背后的多种正义理由 | 当平权措施被简化为补偿或择优二选一时，比较不同正义理由。 |
+| 9 | `cangjie-sandel-justice-special-obligations-loyalty` | 分析特殊义务与普遍责任的冲突 | 当家庭、共同体或国家责任与普遍义务冲突时，分析义务基础和边界。 |
+| 10 | `cangjie-sandel-justice-common-good` | 围绕共同善展开公共讨论 | 当公共制度试图回避价值争议时，分析共同目标、公民参与和权利边界。 |
+| 11 | `cangjie-sandel-justice-source-control` | 区分原著、节选和课程材料 | 引用本书时，区分2009年书籍、出版社节选和哈佛课程资料。 |
 
 ## 来源分层
-
-- 作者论证／教学资源：第1—11项。这里的操作步骤是从作者论证和案例教学中提炼的应用，不代表书中逐字给出同名流程。
-- 项目级工具：第12项。作者标签自述来自2012年公开讲座，不是《公正》正文，也不是作者方法Skill。
-- 哈佛官方课程24讲用于交叉核对案例与讲授顺序，不替代图书正文。
-
-## 合并与退役
-
-- “三条路不是三个答案”并入“三条公正进路”。
-- “电车与阿富汗牧羊人”并入案例先行的道德推理卡，作为案例而非独立方法。
-- 康德“动机”与“绝对命令”合并。
-- 罗尔斯“无知之幕”与“道德应得”合并，严格区分罗尔斯观点和桑德尔批评。
-- “公正与良善生活”与“共同善”合并。
-- 作者对“社群主义者”标签的说明改列项目级工具。
-- 原17张压缩为12张，不把具体案例、重复概念或外部研究纪律机械拆卡。
+- 作者方法：第1–2项，是从全书论证和教学结构中提炼的方法，不声称作者以方法论章节正式命名。
+- 项目应用：第3–10项，是对书中哲学理论和案例的分析工具，不计为Sandel原创方法。
+- 来源控制：第11项。
