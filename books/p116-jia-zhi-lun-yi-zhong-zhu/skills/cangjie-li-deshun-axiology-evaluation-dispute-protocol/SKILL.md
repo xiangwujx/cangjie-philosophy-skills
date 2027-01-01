@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-evaluation-dispute-protocol
 description: |
   当一场价值争论陷入「你就是错的」循环时使用：换台阶——先问双方各自的主体尺度与评价标准，再问事实是否一致，最后只争剩下的那一点；判据是「三步推进＋一个待决点」。适用于会议争执、信访调解、家庭分歧、学术批评。不适用于须裁定的纪律与法律争议（按裁定）。英文触发： move from who is right to whose measure.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 2.2 认知贡献；三 2.1
+source_chapter: "第二篇第七章《社会评价》；第三篇第十章《价值冲突与当代文明》；解析稿锚点：2.2认知贡献"
 tags: [li-deshun, dispute, cangjie]
 related_skills: [cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-deshun-axiology-value-vs-value-idea, cangjie-li-deshun-axiology-conflict-type-check]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-de
 
 先问「你按谁的尺子」，再问「谁对」。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这一推进称为本书最耐用的贡献之一（2.2 认知贡献）。
 
