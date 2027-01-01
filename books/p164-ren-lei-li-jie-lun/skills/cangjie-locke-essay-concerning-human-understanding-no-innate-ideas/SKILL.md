@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book I, Chapters II–IV"
 source_edition: "1700 fourth edition; compare 1690 first edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, innate-ideas, epistemology]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-two-sources, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-words-and-ideas]
 # 不把普遍赞同当作天赋证据
@@ -36,6 +36,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-experience-t
 - 洛克否认先天观念/原则，不是否认人具有先天认识能力或自然禀赋。
 - “没有普遍赞同”是反驳论据之一，不能单独替代全书关于观念来源的正面论证。
 - 不把洛克的历史论证直接等同于现代发展心理学实验。
+
+- 即使发现普遍赞同，也不能单独证明观念先天；还须排除共同经验、语言和教育等可能来源。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700), Book I, Chapters II–IV.
