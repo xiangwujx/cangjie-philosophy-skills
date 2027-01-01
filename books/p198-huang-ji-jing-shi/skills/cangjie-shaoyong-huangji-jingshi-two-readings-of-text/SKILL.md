@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: project-tool
 source_chapter: 全书结构；观物篇一至六十二；观物外篇上下
 tags: [shaoyong, reading, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-generate-not-enumerate, cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-value-typology-first]
+related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-derivation-marking, cangjie-shaoyong-huangji-jingshi-value-typology-first]
 ---
 
 # 一种书，两种读法得并用
