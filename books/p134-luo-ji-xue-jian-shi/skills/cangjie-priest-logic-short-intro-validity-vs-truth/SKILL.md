@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-validity-vs-truth
 description: |
   当有人用「逻辑上成立」为一个错误结论辩护，或反过来因为结论荒谬就断言推理无效时使用：两轴分辨——有效（前提若真则结论必真）与可靠（前提确实真）分开放；判据是「两轴判定＋一处补证」。适用于方案论证、辩论裁决、学术评审、法律推理。不适用于须依证据认定的执法判断（按法定）。英文触发： valid, but is it sound?
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.2 思想线；第 2 章 真值表
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.1 Validity: What follows from what?; Ch.2 Truth Functions
+provenance: author_logic_distinction_plus_project_level_two_axis_check
 tags: [priest, validity, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-priest-logic-short-intro-counterexample-method, cangjie-priest-logic-short-intro-paradox-recheck]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-第 2 章以经典真值表承认「q 与 ¬q 推出任意 p」空洞有效：有效性关于形式，真值关于前提（1.2 案例；第 2 章）。
+有效性关注推理形式：若前提全真，结论不可能为假；前提是否事实上为真是另一问题。可靠性（soundness）要求推理有效且前提都真。第2章进一步介绍真值函数。本卡的两轴检查是项目级工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿以此例说明本书后面不是补充材料，而是回头改变前面模型的真值假设（1.2 案例）。
+第1章区分有效推理与前提真值，第2章说明命题联结词的真值函数。本卡据此把形式有效性与前提证据分开检查，不把有效性误当成事实正确。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 
 ## B — 边界
 
-有效与可靠的区分不能救一切：解析稿随后重审该结论；故本卡要求进到下一卡（1.2）。
+有效性与可靠性是不同判断；若论证有效但前提不真，仍不能据此接受结论。遇到概率或自指悖论等复杂问题，须转用相应章节工具。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-argument-form-first, cangjie-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
