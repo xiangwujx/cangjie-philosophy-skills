@@ -1,66 +1,41 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-toleration-harms
 description: |
-  当有人主张「用强力统一最省事」，你要说明代价时使用：代价核算——把强制统一带来的三类成本写清；判据是「三类成本＋一条替代路径」。适用于治理方案、组织整合、家校争议、社群冲突。不适用于须依上级决定执行的统一部署事项（按决定）。英文触发： count the cost of coercion.
-source_book: 约翰·洛克《论宽容》
-source_chapter: §10；§17—§35
-tags: [locke, argument, cangjie]
-related_skills: [cangjie-locke-letter-concerning-toleration-sincere-not-pretend, cangjie-locke-letter-concerning-toleration-cannot-force-belief, cangjie-locke-letter-concerning-toleration-toleration-limits]
----
+  当宗教差异被当作民事惩罚理由，或某一教会要求对其他教会行使优越管辖权时使用。依据洛克《宽容书简》：私人、教会之间应互相宽容，民事法律应按行为而非宗教身份平等适用。
+source_book: John Locke, Epistola de Tolerantia
+source_chapter: "Mutual toleration of private persons and churches; civil rights and public peace"
+source_edition: "1689 Latin original; compare Popple's English translation"
+provenance: author-argument
+tags: [locke, mutual-toleration, civil-rights, public-peace]
+related_skills: [cangjie-locke-letter-concerning-toleration-two-societies, cangjie-locke-letter-concerning-toleration-voluntary-church, cangjie-locke-letter-concerning-toleration-toleration-limits]
+# 互相宽容与公民平等：按行为而非宗教身份适用法律
 
-# 不宽容的代价：内乱与伪善
+## R — 原著依据
+洛克主张，私人不得因他人属于不同教会或宗教而损害其公民享有；教会之间也不应互相拥有管辖权。生命、身体、住宅、财产和其他公民权利应得到平等保护。宗教集会若发生煽动、暴力或其他破坏公共和平的行为，应像在市场或其他公共场所发生的同类行为一样依法处理，不能因宗教身份而另设标准。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+判断争议时，把宗教差异与具体民事伤害分开；对相同的民事行为适用相同法律，对和平的信仰差异保持宽容，并禁止组织以宗教名义取得对非成员的优越管辖权。
 
-解析述本书的反驳部分：逐一回应反对意见，指出以强力统一信仰带来的是纷争与伪善，而非和平（§17—§35）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-强按着头统一，成本比想象高。
-
-## A1 — 原著中的应用
-
-解析稿把反驳部分判为全书的第三段结构（§17—§35）。
+## A1 — 原著中的论证
+洛克要求不同教会之间保持和平、公平和友谊；他以阿民念派和加尔文派在君士坦丁堡共处为例，质疑任何教会凭自称正统就获得惩罚另一教会的权利。
 
 ## A2 — 触发场景
+公共机构因宗教身份区别对待公民，或某个宗教组织要求国家惩罚其他宗派的和平活动。
 
-「统一了就没矛盾了」——然后暗流更多。
+## E — 执行步骤
+1. 确认争议行为是否只是宗教信仰、礼拜或组织差异。
+2. 若有民事伤害，具体列明受损权利和行为证据。
+3. 检查是否对相同民事行为适用相同法律标准。
+4. 禁止以宗教身份替代个体行为责任。
+5. 检查教会是否主张对非成员的管辖权或特殊民事特权。
+6. 对和平的宗教差异保障平等公民权利。
 
-## E — 可执行步骤
-
-1. 写下那项统一要求
-2. 成本一：执行成本
-3. 成本二：关系损耗
-4. 成本三：真实性的丧失
-5. 写一条替代路径
-6. 用于一次讨论
-
-**预期产出**：要求、三成本、替代、讨论。
-
-**判停条件**：须依上级决定执行的统一部署事项，按决定。
+**预期产出**：宗教差异与民事伤害区分、平等法律标准、权利保护和管辖边界。
 
 ## B — 边界
+- 宽容不等于免除一般法律责任；暴力、盗窃、谋杀等行为仍应依法处理。
+- 洛克的宽容理论有明确历史例外，不能直接描述为无条件的现代普遍宗教自由。
+- 公共和平必须依据具体行为判断，不能用模糊的“秩序风险”压制和平信仰差异。
 
-代价说易成反对一切统一：解析仍留公共秩序；故本卡要求写替代（§17—§35）。
-
-### 使用纪律
-
-- R 段为解析稿对 §10、§17—§35 的转述。
-- 须三类成本。
-- 须一条替代路径。
-
-## 相关 Skills
-
-- `cangjie-locke-letter-concerning-toleration-sincere-not-pretend`
-- `cangjie-locke-letter-concerning-toleration-cannot-force-belief`
-- `cangjie-locke-letter-concerning-toleration-toleration-limits`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《论宽容》（解析稿：约翰·洛克《论宽容》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *Epistola de Tolerantia* (1689); Popple translation, 1689, especially the concluding argument on equal civil rights.
