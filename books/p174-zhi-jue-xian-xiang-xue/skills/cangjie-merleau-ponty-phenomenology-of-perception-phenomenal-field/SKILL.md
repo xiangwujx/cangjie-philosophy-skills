@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field
 description: |
-  当一份分析只盯单个要素（一个人的一句话、一个指标），不看它所在的场时使用：场域先行——先描述整体背景，再定位要素；判据是「一段场描述＋一条要素解释」。适用于信访、纠纷、组织诊断、村落研究。不适用于须依单项指标考核的事项（按指标）。英文触发： the phenomenal field comes first.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 导论·3（现象场）
-tags: [merleau-ponty, perception, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement, cangjie-merleau-ponty-phenomenology-of-perception-double-critique, cangjie-merleau-ponty-phenomenology-of-perception-body-schema]
----
+  当经验被缩减为“内在心理状态”，或研究者把客观世界和主观意识当作两个封闭区域时使用。依据导论第四章：现象场既不是内心世界，也不是心理事实的集合，而是经验向世界展开的前对象领域。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Introduction, Chapter IV, pp. 64–78"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [merleau-ponty, phenomenal-field, lived-experience, science]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see, cangjie-merleau-ponty-phenomenology-of-perception-double-critique, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+# 现象场：经验不是封闭的内心世界
 
-# 先有场，才有个别的东西
+## R — 原著依据
+导论第四章专门讨论现象场及其与科学、意识事实和先验哲学的关系。作者明确指出，现象场不是一个“内在世界”，现象也不是一个“意识状态”或“心理事实”；对现象的经验不是内省或单纯内在直观。
 
-## R — 原文 / 原著方法论资源
+## I — 概念骨架
+现象场是经验展开的前对象领域，主体、对象和世界尚未被抽象成彼此隔绝的实体。科学知识和反思分析都从这一经验场出发，但不能把它完全还原为内部心理内容。
 
-解析述导论提出「现象场」：知觉场先于感觉元素——经验具有整体性（导论·3；1.2 格式塔证据）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-不看清场，就看不懂那一句话。
-
-## A1 — 原著中的应用
-
-解析稿把现象场判为导论的落点（导论·3）。
+## A1 — 原著中的论证
+作者说明，现象场为客观世界提供经验基础；但当反思试图把现象场完全转化为先验意识的构成对象时，又可能把经验的含混和开放性抹去。现象场因此既不同于内心世界，也不能被反思完全占有。
 
 ## A2 — 触发场景
+研究只统计主体内部的心理状态，却没有说明经验如何向对象、他人和世界展开。
 
-抓住一句话定性一个人。
+## E — 项目级执行步骤
+1. 描述主体正在经历的现象。
+2. 标出经验所涉及的对象、他人、环境和行动关系。
+3. 区分经验场本身与研究者采用的心理或科学变量。
+4. 检查模型是否把经验缩减为内部状态。
+5. 说明客观知识如何从经验场中获得依据。
+6. 保留现有解释无法穷尽的部分。
 
-## E — 可执行步骤
-
-1. 写下那个要素
-2. 描述它所在的场（人事、时序、气氛）
-3. 写场如何改变了它的意思
-4. 重述这个要素
-5. 以此改一次判断
-6. 记录差别
-
-**预期产出**：要素、场、影响、重述、判断、差别。
-
-**判停条件**：须依单项指标考核的事项，按指标。
+**预期产出**：现象场描述、主体—对象—世界关系和解释边界。
 
 ## B — 边界
+- 现象场不是私人内心空间，也不是对外部世界的否定。
+- 不能把它当作一个可以被完整观察和穷尽的对象。
+- 本卡步骤属于研究应用，不是作者提出的测量工具。
 
-场描述冗长易失焦：解析要求落到要素；故本卡要求两者并给（导论·3）。
-
-### 使用纪律
-
-- R 段为解析稿对 导论·3、1.2 的转述。
-- 须一段场描述。
-- 须一条要素解释。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement`
-- `cangjie-merleau-ponty-phenomenology-of-perception-double-critique`
-- `cangjie-merleau-ponty-phenomenology-of-perception-body-schema`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Introduction, Chapter IV, pp. 64–78.
