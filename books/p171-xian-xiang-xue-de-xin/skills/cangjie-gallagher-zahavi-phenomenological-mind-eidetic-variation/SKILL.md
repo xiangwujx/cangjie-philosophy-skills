@@ -1,66 +1,43 @@
 ---
 name: cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation
 description: |
-  当你要判断一个概念的要点，却一说就漏、一举例就偏时使用：变样三问——换个场合还成立吗、去掉这一点还成立吗、加上那一面变了吗；判据是「一条不变项＋一条可变项」。适用于概念界定、课程设计、方案提炼、理论写作。不适用于须依既定定义引用的事项（按定义）。英文触发： vary the case, find the invariant.
-source_book: 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》
-source_chapter: 方法论章（本质变更）
-tags: [phenomenology, method, cangjie]
+  当需要区分某一经验或概念的必要结构与偶然特征时，可将想象变更作为一般现象学研究工具。本卡属于项目级外部方法补充；本轮可得的第三版官方预览未能核实作者是否在本书中系统讲授该方法。
+source_book: General Husserlian phenomenological method; not verified as a specific Gallagher-Zahavi method in the available third-edition preview
+source_chapter: "External methodological resource; relation to Chapter 2 requires full-text verification"
+source_edition: "External method reference; not assigned to a specific edition of The Phenomenological Mind"
+provenance: external-method-tool
+application_type: project-level-tool
+tags: [phenomenology, eidetic-variation, concept-analysis]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-epoch, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint, cangjie-gallagher-zahavi-phenomenological-mind-intentionality]
----
+# 想象变更：区分必要结构与偶然特征
 
-# 变样法：换着想法，看哪点不变
+## R — 方法来源与归属
+想象变更或本质变更是胡塞尔现象学传统中的方法资源，用来考察某个特征能否在想象变更中被移除，而对象或经验仍保持其基本类型。本轮可得的《现象学的心灵》第三版官方预览没有提供方法论章全文，也未检索到足以确认作者在本书中系统讲授该方法的原文，因此本卡不把它归为加拉格尔、扎哈维在本书中提出的独立方法。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+通过有控制的想象变更，区分某一现象的必要结构、常见特征和偶然条件；结论必须说明变更范围与判定依据。
 
-解析述现象学的方法：通过想象变更（变样）找出不变的本质结构，再据此界定概念（方法论章；分析者重建·变样三问）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-换来换去还在的，才是要点。
-
-## A1 — 原著中的应用
-
-解析稿把变样三问标为分析者重建的框架（概念归属）。
+## A1 — 外部方法资源
+在分析一个经验类型时，可以改变其环境、参与者、对象或具体特征，观察哪些变化仍保留该经验的基本结构，哪些变化会使它成为另一种经验。
 
 ## A2 — 触发场景
+研究者只凭一个典型案例定义概念，无法区分本质特征与偶然细节。
 
-举一个例子就当定义。
+## E — 项目级执行步骤
+1. 写出待分析的经验或概念。
+2. 列出当前案例中的主要特征。
+3. 一次只改变一个特征或条件。
+4. 判断改变后对象是否仍属于同一经验类型。
+5. 区分必要结构、常见特征和偶然条件。
+6. 用反例检查结论，并明确适用范围。
 
-## E — 可执行步骤
-
-1. 写下那个概念
-2. 问一：换个场合还成立吗
-3. 问二：去掉这点还成立吗
-4. 问三：加那一面变了吗
-5. 写不变项与可变项
-6. 用一句话重述概念
-
-**预期产出**：概念、三问、不变项、可变项、重述。
-
-**判停条件**：须依既定定义引用的事项，按定义。
+**预期产出**：变更案例、必要结构、偶然条件和适用范围。
 
 ## B — 边界
+- 本卡是外部现象学方法工具，不是已经核实的本书作者方法。
+- 想象变更不能替代经验材料、概念论证或科学检验。
+- 本轮不把“变样三问”说成作者原文的固定步骤。
 
-变样法需想象训练：解析标其为方法；故本卡限三问（方法论章）。
-
-### 使用纪律
-
-- R 段为解析稿对 方法论章、概念归属 的转述。
-- 须一条不变项。
-- 须一条可变项。
-
-## 相关 Skills
-
-- `cangjie-gallagher-zahavi-phenomenological-mind-epoch`
-- `cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint`
-- `cangjie-gallagher-zahavi-phenomenological-mind-intentionality`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》（解析稿：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Husserlian phenomenological method, eidetic variation; further primary-text verification required.
+- Gallagher & Zahavi, *The Phenomenological Mind*, 3rd ed. (2021), Chapter 2 is the relevant chapter for future full-text checking, but the available preview does not verify this specific technique.
