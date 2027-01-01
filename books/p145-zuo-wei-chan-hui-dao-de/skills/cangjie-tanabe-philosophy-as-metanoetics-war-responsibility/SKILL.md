@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-war-responsibility
 description: |
   当一套理论、一个智库、一批专家曾为某项政策提供论证，政策失败后需要清算时使用：论证追溯——查该理论当年提供了哪句关键表述、被谁使用、影响了什么决定；判据是「一句表述＋一条影响链」。适用于政策复盘、智库伦理、学术责任讨论、组织问责。不适用于须依纪法追究个人责任的案件（按纪法）。英文触发： who wrote the warrant?
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 合规说明 四；一 写作处境
+source_chapter: 序言 pp.3–7；前期“种的逻辑”责任链须另核前期原著
 tags: [tanabe, politics, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue, cangjie-tanabe-philosophy-as-metanoetics-absolute-critique, cangjie-tanabe-philosophy-as-metanoetics-absolute-mediation]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## R — 原文 / 原著方法论资源
 
-本书是作者对战时哲学的一次自我清算：其「种的逻辑」曾把国家立为「绝对媒介」，为「统制即自由」「自我牺牲即自我实现」提供了哲学表述（合规说明 四）。
+序言直接记录田边对战时政治压制、知识分子沉默困境及自身思想责任的反省，并提出国家危机中的国民连带责任。序言本身不足以证明其此前“种的逻辑”如何为国家主义政策提供具体论证；这条责任链必须另核《社会存在の論理》等前期原著、政治文本和具体引用记录。不能把本书概括为已经完成了全面政治责任清算。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ## A1 — 原著中的应用
 
-解析稿把此政治史事实判为读本书前须交代的前提（合规说明 四）。
+序言pp.3–7可支持作者对战时处境和知识分子责任的自述；此前哲学与国家政策之间的影响链属于独立历史研究任务。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue,
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明、一 的转述。
+- R段依据日文样本序言；对前期理论影响的追踪是项目级历史责任研究工具，须另有一手材料。
 - 须一句表述。
 - 须一条影响链。
 
