@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-over-rationalized-culture
 description: |
   当一个「想得太多、动得太少」的毛病被诊断成「理性压倒了感性」，因而去追求放浪的平衡时使用：过度核——查技术理智的外置与生命的过度压抑；判据是「一条过度升华的表现＋一条不过度的调节」。适用于内卷与空转、教育焦虑、职业倦怠、文化批评。不适用于须依临床诊断处置的事项（按临床诊断）。英文触发： over-sublimation, not too much spirit.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.4（四）；5.12–5.14
+source_chapter: "Section V, 5.12–5.14"
 tags: [scheler, critique, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-same-process-mind-body, cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie-scheler-human-place-in-cosmos-guidance-vs-regulation]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-same-process-mind-body, c
 - R 段为解析稿对 2.4 的转述。
 - 须一条过度升华的表现。
 - 须一条不过度的调节。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
