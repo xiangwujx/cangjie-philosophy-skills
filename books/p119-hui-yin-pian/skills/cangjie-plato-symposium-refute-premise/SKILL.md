@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 ## R — 原文 / 原著方法论资源
 
-苏格拉底对阿伽通的驳论：爱是对某物的欲求→欲求即匮乏→故爱神不美——他先接受阿伽通「爱神美」的说法所依的前提（爱指向美），再由此推出相反结论（一 层3）。
+苏格拉底先从阿伽通承认的前提出发：爱总是对某物的爱；欲求者欲求自己所缺少的对象；若厄洛斯欲求美，便说明他并不占有美，因此厄洛斯自身并非美（199c–201c）。第俄提玛随后补充：非美不等于丑，厄洛斯是介于美丑、善恶之间的中介者（201d–202e）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 先认下他的大前提，再让他自己走回来。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这条驳论列为本篇须重建的逻辑链（一 层3）。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 
 ## B — 边界
 
-驳论不等于获胜：解析稿指出全篇还有更长的阶梯论证；故本卡只求推进（一 层4）。
+“不美”不等于“丑”，这是原文随后的关键限定；若只保留“厄洛斯不美”，会把中间状态误写成负面极端（201d–202e）。六步辩论流程是项目级操作化。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-symposium-lack-and-plenty, cangjie-plato-symposiu
 - `cangjie-plato-symposium-symposium-rules`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：补入201d–202e“不美不等于丑”的限定，避免把中间状态误写成负面极端。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
