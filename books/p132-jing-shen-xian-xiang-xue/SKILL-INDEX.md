@@ -17,3 +17,11 @@
 | 10 | `cangjie-hegel-phenomenology-of-spirit-translator-headings` | 书里的小标题，可能不是作者加的 | 当你引用一部译本的章节标题作为作者结构时使用：三层核对——原版有无此标题、译者据哪个本子增补、引用时是否须注明；判据是「 |
 | 11 | `cangjie-hegel-phenomenology-of-spirit-recognition-legal-transfer` | 把承认的想法用到规则里 | 当你要设计一套规则（分配、评议、署名、晋升），希望它不只公正还可被接受时使用：承认设计——在规则里写明谁被承认、如何被看 |
 | 12 | `cangjie-hegel-phenomenology-of-spirit-read-with-downstream` | 入口书要和下游书对着读 | 当你读一本奠基之作觉得空泛、不知它有何用，需要看它被谁用、用成了什么时使用：对读法——选一本明确继承或反对它的下游著作， |
+
+
+## 原著来源与审计状态（2027-01-01）
+
+- 主底本：1807年作者初版《System der Wissenschaft. Erster Theil, die Phänomenologie des Geistes》。1832年身后版及Lasson/Hoffmeister后续编辑文本不得与初版混同。
+- 1961年中译本依据Hoffmeister 1952版，且方括号小标题来自Lasson 1921版和Hyppolite法译本；引用时须区分作者原有标题与译者增补。
+- 12张卡均保留RIA++六段；已补充原文章节定位与provenance，并修正主奴关系、伦理世界、道德环节和跨著作法权承认的归属边界。
+- 按现有证据范围受限结案；原始中文LY.md未找到，不声称逐行核验。
