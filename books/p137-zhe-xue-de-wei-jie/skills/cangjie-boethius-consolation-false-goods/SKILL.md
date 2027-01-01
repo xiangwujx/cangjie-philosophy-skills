@@ -3,32 +3,32 @@ name: cangjie-boethius-consolation-false-goods
 description: |
   当一个人不断追逐（钱、名、权、享乐）却始终不满足时使用：赝品识别——查这类善为何「越多越缺」（可分割、可比较、需他人承认），再找它模仿的是哪种真善；判据是「一处赝品判定＋一处替代」。适用于消费批判、成功焦虑、组织激励、青年引导。不适用于须依市场规则做经营决策的场合（按经营）。英文触发： counterfeit goods of the soul.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷三；1.2 个人压力
+source_chapter: Book III, Prose 2–8
 tags: [boethius, goods, cangjie]
 related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-evil-and-providence]
 ---
 
 # 赝品善：越追越不够的那些东西
 
-## R — 原文 / 原著方法论资源
+## R — 原著论述资源
 
-卷三论世俗诸善为赝品：财富、荣誉、权力、名声、快乐皆因其可分割、可比较而不能自足，故追逐者永不得安宁（卷三；1.2）。
+Book III逐一检验财富、荣誉、权力、名声与快乐为何不能单独构成幸福：它们有限、可失、依赖外部条件，且不能提供完整的自足。项目的“假善清单”是帮助识别外在善的迁移工具；不能把原著论证缩减为简单的消费价值观清单。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 越追越不够，说明它本来就不够。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
-解析稿把「世俗诸善皆赝品」判为重药的核心论断（前言；卷三）。
+本项目原有分析把「世俗诸善皆赝品」判为重药的核心论断（前言；卷三）。
 
 ## A2 — 触发场景
 
 以为再多一点就不焦虑了。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非波爱修斯原著步骤）
 
 1. 写下那个在追的东西
 2. 查它可分割吗
@@ -43,11 +43,11 @@ related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-c
 
 ## B — 边界
 
-赝品说不否定世俗善：解析稿所述为梯子；故本卡要求给替代而非禁欲（卷三）。
+赝品说不否定世俗善：本项目原有分析所述为梯子；故本卡要求给替代而非禁欲（卷三）。
 
 ### 使用纪律
 
-- R 段为解析稿对 卷三、1.2 的转述。
+- R 段为本项目原有分析对 卷三、1.2 的转述。
 - 须三查。
 - 须替代。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-c
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按拉丁文原著Book/Prose/Metre编号定位；项目流程不冒充作者步骤。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：波爱修斯《哲学的慰藉》（解析稿：波爱修斯《哲学的慰藉》Y.md）
+- **原文基准**：Anicius Manlius Severinus Boethius, *De consolatione philosophiae*（拉丁文；约524年）；全文入口及校勘版说明见本书AUDIT.md。
 - **蒸馏日期**：2026-12-23。
