@@ -8,7 +8,7 @@ tags: [taylor, inwardness, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-three-sources-genealogy, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-disenchantment-loss]
 ---
 
-# 「往心里找答案」是条有来历的路
+# 往内并非只有一种道路
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
