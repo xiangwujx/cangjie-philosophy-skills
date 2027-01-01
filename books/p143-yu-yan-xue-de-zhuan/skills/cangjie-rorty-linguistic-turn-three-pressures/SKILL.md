@@ -11,7 +11,7 @@ related_skills: [cangjie-rorty-linguistic-turn-diagnosis-not-verdict, cangjie-ro
 
 # 一本书背后的三股压力
 
-## R — 原文 / 原著方法论资源
+## R — 来源与项目工具归属
 
 解析以三股压力解释本书：思想压力（旧纲领在奎因与后期维特根斯坦打击下失自信）、教学压力（研究生教育需教材）、个人压力（体制内位置与异端阅读之张力）（1.2）。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-rorty-linguistic-turn-diagnosis-not-verdict, cangjie-ro
 
 ## A1 — 原著中的应用
 
-解析稿把三股压力判为本书问题意识的来源（1.2）。
+思想问题、学术制度和编者处境三分法是项目级历史重建，不能冒充Rorty原文结构。
 
 ## A2 — 触发场景
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-linguistic-turn-diagnosis-not-verdict, cangjie-ro
 
 ### 使用纪律
 
-- R 段为解析稿对 1.2 的转述。
+- R段依据选集书目、编者导论或学科史研究作中文概括，不是逐字引文。
 - 须三股压力各一句。
 
 ## 相关 Skills
@@ -59,8 +59,8 @@ related_skills: [cangjie-rorty-linguistic-turn-diagnosis-not-verdict, cangjie-ro
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1967年选集结构和相关学科史材料定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《语言学的转向》（解析稿：理查德·罗蒂《语言学的转向》Y.md）
+- **底本**：Richard Rorty (ed.), The Linguistic Turn: Recent Essays in Philosophical Method（1967）；1992年版增收两篇追记。原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
