@@ -3,7 +3,7 @@ name: cangjie-taylor-sources-of-the-self-inwardness-lineage
 description: |
   当有人把「听从内心」「扪心自问」当作不言自明的做法时使用：追踪西方内在性历史——辨认奥古斯丁的灵性内转远源，区分笛卡尔代表的自我控制与蒙田开启的自我探索，并把洛克放回其专章中的具体历史位置；判据是「远源＋两种现代方向＋历史转变」。适用于自我成长、心理咨询、教育理念、宗教与信仰讨论。不适用于临床心理诊断（按医疗）。英文触发： trace the inward turn.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: Part II, chs.7–9, pp.127–176（学术研究与目录定位；原著正文待直接核验）
+source_chapter: Part II, chs.7–10, pp.127–198（Taylor本人1994年摘要定位内在性主线；各章原著正文待直接核验）
 tags: [taylor, inwardness, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-three-sources-genealogy, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-disenchantment-loss]
 ---
