@@ -23,7 +23,7 @@
 
 - 1989年Harvard University Press原版书目与五部分目录已核对。
 - Perlego授权电子书第一章公开预览已读取；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
-- 12张卡中，recognition-struggle已隔离，暂停作为P128 Skill调用；dialogical-self、identity-as-orientation、narrative-identity已根据学术页码引证修正来源定位和方法边界，但仍待1989年原著第二章直接核验。其余卡片继续按风险分层审计。
+- 12张卡中，recognition-struggle已隔离，暂停作为P128 Skill调用；disenchantment-loss已降级为项目综合工具；identity-as-orientation、dialogical-self、narrative-identity及三条历史主线相关卡片已根据学术页码引证修正来源定位和方法边界，但仍待1989年原著对应章节直接核验。
 - 当前状态：**部分核验、未结案**。尚未取得可由本项目直接读取的授权全文或合法章节扫描件；取得合法可读取的其余章节正文后继续；不转入P129。
 - 原文访问：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
