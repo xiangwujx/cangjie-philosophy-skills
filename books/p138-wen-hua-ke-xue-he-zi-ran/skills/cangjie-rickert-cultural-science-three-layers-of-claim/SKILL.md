@@ -1,7 +1,7 @@
 ---
 name: cangjie-rickert-cultural-science-three-layers-of-claim
 description: |
-  当你读一本学术著作或一份政策文件，想把「谁说的」理清时使用：三层剥离——继承的问题框架、自己的推进、明确拒绝的术语或立场；判据是「三层各一条＋一处出处」。适用于文献综述、理论学习、政策沿革、教材编写。不适用于须依正式文本引用规范的场合（按规范）。英文触发： inherited, advanced, rejected.
+  当你读一部理论著作，需要分清作者的问题来源、独立推进和批评对象时使用：用“继承—推进—拒绝”三层表整理思想来源；这是仓颉项目的思想史归属工具，不是Rickert提出的方法。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 项目级思想史归属框架（非Rickert原著章节）；相关原文见1926版序言及1899年讲演
 tags: [rickert, reading, cangjie]
