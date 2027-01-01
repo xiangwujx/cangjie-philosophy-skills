@@ -1,66 +1,50 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-explicit-formula
 description: |
-  当你需要让一句话产生确定效力（授权、宣布、承诺、解除）却说得含糊时使用：显式句式——改用第一人称现在时直陈的仪式句；判据是「一句显式句式＋一次当场生效」。适用于会议主持、任命宣布、责任交接、承诺表态。不适用于须依书面格式生效的正式文书（按格式）。英文触发： the explicit performative formula.
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅳ讲
-tags: [austin, method, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-saying-is-doing, cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-illocutionary-forces]
----
+  当施为力量容易被误解时使用：识别“I hereby V”或其他明确施为表达式，判断它是否只是显化行为类型，还是被误认为能自动保证成功。判据是“明确公式＋惯例条件＋适切性”。适用于语言分析与正式表达审查。
+source_book: J. L. Austin《如何以言行事》
+source_chapter: "讲演一至三"
+provenance: author-concept
+tags: [austin, explicit-performative, formula, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-saying-is-doing, cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-misuse-typology]
 
-# 「我（在此）宣布……」这个句式
+# 明确施为公式：显化力量，不保证行为成功
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-奥斯汀给显式施为公式：「我（在此）Verb……」——第一人称现在时直陈式主动语态的仪式句（第Ⅳ讲）。
+Austin讨论以第一人称单数、现在时、主动语态等形式明确标示施为行为的表达式，例如“I promise”或“I name”。“I hereby”是常见显化方式，但不是所有施为句的必要公式；明确说出施为动词，也不能自动保证行为成功。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+用明确公式识别说话者意图实施的行为，再独立检查行为是否满足适切条件。
 
-要说清，就用「我在此宣布……」的句式。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把显式公式判为核心立论第③条（第Ⅳ讲）。
+“我命名这艘船”“我打赌”等例子展示显式施为表达式；Austin同时讨论隐式施为句和施为行为的失败。
 
 ## A2 — 触发场景
 
-「那就这么定了啊」——事后没人认。
+合同、宣告或承诺中的措辞清楚，却有人误以为只要使用“我在此宣布”就必然产生法律或社会效果。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下你要产生的效力
-2. 改写为「我（在此）＋动词」句式
-3. 补足对象与内容
-4. 当场说出并记录时间
-5. 请对方确认已生效
-6. 补一份书面
+1. 找出句中的施为动词和人称、时态、语态。
+2. 判断它是否明确标示施事力量。
+3. 确认相应的惯例程序是否存在。
+4. 核对说话者身份、对象和情境。
+5. 检查程序是否正确且完整执行。
+6. 再判断该表达是否成功完成预期行为。
 
-**预期产出**：效力、句式、对象、说出、确认、书面。
-
-**判停条件**：须依书面格式生效的正式文书，按格式。
+**预期产出**：施为公式、行为类型、适切条件和成败判断。
 
 ## B — 边界
 
-公式并非处处适用：解析明标作者后来自陈此限；故本卡只作提效用（第Ⅺ讲）。
+- “I hereby”不是所有施为行为的必要条件。
+- 明确公式不保证程序适当、参与者适格或执行完整。
+- 本卡分析语言行为，不替代合同、行政或司法程序的法律审查。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第Ⅳ讲 的转述。
-- 须一句显式句式。
-- 须一次当场生效。
+*How to Do Things with Words*, Lectures I–III.
 
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-saying-is-doing`
-- `cangjie-austin-how-to-do-things-with-words-felicity-conditions`
-- `cangjie-austin-how-to-do-things-with-words-illocutionary-forces`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
