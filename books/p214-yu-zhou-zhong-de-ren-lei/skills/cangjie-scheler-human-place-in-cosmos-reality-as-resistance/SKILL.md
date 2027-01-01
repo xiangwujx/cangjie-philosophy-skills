@@ -5,7 +5,7 @@ description: |
 source_book: 马克斯·舍勒《人在宇宙中的位置》
 source_chapter: "Section II, 2.11–2.12; Section III, 3.3"
 tags: [scheler, method, cangjie]
-related_skills: [cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality, cangjie-scheler-human-place-in-cosmos-environment-vs-world, cangjie-scheler-human-place-in-cosmos-spirit-powerless]
+related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle, cangjie-scheler-human-place-in-cosmos-layer-not-stage]
 ---
 
 # 现实感来自被挡住，不是来自看见
