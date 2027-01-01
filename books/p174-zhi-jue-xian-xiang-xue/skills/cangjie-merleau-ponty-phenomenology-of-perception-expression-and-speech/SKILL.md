@@ -3,7 +3,7 @@ name: cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech
 description: |
   当语言被解释为把已经完成的思想编码并传递出去时使用。依据第一部分第六章：语言不是预先完成思想的外在包装，言语作为表达活动使思想获得实现。
 source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
-source_chapter: "Part I, Chapter VI, Le corps comme expression et la parole, pp. 203–248"
+source_chapter: "Part I, Chapter VI, Le corps comme expression et la parole, pp. 203–232"
 source_edition: "Gallimard, NRF, 1945"
 provenance: author-concept
 application_type: project-level-transfer
@@ -39,4 +39,4 @@ related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-schema, 
 - 上述沟通步骤属于项目级应用。
 
 ## Sources
-- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part I, Chapter VI, pp. 203–248.
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part I, Chapter VI, pp. 203–232.
