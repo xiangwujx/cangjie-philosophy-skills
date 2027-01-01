@@ -1,7 +1,7 @@
 ---
 name: cangjie-boethius-consolation-foreknowledge-and-freedom
 description: |
-  当有人说「既然结果已经注定，我努力也没用」时使用：认识与因果分辨——「被预先知道」与「被强制决定」是两件事，前者只涉及观察位置，后者才取消自由；判据是「一处分辨＋一个反例」。适用于宿命心态疏导、责任讨论、家庭教育、神学与哲学讨论。不适用于须依法律规定认定责任归属的场合（按法定）。英文触发： foreknowledge is not causation.
+  当有人说「既然结果已被上帝预知，我的选择就不自由」时使用：区分预知、因果强制与必然性的不同含义；判据是「条件必然性／简单必然性各一例＋一项自由行动说明」。适用于宿命心态疏导、责任讨论、家庭教育、神学与哲学讨论。不适用于须依法律规定认定责任归属的场合（按法定）。英文触发： foreknowledge is not causation.
 source_book: 波爱修斯《哲学的慰藉》
 source_chapter: Book V Prosa 3–6: Divine Foreknowledge and Free Will
 provenance: author_argument_on_eternity_and_freedom_plus_project_level_choice_analysis
@@ -13,13 +13,13 @@ related_skills: [cangjie-boethius-consolation-providence-vs-fate, cangjie-boethi
 
 ## R — 原文 / 原著方法论资源
 
-卷五处理「上帝预知未来而人仍自由」：预知属于认识方式，不构成因果强制——故预知与自由可以并存（卷五；前言）。
+卷五并非只说“预知不等于因果强制”。波爱修斯以神的永恒现在解释神如何同时把握时间中的事件，并区分简单必然性与条件必然性：某事相对于神的永恒认知是确定的，不等于该行动按其自身性质就受到必然性强制。其论证属于神学—形而上学框架。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-知道会发生，不等于让它发生。
+被神永恒地知晓，不等于行动者失去自由；但必须说明“相对于神的认知之必然”与“行动自身的自然必然”不是同一概念。
 
 ## A1 — 原著中的应用
 
@@ -32,9 +32,9 @@ related_skills: [cangjie-boethius-consolation-providence-vs-fate, cangjie-boethi
 ## E — 可执行步骤
 
 1. 写下那句宿命论
-2. 分辨：是预知还是强制
-3. 举一个生活中的反例（预告不影响发生）
-4. 写一句准确表述
+2. 区分三层：神的永恒认知、事件的因果来源、行动自身是否具有简单必然性
+3. 用“正在行走的人”说明条件必然性：若知道某人正在行走，则他正在行走；这不等于他被迫行走
+4. 写出自由选择在论证中的位置，并注明这是波爱修斯的神学论证，不是经验科学证明
 5. 列出你仍可控制的三项
 6. 据此做一件事
 
