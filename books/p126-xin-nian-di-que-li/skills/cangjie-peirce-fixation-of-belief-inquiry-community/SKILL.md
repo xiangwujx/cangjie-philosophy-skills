@@ -2,7 +2,7 @@
 name: cangjie-peirce-fixation-of-belief-inquiry-community
 description: |
   当你要判断某个结论是否稳定时使用：区分当前多数意见与长期、公开、可重复的探究结果。Peirce在1877年本文强调外部实在与公共检验；“最终被所有探究者同意”的经典真理表述来自1878年《如何使我们的观念清楚》。英文触发： truth is what inquiry would finally agree on.
-source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
+source_book: 查尔斯·桑德斯·皮尔士《信念的确立》（主）／《如何使我们的观念清楚》（跨篇补充）
 source_chapter: 初刊 §V；并参1878年《如何使我们的观念清楚》§V／CP 5.408（跨篇补充）
 tags: [peirce, community, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-could-be-wrong, cangjie-peirce-fixation-of-belief-science-method, cangjie-peirce-fixation-of-belief-doubt-stimulus]
