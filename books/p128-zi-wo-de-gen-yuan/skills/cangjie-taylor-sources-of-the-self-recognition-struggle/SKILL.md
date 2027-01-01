@@ -1,7 +1,7 @@
 ---
 name: cangjie-taylor-sources-of-the-self-recognition-struggle
 description: |
-  【来源隔离：不得作为P128《自我的根源》原著Skill调用】本卡的承认政治框架主要对应Taylor 1992年独立论文《The Politics of Recognition》，应在独立来源项目中使用；当前保留仅供迁移与来源追踪。适用于民族与地域工作、群体关系、单位内部公平、家庭关系。不适用于须依法处置的群体性事件（按法定）。英文触发： recognition is a struggle.
+  【来源隔离：不得作为P128《自我的根源》原著Skill调用】本卡承认政治框架主要对应Taylor 1992年独立论文《The Politics of Recognition》，当前仅保留用于来源追踪与后续迁移。
 source_book: 查尔斯·泰勒《The Politics of Recognition》（1992；待迁移至独立来源项目）
 source_chapter: 1992年独立论文（非1989年《自我的根源》章节）
 tags: [taylor, recognition, cangjie]
@@ -10,11 +10,11 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 # 被承认，是一场要打的仗
 
-## R — 原著论点的解析稿转述（待原文核验）
+## R — 跨文本来源纠正（已隔离）
 
-本书直接催生九十年代「承认的政治」论战：自我在对话与承认中形成，承认的缺失构成一种真实的伤害（2 学术坐标；第五部分）。
+本卡涉及的身份因承认或误认而受到伤害、群体提出政治承认诉求等系统论证，主要对应Taylor 1992年独立论文《The Politics of Recognition》，不能归入1989年《自我的根源》。1989年原著第二章确有身份关系性与“对话关系之网”的论述，但这不等于已经包含1992年论文的完整政治承认框架。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 本卡暂不属于P128原著Skill，暂停在P128中调用。
 
 ## I — 方法论骨架
 
@@ -43,13 +43,13 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 ## B — 边界
 
-承认不能替代资源：解析稿所述为道德政治层面；故本卡要求配兑现物（2）。
+承认政治分析不能替代资源分配、权利保障和法定程序。当前卡片的分类与执行步骤属于项目应用工具，尚未按1992年论文完成独立原文蒸馏。
 
 ### 使用纪律
 
-- 本卡不属于1989年《自我的根源》的已核验Skill，暂停在P128中调用。
-- 须判类型。
-- 须兑现。
+- 本卡已从P128原著来源体系中隔离，不得作为1989年《自我的根源》的Skill调用。
+- 当前文件仅用于保留迁移线索；需在1992年《The Politics of Recognition》独立来源项目中重新核验、蒸馏。
+- 四类承认分类、公开承认流程和三个月回看均为项目级应用设计，不是Taylor原文规定的方法。
 
 ## 相关 Skills
 
