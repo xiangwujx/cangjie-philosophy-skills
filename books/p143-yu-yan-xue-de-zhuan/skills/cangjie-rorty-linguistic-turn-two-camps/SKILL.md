@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-two-camps
 description: |
   当两拨人方法不同、互相看不起，却实际在争同一个问题时使用：共底辨析——先写出两派的共同前提，再写分歧点；判据是「一条共底＋一处真分歧」。适用于团队分歧调解、学派比较、方案对撞、家校争议。不适用于须依职权裁断的对立诉求（按职权）。英文触发： same premise, different method.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 前言；1.2
+source_chapter: Rorty Introduction: Ideal Language Philosophy and Ordinary Language Philosophy
+provenance: author_taxonomy_of_two_linguistic_philosophy_approaches_plus_project_level_comparison
 tags: [rorty, method, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rorty-linguistic-turn-meta-circularity, cangjie-rorty-linguistic-turn-therapy-no-cure]
 ---
