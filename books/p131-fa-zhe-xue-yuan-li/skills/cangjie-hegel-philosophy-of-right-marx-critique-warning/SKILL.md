@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-marx-critique-warning
 description: |
   当你引用一套理论或制度范本时，需要知道它的主要反对意见时使用：反读清单——列出三条最主要的批评（颠倒、封闭、削足），并说明自己的用法如何避开；判据是「三条批评＋一条避法」。适用于理论学习、方案评审、政策借鉴、学术写作。不适用于须依正式结论表态的场合（按正式结论）。英文触发： read it against itself.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 1 范式定位；质控说明 批评
+source_chapter: Modern reception: Marx's 1843 Critique of Hegel's Philosophy of Right manuscript; project-level tool
+provenance: modern_critical_reception_plus_project_level_theory_review
 tags: [hegel, critique, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-sollen-impotence, cangjie-hegel-philosophy-of-right-end-of-history-warning, cangjie-hegel-philosophy-of-right-civil-society-invention]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-sollen-impotence, cangjie-heg
 
 ## R — 原文 / 原著方法论资源
 
-本书是马克思政治经济学批判的直接理论靶场（市民社会与国家关系的颠倒）；后世批评还包括目的论封闭与强行将经验材料纳入先验框架（1 范式定位；据库内相关篇目所列批评）。
+马克思1843年《黑格尔法哲学批判》手稿是另一部独立批判文本，集中讨论黑格尔法哲学中的国家、市民社会及其关系。将批评整理为“颠倒、封闭、削足”三项，是本项目的反读清单，不是黑格尔原著方法，也不是马克思唯一或固定的三分法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-sollen-impotence, cangjie-heg
 
 ## A1 — 原著中的应用
 
-解析稿在范式定位中明示本书处于康德与马克思之间的枢纽位置，并说明其为马克思批判的靶场（1）。
+本卡以马克思1843年批判手稿为后世接受史入口，要求借用理论前先识别其主要反对意见；具体批评必须注明马克思文本及其他批评者的出处。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-sollen-impotence, cangjie-heg
 
 ## B — 边界
 
-批评不废止原典：解析稿仍判其为枢纽文本；故本卡要求读而后用（1 范式定位）。
+后世批评不自动推翻原典；应分别判断批评针对的文本命题、版本层级和论证是否成立，避免把一份反读清单冒充完整思想史评价。
 
 ### 使用纪律
 
