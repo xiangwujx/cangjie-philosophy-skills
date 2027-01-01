@@ -6,7 +6,7 @@ source_book: 阿兰·巴迪欧《存在与事件》
 source_chapter: 全书来源控制
 provenance: project_tool
 tags: [badiou, citation, source-control, cangjie]
-related_skills: [cangjie-badiou-being-and-event-no-camp-label-badiou, cangjie-badiou-being-and-event-theory-stress-test]
+related_skills: [cangjie-badiou-being-and-event-no-camp-label-badiou, cangjie-badiou-being-and-event-self-membership-retreat]
 ---
 
 # 版本、编号、引文与材料范围控制
@@ -58,4 +58,4 @@ related_skills: [cangjie-badiou-being-and-event-no-camp-label-badiou, cangjie-ba
 ## 相关 Skills
 
 - `cangjie-badiou-being-and-event-no-camp-label-badiou`
-- `cangjie-badiou-being-and-event-theory-stress-test`
+- `cangjie-badiou-being-and-event-self-membership-retreat`
