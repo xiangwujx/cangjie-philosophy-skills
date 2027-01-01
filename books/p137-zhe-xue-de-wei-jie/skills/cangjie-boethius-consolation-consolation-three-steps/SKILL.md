@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-consolation-three-steps
 description: |
   当你需要在一场重大挫折中重新组织判断，而不是靠打气撑住时使用：三步换框——第一步把损失放回可变性，第二步把目标移到不可剥夺处，第三步把此刻放进更大秩序；判据是「三步各一句＋一个新动作」。适用于重大失意、灾后重建、组织转型、家庭变故。不适用于须立即处置的紧急救助（按应急）。英文触发： reframe in three moves.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 前言 应用；卷二至卷五
+source_chapter: Project-level synthesis drawing on Books II–V; not an explicit author method
+provenance: project_level_synthesis_of_boethius_themes
 tags: [boethius, reframing, cangjie]
 related_skills: [cangjie-boethius-consolation-dose-by-stage, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-true-happiness]
 ---
