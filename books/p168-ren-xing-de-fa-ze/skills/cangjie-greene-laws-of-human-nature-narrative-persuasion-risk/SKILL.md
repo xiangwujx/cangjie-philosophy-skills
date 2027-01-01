@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-narrative-persuasion-risk
 description: |
   当一份材料靠几个生动案例说服了全场，但你心里不踏实、说不出为什么时使用：证据分级——把事例归纳与受控检验分开评估；判据是「一处证据类型＋一条补证要求」。适用于方案评审、经验推广、宣讲材料、调研报告。不适用于须依统计数据作结论的实证研究（按统计）。英文触发： vivid story, weak evidence.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 一（长短处）；二
+source_chapter: "Introduction and Chapter 1; project-level critical reading of historical narratives"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: project-tool
 tags: [greene, critique, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-descriptive-normative, cangjie-greene-laws-of-human-nature-farsighted-check]
 ---
 
 # 故事讲得好，不等于结论对
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析评本书长短：长处在叙事密度高，短处在证据链条是「事例归纳」而非「受控检验」，易把生动故事误当普遍规律（一 二）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+作者明确说明，每章使用历史人物故事来展示某种人性力量，并配以应对策略。故事能够帮助读者理解模式，但个案叙事本身不能证明某种倾向具有普遍因果效力。本卡的证据等级检查属于项目级批判阅读工具，不是格林提出的原著方法。
 
 ## I — 方法论骨架
 
