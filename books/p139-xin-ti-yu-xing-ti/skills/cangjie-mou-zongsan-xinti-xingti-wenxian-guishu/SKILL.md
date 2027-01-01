@@ -5,7 +5,7 @@ description: |
 source_book: 牟宗三《心体与性体》
 source_chapter: 项目级文献归属与阅读范围纪律（非牟宗三原著章节）
 tags: [mou, source, cangjie]
-related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangjie-mou-zongsan-xinti-xingti-scope-declare, cangjie-mou-zongsan-xinti-xingti-three-lineages]
+related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangjie-mou-zongsan-xinti-xingti-three-lineages]
 ---
 
 # 这句话真是他说的吗
