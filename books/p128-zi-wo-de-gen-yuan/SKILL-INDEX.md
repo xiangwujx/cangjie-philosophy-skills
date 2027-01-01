@@ -16,7 +16,7 @@
 | 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把身份理解为完全由个人独立生成时使用：识别形成自我定义的早期交谈者、当前对话对象及相关文本传统。 |
 | 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你只罗列经历却无法说明过去如何塑造现在及未来方向时使用：梳理过去—现在—未来的身份叙事与价值判断。 |
 | 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗（来源隔离） | **暂停作为P128 Skill调用。** 该框架主要来自Taylor 1992年独立论文《The Politics of Recognition》，待迁移到独立来源项目。 |
-| 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去 | 当有人（或你自己）把对现代问题的批评变成「还是从前好」时使用：双栏法——左栏写现代失去什么，右栏写现代得到什么，再问「能 |
+| 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去（项目综合工具） | 分析现代性问题时，同时盘点其收益、代价和问题成因，再设计保留重要成果的修正方案；非Taylor明示方法。 |
 
 
 ## 原著核验状态（2027-01-01）
