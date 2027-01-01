@@ -1,66 +1,60 @@
 ---
 name: cangjie-foucault-discipline-and-punish-body-as-forces
 description: |
-  当管理只把人的身体当作要照顾、要约束的对象，忽视其可被训练成能力的面向时使用：身体视角——查现行安排训练了什么动作、节奏、姿态；判据是「三项被训练的动作＋一处影响」。适用于技能培训、窗口服务、生产安全、体能训练。不适用于须依医学康复方案实施的躯体治疗（按医疗）。英文触发： the body is trained, not just restrained.
+  当制度训练身体动作、时间和空间位置，使身体同时变得更有用、更驯顺时使用：驯顺身体分析——追踪身体训练、能力提升和政治服从之间的关系；判据是“一项身体技术＋一项效用变化＋一项服从效果”。适用于教育、军队、工厂、医院和劳动制度史。不适用于把所有技能训练都判为压迫。英文触发： docile bodies and disciplinary power.
 source_book: 米歇尔·福柯《规训与惩罚》
-source_chapter: 一（二）思想训练；三部 规训
-tags: [foucault, body, cangjie]
-related_skills: [cangjie-foucault-discipline-and-punish-panopticon-schema, cangjie-foucault-discipline-and-punish-normalization, cangjie-foucault-discipline-and-punish-triple-audit]
+source_chapter: 第三部分I “Docile Bodies”
+tags: [foucault, body, discipline, cangjie]
+related_skills: [cangjie-foucault-discipline-and-punish-panopticon-schema, cangjie-foucault-discipline-and-punish-normalization, cangjie-foucault-discipline-and-punish-examination-triple]
 ---
 
-# 身体是可被训练的力量，不只是受害者
+# 身体与规训：效用提升和政治驯顺的双重关系
 
-## R — 原文 / 原著方法论资源
+## R — 原文 / 作者概念与论证资源
 
-解析指出福柯借用又批评马克思：身体既是生产力，也是权力直接作用的场所——规训训练身体的动作、时间与姿态（一（二）思想训练）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+福柯把身体作为规训权力直接作用的对象和目标。规训通过空间分配、时间安排、动作训练和力量组合，使身体更有用、更可计算，同时使其更驯顺。不能只把身体看成受害者，也不能只把它理解为等待开发的生产力。
 
 ## I — 方法论骨架
 
-每一次培训，都在训练某种身体习惯。
+分析具体身体技术如何组织动作、时间、空间和能力，并同时考察效用提升与服从关系。
 
-## A1 — 原著中的应用
+## A1 — 原著中的论证位置
 
-解析稿把「身体作为生产力与被训练对象」判为思想资源之一（一（二））。
+第三部分第一章“Docile Bodies”讨论空间分配、活动控制、时间组织和力量组合，说明规训如何制造驯顺身体。
 
 ## A2 — 触发场景
 
-只讲态度，不讲手上的活怎么练。
+一个组织把训练描述为单纯提升技能，却没有检查训练如何改变身体节奏、动作标准和服从关系。
 
 ## E — 可执行步骤
 
-1. 写下一项要落地的技能
-2. 拆成三个具体动作
-3. 设计练习节奏与时长
-4. 练两周并记录
-5. 查动作是否成为习惯
-6. 据记录调整节奏
+1. 确认身体训练发生的机构和具体场景。
+2. 记录空间、时间、动作和节奏如何被安排。
+3. 说明训练提升了哪些能力或效用。
+4. 检查训练如何建立服从、可预测性和可控制性。
+5. 分析效用提升与政治驯顺是否同时发生。
+6. 区分必要技能训练与不必要的身体控制。
 
-**预期产出**：技能、三动作、节奏、练习、习惯、调整。
+**预期产出**：身体技术、动作规范、效用变化、服从关系、双重效果。
 
-**判停条件**：须依医学康复方案实施的躯体治疗，按医疗。
+**判停条件**：医学康复和专业技能训练须依据专业标准，不能只凭规训概念判断其正当性。
 
 ## B — 边界
 
-训练视角易工具化：解析同时揭示其控制面；故本卡要求尊重受训者意愿（三部）。
-
-### 使用纪律
-
-- R 段为解析稿对 一、三部 的转述。
-- 须三项被训练的动作。
-- 须一处影响。
+- 驯顺身体不是说身体只能被动受害。
+- 规训既可能提升能力，也可能强化服从；两者须分别举证。
+- 本卡步骤是现代分析操作化。
 
 ## 相关 Skills
 
 - `cangjie-foucault-discipline-and-punish-panopticon-schema`
 - `cangjie-foucault-discipline-and-punish-normalization`
-- `cangjie-foucault-discipline-and-punish-triple-audit`
+- `cangjie-foucault-discipline-and-punish-examination-triple`
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《规训与惩罚》（解析稿：米歇尔·福柯《规训与惩罚》LY.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：第三部分I。
+- **V2 可执行性**：含空间、时间、动作、效用与服从关系。
+- **V3 归属纪律**：不把身体仅仅理解为生产力或受害者。
+- **底本边界**：完整法文正文未取得，见 SOURCE-ACCESS.md。
+- **蒸馏日期**：2027-01-01。
