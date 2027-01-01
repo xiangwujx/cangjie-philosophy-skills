@@ -1,14 +1,14 @@
 ---
 name: cangjie-rickert-cultural-science-boundary-not-two-worlds
 description: |
-  当有人把「自然科学」与「人文社科」当成两块互不通气的领地时使用：界限澄清——同一对象可用两种概念形成处理，界限在方法不在实体；判据是「一句澄清＋一个同一对象两做法的例子」。适用于学科对话、课程设计、跨部门协作、评审。不适用于须依学科目录归属的机构设置（按编制）。英文触发： a methodological, not ontological, divide.
+  当有人把自然科学与历史文化科学当成两个互不相通的实体世界时使用：同时区分材料上的自然/文化与形式上的普遍化/个别化方法，并检查中间领域；不能只说“界限在方法不在实体”。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：III. Der Hauptgegensatz；IV. Natur und Kultur；VII. Natur und Geschichte；XI. Die Mittelgebiete
 tags: [rickert, boundary, cangjie]
 related_skills: [cangjie-rickert-cultural-science-heterogeneous-continuum, cangjie-rickert-cultural-science-two-kinds-of-simplification, cangjie-rickert-cultural-science-objectivity-via-values]
 ---
 
-# 自然与历史不是两个世界，是两种看法
+# 自然与历史：同一现实的不同方法与材料区分
 
 ## R — 原著论述资源
 
