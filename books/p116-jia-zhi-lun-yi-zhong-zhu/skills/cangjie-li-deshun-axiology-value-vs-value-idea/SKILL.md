@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-value-vs-value-idea
 description: |
   当会议上有人以「大家都觉得好」代替价值论证时使用：分开两层——价值（关系质态）与价值观念（对价值的意识）；观念可能错，故须回到关系去核；判据是「两层分离＋一条核对」。适用于民意判断、市场判断、宣传口径、评审投票。不适用于纯意见征集（按征集）。英文触发： value versus the idea of value.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 二 三组区分；2.2 认知贡献
+source_chapter: "第二篇第四章《人的价值意识》第三节“价值观念”；解析稿锚点：二三组区分"
 tags: [li-deshun, concept, cangjie]
 related_skills: [cangjie-li-deshun-axiology-objective-not-subjective, cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-deshun-axiology-collective-aggregation]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-objective-not-subjective, cangjie-li
 
 觉得好，和真好，中间还差一次核对。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿称三组区分是本书「最耐用」的部分，即使不接受其框架也可独立使用（2.2 认知贡献 结论）。
 
