@@ -19,7 +19,7 @@ related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-d
 - 真、善、美；
 - 人的价值：社会价值（贡献与享用）和自我价值（自主与担当）。
 
-授权英译本第三章“Types of Value”（pp.67–97）的作者章节摘要进一步说明：价值关系具有多样性；主体有个人、群体和人类等不同层次；自然物、人造物、文化现象乃至人本身，都可能成为特定需要所指向的价值对象；价值关系会在不同领域、层次和时间中形成与变化。
+Springer授权英译本第三章“Types of Value”（pp.67–97）的作者章节摘要进一步说明：价值关系具有多样性；主体有个人、群体和人类等不同层次；自然物、人造物、文化现象乃至人本身，都可能成为特定需要所指向的价值对象；价值关系会在不同领域、层次和时间中形成与变化。
 
 以上是作者章节摘要与目标版本目录可直接支持的理论信息。由于中文第三章正文尚未取得，本卡不声称掌握作者在正文中完整提出的分类程序或各分类之间的严格逻辑关系。
 
@@ -62,7 +62,7 @@ related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-d
 1. 李德顺：《价值论——一种主体性的研究》第3版，中国人民大学出版社，2013年，ISBN 9787300168418。第三章目录由正版电子书目录及书目页面交叉确认；本轮未取得中文正文。
 2. Deshun Li, “Types of Value,” in *Value Theory: A Research into Subjectivity*, Springer, 2014, pp.67–97. DOI: https://doi.org/10.1007/978-3-642-25617-2 。本轮核读Springer官方书目、目录和章节信息，并参考ResearchGate展示的作者章节摘要；未取得完整章节正文。
 3. Springer官方书目页：https://link.springer.com/book/10.1007/978-3-642-25617-2
-4. 作者章节摘要展示页：https://www.researchgate.net/publication/292383546_Value_theory_A_research_into_subjectivity
-5. 2013年第3版目录参考：https://www.megbook.com.hk/mall/detail.jsp?proID=2120672
+4. Springer官方章节页（含作者摘要）：https://link.springer.com/chapter/10.1007/978-3-642-25617-2_4
+5. 2013年第3版目录参考：https://www.megbook.com.hk/mall/detail.jsp?proID=2120672；得到APP完整目录：https://www.dedao.cn/ebook/detail?id=L5BbmPyQPrjybo2eO1GvAmNJnlYxV0RMRBw8XDBK9qZpgkRELd75z4zMa6oDRrqjY
 
 蒸馏日期：2027-01-01。
