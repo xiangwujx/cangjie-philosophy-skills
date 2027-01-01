@@ -214,7 +214,7 @@
 | 208 | 让·卡瓦耶斯《论逻辑与科学理论》 | 11 张 | `books/p186-lun-luo-ji-yu-ke-xue-li/` |
 | 209 | 豪斯曼&博德曼&卡哈尼《逻辑与哲学》 | 14 张 | `books/p187-luo-ji-yu-zhe-xue/` |
 | 210 | 赫伯特·马尔库塞《单向度的人》 | 12 张 | `books/p188-dan-xiang-du-de-ren/` |
-| 211 | 赫尔曼·柯亨《纯粹认识的逻辑》 | 11 张 | `books/p189-chun-cui-ren-shi-de-luo/` |
+| 211 | 赫尔曼·柯亨《纯粹认识的逻辑》 | 4 张作者方法Skill（另有5项项目级研究工具） | `books/p189-chun-cui-ren-shi-de-luo/` |
 | 212 | 赫尔穆特·普列斯纳《有机体和人的阶段》 | 13 张 | `books/p190-you-ji-ti-he-ren-de-jie/` |
 | 213 | 赫拉克利特、巴门尼德、德谟克利特《前苏格拉底残篇》 | 14 张 | `books/p191-qian-su-ge-la-di-can/` |
 | 214 | 路德维希·维特根斯坦《哲学研究》 | 16 张 | `books/p192-zhe-xue-yan-jiu/` |
