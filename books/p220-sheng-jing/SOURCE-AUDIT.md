@@ -605,3 +605,15 @@
 - **权利边界**：不得将该段解释为禁止受害者向外部司法或保护机构寻求救济；“宁可受欺”不能用于要求受害者容忍暴力、虐待、性侵、犯罪或持续权力侵害。内部程序不公或利益冲突时，外部救济仍须保留。
 - **原文与研究核对**：SBLGNT《哥林多前书》6章 https://www.biblegateway.com/passage/?search=1+Corinthians+6&version=CSB%3BSBLGNT%3BKJV；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?mode=print&passage=1Co+6%3A1-8；关于该段与马太福音18章程序的关联见 https://www.biblegateway.com/passage/?search=1+Corinthians+6%3A1-8&version=CSB。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；冲突处理卡增加普通共同体民事争议的比较案例，并强化外部救济边界。
+
+
+### 《路加福音》3:10–14角色化经济纠偏的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《路加福音》3:10–14，将其作为 `cangjie-bible-daily-economic-safeguards-and-gleaning-access` 的比较文本，不新增独立Skill。
+
+- **文本观察**：3:10–11普通群众询问应当如何回应，约翰要求有两件衣服者与没有者分享，并对食物作同样要求；3:12–13税吏询问后被要求不得超额征收；3:14士兵被要求不得以暴力或虚假指控敲诈，并应以薪酬为足。
+- **方法补充**：将经济公义从资源所有者的义务扩展到不同职业角色的具体行为边界：有余者分享基本生活资源；征收者不得超额取用；掌握强制力者不得以威胁、暴力或虚假指控牟利。
+- **与《申命记》24章的关系**：《申命记》24章以律法条款保护借贷者、雇工和弱势者；《路加福音》3章以约翰对具体群体的劝勉，要求其按职业位置纠正经济和权力滥用。两者互补，但文体和权威结构不同。
+- **边界**：该段是角色化伦理劝勉，不是完整税制、军纪或现代行政执法规范；不得将古代税吏和士兵的情境直接等同现代职业制度。
+- **原文与研究核对**：SBLGNT《路加福音》3:10–14 https://www.biblegateway.com/passage/?search=Luke+3%3A10-14&version=NRSVUE%3BNIV；NET Bible词义说明 https://classic.net.bible.org/passage.php/xml/passage.php?passage=Luk+3%3A10-14；士兵与税吏在古代社会中的角色研究 https://tuhat.helsinki.fi/ws/portalfiles/portal/123555394/Soldiers_Leuven_Huttunen.pdf。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；日常经济保障卡增加了有余者分享、征收者限权和掌权者反敲诈的角色化比较维度。
