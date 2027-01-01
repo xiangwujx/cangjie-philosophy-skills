@@ -1,66 +1,46 @@
 ---
 name: cangjie-kripke-naming-and-necessity-relations-not-content
 description: |
-  当你手上只有别人的转述与书评，却要写一份「某书讲了什么」的材料时使用：关系式写作——只写它与哪些理论相邻、对立、被谁引用；判据是「三条关系＋一句不写内容的声明」。适用于综述写作、书单推荐、课题背景、理论学习。不适用于须依原文内容作评价的书评（按原文）。英文触发： write the relations, not the content.
-source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 〇 材料限制；〇 一处须标明
-tags: [kripke, citation, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-scope-declaration, cangjie-kripke-naming-and-necessity-description-not-definition, cangjie-kripke-naming-and-necessity-three-lectures-order]
----
+  当材料只有书目、书评或二手关系信息而没有正文时使用：只报告可确认的理论关系，不冒充总结原著内容；一旦取得正文，应升级为基于原文的内容分析。此为项目级证据管理工具，不是克里普克方法。
+source_book: P156项目级证据管理工具（《命名与必然性》）
+source_chapter: "项目级工具；不对应作者原著方法"
+provenance: project-tool
+tags: [kripke-project, evidence, scope, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-scope-declaration, cangjie-kripke-naming-and-necessity-paired-reading, cangjie-kripke-naming-and-necessity-new-preface-check]
 
-# 材料只记它与他者的关系，就别说它讲了什么
+# 没有正文时只写关系；取得正文后升级判断
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析特别标明：库内对本书的记载集中于「它与其他理论的关系」，而非「它本身讲了什么」（〇 材料限制）。
+本项目早期材料只记录《命名与必然性》与描述理论、模态逻辑等议题的关系，未取得正文时不能据此声称掌握全书内容。现在已取得1972年三讲文本，因此本卡的规则是：证据不足时限制内容判断；取得原文后必须更新，而不能永久停留在关系式写作。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+结论强度随材料层级变化；有正文就读正文，不能用“关系”替代内容分析。
 
-只知道它跟谁对着干，就别替它总结。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把此限制单列标明（〇）。
+有1972年三讲全文时，可以直接概括刚性指示词、描述簇理论、指称传递链、必然性和先验性的区分；1980年序言与附录则须另行标注。
 
 ## A2 — 触发场景
 
-凭一条书评概括全书。
+研究者只看过书评，却准备写“本书的核心论证是……”；或明明已取得原文，仍只写该书与其他理论的关系。
 
-## E — 可执行步骤
+## E — 执行步骤
 
-1. 写下所据材料
-2. 列三条可确认的关系
-3. 写一句「本文不述其内容」
-4. 把涉及内容的句子改为转述并标推断
-5. 请人核对
-6. 定稿
+1. 列出当前实际取得的材料。
+2. 区分书目、目录、摘要、二手研究和原文。
+3. 材料不足时只报告可核实的关系。
+4. 取得原文后按章节重建概念与论证。
+5. 将原有推断逐项升级、修正或删除。
+6. 在结论中标注当前材料范围。
 
-**预期产出**：材料、三关系、声明、改句、核对、定稿。
-
-**判停条件**：须依原文内容作评价的书评，按原文。
+**预期产出**：材料层级、可报告内容、待核项和更新记录。
 
 ## B — 边界
 
-关系式写作信息量小：解析宁可少说；故本卡坚持声明（〇）。
+- 本卡是项目级证据管理规则，不归属克里普克。
+- “只写关系”是材料不足时的限缩策略，不是对任何书籍内容分析的替代。
+- 不得在已有原文的情况下继续以二手材料限制结论。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须三条关系。
-- 须一句不写内容的声明。
-
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-scope-declaration`
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-- `cangjie-kripke-naming-and-necessity-three-lectures-order`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
