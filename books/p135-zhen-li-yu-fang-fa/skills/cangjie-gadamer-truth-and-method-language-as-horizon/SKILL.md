@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-language-as-horizon
 description: |
   当你觉得某件事「说不清、但确实如此」，而沟通屡屡失败时使用：语言检验——换三种说法（对上级、对同行、对家人）各讲一遍，看哪一种能让人接住；判据是「三种说法＋一种被接住」。适用于汇报、宣传、上访沟通、学术表达。不适用于须依固定话术表述的对外发布（按口径）。英文触发： being that can be understood is language.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 三部 语言；合规说明 五
+source_chapter: 第三部：语言作为诠释学经验的媒介
 tags: [gadamer, language, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-dialogue-question, cangjie-gadamer-truth-and-method-horizon-fusion, cangjie-gadamer-truth-and-method-truth-beyond-method]
 ---
