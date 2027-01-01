@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-standard-view
 description: |
   当讨论一开始就陷入「我们其实什么都不知道」的虚无起点，工作无法推进时使用：基线先行——先写清我们确实知道的若干事，再讨论边界；判据是「三条确知＋一条边界」。适用于理论学习、舆情应对、改革论证、心理疏导。不适用于须逐条排除风险的尽职调查（按尽调清单）。英文触发： start from what we do know.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 写作处境；合规说明
+source_chapter: Ch.1 Epistemological Questions; throughout the book
+provenance: author_explicit_standard_view_and_project_level_common_sense_baseline
 tags: [feldman, stance, cangjie]
 related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangjie-feldman-epistemology-textbook-not-neutral, cangjie-feldman-epistemology-jtb-not-enough]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangj
 
 ## R — 原文 / 原著方法论资源
 
-「标准观点」：我们确实知道反思性常识告诉我们所知道的绝大多数事情——全书以此为组织轴心（一 写作处境；合规说明）。
+第一章明确提出“标准观点”：我们确实知道反思性常识告诉我们所知道的大多数事情。全书以此为基线讨论传统知识分析、证据主义和怀疑论挑战。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-skepticism-as-one-objection, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把标准观点判为全书的组织轴心（一 写作处境）。
+标准观点是Feldman的论证起点和支持立场；本卡把它迁移为讨论的常识基线，但基线本身仍需接受反例检验。
 
 ## A2 — 触发场景
 
