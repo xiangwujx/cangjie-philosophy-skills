@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-death-ontology-critique, cangj
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「代谢」判为须能举正例反例的核心概念之一（本项目五层分析框架 第 2 层）。
+第三篇以代谢作为理解有机体生命存在方式的核心论题；本卡的正反例练习属于项目操作化。
 
 ## A2 — 触发场景
 
