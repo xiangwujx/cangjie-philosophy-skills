@@ -2,7 +2,7 @@
 name: cangjie-nussbaum-fragility-of-goodness-emotion-as-judgement
 description: |
   当有人把情绪当作「不理性的杂音」要求压下去，结果判断频频失真时使用：情感读判——把一种情绪拆成它包含的判断（对谁、什么重要、是否被侵犯）；判据是「一种情绪＋三句所含判断」。适用于沟通冲突、群众工作、心理疏导、谈判。不适用于须按医学标准诊断情绪障碍的临床场景（按医疗）。英文触发： emotions carry judgements.
-source_book: 玛莎·努斯鲍姆《善的脆弱性》
+source_book: Nussbaum, The Fragility of Goodness; cross-work: Upheavals of Thought
 source_chapter: Interlude 2: Luck and the Tragic Emotions; cross-work extension to Upheavals of Thought
 provenance: cross_work_extension_from_tragic_emotion_analysis_to_cognitive_emotion_theory
 tags: [nussbaum, emotion, cangjie]
@@ -48,7 +48,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nu
 
 ### 使用纪律
 
-- R 段为解析稿对 四、《诗学》章 的转述。
+- R段依据所标注的原著章节或跨著作来源作中文概括，不是逐字引文。
 - 须一种情绪。
 - 须三句判断。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nu
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2001年第二版目录及跨著作来源定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：玛莎·努斯鲍姆《善的脆弱性》（解析稿：玛莎·努斯鲍姆《善的脆弱性》.md）
+- **底本**：Martha C. Nussbaum, The Fragility of Goodness（1986年第一版；2001年第二版）。中文译本实际底本未确认，2007/2018版页码不混用；原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
