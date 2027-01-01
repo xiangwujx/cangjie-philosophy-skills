@@ -1,9 +1,10 @@
 ---
 name: cangjie-priest-logic-short-intro-fuzzy-boundary
 description: |
-  当你要给一个连续变化的事物划界（合格／不合格、贫困／非贫困、城区／乡村）而争不出结果时使用：模糊处理——承认中间地带，设分档与判定规则，并说明边界处如何处理；判据是「一个中间档＋一条边界规则」。适用于考核评定、政策划线、分类管理、纠纷处理。不适用于须依法定标准一刀切判定的事项（按标准）。英文触发： handle the fuzzy boundary.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.2 思想线；第 5 章
+  当连续变化的对象必须被制度分类时使用：区分语义模糊与行政阈值，明确边界个案、阈值依据和误分类代价；判据是「边界案例＋规则依据＋申诉处理」。适用于考核评定、政策划线、分类管理、纠纷处理。不适用于须依法定标准一刀切判定的事项（按标准）。英文触发： handle the fuzzy boundary.
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.10 Vagueness: How do you stop sliding down a slippery slope?
+provenance: author_vagueness_and_sorites_plus_project_level_boundary_policy
 tags: [priest, vagueness, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-priest-logic-short-intro-paradox-recheck, cangjie-priest-logic-short-intro-probability-reasoning]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## R — 原文 / 原著方法论资源
 
-模糊性被列为经典二值假设失灵的例证之一：连续变化的对象难以用真／假二分穷尽（1.2 思想线；第 5 章）。
+第10章讨论模糊性及其连锁悖论：连续变化的对象会使“合格/不合格”等清晰边界难以稳定确定。模糊逻辑只是处理模糊性的可能理论路径之一；分档和边界规则是项目级政策工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## A1 — 原著中的应用
 
-解析稿把模糊性与条件句、悖论并列为须修模型的例证（1.2）。
+第10章以模糊性及边界问题为主题。本卡将其迁移为行政分类时的分档、阈值和边界规则，不能把这种管理办法说成Priest对语义模糊性的理论解决。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## B — 边界
 
-分档也会引发新的争线：解析稿提示模糊性是模型问题；故本卡要求公布规则（第 5 章）。
+增加中间档只能改变政策分类方式，不能自动消除语义模糊性；规则还须说明阈值依据、边界个案、申诉程序及误分类代价。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
