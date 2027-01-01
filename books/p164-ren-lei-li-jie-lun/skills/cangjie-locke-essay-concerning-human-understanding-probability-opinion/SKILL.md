@@ -1,66 +1,42 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-probability-opinion
 description: |
-  当你要在一个无法确证的问题上表态，又怕日后被当成定论追责时使用：意见标注——把结论降格为意见并写明依据与概率；判据是「一条依据等级＋一条意见声明」。适用于形势判断、舆情研判、专家建议、风险评估。不适用于须依证据规则作出裁判的事项（按证据规则）。英文触发： call it opinion, not knowledge.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第四卷（或然性与意见）
-tags: [locke, judgement, cangjie]
+  当结论达不到确定知识，却仍需要作出判断时使用。依据洛克第四卷第十四至十八章：区分知识与判断，分析概率依据、证言、经验和类比，并按证据强弱调节同意程度。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book IV, Chapters XIV–XVIII"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, probability, judgment, assent]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge, cangjie-locke-essay-concerning-human-understanding-habit-association]
----
+# 把知识、判断与或然性分开
 
-# 够不上知识，就叫「意见」
+## R — 原著依据
+洛克把知识与判断区分开：知识来自心灵对观念一致或不一致的明确知觉；判断则是在缺乏这种明确知觉时，对命题作出同意。概率来自命题与经验、观察、证言或其他已知事实的一致程度。证据来源的可靠性、证言数量、经验规律和相反证据都会影响合理的同意程度。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+先判断命题是否达到知识；若未达到，再识别概率依据和证据强弱，调节同意程度。不能把没有确定知识等同于毫无理由，也不能把意见说成确定知识。
 
-解析述本书的处置：超出知识范围者为或然性，只能作为意见（opinion）持有，并须依证据程度分级（第四卷）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-够不上确定，就说「我的意见是」。
-
-## A1 — 原著中的应用
-
-解析稿把或然与意见判为第四卷的落点（第四卷）。
+## A1 — 原著中的论证
+洛克讨论经验观察、他人证言、类比和一致性如何支持概率判断，并指出不同证据的可靠程度不同。理性判断要求根据证据调整同意，而不是只看主观确信强度。
 
 ## A2 — 触发场景
+政策研判、历史判断或风险评估缺少确定证明，但决策仍必须在有限证据下进行。
 
-「肯定会这样」——后来全变。
+## E — 执行步骤
+1. 写明待判断的命题。
+2. 检查是否存在观念关系上的确定知识。
+3. 若没有，列出支持命题的观察、经验和证言。
+4. 评估证据来源的可靠性及相互独立性。
+5. 列出反证、例外和可能的替代解释。
+6. 按证据强弱调整同意程度。
+7. 明确将结论标为判断或意见，并说明复核条件。
 
-## E — 可执行步骤
-
-1. 写下那个判断
-2. 标依据等级（证据几项）
-3. 改写为意见表述
-4. 附一条概率或区间
-5. 写明复查时点
-6. 到期复核
-
-**预期产出**：判断、依据、意见表述、概率、复查点、复核。
-
-**判停条件**：须依证据规则作出裁判的事项，按证据规则。
+**预期产出**：命题、知识/判断区分、证据清单、反证、同意程度及复核条件。
 
 ## B — 边界
+- 洛克的概率理论不是现代数值概率计算，不应强行赋予百分比。
+- 证言数量不能替代对证人可信度、独立性和经验背景的分析。
+- 主观确信不等于客观概率；强烈信念也可能缺少可靠根据。
 
-降格会被指不担当：解析要求仍给判断；故本卡要求给区间（第四卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第四卷 的转述。
-- 须一条依据等级。
-- 须一条意见声明。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge`
-- `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge`
-- `cangjie-locke-essay-concerning-human-understanding-habit-association`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book IV, Chapters XIV–XVIII.
