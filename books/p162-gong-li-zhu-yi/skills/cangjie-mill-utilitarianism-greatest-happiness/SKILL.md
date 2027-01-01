@@ -6,7 +6,7 @@ source_book: John Stuart Mill, Utilitarianism
 source_chapter: "Chapter II, Greatest Happiness Principle and impartiality"
 provenance: author-method
 tags: [mill, utility, impartiality, happiness]
-related_skills: [cangjie-mill-utilitarianism-quality-of-pleasure, cangjie-mill-utilitarianism-justice-as-part, cangjie-mill-utilitarianism-secondary-principles]
+related_skills: [cangjie-mill-utilitarianism-quality-of-pleasure, cangjie-mill-utilitarianism-justice-as-part, cangjie-mill-utilitarianism-rules-middle-level]
 # 最大幸福原则：无偏地衡量所有相关者
 
 ## R — 原著依据
