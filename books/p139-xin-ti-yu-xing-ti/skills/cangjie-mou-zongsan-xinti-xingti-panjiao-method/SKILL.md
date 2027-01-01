@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-panjiao-method
 description: |
   当你必须给几种做法、几套理论排出高下，又怕落入门户之见时使用：判教程序——公开标准、逐条对照、明示未判者、留复审条件；判据是「四步齐备＋一处未判」。适用于方案比选、理论评价、课程编排、评审排序。不适用于须依评分表机械打分的评比（按评分表）。英文触发： rank only after stating the criterion.
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 第 4 层 论点与方法；3 判教
+source_chapter: Vol. I, Part I, Ch.1–2; the classification and evaluation of Song-Ming Confucian systems
+provenance: author_comparative_classification_plus_project_level_public_criteria
 tags: [mou, method, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zongsan-xinti-xingti-strongest-version-first]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan
 
 ## R — 原文 / 原著方法论资源
 
-判教法：以判准为前提对诸系统作高下之判，须公开标准并说明其效力范围（0 第 4 层；3 判教）。
+牟宗三通过道体活动义、心性关系、自律/他律及工夫入路等判准比较宋明儒学系统。其分判带有明确价值立场；将其整理为“公开标准—逐项对照—标明未判—允许复审”是项目级方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan
 
 ## A1 — 原著中的应用
 
-解析稿把判教法判为可迁移的方法，并要求说明何时有效何时失效（0 第 4 层）。
+本书第一部综论通过分系和义理比较展开判教实践。本卡的四步公开标准流程是对作者比较方式的现代抽象，不是原著逐项列出的流程。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan
 
 ## B — 边界
 
-标准本身可争：解析稿明示判准属分析者所立；故本卡要求公布（合规声明）。
+作者的判准本身可以受到质疑；公开标准不等于标准中立。现代应用必须说明标准来源、适用范围及反方可能提出的其他判准。
 
 ### 使用纪律
 
