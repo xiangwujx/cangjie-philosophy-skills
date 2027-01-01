@@ -1,21 +1,37 @@
-# 约翰·戈特利布·费希特《全部知识学的基础》 · Skill 索引
+# J. G. Fichte《全部知识学的基础》· Skill 索引
 
-- 源稿：`约翰·戈特利布·费希特《全部知识学的基础》.md`
-- 卡片数：14
+- 原著：*Grundlage der gesammten Wissenschaftslehre als Handschrift für seine Zuhörer*
+- 初版：Jena und Leipzig, 1794；第三部于1795年印行
+- 本轮文本：1802年改进版在1845年《Sämmtliche Werke》卷一中的重印文本；1794初版扫描用于书目和结构核对
+- 卡片数：8（6项作者概念/结构资源＋2项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者概念与结构资源（6项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-act-not-fact` | 起点不是「有这样一件事」，而是「这个动作」 | 当你要给一项工作立规矩，却又想从「现状就是这样」出发，结果被现状的例外推翻时使用：起点换位——把起点从事实现象改成一次必 |
-| 2 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-first-principle` | 没有第一原理，知识就是散的 | 当你在做一项系统性工作（制度汇编、课程体系、方法手册），各条互不相干、无法自证时使用：第一原理自查——找出那条不再依赖别 |
-| 3 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles` | 三句话搭起整套体系 | 当你需要从一个起点推出整套安排（谁定、定什么、怎么相互约束）时使用：三原理搭架——正题（设定自身）／反题（设定对立）／合 |
-| 4 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-thesis-antithesis-synthesis` | 先立、再反、后合：辩证的雏形 | 当一次讨论陷入两派对峙，需要把对立变成可推进的结构时使用：三步推进——先把主张立到最清楚，再让对立面也立到最强，最后找二 |
-| 5 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation` | 自我与非我：谁也吃不掉谁 | 当两边（个人与集体、自由与规则、地方与上级）都想彻底压倒对方时使用：相互限制——写清各自在哪些方面限制对方、在哪些方面不 |
-| 6 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-deduce-not-describe` | 哲学不是描述世界，是演绎世界 | 当你的报告只是把现象列了一遍，读的人问「所以为什么会这样」时使用：演绎补齐——从一条起点推出该现象为何必然出现；判据是「 |
-| 7 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-striving-and-check` | 无限的追求，碰上外来的阻挡 | 当一个人（或组织）的热情总被现实撞回来，于是彻底放弃时使用：追求与阻挡——把无限追求与外来限制分开，看阻挡教了什么；判据 |
-| 8 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-imagination-middle` | 想象力：夹在两边的居中能力 | 当你面对两难，只能在「死守原则」与「灵活变通」之间硬选时使用：居中能力——用想象构造一个既守原则又能落地的中间形态；判据 |
-| 9 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-system-ambition` | 从一个命题重建整个世界 | 当你被要求「把这一摊子理成一个体系」，而手上只是零散做法时使用：一体化建构——先定一条主命题，再把各做法挂成它的环节；判 |
-| 10 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-kant-gap-closed` | 把康德那道裂缝填上 | 当你继承一套方法，却发现它内部有两块互不衔接的部分，使用者各自为政时使用：裂缝修补——找出两块之间的缺口，用一个共同起点 |
-| 11 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-choice-of-philosophy` | 选哪种哲学，看你是什么样的人 | 当两套方案在技术上都能自洽、选择其实取决于价值取向时使用：取向显影——把隐藏的人格与价值前提摆到明面上再选；判据是「一条 |
-| 12 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-freedom-as-ground` | 自由不是要辩护的属性，是地基 | 当有人把自由当作需要论证的结论，因而总在「凭什么说我自由」上打转时使用：地基换位——把自由当作起点而非结论，改问「在这个 |
-| 13 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-context-1794` | 1794 年的书，别按今天的话读 | 当你引用一部两百年前的著作，用今天的学科词去套它、结论走样时使用：语境复位——还原它当年要回应的三股压力，再谈它说了什么 |
-| 14 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-no-text-no-quote-fichte2` | 引一句原文之前，先说自己核到哪 | 当你引用译本或转述，却分不清哪些是原文、哪些是解释者的话时使用：核验分级——逐句标原文／中译／转述三层；判据是「三层标注 |
+| 1 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-tathandlung-first-principle` | Tathandlung：自我设定自身的原初活动 | 第一部§1 |
+| 2 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles` | 知识学的三个基本原理 | 第一部§§1–3 |
+| 3 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation` | 第三原理：自我与非我的相互限制 | 第一部§3 |
+| 4 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-imagination-middle` | 生产性想象力：在对立中形成表象规定 | 第一部§3 |
+| 5 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-deduce-not-describe` | 从必要条件演绎意识结构 | 第一部§§1–3；第三部§§5–11 |
+| 6 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-striving-and-check` | 自我的趋向与非我的限制 | 第三部§§5–11 |
+
+## 项目级工具（2项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 7 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-context-1794` | 区分1794/95《基础》与相邻作品和再版 | 版本管理 |
+| 8 | `cangjie-fichte-foundation-of-entire-wissenschaftslehre-kant-foundation-comparison` | 比较Kant与Fichte的哲学基础问题 | 跨文本比较 |
+
+## 使用纪律
+
+1. Tathandlung不是经验心理事件；第一原理是自我绝对地设定自身。
+2. 三原理不能简化成“正题—反题—合题”。
+3. 第三原理中的自我与非我不是两个独立实体，而是在自我中被设定并相互限制。
+4. 生产性想象力的Schweben不是日常折中或犹豫。
+5. 已刊文本包含第一部和第三部；理论能力另见1795年《知识学特有性质纲要》。
+6. “选择何种哲学取决于你是什么样的人”出自1797年《知识学第一导论》，不是本书。
+7. 1794初版与1802再版不可混用页码；本轮未作逐字校勘。
+
+- 原著版本与文本定位：SOURCE-ACCESS.md
+- 来源归属与验收：SOURCE-AUDIT.md
