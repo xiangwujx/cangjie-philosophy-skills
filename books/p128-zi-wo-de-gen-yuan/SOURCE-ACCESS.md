@@ -308,3 +308,16 @@ Taylor的《The Politics of Recognition》是1992年独立论文/文本，收入
 - 1989年《Sources of the Self》第二章有身份关系性、“webs of interlocution”等论述线索。
 - 1992年《The Politics of Recognition》将承认问题系统展开为现代政治与群体身份问题。
 - 两者存在理论联系，但不能将1992年论文的完整政治承认框架倒灌到1989年原著。
+
+
+## 18. 三条现代身份历史主线的学术页码补证（2027-01-01）
+
+2020年Wiley开放论文Owen Abbott, “The self as the locus of morality: A comparison between Charles Taylor and George Herbert Mead’s theories of the moral constitution of the self,” 对Taylor《自我的根源》三条现代身份主线作出明确梳理，并引用原著页码：
+
+- 内在性：围绕激进反思与现代主体内在性展开，学术论文将其追溯到奥古斯丁，并讨论笛卡尔和洛克的转变。
+- 日常生活肯定：Taylor称其为现代身份的第二个主要面向，关键页码为1989年原著p.211、pp.212–213；范围涉及劳动、婚姻和家庭。
+- 表现主义转向：现代身份的第三个主要面向，关键页码为1989年原著pp.375–376，涉及个人独特性、内在自然及真实性。
+
+论文全文：<https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.12258>；DOI：<https://doi.org/10.1111/jtsb.12258>。
+
+**来源边界：**这是学术二手文献对1989年原著的页码引证，足以支持Skill的来源定位与方法边界修订，但不能替代1989年原著对应章节的直接核验。现阶段三条主线的理论方向可信，作者的具体历史论证仍须以合法原文为准。
