@@ -1,19 +1,30 @@
 # 米歇尔·福柯《疯癫与文明》 · Skill 索引
 
-- 源稿：`米歇尔·福柯《疯癫与文明》LY.md`
-- 卡片数：12
+- 哲学库编号：P150
+- 卡片数：12（8项作者历史论证/方法资源＋4项项目级研究工具）
+- 法文版本边界：1961全本、1964节本、1972重编全本、1976 Tel版
+- 英文版本：1965节本英译；2006完整英译
+- 原著访问与版本史：SOURCE-ACCESS.md
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-foucault-madness-civilization-madness-as-product` | 疯癫不是自然事实，是被划出来的 | 当某类人（上访者、闹事者、不合群者）被当作「本来就有问题的一类」对待时使用：划界追问——查这条界线何时画、谁画的、画它解 |
-| 2 | `cangjie-foucault-madness-civilization-exclusion-mechanism` | 排斥的机制：谁被划到外面去 | 当一项制度或一次整治行动把一部分人「清理出去」就算完成任务时使用：排斥核查——查被划出者去了哪里、由谁接收、代价由谁承担 |
-| 3 | `cangjie-foucault-madness-civilization-great-confinement` | 大禁闭：一次性收进去，问题就看不见了 | 当遇到复杂社会问题（流浪、失业、精神障碍、失能老人）就用「集中收治、统一管理」应对时使用：禁闭核查——查集中之后哪些问题 |
-| 4 | `cangjie-foucault-madness-civilization-moral-treatment` | 说是治病，做的其实是道德管教 | 当一项「治疗」「矫正」「帮扶」实际要求对象服从规矩、安静听话，效果以「守不守规矩」衡量时使用：名义核查——查它的成功标准 |
-| 5 | `cangjie-foucault-madness-civilization-silence-of-asylum` | 不说话的治疗：把病人变成被观察的对象 | 当帮扶、教育、管理中只由一方观察、评估、记录，对象始终没有发言机会时使用：发言通道——为对象设一条真实可用的表达与申诉通 |
-| 6 | `cangjie-foucault-madness-civilization-panopticon-logic` | 被看见的压力，比规章更管用 | 当你想让一项要求真正落地，只有检查、评比、通报，团队却只在检查时表现时使用：可见性设计——把「随时可能被看见」变成常规， |
-| 7 | `cangjie-foucault-madness-civilization-discourse-power` | 一套说法，就是一套权力 | 当某个专业说法（「素质差」「不适合」「有风险」）一出口就决定了人的处置，且不容辩驳时使用：话术检查——查这句话由谁有权说 |
-| 8 | `cangjie-foucault-madness-civilization-vanishing-of-unreason` | 「非理性」的消失：一种被丢掉的经验 | 当一切不合逻辑的表达（哭诉、迷信、怪话、方言土语）都被要求「说清楚、讲道理」而排除时使用：经验留存——为一处被排除的表达 |
-| 9 | `cangjie-foucault-madness-civilization-counter-history` | 写下被胜利者略去的那一半 | 当一份总结、一段村史、一套经验只记成功与光荣，失败者与被排除者不见踪影时使用：反向补记——为被略去的一半写一节；判据是「 |
-| 10 | `cangjie-foucault-madness-civilization-abridged-version` | 九章是节本，全书更大 | 当你据一本通行中译或节本下结论，后来发现原著规模与结构完全不同时使用：版本核账——查你读的是全本、节本还是改编本，标出差 |
-| 11 | `cangjie-foucault-madness-civilization-archaeology-not-history-of-ideas` | 不是思想史：不问谁先想到，问条件如何成立 | 当讨论一个问题时只追问「谁最早提出」「受了谁影响」，而不问「当时什么条件使这种说法成为可能」时使用：条件追问——查说法成 |
-| 12 | `cangjie-foucault-madness-civilization-who-keeps-whom` | 关起来的到底是谁 | 当你以为「把有问题的人管住」是单向的收容，却没注意收容方也在被这套制度塑造时使用：双向核账——查这套安排同时把管理者变成 |
+| # | 分类 | Skill | 名称 | 何时用 |
+|---:|---|---|---|---|
+| 1 | 作者论证 | cangjie-foucault-madness-civilization-madness-as-product | 疯癫经验的历史构成：社会如何划定理性与非理性 | 当某种精神或行为类别被当作跨时代不变的自然事实时，追踪其历史识别和处置条件。 |
+| 2 | 作者论证 | cangjie-foucault-madness-civilization-exclusion-mechanism | 排斥形式的历史变形：从隔离到禁闭与医学化 | 当研究群体如何被隔离或收容时，区分对象、制度和历史时期。 |
+| 3 | 作者论证 | cangjie-foucault-madness-civilization-great-confinement | 大禁闭：1656年巴黎总医院与异质人口的集中收容 | 当研究古典时代集中禁闭时，核查机构、异质对象和行政功能。 |
+| 4 | 作者论证 | cangjie-foucault-madness-civilization-moral-treatment | 道德治疗：庇护所如何重组责任与服从 | 当治疗实践同时包含道德评价和行为规范时，区分医学与道德机制。 |
+| 5 | 作者论证 | cangjie-foucault-madness-civilization-silence-of-asylum | 庇护所中的沉默：言说权与医疗权威的重组 | 当患者言说被医生和制度重新解释时，追踪表达、转述和裁决权。 |
+| 6 | 作者论证 | cangjie-foucault-madness-civilization-asylum-observation | 庇护所观察与医疗权威：治疗如何成为制度关系 | 当机构宣称治疗却同时实施观察、判断和道德规范时，复原其历史机制。 |
+| 7 | 作者论证 | cangjie-foucault-madness-civilization-vanishing-of-unreason | 非理性（déraison）的历史退场：疯癫与理性的分离 | 当研究疯癫与非理性关系时，追踪概念在历史中的分化。 |
+| 8 | 作者方法 | cangjie-foucault-madness-civilization-archaeology-not-history-of-ideas | 早期历史考古：重建经验结构与排斥条件 | 当研究只追问观念影响而忽略制度和经验条件时，重建历史结构。 |
+| 9 | 项目工具 | cangjie-foucault-madness-civilization-counter-history | 被排斥经验的材料补全：项目级反向检索 | 当历史叙事缺少被处置者视角时，寻找可核实的档案材料。 |
+| 10 | 项目工具 | cangjie-foucault-madness-civilization-abridged-version | 版本核账：1961全本、1964节本与1972重编本 | 当不同译本章节和页码不一致时，核对版本范围和文本对应。 |
+| 11 | 项目工具 | cangjie-foucault-madness-civilization-discourse-power | 医学话语与处置权：项目级分析 | 当医学分类影响机构决定时，追踪解释权和制度后果，并标明理论时期。 |
+| 12 | 项目工具 | cangjie-foucault-madness-civilization-who-keeps-whom | 谁在管理谁：机构角色与权力不对称审查 | 当制度改革只要求服务对象改变时，同时检查管理者角色与权力不对称。 |
+
+## 来源层级纪律
+
+- 作者历史论证/方法资源：1–8。其现代操作步骤是蒸馏者的操作化，不是福柯原文列出的统一程序。
+- 项目级工具：9–12，见 PROJECT-TOOLS.md。
+- Panopticon不属于《疯癫与文明》，已移出；它应在《规训与惩罚》项目中核验。
+- “话语—权力”在本书中只能作为有限的跨时期解释标签，不能倒灌后期成熟理论。
+- 完整法文正文未取得；现有判断限于正式版本目录、节本目录、完整英译本目录和1961年作者访谈。
