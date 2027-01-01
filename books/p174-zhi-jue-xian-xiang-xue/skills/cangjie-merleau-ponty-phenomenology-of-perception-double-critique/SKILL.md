@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-double-critique
 description: |
-  当一场争论卡在「这是客观事实」和「这是各人建构」两极之间时使用：双重批判——两边各指出一处漏洞，再给第三种描述；判据是「两处漏洞＋一条第三种说法」。适用于舆情处置、矛盾调解、评估争议、方案评审。不适用于须依证据链认定事实的执法事项（按证据）。英文触发： critique both empiricism and intellectualism.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 前言；导论
-tags: [merleau-ponty, method, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject, cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field]
----
+  当知觉被还原为刺激和感觉原子，或被解释为心灵对感觉材料作出的判断时使用。依据导论：经验论与智性论虽然相互对立，却都错过了知觉作为有意义整体的原初结构。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Introduction, Chapters I–II, pp. 9–33"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [merleau-ponty, empiricism, intellectualism, perception]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see, cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field]
+# 双重批判：经验论与智性论都错过知觉整体
 
-# 两头都要打：光接收和光建构都不对
+## R — 原著依据
+导论第一、二章批判经典的感觉理论、联想理论和记忆投射理论。作者指出，纯感觉作为孤立印象并不符合实际经验；经验论把知觉拆成刺激和感觉元素，智性论则把知觉解释成心灵对材料的判断或解释。两者都未能说明知觉本身的结构和意义。
 
-## R — 原文 / 原著方法论资源
-
-解析述论证引擎：本书每一步同时攻击两军——经验论（知觉是感觉材料的联结）与理智论（知觉是判断的结果），然后用现象描述取而代之（前言·核心形态判断）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-两边各打一棍，才有第三种说法。
+## I — 方法骨架
+分析一个认知现象时，检查解释是否把它拆成互不相关的原子，或把它归结为主体事后施加的判断。重新考察现象在发生时如何作为整体呈现。
 
 ## A1 — 原著中的应用
-
-解析稿把双重批判判为本书的论证引擎（前言）。
+作者以图形与背景、颜色、空间关系和知觉错觉说明：知觉不是孤立感觉的总和，也不是心灵在感觉之后追加的解释。对象从一开始就在关系结构中呈现。
 
 ## A2 — 触发场景
+团队把学习、判断或感知解释为一组刺激输入，或解释为主体在内部执行的一套逻辑推断，无法说明经验整体如何形成。
 
-「事实就是这样」和「都是主观」互不相让。
+## E — 项目级执行步骤
+1. 写出当前解释模型。
+2. 检查它是否把现象拆成孤立刺激、感觉或数据点。
+3. 检查它是否把整体意义完全归于事后判断。
+4. 描述现象发生时的整体关系、背景和意义。
+5. 比较新描述能否解释旧模型遗漏的现象。
+6. 保留经验论和智性论各自能解释的部分，但不把任何一方当作完整理论。
 
-## E — 可执行步骤
-
-1. 写下争议
-2. 写「客观事实」一方的漏洞
-3. 写「各自建构」一方的漏洞
-4. 给第三种描述
-5. 请双方各评一句
-6. 记录接受度
-
-**预期产出**：争议、两漏洞、第三描述、评价、接受度。
-
-**判停条件**：须依证据链认定事实的执法事项，按证据。
+**预期产出**：旧模型预设、现象整体描述、解释遗漏和修订方案。
 
 ## B — 边界
+- 双重批判不意味着经验论与智性论毫无价值。
+- 不可把所有知觉都说成完全不含判断或解释；作者批判的是将判断当作外加因素的理论。
+- 项目步骤属于现代分析工具。
 
-第三种说法易被当折中：解析要求具体；故本卡要求双方评（前言）。
-
-### 使用纪律
-
-- R 段为解析稿对 前言 的转述。
-- 须两处漏洞。
-- 须一条第三种说法。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject`
-- `cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement`
-- `cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Introduction, Chapters I–II.
