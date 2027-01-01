@@ -8,7 +8,7 @@
 | 1 | `cangjie-taylor-sources-of-the-self-inescapable-framework` | 没有人能站在框架之外看世界 | 当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明 |
 | 2 | `cangjie-taylor-sources-of-the-self-strong-evaluation-map` | 把「好坏轻重」的用词列成一张表 | 当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不 |
 | 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当个人或组织需要澄清身份定位、价值承诺和决策依据时使用：梳理核心承诺、价值视野及其与具体判断的联系。 |
-| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 追踪内在性与日常生活肯定如何交织，并分析建立在两者之上的表现主义转向及其历史张力。 |
+| 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 现代身份的三条历史线索如何交织 | 追踪内在性与日常生活肯定如何交织，并分析建立在两者之上的表现主义转向及其历史张力。 |
 | 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 追溯奥古斯丁的灵性内转远源，区分笛卡尔代表的自我控制与蒙田开启的自我探索，并辨认洛克的历史位置。 |
 | 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 分析劳动、生产、婚姻和家庭等普通生活活动如何进入现代道德评价，以及这种肯定的历史边界。 |
 | 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 分析现代真实性与自我表达观念时，辨认自然、内在深度、表达形式和共享价值背景之间的关系。 |
