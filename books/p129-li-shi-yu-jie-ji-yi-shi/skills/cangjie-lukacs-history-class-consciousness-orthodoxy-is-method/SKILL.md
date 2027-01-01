@@ -3,7 +3,7 @@ name: cangjie-lukacs-history-class-consciousness-orthodoxy-is-method
 description: |
   当你为「谁更正确」争论不休，各方都在背结论时使用：方法优先——不比结论，比方法：是否把现象放回总体、是否交代中介、是否说明失效条件；判据是「三项方法核对＋一处改法」。适用于学术争论、路线讨论、工作方案评审、理论学习。不适用于须执行既定决议的场合（按决议）。英文触发： orthodoxy is a method, not a set of conclusions.
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
-source_chapter: 二 递进主线；三 正统问题
+source_chapter: "《什么是正统马克思主义？》"
 tags: [lukacs, method, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-totality-method, cangjie-lukacs-history-class-consciousness-mediation-analysis, cangjie-lukacs-history-class-consciousness-reification-diagnosis]
 ---
