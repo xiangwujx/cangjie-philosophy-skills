@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-doubling-generation
 description: |
   当分类体系越列越长、越列越乱，只是平铺列举而没有生成规则时使用：生成核——用二分递归生成类别，让次序自带根据；判据是「一条生成规则＋一张自生成的分类表」。适用于指标体系、课程分级、组织架构、品类划分。不适用于须依标准分类目录执行的事项（按目录）。英文触发： generate by doubling.
 source_book: 邵雍《皇极经世》
-source_chapter: 2.1 第一层；2.3
+provenance: outer-text-recorded-by-disciples
+source_chapter: 观物外篇上；一生二、二生四、四生八等数列
 tags: [shaoyong, number, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-everything-has-a-scale, cangjie-shaoyong-huangji-jingshi-generate-not-enumerate, cangjie-shaoyong-huangji-jingshi-value-typology-first]
 ---
 
 # 一分为二，二分为四
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述第一层生成法：加一倍法——太极生两仪、两仪生四象、四象生八卦，以至于六十四；其数为一、二、四、八、十六、三十二、六十四，即二的幂次；邵雍以此法排定六十四卦的次序，使卦序本身成为一个可生成的序列，而非文本次序（2.1；2.3）。
+《观物外篇上》有“一生二为夬，二生四为大壮，四生八为泰”，继而八生十六、十六生三十二、三十二生六十四等序列。此处确有按数的生成关系展开卦数的做法；但外篇传统上属于门人记录的谈话，不能不加区分地视为邵雍亲笔。原文不是逐字写作“一分为二，二分为四”，应按实际文本引用。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
