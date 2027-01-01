@@ -148,6 +148,7 @@ q.9还提出几项重要限定：
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 9, resource *wo8uy7-d1e2003*, witness Lyon 1495, pp.297v–299v；https://reader.lombardpress.org/text/wo8uy7/wo8uy7-d1e2003。
 
 ### 补充：区分位格本身的赐予与受造恩赐的赐予（Ordinatio I, d.14 q.2）
+**版本映射限制：**此处的d.14 q.2明确指Lyon 1495转录资源 *wo8uy7-d1e966*，讨论圣灵是否以自身位格被赐予。OTh III批判版d.14 q.2（pp.425–432）在现有审计材料中对应的是“上帝有时以更多中介完成本可用更少中介完成之事”的另一问文。两者同属第一卷第十四辨，但不能仅凭相同q编号视为同一文本。当前Skill只把Lyon 1495问文作为方法来源，不把“更多中介”论证归入本节。
 
 Lyon 1495的d.14 q.2讨论圣灵是否以其自身位格被赐予，还是仅通过其恩赐被赐予。奥卡姆要求先区分“发出/来源”（processio）、“派遣”（missio）与“赐予”（datio），不能因为它们在神学语境中常同时出现，就把它们当作同一事件或同一关系。
 
