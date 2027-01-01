@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-cite-without-version, cangjie-t
 
 # 技术性文本，摘句必失其义
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 目标论文中的“绝对媒介”“否定即肯定”“世界图式”等概念高度依赖前后论证。脱离上下文的短句可能把否定性媒介误读为普通中间环节，或把世界图式误读为时间管理概念。保留上下文是项目级引文纪律，不是田边提出的独立方法。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-cite-without-version, cangjie-t
 
 一句话摘出来，意思就跑了。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡是项目级文本传播工具；每次引用均须补上概念定义、论证前提和该句在原文中的功能。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-cite-without-version, cangjie-t
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-ACCESS.md、SOURCE-AUDIT.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
