@@ -6,7 +6,7 @@ source_book: John Stuart Mill, Utilitarianism
 source_chapter: "Chapter II, discussion of quality of pleasures and competent judges"
 provenance: author-method
 tags: [mill, utility, pleasure, comparison]
-related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-secondary-principles]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-virtue-as-part-of-happiness, cangjie-mill-utilitarianism-rules-middle-level]
 # 快乐的质与量：胜任评者比较法
 
 ## R — 原著依据
