@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-needful-freedom
 description: |
   当你要说明一个主体（人或组织）为何「有选择却又不自由」时使用：双面描述——它有哪些可选项（自由）、不选就有什么后果（被需要）；判据是「两栏描述＋一处约束」。适用于职业选择、组织战略、家庭教育、生态与农业。不适用于须依合同义务履行的法律事项（按合同）。英文触发： a freedom that must act.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 0 核心论证；2 概念 被需要的自由
+source_chapter: "Third Essay: Is God a Mathematician? The Meaning of Metabolism; Fourth Essay: To Move and to Feel: On the Animal Soul"
 tags: [jonas, freedom, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jonas-phenomenon-of-life-freedom-ladder]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## R — 原文 / 原著方法论资源
 
-「被需要的自由」：生命必须行动才能维持自身——它的自由是被生存所要求的自由，而非无约束的任意（0 逻辑重建；2 概念理解）。
+本项目用“被需要的自由”概括约纳斯关于生命自由与生存必然性相互交织的论证。生命必须主动维持自身，因此它具有行动的可能性，也受生存条件制约；“被需要的自由”是分析标签，不是直接引语。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 - R 段为解析稿对 0、2 的转述。
 - 须两栏。
 - 须写硬约束。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
