@@ -1,66 +1,43 @@
 ---
 name: cangjie-gallagher-zahavi-phenomenological-mind-intentionality
 description: |
-  当一场讨论只有抽象感受（焦虑、不满），说不清到底关于什么，因而无法处置时使用：对象定位——把感受还原为它所指的对象；判据是「一个具体对象＋一条由此入手」。适用于矛盾调解、心理疏导、舆情研判、师生谈话。不适用于须依诊疗规范处理精神症状的事项（按诊疗）。英文触发： consciousness is always about something.
-source_book: 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》
-source_chapter: 第二章（意向性）
-tags: [phenomenology, concept, cangjie]
+  当分析只停留在孤立的内部感受，未说明意识指向什么、如何指向时使用。依据作者对意向性的说明：知觉、记忆、想象和判断等意识活动具有对象指向，并受身体能力与情境背景影响。
+source_book: Gallagher & Zahavi, The Phenomenological Mind
+source_chapter: "Third edition, Chapter 1, pp. 8–11; Chapter 5, pp. 93–118"
+source_edition: "Third edition, Routledge, 2021"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [phenomenology, intentionality, consciousness, world]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity]
----
+# 意识具有对象指向：经验总在关于某物
 
-# 意识总是「关于」什么的
+## R — 原著依据
+作者在第一章指出，知觉、记忆、想象和判断等意识活动具有意向结构，即意识总是关于或指向某物。对象不只包括物理环境，也包括社会、文化对象，甚至虚构对象。第三版第五章专门讨论意向性、心理行为与内容，以及意向性和意识的关系。
 
-## R — 原文 / 原著方法论资源
-
-解析述本书的基本论题：意向性——意识总是关于某物的意识，感受总有其对象结构（第二章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-说不出「关于什么」，就没法办。
+## I — 方法骨架
+分析经验时，不只记录“主体有什么感受”，还要问经验指向什么对象、以何种方式呈现对象，以及对象如何嵌入主体的身体能力和情境背景。
 
 ## A1 — 原著中的应用
-
-解析稿把意向性判为第二章的核心论题（第二章；第三版章节顺序）。
+作者以看见自己的汽车为例：主体看到的不是一团中性颜色和形状，再额外添加“这是我的车”的判断；经验本身已经带有意义，并受过往经验、行动可能性和周围环境影响。
 
 ## A2 — 触发场景
+谈话中只有“焦虑、不满、害怕”等感受词，却没有说明感受指向什么、在什么情境中发生。
 
-「就是不舒服」——问了半天没对象。
+## E — 项目级执行步骤
+1. 记录主体的具体经验描述。
+2. 识别经验所指向的对象、事件或关系。
+3. 说明对象以何种方式呈现，而非只列对象名称。
+4. 检查经验是否受到记忆、习惯、身体能力和情境影响。
+5. 区分主体实际经验与研究者追加的解释。
+6. 据此提出可进一步核验的问题。
 
-## E — 可执行步骤
-
-1. 记下那句抽象感受
-2. 追问：是关于什么（三问）
-3. 写下一个具体对象
-4. 写该对象的具体一面
-5. 从该面入手一条措施
-6. 试行并回访
-
-**预期产出**：感受、三问、对象、一面、措施、回访。
-
-**判停条件**：须依诊疗规范处理精神症状的事项，按诊疗。
+**预期产出**：经验、意向对象、呈现方式、情境条件和待核验问题。
 
 ## B — 边界
+- 意向对象不一定是现实中存在的物体，也可以是社会、文化或虚构对象。
+- “感受有对象”不等于所有感受都能被简单还原成一个外部对象。
+- 对象定位是项目级分析步骤，不是作者提出的心理疏导技术。
 
-对象化会简化感受：解析仍以描述为先；故本卡要求先描述后定位（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章 的转述。
-- 须一个具体对象。
-- 须一条由此入手。
-
-## 相关 Skills
-
-- `cangjie-gallagher-zahavi-phenomenological-mind-first-person-method`
-- `cangjie-gallagher-zahavi-phenomenological-mind-embodiment`
-- `cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》（解析稿：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Gallagher & Zahavi, *The Phenomenological Mind*, 3rd ed. (2021), Chapter 1, pp. 8–11; Chapter 5.
+- Routledge official preview: https://api.pageplace.de/preview/DT0400.9781000202816_A39737698/preview-9781000202816_A39737698.pdf
