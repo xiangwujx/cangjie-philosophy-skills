@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-hermeneutic-circle
 description: |
   当你读一份长材料（法规、报告、志书、合同）只记住零散条款、把握不住整体意图时使用：循环阅读——先读整体提一句主旨，再读细节校主旨，在部分与整体之间往返校正，直至当前任务形成足够稳妥的理解；判据是「一句主旨＋两轮校正」。适用于政策解读、合同审查、经典研读、调查报告。不适用于须逐条比对的合规清单核对（按清单）。英文触发： part and whole, in circles.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 诠释学循环；六 体例
+source_chapter: 第二部：诠释学循环与理解的历史性
 tags: [gadamer, circle, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-application-is-understanding, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
