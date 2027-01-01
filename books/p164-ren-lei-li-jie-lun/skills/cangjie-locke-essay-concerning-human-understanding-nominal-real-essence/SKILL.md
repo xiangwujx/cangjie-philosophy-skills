@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-nominal-real-essence
 description: |
   当分类争论把名称、抽象观念与对象内部构造混为一谈时使用。依据洛克第三卷：名义本质是名称所标记的抽象观念，实在本质是对象内部构造；两者关系因实体与混合样式而不同。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book III, especially Chapters III and VI"
 source_edition: "1700 fourth edition"
 provenance: author-concept
