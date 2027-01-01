@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-second-hand-follower
 description: |
-  当你（或团队）的信念全靠听报告、读总结得来，从未亲自接触过现场时使用：一手核查——查这条信念有没有一次直接经验支撑；判据是「一次直接接触＋一处认知修正」。适用于理论学习、典型学习、新员工教育、干部培训。不适用于须依统一教材开展的规定学习（按教材）。英文触发： second-hand faith.
+  当讨论《哲学片段》第五章“二手门徒”时使用：分析历史距离是否造成信仰资格上的等级，以及见证在信仰关系中究竟只是契机还是决定条件。判据是“历史信息的作用＋信仰条件的来源”。不用于一般知识获取中的一手/二手证据判断。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 第五章 再传的信徒
-tags: [kierkegaard, practice, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-contemporaneity, cangjie-kierkegaard-philosophical-fragments-indirect-communication, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
----
+source_chapter: "第五章《二手门徒》"
+provenance: author-concept
+tags: [kierkegaard, faith, second-hand, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-contemporaneity, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment]
 
-# 二手信徒：靠转述得来的信念
+# 没有“二手门徒”：时间距离不构成信仰等级
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列第五章为「再传的信徒」：后世信徒只能借转述与见证与事件相关，故其处境与同时者不同（第五章）。
+第五章直接讨论“二手门徒”。作者反对把门徒按与历史事件的时间距离分成信仰等级：同时代者和后世者在本质上平等。历史见证可以成为契机，却不能把信仰作为信息传递给另一个人；在本书的基督教假设中，学习者须从上帝那里获得理解真理的条件。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分历史信息的传递与信仰关系本身，不把时间接近当作信仰资格。
 
-全靠转述的相信，是另一种处境。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把「再传的信徒」判为第五章主题（第五章）。
+第五章考察第一代与后世门徒的差异，指出后世者不因年代更远就成为本质上的次等门徒；见证的作用是契机，不是替代个体的信仰。
 
 ## A2 — 触发场景
 
-学了三年材料，一次现场没去过。
+把“亲眼见过”当成信仰优势，或把历史见证理解为可以像知识资料一样直接转移信仰。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下你信的一条结论
-2. 查它来自哪些转述
-3. 安排一次直接接触（现场、当事人）
-4. 记录与转述不同的三处
-5. 修正你的表述
-6. 写一句处境说明
+1. 确认文本讨论的是普通历史知识还是信仰。
+2. 列出同时代者与后世者的时间差异。
+3. 识别历史见证能够提供什么。
+4. 识别它不能替代的信仰条件。
+5. 说明两代门徒何以在本质上平等。
+6. 保留作者的基督教神学前提。
 
-**预期产出**：结论、转述、接触、三差异、修正、说明。
-
-**判停条件**：须依统一教材开展的规定学习，按教材。
+**预期产出**：时间差异、见证作用、信仰条件和本质平等的论证。
 
 ## B — 边界
 
-一手也有限：解析承认两种处境各有其难；故本卡不作高下判（第五章）。
+- “没有二手门徒”不等于“二手资料没有价值”。
+- 不能把本书的信仰论证改写成一般知识论中一手经验优于二手证据的规则。
+- 不得用“亲自去现场”替代文本所讨论的信仰条件。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第五章 的转述。
-- 须一次直接接触。
-- 须一处认知修正。
+*Philosophiske Smuler*, chap. V, “Discipelen paa anden Haand”，尤其§2；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-contemporaneity`
-- `cangjie-kierkegaard-philosophical-fragments-indirect-communication`
-- `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
