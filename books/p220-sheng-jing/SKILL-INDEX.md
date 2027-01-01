@@ -16,7 +16,7 @@
 | 3 | `cangjie-bible-job-causal-restraint` | 苦难不能自动证明有罪：约伯叙事中的因果克制 | 《约伯记》1:1、1:8、2:3、42:7–8 | 叙事反例与因果归责边界 |
 | 4 | `cangjie-bible-parable-question-reversal` | 比喻中的问题反转：从“谁算邻舍”转向“谁成为邻舍” | 《路加福音》10:25–37 | 福音书比喻的修辞与行动转向 |
 | 5 | `cangjie-bible-covenant-memory-transmission` | 盟约记忆的代际传递：把规范嵌入叙事与日常 | 《申命记》6:4–9、6:20–25；26:5–11 | 盟约传统中的记忆、教导与实践结构 |
-| 6 | `cangjie-bible-lament-structured-complaint` | 哀歌的结构化表达：陈述、申诉、请求与信靠 | 《诗篇》13:1–6 | 哀歌中的处境表达与祈求结构 |
+| 6 | `cangjie-bible-lament-structured-complaint` | 哀歌的结构化表达：陈述、申诉、请求与信靠 | 《诗篇》13:1–6；比较22:1–31、88:1–18 | 哀歌中的处境表达与祈求结构 |
 | 7 | `cangjie-bible-paul-scriptural-precedent` | 经典先例论证：用时间顺序检验身份边界 | 《罗马书》4:1–12 | 书信中的经文互引、时间顺序与推论 |
 | 8 | `cangjie-bible-apocalyptic-symbol-reading` | 启示异象的解释纪律：先读文本内部的解释 | 《但以理书》7:1–28 | 启示文学的象征解释与历史语境 |
 | 9 | `cangjie-bible-delegation-and-escalation` | 分层授权与疑难上收：从单点负荷转向共同承担 | 《出埃及记》18:13–27；《申命记》1:9–18；参照《民数记》11:16–30、《使徒行传》6:1–7 | 叙事中的分工、授权与公正裁决 |
