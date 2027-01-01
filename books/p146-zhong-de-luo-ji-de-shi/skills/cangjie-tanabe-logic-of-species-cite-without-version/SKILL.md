@@ -8,7 +8,7 @@ tags: [tanabe, citation, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangjie-tanabe-logic-of-species-three-moves, cangjie-tanabe-logic-of-species-no-golden-quotes]
 ---
 
-# 版本未定时，话怎么说才不失真
+# 初刊、全集、选集与网页页码管理
 
 ## R — 来源依据与归属层级
 
