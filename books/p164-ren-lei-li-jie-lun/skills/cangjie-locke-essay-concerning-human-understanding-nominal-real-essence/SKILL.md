@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book III, especially Chapters III and VI"
 source_edition: "1700 fourth edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, nominal-essence, real-essence, classification]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-words-and-ideas, cangjie-locke-essay-concerning-human-understanding-simple-complex]
 # 区分名义本质与实在本质
@@ -37,6 +37,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-substance-un
 - 洛克并未主张所有分类都完全任意；名称和抽象观念受经验材料及语言实践约束。
 - 对实体，名义本质决定名称分类，不等于它就是对象内部真实构造。
 - 混合样式的名义本质与实在本质关系不同，不能一概套用实体分析。
+
+- 对自然实体，实在本质通常是未知的内部构造；对混合样式，名义本质与实在本质可以重合，因为其构成观念由心灵组合而成。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book III, Chapters III and VI.
