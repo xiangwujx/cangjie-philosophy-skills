@@ -1,9 +1,10 @@
 ---
 name: cangjie-priest-logic-short-intro-dialetheism-limit
 description: |
-  当有人用「矛盾普遍存在」「对立统一」为逻辑混乱辩护时使用：边界分辨——区分「现实中存在张力」（可用）与「同一命题同时为真为假」（仅在特定悖论研究中成立）；判据是「一处分辨＋一句限定」。适用于理论讨论、辩证法套用、管理话语、学术引用。不适用于须依形式规则演算的证明（按形式）。英文触发： true contradictions, but where?
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.1 作者全传；第 5 章
+  当有人用“矛盾普遍存在”替逻辑混乱辩护时使用：区分普通张力、事实口径冲突与真矛盾论所说的同一命题既真又假；判据是「矛盾类型＋语义层次＋适用限定」。适用于理论讨论、辩证法套用、管理话语、学术引用。不适用于须依形式规则演算的证明（按形式）。英文触发： true contradictions, but where?
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.5 Self-reference; dialetheism and paraconsistency
+provenance: author_dialetheism_plus_project_level_contradiction_classification
 tags: [priest, dialetheism, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-priest-logic-short-intro-paradox-recheck, cangjie-priest-logic-short-intro-fuzzy-boundary]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-真矛盾论（dialetheism）主张某些矛盾可以既真又假，其成立范围为特定悖论情形，而非一切矛盾（1.1 作者全传；第 5 章）。
+真矛盾论（dialetheism）主张至少有一些矛盾既真又假；这不等于所有矛盾都是真的，也不等于任何普通争执都构成真矛盾。它与弗协调逻辑相关，但前者是关于真矛盾的立场，后者是阻断爆炸推理的逻辑性质。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把真矛盾论与弗协调逻辑判为普里斯特最著名的理论贡献（1.1）。
+第5章讨论自指悖论及真矛盾问题。本卡把矛盾分为事实口径冲突、普通张力和可能的真矛盾，是项目级辨析；只有在明确的逻辑理论与论证下，才讨论真矛盾论。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 
 ## B — 边界
 
-此论仍有争议：解析稿所述为作者纲领；故本卡要求限定范围（1.1）。
+真矛盾论不是“对立统一”的口号，也不允许用矛盾回避证据；必须说明具体命题、语义层次及其为何可能同时为真和为假。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-explosion-principle, cangjie-p
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
