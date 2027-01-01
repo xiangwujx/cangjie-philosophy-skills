@@ -1,7 +1,7 @@
 ---
 name: cangjie-feldman-epistemology-internal-vs-external
 description: |
-  当评价一个人的判断，一方只看他能否说出理由、另一方只看结果准不准，两边吵不出结论时使用：两栏对照——左栏写「他能反思的理由」，右栏写「产生判断的过程是否可靠」；判据是「两栏齐＋一句取舍」。适用于选人用人、专业判断评估、算法与人工比较、教学评价。不适用于须依资质条件认定的执业资格（按资格）。英文触发： reasons inside or process outside?
+  当比较一种认识论理论究竟要求哪些内部条件与外部条件时使用：内外条件辨析——分别写出主体可及的证据/理由条件，以及因果、可靠性或适当功能等过程条件；判据是「理论条件清单＋关系说明」。适用于选人用人、专业判断评估、算法与人工比较、教学评价。不适用于须依资质条件认定的执业资格（按资格）。英文触发： reasons inside or process outside?
 source_book: 理查德·费尔德曼《知识论》
 source_chapter: Ch.4–5: Evidentialist and Nonevidentialist Theories
 provenance: author_presentation_of_internalist_and_externalist_options_plus_project_level_comparison
@@ -19,7 +19,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## I — 方法论骨架
 
-他讲不出理由，也可能判断得准；讲得出，也可能靠运气。
+有些理论强调主体可反思的理由，有些理论强调信念形成过程的可靠性；两类条件不宜简化为口头表达能力与结果准确率。
 
 ## A1 — 原著中的应用
 
@@ -31,12 +31,12 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## E — 可执行步骤
 
-1. 选一个待评判断
-2. 左栏：他能说出的理由（三条）
-3. 右栏：过程是否可靠（三处证据）
-4. 标出两栏不一致处
-5. 写取舍：本次更看重哪栏及理由
-6. 据此给结论
+1. 选定待比较的知识论理论
+2. 列出其主体可及的证据、理由或反思条件
+3. 列出其因果来源、可靠性或功能条件
+4. 判断理论是否要求其中一类或两类条件
+5. 找出两种理论对同一案例的不同判断
+6. 说明各自优势、代价和未解决问题
 
 **预期产出**：判断、左栏、右栏、不一致、取舍、结论。
 
@@ -44,7 +44,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## B — 边界
 
-两栏之争未决：解析以本书立场偏内在；故本卡要求写明取舍理由（一 变体判定）。
+Feldman支持证据主义，但也介绍可靠主义等竞争方案；不能据此把全书简化为单一的内在主义立场。
 
 ### 使用纪律
 
