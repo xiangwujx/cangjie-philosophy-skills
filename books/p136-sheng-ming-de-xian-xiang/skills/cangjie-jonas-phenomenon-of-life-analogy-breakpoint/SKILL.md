@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「说明类比在哪一步断裂」判为第 5 层的达成标准（本项目五层分析框架）。
+本卡把类比边界标注作为跨学科迁移的验收条件；这是项目方法，不是约纳斯原著步骤。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-metabolism-paradigm, cangjie-j
 
 ## B — 边界
 
-断裂不等于类比无用：本项目此前分析迁移；故本卡要求写成立处（项目级迁移边界）。
+断裂标注不等于放弃类比；应同时写明类比的有效范围和失效位置。
 
 ### 使用纪律
 
