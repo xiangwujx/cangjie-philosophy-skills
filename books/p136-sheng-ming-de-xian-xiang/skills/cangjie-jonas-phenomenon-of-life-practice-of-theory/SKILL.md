@@ -3,32 +3,32 @@ name: cangjie-jonas-phenomenon-of-life-practice-of-theory
 description: |
   当你要向别人说明一套理论、模型、方法的价值，却只能讲它「很深刻」时使用：用途核账——列出该理论让人做出的三个不同判断（原先会怎么判、现在怎么判）；判据是「三组判断对比＋一处局限」。适用于方案汇报、理论培训、学术评审、咨询交付。不适用于须纯学术考据的文本研究（按学术）。英文触发： what judgements does it change?
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 第八篇 理论的实践用途；0 第 4 层
+source_chapter: 第八篇：The Practical Uses of Theory（2001年重印版正文，约pp.188–210）
 tags: [jonas, theory, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis, cangjie-jonas-phenomenon-of-life-metabolism-paradigm]
 ---
 
 # 理论有什么用：先看它改变了什么判断
 
-## R — 原文 / 原著方法论资源
+## R — 原著论述资源
 
-第八篇《理论的实践用途》：理论的价值须在其对实践的引导中显明，而非仅在其内部融贯（第八篇；0 第 4 层 方法论）。
+第八篇对比古典theoria与现代技术性知识，讨论理论活动本身的价值、现代知识的技术性用途，以及应用中需要的智慧和伦理方向。不能简化为“理论价值只看它改变了多少判断”；三组判断对比是项目操作化。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 讲不出改变了哪个判断，就是没讲清用处。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
-解析稿已核第八篇 pp.188–211 原文，并把它判为可核范围之一（溯源 核验范围）。
+本轮已直接取得并核验2001年重印版第八篇正文（约pp.188–210）；此为本项目原文核验记录，不是约纳斯原著的方法。
 
 ## A2 — 触发场景
 
 评审只夸深刻，不问有何用。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非约纳斯原著步骤）
 
 1. 写下那套理论
 2. 判断一：原先怎么判／现在怎么判
@@ -47,7 +47,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 
 ### 使用纪律
 
-- R 段为解析稿对 第八篇、0 的转述。
+- R段为原著相关论述的中文转述或项目归纳，非逐字引文；证据边界见AUDIT.md。
 - 须三组判断。
 - 须写局限。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著篇名与可核页码定位；项目级研究工具不冒充作者原著方法。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：汉斯·约纳斯《生命的现象：迈向一种哲学生物学》（解析稿：汉斯·约纳斯《生命的现象：迈向一种哲学生物学》.md）
+- **原著基准**：Hans Jonas, *The Phenomenon of Life: Toward a Philosophical Biology*（Harper & Row, 1966）；本轮可得文本与版本边界见AUDIT.md。
 - **蒸馏日期**：2026-12-23。
