@@ -1,9 +1,9 @@
 ---
 name: cangjie-peirce-fixation-of-belief-belief-as-habit
 description: |
-  当你要判断某人（或自己）是否真信一件事时使用：看行为规则——他在什么条件下会做什么；说不出规则或行为不符，则只是口头信念；判据是「一条行为规则＋一次行为核对」。适用于识人、合作、家风、自我承诺。不适用于纯学术信念与数学信念的讨论（按学术）。英文触发： a belief is a rule of action.
+  当你要判断一项信念是否真正进入行动或推理习惯时使用：明确它在什么条件下会影响行动、选择或推断，再用具体情境核对。对于理论性信念，检验其推理与研究习惯，不要求都表现为即时可见行为。英文触发： a belief is a rule of action.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: §1／CP 5.371—5.372；2.2 立论一
+source_chapter: 初刊 §III；CP 5.371–5.372（辅助定位）
 tags: [peirce, belief, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-doubt-belief-drive, cangjie-peirce-fixation-of-belief-fixation-genealogy, cangjie-peirce-fixation-of-belief-inquiry-community]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-doubt-belief-drive, cangjie-p
 
 ## R — 原文 / 原著方法论资源
 
-思想的功能是产生行动的习惯：信念是一种平静的、满意的状态，其内容是「我们将这样行动」的规则（§1／CP 5.371—5.372；2.2 立论一）。
+Peirce把信念描述为相对安定的状态，它在适当条件出现时通过行动习惯引导行为；信念与怀疑不仅感受不同，也有不同实践效果（初刊§III；CP 5.371–5.372）。行动习惯也可以表现为推理与判断倾向，不限于外显动作。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-doubt-belief-drive, cangjie-p
 
 ## A1 — 原著中的应用
 
-解析稿把「信念＝行动习惯」判为把信念从观念心理学改写为行动规则的关键（1.2；前言）。
+信念与行动习惯的关系见初刊§III；“若……则……”行为规则和行为核对是项目级操作化。
 
 ## A2 — 触发场景
 
@@ -43,12 +43,12 @@ related_skills: [cangjie-peirce-fixation-of-belief-doubt-belief-drive, cangjie-p
 
 ## B — 边界
 
-行为主义有边界：解析稿指出不可见诸行动的信念难以安放（1.4 批判）；故本卡允许标「无法行为化」（1.4）。
+不能把Peirce的信念理论缩减为行为主义：理论信念也会形成推理习惯、期待与判断倾向。外显行为核对只是应用方式之一，不应排除学术或数学信念。
 
 ### 使用纪律
 
-- R 段为解析稿对 §1、2.2 的转述。
-- 须写规则句。
+- R 段依据1877年初刊§III；CP段落号仅作辅助定位。
+- 行为规则是应用工具，也可改为推理规则或判断倾向。
 - 须核行为。
 
 ## 相关 Skills
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-doubt-belief-drive, cangjie-p
 - `cangjie-peirce-fixation-of-belief-inquiry-community`
 
 ## 审计信息
+
+- **2027-01-01初刊核验修订**：统一初刊§III定位，纠正排除学术/数学信念的过窄边界。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
