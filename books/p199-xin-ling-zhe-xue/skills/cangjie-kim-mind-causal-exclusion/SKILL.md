@@ -2,7 +2,7 @@
 name: cangjie-kim-mind-causal-exclusion
 description: 当心理原因与物理原因似乎同时解释同一身体结果时使用；检查物理因果封闭、因果排他和系统性过度决定之间的关系。
 source_book: Jaegwon Kim, Philosophy of Mind (2011)
-source_chapter: Chapter 6, Mental Causation
+source_chapter: Chapter 7, Mental Causation, especially pp.214–220
 source_edition: 3rd edition, Westview Press, 2011
 provenance: author-argument
 tags: [kim, mental-causation, exclusion, overdetermination]
