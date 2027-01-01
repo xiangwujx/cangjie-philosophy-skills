@@ -34,6 +34,14 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 《申命记》16:18–20侧重裁判者和司法环境应遵守的公正原则；17:2–13侧重严重案件的调查、证据门槛和疑难上送。前者没有提供17章那样的详细案件分流程序，故作为程序伦理和裁判者独立性比较，不与主卡混成一套规则。
 
+
+
+### 比较文本：《列王纪上》21:1–16拿伯葡萄园事件中的司法程序滥用
+
+耶洗别以亚哈名义向城中长老和贵族发出命令，安排禁食和公开审理，召来两名匪徒作证，指控拿伯亵渎上帝和王；拿伯被石头打死后，亚哈取得葡萄园。叙事显示，多证人形式、公开集会和地方长老等程序外观，仍可能被权力者利用来制造虚假定罪并夺取财产。
+
+该段补足本卡的**程序被俘获风险审查**：除检查证据数量，还要核查指控发起者、命令来源、证人独立性、被告回应机会、裁判者是否串通，以及裁决后谁获得实际利益。程序形式齐全不能自动证明裁决公正。
+
 ## I — 方法论骨架
 
 **严重指控不能仅凭传闻处理；先查证，再达到文本规定的证据门槛；地方无法裁决的疑难事项，提交具有制度权限的裁判者。**
@@ -49,6 +57,10 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 
 **比较文本：《申命记》16:18–20。** 设立地方裁判者后，文本要求其不扭曲司法、不偏袒、不受贿，并强调追求公义。该段补充裁判者的独立性和反利益干预要求，与17章的调查、证据门槛和疑难上送形成互补。
+
+
+
+**比较文本：《列王纪上》21:1–16。** 拿伯事件展示司法程序可能被权力者操纵：伪造王命、组织公开集会、安排两名虚假证人、利用地方长老定罪，最终使权力者取得被告财产。它提醒审查者，证人数量和公开形式本身不足以证明程序公正。
 
 ## A2 — 触发场景
 
@@ -81,6 +93,17 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 - **防止偏袒与贿赂**：记录礼物、利益输送、外部施压和身份偏见风险，建立申报、回避与独立复核机制。
 - **保护证言完整性**：检查是否因利益或权势而扭曲证人陈述、压低某方证据或改变裁决理由。
 
+
+
+### 防止司法程序被权力俘获的补充检查
+
+- **追查指控发起者**：确认谁提出调查、谁起草命令、谁决定审理方式，核对是否存在直接利益关系。
+- **核验命令与授权**：检查公文、印信、指令和程序启动依据是否真实，是否被冒名、伪造或超越授权。
+- **审查证人独立性**：除人数外，检查证人是否受同一主体指使、是否存在利益交换、共同来源或串供。
+- **保障被告回应**：确认被告获得知悉具体指控、提出证据和回应证言的机会；不得以公开集会替代有效辩护。
+- **检查裁判者是否合谋**：核实地方官员、主持者和证人之间是否存在利益联系或外部胁迫。
+- **追踪裁决后的受益者**：检查财产、职位或其他利益是否立即转移给指控发起者、权力者或其关联方，作为回查程序动机的风险信号。
+
 ## B — 边界
 
 - 本卡依据《申命记》17:2–13提炼古代法律程序结构，不代表现代法律制度的历史起源证明，也不构成法律意见。
@@ -93,6 +116,9 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 - 《申命记》16:18–20提出地方司法公正、反偏袒和反贿赂原则，但没有详细规定现代司法任命、利益冲突披露或审计程序；这些制度化步骤属于现代操作化。
 
+- 《列王纪上》21章是叙事中的司法滥用案例，不是完整的古代诉讼法典；从中提炼的是程序俘获风险信号，不应将故事中的每一细节误作普遍司法规则。
+- 裁决后出现利益转移是需要调查的风险信号，不单凭受益关系即可认定串谋；仍须取得独立证据。
+
 ## 审计信息
 
 - **原文锚点**：WLC，《申命记》17:2–13；比较文本《民数记》35:9–34、《出埃及记》23:1–9。
@@ -104,3 +130,5 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 - **辅助核对**：https://www.blueletterbible.org/wlc/deu/17/8/s_170008
 - **蒸馏日期**：2027-01-02
 - **比较文本**：WLC《申命记》16:18–20 https://www.biblegateway.com/passage/?search=Deuteronomy+16%3A18-20&version=WLC；NET Bible注释 https://classic.net.bible.org/passage.php/passage.php?passage=Deu+16%3A18-20。
+- **比较文本**：WLC《列王纪上》21:1–16 https://www.biblegateway.com/passage/?search=1+Kings+21&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=1Ki+21%3A1-16。
+- **研究辅助**：Stephen C. Russell, “The Hierarchy of Estates in Land and Naboth’s Vineyard,” *Journal for the Study of the Old Testament* 38.4 (2014), 453–469 https://journals.sagepub.com/doi/full/10.1177/0309089214536489；关于司法程序失灵的案例研究 https://scripturecentral.org/archive/books/book-chapter/judicial-proceduresinbiblicaltimes。
