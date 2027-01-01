@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-supervenience-test
 description: |
   当一个「上层」指标（满意度、绩效、幸福感）被拿来考核，却说不清它建立在什么基础上时使用：随附核——查上层差异是否都对应一层底层差异；判据是「一张上下对应表＋一处对应不上的地方」。适用于指标设计、绩效评估、满意度调查、风险评级。不适用于须依统计口径报数的事项（按口径）。英文触发： supervenience test.
 source_book: 金在权《心灵哲学》
-source_chapter: 立论一（随附性）；前言
+provenance: author-concept
+source_chapter: 3rd ed., Introduction, pp.8–14
 tags: [kim, mind, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-philosophy-of-mind-no-neutral-textbook]
+related_skills: [cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-residual-problem, cangjie-kim-philosophy-of-mind-phenomenal-access-consciousness]
 ---
 
 # 随附性检验：没有底下的差异，就没有上面的差异
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述立论一：随附性定义——心理现象随附于物理现象：没有物理差异就没有心理差异；依赖关系的最弱形式（弱于还原，强于无关）（2.2）。
+Kim distinguishes mind-body supervenience from reduction. The core thesis is one-way covariance: objects exactly alike in all physical properties cannot differ in mental properties (“no mental difference without a physical difference”). He distinguishes individual-level, strong and global formulations, and warns that supervenience alone does not settle whether mental properties are reducible. Use the exact formulation required by the argument (3rd ed., Introduction, pp.8–14).
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-p
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
