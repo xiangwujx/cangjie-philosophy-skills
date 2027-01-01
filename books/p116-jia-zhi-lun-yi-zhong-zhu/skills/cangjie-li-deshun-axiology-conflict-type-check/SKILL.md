@@ -1,14 +1,14 @@
 ---
 name: cangjie-li-deshun-axiology-conflict-type-check
 description: |
-  当两类冲突被混着吵（一方说对方不懂事，一方说对方不讲理）时使用：先分类——事实认定不同、标准不同、还是利益不同；三类各有解法，混着吵必无效；判据是「三类判定＋对应解法」。适用于矛盾调解、舆情处置、项目争议、家庭纠纷。不适用于须司法认定的争议（按司法）。英文触发： which kind of conflict is this?
+  当事实认定、评价标准与利益分配被混在一起争论时使用：先分类，再分别核事实、讨论标准或协商利益；判据是「三类判定＋对应处理路径」。适用于矛盾调解、舆情处置、项目争议、家庭纠纷。不适用于须司法认定的争议（按司法）。英文触发： which kind of conflict is this?
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 第十章 价值冲突；2.2 现实启发
+source_chapter: "第三篇第十章《价值冲突与当代文明》；事实/标准/利益三分法为项目分析框架"
 tags: [li-deshun, conflict, cangjie]
 related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie-li-deshun-axiology-standard-vs-criterion, cangjie-li-deshun-axiology-collective-aggregation]
 ---
 
-# 先分清：是标准冲突，还是事实冲突
+# 先分清：事实、标准还是利益冲突
 
 ## R — 原文 / 原著方法论资源
 
@@ -18,9 +18,9 @@ related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie
 
 ## I — 方法论骨架
 
-三种冲突三种解法，混着吵就吵不完。
+事实、标准、利益三类问题需要不同处理路径。此三分法是本Skill的项目分析框架，不作为李德顺原著的固定分类。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿指出第十章新增扩写现实议题，并评其「问题提法上强、制度分析上弱」（2.2；2.3）。
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie
 
 ## E — 可执行步骤
 
-1. 写下冲突经过
-2. 判一：事实认定是否不同
-3. 判二：评价标准是否不同
-4. 判三：利益分配是否受损
-5. 按主类给解法（核事实／谈标准／谈补偿）
-6. 只按主类谈一次
+1. 写下冲突经过与具体争点
+2. 分别检查事实认定是否不同
+3. 检查双方评价标准是否不同
+4. 检查利益、成本或权利分配是否冲突
+5. 标出主冲突与次冲突
+6. 分别安排事实核验、标准论证或利益协商，不用一种方式替代其他方式
 
 **预期产出**：经过、三类判定、主类、解法、一次会谈记录。
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-li-deshun-axiology-evaluation-dispute-protocol, cangjie
 
 ### 使用纪律
 
-- R 段为解析稿对 第十章、2.2 的转述。
+- R段对应原著第十章的价值冲突论述；事实/标准/利益三分法及处置流程是项目级操作化。
 - 须判三类。
 - 须定主类。
 
