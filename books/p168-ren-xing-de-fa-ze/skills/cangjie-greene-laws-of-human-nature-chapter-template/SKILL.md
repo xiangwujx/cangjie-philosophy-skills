@@ -1,20 +1,21 @@
 ---
 name: cangjie-greene-laws-of-human-nature-chapter-template
 description: |
+  当比较本书各章结构时使用。依据作者导言：各章共享“历史故事—观念与策略—积极转化”的宏观结构，但内部小节不同，不能强行套用单一模板。
   当你读一本模板化写成的书，读完记不住各章、只记住故事时使用：模板复原——把每章的「叙事—模式—钥匙—策略」四段拆出来；判据是「四段各一句＋一处偏离」。适用于读书会、课程设计、写作借鉴、书评。不适用于须依原书章节顺序逐段精读的任务（按原序）。英文触发： the chapter template.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 一（模板证据）；全书结构
+source_chapter: "Introduction: the author's description of the recurring chapter architecture; compare Chapters 1, 3, 4 and 6"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: author-structure
 tags: [greene, structure, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-narrative-persuasion-risk, cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-second-language]
 ---
 
-# 十八章一个模板：看他怎么写
+# 识别各章的共同结构与内部差异
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析指出全书模板：以人物命运叙事开场，抽出可重复行为模式，给出「人性之钥」，再落到策略与理想型人格——The Pattern／Keys／Character Signs／Toxic Types（一 模板证据）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+格林在导言中明确说明，每章以历史人物故事展示某种人性力量，提供理解自己和他人的观念与策略，并以把该力量转化为更积极、更有建设性的部分收束。因此可以确认存在共同的宏观结构。但各章的内部小节并不完全相同：第一章包含识别偏见、激化因素和理性策略；第三章包含第二语言、观察与解码；第四章包含模式、性格迹象和有害类型。本卡应识别重复结构与章节差异，不能强行套用单一四段模板。
 
 ## I — 方法论骨架
 
