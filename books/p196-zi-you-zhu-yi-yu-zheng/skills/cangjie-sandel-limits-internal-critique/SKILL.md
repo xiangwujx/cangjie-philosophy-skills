@@ -1,0 +1,32 @@
+---
+name: cangjie-sandel-limits-internal-critique
+description: 当批评一套成熟理论时使用；先重构其最强论证，再追踪其关于主体、权利和正义的前提如何相互依赖，并检验内部张力。
+source_book: Michael J. Sandel, Liberalism and the Limits of Justice (1982; 2nd ed. 1998)
+source_chapter: Introduction; chs. 1–4; Conclusion
+source_edition: 2nd edition, Cambridge University Press, 1998
+provenance: author-method
+tags: [sandel, immanent-critique, reconstruction, political-philosophy]
+---
+# 通过最强重构开展内在批判
+
+## 原著依据
+桑德尔对罗尔斯的批评不是从外部直接否定公平原则，而是认真重构其论证，再追问其主体观、正义优先性和程序观之间的关系，揭示理论内部的前提与张力。
+
+## 执行步骤
+1. 选定需要批评的理论命题。
+2. 先重构对方最有说服力的论证，不以弱版本代替。
+3. 列出论证依赖的主体观、道德前提和规范承诺。
+4. 画出这些承诺之间的依赖关系。
+5. 检查某一承诺是否与理论的其他主张发生张力。
+6. 区分理论自身无法解决的问题与外部立场提出的反对意见。
+7. 提出修正方向，并说明修正是否改变了原理论的核心承诺。
+
+**产出**：最强论证、前提清单、依赖关系、内在张力和修正范围。
+
+## 边界
+- 内在批判不是先假定对方错误再寻找证据。
+- 不把桑德尔对罗尔斯的批评说成对罗尔斯全部理论的推翻。
+- “三联承诺”不是不经文本论证即可套用的固定公式。
+
+## Sources
+- Sandel, *Liberalism and the Limits of Justice*, 2nd ed. (1998), Introduction and chs. 1–4.
