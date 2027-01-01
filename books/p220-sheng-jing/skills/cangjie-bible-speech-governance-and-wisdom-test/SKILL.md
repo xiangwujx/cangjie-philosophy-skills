@@ -3,7 +3,7 @@ name: cangjie-bible-speech-governance-and-wisdom-test
 description: |
   当个人或组织的言语具有权威、传播力或明显外部影响时使用：先评估发言责任，再控制言语造成的扩散性伤害，检查言行是否一致，最后以温柔、和平、怜悯和实际善果检验智慧主张。依据《雅各书》3:1–18；不把本卡简化为压制异议或要求弱势者沉默的工具。
 source_book: 《圣经》
-source_chapter: 《雅各书》3:1–18
+source_chapter: 《雅各书》3:1–18；比较《彼得前书》3:8–17
 tags: [bible, james, speech, teaching, wisdom, accountability]
 related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit, cangjie-bible-staged-community-conflict-resolution]
 ---
@@ -23,6 +23,8 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 希腊文底本：SBLGNT。3:1–12关注教师责任和言语危险；3:13–18转向智慧的行为证据。两部分在文本结构上相连，但不应把所有词语强行解释为单一技术流程。
 
+**比较文本：《彼得前书》3:8–17。** 该段要求共同体成员不以恶报恶、不以辱骂回应辱骂，而以祝福回应；同时要求行善、保持良好良心，并在他人询问内心盼望时，预备好作出说明，且以温柔和敬重的态度回应。它为本卡补充“遭遇敌意时如何回应”的场景：不报复、不欺骗、不放弃善行，也不以攻击性言辞证明自己。该段与《雅各书》3章都强调言语与品格一致，但前者侧重受压处境中的回应，后者侧重言语的影响力、教师责任和智慧品质。
+
 ## I — 方法论骨架
 
 **言语影响越大，发言者责任越重；言语必须接受后果控制和言行一致性检验；智慧主张最终要由温柔、和平、公正和善果来证明。**
@@ -31,7 +33,7 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 ## A1 — 原著中的应用
 
-《雅各书》先提醒教师职位伴随更严格的判断，再用马嚼子、船舵和火种说明言语对整体行动与关系的影响。随后，作者指出祝福与咒诅不应从同一张口并存，并以泉源和果树的比喻检验言语输出是否一致。最后，作者不让智慧停留在知识或身份声明上，而要求其通过良好行为和温柔显明，并以嫉妒争竞与和平、公义的不同结果作对照。
+《雅各书》先提醒教师职位伴随更严格的判断，再用马嚼子、船舵和火种说明言语对整体行动与关系的影响。随后，作者指出祝福与咒诅不应从同一张口并存，并以泉源和果树的比喻检验言语输出是否一致。最后，作者不让智慧停留在知识或身份声明上，而要求其通过良好行为和温柔显明，并以嫉妒争竞与和平、公义的不同结果作对照。《彼得前书》3:8–17则把不报复、持续行善、保持良心清洁和温柔说明信念连接起来，提供面对敌意和质疑时的回应规范。
 
 ## A2 — 触发场景
 
@@ -51,6 +53,8 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 6. **用智慧品质复核表达**：检查内容是否真实清洁、是否促进和平、是否温和且愿意接受合理质疑、是否体现怜悯、公正和真诚。
 7. **以行为而非自称验证智慧**：观察发言者是否愿意纠错、承担影响、修复损害，并在后续行为中持续体现其主张。
 8. **建立纠错与修复机制**：对错误信息及时更正，对不当表达承担责任；若造成具体损害，评估道歉、澄清、停止传播和补救措施。
+9. **面对敌意时不以恶报恶**：先保持事实和良心清洁，不用侮辱、威胁或虚假信息反击；继续做可验证的善行。
+10. **准备温和说明理由**：对方确实询问时，清楚说明自己的信念、依据和行动理由；保持温和与尊重，不以羞辱对方或强迫对方接受作为目标。
 
 **预期产出**：发言责任等级、事实与推断区分记录、传播风险评估、言行一致性检查、纠错记录和修复措施。
 
@@ -68,9 +72,11 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《雅各书》3:1–18。
+- **原文锚点**：SBLGNT，《雅各书》3:1–18；比较《彼得前书》3:8–17。
 - **来源层级**：教师责任、言语意象、言语一致性及智慧品质为文本依据；发言责任等级、传播风险评估、纠错记录和修复机制为本项目当代操作化。
 - **底本入口**：https://www.thekoinebible.com/text/sblgnt/james/03.html
+- **比较文本**：https://www.thekoinebible.com/text/sblgnt/1-peter/03.html
+- **比较注释**：Karen H. Jobes, *1 Peter*, https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/1-Peter-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Karen-H.-Jobes-z-lib.org_.epub_.pdf
 - **辅助核对**：https://adfonteslibrary.org/nt-james
 - **研究辅助**：Andrea L. Robinson, “Exegesis of James 3:1–12,” *Evangelical Review of Theology* 44-4 (2020)；相关智慧文学脉络见 SBL 出版研究材料。
 - **蒸馏日期**：2027-01-02
