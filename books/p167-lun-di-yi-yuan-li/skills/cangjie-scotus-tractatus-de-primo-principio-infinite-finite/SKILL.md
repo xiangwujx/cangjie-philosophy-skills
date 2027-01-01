@@ -7,7 +7,7 @@ source_chapter: "Chapter IV, arguments for the infinity of the first nature"
 source_edition: "Latin critical text; compare Wolter 1966 and Porro 2008"
 provenance: author-argument
 tags: [scotus, infinity, perfection, intellect, will]
-related_skills: [cangjie-scotus-tractatus-de-primo-principio-simplicity, cangjie-scotus-tractatus-de-primo-principio-three-primacies, cangjie-scotus-tractatus-de-primo-principio-natural-reason]
+related_skills: [cangjie-scotus-tractatus-de-primo-principio-simplicity, cangjie-scotus-tractatus-de-primo-principio-three-primacies, cangjie-scotus-tractatus-de-primo-principio-mind-elevated]
 # 区分强度无限与数量无限
 
 ## R — 原著依据
