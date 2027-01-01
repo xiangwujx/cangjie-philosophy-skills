@@ -3,7 +3,7 @@ name: cangjie-jonas-phenomenon-of-life-freedom-ladder
 description: |
   当你要评估一次「放权」「自主」「松绑」会带来什么时使用：阶梯核算——每升一级自由，列出新增的能力与新增的风险（暴露、依赖、责任）；判据是「一级＋两栏核算」。适用于基层放权、企业管理、育儿、技术自治。不适用于须依上级授权范围执行的事项（按授权）。英文触发： each rung costs something.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 0 核心论证；2 概念
+source_chapter: "Third, Fourth, and Seventh Essays"
 tags: [jonas, freedom, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-image-and-theory]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## R — 原文 / 原著方法论资源
 
-自由阶梯：从代谢的自我维持到运动、感觉、图像与概念，自由的每一级提升都伴随更高的暴露性与依赖（0 逻辑重建）。
+本卡把约纳斯关于生命自由逐步展开、同时伴随脆弱性和依赖的论证整理为“自由阶梯”。阶梯是分析性重建；每一级新增能力与风险的两栏核算是项目级操作化，不是作者原文的固定清单。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -50,6 +50,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 - R 段为解析稿对 0、2 的转述。
 - 须一级。
 - 须两栏。
+
+- 本卡中的表格、清单和执行步骤是项目级操作化；作者提供的是哲学论证和概念结构，不应把这些步骤反向归为作者原文程序。
 
 ## 相关 Skills
 
