@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-temporal-distance
 description: |
   当你要评价一件刚发生的事（新政策、新人物、新作品），各方评价差异巨大时使用：时间距离法——区分当下利害带来的判断与隔一段时间后仍成立的部分，先记下暂定结论再定期回看；判据是「一份暂定记录＋一次回看」。适用于政策评估、人物评价、事故复盘、作品评论。不适用于须立即定性的应急处置（按应急）。英文触发： time distance filters.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 时间距离；合规说明 五
+source_chapter: 第二部：时间距离
 tags: [gadamer, time, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-effective-history, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
