@@ -97,8 +97,7 @@
 | 89 | 塞克斯都·恩披里柯《皮浪主义纲要》 | 4 张（重组后） | `books/p067-pi-lang-zhu-yi-gang-yao/` |
 | 90 | 墨子《墨子》 | 4 张（重组后） | `books/p068-mo-zi/` |
 | 91 | 大卫·休谟《人性论》 | 6 张（重组后） | `books/p069-ren-xing-lun/` |
-| 92 | 大卫·休谟《人类理智研究》 | 5 张（重组后） | `books/p070-ren-lei-li-zhi-yan-jiu/` |
-| 93 | 大卫·休谟《道德原则研究》 | 3 张（重组后） | `books/p071-dao-de-yuan-ze-yan-jiu/` |
+| 92 | 大卫·休谟《人类理智研究》 | 5 张（重组后） | `books/p070-ren-lei-li-zhi-yan-jiu/` || 93 | 大卫·休谟《道德原则研究》 | 3 张（重组后） | `books/p071-dao-de-yuan-ze-yan-jiu/` |
 | 94 | 奥卡姆的威廉《逻辑大全》 | 5 张（重组后） | `books/p072-luo-ji-da-quan/` |
 | 95 | 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》（Ordinatio I 与 Reportatio II–IV） | 8 张（已形成的方法范围；全书未结案） | `books/p073-zhen-yan-shu-zhu/` |
 | 96 | 威廉·文德尔班《哲学史》 | 6 张（整合重组；原著核验与应用验收完成，已结案） | `books/p074-zhe-xue-shi-jiao-cheng/` |
@@ -143,7 +142,7 @@
 | 135 | 摩尔、布鲁德《思想的力量》 | 12 张 | `books/p113-si-xiang-de-li-liang/` |
 | 136 | 斋藤幸平《人类世的“资本论”》 | 12 张 | `books/p114-ren-lei-shi-de-zi-ben/` |
 | 137 | 朱熹《四书章句集注》 | 8 张（原12张合并修订；实用性验收完成，已结案） | `books/p115-si-shu-zhang-ju-ji-zhu/` |
-| 138 | 李德顺《价值论：一种主体性的研究》 | 13 张（实用性初审完成；中文原著全文核验待完成） | `books/p116-jia-zhi-lun-yi-zhong-zhu/` |
+| 138 | 李德顺《价值论：一种主体性的研究》 | 15 张（13张原有Skill实用性初审完成；新增2张依据作者其他一手材料蒸馏；中文原著全文核验待完成） | `books/p116-jia-zhi-lun-yi-zhong-zhu/` |
 | 139 | 杰里·福多《心理模块性》 | 12 张 | `books/p117-xin-li-mo-kuai-xing/` |
 | 140 | 杰里·福多《心的语言》 | 9 张（原12张合并修订） | `books/p118-xin-de-yu-yan/` |
 | 141 | 柏拉图《会饮篇》 | 12 张 | `books/p119-hui-yin-pian/` |
@@ -197,8 +196,7 @@
 | 189 | 约翰·邓斯·司各脱《论第一原理》 | 12 张 | `books/p167-lun-di-yi-yuan-li/` |
 | 190 | 罗伯特·格林《人性的法则》 | 13 张 | `books/p168-ren-xing-de-fa-ze/` |
 | 191 | 罗德里克·奇泽姆《知识论》 | 12 张 | `books/p169-zhi-shi-lun-2/` |
-| 192 | 老子《道德经》 | 14 张 | `books/p170-dao-de-jing/` |
-| 193 | 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》 | 12 张 | `books/p171-xian-xiang-xue-de-xin/` |
+| 192 | 老子《道德经》 | 14 张 | `books/p170-dao-de-jing/` || 193 | 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》 | 12 张 | `books/p171-xian-xiang-xue-de-xin/` |
 | 194 | 艾米莉·托马斯《旅行的意义》 | 12 张 | `books/p172-lv-xing-de-yi-yi/` |
 | 195 | 莫里斯·梅洛-庞蒂《可见的与不可见的》 | 13 张 | `books/p173-ke-jian-de-yu-bu-ke-jian/` |
 | 196 | 莫里斯·梅洛-庞蒂《知觉现象学》 | 15 张 | `books/p174-zhi-jue-xian-xiang-xue/` |
@@ -298,7 +296,6 @@
 
 首轮包含 18 个原著 Skill 和 5 个跨书目 Skill。注意该底本为 William Wallace 英译的《哲学全书》逻辑学部分，并非《逻辑科学》两卷本的完整翻译。
 
-
 ### 黑格尔《精神哲学》
 - [书目说明](books/hegel-philosophy-of-mind/README.md)
 - [整体理论框架](books/hegel-philosophy-of-mind/FRAMEWORK.md)
@@ -397,8 +394,7 @@
 
 ### 洛克《教育漫谈》
 - [项目说明](books/locke-some-thoughts-concerning-education/README.md)
-- [整体理论框架](books/locke-some-thoughts-concerning-education/FRAMEWORK.md)
-- [原书结构与版本说明](books/locke-some-thoughts-concerning-education/BOOKS.md)
+- [整体理论框架](books/locke-some-thoughts-concerning-education/FRAMEWORK.md)- [原书结构与版本说明](books/locke-some-thoughts-concerning-education/BOOKS.md)
 - [24 个 Skill 索引：18 个原著 + 6 个跨书目](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
 - [来源与质量审计](books/locke-some-thoughts-concerning-education/audits/source-and-quality-audit.md)
 
