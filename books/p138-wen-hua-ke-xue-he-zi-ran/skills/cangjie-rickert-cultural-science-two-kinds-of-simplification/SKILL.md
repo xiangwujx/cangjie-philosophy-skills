@@ -1,66 +1,51 @@
 ---
 name: cangjie-rickert-cultural-science-two-kinds-of-simplification
 description: |
-  当你要判断一份材料、一门学科、一个报告属于哪一类研究时使用：简化判定——实在无限，概念必然简化；问它把对象「压成普遍规律」还是「挑出个别事件」，两条路各有选取原则；判据是「一处路线判定＋一条选取原则」。适用于课题分类、报告评审、方法选择、学科定位。不适用于须按既定学科目录申报的行政分类（按目录）。英文触发： which simplification?
+  当研究需要从无限复杂的现实中选择研究对象和重要特征时使用：明确科学概念如何简化现实，并说明其选择原则；进一步判断它偏向普遍化还是个别化。判据是“被选择的对象/特征＋概念形成原则＋被排除内容”。适用于研究设计、学科定位和方法评审。英文触发： science simplifies by selecting what is essential.
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
-source_chapter: 一 五层模型 第 2 层；三 六步论证
-tags: [rickert, method, cangjie]
-related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-heterogeneous-continuum]
----
+source_chapter: "Abschnitt VI, pp.30–32"
+tags: [rickert, method, selection, cangjie]
+related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-boundary-not-two-worlds]
 
-# 任何研究都是简化，先看它按哪条路简化
+# 任何研究都会简化，关键是说明选择原则
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-实在是连续的、异质的、无限的 → 概念必然简化 → 简化有两条路（普遍化／个别化）→ 个别化须有选取原则（三 六步论证；一 第 2 层）。
+李凯尔特指出，现实的多样性无法被科学完整复制；认识不是现实的镜像，而是对材料的改造和简化。科学只处理现实的一部分，因此必须有选择原则，以区分重要与不重要。概念形成的方式，决定科学方法的基本性质。作者有意先区分普遍化与个别化两种极端类型，同时承认实际研究中存在中间形态和交叉。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+把研究中的选择显性化：说明选了什么、为什么选，以及因此舍弃了什么。
 
-研究都是剪裁，先看剪法。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把「概念形成的简化」判为本书兼具理论价值的知识论模型（判定说明；一 第 2 层）。
-
-## A2 — 触发场景
-
-把历史报告当规律研究评。
+研究报告包含大量资料，却没有说明为何选择这些材料、指标和案例，也没有交代哪些内容被排除。
 
 ## E — 可执行步骤
 
-1. 写下那份材料
-2. 问：它把对象压成规律，还是挑个别事件
-3. 写它的选取原则（凭什么留这条）
-4. 问：换一条原则会留下什么
-5. 标出被剪掉的部分
-6. 据此判其类型
+1. 明确研究对象和研究问题。
+2. 列出实际纳入的材料、特征和时间范围。
+3. 说明选择原则：是为了形成一般概念/规律，还是为了呈现个别历史过程。
+4. 说明哪些内容因该原则而被视为不重要或被排除。
+5. 检查换用另一种选择原则后，结论会发生什么变化。
+6. 对同时使用两种原则的部分，分别说明各自承担的解释任务。
 
-**预期产出**：材料、路线、原则、替换、剪掉、类型。
+**预期产出**：研究对象、选择内容、选择原则、排除项、替代原则及其影响。
 
-**判停条件**：须按既定学科目录申报的行政分类，按目录填报。
+## B — 边界与使用纪律
 
-## B — 边界
-
-二分非穷尽：解析稿要求说出这套二分在何处失效；故本卡须标注失效处（一 第 5 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 三、一 的转述。
-- 须路线判定。
-- 须写选取原则。
+- 李凯尔特1899年文本使用“无穷多样性”（Mannigfaltigkeit）论述科学不能完整复制现实；“异质连续体”不是本篇可确认的原文术语，故不再作为本卡的直接引文或独立Skill。
+- 普遍化与个别化是用于澄清方法差异的两种极端类型，不是对所有学科的穷尽分类。
+- 本卡的六步检查是项目级操作化，不是作者原文给出的操作清单。
 
 ## 相关 Skills
 
-- `cangjie-rickert-cultural-science-generalizing-idiographic`
-- `cangjie-rickert-cultural-science-value-relevance`
-- `cangjie-rickert-cultural-science-heterogeneous-continuum`
+- `cangjie-rickert-cultural-science-generalizing-idiographic`：辨认两种概念形成方式。
+- `cangjie-rickert-cultural-science-value-relevance`：明确历史研究的价值选择原则。
+- `cangjie-rickert-cultural-science-boundary-not-two-worlds`：理解同一现实的不同方法视角。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：海因里希·李凯尔特《文化科学和自然科学》（解析稿：海因里希·李凯尔特《文化科学和自然科学》.md）
-- **蒸馏日期**：2026-12-23。
+Heinrich Rickert, *Kulturwissenschaft und Naturwissenschaft* (1899), Abschnitt VI, especially pp.30–32. 在线全文PDF见SOURCE-ACCESS.md。
+
+蒸馏日期：2027-01-01。
