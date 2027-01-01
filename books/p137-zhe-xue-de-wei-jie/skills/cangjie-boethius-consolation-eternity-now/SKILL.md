@@ -13,7 +13,7 @@ related_skills: [cangjie-boethius-consolation-foreknowledge-and-freedom, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-卷五的永恒论为阿奎那《神学大全》百余处征引：永恒不是时间的无限延长，而是整体生命的当下完整（卷五；1.3 接受史）。
+Book V Prosa VI给出永恒的定义：对无始无终生命的整体、同时且完满的占有（aeternitas est interminabilis vitae tota simul et perfecta possessio）。它描述神性存在及其认知方式，区别于时间中由过去流向未来的生命。将这一概念转化为人的“整体视角练习”属于项目级应用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-boethius-consolation-foreknowledge-and-freedom, cangjie
 
 ## A1 — 原著中的应用
 
-解析稿在接受的节点上标明阿奎那百余处征引，尤重第五卷的永恒论（1.3）。
+原著依据为Book V Prosa VI；本卡不主张未经逐项核实的后世引用数量。
 
 ## A2 — 触发场景
 
