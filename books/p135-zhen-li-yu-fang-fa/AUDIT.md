@@ -64,3 +64,12 @@
 ## 七、原著定位字段修订
 
 2027-01-01进一步将12张卡的`source_chapter`从原解析稿中的“合规说明”等项目内部标题，改为伽达默尔原著的相关部分或概念位置；无法确定具体章节的条目明确标注为待原著版本核验。项目内部解析稿标题不再冒充原著章节名。Google Books当前提供的是1960年书目记录与有限目录/词项片段，并非可逐页核验的完整文本；本轮未据此声称已取得原著全文。
+
+
+## 八、1960年德文版原始馆藏新线索（2027-01-01）
+
+已找到与目标版本匹配的Internet Archive馆藏记录：*Wahrheit und Methode; Grundzüge einer philosophischen Hermeneutik*，作者Hans-Georg Gadamer，出版日期1960，出版者Tübingen, Mohr，语言German，著录页数xvii, 486 pages。Open Library记录对应同一馆藏标识`wahrheitundmetho0000gada_m7m1`，并显示1960年Mohr德文版可Preview Search / Borrow。
+
+- Open Library书目与预览入口：https://openlibrary.org/books/OL219723M/Wahrheit_und_Methode
+- Internet Archive馆藏记录：https://archive.org/details/wahrheitundmetho0000gada_m7m1
+- Internet Archive标记`Access-restricted-item: true`；页面显示2,834条预览记录，但下载区没有可直接下载的文件。因此目前确认“原版扫描馆藏存在”，尚未取得可供本项目逐页核验和本地保存的完整文件。未借阅、未下载，不将预览片段冒充完整原文。
