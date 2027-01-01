@@ -1,7 +1,7 @@
 ---
 name: cangjie-boethius-consolation-evil-and-providence
 description: |
-  当一件明显不公的事发生后，你要回应「还有没有天理」的质疑时使用：双面分析——区分「表象上谁得利」与「实质上谁受损」（德性、关系、内心秩序），并说明何时可见；判据是「一处双面分析＋一句限定」。适用于舆情回应、群众工作、家风教育、自我调适。不适用于须依司法程序处理的案件（按法定）。英文触发： who is really harmed?
+  当一件明显不公的事发生后，你要讨论波爱修斯关于恶与力量的论证时使用：区分「表象上谁得利」与「文本所说的德性损害」；同时明确这套神学论证不能否认受害者的现实损失，也不能替代司法追责与救济。适用于哲学讨论和文本分析，不用于裁判现实受害者是否“真正受损”。
 source_book: 波爱修斯《哲学的慰藉》
 source_chapter: Book IV, Prose 1–7；相关问题初现于Book I, Prose 4
 tags: [boethius, evil, cangjie]
