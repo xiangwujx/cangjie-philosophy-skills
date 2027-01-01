@@ -1,66 +1,43 @@
 ---
 name: cangjie-thomas-meaning-of-travel-grand-tour
 description: |
-  当有人质疑「出去玩算什么学习」，你需要给出教育机制上的回答时使用：教育机制核——写清这次出行训练了哪几项能力；判据是「三项能力＋一条可观察证据」。适用于研学申报、家长沟通、课程设计、活动评审。不适用于须依课程标准认定学分的事项（按标准）。英文触发： the grand tour as education.
-source_book: 艾米莉·托马斯《旅行的意义》
-source_chapter: 学科定位（壮游制度）
-tags: [thomas, education, cangjie]
-related_skills: [cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-observer-not-tourist]
----
+  当设计研学或教育旅行时，需要说明旅行如何承载学习，同时避免把旅行浪漫化为天然有效的教育时使用。依据第五章关于Grand Tour、性与教育的历史讨论。
+source_book: Emily Thomas, The Meaning of Travel: Philosophers Abroad
+source_chapter: "Chapter 5, Why Did Tourism Start? Sex, Education, and the Grand Tour, p. 68 ff."
+source_edition: "First edition, Oxford University Press, 2020"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [thomas, grand-tour, education, travel-history]
+related_skills: [cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-otherness-core]
+# 壮游：旅行的教育功能及其历史条件
 
-# 壮游：旅行本来就是教育
+## R — 原著依据
+第五章以Grand Tour为主题，讨论旅游兴起、性与教育之间的历史联系。章节标题本身提醒读者：历史上的壮游并非纯粹的课堂教育，也受到阶层、性别和社会习俗影响。作者将旅行教育放回具体历史制度中考察。
 
-## R — 原文 / 原著方法论资源
-
-解析述：壮游即研学的前身——旅行是被证明了的教育机制（学科定位）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-玩也可以是学，得说清学了什么。
+## I — 方法骨架
+设计教育旅行时，既要说明它可能提供哪些课堂难以替代的学习经验，也要检查旅行的教育效果依赖哪些资源、社会条件和参与者资格。
 
 ## A1 — 原著中的应用
-
-解析稿把壮游判为研学的前身（学科定位）。
+Thomas把Grand Tour放在旅游制度形成的历史背景中，考察旅行、教育和社会生活如何交织。不能据此简化为“只要出行就是教育”，更不能把历史上的精英旅行模式直接当作当代研学的普遍标准。
 
 ## A2 — 触发场景
+教育旅行方案只写“增长见识”，却没有明确学习目标、参与者经验和可观察的学习结果。
 
-「出去玩玩而已」——说不清学什么。
+## E — 项目级执行步骤
+1. 明确旅行要解决的学习问题。
+2. 说明现场经验为何不能完全由课堂材料替代。
+3. 为每项学习目标设计可观察的任务。
+4. 检查参与者的年龄、资源、性别、安全和可及性条件。
+5. 设计出行前准备、现场观察和返程反思。
+6. 用学习成果而非出行距离或景点数量评价效果。
 
-## E — 可执行步骤
-
-1. 写下这次出行
-2. 列它能训练的三项能力
-3. 各配一个可观察证据
-4. 写一条评价方式
-5. 向家长或评审讲一次
-6. 记录提问
-
-**预期产出**：出行、三能力、证据、评价、讲、提问。
-
-**判停条件**：须依课程标准认定学分的事项，按标准。
+**预期产出**：学习问题、现场任务、参与条件、安全安排和学习证据。
 
 ## B — 边界
+- 旅行不会自动产生教育效果；必须有学习目标、参与和反思。
+- 历史上的Grand Tour带有特定阶层和性别结构，不可直接复制。
+- 以上教育设计步骤属于现代项目迁移，不是Thomas提出的原著程序。
 
-教育化会压掉乐趣：解析两者并存；故本卡要求配体验（学科定位）。
-
-### 使用纪律
-
-- R 段为解析稿对 学科定位 的转述。
-- 须三项能力。
-- 须一条可观察证据。
-
-## 相关 Skills
-
-- `cangjie-thomas-meaning-of-travel-otherness-core`
-- `cangjie-thomas-meaning-of-travel-travel-philosophy-loop`
-- `cangjie-thomas-meaning-of-travel-observer-not-tourist`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：艾米莉·托马斯《旅行的意义》（解析稿：艾米莉·托马斯《旅行的意义》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Thomas, *The Meaning of Travel: Philosophers Abroad* (2020), Chapter 5, “Why Did Tourism Start? Sex, Education, and the Grand Tour”.
+- OUP official contents: https://api.pageplace.de/preview/DT0400.9780192572318_A39305396/preview-9780192572318_A39305396.pdf
