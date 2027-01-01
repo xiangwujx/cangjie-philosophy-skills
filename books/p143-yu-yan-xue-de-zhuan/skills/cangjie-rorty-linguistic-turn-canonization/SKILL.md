@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-canonization
 description: |
   当一个单位的好经验散在个人手上、来人了才现找、换人就断线时使用：定本化——择要目、编号、写导读、定期修订；判据是「一份定本＋一处再版机制」。适用于经验汇编、制度建设、课程包、案例库。不适用于须按上级要求报送的临时材料（按报送）。英文触发： turn practice into a canon.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.2 教学压力；1.3
+source_chapter: Anthology selection, disciplinary formation and canonization; project-level institutional tool
+provenance: project_level_canon_formation_and_documentation_tool
 tags: [rorty, institution, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-linguistic-turn-second-preface]
 ---
