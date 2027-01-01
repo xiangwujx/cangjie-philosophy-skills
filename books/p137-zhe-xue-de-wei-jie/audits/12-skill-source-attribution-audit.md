@@ -14,9 +14,9 @@ P137现有卡片没有注明中文译者和版次。本轮不臆定中文底本�
 |---|---|---|---|
 | 1 | dose-by-stage | Book I Prosa II、Prosa VI；Books II–V | Book I Prosa II有“暂时忘记自己”的诊断；Book I Prosa VI进一步追问其对人的本性、世界目的和神治理的认识。五卷分阶段安慰流程是项目级结构模型，不是Boethius明示的治疗剂量协议。 |
 | 2 | forgot-who-you-are | Book I Prosa II | 女神在Book I Prosa II说Boethius“暂时忘记自己”（sui paulisper oblitus est）；“三句身份复述”是现代应用，不等同柏拉图完整的anamnesis论证。 |
-| 3 | wheel-of-fortune | Book II Prosa 1–8 | 命运之轮和外在福分无常有直接文本依据；“剩下清单”是项目工具，不得导向放弃权利。 |
+| 3 | wheel-of-fortune | Book II Prosa I–II，尤其Prosa II | 命运之轮和外在福分无常有直接文本依据；“剩下清单”是项目工具，不得导向放弃权利。 |
 | 4 | true-happiness | Book III Prosa 2–12，尤其Prosa 10 | 真幸福与至善论证有直接文本依据；不可把世俗善一概视为毫无价值，亦不可把德性直接转为现代职业目标。 |
-| 5 | false-goods | Book III Prosa 2–8 | 财富、荣誉、权力、名声、快乐等不足以构成完整幸福；可分割、可比较、依赖他人承认是分析维度，不是原文统一列出的三项判准。 |
+| 5 | false-goods | Book III Prosa IV–VIII；Prosa IX总结虚假幸福 | 财富、荣誉、权力、名声、快乐等不足以构成完整幸福；可分割、可比较、依赖他人承认是分析维度，不是原文统一列出的三项判准。 |
 | 6 | evil-and-providence | Book IV Prosa 2–7 | 讨论恶人的无力、善恶与神意；“受苦者可借此锤炼德性”容易合理化苦难，已改为限定神学论证并要求现实救济。 |
 | 7 | providence-vs-fate | Book IV Prosa 6；Book V Prosa 6 | 天意与命运是作者明确区分；“两层各一句”是项目级表达工具，不能变成宿命论或事故因果模型。 |
 | 8 | foreknowledge-and-freedom | Book V Prosa 3–6 | 上帝预知与自由问题是全书核心论证之一；“预知只是观察位置”过于简单，必须补充永恒现在及条件必然性/简单必然性区分。 |
