@@ -3,7 +3,8 @@ name: cangjie-gadamer-truth-and-method-name-not-against-method
 description: |
   当你引用一本立场性著作（反技术、反量化、反指标）时，先弄清它到底反的是什么时使用：书名辨读——它反的是某类方法的越界主张，不是方法本身；判据是「一句辨读＋一处适用边界」。适用于理论引用、方案辩理、改革话语、学术写作。不适用于须依标准方法执行的作业（按标准）。英文触发： not against method as such.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 合规说明 二 书名之辨；八 立场之辨
+source_chapter: Whole book title, Introduction and Parts I–III
+provenance: hegel_textual_critique_of_method_monopoly_plus_project_level_book_title_check
 tags: [gadamer, hermeneutics, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-truth-beyond-method, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-language-as-horizon]
 ---
