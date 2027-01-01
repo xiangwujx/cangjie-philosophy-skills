@@ -546,3 +546,15 @@
 - **与既有卡的区别**：互助资源配置卡处理如何自愿筹集和按缺口分配救济；日常经济保障卡处理及时付薪等预防性规范；本卡关注道德／敬虔主张与经济压迫之间的冲突及其公共检验。三者功能互补，不新增重复卡。
 - **原文与研究核对**：SBLGNT《雅各书》5章 https://www.thekoinebible.com/text/sblgnt/james/05.html；William F. Brosend, *James and Jude: The New Cambridge Bible Commentary*；关于工人被扣留工资与劳动处境的研究 https://verbumetecclesia.org.za/index.php/ve/article/view/691/1047；SBLGNT与词义辅助 https://www.biblestudytools.com/sblg/james/5-4.html。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；先知性公共伦理卡增加劳动报酬与财富权力的具体检验维度。
+
+
+### 《撒母耳记上》8:10–18王权索取成本的交叉核对（2027-01-02）
+
+本轮核对 WLC《撒母耳记上》8:10–18，将其作为 `cangjie-bible-power-restraint-through-law` 的比较文本，不新增独立Skill。
+
+- **文本观察**：撒母耳向要求立王的百姓说明王权可能征用儿女服役、取用田地和葡萄园、征收农产和牲畜，并使百姓承担王室与行政军事体系的劳务和资源成本。段落反复出现“取”的动作，强调权力对社会资源的持续索取。
+- **与《申命记》17章的关系**：《撒母耳记上》8章从被统治者承担的社会成本警示王权攫取；《申命记》17章从统治者自身的资源积累和规范约束限制王权。两者角度互补，不是同一法律条文或统一制度。
+- **方法处理**：不新增Skill；在既有权力约束卡中增加“权力对外部群体的索取审查”，检查是否征用劳动、财产和机会，是否把公共成本不透明地转嫁给弱势群体。
+- **解释边界**：该段语境是对百姓要求“像列国一样的王”的警告；不宜把它概括为对一切公共权力或所有王制的无差别否定。关于“王的权利／做法”文本的历史背景与政治立场，研究中存在讨论。
+- **原文与研究核对**：WLC《撒母耳记上》8章 https://www.biblegateway.com/passage/?search=1+Samuel+8&version=WLC；SBL关于古代以色列王权的研究材料 https://www.sbl-site.org/wp-content/uploads/2024/12/Dietrich_Monarchy.pdf；Jonathan Kaplan, “1 Samuel 8:11–18 as ‘A Mirror for Princes’,” *Journal of Biblical Literature* 131.4 (2012), 625–642；相关注释 https://www.thegospelcoalition.org/commentary/1-samuel/。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；权力约束卡增加对资源攫取和社会成本转嫁的审查维度，并修正原有执行步骤编号缺项。
