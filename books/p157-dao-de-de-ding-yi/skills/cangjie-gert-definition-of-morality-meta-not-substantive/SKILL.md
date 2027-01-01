@@ -1,66 +1,50 @@
 ---
 name: cangjie-gert-definition-of-morality-meta-not-substantive
 description: |
-  当团队为某个价值问题争得不可开交，却从没界定过争论对象的边界时使用：靶子先定——先划定「被讨论的对象是什么」，再谈立场；判据是「一句对象界定＋一条不入此界」。适用于课题立项、政策讨论、课程设计、理论写作。不适用于须就具体行为当场作出处置的现场情境（按现场）。英文触发： define the target before arguing.
-source_book: 约书亚·格特、伯纳德·格特《道德的定义》
-source_chapter: 0 类型判定（元层级）
-tags: [gert, method, cangjie]
-related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-scheme-variants]
----
+  当讨论者把“道德是什么”的定义问题与“什么行为是对的”的实质道德理论混为一谈时使用：先确定定义的对象层级，再进入具体理论争论。判据是“定义对象＋实质理论问题分开”。适用于伦理学研究和课程设计；不把元层级分析当成回避实质问题的借口。
+source_book: Joshua Gert and Bernard Gert, “The Definition of Morality” (Stanford Encyclopedia of Philosophy, Spring 2025)
+source_chapter: "引言；§1"
+provenance: author-structure
+tags: [gert, metaethics, definition, cangjie]
+related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-four-step-screening, cangjie-gert-definition-of-morality-hidden-stance-check]
 
-# 这次不辩对错，先定「辩的是什么」
+# 先界定“道德”这个研究对象，再讨论实质理论
 
-## R — 原文 / 原著方法论资源
+## R — 原文结构依据
 
-条目开篇逐字声明其主题不是道德理论本身，而是「道德的定义」——做的是标定靶子的前件工作（0 类型判定；锚点 段 3）。
+条目开篇明确区分“道德的定义”与某一种实质道德理论。定义问题旨在说明我们在谈论什么、何种系统可称为道德；它本身不直接回答具体行为何以正确、善或正义。条目因此先处理定义对象，再展开描述义与规范义的不同框架。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先确定正在定义的对象和层级，再讨论具体规范内容与理论正当性。
 
-先定靶子，再开枪。
+## A1 — 原文中的结构
 
-## A1 — 原著中的应用
-
-解析稿把元层级定位判为 LY 类型的判定依据（0）。
+2025年版先问道德是否统一到足以定义，再讨论描述性定义、规范性定义、二者关系及规范定义的不同变体。
 
 ## A2 — 触发场景
 
-争了三个月，连争什么都没写下来。
+一场讨论从“什么算道德”直接跳到“哪种行为是对的”，双方没有意识到问题层级已经改变。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下争论题目
-2. 一句话界定被讨论的对象
-3. 写一条明确不在此界内的东西
-4. 把各方主张按此界重排
-5. 看是否有主张落界外
-6. 据此收窄议题
+1. 写出当前争论的问题。
+2. 判断它是在定义“道德”还是提出实质道德理论。
+3. 若是定义问题，说明定义对象及适用层次。
+4. 若是实质理论，说明其规范原则和正当化理由。
+5. 检查是否把定义条件误当成具体行为判断。
+6. 再将两个层次连接起来讨论。
 
-**预期产出**：题目、界定、界外、重排、落外、收窄。
-
-**判停条件**：须就具体行为当场处置的现场情境，按现场。
+**预期产出**：问题层级、定义对象、实质理论主张和两者关系。
 
 ## B — 边界
 
-定靶易被指回避实质：条目明言只是前件工作；故本卡要求定完即回到实质（0）。
+- 元层级区分不能替代实质道德判断。
+- 定义本身可能带有理论承诺，不能假定其完全中立。
+- 本卡提炼的是条目的结构，不意味着作者提供了一套通用争论流程。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 0 节、段 3 的转述。
-- 须一句对象界定。
-- 须一条不入此界。
+Joshua Gert and Bernard Gert, “The Definition of Morality,” *The Stanford Encyclopedia of Philosophy*, Spring 2025 edition, Introduction and §1.
 
-## 相关 Skills
-
-- `cangjie-gert-definition-of-morality-two-senses-split`
-- `cangjie-gert-definition-of-morality-public-system-test`
-- `cangjie-gert-definition-of-morality-scheme-variants`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约书亚·格特、伯纳德·格特《道德的定义》（解析稿：约书亚·格特、伯纳德·格特《道德的定义》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
