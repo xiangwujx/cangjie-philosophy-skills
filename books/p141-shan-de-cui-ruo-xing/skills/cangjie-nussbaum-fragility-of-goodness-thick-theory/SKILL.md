@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-thick-theory
 description: |
   当你用一条抽象原则（最大化效益、遵守规则、跟随直觉）去处理复杂处境，发现处处失灵时使用：厚度检查——补上情境、关系、历史、情感四项；判据是「四项补齐＋一处仍不能覆盖」。适用于政策设计、伦理决策、社工与照护、组织制度。不适用于须依简明规则即时裁决的执法现场（按规则）。英文触发： a thick theory, not thin rules.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 二 递进组织；四 论点与方法
+source_chapter: Project-level synthesis drawing on Part III Ch.9–12; not an author-named method
+provenance: project_level_synthesis_of_contextual_ethical_deliberation
 tags: [nussbaum, method, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nussbaum-fragility-of-goodness-emotion-as-judgement, cangjie-nussbaum-fragility-of-goodness-analogy-limits]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## R — 原文 / 原著方法论资源
 
-厚伦理理论：以具体情境、关系与感知补足抽象规则之不足；解析称之为全书论证的落点（二 递进组织；四 论点与方法）。
+本书对亚里士多德实践推理、非科学 deliberation、活动和关系性善的分析，显示伦理判断不能只靠脱离情境的抽象规则。本卡的“情境、关系、历史、感知”四项厚度检查是项目级综合，不是Nussbaum在本书中命名的固定方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## A1 — 原著中的应用
 
-解析稿把「伦理理论应当多厚」判为全书各章共同的论证目标（一 导语；二）。
+Part III第9—12章讨论行动解释、非科学 deliberation、活动与关系性善。本卡把这些论题整理为政策审查表，属于项目级应用。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-three-voices, cangjie-nu
 
 ## B — 边界
 
-厚度非无限加料：解析稿要求「准确而不武断」；故本卡要求写出仍不能覆盖处（二）。
+补充情境不能无限堆料；必须说明哪些信息会改变判断，哪些只是背景，以及仍有哪些冲突无法消除。
 
 ### 使用纪律
 
