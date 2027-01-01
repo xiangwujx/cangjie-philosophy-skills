@@ -780,3 +780,15 @@
 - **边界**：古代武装防卫不能直接移植为现代安保建议；现代应用须采用合法的安全管理、专业安保、报警和撤离措施。不能为保持进度牺牲人员安全，风险失控时必须停工或撤离。
 - **原文与研究核对**：WLC《尼希米记》4章 https://www.biblegateway.com/passage/?search=Nehemiah+4&version=WLC；NET Bible https://classic.net.bible.org/passage.php?mode=print&passage=Neh+4%3A7-23；《以斯拉记—尼希米记》注释 https://icotb.org/wp-content/uploads/2024/12/Ezra-Nehemiah-and-Esther-by-Ruben-Ratzlaff-and-Paul-T.-Butler.pdf。
 - **结论**：新增1张文本方法卡，P220由32张增至33张，项目级工具仍为4张。
+
+
+### 《民数记》27:1–11、36:1–12个案申诉与规则修订的交叉核对（2027-01-02）
+
+本轮核对 WLC《民数记》27:1–11、36:1–12，将其作为 `cangjie-bible-public-grievance-and-restitution-process` 的比较文本，不新增独立Skill。
+
+- **文本观察**：西罗非哈的五个女儿向摩西、祭司、首领和全会众提出继承申诉，指出父亲没有儿子，家族产业可能因此失去；摩西将案件提交上帝，裁决认可其请求，并形成女儿在无子时继承的普遍规则。36章随后出现支派土地转移的制度顾虑，并补充相应限制。
+- **方法补充**：个案申诉可以揭示现行规则遗漏；决策者应明确处理个案并判断是否需形成一般规则；规则发布后还要检查二阶影响，必要时补充修订。
+- **与《尼希米记》5章的区别**：尼希米记处理已经发生的群体性经济损害，重点是停止不当索取和恢复资源；民数记处理继承规则本身对某类成员的遗漏，重点是个案裁决推动规则补充。两者互补，不另建卡。
+- **边界**：36章的支派土地与婚姻限制属于古代制度，不移植为现代婚姻或财产权规则。27章与36章的法律叙事关系、编纂层次及其历史背景存在学术讨论，不把它简化为现代立法听证。
+- **原文与研究核对**：WLC／Sefaria《民数记》27:1–11 https://www.sefaria.org/Numbers.27.1-11?lang=bi；《民数记》36:1–12 https://www.sefaria.org/Numbers.36.1-12?lang=bi；Eryl W. Davies, *Numbers*相关注释 https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century_bible_commentary_davies.pdf；《民数记》法律叙事研究 https://www.degruyterbrill.com/document/doi/10.1515/9783110707014-004/html。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；群体申诉与补偿卡补入个案推动规则修订及二阶后果复核。
