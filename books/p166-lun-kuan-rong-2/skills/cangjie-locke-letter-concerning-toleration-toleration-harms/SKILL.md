@@ -8,7 +8,7 @@ source_edition: "1689 Latin original; compare Popple's English translation"
 provenance: author-argument
 tags: [locke, mutual-toleration, civil-rights, public-peace]
 related_skills: [cangjie-locke-letter-concerning-toleration-two-societies, cangjie-locke-letter-concerning-toleration-voluntary-church, cangjie-locke-letter-concerning-toleration-toleration-limits]
-# 互相宽容与公民平等：按行为而非宗教身份适用法律
+# 宗教差异与民事伤害分开处理
 
 ## R — 原著依据
 洛克主张，私人不得因他人属于不同教会或宗教而损害其公民享有；教会之间也不应互相拥有管辖权。生命、身体、住宅、财产和其他公民权利应得到平等保护。宗教集会若发生煽动、暴力或其他破坏公共和平的行为，应像在市场或其他公共场所发生的同类行为一样依法处理，不能因宗教身份而另设标准。
