@@ -2,6 +2,7 @@
 
 - 原著：Jerry A. Fodor, *The Language of Thought* (1975)
 - 当前卡片：9张（原12张合并修订）
+- RIA++结构：9/9均含R、I、A1、A2、E、B六段
 - 原著来源与访问记录：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 来源归属审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
 
