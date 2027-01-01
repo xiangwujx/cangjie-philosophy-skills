@@ -18,11 +18,12 @@
 | 5 | `cangjie-sandel-limits-obligations-beyond-contract` | 检查契约之外的责任来源 | 当义务被认为只来自自愿承诺时，检查共同历史、身份和构成性关系。 |
 | 6 | `cangjie-sandel-limits-author-positioning` | 核对作者自我定位，不用标签替代论证 | 当桑德尔被简单归为社群主义者时，区分作者自述、评论标签和版本时间。 |
 | 7 | `cangjie-sandel-limits-second-edition-response` | 分开第一版批评与第二版回应 | 当引用本书时，区分1982年原著与1998年新增的序言和回应章节。 |
-| 8 | `cangjie-sandel-limits-source-control` | 固定版次并区分原著与后续解释 | 引用时区分第一版、第二版、作者后续说明和评论者解释。 |\n| 9 | `cangjie-sandel-limits-desert-distribution` | 审查分配正义中的应得与共同资产 | 项目级工具，依据第二章；分析财产占有、应得理由、社会合作和共同资产。 |
+| 8 | `cangjie-sandel-limits-source-control` | 固定版次并区分原著与后续解释 | 引用时区分第一版、第二版、作者后续说明和评论者解释。 |
+| 9 | `cangjie-sandel-limits-desert-distribution` | 审查分配正义中的应得与共同资产 | 项目级工具，依据第二章；分析财产占有、应得理由、社会合作和共同资产。 |
 
 ## 跨书目关联
 - P130 John Rawls, *Political Liberalism*（1993）：作为第二版新增回应章的直接对话对象。比较时使用罗尔斯1993年初版的理论阶段，不将1996年修订和2005年增补倒投至1993年。
-- P195 Sandel, *Justice: What's the Right Thing to Do?*（2009）：可用于比较桑德尔后续公共哲学与案例教学，但不得反向替代本书1982／1998年的论证。\n- P130 Rawls, *Political Liberalism*（1993）：作为1998年新增回应章的对话对象；第二章分配正义分析另须回到《正义论》阶段，避免把两个罗尔斯理论阶段混为一谈。
+- P195 Sandel, *Justice: What's the Right Thing to Do?*（2009）：可用于比较桑德尔后续公共哲学与案例教学，但不得反向替代本书1982／1998年的论证。
 
 ## 来源分层
 - 作者理论／方法资源：前5项。
