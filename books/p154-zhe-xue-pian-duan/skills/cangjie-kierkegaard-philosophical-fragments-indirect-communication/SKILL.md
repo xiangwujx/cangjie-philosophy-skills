@@ -1,66 +1,46 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-indirect-communication
 description: |
-  当你直接讲道理、下结论，对方越听越抗拒时使用：间接沟通——设计情境与提问，让对方自己走到那个判断；判据是「一次情境设计＋一句对方自述的结论」。适用于思想工作、家庭教育、党校教学、说服与谈判。不适用于须依职权明确下达指令的工作部署（按指令）。英文触发： communicate indirectly.
-source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 一 1.3；全书体裁
-tags: [kierkegaard, dialogue, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-offense-of-paradox, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-second-hand-follower]
----
+  当直接给出结论会遮蔽论证前提时使用：通过问题、假设和反例，让读者自己检查推理，而不是诱导其接受预设答案。判据是“推理过程可见＋读者可拒绝”。适用于讨论和教学设计；不得用于隐瞒事实或操纵对象。
+source_book: P154项目级沟通工具（受《哲学片段》的假名对话与思想实验启发）
+source_chapter: "项目级工具；参考序言及第一至五章的对话形式"
+provenance: project-tool
+tags: [kierkegaard, communication, project-tool, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-pseudonym-device, cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
 
-# 不直接讲，让他自己爬到崖边
+# 用问题与思想实验呈现论证，不替读者作判断
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析指出写作策略：作者不直接布道，而让读者亲自爬到理性的悬崖、自己看见信仰的悖论——此即「间接沟通」（一 1.3）。
+《哲学片段》以假名作者、对话和假设性思想实验展开论证。将这种文本形式迁移为教学或讨论设计，是项目级工具；本书没有给出“设计三个引导问题、让对方自己得出预定结论”的通用沟通流程。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+展示前提、推理和困难，让读者自行判断；不把间接表达变成暗中操纵。
 
-你说一百遍，不如让他自己说一遍。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把「间接沟通」判为假名策略的实质（一 1.3）。
+第一章并列苏格拉底式回忆说与另一种假设，让读者看到两种学习模式各自的前提及后果。
 
 ## A2 — 触发场景
 
-开会就是把结论念一遍。
+讨论者只宣布结论，听众无法检查结论是如何得出的。
 
 ## E — 可执行步骤
 
-1. 写下你要对方接受的判断
-2. 设计三个引导性提问
-3. 设计一个可体验的小情境
-4. 实施并少下结论
-5. 记录对方自己说出的判断
-6. 比较与直接讲的效果
+1. 写出需要讨论的问题，而非预设对方必须接受的答案。
+2. 明确列出两种可能的前提。
+3. 分别推演它们会产生什么结果。
+4. 提出最强反例或困难。
+5. 邀请参与者指出推理中不成立的环节。
+6. 允许对方得出不同结论，并记录分歧。
 
-**预期产出**：判断、三问、情境、实施、自述、比较。
-
-**判停条件**：须依职权明确下达指令的工作部署，按指令。
+**预期产出**：问题、前提、两条推理链、反例和真实分歧。
 
 ## B — 边界
 
-间接法慢且有操纵风险：解析只述作者策略；故本卡要求不隐瞒关键事实（一 1.3）。
+- 间接表达不等于不透明表达；关键事实和利益关系不得隐瞒。
+- 不得设计问题诱导对象接受操作者预设结论。
+- 本卡是项目级教学/沟通迁移，不归属为克尔凯郭尔在本书中明示的通用方法。
 
-### 使用纪律
-
-- R 段为解析稿对 一、体裁 的转述。
-- 须一次情境设计。
-- 须一句对方自述的结论。
-
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-offense-of-paradox`
-- `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth`
-- `cangjie-kierkegaard-philosophical-fragments-second-hand-follower`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
