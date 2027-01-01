@@ -18,15 +18,15 @@ Charles Taylor, *Sources of the Self: The Making of the Modern Identity*, Harvar
 |---|---|---|---|
 | 1 | inescapable-framework | ch.1, pp.3–24 | **部分直接核验**：第一章预览明确把现代身份与善/道德背景联系起来，并论证强评价框架对人类行动者不可或缺。需避免把“不可逃避”误写成个人永远不能修订任何具体框架。 |
 | 2 | strong-evaluation-map | ch.1, pp.3–24 | **部分直接核验**：第一章预览明确将strong evaluation界定为独立于个人欲望、倾向和选择的高低、好坏等标准。具体词汇表与训练步骤仍是项目级工具。 |
-| 3 | identity-as-orientation | ch.2, “The Self in Moral Space”, pp.25–52 | **目录已确认，正文未完整取得**：二手书评引用p.27的身份定义，但不能替代本书原文。需核验“身份即道德空间定向”的完整上下文。 |
+| 3 | identity-as-orientation | ch.2, pp.27–30 | **学术定位较明确**：身份与道德空间定向有具体页码引证；已修订过度诊断，原文待直接核验。 |
 | 4 | three-sources-genealogy | 序言及Part II–IV | **学术定位较明确**：Taylor在序言中明确提出三条现代身份主线；其非穷尽性及章节间关系仍需原著直接核验。 |
 | 5 | inwardness-lineage | Part II, chs.7–9, pp.127–176 | **学术定位较明确**：奥古斯丁、笛卡尔、洛克的内在性变化有学术研究支持；需直接核对作者对三者差异的具体论证。 |
 | 6 | ordinary-life-affirmation | Part III, chs.13–17, pp.209–302 | **学术定位较明确**：日常生活肯定的范围涉及劳动、婚姻和家庭，关键论述引证p.211及pp.212–213；原文待直接核验。 |
 | 7 | expressivism-voice | Part IV, chs.20–21, pp.355–390 | **学术定位较明确**：自然作为来源及表现主义转向有章节和页码引证；需直接核验赫尔德及浪漫主义部分。 |
-| 8 | disenchantment-loss | ch.18 “Fractured Horizons”, pp.305–320；ch.25 “The Conflicts of Modernity”, pp.495–521 | **章节位置确认，方法未核验**：需核验“失落/断裂”的归因是否来自Taylor原文，还是项目自行建立的四项根源清单。 |
-| 9 | dialogical-self | 候选ch.2–3及相关语言/主体论述 | **待核**：需确认本书是否足以支持当前卡片的“对话性自我”操作法，或是否混入Taylor后期“Politics of Recognition”及其他作者的对话自我理论。 |
-| 10 | narrative-identity | 候选ch.2及全书历史叙事结构 | **待核**：需区分Taylor对身份的历史性/时间性论述与MacIntyre式叙事统一理论，避免将后者直接归于Taylor。 |
-| 11 | recognition-struggle | 需核对本书与Taylor 1992年“The Politics of Recognition” | **跨文本风险较高**：若卡片包含“承认斗争、误认伤害、身份政治”等完整政治理论，须检查是否实际来自1992年后期论文，而非1989年本书。 |
+| 8 | disenchantment-loss | 项目综合工具；参考Part I背景图景及Part V现代性冲突 | **作者方法归属不成立**：四类背景资源和修复流程是项目工具，不能归于Taylor原著；作者理论关联仍待核验。 |
+| 9 | dialogical-self | ch.2, pp.35–39 | **学术定位较明确**：“webs of interlocution”被研究者定位于p.36；已修正章节与方法边界，原文待直接核验。 |
+| 10 | narrative-identity | ch.2, 约pp.47–51 | **学术定位较明确**：身份的时间性与叙事有具体页码引证；已修订线性叙事过度简化，原文待直接核验。 |
+| 11 | recognition-struggle | Taylor 1992年《The Politics of Recognition》 | **已隔离**：暂停作为P128 Skill调用；其政治承认框架待在独立来源项目中重新蒸馏。 |
 | 12 | diagnose-not-restore | 全书结论，尤其Part V/Conclusion | **书籍介绍支持基本方向**：Taylor明确为现代秩序辩护，反对将现代主体性简单归为虚无；“诊断而非恢复”是项目级总结，仍需结论正文确认边界。 |
 
 ## 三、当前可确认的原著基础
