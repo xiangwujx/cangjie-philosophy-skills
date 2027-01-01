@@ -4,11 +4,10 @@ description: |
   当商品交换、计量和可计算逻辑从经济领域扩展到劳动、教育、治理或文化时使用：追踪商品形式从局部现象变成普遍社会结构的过程，辨认它改变了哪些关系和人的活动；判据是“扩展路径＋质变条件＋具体后果”。适用于绩效、排名、平台化和公共服务评价分析。不适用于把所有量化或计价行为都等同于商品化。英文触发： when does the commodity form become a social structure?
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
 source_chapter: "《物化与无产阶级意识》第一节“The Phenomenon of Reification”"
-tags: [lukacs, commodity, cangjie]
-related_skills: [cangjie-lukacs-history-class-consciousness-reification-diagnosis, cangjie-lukacs-history-class-consciousness-quantity-to-quality, cangjie-lukacs-history-class-consciousness-totality-method]
----
+tags: [lukacs, commodity-form, dialectics, cangjie]
+related_skills: [cangjie-lukacs-history-class-consciousness-reification-diagnosis, cangjie-lukacs-history-class-consciousness-totality-method]
 
-# 交换的逻辑，会悄悄爬进别的地方
+# 追踪商品形式如何从局部交换变成社会结构
 
 ## R — 作者的理论依据
 
@@ -42,14 +41,11 @@ related_skills: [cangjie-lukacs-history-class-consciousness-reification-diagnosi
 
 ## 相关 Skills
 
-- `cangjie-lukacs-history-class-consciousness-reification-diagnosis`
-- `cangjie-lukacs-history-class-consciousness-quantity-to-quality`
-- `cangjie-lukacs-history-class-consciousness-totality-method`
+- `cangjie-lukacs-history-class-consciousness-reification-diagnosis`：分析商品形式造成的物化结果。
+- `cangjie-lukacs-history-class-consciousness-totality-method`：判断局部变化是否重组了整体关系。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
-- **蒸馏日期**：2026-12-23。
+Georg Lukács, “Reification and the Consciousness of the Proletariat,” Part I, “The Phenomenon of Reification,” in *History and Class Consciousness*, trans. Rodney Livingstone. 在线章节文本见 CUNY Manifold 项目。
+
+蒸馏日期：2027-01-01。
