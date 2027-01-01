@@ -1,19 +1,41 @@
-# 索伦·克尔凯郭尔《哲学片段》 · Skill 索引
+# 索伦·克尔凯郭尔《哲学片段》· Skill 索引
 
-- 源稿：`索伦·克尔凯郭尔《哲学片段》SY.md`
+- 原著：*Philosophiske Smuler eller En Smule Philosophi*（1844）
+- 假名作者：Johannes Climacus；出版者：S. Kierkegaard
+- 底本：丹麦皇家图书馆文本门户，*Søren Kierkegaards Skrifter*, Bd. 4（1997），丹麦文全文，public domain/CC0
 - 卡片数：12
+- 来源分类：10项作者概念/文本结构资源＋2项项目级工具
 
-| # | Skill | 名称 | 何时用 |
+## 作者概念与文本结构资源（10项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth` | 两种真理：回忆出来，还是被给予 | 当你比较两种学习或认知路径（自己悟出来的 vs 被外部告知并接受的）时使用：模式对照——先问真理是「本来就在我里面」还是 |
-| 2 | `cangjie-kierkegaard-philosophical-fragments-the-moment` | 「瞬间」：改变不是渐进的 | 当一次培训、一次谈话、一次整顿被期待「慢慢就好了」，你也相信渐变时使用：瞬间核查——查是否真有那个「前后不同」的转折点； |
-| 3 | `cangjie-kierkegaard-philosophical-fragments-paradox-as-passion` | 悖论不是障碍，是激情的源头 | 当遇到一个越想越绕、无法用道理讲通的问题（生死、信仰、爱与忠诚），你想绕开时使用：悖论定位——承认它不可解，同时看它能推 |
-| 4 | `cangjie-kierkegaard-philosophical-fragments-offense-of-paradox` | 被冒犯，也是一种回应 | 当有人对一项要求（信仰、牺牲、承诺）反应激烈、愤怒或嘲讽，你以为「他完全不接受」时使用：冒犯读法——把激烈反应看作被触及 |
-| 5 | `cangjie-kierkegaard-philosophical-fragments-leap-not-inference` | 有些结论靠跃，不靠推 | 当你反复要求「拿出完整的论证」才肯行动，结果迟迟不动时使用：跃与推分界——分清哪部分可推、哪部分只能跃，并承担跃的后果； |
-| 6 | `cangjie-kierkegaard-philosophical-fragments-contemporaneity` | 「同时」：跟当事人站在同一刻 | 当你研究历史人物、先进典型或过往事件，只站在后人位置评价，抓不住当时的处境时使用：同时性还原——还原当事人当时知道什么、 |
-| 7 | `cangjie-kierkegaard-philosophical-fragments-second-hand-follower` | 二手信徒：靠转述得来的信念 | 当你（或团队）的信念全靠听报告、读总结得来，从未亲自接触过现场时使用：一手核查——查这条信念有没有一次直接经验支撑；判据 |
-| 8 | `cangjie-kierkegaard-philosophical-fragments-indirect-communication` | 不直接讲，让他自己爬到崖边 | 当你直接讲道理、下结论，对方越听越抗拒时使用：间接沟通——设计情境与提问，让对方自己走到那个判断；判据是「一次情境设计＋ |
-| 9 | `cangjie-kierkegaard-philosophical-fragments-three-questions-preface` | 绪言三问：这份知识与我何干 | 当你读完一本书、开完一次会，说不出「这对我有什么用」时使用：三问收束——它说什么、能否知道、与我何干；判据是「三问各一句 |
-| 10 | `cangjie-kierkegaard-philosophical-fragments-against-system` | 「片段」形式，就是对体系的抗议 | 当你面对一份求全求大的方案（体系、规划、总纲），实际推进不动时使用：片段化——先做能落地的一小块，允许不完整；判据是「一 |
-| 11 | `cangjie-kierkegaard-philosophical-fragments-teacher-as-giver` | 教师不是帮手，是给予者（且须被改造） | 当你把教育、帮扶理解为「我提供条件，你自己成长」，忽视了给予者自身也要变时使用：给予者核账——查这次帮助中你自己要改什么 |
-| 12 | `cangjie-kierkegaard-philosophical-fragments-pseudonym-device` | 署假名：把立场交给读者自己判断 | 当你写材料时需要表达一个可能有争议的判断，又不想以权威身份压人时使用：视角分离——以某一立场的人称写推演，让读者自己判断 |
+| 1 | `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth` | 苏格拉底式回忆与基督教假设：真理如何被学习 | 第一章 |
+| 2 | `cangjie-kierkegaard-philosophical-fragments-the-moment` | 瞬间：永恒与历史相遇的决定性时刻 | 第一章 |
+| 3 | `cangjie-kierkegaard-philosophical-fragments-teacher-as-giver` | 教师作为给予者：真理与理解条件从何而来 | 第一、二章 |
+| 4 | `cangjie-kierkegaard-philosophical-fragments-paradox-as-passion` | 悖论是思想的激情 | 第三章 |
+| 5 | `cangjie-kierkegaard-philosophical-fragments-offense-of-paradox` | 冒犯：理智面对绝对悖论的一种可能回应 | 第三章 |
+| 6 | `cangjie-kierkegaard-philosophical-fragments-leap-not-inference` | 存在不能由证明过程制造 | 第三章 |
+| 7 | `cangjie-kierkegaard-philosophical-fragments-contemporaneity` | 同时性：历史上的同时，不等于信仰中的同时 | 第四章 |
+| 8 | `cangjie-kierkegaard-philosophical-fragments-second-hand-follower` | 没有“二手门徒”：时间距离不构成信仰等级 | 第五章 |
+| 9 | `cangjie-kierkegaard-philosophical-fragments-pseudonym-device` | 假名作者与出版责任分层 | 题名页、序言 |
+| 10 | `cangjie-kierkegaard-philosophical-fragments-three-questions-preface` | 题名页三问：历史起点能否关涉永恒幸福 | 题名页、第一章 |
+
+## 项目级研究工具（2项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 11 | `cangjie-kierkegaard-philosophical-fragments-against-system` | 片段写作：完成局部，同时标明未决问题 | 项目拆分与局部论证 |
+| 12 | `cangjie-kierkegaard-philosophical-fragments-indirect-communication` | 用问题与思想实验呈现论证，不替读者作判断 | 教学/讨论设计迁移 |
+
+## 使用纪律
+
+1. 全书以Johannes Climacus为假名作者，S. Kierkegaard为出版者；引用时区分假名叙述者与历史作者。
+2. 第一章两种学习模式是苏格拉底式回忆与基督教假设，不是自主学习/外部灌输的普通教育学二分。
+3. “瞬间”“同时性”“二手门徒”均处于基督教神学论证中，不可随意泛化为行为改变、历史研究或一手经验规则。
+4. “跳跃”卡限定于第三章关于存在证明的论证，不作通俗化人生决策方法。
+5. “题名页三问”必须保留原著的历史起点、超历史意义和永恒幸福问题。
+6. 两项项目工具不署名为克尔凯郭尔原著方法。
+
+- 原著版本与文本定位：SOURCE-ACCESS.md
+- 来源归属与实用验收：SOURCE-AUDIT.md
