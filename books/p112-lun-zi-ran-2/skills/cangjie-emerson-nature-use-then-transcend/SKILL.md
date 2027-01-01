@@ -1,7 +1,7 @@
 ---
 name: cangjie-emerson-nature-use-then-transcend
 description: |
-  评价自然资源、空间或文化对象时，避免只按即时经济用途判断：先识别物质供给和实际效用，再检查审美、象征、教育和精神意义。适用于生态规划、文旅、遗产保护和公共决策；不替代必要的成本核算。
+  评价自然资源、空间或文化对象时，避免只按即时经济用途判断：从物质供给和实际效用出发，同时辨认审美、象征、教育和精神维度。适用于生态规划、文旅、遗产保护和公共决策；不替代必要的成本核算。
 source_book: Ralph Waldo Emerson, Nature
 source_chapter: Chapter II Commodity, p.15；Chapter V Discipline, pp.46–58
 provenance: author_framework_plus_project_transfer
@@ -9,17 +9,17 @@ tags: [emerson, value, nature, project_transfer, cangjie]
 related_skills: [cangjie-emerson-nature-beauty-three, cangjie-emerson-nature-natural-symbolic-correspondence, cangjie-emerson-nature-train-by-field]
 ---
 
-# 先识别自然的物用，再看它的其他价值
+# 物质用途只是自然价值的一层
 
 ## R — 原著论证依据与项目级操作化
 
-**原著论证依据**：Chapter II把自然对人的物质供给称为Commodity，并指出这是一种暂时、媒介性的利益，虽低却有其完整价值。全书随后把自然的用途展开为Commodity、Beauty、Language和Discipline四类；Chapter V进一步说明，自然事物并不耗尽于最初用途，一个目的完成后还可能成为更高目的的手段（1836年第一版，p.15；pp.46–58）。
+**原著论证依据**：Chapter II把自然对人的物质供给称为Commodity，并指出这是一种暂时、媒介性的利益，虽低却有其完整价值。全书随后把自然的用途展开为Commodity、Beauty、Language和Discipline四类；Chapter II进一步说明，物质供给具有媒介性，人的生存需要指向更远的目的；Emerson以“人进食并非只为进食，而是为了工作”说明物用服务于更高目的（1836年第一版，pp.15–18）。Chapter V则把自然的教育和纪律作用展开为另一种价值维度（pp.46–58）。
 
 **项目级操作化**：将物用与审美、象征、教育等价值并列成评估清单，是本项目的决策工具。Emerson没有提出“两级权重表”或“底座保留、上层开发”的固定决策规则。
 
 ## I — 方法论骨架
 
-自然的物质效用真实且必要，但它只是自然与人关系中的一个维度；评价时还要看自然如何塑造感知、思想、道德和精神生活。
+自然的物质效用真实且必要，但并不穷尽自然与人的关系；还须考察自然如何塑造感知、思想、道德和精神生活。
 
 ## A1 — 原著应用
 
@@ -49,6 +49,6 @@ Emerson先讨论自然提供食物、材料、能源和交通等物质帮助，�
 
 ## 审计信息
 
-- 原著：Emerson, *Nature*, ch.II, p.15; ch.V, pp.46–58, 1836。
+- 原著：Emerson, *Nature*, ch.II, pp.15–18; ch.V, pp.46–58, 1836。
 - 第一版全文：https://en.wikisource.org/wiki/Nature_(1836)
 - 修订日期：2026-12-31。
