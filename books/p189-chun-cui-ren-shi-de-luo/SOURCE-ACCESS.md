@@ -14,6 +14,8 @@ Hermann Cohen, *Logik der reinen Erkenntnis*, Berlin: Bruno Cassirer, 1902, *Sys
 
 ## 1914年第二版（作者生前修订本）
 
+- Wikimedia Commons直接扫描PDF（来自韩国国家图书馆，公有领域标记）：https://upload.wikimedia.org/wikipedia/commons/c/c7/CNTS-00124185706_Logik_der_reinen_Erkenntnis.pdf
+
 - Google Books全文浏览页（612页，标注1914年）：https://books.google.com/books/about/Logik_der_reinen_Erkenntnis.html?hl=en&id=kH-uAAAAIAAJ&output=html_text
 - Wikimedia Commons扫描件说明页（647页，约153 MB）：https://commons.wikimedia.org/wiki/File:CNTS-00124185706_Logik_der_reinen_Erkenntnis.pdf
 - National Library of Korea馆藏信息：https://www.dlibrary.go.kr/content/viewDetail.do?master_bib_no=27809905
