@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 # 版本未定时，话怎么说才不失真
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本项目现已确认：1935年《哲学研究》第235–237号初刊；1963年《田辺元全集》第6卷；2010年岩波文库选集本pp.187–333；Project Archive以2010年版为底本的数字转录。引用必须标明所用版本，不能混用初刊、全集和选集页码。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 版本不明，就别摘金句。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡是项目级版本管理工具；当前版本已可确认，仍须区分底本、初刊、全集与网页行号。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-ACCESS.md、SOURCE-AUDIT.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
