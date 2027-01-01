@@ -1,28 +1,28 @@
 ---
 name: cangjie-plato-crito-consistency-with-own-life
 description: |
-  当你要做一个会推翻自己长期主张的决定时使用：做自洽检验——列出你公开说过、做过、教过人的三条，看新决定是否与之相悖；相悖则须改口或改决定；判据是「三条旧主张＋一处处理」。适用于职业转向、公开表态、带教他人、危机抉择。不适用于人身安全受威胁的情形（按安全）。英文触发： does this contradict your own life?
+  当处境变化使你想放弃此前认可的原则时使用：回到支撑原则的论证，检查是否出现了更好的理由；不能只因压力、损失或恐惧就推翻，也不能为维护面子拒绝修正。判据是「原论证＋新证据/反论证＋决定」。适用于职业转向、公开表态、带教他人、危机抉择。不适用于人身安全受威胁的情形（按安全）。英文触发： does this contradict your own life?
 source_book: 柏拉图《克力同篇》
 source_chapter: 一 Survey 苏格拉底的转折；一 Question 问题一
 tags: [plato, integrity, cangjie]
 related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-crito-voice-internalized, cangjie-plato-crito-two-dialogues-tension]
 ---
 
-# 别为了活下去，推翻自己一辈子的话
+# 让决定接受最好的论证检验
 
 ## R — 原文 / 原著方法论资源
 
-苏格拉底不逃，是怕违背自己一生的主张——第一提问即问：是怕违反法律，还是怕违背自己一生的主张（一 Question 问题一；一 Survey 转折）。
+苏格拉底说自己一贯只服从经审议后显得最好的论证；当前遭遇不应自动推翻此前认可的理由（46b–46d）。随后他重新检查：是否应重视多数意见、是否应优先考虑活着、以及逃走是否正义（46e–49e）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-别人怎么看是一回事，自己怎么交代是另一回事。
+判断的一致性来自对最佳理由的持续服从，不来自机械维护过去说过的话。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把这一问列为首问，并把它与「先看正当与否」的转折并置（一 Question；一 Survey）。
+46b–48c显示苏格拉底以最佳论证为判断标准，并将善好地生活与正义置于单纯生存、名誉和资源之前。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## E — 可执行步骤
 
-1. 写下新决定
-2. 列三条你公开讲过的主张
-3. 逐条比对是否相悖
-4. 相悖处：写清为何例外（理由要能公开）
-5. 不能公开：改决定
-6. 把理由记下来
+1. 写下当前决定及其现实压力
+2. 列出此前认可的核心论证，而不只列公开口号
+3. 检查这些理由在当前情境中是否仍成立
+4. 列出新证据和可能推翻旧判断的更好论证
+5. 若无更好理由，不因恐惧或舆论轻易放弃；若有，则允许修正
+6. 记录决定依据与仍存的不确定性
 
 **预期产出**：决定、三条旧主张、比对、例外理由、处理、记录。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 
 ## B — 边界
 
-自洽不是顽固：解析稿未主张永不改口；故本卡要求给可公开的理由（一 层5）。
+苏格拉底要求服从最好的logos，而不是永远维护旧观点。自洽是对理由负责；出现更好的论证时应允许修正（46b–48c）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-crito-justice-before-feasibility, cangjie-plato-c
 - `cangjie-plato-crito-two-dialogues-tension`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据46b–49e，将“维护过去公开主张”修正为“持续服从最佳论证并复核先前承诺”。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
