@@ -966,11 +966,11 @@ Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Repo
 
 q.4的论证范围已有一项组内引文线索：Nicolás Vaughan将一段反驳司各脱“全部原因”定义的拉丁文定位为Reportatio II, qq.3–4, OTh V, p.64, ll.1–6。奥卡姆指出，同一效果可以有两个全部原因；若其中一个被撤去，另一个仍可能产生该效果。全部原因的判准是：在该原因被设定、其他条件全部排除时，效果仍可由它产生（*omni alio circumscripto*）。该区分与现有priority-relations Skill中的全部原因/部分原因审查相邻，但该二手引文标为qq.3–4，q.3又属于附加争辩问题，尚不能将这段论证独占归给核心q.4。故仅作组内补充证据，不宣称q.4已完成逐问审计。
 
-q.9的文本传统已有一项明确线索：Boehner指出，手稿H在q.9中省略了从“*Quia omnis respectus subiecti potest manere*”至“*quia sicut tu arguis de affirmationibus*”的一段；旁注称被回应的后续论证并未写在Wilhelm的书中。手稿M则常在奥卡姆答复前补入简短的论证摘要。Boehner推测部分被省略的是司各脱的论证，但明确不把这一解释视为最终结论。该记录说明q.9的异议文本存在抄本差异，不能未经校勘就把所有异议都归为奥卡姆本人；但它尚未揭示q.9完整的哲学主题和最终论证。
+q.9的文本传统线索现已得到旧版文本补充：Boehner指出，手稿H在q.9中省略从“*Quia omnis respectus subiecti potest manere*”至“*quia sicut tu arguis de affirmationibus*”的一段，手稿M则常在奥卡姆答复前补入异议摘要；他推测部分缺文可能是司各脱的论证，但未将此作为最终解释。本轮又在1495年里昂版数字文本中定位到 *Questio IX*，题旨涉及主体与所接受形式之间的关系能否在没有运动时持续；OCR还显示其讨论变化、运动、持存事物及相关关系是否要求额外实体。该文本与Boehner所引缺文起句相合，故作为q.9的重要旧版见证。其方法方向已暂定并入relation-ontology-audit Skill，但OCR质量较差，OTh V批判版页码和文本边界仍待核；不能把旧版OCR每一细节都归为奥卡姆的准确原文。
 
-q.11的局部内容已取得拉丁引文。Boehner引录q.11 C、E：“*mensura aliquando immo ut saepius est imperfectior mensurato*”，并说明若测量者只在灵魂中具有客观存在，它就是理性存在，完善性低于现实存在者。该区分已并入priority-relations Skill，用于审查测量标准与被测对象的本体地位；但目前尚未找到OTh V批判版的具体页码，也未核验q.11全问，故仍列为未结案。
+q.11的局部内容现有两组不同层次的证据。Boehner引录q.11 C、E：“*mensura aliquando immo ut saepius est imperfectior mensurato*”，并说明若测量者只在灵魂中具有客观存在，它就是理性存在，完善性低于现实存在者。另Richard Cross将q.11关于天使持续时间的论证精确定位至OTh V, pp.234、236：p.234论证天使持续由时间测量，p.236明确否认aevum作为天使持续的独立度量。两组内容均已补入priority-relations Skill，但Cross仍属二手转引，且未逐段核验q.11全文，故q.11仍未结案。
 
-本轮检索未取得足以逐问确认上述缺口题目、页码与论证结论的可靠学术引文。Internet Archive虽有OTh V（1981）拉丁批判版的馆藏记录，但该扫描本标注为access-restricted，当前无法直接读取其OCR全文。故不根据卷次邻近关系猜测问次主题，不把其他卷中相似问题误认作本卷文本，也不为填满目录而建立Skill。
+本轮已取得q.4的精确二手页行定位（OTh V, p.63, ll.19–21），并取得q.9的1495年旧版OCR文本和q.11的精确二手页码（OTh V, pp.234、236）；但仍未取得可逐段核对的OTh V完整批判版扫描/OCR全文。Internet Archive馆藏记录标注access-restricted，当前无法直接读取该卷完整OCR。后续只在有可执行新来源时继续核对，不根据卷次邻近关系猜测主题，也不把跨标引文强行归给单一问次。
 
 处置：将q.4、q.9、q.11保留为第二卷未完成范围；q.6已依据OTh V pp.88–89及拉丁引文并入intuitive-abstract-cognition Skill；q.8已依据手稿传统排除出原始Reportatio核心。旧清单qq.21–24暂不作为明确缺失范围，须先与1981年批判版及OTh VI跨卷迁移记录完成对应。后续如获得可核的批判版文本、可靠译文或逐行引录，再按原典筛选方法价值。当前不能宣称OTh V全卷审计完成。
 
