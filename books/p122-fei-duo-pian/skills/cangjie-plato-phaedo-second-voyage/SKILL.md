@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-hypothesis-method, cangjie-plato-phaedo-fo
 
 看不清事实，就先立个假设照着走。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把第二次航行定为全篇枢纽，并把「它到底改变了什么」列为第四提问（一 Survey；一 Question 问题四）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-hypothesis-method, cangjie-plato-phaedo-fo
 - `cangjie-plato-phaedo-myth-function`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据96c–100c，区分真正原因、必要条件与第二次航行的假设方法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
