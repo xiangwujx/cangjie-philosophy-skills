@@ -641,3 +641,15 @@
 - **学术边界**：不能把本章简化为现代个人主义宣言或否认群体性后果。个人不自动继承父辈的个人罪责，不等于不会承受历史、制度和经济后果，也不等于继承者无需对自己继续获益或延续侵害负责。经文中的存活／死亡及神圣审判不可直接等同现代法律刑罚。
 - **原文与研究核对**：WLC《以西结书》18章 https://mechon-mamre.org/e/et/et1218.htm；NET Bible《以西结书》18章 https://classic.net.bible.org/passage.php?passage=Eze+18%3A1-32&theme=false；Working Preacher关于18:1–4、25–32的讨论 https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26/commentary-on-ezekiel-181-4-25-32-5；“The Role of Repentance in the Book of Ezekiel: A Second Chance for the Second Generation” https://eprints.whiterose.ac.uk/id/eprint/95287/1/Repentance%20in%20Ezek%20-%20JTS%20Submission.pdf。
 - **结论**：新增1张文本方法卡，P220由26张增至27张，项目级工具仍为4张。
+
+
+### 《路得记》2:1–23拾遗制度的安全执行与尊严保障核对（2027-01-02）
+
+本轮核对 WLC《路得记》2:1–23，将其作为 `cangjie-bible-daily-economic-safeguards-and-gleaning-access` 的比较文本，不新增独立Skill。
+
+- **文本观察**：路得进入田间拾遗；波阿斯安排她留在自己的田地、跟随女工、避免被男工骚扰；允许她饮用工人取来的水、参加用餐；并要求工人额外留下谷物，不得羞辱或责备她。
+- **方法补充**：将资源取得的法定入口扩展为安全、实际可及和尊严保障：禁止骚扰和报复，提供必要配套条件，避免羞辱性门槛，并核实资源确实到达受助者手中。
+- **与《申命记》24章的关系**：《申命记》24章规定为寄居者、孤儿和寡妇保留收割剩余；《路得记》2章以叙事展示拾遗者在具体田间如何获得安全、饮水、用餐和额外谷物。后者是实践范例，不是把所有细节都变成前者的明文法律条款。
+- **重要边界**：若制度只允许弱者进入资源场所，却不防止骚扰、羞辱、拒绝服务和资源截留，形式权利可能无法转化为实际取得。现代制度应把安全和尊严写入稳定规则，不能依赖某位管理者的临时善意。
+- **原文与研究核对**：WLC《路得记》2章 https://www.biblegateway.com/passage/?interface=print&search=Ruth+2&version=WLC；WLC逐节文本 https://cnbible.com/wlco/ruth/2.htm；Fortress Commentary on the Bible, “Ruth 2:1–23: In the Fields by Day” https://ms.augsburgfortress.org/downloads/9780800699161Ruthprototype.pdf；拾遗、保护和实际可及性研究 https://prs.theologyofwork.org/resources/teaching-the-old-testament-ruth-and-faithful-care。
+- **结论**：不新增Skill，P220维持27张文本方法卡和4张项目级工具；日常经济保障卡补入安全执行、实际可及和尊严保护维度。
