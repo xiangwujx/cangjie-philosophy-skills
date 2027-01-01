@@ -3,16 +3,17 @@ name: cangjie-rorty-philosophy-mirror-nature-vocabulary-invention
 description: |
   当团队反复用旧词描述新问题，越谈越僵时使用：造词换题——为一个卡住的问题发明三个新说法，看哪个能打开行动；判据是「三个新说法＋一个被打开的下一步」。适用于会议破局、政策话语、宣传文案、产品命名。不适用于须沿用法定术语的法律文书与合同（按法定）。英文触发： new vocabulary, new problem.
 source_book: 理查德·罗蒂《哲学与自然之镜》
-source_chapter: 第 7—8 章；前言 核心形态
+source_chapter: Ch.7–8: Hermeneutics, Edification and Redescription
+provenance: author_argument_for_redescription_and_contingent_vocabulary_plus_project_level_prompt
 tags: [rorty, language, cangjie]
 related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, cangjie-rorty-philosophy-mirror-nature-edifying-vs-systematic, cangjie-rorty-philosophy-mirror-nature-conversation-not-court]
 ---
 
-# 换个说法，就是换一件事
+# 换个说法，打开另一种理解
 
 ## R — 原文 / 原著方法论资源
 
-从「发现真理」到「发明词汇」：词汇是人的发明，真理只是对词汇的使用；哲学的功能转为参与会话（第 7—8 章）。
+第7—8章强调词汇的历史偶然性、重新描述和教化哲学。发明新词汇可以改变问题被理解和讨论的方式，但不等于词汇创造事实，也不能把真理简化成词汇使用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-invented-not-eternal, ca
 
 ## A1 — 原著中的应用
 
-解析稿把「发明词汇」判为本书重建一步的核心表述（前言 核心形态）。
+Rorty的重新描述思想为新词汇提供哲学资源；本卡“换三种说法再选行动方向”是项目级沟通工具。
 
 ## A2 — 触发场景
 
