@@ -1,18 +1,18 @@
 ---
 name: cangjie-plato-apology-unexamined-life
 description: |
-  当你连续忙碌很久，却说不清自己在忙什么、值不值时使用：做年度省察——四项审计（我在追什么、凭什么、代价是谁付、若重来改哪一条）；判据是「四项各一条＋一处改动」。适用于年度总结、职业中期、家庭生活、团队复盘。不适用于须交差的形式性总结（按形式）。英文触发： audit the life you are living.
+  当你长期忙碌，却很少检查自己追求什么、为何追求以及行动是否符合价值判断时使用：开展持续省察；四项年度审计可作为现代操作化，但不是柏拉图规定的周期或步骤。英文触发： audit the life you are living.
 source_book: 柏拉图《苏格拉底的申辩》
 source_chapter: 4 概念 未经省察的生活；3 第五环
 tags: [plato, reflection, cangjie]
 related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-death-two-hypotheses, cangjie-plato-apology-virtue-is-knowledge]
 ---
 
-# 一年不省察，就等于白过
+# 未经省察的生活，不值得过
 
 ## R — 原文 / 原著方法论资源
 
-未经省察的生活（ho de anexetastos bios）：缺乏持续自我追问、概念检验与价值重估的生存状态；「省察」不是内耗式自我怀疑，而是以逻辑一致性为标准对信念系统的系统性审计（4 概念 未经省察的生活）。
+苏格拉底说，未经省察的生活不值得人过；他将省察与讨论德性、审问自己和他人联系起来（37e–38a）。原文没有规定年度周期，也没有提出固定的“四项审计”；持续自我检视是其哲学实践的解释性概括。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-dea
 
 省察不是自责，是查账。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把该概念列为核心，并在边界界定中明确「省察」为系统性审计而非自我怀疑（4 概念）。
+37e–38a强调持续省察与讨论德性；年度复盘表是现代项目级操作化。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-dea
 
 ## E — 可执行步骤
 
-1. 写四项：追什么、凭什么、代价谁付、改哪条
-2. 每项只写一条
-3. 找一处前后不一致（说的与做的）
-4. 定一处改动（可执行）
-5. 定复查日期
-6. 到时核对
+1. 写下当前最重要的追求与价值判断
+2. 追问自己为何认为它值得追求
+3. 检查日常行动是否与这些理由一致
+4. 观察行动对自己和他人的影响
+5. 选择一处需要修正的行动
+6. 设定复查日期；四项审计表属于项目级工具，省察本身不限定年度周期
 
 **预期产出**：四项、不一致处、改动、日期、核对。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-dea
 
 ## B — 边界
 
-省察须有标准：解析稿强调以逻辑一致性为标准；故本卡要求写不一致处（4 概念）。
+原文强调持续讨论德性与审问生活，并未将省察限定为逻辑一致性审计或年度总结。四项审计是现代工具，不能冒充柏拉图原文步骤（37e–38a）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-dea
 - `cangjie-plato-apology-virtue-is-knowledge`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据37e–38a删除年度周期归属，区分持续省察与四项年度审计工具。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
