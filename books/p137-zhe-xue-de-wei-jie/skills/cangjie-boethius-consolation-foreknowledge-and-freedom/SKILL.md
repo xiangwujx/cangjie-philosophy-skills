@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-foreknowledge-and-freedom
 description: |
   当有人说「既然结果已经注定，我努力也没用」时使用：认识与因果分辨——「被预先知道」与「被强制决定」是两件事，前者只涉及观察位置，后者才取消自由；判据是「一处分辨＋一个反例」。适用于宿命心态疏导、责任讨论、家庭教育、神学与哲学讨论。不适用于须依法律规定认定责任归属的场合（按法定）。英文触发： foreknowledge is not causation.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷五；前言
+source_chapter: Book V Prosa 3–6: Divine Foreknowledge and Free Will
+provenance: author_argument_on_eternity_and_freedom_plus_project_level_choice_analysis
 tags: [boethius, freedom, cangjie]
 related_skills: [cangjie-boethius-consolation-providence-vs-fate, cangjie-boethius-consolation-eternity-now, cangjie-boethius-consolation-evil-and-providence]
 ---
