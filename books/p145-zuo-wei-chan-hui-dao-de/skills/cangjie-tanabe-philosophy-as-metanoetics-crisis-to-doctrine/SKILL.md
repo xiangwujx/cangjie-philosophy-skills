@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-crisis-to-doctrine
 description: |
   当一次重大失败之后你要重建一套做法，而不是简单修补时使用：四步重建——危机描述、辩证转换、语汇转译、批判落地；判据是「四步齐＋一处转译说明」。适用于灾后重建、机构重整、个人复盘、战败式危机。不适用于须按应急预案恢复基本运行的处置期（按应急）。英文触发： rebuild from the ruins.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 范式落地 第 4 层；基本原则 四
+source_chapter: 项目级综合；借鉴序言与全书目录，非作者明示步骤
 tags: [tanabe, method, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, cangjie-tanabe-philosophy-as-metanoetics-absolute-critique, cangjie-tanabe-philosophy-as-metanoetics-metanoetics-limits]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ## R — 原文 / 原著方法论资源
 
-解析提炼本书方法四步：危机描述—辩证转换—宗教语汇的哲学转译—绝对批判（范式落地 第 4 层）。
+本卡把序言中的危机叙述、哲学立场转变、净土真宗语汇的哲学转译与绝对批判整理为四步项目综合。田边并未在现有核读文本中将其列为可直接套用的“四步方法”；它是蒸馏者对文本结构的重建。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ## A1 — 原著中的应用
 
-解析稿把该方法判为第 4 层须掌握的操作（第 4 层）。
+四步流程属于项目级综合；目前只有序言节选与目录可核，不能据此声称覆盖全书八章的完整方法。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ### 使用纪律
 
-- R 段为解析稿对 范式落地、基本原则 的转述。
+- R段是项目级结构重建，不是田边原文方法；完整八章核验尚未完成。
 - 须四步齐。
 - 须一处转译说明。
 
