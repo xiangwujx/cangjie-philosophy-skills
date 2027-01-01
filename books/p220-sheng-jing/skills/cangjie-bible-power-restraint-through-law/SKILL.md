@@ -27,6 +27,14 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 **比较文本：《箴言》31:1–9。** 利慕伊勒王的母亲劝诫君王避免因饮酒而忘记律例、损害贫困者权利，并要求其为不能自我辩护者发声、按公义判断、维护贫穷和困苦者的权利。该段补足权力约束的积极责任：掌权者不仅要限制自身资源和利益积累，也要防止判断能力受损，并主动保障缺乏表达与诉讼能力者的权利。这里的“不能说话者”通常按语境理解为无法有效为自己辩护的人，不宜简单解释为只指生理性语言障碍。
 
+
+
+### 比较文本：《以西结书》34:1–16的领导者照护责任
+
+《以西结书》34章责备以色列的牧者只顾自身利益，取用羊群资源，却没有喂养羊群；他们没有扶助软弱者、医治患病者、包扎受伤者、带回走失者或寻找失丧者，反而以强暴和严厉辖制群体。随后文本描写上帝亲自寻找、聚集、牧养羊群，并在34:16逐项回应先前失职的照护责任。
+
+该段为本卡补充**权力的积极保护义务**：约束掌权者不自利、不支配之外，还要检查其是否主动寻找被遗漏者、扶助弱者、修复伤害并保障群体基本福祉。领导责任应按被治理者的实际处境和照护结果检验。
+
 ## I — 方法论骨架
 
 **权力岗位必须受到外部规范和资源边界的约束；掌权者应持续接触共同规则，并以此抑制自我膨胀和任意偏离。**
@@ -61,6 +69,16 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 **判停条件**：若规则仅要求负责人自我约束、没有独立监督和可执行问责，不能认为权力约束机制已经建立。
 
+
+
+### 领导者积极照护义务的补充检查
+
+- **检查资源流向**：掌权者是否优先满足自身利益，却忽视其负责群体的基本需要。
+- **识别被遗漏者**：是否主动寻找失联、被排斥、走失或缺乏发声能力的成员。
+- **检查支持响应**：对软弱、患病、受伤和遭受损害者，是否提供实际扶助、恢复和必要转介。
+- **检查权力方式**：是否以暴力、恐吓、羞辱或任意命令替代解释、支持和正当问责。
+- **以群体结果复核领导责任**：检查弱者是否获得改善，资源是否公平到达，领导者是否因失职而接受监督和纠正。
+
 ## B — 边界
 
 - 本卡依据《申命记》17:14–20的古代王权规范提炼，不证明现代宪政、权力分立或廉政制度直接源于该段经文。
@@ -74,6 +92,8 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 - 《撒母耳记上》8:10–18以“像列国一样的王权”作为警告，呈现王权征用劳力、财产和产出的风险；不能将其无差别解释为否定所有公共权力，也不能把古代王权征收与现代税制简单等同。
 
+- 《以西结书》34章以牧者和羊群的先知性比喻批判失职领导，并描写上帝的牧养行动；现代应用可提炼领导者的积极照护责任，但不能把古代神学意象直接等同现代公共管理职位或福利制度。
+
 ## 审计信息
 
 - **原文锚点**：WLC，《申命记》17:14–20；比较 WLC《撒母耳记上》8:10–18、SBLGNT《彼得前书》5:1–4、WLC《箴言》31:1–9。
@@ -84,3 +104,5 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - **比较文本**：WLC《撒母耳记上》8:10–18 https://www.biblegateway.com/passage/?search=1+Samuel+8&version=WLC；SBLGNT《彼得前书》5:1–4 https://www.thekoinebible.com/text/sblgnt/1-peter/05.html；WLC《箴言》31:1–9 https://www.sefaria.org/Proverbs.31.1-9
 - **研究辅助**：https://scielo.org.za/scielo.php?pid=S0259-94222008000200001&script=sci_arttext；NET Bible《箴言》31:8–9注释 https://classic.net.bible.org/passage.php?passage=Pro+31%3A8%2C9
 - **蒸馏日期**：2027-01-02
+- **比较文本**：WLC《以西结书》34:1–16 https://www.biblegateway.com/passage/?search=Ezekiel+34&version=WLC。
+- **研究辅助**：Daniel I. Block, *The Book of Ezekiel, Chapters 25–48* (NICOT), 34:1–16；Leslie C. Allen, *Ezekiel 20–48* (WBC)；关于牧者比喻与领导责任的研究 https://repository.sbts.edu/bitstream/handle/10392/5270/Ashley_sbts.pdp_0207A_10284.pdf。
