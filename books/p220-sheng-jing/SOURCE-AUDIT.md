@@ -900,3 +900,14 @@
 - **方法修正**：13篇的“呼告／处境—请求—紧迫理由—信靠”是一个文本样例，不是所有哀歌的必经顺序。使用者可以停留在申诉、疑问和未解决状态，不得强制加入积极结尾。
 - **原文与研究核对**：WLC《诗篇》22篇 https://ebible.org/hebwlc/PSA022.htm；88篇 https://ebible.org/hebwlc/PSA088.htm；Psalm 22结构研究 https://worship.calvin.edu/resources/articles/when-we-feel-forsaken-psalm-22；Psalm 88无转折研究 https://www.scielo.org.za/scielo.php?pid=S1010-99192014000100010&script=sci_arttext；Anja Marschall, “Local and Social Assignment to the Deceased in Psalm 88” https://www.degruyterbrill.com/document/doi/10.1515/zaw-2024-2006/pdf。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；哀歌卡强化非固定模板与不强制积极结尾的边界。
+
+
+### 《启示录》13:1–10与《但以理书》7章的互文边界复核（2027-01-02）
+
+本轮对读 WLC《但以理书》7章与 SBLGNT《启示录》13:1–10，确认 `cangjie-bible-apocalyptic-symbol-reading` 中“检查互文关系”步骤具有文本依据；不新增Skill。
+
+- **文本观察**：《启示录》13章海兽组合豹、熊、狮子的特征，并有十角和亵渎之名，明显重用《但以理书》7章四兽、十角和傲慢之角的图像；但启示录将多种图像合并为一个复合兽，并置于自身叙事中。
+- **方法结论**：先确认图像之间的互文联系，再分析作者如何改写和重新组合，最后结合启示录自身语境判断象征功能；不能把两个文本的象征一一等同。
+- **历史解释边界**：不少研究把海兽与罗马帝国或帝国权力联系起来，也有不同解释；应区分“互文联系较明确”与“具体历史指涉存在争论”，不得把单一历史认定当作文本唯一答案。
+- **原文与研究核对**：WLC《但以理书》7章 https://ebible.org/hebwlc/DAN07.htm；SBLGNT《启示录》13章 https://www.mainlinechristian.org/bible/read/revelation/13/；Oxford Bibliographies, “Revelation (Apocalypse)” https://academic.oup.com/reference/62341/reference-article-abstract/554104292；Rick Van de Water, “Reconsidering the Beast from the Sea (Rev 13.1),” *New Testament Studies* 46.2 (2000), 245–261 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/reconsidering-the-beast-from-the-sea-rev-131/9C8599B394240BFD25D32F3BDB9FB291。
+- **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；启示异象卡补入《但以理书》与《启示录》的互文比较及历史指涉争议。
