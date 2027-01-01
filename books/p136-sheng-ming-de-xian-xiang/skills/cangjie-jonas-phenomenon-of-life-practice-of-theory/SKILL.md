@@ -8,7 +8,7 @@ tags: [jonas, theory, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis, cangjie-jonas-phenomenon-of-life-metabolism-paradigm]
 ---
 
-# 理论有什么用：先看它改变了什么判断
+# 理论的实践用途：辨明用途与目的
 
 ## R — 原著论述资源
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 
 ## I — 方法论骨架（基于原著思想的项目提炼）
 
-讲不出改变了哪个判断，就是没讲清用处。
+理论的实践用途必须与理论活动自身价值、目的和伦理约束一同考察。
 
 ## A1 — 原著内容与项目迁移
 
