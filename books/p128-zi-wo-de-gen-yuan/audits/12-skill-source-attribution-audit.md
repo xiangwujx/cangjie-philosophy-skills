@@ -19,10 +19,10 @@ Charles Taylor, *Sources of the Self: The Making of the Modern Identity*, Harvar
 | 1 | inescapable-framework | ch.1, pp.3–24 | **部分直接核验**：授权预览支持背景图景、道德本体论和强评价的关系；“完全不可脱离框架”的完整论证仍待本章后续正文。 |
 | 2 | strong-evaluation-map | ch.1, pp.3–24 | **部分直接核验**：授权预览直接呈现强评价独立于欲望/选择的定义；词表与协作步骤是项目应用。 |
 | 3 | identity-as-orientation | ch.2, pp.27–30 | **学术定位较明确**：身份与道德空间定向有具体页码引证；已修订过度诊断，原文待直接核验。 |
-| 4 | three-sources-genealogy | 序言及Part II–IV | **学术定位较明确**：Taylor在序言中明确提出三条现代身份主线；其非穷尽性及章节间关系仍需原著直接核验。 |
-| 5 | inwardness-lineage | Part II, chs.7–9, pp.127–176 | **学术定位较明确**：奥古斯丁、笛卡尔、洛克的内在性变化有学术研究支持；需直接核对作者对三者差异的具体论证。 |
-| 6 | ordinary-life-affirmation | Part III, chs.13–17, pp.209–302 | **学术定位较明确**：日常生活肯定的范围涉及劳动、婚姻和家庭，关键论述引证p.211及pp.212–213；原文待直接核验。 |
-| 7 | expressivism-voice | Part IV, chs.20–21, pp.355–390 | **学术定位较明确**：自然作为来源及表现主义转向有章节和页码引证；需直接核验赫尔德及浪漫主义部分。 |
+| 4 | three-sources-genealogy | 序言及Part II–IV | **作者本人摘要直接支持结构**：1994年Taylor自述确认内在性、日常生活肯定及建立在前两者之上的表现主义转向；1989年各部分具体论证仍待原著核验。 |
+| 5 | inwardness-lineage | Part II, chs.7–10, pp.127–198 | **作者本人摘要直接支持核心区分**：奥古斯丁为远源；笛卡尔代表自我控制；蒙田开启自我探索。洛克仍是重要专章节点，但不能替代蒙田成为第二条现代方向。各章论证仍待直接核验。 |
+| 6 | ordinary-life-affirmation | Part III, chs.13–17, pp.209–302 | **作者本人摘要直接支持定义与历史起点**：日常生活指工作与家庭/生产与再生产，变化始于宗教改革并扩展至世俗模式；第三部分正文仍待直接核验。 |
+| 7 | expressivism-voice | Part IV, chs.20–21, pp.355–390 | **作者本人摘要直接支持结构关系**：表现主义转向建立在内在性与日常生活肯定之上，涉及创造性想象、自然作为来源及真实性理想；第四部分正文仍待直接核验。 |
 | 8 | disenchantment-loss | 项目综合工具；参考Part I背景图景及Part V现代性冲突 | **作者方法归属不成立**：四类背景资源和修复流程是项目工具，不能归于Taylor原著；作者理论关联仍待核验。 |
 | 9 | dialogical-self | ch.2, pp.35–39 | **学术定位较明确**：“webs of interlocution”被研究者定位于p.36；已修正章节与方法边界，原文待直接核验。 |
 | 10 | narrative-identity | ch.2, 约pp.47–51 | **学术定位较明确**：身份的时间性与叙事有具体页码引证；已修订线性叙事过度简化，原文待直接核验。 |
@@ -67,10 +67,10 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 | inescapable-framework | 中 | 强评价与不可逃避框架的方向已有第一章部分原文支持；“三个区分词”等步骤属于项目工具，不能冒充作者方法。 |
 | strong-evaluation-map | 中 | 强评价的核心概念已有第一章部分原文支持；词汇表、冲突表和协作规则是项目应用。 |
 | identity-as-orientation | 中 | 学术研究将身份/道德空间定向定位于第二章pp.27–30；已删除“答不出即身份丧失”的过度诊断。仍待合法原文直接核验。 |
-| three-sources-genealogy | 中 | Taylor序言明确将现代内在性、日常生活肯定、表现主义自然观列为三条主要历史面向；卡片已修正为作者的三条主线，但不视为穷尽分类。原文序言仍待直接核验。 |
-| inwardness-lineage | 中 | 第二部分相关章节及学术研究支持奥古斯丁、笛卡尔、洛克的内在性历史线索；卡片已强调三者的道德资源与主体结构差异。原文待直接核验。 |
-| ordinary-life-affirmation | 中 | 学术研究定位Taylor对日常生活肯定的论述于p.211及pp.212–213；卡片已改为分析生产/再生产、劳动、婚姻与家庭的历史地位，执行步骤属项目应用。 |
-| expressivism-voice | 中 | 第四部分第20–21章及学术研究支持自然作为来源与表现主义转向；关键论述涉及真实性和内在自然（pp.375–376），卡片已排除“表达即情绪宣泄”的简化。原文待直接核验。 |
+| three-sources-genealogy | 中 | Taylor本人1994年全书摘要确认三条相互关联的历史线索及其结构关系；不视为穷尽分类，1989年各部分正文仍待直接核验。 |
+| inwardness-lineage | 中 | Taylor本人1994年摘要明确区分奥古斯丁远源、笛卡尔自我控制和蒙田自我探索；洛克另属重要章节节点，1989年各章正文仍待直接核验。 |
+| ordinary-life-affirmation | 中 | Taylor本人1994年摘要明确界定工作/家庭、生产/再生产，并指出宗教改革起点与世俗化延伸；执行步骤属项目应用。 |
+| expressivism-voice | 中 | Taylor本人1994年摘要明确说明表现主义转向与前两项变化的结构关系，以及创造性想象、自然来源、真实性理想；执行步骤属项目应用。 |
 | disenchantment-loss | 高（项目综合） | 四类背景资源和修复流程是项目工具，不是Taylor明示的固定分类/方法；原卡将祛魅与意义稀薄直接串成因果链，已改为项目级盘点工具并明确理论边界。 |
 | dialogical-self | 中 | 学术研究将“webs of interlocution”定位于第二章pp.35–39，尤其p.36；旧卡章节锚点错误，已修订方法。仍待合法原文直接核验，并须与1992年政治承认理论区分。 |
 | narrative-identity | 中 | 学术研究将身份时间性/叙事论述定位于第二章约pp.47–51；已改为过去—现在—未来的价值叙事，避免强制单一线性故事。仍待合法原文直接核验，并与MacIntyre理论区分。 |
@@ -184,8 +184,8 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 来源：Owen Abbott, “The self as the locus of morality: A comparison between Charles Taylor and George Herbert Mead’s theories of the moral constitution of the self,” *Journal for the Theory of Social Behaviour* 50(4), 2020, DOI: <https://doi.org/10.1111/jtsb.12258>；全文：<https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.12258>。
 
 据此修订：
-1. three-sources-genealogy不再把三面向说成解析稿自行拼接，而是明确为Taylor组织现代身份历史的三条主要主线；仍须说明非穷尽。
-2. inwardness-lineage区分奥古斯丁、笛卡尔和洛克的不同内在性结构，避免写成单线进步史。
+1. three-sources-genealogy不再把三面向说成三个平行来源；依据Taylor本人1994年摘要，明确表现主义转向建立在内在性与日常生活肯定之上。
+2. inwardness-lineage区分奥古斯丁远源、笛卡尔自我控制、蒙田自我探索；洛克保留为原著专章节点，不再误作第二条现代方向。
 3. ordinary-life-affirmation以生产与再生产、劳动、婚姻、家庭的道德地位为核心，删除“现代道德默认底座”等过度概括。
 4. expressivism-voice区分内在自然、真实性和表达，删除“说不出来就还没有”等不准确口号。
 5. 以上均有学术二手文献的明确页码定位，但未取得1989年原著对应章节合法正文，故不升级为直接原文核验完成。
