@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 
 道理讲到动人，还得看手怎么动。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「饮鸩而亡」列为浏览最后一景，并把方法迁移定为内化层任务（一 Survey；一 层6）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 - `cangjie-plato-phaedo-purification-separation`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据115a–118a及《克力同篇》限定苏格拉底临终行动的语境，撤销“未行动即不相信”的绝对化判断。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
