@@ -6,7 +6,7 @@ source_book: John Stuart Mill, Utilitarianism
 source_chapter: "Chapter II, distinction between rule of action, motive, intention and agent's worth; footnote B"
 provenance: author-method
 tags: [mill, moral-evaluation, intention, motive]
-related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-secondary-principles, cangjie-mill-utilitarianism-justice-as-part]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-rules-middle-level, cangjie-mill-utilitarianism-justice-as-part]
 # 区分动机、意图与行为者品格
 
 ## R — 原著依据
