@@ -1,7 +1,12 @@
-# 马丁·海德格尔《形而上学导论》 · 仓颉 Skill 项目
+# 马丁·海德格尔《形而上学导论》· 仓颉 Skill 项目
 
-- 源稿：`马丁·海德格尔《形而上学导论》LY.md`（名著简牍 · 哲学卷）
-- 编号：`p211`
-- 卡片：16 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 编号：P211
+- 作者：马丁·海德格尔（Martin Heidegger）
+- 原著：*Einführung in die Metaphysik*
+- 原始讲课：弗赖堡大学，1935年夏季学期
+- 首次出版：1953年，Max Niemeyer；由海德格尔本人修订出版
+- 本轮状态：原著结构核验与核心方法重蒸馏已完成，8张核心卡
+- 本轮优先版本：Martin Heidegger Gesamtausgabe, Bd. 40，Petra Jaeger编；2020年第2版
+- 索引：[SKILL-INDEX.md](SKILL-INDEX.md)
+- 来源审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
+- 方法纪律：不把解释性启发、政治/版本背景或引用规范冒充作者提出的方法；执行步骤明确标注为当代转译。
