@@ -1,66 +1,51 @@
 ---
 name: cangjie-kripke-naming-and-necessity-rigid-designator
 description: |
-  当讨论中同一名称（某人、某地、某项目）在不同假设情形下被悄悄换了所指，越争越乱时使用：刚性核实——先固定它指的是哪一个，再谈其他情形；判据是「一个固定所指＋一处被换掉的例子」。适用于争议调解、方案讨论、史料辨析、合同与术语界定。不适用于须依法律定义确定名词语义的条文解释（按法定）。英文触发： fix the referent first.
+  当比较同一对象在不同可能世界中的身份时使用：用刚性指示词固定对象，并检验它在该对象存在的每个可能世界是否仍指向同一对象。判据是“固定所指＋跨世界同一”。不把职务、描述或临时标签误当成刚性名称。
 source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 〇 锚点制度；讲演一
-tags: [kripke, language, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-causal-chain, cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-description-not-definition]
----
+source_chapter: "讲演一；讲演三"
+provenance: author-concept
+tags: [kripke, rigid-designator, modality, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-description-not-definition]
 
-# 专名在每个可能情形里都指同一个
+# 刚性指示词：对象存在时，名称始终指向同一对象
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析以「严格指示词」（rigid designator）为本书核心：专名在一切可能情形中指同一对象（讲演一；〇 锚点制度）。
+克里普克把刚性指示词定义为：在该对象存在的每个可能世界中，都指向同一对象。对象不必存在于所有可能世界；刚性指称不等于必要存在。专名是刚性指示词的核心例子，“1970年美国总统”这样的描述则可能在不同世界指向不同人。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先固定对象，再讨论它在反事实情形中可能具有或不具有哪些属性。
 
-先说清指的是哪一个，再说别的。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把严格指示词判为本书核心论题（〇 材料限制）。
+尼克松可能没有成为总统，但不能在仍使用“尼克松”指称该人的情况下说他可能不是尼克松。克里普克也区分刚性专名与非刚性的职务描述。
 
 ## A2 — 触发场景
 
-讨论中同一名字悄悄换了所指。
+讨论者在反事实推演中把同一名称换成满足描述的另一个对象，导致身份判断失真。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下争的那个名称
-2. 一句话固定它指谁或什么
-3. 举一个有人换了所指的例子
-4. 把换掉的版本标出并弃用
-5. 在文书或会议记录中写明定义
-6. 据此重开讨论
+1. 找出讨论中的名称或指示表达。
+2. 判断它是否在不同可能世界中保持同一所指。
+3. 区分专名与职务、角色、描述性称谓。
+4. 标明对象可能不存在的世界。
+5. 在对象存在的世界中检验指称是否保持不变。
+6. 再讨论该对象哪些属性是必然、哪些是偶然。
 
-**预期产出**：名称、定义、换指例、弃用、写明、重开。
-
-**判停条件**：须依法律定义确定名词语义的条文解释，按法定。
+**预期产出**：名称、对象、刚性判断、非刚性对照和属性分析。
 
 ## B — 边界
 
-刚性说也有争论：解析明示未获正文、依通说；故本卡要求标依据（〇）。
+- 刚性指示词不意味着对象在所有可能世界都存在。
+- 不意味着对象所有实际属性都是本质属性。
+- 并非所有语言表达式都刚性；专名、描述和索引性表达须分别分析。
+- 现实争议中的名称身份仍须核对具体语境和证据。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 讲演一、〇 的转述。
-- 须一个固定所指。
-- 须一处被换掉的例子。
+* Naming and Necessity*, Lecture I, definition of rigid designator and discussion of Nixon; Lecture III.
 
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-causal-chain`
-- `cangjie-kripke-naming-and-necessity-possible-world-check`
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
