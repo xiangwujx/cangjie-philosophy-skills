@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-strongest-opponent, cangjie-plato-thea
 
 「什么都可以」这句话，包括它自己吗？
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把自我反驳列为须提炼的方法之一，并指出其证据基础可被质疑（一 层4；一 五层循环 段）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-strongest-opponent, cangjie-plato-thea
 - `cangjie-plato-theaetetus-definition-refusal`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：标明自我反驳论证由苏格拉底代拟，并限定其针对的普遍相对主义版本。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
