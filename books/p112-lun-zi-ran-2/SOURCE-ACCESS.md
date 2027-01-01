@@ -174,3 +174,12 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - 在线阅读入口：https://sourcelibrary.org/book/nature-ralph-waldo-emerson/read
 - 第一页扫描入口：https://sourcelibrary.org/book/6adb0626868dbf7d07afb88e/page/6adb0627868dbf7d07afb88f
 - 逐页阅读可从书目页“阅读这本书”进入；每页均可将OCR文本与扫描图像对照。该入口解决在线核验问题，但不替代用户指定目录中的原始PDF本地保存。
+
+
+## 15. 2027-01-01补充：OneMoreLibrary备用PDF的版本冲突审查
+
+- 检索发现OneMoreLibrary提供可直接打开的PDF：https://onemorelibrary.com/index.php/en/?fid=21337&format=raw&option=com_djclassifieds&task=download&view=download
+- PDF首页书名页可见出版者James Munroe and Company，日期印作罗马数字`M DCCC XXXI`（1831）；但该书目页将其标为1836年。Emerson《Nature》通常确认的初版出版年为1836，因此该PDF存在明确的日期标识冲突，不能直接认定为1836年第一版原始扫描。
+- 该PDF目录页码为Introduction p.1、Chapter I p.8、Chapter II p.10等，与本项目采用的1836年第一版页码（Introduction p.5、Chapter I p.9、Chapter II p.15等）不同。它可能是重排本/后期印本，也可能存在书名页日期错误；当前证据不足以判断具体成因。
+- 正文包含与1836年第一版相同的关键段落（例如Chapter I透明眼球、Chapter II四种用途、Chapter VII理想论作为有用初步假设、Chapter VIII建立自己的世界），可作内容交叉阅读；不得用其页码替换本项目1836年第一版页码，也不得将其当作已核实的1836年第一版扫描。
+- 本次已直接查看PDF首页扫描图像并核对目录与正文。未下载至用户Windows目录。此入口不能解除本项目的原始PDF本地保存待办。
