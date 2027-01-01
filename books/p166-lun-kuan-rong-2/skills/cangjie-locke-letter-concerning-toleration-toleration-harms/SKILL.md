@@ -2,7 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-toleration-harms
 description: |
   当宗教差异被当作民事惩罚理由，或某一教会要求对其他教会行使优越管辖权时使用。依据洛克《宽容书简》：私人、教会之间应互相宽容，民事法律应按行为而非宗教身份平等适用。
-source_book: John Locke, Epistola de Tolerantia
+source_book: John Locke, *Epistola de Tolerantia* (Gouda, 1689); auxiliary translation: William Popple, *A Letter Concerning Toleration* (London, 1689).
 source_chapter: "Mutual toleration of private persons and churches; civil rights and public peace"
 source_edition: "1689 Latin original; compare Popple's English translation"
 provenance: author-argument
