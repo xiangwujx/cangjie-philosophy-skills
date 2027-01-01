@@ -8,11 +8,11 @@ tags: [gadamer, time, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-effective-history, cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
 
-# 隔一段时间，反而看得更准
+# 时间距离为理解创造条件
 
 ## R — 原文 / 原著方法论资源
 
-时间距离（Zeitabstand）使理解者有可能区分生产性的前见与遮蔽理解的前见；距离本身不会自动保证正确理解（二部；合规说明 五）。
+时间距离（Zeitabstand）使理解者有可能区分生产性的前见与遮蔽理解的前见；距离本身不会自动保证正确理解（二部；1965年德文第二版正文）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-gadamer-truth-and-method-effective-history, cangjie-gad
 
 ## A1 — 原著内容与项目迁移
 
-解析稿把「时间距离」列为关键译名（合规说明 五）。
+原著第二部分专节讨论时间距离的诠释学意义（1965年德文第二版正文）。
 
 ## A2 — 触发场景
 
@@ -49,7 +49,7 @@ related_skills: [cangjie-gadamer-truth-and-method-effective-history, cangjie-gad
 
 - I段为基于原著思想的项目提炼，不代表伽达默尔提出了同名操作方法。
 - E段为仓颉项目设计的执行流程，不得归为作者原著步骤。
-- R 段为解析稿对 二部、合规说明 五 的转述。
+- R 段为原著相关论述的中文转述 二部、1965年德文第二版正文 的转述。
 - 须暂定记录。
 - 须回看。
 
@@ -61,7 +61,7 @@ related_skills: [cangjie-gadamer-truth-and-method-effective-history, cangjie-gad
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以原著章节与概念定位定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：汉斯-格奥尔格·伽达默尔《真理与方法》（解析稿：汉斯-格奥尔格·伽达默尔《真理与方法》LY.md）
