@@ -1,20 +1,32 @@
 # 莫里斯·梅洛-庞蒂《可见的与不可见的》 · Skill 索引
 
-- 源稿：`莫里斯·梅洛-庞蒂《可见的与不可见的》.md`
-- 卡片数：13
+- 原著：Maurice Merleau-Ponty, *Le Visible et l'Invisible*
+- 版本：Gallimard, 1964；文本由Claude Lefort编定，附工作笔记、编者前言与后记
+- 数字文本：Classiques des sciences sociales，2020年电子转录；依据1964年Gallimard版
+- 源稿登记名：`莫里斯·梅洛-庞蒂《可见的与不可见的》.md`（名著简牍 · 哲学卷；本轮未在Library或仓库中取得）
+- 卡片数：6（原13张合并／删除为6张）
+- 本轮审计：2027-01-01；以法文原典核对概念，明确未完成遗稿和编辑层级
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-merleau-ponty-visible-and-invisible-perceptual-faith` | 先信世界在，再谈你怎么认识 | 当你从「我怎么证明它存在」开始做事（怀疑、验证、抬杠），结果连眼前的事都看不见时使用：感知信仰复位——把怀疑暂停，先记录 |
-| 2 | `cangjie-merleau-ponty-visible-and-invisible-hyper-reflection` | 反省过头，就看不见原来的事 | 当一个人分析自己或他人分析了很久，越分析越空、把事情说没了时使用：超反思——在分析之后回到被分析的经验，看还剩下什么；判 |
-| 3 | `cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter` | 「肉身」不是身体，也不是物质 | 当有人把一个抽象概念当实体来谈（「文化就是……」），越说越像东西时使用：非实体核查——写清这个概念不是什么；判据是「三条 |
-| 4 | `cangjie-merleau-ponty-visible-and-invisible-intertwining` | 我和世界，是同一块肉的两面褶 | 当你把「人」和「环境／制度／他人」当成两个东西来回推责时使用：交织分析——查二者在哪一处其实是同一件事的两面；判据是「一 |
-| 5 | `cangjie-merleau-ponty-visible-and-invisible-reversibility-model` | 你摸它，它也在摸你 | 当一次互动只有单向（我评估你、我服务你、我管理你），对方始终不回应时使用：可逆性检查——查这段关系里有没有「换位」的可能 |
-| 6 | `cangjie-merleau-ponty-visible-and-invisible-gap-analysis` | 缝隙里，才长出看不见的东西 | 当你要解释「观念、他人、记忆这些看不见的东西从哪来」，被当成玄谈时使用：间隙分析——指出它由可见者的哪一处空隙生出；判据 |
-| 7 | `cangjie-merleau-ponty-visible-and-invisible-three-layer-source` | 遗稿要看三层：成稿、笔记、编者 | 当你引用一部未完成稿、讲稿、草稿或内部讨论记录来支撑观点时使用：三层区分——标清哪句是定稿、哪句是尝试、哪句是编者说法； |
-| 8 | `cangjie-merleau-ponty-visible-and-invisible-argument-chain-check` | 诗性概念后面，得有一条论证链 | 当一份材料充满漂亮说法却讲不出推理时使用：链检——把结论依赖的前提逐条摆出，找最可能断的一步；判据是「三条前提＋一处最弱 |
-| 9 | `cangjie-merleau-ponty-visible-and-invisible-medical-gaze-reciprocal` | 医生看病人，病人也在看医生 | 当服务关系里的被服务者被当成「病例、对象、数据」，配合度越来越低时使用：互看检查——把对方的观看与判断纳入流程；判据是「 |
-| 10 | `cangjie-merleau-ponty-visible-and-invisible-no-body-algorithm-limit` | 没有身体的算法，看不到什么 | 当你用数据、模型、指标来替代对人的判断，结果与实际感受对不上时使用：身体性核账——查哪些判断只能靠在场获得；判据是「三处 |
-| 11 | `cangjie-merleau-ponty-visible-and-invisible-shift-from-body-to-flesh` | 从「身体」到「肉身」，转的是什么 | 当你发现自己在反复讲同一个道理、但每次都被听成老话时使用：转向核查——查你的说法是否还停在旧框架里；判据是「一处旧框架＋ |
-| 12 | `cangjie-merleau-ponty-visible-and-invisible-quiet-claim-of-limit` | 没核到原文，就把话说小 | 当你论述一部未读完或只见二手材料的书，被追问「原文哪一页」时使用：限语纪律——把断言降级为转述并标依据篇目；判据是「一处 |
-| 13 | `cangjie-merleau-ponty-visible-and-invisible-texture-of-draft` | 未完成，本身就是一种内容 | 当你手上的方案、书稿、项目永远「差一步」，你因它不完整而不敢拿出去时使用：未完成处理——把已成的部分与待定的部分分开交付 |
+| 1 | `cangjie-merleau-ponty-visible-and-invisible-perceptual-faith` | 感知信仰：经验先于明确命题，但并非盲信 | 当怀疑论或客观主义解释试图把感知降为私人表象，或把感知当成透明事实时使用：从经验出发，同时保留其不确定性 |
+| 2 | `cangjie-merleau-ponty-visible-and-invisible-hyper-reflection` | 超反思：反思自身的生成与限度 | 当反思把经验固定成概念，或用抽象本质抹去经验的生成、时间性和事实性时使用 |
+| 3 | `cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter` | 肉身：超出物质与精神二分的存在要素 | 当“肉身”（chair）被误解为普通物质、精神实体或单纯生理身体时使用 |
+| 4 | `cangjie-merleau-ponty-visible-and-invisible-intertwining` | 交织与可逆性：相互卷入，但不重合 | 当主体与世界、观看者与可见者被理解成彼此隔绝或完全同一时使用：分析交织、可逆性和非空的间距 |
+| 5 | `cangjie-merleau-ponty-visible-and-invisible-three-layer-source` | 未完成遗稿：区分手稿、工作笔记、编者整理与数字转录 | 当引用未完成遗稿、工作笔记或编者整理时使用：区分文本层级和编辑介入 |
+| 6 | `cangjie-merleau-ponty-visible-and-invisible-no-body-algorithm-limit` | 算法模型的边界：形式化描述不能自动替代经验结构 | 当算法或形式模型被当作经验和世界的完整替代时使用：检查模型遗漏的身体、情境和经验条件 |
+
+## 合并与删除记录
+
+- “可逆性模型”和“间隙分析”并入“交织与可逆性”：原文将可逆性、écart和肉身放在同一关系结构中，不能机械拆成独立方法。
+- “从身体转向肉身”并入“肉身”概念卡。
+- “论证链检查”“克制结论”“草稿质地”并入“未完成遗稿”来源审计卡。
+- 删除“医疗凝视互惠”：原著没有提出医疗凝视方法，该卡是未经标识的现代应用。
+- 原13张卡合并／删除为6张；不为增加卡片数量而保留重复工具。
+
+## 原典结构与来源纪律
+
+- 作者手稿始于1959年，作者1961年去世时尚未完成；现存文本只是原计划的第一部分。
+- Claude Lefort对正文结构作了整理，并选择性收入工作笔记；“交织—交叉”一章的编排位置也由编者说明为一种编辑决定。
+- 作者正文、工作笔记、编者说明／补入、数字转录必须区分。
+- 本书没有完成稿的完整体系，不能把工作笔记中的所有设想写成作者最终定论。
