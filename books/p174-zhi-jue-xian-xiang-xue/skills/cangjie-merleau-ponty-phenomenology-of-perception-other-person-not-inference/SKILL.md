@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference
 description: |
-  当你要理解一个人，只能靠「推测他的动机」，越推越偏时使用：他人核账——查你从他的身体、语气、动作里直接读到了什么；判据是「三处直接感知＋一条核对」。适用于群众工作、家访、调解、带团队。不适用于须依心理量表评估的事项（按量表）。英文触发： the other is perceived, not inferred.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 二·4（他人与人类世界）
-tags: [merleau-ponty, relation, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech, cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom]
----
+  当理解他人被解释为从外部身体动作推断一个隐藏心灵时使用。依据“他人与人类世界”一章：他人作为有身体、有视角的主体出现在共享世界中，但彼此视角不能被简单合并。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Part II, Chapter IV, Autrui et le monde humain, pp. 398–420"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-argument
+application_type: project-level-transfer
+tags: [merleau-ponty, other-minds, intersubjectivity, embodied-subject]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom]
+# 他人不是隐藏心灵：在共同世界中相遇
 
-# 别人不是推理出来的
+## R — 原著依据
+第二部分第四章讨论他人与人类世界。作者指出，他人不是一个隐藏在身体背后的纯粹内在意识；他人以身体、行动和外在表现进入共同世界。主体之间的视角既不能简单并列，也不能完全重合；孤独与交流是同一现象的两个方面。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+理解他人时，不把身体当作推断隐藏心灵的外部符号，也不声称自己能够完全占有对方的主观经验。应从身体表现、共同情境和互动关系理解他人，同时保留视角差异。
 
-解析述第二部分第四章：他人与人类世界——他人不是由类比推理推出的另一个心灵，而在身体行为中被直接感知（二·4）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-先看他的样子，再猜他的心思。
-
-## A1 — 原著中的应用
-
-解析稿把他人问题判为第二部分末章（二·4）。
+## A1 — 原著中的论证
+作者说明，我既是从自身角度看自己的人，也是对他人显现的一个外部；他人同样既有自己的视角，也以身体向我显现。双方视角必须交织，才能理解彼此，但不能被还原为一个全知视角。
 
 ## A2 — 触发场景
+团队把他人的意图完全当作内部心理变量，或只凭外部动作作出确定判断，没有考虑共同情境和互动过程。
 
-全靠猜测动机，越猜越远。
+## E — 项目级执行步骤
+1. 描述对方可观察的身体表现和行动。
+2. 说明双方共享的任务、环境和关系。
+3. 区分自己的视角、对方可能的视角和可共同确认的事实。
+4. 通过互动、对话和后续行动检验理解。
+5. 保留无法直接确认的主观部分。
+6. 在决策中区分已知事实、合理解释和未决推断。
 
-## E — 可执行步骤
-
-1. 写下这个人的情况
-2. 记你直接感知到的三处（表情、语气、动作）
-3. 写你据此的理解
-4. 向他核对一句
-5. 修正理解
-6. 记录差别
-
-**预期产出**：情况、三感知、理解、核对、修正、差别。
-
-**判停条件**：须依心理量表评估的事项，按量表。
+**预期产出**：双方视角、共同情境、互动证据和不确定项。
 
 ## B — 边界
+- 他人不是纯粹由推理构造出来的对象，但也不是完全透明、可被直接占有的意识。
+- 不能用身体表现直接作出超范围的心理诊断。
+- 上述步骤是项目级迁移，不是原著的心理测验方法。
 
-直接感知会误读：解析要求核对；故本卡要求问（二·4）。
-
-### 使用纪律
-
-- R 段为解析稿对 二·4 的转述。
-- 须三处直接感知。
-- 须一条核对。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field`
-- `cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech`
-- `cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part II, Chapter IV, pp. 398–420.
