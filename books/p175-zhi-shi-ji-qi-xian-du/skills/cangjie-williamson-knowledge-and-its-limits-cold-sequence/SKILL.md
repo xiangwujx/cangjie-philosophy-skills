@@ -1,66 +1,43 @@
 ---
 name: cangjie-williamson-knowledge-and-its-limits-cold-sequence
 description: |
-  当有人说「我自己什么状态我最清楚」、「数据我最懂」时使用：内省边界测试——在细微变化中检验你对自身状态的判断是否可靠；判据是「一段连续变化记录＋一条判据失效点」。适用于自我评估、健康管理、情绪管理、绩效自评。不适用于须依医学检测判定的事项（按检测）。英文触发： the cold morning sequence.
-source_book: 蒂莫西·威廉姆森《知识及其限度》
-source_chapter: 「明证性」章（寒冷序列）
-tags: [williamson, case, cangjie]
-related_skills: [cangjie-williamson-knowledge-and-its-limits-safety-not-justification, cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state, cangjie-williamson-knowledge-and-its-limits-limits-of-infallibility]
----
+  当主体被认为只要某个状态真实存在，就必然能够当下知道它时使用。依据第四章反明证性与第五章边缘／迭代讨论：渐变过程中的细微差异可能低于主体辨别能力。
+source_book: Timothy Williamson, Knowledge and Its Limits
+source_chapter: "Chapter 4, Anti-Luminosity, pp. 93–113; Chapter 5, Margins and Iterations"
+source_edition: "Oxford University Press, 2000"
+provenance: author-argument
+application_type: epistemological-framework
+tags: [williamson, anti-luminosity, self-knowledge, discrimination]
+related_skills: [cangjie-williamson-knowledge-and-its-limits-modal-epistemology, cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state]
+# 反明证性：状态成立，不保证主体当下知道它成立
 
-# 清晨变暖的例子：内省不是万能的
+## R — 原著依据
+第四章“Anti-Luminosity”反驳一种常见设想：只要某个状态成立，主体就总能知道或处于能够知道该状态成立的位置。Williamson以渐变过程为核心论证，指出相邻时刻的微小差异可能低于主体的辨别能力；如果每一时刻都能明确知道自己处于何种状态，就会产生矛盾。OUP摘要明确概括：不存在非平凡的明证性条件。
 
-## R — 原文 / 原著方法论资源
-
-解析述全书最常用判例「黎明时分的寒冷序列」：在清晨逐渐回暖中，每一时刻你都很可能冷，但相邻时刻的判断是否安全无从保证；逐步推演表明没有任何条件能保证「处于该条件时必然知道自己处于该条件」（明证性章）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-变一点你察觉不到，变多了你就判断错了。
+## I — 理论骨架
+一个状态真实存在，不意味着主体在每个时刻都能识别它。主体对自身状态的认识受辨别能力、信息和时间变化限制；知识并非对主体完全透明。
 
 ## A1 — 原著中的应用
-
-解析稿把寒冷序列判为反明证性的核心判例（明证性章）。
+“逐渐变暖的早晨”一类渐变案例说明：主体可能在每个相邻时刻都无法辨认微小变化，却在较长时间后明显感到温度变化。类似结构也可用于分析疼痛、疲劳或其他渐变状态，但不能把例子直接当作医学诊断。
 
 ## A2 — 触发场景
+管理者或研究者假定，主体只要处于某种状态，就必然能够即时、准确地报告该状态。
 
-「我最了解自己」——一句话堵住所有反馈。
+## E — 论证检查步骤
+1. 明确被认为具有明证性的状态条件。
+2. 构造一个逐渐变化的连续过程。
+3. 检查相邻阶段的差异是否低于主体辨别阈值。
+4. 检查“每一阶段都能知道自己处于该状态”的假设。
+5. 分析该假设与渐变过程之间是否产生矛盾。
+6. 修正关于自我认识透明性和即时报告能力的预设。
 
-## E — 可执行步骤
-
-1. 选一个你自认清楚的状态
-2. 连续七天记同一指标
-3. 标出你判断与记录不符的日子
-4. 找一个临界点
-5. 写一条外部校验办法
-6. 执行一周
-
-**预期产出**：状态、七天、不符、临界、校验、执行。
-
-**判停条件**：须依医学检测判定的事项，按检测。
+**预期产出**：状态条件、渐变序列、辨别限制和反明证性结论。
 
 ## B — 边界
+- 反明证性不等于主体通常无法知道自己的心理状态。
+- 它反对的是所有非平凡状态都必然对主体完全透明的强主张。
+- 不能由此否定自我报告、测量或日常判断的价值。
 
-自我怀疑不宜过度：解析只限边界；故本卡限一项（明证性章）。
-
-### 使用纪律
-
-- R 段为解析稿对 明证性章 的转述。
-- 须一段连续变化记录。
-- 须一条判据失效点。
-
-## 相关 Skills
-
-- `cangjie-williamson-knowledge-and-its-limits-safety-not-justification`
-- `cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state`
-- `cangjie-williamson-knowledge-and-its-limits-limits-of-infallibility`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：蒂莫西·威廉姆森《知识及其限度》（解析稿：蒂莫西·威廉姆森《知识及其限度》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Williamson, *Knowledge and Its Limits* (2000), Chapter 4, pp. 93–113; Chapter 5.
+- OUP Chapter 4 abstract: https://academic.oup.com/book/12538/chapter-abstract/162296146
