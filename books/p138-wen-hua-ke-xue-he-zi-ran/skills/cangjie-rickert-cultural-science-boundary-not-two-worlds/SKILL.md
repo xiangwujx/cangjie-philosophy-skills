@@ -1,66 +1,52 @@
 ---
 name: cangjie-rickert-cultural-science-boundary-not-two-worlds
 description: |
-  当有人把「自然科学」与「人文社科」当成两块互不通气的领地时使用：界限澄清——同一对象可用两种概念形成处理，界限在方法不在实体；判据是「一句澄清＋一个同一对象两做法的例子」。适用于学科对话、课程设计、跨部门协作、评审。不适用于须依学科目录归属的机构设置（按编制）。英文触发： a methodological, not ontological, divide.
+  当自然科学与历史文化科学被当成研究两个不同世界时使用：说明两者处理的是同一现实，只是采用不同的概念形成视角；判断研究是否需要普遍化、个别化或混合方法。判据是“同一对象＋不同方法视角＋各自选择原则”。英文触发： one reality, different methodological viewpoints.
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
-source_chapter: 一 第 4 层 限度判据；判定说明
-tags: [rickert, boundary, cangjie]
-related_skills: [cangjie-rickert-cultural-science-heterogeneous-continuum, cangjie-rickert-cultural-science-two-kinds-of-simplification, cangjie-rickert-cultural-science-objectivity-via-values]
----
+source_chapter: "Abschnitt VII–VIII, pp.38–39, 53–54"
+tags: [rickert, method, boundary, cangjie]
+related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-two-kinds-of-simplification, cangjie-rickert-cultural-science-objectivity-via-values]
 
-# 自然与历史不是两个世界，是两种看法
+# 自然与历史是同一现实的不同方法视角
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-限度判据：自然与历史不是两个实在界，而是两种概念形成——同一对象既可被普遍化处理，也可被个别化处理（一 第 4 层）。
+李凯尔特明确指出，自然与历史不是两种不同的现实，而是同一现实在不同认识视角下形成的逻辑概念：自然侧重一般性，历史侧重特殊性和个别性。两种方法在实际研究中会交叉，不能把它们理解为彼此隔绝的实体领域。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+先确认研究对象相同，再比较不同概念形成方式会选择什么、舍弃什么。
 
-分界在方法，不在对象。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把「限度判据」判为三组判据之一（一 第 4 层）。
-
-## A2 — 触发场景
-
-「这是文科的事，别拿数据来」。
+跨学科讨论把“自然科学”和“人文社会科学”当成互不相通的两块领地，无法解释同一对象为什么可以有不同研究路径。
 
 ## E — 可执行步骤
 
-1. 写下那个对象
-2. 做法一：普遍化（找规律）
-3. 做法二：个别化（讲这一次）
-4. 指出两做法各自的产出
-5. 写一句界限澄清
-6. 据此安排协作分工
+1. 明确同一研究对象和问题范围。
+2. 说明普遍化方法会抽取哪些共同特征。
+3. 说明个别化方法会保留哪些独特特征及文化意义。
+4. 比较两种方法各自能够回答和不能回答的问题。
+5. 判断当前研究是否需要一种方法，或需要两者分工配合。
+6. 明确方法差异，不把它误写成两个互不相干的现实世界。
 
-**预期产出**：对象、两做法、产出、澄清、分工。
+**预期产出**：共同对象、两种视角、选择原则、解释范围、协作方式。
 
-**判停条件**：须依学科目录归属的机构设置，按编制执行。
+## B — 边界与使用纪律
 
-## B — 边界
-
-界限也有历史：解析稿指出他对「精神科学」术语的拒绝含立场；故本卡要求说明术语选择（一 第 1 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 一、判定说明 的转述。
-- 须同一对象两做法。
-- 须写分工。
+- 方法差异不意味着自然科学与文化科学可以无条件互换。
+- 李凯尔特承认两种方法在实际研究中相互渗透；本卡不能把方法区分固化为学科壁垒。
+- 将该原则迁移到跨部门协作或课程设计，是项目级应用。
+- “同一对象两种做法”的六步流程是项目级操作化，不是作者原文程序。
 
 ## 相关 Skills
 
-- `cangjie-rickert-cultural-science-heterogeneous-continuum`
-- `cangjie-rickert-cultural-science-two-kinds-of-simplification`
-- `cangjie-rickert-cultural-science-objectivity-via-values`
+- `cangjie-rickert-cultural-science-generalizing-idiographic`：区分普遍化与个别化方法。
+- `cangjie-rickert-cultural-science-two-kinds-of-simplification`：说明科学概念形成的选择原则。
+- `cangjie-rickert-cultural-science-objectivity-via-values`：理解历史文化研究的价值选择和客观性。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：海因里希·李凯尔特《文化科学和自然科学》（解析稿：海因里希·李凯尔特《文化科学和自然科学》.md）
-- **蒸馏日期**：2026-12-23。
+Heinrich Rickert, *Kulturwissenschaft und Naturwissenschaft* (1899), Abschnitt VII–VIII, pp.38–39, 53–54.
+
+蒸馏日期：2027-01-01。
