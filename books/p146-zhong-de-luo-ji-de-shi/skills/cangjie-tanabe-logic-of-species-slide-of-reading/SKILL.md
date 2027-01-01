@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- 本卡为P145/P146跨文本项目工具；其判断须分别依据两部作品的原文，不属于田边单篇原著方法。
 - 须一处滑移。
 - 须一句修正。
 
