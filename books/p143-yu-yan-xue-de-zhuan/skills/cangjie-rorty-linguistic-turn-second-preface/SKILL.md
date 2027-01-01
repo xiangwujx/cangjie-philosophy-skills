@@ -3,12 +3,13 @@ name: cangjie-rorty-linguistic-turn-second-preface
 description: |
   当你要复盘一次旧决策、旧方案、旧主张，却怕否定自己的过去时使用：再版序法——以「当时不知、如今看出」的格式重读旧作；判据是「一处旧判断＋一条今日修正」。适用于工作复盘、项目结项、个人总结、制度修订。不适用于须对外统一表述的正式发布文本（按口径）。英文触发： read your old work again.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 1.1；1.3；1.4 批判 ③
+source_chapter: 1992 edition: “Ten Years After” and “Twenty-Five Years After”
+provenance: author_retrospective_essays_plus_project_level_revision_protocol
 tags: [rorty, review, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-linguistic-turn-therapy-no-cure, cangjie-rorty-linguistic-turn-diagnosis-not-verdict]
 ---
 
-# 二十五年后：再版序是最诚实的文体
+# 十年与二十五年后：两篇回顾
 
 ## R — 原文 / 原著方法论资源
 
