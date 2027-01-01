@@ -1,9 +1,10 @@
 ---
 name: cangjie-priest-logic-short-intro-explosion-principle
 description: |
-  当一份材料里同时存在两个互相矛盾的判断，却被用来支持各种结论时使用：爆炸检查——指出「A 与 非 A 同时成立则可推出任意结论」，因此必须先修矛盾再谈推论；判据是「一对矛盾＋一处修正」。适用于材料审核、调研报告、舆情分析、学术写作。不适用于须先稳住局面的应急处置（按应急）。英文触发： from a contradiction anything follows.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.2；2 章；5 章
+  当一份材料包含互相矛盾的判断，却有人据此推出任意结论时使用：先辨认矛盾是否真实、是否同一时间/对象/口径，再区分经典逻辑与弗协调逻辑；判据是「矛盾定位＋逻辑框架＋处理决定」。适用于材料审核、调研报告、舆情分析、学术写作。不适用于须先稳住局面的应急处置（按应急）。英文触发： from a contradiction anything follows.
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.5 Self-reference; paraconsistent logic and the principle of explosion
+provenance: author_paraconsistent_logic_plus_project_level_inconsistency_triage
 tags: [priest, contradiction, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-priest-logic-short-intro-validity-vs-truth]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 ## R — 原文 / 原著方法论资源
 
-「q 与 ¬q 推出任意 p」是经典逻辑的空洞有效式；普里斯特以弗协调逻辑拒绝此爆炸原则，主张某些矛盾可既真又假（1.2 案例；第 5 章）。
+经典逻辑的爆炸原则允许从矛盾推出任意命题；弗协调逻辑则试图阻断这种推理，使包含矛盾的理论不至于变得平庸。Priest的真矛盾论进一步主张某些矛盾既真又假。本卡不能把“发现矛盾就修掉”当作作者结论。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 ## A1 — 原著中的应用
 
-解析稿把「拒绝矛盾前提可推出任意结论的爆炸原则」判为弗协调逻辑的要点（1.1 作者全传）。
+第5章围绕自指悖论及其逻辑后果展开；Priest的弗协调立场要求区分矛盾与平庸化。本卡的材料核查步骤是项目级工具，必须先确认采用经典逻辑还是弗协调逻辑。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 
 ## B — 边界
 
-弗协调逻辑非纵容矛盾：解析稿载其为普里斯特的研究纲领；故本卡默认先修矛盾（1.1）。
+弗协调逻辑不意味着任意矛盾都可忽略；它只拒绝从矛盾推出任意结论。实务中先核对时间、对象、口径和来源，再决定修正、保留或标注冲突；不能默认全部修掉，也不能用真矛盾论为资料混乱辩护。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-paradox-recheck, cangjie-pries
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
