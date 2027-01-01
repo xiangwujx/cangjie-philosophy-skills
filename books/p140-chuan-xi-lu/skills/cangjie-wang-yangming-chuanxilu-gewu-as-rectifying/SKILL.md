@@ -9,7 +9,7 @@ tags: [wangyangming, practice, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-practice-in-affairs, cangjie-wang-yangming-chuanxilu-knowing-and-acting, cangjie-wang-yangming-chuanxilu-self-examination]
 ---
 
-# 格物不是研究万物，是正事
+# 格物：正其不正以归于正
 
 ## R — 原文 / 原著方法论资源
 
