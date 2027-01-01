@@ -1,9 +1,9 @@
 ---
 name: cangjie-taylor-sources-of-the-self-recognition-struggle
 description: |
-  当一个群体（村民、职工、少数民族、外来者）反复要求「被看见」而你只当它是情绪时使用：承认分析——查它要的是什么承认（存在、贡献、差异、权利），谁有能力给；判据是「一种承认＋一个能给的人」。适用于民族与地域工作、群体关系、单位内部公平、家庭关系。不适用于须依法处置的群体性事件（按法定）。英文触发： recognition is a struggle.
-source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 2 学术坐标；第五部分
+  【来源隔离：不得作为P128《自我的根源》原著Skill调用】本卡的承认政治框架主要对应Taylor 1992年独立论文《The Politics of Recognition》，应在独立来源项目中使用；当前保留仅供迁移与来源追踪。适用于民族与地域工作、群体关系、单位内部公平、家庭关系。不适用于须依法处置的群体性事件（按法定）。英文触发： recognition is a struggle.
+source_book: 查尔斯·泰勒《The Politics of Recognition》（1992；待迁移至独立来源项目）
+source_chapter: 1992年独立论文（非1989年《自我的根源》章节）
 tags: [taylor, recognition, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-strong-evaluation-map]
 ---
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 ## A1 — 原著中的应用
 
-解析稿在学术坐标中标出本书与承认政治论战的直接关系（2 学术坐标）。
+1992年论文《The Politics of Recognition》讨论现代政治中的承认诉求、身份误认及其伤害；本卡应迁移到该论文的独立来源项目。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 ### 使用纪律
 
-- R 段为解析稿对 2、第五部分 的转述。
+- 本卡不属于1989年《自我的根源》的已核验Skill，暂停在P128中调用。
 - 须判类型。
 - 须兑现。
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《The Politics of Recognition》（1992）；当前文件原属P128，已标记来源隔离，待迁移
 - **蒸馏日期**：2026-12-23。
