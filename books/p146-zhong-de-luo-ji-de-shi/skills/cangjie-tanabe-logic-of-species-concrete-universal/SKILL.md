@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 # 普遍不是抽象的人类，是在某处实现的
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 原著讨论类、种、个的辩证媒介关系，并强调种是具有具体历史与社会内容的特殊共同体。“具体普遍”可以作为比较性解释标签，但本轮未确认它是田边在目标论文中使用的固定术语。不能把它直接翻译成“普遍政策在地方落地”或“地方特殊性”。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 普遍要落在某处，才不是空话。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡是项目级比较解释工具；若使用“具体普遍”一词，必须注明其理论来源和解释性质，不冒称田边原文术语。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级研究工具；文本依据与适用边界见 SOURCE-AUDIT.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《种的逻辑的世界图式》（解析稿：田边元《种的逻辑的世界图式》.md）
+- **来源依据**：田边元《種の論理と世界図式》；本轮核读范围与版本编辑说明见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
