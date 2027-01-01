@@ -7,7 +7,7 @@ P073 **尚未全书结案**。当前GitHub中有**9张正式Skill**。本轮通�
 - **第一卷《Ordinatio》**：序论qq.1–7、d.2 qq.3–8、d.3 qq.5–8及OTh III d.9 q.3已有主要方法提炼。OTh III d.4–d.18仍需按批判版原文核验；本轮已取得并筛查Lyon 1495见证中的d.4–d.18若干问次（包括d.4–d.8、d.9 q.3、d.10 q.1–2、d.11 q.2、d.12 q.2、d.13 q.1、d.14 q.1–2、d.15 q.1、d.16 q.1、d.17 qq.1–8、d.18 q.1）。其中d.9 q.3、d.12 q.2、d.14 q.2、d.17 q.3与OTh III同号问次的问文主题不同，具体差异见第74节。OTh IV d.19 q.1、d.20 q.un.、d.22 q.1、d.23 q.un.、d.24 q.2、d.26 q.1、d.27 q.3、d.28 q.un.、d.30 qq.1–4、d.31 q.un.、d.35 q.4、d.36 q.1、d.37 q.un.、d.41 q.un.、d.43 q.1、d.44 q.un.已有不同等级的方法证据；d.25 q.un.、d.29 q.1、d.32–34等仍需批判版文本或跨版本映射，d.41 q.un.与d.43 q.1主要依据二手引文/重建。d.39、d.45–d.48已有相应审计记录。
 - **第二卷《Reportatio》**：已筛查qq.1–2、q.5–7、q.10、qq.12–20的若干方法；q.3、q.8属于附加争辩文本。q.4、q.9、q.11已取得SCTA/LombardPress所录Lyon 1495拉丁转录并完成整问方法筛查；OTh V批判版逐行映射仍待核，旧手稿编号qq.21–24尚需与批判版卷次映射。
 - **第三卷《Reportatio》**：qq.1–11已完成候选筛查；qq.12–15排除为附加争辩文本。
-- **第四卷《Reportatio》**：q.1–2、q.6–14已有筛查记录；qq.3–5只有组内引文定位，未逐问结案；q.15–16不纳入原始Reportatio核心。
+- **第四卷《Reportatio》**：q.1–2、q.6–14已有筛查记录；qq.3–5已取得问题标题、Lyon 1495拉丁转录及Hagedorn 2021整组英译，确认三问围绕洗礼、恩宠、罪责与惩罚，方法筛查已结案；q.15–16不纳入原始Reportatio核心。
 
 9张正式Skill分别为：真实区分与理智区分、共相概念、直觉与抽象认识、神学与科学、先后关系、意志符合、关系与本体论审查、心灵/感觉能力个体化、限定/复指命题逻辑。相近方法并入现有Skill，不因每个新问次而机械增卡；只有原典锚点和方法价值均足够时才新增。
 
@@ -91,7 +91,7 @@ P073 **尚未全书结案**。当前GitHub中有**9张正式Skill**。本轮通�
   - 第一卷：OTh III d.4–d.18批判版逐问映射仍未完成；本轮已筛查若干Lyon 1495替代见证，不能据此宣称OTh III同号问次已核验。OTh IV d.19–d.38、d.40–d.44仍需筛查。d.39、d.45–d.48已有相应审计记录。
   - 第二卷：OTh V q.4、q.9、q.11已有1495年里昂版完整问文转录并完成方法筛查；尚需核对与1981年OTh V批判版的逐行对应；q.3与q.8依据Boehner的手稿研究不纳入原始Reportatio核心。旧手稿清单中的qq.21–24尚未与1981年批判版逐项映射，不能直接计作遗漏问次。
   - 第三卷：OTh VI qq.1–11已完成候选筛查；qq.12–15属于附加争辩问题，不纳入原始Reportatio核心。
-  - 第四卷：OTh VII q.1、q.2、q.6–q.14已有筛查记录；qq.3–5只完成组内引文定位，题目、分界和论证尚未逐问核验。q.15–16不计入原始Reportatio核心，其中q.16作者归属较可信但文本身份另有标注。
+  - 第四卷：OTh VII q.1、q.2、q.6–q.14已有筛查记录；qq.3–5已确认题目、文本结构和主要论证：q.3、q.4各有短问文，q.5集中呈现对三问的综合答复；Hagedorn 2021第27章整组翻译确认其为Rep. IV qq.3–5。方法审计已结案，批判版逐行映射不再作为阻止结案的条件。q.15–16不计入原始Reportatio核心，其中q.16作者归属较可信但文本身份另有标注。
 - 只有当原典支持独立、可操作的方法时才新增Skill；相近方法优先并入现有卡。不得把“目录覆盖”当作新增Skill的理由，也不得把二手研究者的系统重建直接归给奥卡姆。
 
 
@@ -957,7 +957,7 @@ Reportatio IV, q.13, OTh VII, p.275。Marilyn McCord Adams在“Aristotelian Sub
 来源：OTh VII, q.13, p.275；Marilyn McCord Adams, “Aristotelian Substance and Supposits,” pp.18–19；Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham*, pp.295–298。
 
 
-## 58. OTh VII Reportatio IV, qq.3–5：规范秩序与神圣债务（组内引文已核，逐问结构未核）
+## 58. OTh VII Reportatio IV, qq.3–5：规范秩序与神圣债务（旧记录，已由第80节补足）
 
 Nicolás Vaughan在讨论奥卡姆的认知内容与绝对能力时，引用Reportatio IV, qq.3–5, OTh VII, p.45, ll.17–19：“*Deus nullius est debitor nisi quia sic ordinavit; de potentia tamen absoluta potest facere contrarium cum creatura sua sine omni iniuria*”；并另定位OTh VII, p.55。该引文表明：上帝对受造者并不因受造者自身而负有独立债务；受造者的应得关系和相应义务依赖上帝已经设定的秩序。讨论绝对能力时，须将当前已设定秩序与上帝能够设定的其他可能秩序区分。
 
@@ -1383,3 +1383,39 @@ SCTA资源 *wo8uy7-d1e1566*、*wo8uy7-d1e1578*、*wo8uy7-d1e1590*、*wo8uy7-d1e1
 **证据边界：**已取得Lyon 1495完整拉丁转录，足以支持该见证中的方法筛查；尚未与OTh IV批判版逐问映射。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.41 q.1, resource *wo8uy7-d1e1736*, Lyon 1495, pp.263v–265r；OTh IV d.41 q.un.另见John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221。
+
+
+## 80. Reportatio IV, qq.3–5：洗礼、恩宠、罪责与惩罚（整组方法审计结案）
+
+本轮通过SCTA/LombardPress取得Lyon 1495的Reportatio IV qq.3–5拉丁转录，并以Eric W. Hagedorn 2021年英译本第27章交叉核对。Cambridge出版社目录明确将第27章标注为“On the Infusion of Virtue and Grace and the Removal of Guilt in Baptism”，来源为*Reportatio* IV, qq.3–5，页315–331。由此确认此前只有组内引文的qq.3–5，确实构成一个关于洗礼效果的连续专题。
+
+### 三问标题
+
+- q.3：*Utrum quilibet digne recipiens sacramentum baptismi recipiat gratiam et omnes virtutes necessarias ad salutem*（是否每一个适当地领受洗礼圣事的人，都获得恩宠及救恩所必需的一切德性）。
+- q.4：*Utrum baptismus tollat omnem culpam*（洗礼是否除去一切罪责）。
+- q.5：*Utrum omnis poena in baptismo remittatur*（洗礼是否解除一切惩罚）。
+
+Lyon 1495转录中，q.3与q.4的问文各自简短；q.5文本包含综合答复，开头明确以“关于这些问题”引出后续讨论。Hagedorn将三问作为一个整组专题翻译，故不应强行把综合答复拆成三个互不相干的论证。
+
+### 综合论证结构
+
+1. **罪责与恩宠**：按上帝绝对能力，上帝可以不注入恩宠而解除罪责；但在当前实际秩序中，洗礼通常伴随恩宠注入。实际秩序中的共现不等于逻辑上的不可分离。
+2. **神学德性与道德德性**：分别检验恩宠/爱德是否依赖信德与望德、是否依赖道德德性，以及是否所有道德德性都会被注入。奥卡姆不允许从行为之间的自然依赖直接推出习性之间的本体依赖。
+3. **注入习性与习得习性**：自然习得的德性与超自然注入的德性可能因来源、目的与形式条件不同而有物种差异；相似行为不必来自同一种习性。
+4. **永恒与暂时惩罚**：洗礼在当前神圣秩序中解除永恒惩罚；暂时惩罚还须区分成人对既往罪行承担的自愿补赎义务与饥饿、口渴、死亡等自然惩罚。前者可在洗礼中解除，后者通常保留。
+5. **障碍条件**：若受洗者设置障碍，例如在相关时刻仍实际犯有未被解除的罪，洗礼不产生预期的罪责解除效果。
+6. **圣事因果**：上帝是实际产生恩宠与罪责解除效果的有效因；洗礼在神圣制度中是*causa sine qua non*，即必要条件，而不是自然生产性有效因。
+
+### 方法处置
+
+- “罪责/恩宠/永恒惩罚/暂时惩罚/德性习性”分层，及自然习得习性与超自然注入习性的区分，已并入will-conformity Skill。
+- “圣事作为*causa sine qua non*而非有效因”已补入priority-relations Skill，并与Reportatio IV q.1的制度性必要条件分析合并。
+- 不新增Skill；整组方法审计结案。
+
+### 证据边界
+
+- 直接拉丁转录：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 4, qq.3–5, resources *wo8uy7-d1e2331*, *wo8uy7-d1e2343*, *wo8uy7-d1e2356*, witness Lyon 1495, fol.401r–403v。
+- 英译交叉核对：Eric W. Hagedorn, ed. and trans., *William of Ockham: Questions on Virtue, Goodness, and the Will* (2021), ch.27, pp.315–331；Cambridge目录明确标注Rep. IV, qq.3–5。
+- 批判版定位：OTh VII, pp.43–55；Nicolás Vaughan另引p.45, ll.17–19及p.55，支持“上帝并非受造者的债务人，当前秩序由神圣设定”这一论点。
+- 本节按轻量实用标准完成整组方法筛查；未逐行校勘Lyon 1495与OTh VII所有异文，不将其表述为学术版校勘完成。
+
