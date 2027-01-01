@@ -38,5 +38,7 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-degrees-of-k
 - “理解力的范围”不是固定不变的个人能力清单，知识可以通过方法和证据改进。
 - 不得把洛克的概率论等同于现代统计概率模型。
 
+- 洛克把知识理解为心灵对观念一致或不一致的知觉，并区分同一/差异、关系、共存/不共存和现实存在等方面；知识范围应按这些可知关系逐项判断。
+
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book I, Chapter I; Book IV, Chapters I–III.
