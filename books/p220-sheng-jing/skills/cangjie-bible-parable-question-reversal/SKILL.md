@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《路加福音》10:25–37
 tags: [bible, gospel, parable, moral-reframing]
-related_skills: []
+related_skills: [cangjie-bible-cross-boundary-emergency-care]
 ---
 
 # 比喻中的问题反转：从“谁算邻舍”转向“谁成为邻舍”
@@ -33,6 +33,10 @@ related_skills: []
 ## A1 — 原著中的应用
 
 《路加福音》10:29–37 没有直接提供一份“邻舍定义清单”，而是通过角色对照、行动差异和结尾反问，使听者自己说出判断，再把判断转化为行动命令。
+
+## 与即时救助方法卡的分工
+
+本卡关注提问方式如何从资格边界转向行动责任；`cangjie-bible-cross-boundary-emergency-care`关注撒玛利亚人如何实施即时救助、转介和持续照护。两者依据同一比喻，但提炼对象不同。
 
 ## A2 — 触发场景
 
