@@ -1,66 +1,42 @@
 ---
 name: cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge
 description: |
-  当你被要求对一个超出掌握范围的问题下结论时使用：界限声明——划出可知区与不可知区，只在可知区下判断；判据是「一条可知边界＋一条范围外的处置」。适用于风险评估、专家意见、政策论证、理论研究。不适用于须依法定职责必须作出决定的事项（按法定职责）。英文触发： know the candle's reach.
-source_book: 约翰·洛克《人类理解论》
-source_chapter: 第四卷（知识的范围）
-tags: [locke, limits, cangjie]
-related_skills: [cangjie-locke-essay-concerning-human-understanding-substance-unknown, cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion]
----
+  当问题超出理解力可把握的范围，或把知识、推测与信念混为一谈时使用。依据洛克第一卷和第四卷：先调查理解力的能力，再界定知识范围、概率判断和适当的同意程度。
+source_book: John Locke, An Essay Concerning Humane Understanding
+source_chapter: "Book I, Chapter I; Book IV, Chapters I–III and related chapters"
+source_edition: "1700 fourth edition"
+provenance: author-method
+tags: [locke, limits, knowledge, epistemology]
+related_skills: [cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge, cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-substance-unknown]
+# 先查理解力的范围再展开问题
 
-# 知道自己的灯照多远
+## R — 原著依据
+洛克在开篇说明，本书要研究人类知识的起源、确定性和范围，以及信念、意见和同意的根据与程度。他提出先调查观念来源，再考察知识能够达到什么程度，最后研究超出确定知识时应如何调节同意。知识的范围受理解力及其观念材料限制；超出范围时，应承认无知并合理使用概率判断。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+先检查问题是否适合人类理解力，再判断所需证据能否支持知识；若不能达到知识，转入概率、判断和意见，而不是强求证明或全盘怀疑。
 
-解析述本书第四卷：知识的范围有限——认清理解力的界限，是本书的写作目的（第四卷；献辞「管家的灯」之意）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-灯照到哪儿，话就说到哪儿。
-
-## A1 — 原著中的应用
-
-解析稿把范围有限判为第四卷的主旨（第四卷）。
+## A1 — 原著中的论证
+洛克用“管家的灯”作比喻：灯光足以照亮我们必须处理的事务，不必因为它不能照亮一切，就拒绝使用它所能照亮的部分。
 
 ## A2 — 触发场景
+决策者被要求对一个超出证据、能力或概念范围的问题作出绝对判断。
 
-什么都敢下结论。
+## E — 执行步骤
+1. 明确待回答的问题及其对象。
+2. 检查所用观念是否清晰、确定且有来源。
+3. 判断问题涉及观念之间的关系，还是外部存在事实。
+4. 评估现有能力和证据能否达到知识。
+5. 若不能达到知识，转入概率判断并标明依据。
+6. 明确哪些部分暂时不可知。
+7. 将判断范围限定在理解力能够支持的范围内。
 
-## E — 可执行步骤
-
-1. 写下被问的问题
-2. 划可知区（三条能核的）
-3. 划不可知区
-4. 写一句界限声明
-5. 给出范围外的处置（暂缓／求援）
-6. 记录后续
-
-**预期产出**：问题、可知、不可知、声明、处置、后续。
-
-**判停条件**：须依法定职责必须作出决定的事项，按法定职责。
+**预期产出**：问题范围、观念基础、知识可能性、概率判断和不可知边界。
 
 ## B — 边界
+- 洛克并未主张只要有不确定性就停止研究；他要求把精力用于可达到的知识和合理判断。
+- “理解力的范围”不是固定不变的个人能力清单，知识可以通过方法和证据改进。
+- 不得把洛克的概率论等同于现代统计概率模型。
 
-划界易成推责：解析要求仍给处置；故本卡要求写出（第四卷）。
-
-### 使用纪律
-
-- R 段为解析稿对 第四卷 的转述。
-- 须一条可知边界。
-- 须一条范围外的处置。
-
-## 相关 Skills
-
-- `cangjie-locke-essay-concerning-human-understanding-substance-unknown`
-- `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge`
-- `cangjie-locke-essay-concerning-human-understanding-probability-opinion`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《人类理解论》（解析稿：约翰·洛克《人类理解论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book I, Chapter I; Book IV, Chapters I–III.
