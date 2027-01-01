@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones II, IV–V, VIII, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV–V, VIII, XXII q.1, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -96,6 +96,26 @@ d.8 qq.1–6进一步检验属、种差与定义。奥卡姆反对把亚里士�
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.8 qq.1–6, resources *wo8uy7-d1e700*, *wo8uy7-d1e712*, *wo8uy7-d1e724*, *wo8uy7-d1e736*, *wo8uy7-d1e749*, *wo8uy7-d1e761*, Lyon 1495, pp.154v–166r。
 
+## 补充：名称能否专指某对象，与概念是否由直接认识产生，是两个问题（Ordinatio I, d.22 q.1）
+
+d.22 q.1讨论“在世者能否设定一个名称，以区别地表示神圣本质”。奥卡姆的论证区分：
+- **名称的指称范围**：某名称是否按约定只表示上帝/神圣本质，不表示其他对象；
+- **概念的获得方式**：使用者是否通过对神圣本质的直接认识获得该概念；
+- **名称的设定行为**：名称是否由在世者根据其可得的认识与表达目的而设定。
+
+因此，某名称可以被设定为只表示上帝，并不意味着使用者已经直接把握神圣本质，也不意味着其概念必须来自对神圣本质的直接直观。反过来，使用者没有直接认识神圣本质，也不能单独证明他无法设定一个只指称上帝的名称。名称的独特指称与概念的认识来源必须分别论证。
+
+**执行步骤：**
+1. 先问名称在语言约定中指称什么对象，判断它是否排他地指称某一对象。
+2. 再问使用者凭什么获得或构成该名称所依赖的概念：直接认识、因果推理、描述性概念，还是共同语言约定。
+3. 区分“名称只表示X”与“使用者直接认识X”；前者不自动推出后者。
+4. 区分“能够设定一个专指X的名称”与“能够穷尽或理解X的本质”；命名不等于本质把握。
+5. 若名称来自描述或推理，明确其描述内容与实际指称对象，避免把名称的排他指称误当作概念内容的充分性。
+
+**边界：**该论证讨论上帝命名与自然理性认识的限度。可迁移的是名称指称、概念来源与命名行为的区分；不能由此推断所有专名都能在缺少任何识别条件时任意指称对象。
+
+来源：Ockham, *Ordinatio* I, d.22, q.1, OTh IV, p.45；Harry Klocker, *William of Ockham and the Divine Freedom*, 对该问的拉丁引文与解释。
+
 ## A1 — 原著中的应用
 
 奥卡姆逐一检验当时关于共相的实在论方案，指出若把共相当作个体之外或个体之内的真实实体，会与个体性、述谓关系及其他承诺发生冲突。其自己的论证将普遍者理解为能够述说多个个体的概念或符号，而非一个额外的外在实体。
@@ -127,7 +147,7 @@ d.8 qq.1–6进一步检验属、种差与定义。奥卡姆反对把亚里士�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；尤其d.2 q.7与d.4 q.1。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；d.22, q.1；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
