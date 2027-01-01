@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-inquiry-community
 description: |
-  当你要判断某个结论是否「已经确立」，却面对众声喧哗时使用：区分两类同意——一时的多数意见与长期同行检验后的趋同；只以后者为准，并写明还需要多久检验；判据是「两类区分＋一处长期检验安排」。适用于学术判断、技术选型、政策评估、争议议题。不适用于须依表决程序的集体决定（按程序）。英文触发： truth is what inquiry would finally agree on.
+  当你要判断某个结论是否稳定时使用：区分当前多数意见与长期、公开、可重复的探究结果。Peirce在1877年本文强调外部实在与公共检验；“最终被所有探究者同意”的经典真理表述来自1878年《如何使我们的观念清楚》。英文触发： truth is what inquiry would finally agree on.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §V；并参1878年《如何使我们的观念清楚》§V／CP 5.408（跨篇补充）
 tags: [peirce, community, cangjie]
