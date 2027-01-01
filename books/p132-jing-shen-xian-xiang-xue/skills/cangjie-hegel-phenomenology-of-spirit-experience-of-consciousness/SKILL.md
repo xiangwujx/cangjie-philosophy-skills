@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-experience-of-consciousness
 description: |
   当你要真正学会一件事，却只靠背诵结论时使用：经验之路——按「以为如此→试→发现不成立→修正以为」走一遍，把每处摔倒记下；判据是「一段自走记录＋一处修正」。适用于学习法、干部培训、教学改革、自我修养。不适用于须按统一课程进度讲授的培训（按进度）。英文触发： walk the path yourself.
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明；一 阅读指引（SQ3R）
+source_chapter: Introduction; the phenomenological path of consciousness
+provenance: hegel_textual_method_plus_project_level_learning_application
 tags: [hegel, experience, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangjie-hegel-phenomenology-of-spirit-sense-certainty-critique, cangjie-hegel-phenomenology-of-spirit-unhappy-consciousness]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## R — 原文 / 原著方法论资源
 
-本书为「意识经验之路」：把意识、社会与历史形态写成一条自我检验的经验之路，为逻辑科学准备入口（质控说明 引《逻辑学》篇定位）。
+导论把现象学道路描述为意识对自身知识标准的经验：意识以某一标准判断对象，经验又显示对象与标准的关系发生变化，意识因而进入新的形态。将这一结构迁移为学习中的试做—失败—修正，是项目级应用。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿引库内《逻辑学》篇，把本书判为「意识经验之路」这一入口（质控说明）。
+导论说明意识并非被外部教师直接告知真理，而是在自身经验中发现其知识标准的不足；本卡把这一结构用于学习设计，不把它说成黑格尔原文提供的六步训练法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## B — 边界
 
-自走也可能绕圈：解析稿提示须有检验标准；故本卡要求写明摔倒处（一 阅读指引）。
+现象学经验不是任意试错或经验主义实验；每次转变有其概念上的必然性。现代学习应用必须明确检验标准，不能把个人试做等同于黑格尔的完整辩证运动。
 
 ### 使用纪律
 
