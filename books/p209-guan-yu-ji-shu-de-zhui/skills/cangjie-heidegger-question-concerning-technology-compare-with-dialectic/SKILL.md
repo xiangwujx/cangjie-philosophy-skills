@@ -1,66 +1,57 @@
 ---
 name: cangjie-heidegger-question-concerning-technology-compare-with-dialectic
 description: |
-  当两种批判路径被混为一路（都说「技术异化」），因而看不出它们各自给出的出路不同时使用：对读核——按「诊断方式＋出路」两栏对照；判据是「两派各一条诊断＋各一条出路」。适用于理论比较、课程设计、跨学科对话、读书会。不适用于须依单派作专论的研究（按单派）。英文触发： two critiques, two exits.
-source_book: 马丁·海德格尔《关于技术的追问》
-source_chapter: 二·2.4 学术坐标（同代对照）
-tags: [heidegger, reading, cangjie]
-related_skills: [cangjie-heidegger-question-concerning-technology-not-anti-technology, cangjie-heidegger-question-concerning-technology-saving-grows-in-danger, cangjie-heidegger-question-concerning-technology-essentialism-limit]
+  用于项目级比较海德格尔《关于技术的追问》与霍克海默、阿多诺《启蒙辩证法》的技术／理性批判。重点区分存在论的解蔽分析与社会历史、权力和经济结构批判；不能把两者统称为同一种“技术异化理论”。
+source_book: 海德格尔《关于技术的追问》；霍克海默、阿多诺《启蒙辩证法》
+source_chapter: Project-level comparison; Heidegger 1954 pp.9–40; Horkheimer/Adorno 1947 sections on enlightenment and culture industry
+provenance: project_comparative_tool
+tags: [heidegger, adorno, horkheimer, technology, critical-theory, cangjie]
+related_skills: [cangjie-heidegger-question-concerning-technology-essence-not-technical, cangjie-heidegger-question-concerning-technology-enframing]
 ---
 
-# 同样批工具理性，两条路子不同
+# 海德格尔与《启蒙辩证法》：两种技术批判路径
 
-## R — 原文 / 原著方法论资源
+## R — 项目级比较
 
-解析述同代对照：与《启蒙辩证法》——同批判工具理性，霍克海默／阿多诺用「内在批判加辩证翻转」揭示启蒙自我毁灭，海德格尔用「存在论追问」揭示座架与拯救；与阿伦特——同区分古代／现代活动，阿伦特以「行动／出生性」给政治出路，海德格尔以「沉思之思／诗意栖居」回应（2.4）。
+两者都反对把技术理解为完全中性的工具，也都追问现代理性如何支配自然和人。但其理论路径不同：
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+- **海德格尔**：从存在论和解蔽问题出发，分析现代技术如何以促逼式方式让现实显现为持存物（Bestand），并以Ge-stell规定人与世界的关系。
+- **霍克海默、阿多诺**：从社会历史、理性形式、自然支配、资本主义文化工业和社会权力出发，分析启蒙如何反转为新的支配。
 
-## I — 方法论骨架
+二者不能仅因都批判工具化，就被合并成同一理论。
 
-都在骂同一个东西，开的药完全不同。
+## I — 比较骨架
 
-## A1 — 原著中的应用
+明确比较问题 → 分别重建两种诊断路径 → 比较对象和机制 → 比较自由／解放的可能 → 标明不能互相替代之处。
 
-解析稿把同代对照判为坐标的一部分（2.4）。
+## A1 — 项目应用
 
-## A2 — 触发场景
+海德格尔的Ge-stell不是资本主义制度或文化工业的同义词；《启蒙辩证法》的文化工业分析也不能被还原为一种解蔽方式。两种分析可以对读，但必须保留各自理论层次。
 
-一句「都是批判技术理性」。
+## A2 — 适用场景
 
-## E — 可执行步骤
+- 研究者将海德格尔与法兰克福学派统称为“反技术”。
+- 讨论技术支配时，需要区分存在论条件和社会制度机制。
+- 需要比较两种理论提出的自由、解放或拯救可能。
 
-1. 列两派
-2. 各写诊断方式
-3. 各写给出的出路
-4. 标不可混处
-5. 写一句对照结论
-6. 复核
+## E — 比较步骤
 
-**预期产出**：两派、诊断、出路、不可混、结论、复核。
+1. 分别写出两位／两组作者的核心问题。
+2. 区分海德格尔的解蔽、Ge-stell与Bestand。
+3. 区分法兰克福学派的自然支配、工具化理性与文化工业。
+4. 比较两者如何理解主体、自然和社会结构。
+5. 比较其自由或解放路径。
+6. 标出概念不可互换的边界。
 
-**判停条件**：须依单派作专论的研究，按单派。
+**预期产出**：双理论问题表、诊断机制、主体观、出路及不可通约处。
 
 ## B — 边界
 
-对照会简化各自：解析要求不可混处；故本卡要求（2.4）。
+- 这是项目比较工具，不是海德格尔或霍克海默、阿多诺共同提出的方法。
+- 不把Ge-stell等同于资本主义或行政制度。
+- 不把文化工业等同于技术解蔽。
+- 不以术语相似替代理论结构比较。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对 2.4 的转述。
-- 须两派各一条诊断。
-- 须两派各一条出路。
-
-## 相关 Skills
-
-- `cangjie-heidegger-question-concerning-technology-not-anti-technology`
-- `cangjie-heidegger-question-concerning-technology-saving-grows-in-danger`
-- `cangjie-heidegger-question-concerning-technology-essentialism-limit`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《关于技术的追问》（解析稿：马丁·海德格尔《关于技术的追问》LY.md）
-- **蒸馏日期**：2026-12-23。
+每次比较必须先分别重建双方论证，再做对照；不能先设定“他们都在批判技术异化”再寻找例证。
