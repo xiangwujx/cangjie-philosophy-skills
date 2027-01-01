@@ -6,6 +6,7 @@ source_chapter: 观物篇五十一至五十三
 source_edition: 《四库全书》文渊阁本十四卷
 provenance: author-argument
 tags: [shaoyong, guanwu, ti-yong, relational-observation]
+related_skills: [cangjie-shaoyong-huangji-jingshi-value-typology-first, cangjie-shaoyong-huangji-jingshi-two-readings-of-text]
 ---
 
 # 从物之理、体用与变化观察万物
