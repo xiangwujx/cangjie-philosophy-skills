@@ -3,18 +3,19 @@ name: cangjie-shaoyong-huangji-jingshi-value-typology-first
 description: |
   当一个阶段划分（先进／一般／后进、四阶段论）被当成从事实归纳出来的，实际是先有框再套事时使用：框核——查这个四分是归纳来的还是先定的；判据是「一处框先于事的证据＋一条套框代价」。适用于考核分档、发展阶段的划分、文明比较、绩效评价。不适用于须依评定标准分档的事项（按标准）。英文触发： the typology comes first.
 source_book: 邵雍《皇极经世》
-source_chapter: 2.3；观点四
+provenance: author-argument-with-project-interpretation
+source_chapter: 观物篇五十三至五十五，尤其观物篇五十四
 tags: [shaoyong, critique, cangjie]
 related_skills: [cangjie-shaoyong-huangji-jingshi-framework-cost, cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth, cangjie-shaoyong-huangji-jingshi-two-readings-of-text]
 ---
 
 # 四分是先定的，史事是后填的
 
-## R — 原文 / 原著方法论资源
+## R — 原典依据与来源边界
 
-解析述皇帝王伯与观点四：以「皇」配春、「帝」配夏、「王」配秋、「伯」配冬，四等治道依次而降——这一配置把「历史」读作一条由盛而衰的序列，其价值判断先于史实编排：不是从史事归纳出阶段，而是先有四分，再把史事填进去；四分的依据是价值判断，非史实归纳（2.3；3.2）。
+观物篇五十四把春夏秋冬、《易》《书》《诗》《春秋》及皇、帝、王、伯作对应，并进一步区分道、德、功、力等治理方式。这里提供的是一套带有规范评价的历史／政治类型学；把它解释为“先有四等价值框架，再用历史人物和事件加以配置”是可检验的项目分析，不应冒充邵雍的原句或现代史学事实。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据《四库全书》本数字文本及明确标注的后世解释所作转述，不是逐字引文。
 
 ## I — 方法论骨架
 
