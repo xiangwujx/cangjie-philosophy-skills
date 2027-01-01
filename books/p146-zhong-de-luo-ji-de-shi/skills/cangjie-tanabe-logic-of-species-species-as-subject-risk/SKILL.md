@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 二、一 的转述。
+- R段依据第一篇社会存在论及第二篇第2节；主体化审查属于项目级政治批判工具。
 - 须一句意志归属。
 - 须一处个体残余。
 
