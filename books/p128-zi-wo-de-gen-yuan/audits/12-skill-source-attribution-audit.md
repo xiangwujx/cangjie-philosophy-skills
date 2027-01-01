@@ -92,3 +92,20 @@ NDL东京本馆收藏纸本，可由正式注册用户申请调阅；东京都�
 本轮另核对到Taylor的《The Politics of Recognition》作为独立文本于1992年由Princeton University Press出版，收入Amy Gutmann编 *Multiculturalism and “The Politics of Recognition”*；1994年扩展版再次收入该文。该文专门讨论现代政治中的承认诉求、少数群体身份与政治承认。书目记录：Google Books 1992年Princeton版 <https://books.google.com/books/about/Multiculturalism_and_The_Politics_of_Rec.html?id=ms9yQgAACAAJ>；Cambridge书目将其与1989年*Sources of the Self*分别列项 <https://www.cambridge.org/core/books/abs/charles-taylor/bibliography/1160142CDD974F91027124864A4106F2>；JSTOR目录将Taylor的“The Politics of Recognition”列为独立章节（1994扩展版pp.25–74）<https://www.jstor.org/stable/j.ctt7snkj.6>。
 
 这进一步支持将`recognition-struggle`列为跨文本混入高风险。需要说明：本轮书目核验只证明承认政治的系统性论文是1992年独立文本，不足以证明1989年著作完全没有涉及承认或主体间性；准确处理应是把“1989年文本中的相关线索”与“1992年政治承认论证”分别核验、分别归属。
+
+## 八、对话性自我的来源定位修正（2027-01-01）
+
+本轮检索到多项学术研究对1989年原著的精确页码引证，修正此前的风险判断：
+
+- dialogical-self的核心论点并非只能追溯到1992年《The Politics of Recognition》或第五部分黑格尔相关讨论。学术研究明确将“webs of interlocution”定位于1989年《自我的根源》第二章“The Self in Moral Space”，尤其p.36，并引用pp.35–39的连续论述。
+- Queen's University研究论文将“webs of interlocution”作为Taylor 1989年身份关系性构成的关键论点；Oxford Research Archive论文引用pp.36–39，说明对话对象可扩展到已故思想家、文本和传统；UBC研究亦定位于p.36。
+- 因此，dialogical-self从“高风险、可能跨文本混入”调整为“中等风险、原著来源有较强二手学术定位，仍待合法原文直接核验”。旧卡片将来源标为“3 立论七；第五部分黑格尔章”不准确，已修正为第二章pp.35–39，并保留“待原文核验”标签。
+- 该Skill的“三位反驳者”是项目自行设计的训练步骤，不能称为Taylor原著方法。修订后要求先识别形成自我定义的交谈者、当前维持自我理解的交谈者，以及文本/传统等延伸对话对象，再通过对话澄清和修订自我定义。
+- recognition-struggle仍维持很高风险：1989年文本的对话性身份论述不能直接等同于1992年《The Politics of Recognition》的政治承认理论。后者关于误认伤害、群体承认和多元文化政治的系统论述必须单独归属。
+
+二手来源：
+- <https://qspace.library.queensu.ca/bitstreams/125a420b-3272-4b9e-be26-7f9804fe490b/download>
+- <https://ora.ox.ac.uk/objects/uuid/c2002d1f-98de-4131-a758-58a8bb84d85d/files/mc18aa4ba3a3b75a729bf5eb0b3f8cef6>
+- <https://ubcgcu.org/2019/10/29/identity-in-community-charles-taylor-in-dialogue-with-michel-foucault/>
+
+本轮仍未取得第二章合法原文，故不将此项记为直接原文核验完成。
