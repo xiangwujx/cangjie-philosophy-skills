@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-republic-cave-turning, cangjie-plato-republic-nob
 
 ## R — 原文 / 原著方法论资源
 
-太阳隐喻：善的理念是可知世界的终极太阳，是存在与认识的双重根据；它超越存在，是存在的根据而非存在本身（三 阶段二 卷六；四 3 善的理念）。
+太阳喻中，太阳使可见事物得以被看见并生长；善的理念使可知对象具有真理与可知性，并给予它们存在/本质（507b–509c）。善在尊严与力量上“超越存在”（509b），这是形而上学论断，不等于一套可直接套用的决策指标。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-republic-cave-turning, cangjie-plato-republic-nob
 
 争到最后，总得说清凭什么。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「善的理念」判为全书终极锚点，并注明其超越存在（一 哲学级定调；四 3）。
+太阳与善的类比见507b–509c；善“超越存在”的表述见509b。将其转为现代争论中的终极价值定位，是项目级解释。
 
 ## A2 — 触发场景
 
@@ -32,7 +32,7 @@ related_skills: [cangjie-plato-republic-cave-turning, cangjie-plato-republic-nob
 
 1. 写下争论焦点
 2. 列各方的终极依据
-3. 标依据类型（效果／规则／共识／人的完整）
+3. 标依据类型（效果／规则／共识／人的完整；此为项目级分类，不是柏拉图原文四分法）
 4. 看是否同类（不同类则先分型）
 5. 写一句「我们以什么为最终依据」
 6. 据此重排论证
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-republic-cave-turning, cangjie-plato-republic-nob
 
 ## B — 边界
 
-终极依据不可证：解析稿引「超越存在」示其性质；故本卡只要求明示依据（四 3 边界）。
+善的理念在柏拉图体系中不是现代决策表上的一个可观察指标；“效果/规则/共识/人的完整”是项目级分类，不能归于太阳喻原文。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-republic-cave-turning, cangjie-plato-republic-nob
 - `cangjie-plato-republic-er-choice`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据507b–509c说明太阳喻的认识论与本体论关系；现代依据类型分类标为项目级工具。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
