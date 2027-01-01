@@ -38,5 +38,7 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-degrees-of-k
 - 证言数量不能替代对证人可信度、独立性和经验背景的分析。
 - 主观确信不等于客观概率；强烈信念也可能缺少可靠根据。
 
+- 洛克的概率和同意程度不是现代统计意义上的数值概率；应根据经验、观察、证言、来源可靠性和相反证据调整判断强度。
+
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book IV, Chapters XIV–XVIII.
