@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-external-goods
 description: |
   当你把外部条件（伙伴、健康、所在地）当作「锦上添花」，认为幸福全在心态时使用：构成性检验——查这些外部善是手段还是幸福的组成部分；判据是「一项外部善＋一处失去后的差别」。适用于幸福研究、养老与照护、组织激励、个人规划。不适用于须按指标考核的绩效评价（按考核）。英文触发： external goods constitute, not decorate.
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 2、3 层；亚里士多德章
+source_chapter: Part III Ch.11–12: Activity and Disaster; Relational Goods
+provenance: author_argument_on_external_and_relational_goods_plus_project_level_loss_test
 tags: [nussbaum, ethics, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-independence, cangjie-nussbaum-fragility-of-goodness-luck-corrodes, cangjie-nussbaum-fragility-of-goodness-thick-theory]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## R — 原文 / 原著方法论资源
 
-外部善（朋友、健康、城邦等）是幸福的构成部分而非可选装饰；亚里士多德章据此论证幸福对运气开放（一 第 3 层）。
+Nussbaum对亚里士多德的重建表明，朋友、健康、政治共同体及关系性善可能是好生活的构成部分，而不只是可替换的工具；因此人的繁盛会暴露于运气。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## A1 — 原著中的应用
 
-解析稿把「外部善是幸福的构成部分」判为第 3 层论证链的前提（一 第 3 层）。
+Part III第11、12章分别讨论活动与灾难、关系性善。本卡把失去某项外部善后的生活差异转成项目级检查。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-self-sufficiency-vs-inde
 
 ## B — 边界
 
-构成说会被滥用成抱怨：解析稿要求以论证而非情绪支撑；故本卡要求写差别（一 第 3 层）。
+外部善具有构成作用，不代表每项外部条件都不可替代；须具体说明哪项善、如何构成生活，以及失去它造成什么差异。
 
 ### 使用纪律
 
