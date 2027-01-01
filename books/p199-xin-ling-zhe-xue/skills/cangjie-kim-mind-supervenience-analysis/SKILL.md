@@ -28,4 +28,4 @@ Kim将随附性用于说明心理性质与物理性质之间的依赖关系：�
 - 不把强随附、弱随附和全局随附混为一谈。
 
 ## Sources
-- Kim, *Philosophy of Mind*, 3rd ed. (2011), chs. 5–6.
+- Kim, *Philosophy of Mind*, 3rd ed. (2011), ch. 1, pp. 8–14; compare ch. 10, p. 306.
