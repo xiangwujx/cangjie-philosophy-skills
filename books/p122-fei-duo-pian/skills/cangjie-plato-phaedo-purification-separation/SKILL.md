@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 
 把掺进来的东西挑出去，剩下的才叫判断。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「净化」列为核心概念，并要求把它迁移到自己的问题上（一 层2、层6）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-philosopher-practice-death, cangjie-plato-
 - `cangjie-plato-phaedo-hypothesis-method`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：区分原文灵魂净化与现代认知偏差审查，后者明确为项目级类比。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
