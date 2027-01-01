@@ -22,8 +22,8 @@
 ## 原著核验状态（2027-01-01）
 
 - 1989年Harvard University Press原版书目与五部分目录已核对。
-- Perlego授权电子书第一章公开预览已读取；完整全书需要登录/订阅，且不可下载为外部文件。
+- Perlego授权电子书第一章公开预览已读取；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
 - 12张Skill目前只完成来源初审，尚未逐章核验；特别需要核对dialogical self、narrative identity、recognition struggle是否混入后期作品或其他作者理论。
-- 当前状态：**部分核验、未结案**。取得合法可读取的其余章节正文后继续；不转入P129。
+- 当前状态：**部分核验、未结案**。尚未取得可由本项目直接读取的授权全文或合法章节扫描件；取得合法可读取的其余章节正文后继续；不转入P129。
 - 原文访问：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
