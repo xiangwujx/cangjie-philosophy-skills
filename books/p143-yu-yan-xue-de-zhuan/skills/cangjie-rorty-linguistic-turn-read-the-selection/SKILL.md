@@ -11,7 +11,7 @@ related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rort
 
 # 读选集，要读「为什么选这些」
 
-## R — 原文 / 原著方法论资源
+## R — 来源与项目工具归属
 
 解析教「文献集阅读法」：不只读文章，要读「为什么选这些文章放在一起」——编选者的地图即一份隐形论证（前言 应用）。
 
@@ -23,7 +23,7 @@ related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rort
 
 ## A1 — 原著中的应用
 
-解析稿把「编选即立场」判为本书的论证引擎之一（前言 核心形态）。
+编选、导论和缺席材料的关系是项目级选集审读重点，不是Rorty原文规定的固定步骤。
 
 ## A2 — 触发场景
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rort
 
 ### 使用纪律
 
-- R 段为解析稿对 前言、1.3 的转述。
+- R段依据1967年选集及Rorty导论作中文概括，不是逐字引文。
 - 须三问都有答。
 - 须一条立场判定。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rort
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1967年选集导论及1992年增补文本定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《语言学的转向》（解析稿：理查德·罗蒂《语言学的转向》Y.md）
+- **底本**：Richard Rorty (ed.), The Linguistic Turn: Recent Essays in Philosophical Method（1967）；1992年版增收两篇追记。原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
