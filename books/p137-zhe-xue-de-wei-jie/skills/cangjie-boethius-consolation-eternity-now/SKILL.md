@@ -8,7 +8,7 @@ tags: [boethius, eternity, cangjie]
 related_skills: [cangjie-boethius-consolation-foreknowledge-and-freedom, cangjie-boethius-consolation-providence-vs-fate, cangjie-boethius-consolation-consolation-three-steps]
 ---
 
-# 永恒不是很久，是没有「还没到」
+# 永恒不是很久，是全部同时在场
 
 ## R — 原著论述资源
 
