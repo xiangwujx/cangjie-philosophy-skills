@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-intuition-counterexample-options
 description: |
   当你主持一场争议讨论，各方直接抛立场、没有共同检验路径时使用：四步议事——先把直觉摆出来、再构造反例、再列两三个竞争方案、最后比代价；判据是「四步齐＋一处代价比较」。适用于理论学习会、方案比选、疑难问题会商、教学讨论。不适用于须依职权当场表决的会议程序（按议事规则）。英文触发： intuition, counterexample, options, cost.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 教学痕迹；第 2—3 章
+source_chapter: Ch.2–3 pedagogical pattern; project-level discussion protocol
+provenance: project_level_intuition_counterexample_option_comparison_protocol
 tags: [feldman, method, cangjie]
 related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-epistemology-one-map-not-the-map, cangjie-feldman-epistemology-standard-view]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-ep
 
 ## R — 原文 / 原著方法论资源
 
-解析指出本书的编排带课堂痕迹：先摆直觉，再构造反例，再给两三个竞争方案，最后以「哪种方案代价更小」收束（一 教学痕迹）。
+本书第2—3章通过传统知识分析、反例和修正方案展示哲学论证过程。把讨论组织成“直觉—反例—竞争方案—代价比较”是项目级议事流程，不是Feldman明确提出的四步法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-ep
 
 ## A1 — 原著中的应用
 
-解析稿把「问题—选项—评估」的四步编排判为课堂写法（一 教学痕迹）。
+章节中的论证安排为本卡提供教学启发；四步议事程序属于项目级操作化。
 
 ## A2 — 触发场景
 
