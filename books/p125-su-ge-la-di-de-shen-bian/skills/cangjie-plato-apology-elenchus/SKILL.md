@@ -1,18 +1,18 @@
 ---
 name: cangjie-plato-apology-elenchus
 description: |
-  当对方观点含糊、你又不便直接否定时使用：四步诘问——请他给定义、举出他的判据、找出反例、请他自己修正；判据是「四步记录＋一处修正」。适用于访谈、调研、评审、教学、谈判。不适用于须维护关系的寒暄场合（按场合）。英文触发： ask until the claim shows itself.
+  当一项指控或主张的前提、范围和推论不清时使用：通过连续提问澄清主张，检查其前提与结论是否一致。若采用“定义—判据—反例—修正”四步表，应标为项目级提炼，不归于《申辩篇》原文固定流程。英文触发： ask until the claim shows itself.
 source_book: 柏拉图《苏格拉底的申辩》
 source_chapter: 2 学科突破；3 第二环
 tags: [plato, questioning, cangjie]
 related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-identity-by-negation, cangjie-plato-apology-midwife]
 ---
 
-# 诘问四步：把话问到他自己露馅
+# 交叉诘问：澄清指控并检验推论
 
 ## R — 原文 / 原著方法论资源
 
-苏格拉底诘问法（elenchus）：以概念分析、逻辑检验、反证归谬为特征，通过诘问净化意见，使灵魂转向善（2 学科突破；3 第二环）。
+《申辩篇》中可直接观察到的诘问实例，是苏格拉底对梅勒托的交叉质询：追问谁改善青年、梅勒托是否真正关心青年，以及“完全不信神”与“引入新的神灵事物”是否相容（24b–28a）。本篇没有明示一个固定的“四步定义—判据—反例—修正”程序。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-ide
 
 不用反驳，只问，让他自己改。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把诘问法判为方法论革命的核心，并强调其目标为「净化意见」（2 学科突破）。
+24b–28a展示苏格拉底如何围绕正式指控澄清主张、追问前提并检查推论。四步表是项目级操作化。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-ide
 
 ## E — 可执行步骤
 
-1. 请他说清关键概念（一句定义）
-2. 请他说判据（凭什么认）
-3. 举一例与判据冲突
-4. 问：那你的定义要不要改
-5. 记录他怎么改
-6. 不评论，只复述他的新说法
+1. 准确复述对方的指控或主张
+2. 追问关键概念、对象与适用范围
+3. 追问其证据和隐含前提
+4. 检查前提与结论是否一致
+5. 若有矛盾，指出具体冲突并请对方回应
+6. 记录回应及尚未解决的问题；四步定义表仅作为项目级辅助工具
 
 **预期产出**：定义、判据、反例、修正、复述。
 
@@ -43,13 +43,13 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-ide
 
 ## B — 边界
 
-诘问会招怨：解析稿记录苏格拉底因此获罪；故本卡要求只问不改人（3 第二环）。
+交叉诘问可能引发防御和冲突；它需要准确引用、善意和比例原则。不能把“让对方露馅”当作目标，也不能将本篇的具体法庭辩护夸大成固定的通用诘问法（24b–28a）。
 
 ### 使用纪律
 
 - R 段为解析稿对 2 学科突破、3 第二环 的转述。
-- 须四步。
-- 须只复述。
+- 先准确澄清主张，再检验其推论。
+- 四步表和“只复述”属于项目级沟通设计，不是原文硬性流程。
 
 ## 相关 Skills
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-apology-meta-ignorance, cangjie-plato-apology-ide
 - `cangjie-plato-apology-midwife`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据24b–28a还原梅勒托交叉诘问；固定四步流程明确为项目级提炼。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
