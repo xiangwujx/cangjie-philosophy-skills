@@ -3,7 +3,7 @@ name: cangjie-taylor-sources-of-the-self-strong-evaluation-map
 description: |
   当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不值得的说法，标出对照项；判据是「每位一份词汇表＋一份交集与冲突」。适用于班子磨合、家庭商议、跨部门协作、价值咨询。不适用于须统一口径的对外表述（按口径）。英文触发： map the words you use to rank.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F2 强评价；2 立论三
+source_chapter: 第一章 Inescapable Frameworks, pp.3–24（Perlego公开预览直接定义strong evaluation）
 tags: [taylor, values, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-ordinary-life-affirmation]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-强评价构成人性：我们借助高低、荣耻、义利等区分词理解自己，这些词汇不是主观偏好的标签，而是道德感知的器官（3 F2；2 立论三）。
+Taylor将strong evaluation界定为涉及对错、好坏、高低等判断的评价标准；这些标准不由个人欲望、倾向或选择本身决定，而可反过来评判欲望和选择。第一章公开预览直接呈现了这一核心定义。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把强评价判为道德感知的基本器官，并列为八框架之二（3 F2）。
+第一章公开预览直接支持强评价的核心定义。将个人/团队常用评价词整理成词表、比较交集和冲突，是本卡的项目应用步骤，不是Taylor原著规定的练习。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 3、2 的转述。
+- R段的强评价定义有第一章授权预览直接支持。词表和协作流程是项目应用，不是Taylor原著方法。
 - 须每人一份。
 - 须定规则。
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《自我的根源》第一章部分授权预览及项目解析稿
 - **蒸馏日期**：2026-12-23。
