@@ -9,7 +9,7 @@ tags: [wangyangming, doctrine, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangming-chuanxilu-extend-liangzhi]
 ---
 
-# 三说不是并列，是层层收窄
+# 三说有发展脉络，但非严格替代
 
 ## R — 原文 / 原著方法论资源
 
