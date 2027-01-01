@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-arts-dialogues-magnet-chain, cangjie-plato-arts-d
 
 看照片下判断，中间已经隔了两道。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿在概念表中明确边界：摹仿偏贬义，但批判的是把影子当本原的错乱（第4节 核心概念 摹仿）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-arts-dialogues-magnet-chain, cangjie-plato-arts-d
 - `cangjie-plato-arts-dialogues-anachronism-check`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：按596a–598c改为理念/本原、工匠器物、画家图像三层结构，修正“现实世界摹仿理念”的笼统说法。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
