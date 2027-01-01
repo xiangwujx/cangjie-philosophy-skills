@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-could-be-wrong
 description: |
-  当你评估一个主张、一套理论、一位专家时使用：查「认错装置」——它有没有预设被推翻的条件、有没有公开的失败标准；没有则它不是科学主张而是信念；判据是「一条推翻条件＋一处公开标准」。适用于识伪科学、评方案、选合作方、教学。不适用于纯价值主张与信仰（按价值）。英文触发： can it be wrong?
+  当你评估经验性主张时使用：检查它是否允许外部证据检验、是否能区分正确与错误的推理方式、是否愿意据新证据修订。预设证伪条件是现代操作化，不是Peirce在本文提出的专门标准。英文触发： can it be wrong?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §V；CP 5.384–5.387（辅助定位）
 tags: [peirce, falsifiability, cangjie]
