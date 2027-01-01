@@ -3,18 +3,18 @@ name: cangjie-greene-laws-of-human-nature-second-language
 description: |
   当一次沟通中对方嘴上说「没问题」，你却觉得不对、又说不出哪里不对时使用：信号解码——把非言语信号、矛盾行为、情绪模式分开记；判据是「三处信号＋一条待核判断」。适用于信访接待、谈判、家校沟通、团队观察。不适用于须依书面记录认定事实的调查事项（按证据）。英文触发： read the second language.
 source_book: 罗伯特·格林《人性的法则》
-source_chapter: 二（核心立论）
+source_chapter: "Chapter 3: See Through People's Masks — The Second Language, Observational Skills and Decoding Keys"
+source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
+provenance: author-argument
 tags: [greene, method, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-observe-decode-translate, cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-shadows-own]
 ---
 
 # 读「第二语言」：人嘴上不说，身上在说
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与来源边界
 
-解析述本书的中心立论：深层情感力量通过「第二语言」——非言语信号、矛盾行为、情绪模式——持续泄露（二 核心立论）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+罗伯特·格林第三章以“看穿人们的面具”（Law of Role-playing）为主题，目录列出“The Second Language”“Observational Skills”“Decoding Keys”等小节。导言也说明，人会通过面部、情绪和群体反应传递大量非语言线索。由此可以确认作者把非语言线索作为识人材料；本卡的信号分类和观察步骤属于项目操作化，不是作者逐字给出的标准流程。
 
 ## I — 方法论骨架
 
