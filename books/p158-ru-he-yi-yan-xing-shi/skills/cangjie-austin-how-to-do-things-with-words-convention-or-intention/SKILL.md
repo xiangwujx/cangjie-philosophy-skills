@@ -1,66 +1,46 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-convention-or-intention
 description: |
-  当你就「他到底是什么意思」与人争执，一方说看规矩、一方说看他本意时使用：两源辨析——把约定条件与说话人意图分开列；判据是「两栏各一条＋一处冲突」。适用于合同争议、信访接待、舆情回应、家庭教育。不适用于须依合同条款文义裁判的诉讼事项（按解释规则）。英文触发: convention or intention?
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅴ讲；接受史（与格赖斯之争）
-tags: [austin, debate, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-illocutionary-forces, cangjie-austin-how-to-do-things-with-words-self-dissolution]
----
+  当比较Austin的施为行为与Grice的说话者意义理论时使用：分别检查惯例程序、语境和说话者意图的作用。判据是“理论对象＋惯例条件＋意图条件”。这是跨文本比较工具，不是Austin在《如何以言行事》中与Grice展开的直接论战。
+source_book: P158项目级比较工具（Austin与Grice）
+source_chapter: "项目级工具；对照Austin讲演与Grice 1957年论文Meaning"
+provenance: project-tool
+tags: [austin-project, grice, convention, intention, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-explicit-formula, cangjie-austin-how-to-do-things-with-words-three-layers]
 
-# 凭约定，还是凭意图
+# 区分惯例程序与说话者意图
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析记接受史：格赖斯以意向理论改写奥斯汀的基础——施事力究竟凭社会约定还是凭说话人意图（第Ⅴ讲；接受史段）。
+Austin在本书中分析施为行为的惯例程序、适当情境、参与者和执行方式；Grice的意图理论来自另一篇独立论文“Meaning”（1957）。把两者并置比较是项目级工具，不能说Austin在本书中已经与Grice完成一场直接论战。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+比较两种理论解释的对象，不把惯例与意图简单设成互斥因素。
 
-看规矩，还是看他心里想什么。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把约定／意向之争判为本书的接受史主线（接受史段）。
+分析“我答应”时，先核对是否存在承诺惯例及说话者是否适格，再讨论说话者意图和听者理解；不要只凭说话者内心意图认定承诺已经成立。
 
 ## A2 — 触发场景
 
-咬定「他就是那个意思」。
+一项言语行为的成功被完全归因于惯例，或完全归因于说话者意图。
 
-## E — 可执行步骤
+## E — 比较步骤
 
-1. 抄下争议话语
-2. 栏一：按约定的含义
-3. 栏二：按他自述的意图
-4. 标冲突点
-5. 定一条优先规则
-6. 据此处置
+1. 明确研究的是施为行为还是说话者意义。
+2. 列出Austin所要求的惯例程序和适当条件。
+3. 列出Grice分析中的意图与听者识别关系。
+4. 比较两者的解释对象和成功条件。
+5. 检查具体案例是否同时涉及惯例和意图。
+6. 写出比较结论及其文本来源。
 
-**预期产出**：话语、约定、意图、冲突、规则、处置。
-
-**判停条件**：须依合同条款文义裁判的诉讼事项，按解释规则。
+**预期产出**：理论对象、惯例条件、意图条件和比较结论。
 
 ## B — 边界
 
-两源难分先后：解析并陈两派；故本卡要求写明优先规则（接受史段）。
+- Austin本书没有直接讨论Grice 1957年“Meaning”。
+- 不得把Austin简化为“只有惯例，没有意图”，也不得把Grice简化为“只有意图，没有语境”。
+- 本卡是项目级比较工具，不归属Austin原著方法。
 
-### 使用纪律
-
-- R 段为解析稿对 第Ⅴ讲、接受史段 的转述。
-- 须两栏各一条。
-- 须一处冲突。
-
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-felicity-conditions`
-- `cangjie-austin-how-to-do-things-with-words-illocutionary-forces`
-- `cangjie-austin-how-to-do-things-with-words-self-dissolution`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
