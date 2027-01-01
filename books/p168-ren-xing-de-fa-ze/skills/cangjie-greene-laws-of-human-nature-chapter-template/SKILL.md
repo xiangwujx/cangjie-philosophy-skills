@@ -3,7 +3,7 @@ name: cangjie-greene-laws-of-human-nature-chapter-template
 description: |
   当比较《人性的法则》各章结构时使用。作者说明各章共享“历史人物故事—观念与策略—积极转化”的宏观结构，但各章内部小节不同。本卡提供项目级结构复原方法，不强行套用统一四段模板。
 source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018)
-source_chapter: "Introduction; comparison of chapter contents"
+source_chapter: "Introduction; author-stated macro structure, with project-level mapping of actual chapter headings"
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
 provenance: author-structure
 tags: [greene, structure, cangjie]
