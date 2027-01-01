@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-poverty-dialectic
 description: |
   当一个地区或组织越发展、内部差距反而越大，而你只归因于「有人不努力」时使用：结构诊断——查需要在体系里财富增长与贫困生成是否同一机制的两面，再问有哪些制度缓冲；判据是「一处机制判断＋一条缓冲」。适用于共同富裕、乡村振兴、企业分配、教育公平。不适用于须依统计口径发布的数据报告（按统计）。英文触发： wealth and poverty from one mechanism.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 3 第四环 市民社会；2 现实价值
+source_chapter: Civil Society §§243–245; Police and Corporation §§230–256
+provenance: hegel_textual_diagnosis_plus_project_level_structural_analysis
 tags: [hegel, poverty, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-civil-society-invention, cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-hegel-philosophy-of-right-institution-as-carrier]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-civil-society-invention, cang
 
 ## A1 — 原著中的应用
 
-解析稿把「财富与贫困」判为市民社会三环节之一，并注明其启发马克思的经济基础—上层建筑模型（2；3）。
+§243讨论市民社会发展中财富积累与劳动局限、依赖和匮乏并行；§244分析贫困及“贱民”的生成；§245指出市民社会自身资源不足以克服贫困。本卡的“机制—缓冲”检查是项目级结构分析，不把它说成马克思经济基础—上层建筑模型的直接来源。
 
 ## A2 — 触发场景
 
