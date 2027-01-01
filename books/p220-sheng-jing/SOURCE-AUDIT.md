@@ -113,7 +113,7 @@
 | `cangjie-bible-communal-deliberation-and-resolution` | 《使徒行传》15:1–35；比较《加拉太书》2:1–14 | 汇集代表、实践证言与经文解释，形成范围明确并正式传达的共同决定 | 已写入；已与《加拉太书》2:1–14作边界对读 |
 | `cangjie-bible-cost-before-commitment` | 《路加福音》14:25–33 | 以建塔与交战比喻说明高成本承诺前先估算资源、评估能力并考虑替代方案 | 已写入；现代项目管理步骤明确标为类比迁移 |
 | `cangjie-bible-hear-both-sides-before-judgment` | 《箴言》18:13、18:17 | 先完整听取一方陈述，再让另一方回应并通过查问修正判断 | 已写入；已限定安全例外与证据不对称边界 |
-| `cangjie-bible-judicial-evidence-and-escalation` | 《申命记》17:2–13 | 对严重指控先调查、设置多证人门槛、疑难案件上送裁决 | 已写入；古代法律程序与现代制度补充已分层 |
+| `cangjie-bible-judicial-evidence-and-escalation` | 《申命记》17:2–13；比较《民数记》35:9–34、《出埃及记》23:1–9 | 对严重指控先调查、设置多证人门槛、疑难案件上送裁决 | 已写入；古代法律程序与现代制度补充已分层 |
 | `cangjie-bible-power-restraint-through-law` | 《申命记》17:14–20 | 以资源边界和持续诵读共同规范约束王权 | 已写入；古代王权规范与现代制度类比已分层 |
 | `cangjie-bible-self-examination-before-correction` | 《马太福音》7:1–5；《加拉太书》6:1–5 | 先检查纠正者自身盲点，再温和帮助他人恢复并保持自我警醒 | 已写入；已限定权力不对等、受害者保护与正式问责边界 |
 | `cangjie-bible-equitable-mutual-aid-allocation` | 《哥林多后书》8:1–24；9:5–7 | 自愿按能力筹集、按缺口调配，避免负担转嫁并由多人共同经办 | 已写入；特定教会救济情境与现代财务操作已分层 |
@@ -372,3 +372,14 @@
 - **方法处理**：不新建重复卡，将《哥林多前书》11:17–34纳入 `cangjie-bible-status-bias-audit` 的比较文本，补充“共同活动中是否有人被排除、饥饿或羞辱”的检查点。
 - **解释边界**：学界对当时聚餐形式、参与者到达时间及资源差异的具体社会史重建存在争论；卡片仅据文本明确批评的分裂、先顾自己、有人饥饿和羞辱“没有的人”提炼，不把某一具体重建写成确定事实。
 - **原文与研究**：SBLGNT文本 https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt；Cambridge研究摘要 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/if-anyone-hungers-an-integrated-reading-of-1-cor-111734/174EA078797795AEE1597696AC76722B；另一种解释视角 https://www.uibk.ac.at/iup/buch_pdfs/matthew_paul_others/10.152033187-66-5.pdf。
+
+
+### 《出埃及记》23:1–9司法证言与公正原则的交叉核对（2027-01-02）
+
+本轮将《出埃及记》23:1–9纳入司法证据卡的比较文本，不另建独立Skill：
+
+- **文本观察**：23:1禁止虚假报告和恶意作证；23:2禁止随从多数扭曲司法；23:3不因贫困身份而偏袒；23:6–7要求维护贫困者的司法权利并远离虚假指控；23:8禁止贿赂；23:9禁止压迫寄居者。23:4–5另要求帮助敌对者归还或扶起牲畜，说明公正义务不因私人敌意而取消。
+- **与《申命记》17章的关系**：《申命记》17章集中规定调查、证据门槛、疑难上送和裁决执行；《出埃及记》23章补充证言诚信、抵抗多数压力、反贿赂和不偏私的程序伦理。两者相互补充，但并非同一套程序。
+- **方法处理**：将《出埃及记》23:1–9写入 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，增加对群体压力、虚假证言、利益输送和身份偏私的检查，不新增重复卡。
+- **原文核对**：WLC对照 https://www.biblegateway.com/passage/?search=Exodus+23&version=WLC%3BNKJV；NET Bible注释及词义说明 https://classic.net.bible.org/passage.php?passage=exo+23%3A1-9；关于法律伦理结构的研究 https://edoc.ub.uni-muenchen.de/16011/1/Vadackumkara_Saviour_Thomas.pdf。
+- **结论**：此段增强司法证据卡的原文覆盖与程序伦理边界，文本方法卡总数仍为23。
