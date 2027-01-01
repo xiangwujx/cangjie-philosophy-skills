@@ -1,66 +1,50 @@
 ---
 name: cangjie-fichte-system-of-ethics-no-unexplained-authority
 description: |
-  当一项要求只剩「历来如此」「上面说的」，无法给出可理解的理由时使用：理由追问——要求提出者给出可被理解的根据，否则不进入行动理由；判据是「一次追问＋一条拒收」。适用于制度清理、文件瘦身、群众解释、方案评审。不适用于须依上级决定立即执行的事项（按决定）。英文触发： no unexplained authority.
+  当某项道德要求仅凭发布者身份、传统或神圣名义要求服从时使用：检查它是否经过理性反思并得到良心确证。判据是“命令来源＋义务理由＋良心检验”。不把自主理解成任意拒绝法律或公共规则。
 source_book: 约翰·戈特利布·费希特《伦理学体系》
-source_chapter: 知识学前提；与康德分野
-tags: [fichte, critique, cangjie]
-related_skills: [cangjie-fichte-system-of-ethics-morality-not-command, cangjie-fichte-system-of-ethics-fichte-vs-kant, cangjie-fichte-system-of-ethics-deduction-not-example]
----
+source_chapter: "第三部§15，印刷页230"
+provenance: author-concept
+tags: [fichte, authority, conscience, autonomy, cangjie]
+related_skills: [cangjie-fichte-system-of-ethics-conscience-verdict, cangjie-fichte-system-of-ethics-morality-not-command, cangjie-fichte-system-of-ethics-duty-system]
 
-# 说不清凭什么，就别拿它当理由
+# 道德义务不能仅凭外部权威成立
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述本书的立场：道德要求须由自我自身的自由活动演绎出来，不能靠外在权威设定（知识学前提；与康德分野）。
+§15指出，不存在道德命令的外部约束根据或外部判准。任何命令——即使被宣称为神圣命令——都不会仅因写在那里或由某人发布而自动具有约束力；它必须经过主体自身的审查，并由良心确证。费希特同时要求主体不得跳过这一检验，不能把自主理解成随意选择。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分命令的发布来源与其道德约束理由，要求主体以理性反思和良心检验承担判断责任。
 
-说不出凭什么，就先别办。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把反外在权威判为本书演绎的动机（知识学前提）。
+§15明确说，命令不因其出处或发布者身份而具有无条件约束力；主体有义务先自行检查，再由良心确认。
 
 ## A2 — 触发场景
 
-「一直这么办的」——一直错也这么办。
+有人说“因为上级/传统/宗教权威如此规定，所以它必然是道德义务”。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 列出三条只能靠「历来如此」的要求
-2. 逐条追问理由
-3. 标无法作答的
-4. 写一句暂不执行/待议
-5. 请提出者补理由
-6. 一月后复查
+1. 写出具体命令及其发布来源。
+2. 区分命令的社会效力与其道德理由。
+3. 检查命令是否符合自立和自由的道德原则。
+4. 反思其对所有相关理性主体的影响。
+5. 检查良心是否确证该要求为自己的义务。
+6. 说明服从、拒绝或继续审查的理由。
 
-**预期产出**：三要求、追问、无答、暂缓、补理由、复查。
-
-**判停条件**：须依上级决定立即执行的事项，按决定。
+**预期产出**：命令来源、道德理由、原则检验、良心确证和结论。
 
 ## B — 边界
 
-追问会伤和气：解析只作原则；故本卡要求书面对话（知识学前提）。
+- 这不是鼓励任意违抗法律或组织规则；法律义务与道德约束须分别分析。
+- 良心检验不是未经反思的私人偏好。
+- 不得将费希特的自主原则用作逃避公共责任或正式程序的借口。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 知识学前提、与康德分野 的转述。
-- 须一次追问。
-- 须一条拒收。
+Fichte, *Das System der Sittenlehre* (1798), Drittes Hauptstück, §15, printed p.230.
 
-## 相关 Skills
-
-- `cangjie-fichte-system-of-ethics-morality-not-command`
-- `cangjie-fichte-system-of-ethics-fichte-vs-kant`
-- `cangjie-fichte-system-of-ethics-deduction-not-example`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·戈特利布·费希特《伦理学体系》（解析稿：约翰·戈特利布·费希特《伦理学体系》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
