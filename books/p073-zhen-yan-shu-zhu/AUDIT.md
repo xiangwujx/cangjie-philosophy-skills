@@ -2,7 +2,7 @@
 
 ## 当前总状态（2026-12-30，优先于下文早期阶段记录）
 
-P073 **尚未全书结案**。当前GitHub中有8张正式Skill，已整合第一卷若干方法及第二至第四卷《Reportatio》中证据足够的局部方法；数量不代表全书覆盖。第一卷已完成序论qq.1–7、d.2 qq.3–8、d.3 qq.5–8及OTh III d.9 q.3的主要方法提炼；OTh III d.4–d.18其余辨完成候选筛选但并非逐段核验，OTh IV d.19–d.48仍有明显缺口。第二卷《Reportatio》已筛查qq.1–2、q.5–7、q.10、qq.12–20的若干方法；q.3、q.8属于附加争辩文本，q.4、q.9、q.11仍待逐问筛查，旧手稿编号qq.21–24尚需与批判版卷次映射。第三卷《Reportatio》qq.1–11已完成候选筛查，qq.12–15排除为附加争辩文本。第四卷《Reportatio》q.1–2、q.6–14已有筛查记录，qq.3–5只有组内引文定位，未逐问结案；q.15–16不纳入原始Reportatio核心。
+P073 **尚未全书结案**。当前GitHub中有8张正式Skill，已整合第一卷若干方法及第二至第四卷《Reportatio》中证据足够的局部方法；数量不代表全书覆盖。第一卷已完成序论qq.1–7、d.2 qq.3–8、d.3 qq.5–8及OTh III d.9 q.3的主要方法提炼；OTh III d.4–d.18其余辨完成候选筛选但并非逐段核验，OTh IV d.19–d.48仍有明显缺口。第二卷《Reportatio》已筛查qq.1–2、q.5–7、q.10、qq.12–20的若干方法；q.3、q.8属于附加争辩文本，q.4、q.9、q.11已取得SCTA/LombardPress所录1495年里昂版拉丁转录并完成整问方法筛查；OTh V批判版逐行映射仍待核，旧手稿编号qq.21–24尚需与批判版卷次映射。第三卷《Reportatio》qq.1–11已完成候选筛查，qq.12–15排除为附加争辩文本。第四卷《Reportatio》q.1–2、q.6–14已有筛查记录，qq.3–5只有组内引文定位，未逐问结案；q.15–16不纳入原始Reportatio核心。
 
 8张正式Skill分别为：真实区分与理智区分、共相概念、直觉与抽象认识、神学与科学、先后关系、意志符合、关系与本体论审查、心灵/感觉能力个体化。相近方法并入现有Skill，不因每个新问次而机械增卡。只有原典锚点和方法价值均足够时才新增。
 
@@ -84,7 +84,7 @@ P073 **尚未全书结案**。当前GitHub中有8张正式Skill，已整合第�
 - 第二至第四卷未取得完整可逐段读取的批判版全文。现有方法补充依赖有明确OTh卷册页码的拉丁引文、可靠英译、学术论文逐段引录及手稿传统研究；每项Skill均须保留其证据等级，不得宣称已直接逐页核对扫描本。
 - 当前8张Skill已经形成可用的方法体系，但**P073全书未结案**。主要未完成范围：
   - 第一卷：OTh III d.4–d.18其余辨只有候选筛选；OTh IV d.19–d.38、d.40–d.44仍需筛查。d.39、d.45–d.48已有相应审计记录。
-  - 第二卷：OTh V q.4、q.9、q.11仍需逐问筛查；q.3与q.8依据Boehner的手稿研究不纳入原始Reportatio核心。旧手稿清单中的qq.21–24尚未与1981年批判版逐项映射，不能直接计作遗漏问次。
+  - 第二卷：OTh V q.4、q.9、q.11已有1495年里昂版完整问文转录并完成方法筛查；尚需核对与1981年OTh V批判版的逐行对应；q.3与q.8依据Boehner的手稿研究不纳入原始Reportatio核心。旧手稿清单中的qq.21–24尚未与1981年批判版逐项映射，不能直接计作遗漏问次。
   - 第三卷：OTh VI qq.1–11已完成候选筛查；qq.12–15属于附加争辩问题，不纳入原始Reportatio核心。
   - 第四卷：OTh VII q.1、q.2、q.6–q.14已有筛查记录；qq.3–5只完成组内引文定位，题目、分界和论证尚未逐问核验。q.15–16不计入原始Reportatio核心，其中q.16作者归属较可信但文本身份另有标注。
 - 只有当原典支持独立、可操作的方法时才新增Skill；相近方法优先并入现有卡。不得把“目录覆盖”当作新增Skill的理由，也不得把二手研究者的系统重建直接归给奥卡姆。
@@ -1005,51 +1005,46 @@ Reportatio II, q.6, OTh V, pp.88–89。Sonja Schierbaum引录奥卡姆的拉丁
 来源：Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), pp.4–5；其引述里昂版Reportatio II, q.8及手稿异文。
 
 
-## 63. OTh V Reportatio II, q.11：天使持续时间的度量（新增二手定位，仍未逐问结案）
+## 63. Reportatio II, q.11：天使持续由时间量度（1495年里昂版完整转录核验）
 
-本轮取得Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” 收入Tobias Hoffmann编 *A Companion to Angels in Medieval Philosophy*（Brill, 2012）, pp.117–147。该章在讨论中明确引用奥卡姆 *Reportatio* II, q.11，并给出批判版定位：
+SCTA/LombardPress资源 *wo8uy7-d1e2028* 将该文本标识为 *Reportatio* II, q.11（内部别名 *wo-b2q11*），唯一见证为Lyon 1495；里昂版印刷问号为XIII，原书页304v–306v。拉丁转录者/TEI编码者为Jeffrey C. Witt，文件标为draft，保留页、栏、行标记。该问次与Richard Cross所引OTh V, pp.234、236的天使时间论证相符。
 
-- OTh V, p.234：注76引用q.11。Cross转引的第一步论证是：凡某物的持续长短取决于它与较长或较短的先后/时间相共存，该物便由时间测量；天使持续也符合这一条件；
-- OTh V, p.236：注77引用q.11；
-- Cross转引奥卡姆的结论：“Speaking of the measure of duration, I say that angels are measured by time and not by the aevum, because the aevum is nothing.”
-- Cross据此将奥卡姆的主张解释为关于天使时间的物理/运动度量问题，而非关于不变实体如何持续存在的纯形而上学问题。
+**完整问文的核心结构：**
+1. 开头区分四种量度：延展、多数/数量、持续时间、完善性。
+2. 奥卡姆否认aevum是天使持续的独立量度。若把aevum放入实体范畴，会导致它就是天使本身或天使的部分；若放入偶性范畴，则既不能说明它是绝对偶性，也不能说明它是关系偶性。天使可以在没有其他绝对偶性的情况下被创造和保存；而关系项并不比天使本身更可知。
+3. 上帝或另一位天使也不能作为天使持续的量度，因为它们不能据以判断某位天使的持续究竟更长还是更短。
+4. 奥卡姆据此得出：天使的持续由时间量度。某物持续的长短取决于它在现实或可能意义上与较长或较短的时间序列共存；天使持续符合这一条件。
+5. 他区分持续量度与完善性量度：天使持续由时间量度；若可通过直观认识比较受造物的完善程度，则上帝可作为完善性量度。
+6. 对“天使不受运动、故应由aevum量度”的反驳，奥卡姆指出天体运动的作用在于使施动者与受动者适当接近；即使天体静止而保持适当位置关系，仍可能发生原本由天体作用产生的结果。因此，时间量度不等于对天体运动的生产性依赖。
+7. 上帝的永恒也不是上帝之外的一个量度实体；“以永恒量度上帝”只可理解为上帝与所有时间部分共存，不能将上帝理解为受外在量度者限制。
 
-Cross同时说明，中世纪通常把aevum视为天使持续时间的度量，并认为天使由于认知、意志活动的先后及其在物理世界中的运动，也在某些方面受时间支配。奥卡姆的处理拒绝把aevum当作独立的持续时间度量，并把天使的持续时间归入时间度量。这里必须区分“实体如何持续存在”与“其活动或运动如何被计量”，不能将两种问题混成一个。
+**方法处置：**该问已并入priority-relations Skill。分析持续时先区分实体持续、活动先后、运动过程与完善性比较；检验“时间量度”与“运动造成”是否被错误合并；不因传统上配置aevum这一名称就承认一个独立实体。
 
-**方法处置：** q.11与现有priority-relations Skill中的“先后关系、持续时间与测量关系”有直接关联，继续并入现有Skill，不另建卡。可补充的操作纪律是：先确认被测对象究竟是实体持续、活动次序还是运动过程，再识别所采用的度量概念；不得因传统上给某类实体配置了专门度量名称，就未经论证地把该名称实体化或视为独立时间流。
+**证据边界：**已获得该问完整的Lyon 1495拉丁转录，足以完成本问的整体方法筛查；尚未与1981年OTh V批判版逐行校勘。SCTA问次q.11与里昂版印刷问号XIII的编号差异必须保留。Cross的OTh V页码提供了批判版定位的二手互证，但不代替本轮尚未完成的逐行映射。
 
-**证据边界：** Cross的章节提供了明确问次、批判版页码及作者主张的引文，但它仍是二手研究者的引用与解释。本轮未直接取得OTh V q.11的完整拉丁原文扫描，也未逐段核对该问全部论证。因此，q.11从“仅有零散引文”推进到“问次、主题及关键结论已有可靠二手定位”，但仍不能标记为逐问审计完成。不得将Cross的整体解释全部归给奥卡姆。
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 11, resource *wo8uy7-d1e2028*, Lyon 1495, pp.304v–306v；Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” in *A Companion to Angels in Medieval Philosophy* (Brill, 2012), pp.117–147，引用OTh V, pp.234、236。
 
-**q.4与q.9状态复核：** 本轮补充检索未取得足以把跨标qq.3–4的因果引文独立归属于核心q.4的新增证据；q.9仍只有手稿异文及缺文范围线索，尚未建立完整题目、批判版页码与论证链。两问继续保持未完成，不根据相邻问次或相似论题补写结论。
+## 64. Reportatio II, q.9：测量者与被测者的认识及本体关系（1495年里昂版完整转录核验）
 
-来源：
-- Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” in Tobias Hoffmann (ed.), *A Companion to Angels in Medieval Philosophy* (Leiden and Boston: Brill, 2012), pp.117–147，尤其关于奥卡姆的引文及注76–77。
-- William of Ockham, *Reportatio* II, q.11, ed. Gedeon Gál and Rega Wood, *Opera Theologica* V (1981), pp.232–250；Cross所引定位为pp.234、236。
+SCTA/LombardPress资源 *wo8uy7-d1e2003* 将该文本标识为 *Reportatio* II, q.9（内部别名 *wo-b2q9*），唯一见证为Lyon 1495；里昂版印刷问号为XI，原书页297v–299v。拉丁转录者/TEI编码者为Jeffrey C. Witt，文件标为draft，保留页、栏、行标记。
 
+**关键校正：**此前AUDIT把q.9概括为“主体与所接受形式之间的关系能否在无运动时持续”，并据此提出“运动/变化不必成为额外实体”的方法。这一归属与现已取得的q.9完整转录不符，已撤销该解释及其作为q.9原文依据的地位。现有转录明确显示q.9的题目是“测量者是否总比被测者更可知、更高贵”（*Utrum mensura sit semper notior et nobilior mensurato*）。
 
-## 64. OTh V Reportatio II, q.9：1495年里昂版文本新线索（主题已初步识别，批判版映射待核）
+**整问方法筛查：**
+1. 奥卡姆区分测量的含义：认识的部分有效因；唤起对先前已知对象记忆的表象；严格意义上用于确定已知对象数量的量度；以及用于比较完善程度的量度。
+2. 严格量度可以只在心灵中客观存在，也可以是外在事物中的可标定量；数量测量可通过重复或等量比较进行。
+3. 测量者与被测者若都是真实事物，则现实上不同；若一方仅是心灵中的理性存在，则不能把二者说成同一现实事物。
+4. 测量者有时甚至通常比被测者更不完善。量度标准在认识上更确定，不推出其在存在上更完善。
+5. 同一对象可以相对于不同对象分别充当测量者与被测者。奥卡姆以运动与时间互为量度为例，取决于认识者对哪一方更熟悉。
+6. 严格量度要求被测者在认识上依赖量度标准，不意味着被测者在存在上依赖量度标准。只有把“量度”宽泛地用于质料、形式等构成原则时，才可能谈到存在与认识两方面的依赖；不能把两种用法混为一谈。
+7. “可知者是科学的量度”也不能直接推出外在事物的实体本身是认识活动中的内在关系项。奥卡姆把外在事物中的真理与理智中的真理区分开来：外在真理衡量理智中的真理；可知对象或其真理可以是科学的部分原因，但这不等于它在严格意义上是量度科学的实体。
+8. 对亚里士多德关于第三类相对项的例子，奥卡姆强调这些例子未必都表示量度者自身具有一个真实关系；有时是另一方通过关系而与之相关。
 
-本轮在比斯开地区图书馆公开的1495年里昂版 *Quaestiones et decisiones in quattuor libros Sententiarum* 数字文本中，定位到标为 *Questio IX* 的段落。其题旨可读为：主体与其所接受形式之间的关系，是否即使在没有运动时仍能持续（*Respectu subiecti receptui ad formam receptam permanere etiam si nullus motus sit*）。该段与Boehner讨论手稿H在II, q.9所省略的文字相呼应；起句与Boehner所引缺文“*Quia omnis respectus subiecti potest manere*”相合。因此它是q.9文本的重要候选见证，较此前仅有异文记录前进了一步。
+**方法处置：**已将q.9完整方法并入relation-ontology-audit Skill。使用时必须分开认识依赖与存在依赖、测量功能与本体完善性、严格量度与宽泛的构成原则；不能从“X测量Y”推导“Y依赖X而存在”，也不能从“X更可知”推导“X更完善”。
 
-OCR可辨识的论证轮廓包括：
+**证据边界：**SCTA/LombardPress的拉丁转录完整覆盖该问，足以完成方法筛查；尚未与1981年OTh V批判版逐行校勘。SCTA问次q.9与里昂版印刷问号XI的编号差异须并列标注。此前Boehner关于q.9手稿H缺文的讨论仍属文本传统材料，但不能用它覆盖或替代当前完整转录所显示的题旨；其缺文与当前问文具体对应关系尚未厘清，暂不再作主题归属。
 
-1. 区分主体与形式、形式与施动者，以及形式与先前认识之间的关系；并非所有关系都具有同等的实在地位。
-2. 讨论变化（*mutatio*）与运动（*motus*）是否在持存事物之外增加一个新的绝对实体或关系实体。
-3. 论证倾向于认为，变化与运动不必是超出持存事物的另一项正面实体；运动可从形式的连续/相继获得、主体与施动者之间的关系，以及先后否定等方面说明。
-4. 以形式的部分可无限分割及连续获得为背景，讨论运动过程中先后部分及相关关系是否能够在运动结束后继续存在。
-
-方法处置：已将上述分析方向以明确的证据限制暂定并入现有relation-ontology-audit Skill，不新增Skill。使用时分别列出持存主体、被获得的形式、施动者、各关系项及先后结构；再检验是否有必要额外设定独立的“运动实体”或“变化实体”。同时区分关系事实是否成立、关系是否为真实关系，以及是否需要一个区别于关系项的额外实体。该补充属于旧版OCR支持的暂定方法，不代表OTh V批判版逐段核验完成。
-
-证据边界：
-- 1495年里昂版扫描件的馆藏记录确认书目身份，但该馆藏副本本身不完整，且本轮只能读取OCR文本，网页端未能成功显示对应扫描页；OCR中存在大量缩写展开和识别错误。
-- Boehner关于II, q.9手稿H缺文的记载，与该旧版q.9的起句相互印证；但仍须核对该段在1981年OTh V批判版中的具体页码、问次边界及异文。
-- 因此可以初步识别q.9的论题和方法方向，但不能宣称完成拉丁原文校勘或逐问审计，也不能把OCR中每个细节直接归为奥卡姆的准确表述。
-
-来源：
-- Bilbao/Bizkaia图书馆馆藏数字本：Guillelmus de Ockham, *Quaestiones et decisiones in quattuor libros Sententiarum. Centilogium theologicum* (Lugduni: Johannes Trechsel, 10 November 1495)，馆藏号R-6268；数字文本中 *Questio IX*，尤其开头及论证段。
-- Philotheus Boehner, “The Text Tradition of Ockham’s Reportatio,” *Collected Articles on Ockham* (1958), 关于II, q.9手稿H缺文及手稿M补入异议摘要的讨论。
-- 数字文本入口：https://liburutegibiltegi.bizkaia.eus/bitstream/handle/20.500.11938/69032/b10776801.pdf?isAllowed=y&sequence=1
-
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 9, resource *wo8uy7-d1e2003*, Lyon 1495, pp.297v–299v。
 
 ## 65. OTh V Reportatio II, q.4：全部原因的实际/可能判准（精确页行定位）
 
@@ -1085,3 +1080,23 @@ Keele还将d.30, q.2, OTh IV, p.321, ll.16–17定位为奥卡姆称关系实在
 来源：
 - Rondo Patten Keele, *Formal Ontology in the Fourteenth Century: The Chatton Principle and Ockham’s Razor* (Ph.D. dissertation, Indiana University, 2002), pp.176–177.
 - Rondo Keele and Jenny Pelletier, “Walter Chatton,” *Stanford Encyclopedia of Philosophy*, §3.3 and note 7；引Ockham, *Ordinatio* I, d.30, q.1, OTh IV, p.396, ll.8–9；另note 7引d.30, q.2, OTh IV, p.321, ll.16–17。
+
+
+## 67. Reportatio II, q.4：自然行动与自由行动、原因模态及次级原因（1495年里昂版完整转录核验）
+
+SCTA/LombardPress资源 *wo8uy7-d1e1942* 将该文本标识为 *Reportatio* II, q.4（内部别名 *wo-b2q4*），唯一见证为Lyon 1495；里昂版印刷问号为V，原书页283r–286r。拉丁转录者/TEI编码者为Jeffrey C. Witt，文件标为draft，保留页、栏、行标记。
+
+题目为“上帝是自然行动者还是自由行动者”（*Utrum Deus sit agens naturale vel liberum*）。该问明确区分：
+- 行动是否经由理智或意志，与行动是否自由，是两个不同问题；不能由“经由意志”直接推出“自由行动”。
+- 同一意志对自身与对受造物的对象关系可能具有不同模态；自然地意愿自身，不足以证明对外在效果的意愿必然。
+- “内在行动”一词有多种用法：可指行动的发动原则、行动关系或外在生产的效果。未先澄清所指，就不能用“内在”标签推出行动方式。
+- 次级原因的偶然性不能自动传递给第一原因；远端原因可以必然作用，而近端原因以自由方式作用。
+- 文本指出，上帝对受造效果的自由性应作为信仰内容坚持，不能宣称已由一条自然理性论证严格证明；可以提出劝服性理由，但须保留证明限度。
+
+该问后续还讨论一个数值上同一的原因能否产生多个效果、能力是否因活动种类不同而必须区分，以及第一原因与次级原因共同产生效果的方式。文本区分能力（作为灵魂中的原则）与实现某种活动所必需的器官条件：同一理智或意志可以产生种类不同的活动；若活动必须依赖不同器官，才可能据此区分相应能力。它还说明第一原因与次级原因可以共同作为部分原因参与效果，而第一原因在特定条件下也可成为全部原因。
+
+**方法处置：**已将自然/自由行动的区分补入priority-relations Skill，与q.4的全部原因判准共同处理。不能把本问缩减成一个一般自由意志理论；其神学结论受上帝、创造与信仰语境约束。
+
+**证据边界：**完整的Lyon 1495转录已取得，足以完成q.4的整体方法筛查；OTh V p.63, ll.19–21关于全部原因的二手精确定位可与此问作局部互证，但仍未完成OTh V批判版逐行映射。SCTA问次q.4与里昂版印刷问号V的编号差异须并列注明。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 4, resource *wo8uy7-d1e1942*, Lyon 1495, pp.283r–286r；Ernesto Perini-Santos, 对OTh V, p.63, ll.19–21的二手定位。
