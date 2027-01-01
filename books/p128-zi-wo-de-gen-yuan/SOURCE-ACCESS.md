@@ -394,3 +394,13 @@ Google Books可访问1989年Harvard University Press版本的书目记录与部�
 另一个Google Books记录对应1992年Cambridge University Press版，目录显示第三部分《The Affirmation of Ordinary Life》始于p.209、第四部分《The Voice of Nature》始于p.305、第20章《Nature as Source》始于p.355、第21章《The Expressivist Turn》始于p.368。此版可用于辅助确认章节与页码，不得与1989年HUP版本混称。
 
 本轮未将来源不明的整本扫描网页纳入原文证据；只使用Google Books书目/片段信息及可访问的开放学术研究。
+
+
+## 24. 1989年版印刷页码与数字扫描页数的区别（2027-01-01）
+
+1989年HUP版本的书目记录确认印刷页码为xii, 601页；Google Books数字记录有时显示624页，这是数字化页面计数，不能替代纸本印刷页码。可交叉确认的书目记录：
+- CiNii Books：<https://ci.nii.ac.jp/ncid/BA07651984>，记录xii, 601 p.、HUP c1989、ISBN 0674824253 / 9780674824263。
+- Strathmore University Library：<https://library.strathmore.edu/Record/196364>，同样记录xii, 601 p.。
+- Google Books 1989 HUP记录：<https://books.google.com/books/about/Sources_of_the_Self.html?id=XPXWAAAAMAAJ>，可见书目信息和部分目录；数字页数显示与纸本印刷分页不一致。
+
+Skill引文页码一律采用原书印刷页码，不采用Google Books扫描页序。
