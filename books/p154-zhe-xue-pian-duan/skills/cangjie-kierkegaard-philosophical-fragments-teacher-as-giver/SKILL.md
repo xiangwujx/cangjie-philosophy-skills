@@ -1,66 +1,50 @@
 ---
 name: cangjie-kierkegaard-philosophical-fragments-teacher-as-giver
 description: |
-  当你把教育、帮扶理解为「我提供条件，你自己成长」，忽视了给予者自身也要变时使用：给予者核账——查这次帮助中你自己要改什么；判据是「一项给予＋一处自我改变」。适用于驻村帮扶、师徒制、带队伍、家庭教育。不适用于须依标准提供公共服务的窗口业务（按标准）。英文触发： the giver is also changed.
+  当解释第一、二章的“教师”时，需要区分苏格拉底式助产者与基督教假设中的教师时使用。判据是“教师是否只是契机＋是否给予真理与理解条件”。不将神学命题直接转化为一般教育学的教师行为准则。
 source_book: 索伦·克尔凯郭尔《哲学片段》
-source_chapter: 第二章 作为教师和救世主的上帝
-tags: [kierkegaard, relation, cangjie]
-related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-indirect-communication, cangjie-kierkegaard-philosophical-fragments-the-moment]
----
+source_chapter: "第一章；第二章《上帝作为教师和救世主》"
+provenance: author-concept
+tags: [kierkegaard, teacher, condition, cangjie]
+related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-second-hand-follower]
 
-# 教师不是帮手，是给予者（且须被改造）
+# 教师作为给予者：真理与理解条件从何而来
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列第二章为「作为教师和救世主的上帝」：真正的教师不仅给予条件，还须自身经历转变，才能与学习者相遇（第二章）。
+第一章先讨论苏格拉底式教师：教师只是契机，学习者本来拥有真理与理解条件。随后提出另一种假设：学习者处于非真理状态，教师必须给予真理，也给予理解真理的条件。第二章将这一教师规定为上帝，并讨论上帝作为教师和救世主的悖论性关系。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分“帮助学习者回忆已有真理”与“学习者连理解条件也需要被给予”的两种前提。
 
-帮人的那个，也得跟着变。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把第二章判为教师问题的展开（第二章）。
+第一章“教师”部分对比苏格拉底式助产关系与新假设；第二章展开上帝作为教师和救世主的含义，包括上帝采取仆人形态。
 
 ## A2 — 触发场景
 
-「我只是提供平台，成长靠你自己」。
+把本书的教师概念简化成“教师提供资源，学生自己成长”，忽略两种学习假设之间的根本差异。
 
-## E — 可执行步骤
+## E — 阅读步骤
 
-1. 写下你在帮的那件事
-2. 列你提供的三项条件
-3. 查你需要改变的一处（姿态、方法、认知）
-4. 改并记录
-5. 观察对方反应变化
-6. 写一句关系判断
+1. 先重建苏格拉底式教师的角色：契机、助产、学习者已有条件。
+2. 再重建新假设：学习者处于非真理状态。
+3. 标出教师必须给予的两项内容：真理与理解条件。
+4. 说明为何这个教师在作者假设中必须是上帝。
+5. 结合第二章分析“教师与救世主”的关系。
+6. 明确这是一项基督教神学假设，不直接等同于一般师生关系。
 
-**预期产出**：事、三条件、自变、记录、反应、判断。
-
-**判停条件**：须依标准提供公共服务的窗口业务，按标准。
+**预期产出**：两种教师模型、给予内容、神学前提及其论证关系。
 
 ## B — 边界
 
-给予者自变易变成居高临下：解析以悖论方式表述；故本卡要求对方反应验证（第二章）。
+- 原文没有提出“给予者必须自我改变”这一一般教育原则；不能把它写入作者原意。
+- 不能把上帝作为教师的神学命题直接套用于现实教师权威。
+- 本书对学习者“非真理状态”的设定是思想实验前提，不是对现实学生能力的经验判断。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第二章 的转述。
-- 须一项给予。
-- 须一处自我改变。
+*Philosophiske Smuler*, chap. I, “Læreren”; chap. II, “Guden som Lærer og Frelser”；SKS Bd. 4。
 
-## 相关 Skills
-
-- `cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth`
-- `cangjie-kierkegaard-philosophical-fragments-indirect-communication`
-- `cangjie-kierkegaard-philosophical-fragments-the-moment`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《哲学片段》（解析稿：索伦·克尔凯郭尔《哲学片段》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
