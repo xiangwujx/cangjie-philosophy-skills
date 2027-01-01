@@ -3,7 +3,7 @@ name: cangjie-peirce-fixation-of-belief-four-methods-audit
 description: |
   当你要判断一个说法（自己的或他人的）是否可靠时使用：四方法审查——它是靠「我一直这么信」（固执）、「上面这么说」（权威）、「听起来合乎道理」（先验），还是「外部证据说了算」（科学）；判据是「方法判定＋一处转换」。适用于信息辨别、政策理解、家庭教育、专业判断。不适用于紧急避险的现场判断（按应急）。英文触发： which method fixed this belief?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
-source_chapter: 前言 §2—§5；2.2 立论三至六
+source_chapter: 初刊 §V；CP 5.377–5.387（辅助定位）
 tags: [peirce, method, cangjie]
 related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-peirce-fixation-of-belief-authority-test, cangjie-peirce-fixation-of-belief-a-priori-test]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-pe
 
 ## R — 原文 / 原著方法论资源
 
-四种固定信念的方法——固执法、权威法、先验法、科学法——并证明前三者的必然失败，科学法因系于「不受我们意见影响的外在恒常物」而幸存（前言；2.2 立论三至六）。
+Peirce比较四种固定信念的方法：固执法、权威法、先验法与科学法。前三者各有便利与社会功能，但不能保证信念与事实相符；科学法以不依赖个人意见的外部实在为约束，并允许推理方式接受检验（初刊§V；CP 5.377–5.387）。Peirce没有说前三者在任何场景下都毫无价值，也没有说科学法永不犯错。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-pe
 
 ## A1 — 原著中的应用
 
-解析稿把「四方法淘汰史」判为全书结构，并把「信念的系谱审查」定为对读者的首要操作化启示（前言）。
+四种固定信念方法的比较见初刊§V；把它们用于审查当代信念来源，是项目级应用。
 
 ## A2 — 触发场景
 
@@ -33,9 +33,9 @@ related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-pe
 1. 写下那条信念
 2. 判方法：固执／权威／先验／科学
 3. 为该判定找一句原话作证
-4. 问：能否换成科学法（找外部证据）
-5. 换：列出要查的三项证据
-6. 不换：写明为何不能
+4. 检查该方法能否让信念接受外部事实与不同探究者的检验
+5. 若适合，设计科学法取向的补证步骤
+6. 若暂时无法转换，记录现实约束及该信念仍未解决的风险
 
 **预期产出**：信念、方法判定、原话、可换性、证据清单或理由。
 
@@ -43,11 +43,11 @@ related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-pe
 
 ## B — 边界
 
-四法非穷尽：解析稿指出未处理传统与默会知识；故本卡允许标「其他」（1.4 批判）。
+四种方法是Peirce在本文中比较的主要方法，不代表所有信念形成过程都能无剩余地归入四类；混合来源与默会知识需另作分析。科学法也可能被错误运用（初刊§V）。
 
 ### 使用纪律
 
-- R 段为解析稿对 前言、2.2 的转述。
+- R 段依据1877年初刊§V；CP段落号仅作辅助定位。
 - 须引原话。
 - 须给证据清单。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-peirce-fixation-of-belief-stubbornness-test, cangjie-pe
 - `cangjie-peirce-fixation-of-belief-a-priori-test`
 
 ## 审计信息
+
+- **2027-01-01初刊核验修订**：将“前三法必然失败”改为“各有优势但不能保证符合事实”，并统一初刊§V定位。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
