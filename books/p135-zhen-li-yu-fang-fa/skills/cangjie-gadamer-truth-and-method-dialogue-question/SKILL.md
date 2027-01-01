@@ -3,7 +3,8 @@ name: cangjie-gadamer-truth-and-method-dialogue-question
 description: |
   当一场谈话变成各说各话或轮流表态时使用：提问优先——先提出一个双方都答不上来的问题，让谈话围绕它展开；判据是「一个问题＋一次被它带动」。适用于调研座谈、师生对话、家庭沟通、评审面谈。不适用于须按议程完成的汇报会（按议程）。英文触发： dialogue begins with a question.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 三部 语言与对话；二部 苏格拉底
+source_chapter: Part III: Language as the Medium of Hermeneutic Experience; The Priority of the Question
+provenance: hegel_textual_question_answer_structure_plus_project_level_dialogue_design
 tags: [gadamer, dialogue, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-horizon-fusion, cangjie-gadamer-truth-and-method-language-as-horizon, cangjie-gadamer-truth-and-method-game-as-truth]
 ---
