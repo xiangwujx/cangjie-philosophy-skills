@@ -2,7 +2,7 @@
 name: cangjie-kim-mind-supervenience-analysis
 description: 当心理性质被认为依赖于物理基础时使用；明确随附关系的范围，并区分依赖、还原和同一。
 source_book: Jaegwon Kim, Philosophy of Mind (2011)
-source_chapter: Mind as a Causal System; Mental Causation
+source_chapter: Chapter 1, Introduction, pp.8–14; compare Chapter 10, p.306
 source_edition: 3rd edition, Westview Press, 2011
 provenance: author-concept
 tags: [kim, supervenience, mind-body, dependence]
