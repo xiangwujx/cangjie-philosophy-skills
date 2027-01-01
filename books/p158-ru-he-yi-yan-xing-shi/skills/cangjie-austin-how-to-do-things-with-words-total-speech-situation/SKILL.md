@@ -1,66 +1,50 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-total-speech-situation
 description: |
-  当你只截取一句话分析对错，越分析越偏时使用：情境复位——把说话人、场合、对象、前后话一并复原；判据是「四项情境＋一句改写结论」。适用于舆情研判、信访接谈、材料整理、话术复盘。不适用于须依文本字面作法律解释的裁判（按解释规则）。英文触发： the total speech situation.
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅱ讲
-tags: [austin, context, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-descriptive-fallacy, cangjie-austin-how-to-do-things-with-words-perlocution-gap, cangjie-austin-how-to-do-things-with-words-self-dissolution]
----
+  当孤立分析一句话无法解释其行为力量和效果时使用：把话语放回完整说话情境，综合参与者、惯例、语境、施事力量、领会和效果。判据是“完整情境＋完整言语行为”。适用于语用分析；不将情境分析扩展为无限背景罗列。
+source_book: J. L. Austin《如何以言行事》
+source_chapter: "讲演十二结尾"
+provenance: author-concept
+tags: [austin, speech-situation, context, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-three-layers, cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-illocutionary-forces]
 
-# 分析的最小单位，是整场说话
+# 总体言语行为与总体说话情境
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析引通行征引：「最后的、唯一实在的现象，是总言语行为在总言语情境之中」——分析的最小单元是完整情境（第Ⅱ讲）。
+Austin在讲演十二结尾指出，最终需要解释的是“总体说话情境中的总体言语行为”。言语行为不能只靠孤立句子或抽象语义解释，还要考虑说话者、听者、惯例、语境、施事力量、领会和言后效果。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+把语句放回它实际发生的完整情境，再解释其意义、力量和效果。
 
-一句话剪出来看，必失真。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把总言语情境判为核心立论第⑥条（第Ⅱ讲）。
+讲演十二回顾言表、施事和言后行为后，强调总体言语行为与总体说话情境才是实际研究对象。
 
 ## A2 — 触发场景
 
-截一句截图就定性。
+同一句话在不同场合产生不同作用，分析者却只依据词典意义作结论。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下那句被单独引用的话
-2. 补：谁说的、对谁说
-3. 补：什么场合、前后说了什么
-4. 按四项重读一遍
-5. 改写你的结论
-6. 记录差异
+1. 记录原话及其发生时间、地点和场合。
+2. 确认说话者、听者和双方关系。
+3. 查明相关惯例和制度背景。
+4. 识别施事力量及听者的领会。
+5. 记录实际言后效果。
+6. 说明哪些情境因素对解释有决定性影响，哪些只是背景信息。
 
-**预期产出**：原话、四情境、重读、改判、差异。
-
-**判停条件**：须依文本字面作法律解释的裁判，按解释规则。
+**预期产出**：话语、参与者、惯例、施事力量、uptake、效果和关键语境。
 
 ## B — 边界
 
-情境复原也难穷尽：解析以「总」标明其为理想；故本卡限四项（第Ⅱ讲）。
+- “总体情境”不意味着把所有背景都纳入；只纳入能解释言语行为的因素。
+- 不能把该句误定位到讲演二；关键表述位于讲演十二结尾。
+- 本卡不等于“语境决定一切”，仍须分析话语形式和惯例条件。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第Ⅱ讲 的转述。
-- 须四项情境。
-- 须一句改写结论。
+J. L. Austin, *How to Do Things with Words*, Lecture XII, concluding discussion of the total speech act in the total speech situation.
 
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-descriptive-fallacy`
-- `cangjie-austin-how-to-do-things-with-words-perlocution-gap`
-- `cangjie-austin-how-to-do-things-with-words-self-dissolution`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
