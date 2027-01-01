@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.34 q.1, d.35 q.4, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.24 q.2, d.31 q.1, d.33 q.1, d.34 q.1, d.35 q.4, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -99,6 +99,35 @@ Lyon 1495的d.34 q.1讨论位格是否在现实中与神圣本质同一。奥卡
 **边界：**该定义用于位格/假体的形而上学与三位一体、基督论讨论。可迁移的是以互不重复的排除条件构造名义定义；不能把“由他者支持”与现代因果依赖、制度依赖或社会关系简单等同。
 
 来源：Ockham, *Ordinatio* I, d.23, q. unica, OTh IV, pp.61–63；拉丁定义及逐项排除说明见OTh VI, vol.6, *Introductio*, 引用OTh IV, pp.61–63；另参“概念人格在奥卡姆《箴言集注》中的形成”相关研究。
+### 补充：关系谓词真实成立，不等于有一个额外关系实体（Ordinatio I, d.31 q.1，Lyon 1495见证）
+
+Lyon 1495的d.31 q.1讨论同一、相似与相等在上帝中是否为真实关系。奥卡姆给出一个关键区分：
+- 它们**不是理智关系**，因为父与子在理智活动之外就自然地同一、相似、相等；心灵操作不制造这些事实。
+- 它们也**不是在上帝内部主观存在、且区别于本质与位格的额外关系实体**；仅凭父与子、共同本质及其事实，就足以说明相等与相似。
+- 但它们可以称为真实关系，因为其谓述根据来自事物本身，而非来自心灵任意设定。这里的“真实”指真实关系事实/关系谓述，不等于在主体中另有一个关系实体。
+
+奥卡姆还指出，抽象名词“相似性”“相等性”常是为了简化表达而设定的名称；它们不必表示一个不同于相似者/相等者的新实体。若每一个相似关系都要求另一个相似关系来说明，还会导致无穷后退。因而，“父与子相似”可以真实成立，而不需要在父中再设定一个独立的“相似性实体”。
+
+**执行步骤：**
+1. 先问关系谓词是否在心灵操作之前就有事实根据；若有，不应把它归为纯理智关系。
+2. 再问该事实是否需要一个区别于关系项的额外实体；若关系项本身已足以奠定谓述，就不要实体化抽象关系名词。
+3. 区分“真实关系事实”“真实关系谓述”与“主观内在的关系实体”三种主张。
+4. 检查抽象关系名词是否只是表达简写；若其具体谓词已足以表达事实，就不额外增加实体。
+5. 检查解释是否导致关系的关系、相似性的相似性等无穷后退。
+6. 不要从“不是额外实体”推出“关系不真实”；也不要从“真实成立”推出“必须有一个独立实体”。
+
+**边界：**此问讨论三位一体中同一、相似与相等，也援引受造物关系。可迁移的是关系事实与关系实体的分层；不能将其直接解释成现代关系本体论中某一种形式系统。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.31 q.1, resource *wo8uy7-d1e1481*, Lyon 1495, pp.243r–244v。
+
+### 补充：区分真实同一、形式差异与位格构成（Ordinatio I, d.33 q.1，Lyon 1495见证）
+
+Lyon 1495的d.33 q.1讨论神圣属性/关系是否在现实中既是本质又是位格。奥卡姆的结论是：父性等关系与神圣本质、位格在现实中同一，但并非在所有意义上形式同一。若把关系与本质当作两个现实独立的实体，会导致神性被分成多个神或位格成为复合物；若把真实同一误作形式同一，又无法说明关系的位格构成功能。
+
+本问进一步强调：在神学中，构成者与被构成者可以现实同一；这属于三位一体的特殊结构，不能用受造物中“部分与整体”的一般关系直接否定。该论证与d.28 q.un.、d.34 q.1相互补充，已作为关系本体论Skill的神学边界证据，不另建卡。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.33 q.1, resource *wo8uy7-d1e1529*, Lyon 1495, pp.245v–246r。
+
 ### 补充：区分心灵中的关系对象与内在于心灵的关系实体（Ordinatio I, d.35 q.4）
 
 d.35 q.4讨论心灵中是否存在理智关系。奥卡姆否认上帝心灵中有主观意义上内在于心灵、作为偶性而存在的理智关系实体；所谓理智关系可以在客观意义上存在，即作为被认识、被思考的对象。这里必须区分：
