@@ -9,7 +9,7 @@ tags: [wangyangming, source, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-prescription-not-system, cangjie-wang-yangming-chuanxilu-three-teachings-order, cangjie-wang-yangming-chuanxilu-four-sentences]
 ---
 
-# 三卷不是一时之作，成熟度不同
+# 三卷是不同编纂层次，不能直接等同成熟度
 
 ## R — 原文 / 原著方法论资源
 
