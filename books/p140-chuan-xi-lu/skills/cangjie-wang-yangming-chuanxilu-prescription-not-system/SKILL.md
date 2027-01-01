@@ -3,7 +3,8 @@ name: cangjie-wang-yangming-chuanxilu-prescription-not-system
 description: |
   当你读语录体、讲话汇编、经验材料时，把某一句话当成普遍原理到处套用，结果处处打架时使用：处方读法——先问这句话对谁、治什么病；判据是「一句对谁而发＋一处适用场合」。适用于理论学习、经典研读、培训讲义、政策解读。不适用于须依正式文本表述的条文引用（按文本）。英文触发： a prescription, not a system.
 source_book: 王阳明《传习录》
-source_chapter: 合规说明 引文处理；一 五层模型 第 1 层
+source_chapter: Whole compilation: dialogue, sayings and letters; context of each entry
+provenance: project_level_contextual_reading_protocol
 tags: [wangyangming, reading, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yangming-chuanxilu-knowing-and-acting, cangjie-wang-yangming-chuanxilu-one-thought-is-action]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## R — 原文 / 原著方法论资源
 
-《传习录》为语录体，答问随人而异，同一条目常只对一人一时之病而发；故凡格言式论断，必补其「对谁而发」，以免泛化（合规说明 引文处理）。
+《传习录》由语录、问答和书信汇编而成，许多条目有具体对象和问题背景。把每条话都还原到发问者、语境和论题，是项目级阅读纪律；但不能因此把书中所有命题都降为临时处方。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## A1 — 原著中的应用
 
-解析稿把「必补其对谁而发」列为三条引文纪律之一（合规说明 引文处理）。
+本卡的“对谁而发、回应何病、适用边界”三问，是读者为防止格言泛化而设计的项目工具，不是王阳明自称的通用阅读法。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## B — 边界
 
-处方说也会被滥用：解析稿指出体系须读者重构；故本卡要求带限定（一 第 3 层）。
+语境化不能取消命题的普遍理论含义；须同时说明具体问答背景与它可能具有的更广泛哲学意义。
 
 ### 使用纪律
 
