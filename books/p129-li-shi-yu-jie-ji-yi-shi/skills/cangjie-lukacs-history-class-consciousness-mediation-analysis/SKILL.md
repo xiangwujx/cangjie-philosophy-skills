@@ -3,7 +3,7 @@ name: cangjie-lukacs-history-class-consciousness-mediation-analysis
 description: |
   当你的分析从一堆现象直接推出大结论，说服不了人时使用：中介补链——找出把事实与结论连起来的中间环节（制度、组织、意识、利益），逐环说明；判据是「三环中介＋一处断链」。适用于调研报告、政策论证、学术写作、舆情分析。不适用于须当场表态的场合（按表态）。英文触发： name the mediations.
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
-source_chapter: 三 解析重点·中介；一 第 3 层
+source_chapter: "《物化与无产阶级意识》第三节“The Standpoint of the Proletariat”（“Immediacy and Mediation”“Immanent Critique”“Dialectical Totality”）"
 tags: [lukacs, mediation, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-totality-method, cangjie-lukacs-history-class-consciousness-standpoint-question, cangjie-lukacs-history-class-consciousness-reification-diagnosis]
 ---
