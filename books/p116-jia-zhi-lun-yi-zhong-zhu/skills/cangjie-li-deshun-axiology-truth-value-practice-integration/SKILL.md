@@ -17,7 +17,7 @@ related_skills: [cangjie-li-deshun-axiology-two-scales, cangjie-li-deshun-axiolo
 - 两大原则在实践中的统一；
 - 价值原则与实用主义。
 
-授权英译本对应章节“Value, Truth and Practice”（pp.211–255）。作者章节摘要指出，价值与真理的关系本质上涉及人类实践的基本矛盾及主客体总体关系；研究二者关系，需要在明确区分的基础上，考察它们如何在人的实践中达到统一与协调。
+Springer授权英译本对应章节“Value, Truth and Practice”（pp.211–255）。Springer官方作者摘要指出，价值与真理的关系本质上涉及人类实践的基本矛盾及主客体总体关系；研究二者关系，需要在明确区分的基础上，考察它们如何在人的实践中达到统一与协调。
 
 英译本目录进一步列出：真理原则与价值原则、两大原则的矛盾及其意义、统一的条件、二者的相互渗透和相互促进，以及“能否从‘是什么’推出‘应该是什么’”等讨论。章节结构可用于确定作者的问题脉络，但不能替代正文论证。
 
@@ -60,7 +60,7 @@ related_skills: [cangjie-li-deshun-axiology-two-scales, cangjie-li-deshun-axiolo
 1. 李德顺：《价值论——一种主体性的研究》第3版，中国人民大学出版社，2013年，ISBN 9787300168418。第八章目录显示“价值、真理与实践”“人类活动的两大原则”“两大原则在实践中的统一”“价值原则与实用主义”；中文正文本轮未取得。
 2. Deshun Li, “Value, Truth and Practice,” in *Value Theory: A Research into Subjectivity*, Springer, 2014, pp.211–255. DOI: https://doi.org/10.1007/978-3-642-25617-2 。本轮核读Springer官方书目和作者章节摘要；未取得完整章节正文。
 3. Springer官方书目：https://link.springer.com/book/10.1007/978-3-642-25617-2
-4. 作者章节摘要展示页：https://www.researchgate.net/publication/292383546_Value_theory_A_research_into_subjectivity
-5. 英译本章节目录与小节结构：https://d-nb.info/101647489X/04#page=4
+4. Springer官方章节页（含作者摘要）：https://link.springer.com/chapter/10.1007/978-3-642-25617-2_9
+5. 英译本章节目录与小节结构：https://d-nb.info/101647489X/04#page=4；2013年第3版中文目录：https://www.dedao.cn/ebook/detail?id=L5BbmPyQPrjybo2eO1GvAmNJnlYxV0RMRBw8XDBK9qZpgkRELd75z4zMa6oDRrqjY
 
 蒸馏日期：2027-01-01。
