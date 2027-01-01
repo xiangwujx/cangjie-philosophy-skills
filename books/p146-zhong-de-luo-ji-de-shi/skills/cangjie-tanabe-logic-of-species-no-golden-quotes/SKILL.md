@@ -8,7 +8,7 @@ tags: [tanabe, writing, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-cite-without-version, cangjie-tanabe-logic-of-species-logic-read-with-politics, cangjie-tanabe-logic-of-species-three-moves]
 ---
 
-# 技术性文本，摘句必失其义
+# 技术性文本引文上下文审查
 
 ## R — 来源依据与归属层级
 
