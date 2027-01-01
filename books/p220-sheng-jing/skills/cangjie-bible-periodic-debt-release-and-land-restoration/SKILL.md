@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《申命记》15:1–18；《利未记》25:8–55
 tags: [bible, torah, debt-release, land-redemption, poverty, economic-justice]
-related_skills: [cangjie-bible-equitable-mutual-aid-allocation, cangjie-bible-prophetic-justice-audit]
+related_skills: [cangjie-bible-equitable-mutual-aid-allocation, cangjie-bible-prophetic-justice-audit, cangjie-banerjee-poorecon-trap-test, cangjie-banerjee-poorecon-constraint-power-gap]
 ---
 
 # 周期性债务豁免与土地赎回：防止贫困永久化
