@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-exclusion-dilemma
 description: |
   当一个「软因素」（士气、文化、心理、管理风格）被说成有独立作用，而所有结果都能被硬因素充分解释时使用：排他核——查软因素是否被硬因素过度决定；判据是「一处充分解释＋一条软因素的去向（还原或多余）」。适用于组织诊断、绩效归因、政策评估、管理叙事。不适用于须依专业评估结论定性的事项（按评估）。英文触发： the exclusion dilemma.
 source_book: 金在权《心灵哲学》
-source_chapter: 前言；排他论证章
+provenance: author-argument
+source_chapter: 3rd ed., Chapter 7, especially pp.214–220
 tags: [kim, mind, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-philosophy-of-mind-causal-closure-premise]
+related_skills: [cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-philosophy-of-mind-multiple-realization-trap, cangjie-kim-philosophy-of-mind-residual-problem]
 ---
 
 # 两难：要么多余，要么还原
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述前言：排他论证——如果心理事件有物理效果，而物理领域因果封闭（每个物理结果都有充分的物理原因），那么心理原因要么与物理原因过度决定（不合理），要么被还原为物理原因（非还原失败）；要么，心理因果是幻觉（副现象论）（前言）。
+Chapter 7 presents physical causal closure and the exclusion argument as central problems for mental causation. The argument requires several commitments to be made explicit: mental events appear causally efficacious; physical effects have sufficient physical causes; mental properties supervene on physical properties; and systematic overdetermination is resisted. The pressure is that mental causation may become epiphenomenal or require a nonreductive account of causal powers. It is not accurately summarized as a simple “either redundant or reduced” slogan (3rd ed., ch.7).
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-supervenience-test, cangjie-kim-
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
