@@ -1,9 +1,10 @@
 ---
 name: cangjie-wang-yangming-chuanxilu-three-teachings-order
 description: |
-  当你面对一套思想或方法有三个口号（理念、方法、目标），却被各取所需、互相打架时使用：次第定位——按时间与问题排定先后，说明后者如何统摄前者；判据是「一条次第线＋一句统摄关系」。适用于理论学习、企业文化梳理、方法论整合、课程编排。不适用于须并列陈述的正式表述场合（按表述）。英文触发： not parallel but successive.
+  当你面对一套思想中的多个核心命题，被误读成互相替代的口号时使用：发展脉络定位——标出提出时间、问题背景、相互支撑与可能张力；判据是「一条有重叠的时间线＋一处关系说明」。适用于理论学习、企业文化梳理、方法论整合、课程编排。不适用于须并列陈述的正式表述场合（按表述）。英文触发： not parallel but successive.
 source_book: 王阳明《传习录》
-source_chapter: 一 第 2、3 层；合规说明
+source_chapter: Upper, Middle and Lower Volumes: 心即理、知行合一、致良知相关条目; project-level historical synthesis
+provenance: project_level_historical_synthesis_from_author_concepts
 tags: [wangyangming, doctrine, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yangming-chuanxilu-xin-ji-li, cangjie-wang-yangming-chuanxilu-extend-liangzhi]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## R — 原文 / 原著方法论资源
 
-三说非并列：心即理（龙场后）→ 知行合一（贵阳讲学）→ 致良知（平宸濠后），层层收窄、逐步落在「良知」二字上（一 研究难点；合规说明）。
+“心即理”“知行合一”“致良知”可以呈现王阳明思想发展的脉络，但不是严格的三阶段替代论。心即理与知行合一在早期思想中已有交织；致良知在后期成为更集中的纲领，并统摄此前的心性与实践问题。此排序属于项目级思想史综合。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## A1 — 原著中的应用
 
-解析稿把「三说的次第」判为读本书的第二道坎（一）。
+《传习录》各卷的编纂层次与思想概念的发展时间并不完全重合。本卡要求标出概念出现的时间、问题背景和相互关系，不把它们硬排成彼此取代的三个口号。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-wang-yangming-chuanxilu-three-volumes, cangjie-wang-yan
 
 ## B — 边界
 
-次第说属分析重构：解析稿明示框架为分析者所立；故本卡要求标来源（一 第 3 层）。
+思想发展线是分析者的重构，须标明证据与不确定性；不可把后期纲领反向投射为早期所有语录的唯一解释。
 
 ### 使用纪律
 
