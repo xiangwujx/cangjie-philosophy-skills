@@ -3,7 +3,7 @@ name: cangjie-scheler-human-place-in-cosmos-type-critique-presupposition
 description: |
   当几种对立观点争不出结果，因为每一方都预设了自己要解释的东西时使用：预设核——先挖各自的预设，再判胜负；判据是「一条各型预设＋一条循环处」。适用于争论调解、方案比选、学术综述、政策辩论。不适用于须依既定标准裁断的事项（按既定标准）。英文触发： critique by presupposition.
 source_book: 马克斯·舍勒《人在宇宙中的位置》
-source_chapter: 2.4（二）；2.5 进阶者；4.2–4.6
+source_chapter: "Sections III–V"
 tags: [scheler, method, cangjie]
 related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality, cangjie-scheler-human-place-in-cosmos-three-claims-separate]
 ---
@@ -50,6 +50,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie
 - R 段为解析稿对 2.4 与 2.5 的转述。
 - 须一条各型预设。
 - 须一条循环处。
+
+- 本卡中的操作步骤是项目级操作化；作者原文提供的是概念区分和论证，不应将清单反向归为作者原文程序。
 
 ## 相关 Skills
 
