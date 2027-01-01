@@ -11,7 +11,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan
 
 # 先替对手把话说得最强
 
-## R — 原文 / 原著方法论资源
+## R — 项目方法来源（非作者方法）
 
 基本原则：先忠实理解、再独立评价——重建其「最强版本」，然后才下判断（0 基本原则）。
 
