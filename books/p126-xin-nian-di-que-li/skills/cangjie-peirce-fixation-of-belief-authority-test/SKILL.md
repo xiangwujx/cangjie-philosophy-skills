@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-authority-test
 description: |
-  当一个说法只在本系统内被认可、出了系统就无人接受时使用：做越界检验——把这个说法拿到系统外问三个不同背景的人；若一概不被接受，则它靠的是权威而非证据；判据是「三次越界＋判定」。适用于内部口径、行业惯例、宣传话语、学术观点。不适用于须保密的内部事项（按保密）。英文触发： can it cross the boundary?
+  当一个说法主要在本系统内被认可时使用：检查其信念来源是否依赖制度权威，以及跨时代、跨地区或跨群体的差异是否引出真实疑问。外部三人访谈只是项目级启发式，外部不接受不等于主张必然错误。适用于内部口径、行业惯例与学术观点。英文触发： can it cross the boundary?
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §V；CP 5.379–5.381（辅助定位）
 tags: [peirce, authority, cangjie]
