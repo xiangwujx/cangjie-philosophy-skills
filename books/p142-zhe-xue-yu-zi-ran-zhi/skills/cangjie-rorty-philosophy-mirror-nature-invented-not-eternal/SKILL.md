@@ -48,7 +48,7 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ### 使用纪律
 
-- R 段为解析稿对 前言、1.1 的转述。
+- R段依据1979年原著对应章节或明确标注的增补文本作中文概括，不是逐字引文。
 - 须一个年代。
 - 须一个用途。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-rorty-philosophy-mirror-nature-three-funeral-questions,
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以1979年原著章节及2008年增补文本边界定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：理查德·罗蒂《哲学与自然之镜》（解析稿：理查德·罗蒂《哲学与自然之镜》Y.md）
+- **底本**：Richard Rorty, Philosophy and the Mirror of Nature（1979年第一版；1980年更正重印）。李幼蒸1987/2003译本页码不混用；原始中文解析稿未找到。
 - **蒸馏日期**：2026-12-23。
