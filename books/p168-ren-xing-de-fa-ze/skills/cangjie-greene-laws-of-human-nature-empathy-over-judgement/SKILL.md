@@ -2,20 +2,21 @@
 name: cangjie-greene-laws-of-human-nature-empathy-over-judgement
 description: |
   当一个人反复做错事，你反复批评却毫无改变时使用：同理替代——先把他行为的来由说清，再谈要求；判据是「一段来由叙述＋一条要求」。适用于信访、帮扶、矫正、家庭沟通。不适用于须依规作出处分决定的事项（按规）。英文触发： understanding before judging.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Chapter 2: Transform Self-Love into Empathy — The Law of Narcissism"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Chapter 2, “Transform Self-love into Empathy: The Law of Narcissism”."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-argument
+provenance: author-concept
 tags: [greene, communication, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-observe-decode-translate, cangjie-greene-laws-of-human-nature-shadows-own, cangjie-greene-laws-of-human-nature-boundaries-not-manipulation]
 ---
 
-# 用理解替代评判，才谈得下去
+# 从自恋转向同理：理解他人的心理动因
 
 ## R — 原著依据与来源边界
 
-第二章明确以“把自爱转化为同理心”为主题，讨论自恋倾向及理解他人视角的能力。作者导言也把发展同理心列为本书目标。本卡的具体练习步骤是项目应用；原著核心主张是降低自我中心、发展对他人处境和动机的理解。
+原著第二章以“从自恋转向同理”为核心主题，讨论自我关注如何妨碍理解他人，以及如何发展对他人动机和处境的观察能力。当前卡片中的“看见—承认—转化”步骤属于项目级教学化整理，不应称为作者原文中的固定流程。
 
+以上为对原著主题的概括，不是逐字引文；本轮未取得全书，未能逐页核验所有小节。
 ## I — 方法论骨架
 
 先说他为什么这样，再提要求。
