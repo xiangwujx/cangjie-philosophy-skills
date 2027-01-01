@@ -10,9 +10,9 @@
 | 2 | cangjie-ockham-sentences-universal-concept | 区分共相的述谓功能、心灵概念与外在实体承诺 | Ordinatio I, d.2, qq.4–8 |
 | 3 | cangjie-ockham-sentences-intuitive-abstract-cognition | 检查直觉/抽象认识、感知错觉、认知中介及个别指向的因果条件 | Ordinatio I, Prol. q.1; d.3, qq.5–8; d.27, q.3; Reportatio II, q.6, qq.12–14, qq.16–17; Reportatio III, qq.2–3; Reportatio IV, qq.2, 14 |
 | 4 | cangjie-ockham-sentences-theology-and-science | 区分自然可知、超自然可知、明证知识、科学、未来偶然与神的确定知识 | Ordinatio I, Prol. qq.1–7; d.38, q. unica; d.39, q.3; d.40, q. unica |
-| 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，并检验即时原因 | Ordinatio I, d.9, q.3; d.42, q. unica; d.45, q. unica; Reportatio II, q.4（全部原因判准）, qq.5, q.10–11, q.16, q.19; Reportatio III, qq.2, q.7; Reportatio IV, qq.1, 7, 12 |
+| 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，并检验即时原因 | Ordinatio I, d.9, q.3; d.42, q. unica; d.45, q. unica; Reportatio II, q.4（自然/自由行动、全部原因与因果模态）, qq.5, q.10–11（q.11天使时间度量）, q.16, q.19; Reportatio III, qq.2, q.7; Reportatio IV, qq.1, 7, 12 |
 | 6 | cangjie-ockham-sentences-will-conformity | 区分对象相同、指令符合、意愿方式符合，以及道德评价与行动者义务 | Ordinatio I, d.48, q. unica; Reportatio II, q.15; Reportatio III, q.5; Reportatio IV, qq.3–5, qq.10–11; q.16（附加争辩文本，作者归属较可信，非核心Reportatio） |
-| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.26, q.1（三位一体关系的神学边界）, d.28, q. unica（形式非同一的神学边界）, d.30, qq.1–4; d.35, q.4; Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR暂定补充）, q.18; Reportatio III, q.1; Reportatio IV, qq.6, 8–9 |
+| 7 | cangjie-ockham-sentences-relation-ontology-audit | 区分关系谓词、客观关系事实与额外关系实体 | Ordinatio I, d.26, q.1（三位一体关系的神学边界）, d.28, q. unica（形式非同一的神学边界）, d.30, qq.1–4; d.35, q.4; Reportatio II, qq.1–2, q.7, q.9（量度与认识/存在依赖）, q.18; Reportatio III, q.1; Reportatio IV, qq.6, 8–9 |
 | 8 | cangjie-ockham-sentences-faculty-individuation | 区分能力与活动，通过受控反事实比较检验是否必须设定不同能力 | Reportatio II, q.20; Reportatio III, q.4 |
 
 ## 调用纪律
