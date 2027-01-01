@@ -5,7 +5,7 @@ description: |
 source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018)
 source_chapter: "Introduction; comparison of chapter contents"
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-structure
+provenance: project-tool
 tags: [greene, structure, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-narrative-persuasion-risk, cangjie-greene-laws-of-human-nature-pattern-not-law, cangjie-greene-laws-of-human-nature-second-language]
 ---
