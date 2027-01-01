@@ -5,7 +5,7 @@ description: |
 source_book: John Locke, An Essay Concerning Humane Understanding
 source_chapter: "Book II, Chapter XXIII"
 source_edition: "1700 fourth edition"
-provenance: author-method
+provenance: author-concept
 tags: [locke, substance, epistemic-limits]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-primary-secondary, cangjie-locke-essay-concerning-human-understanding-nominal-real-essence, cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge]
 # 承认实体观念的认识限度
@@ -36,6 +36,8 @@ related_skills: [cangjie-locke-essay-concerning-human-understanding-primary-seco
 - 洛克没有证明实体不存在；他指出我们对实体支撑者的观念模糊。
 - “未知支撑者”不等于所有实体属性都不可知。
 - 不应把此论证简化为“物质本质完全不可知”，忽略洛克对性质、能力和关系的具体分析。
+
+- “我不知道是什么”表示我们对承载性质的基底缺乏清晰的正面观念；这不等于否认实体存在，也不等于关于实体的一切知识都不可能。
 
 ## 来源
 Locke, *An Essay Concerning Humane Understanding*, 4th ed. (1700), Book II, Chapter XXIII.
