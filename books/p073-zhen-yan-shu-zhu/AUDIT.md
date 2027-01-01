@@ -542,7 +542,7 @@ Fabrizio Amerini在“Ockham on Mental Syncategoremata”中定位d.21 q.un., OT
 
 ### d.22 q.1：神名的意义与命名方式
 
-Jenny Pelletier研究引用d.22 q.1，OTh IV, pp.52–53，反驳将所有关于上帝的名称一律解释为“作为受造物之原则”“以卓越方式”或“以否定方式”指称上帝的方案。该问涉及神名的意义及其可否直接指称神圣本质。现有证据为二手研究中的拉丁引文和页码，尚不足以提炼独立、可迁移的作者方法；暂作定位，不新建Skill。
+d.22 q.1的问文为“在世者能否设定一个名称，以区别地表示神圣本质”（*Utrum viator possit aliquod nomen imponere ad distincte significandum divinam essentiam*）。Klocker引录OTh IV, p.45的拉丁文本，显示奥卡姆认为在世者可以设定一个名称只表示上帝/神圣本质；这不等于使用者已直接认识神圣本质。Pelletier另引OTh IV, pp.52–53，讨论神名不能一律按“作为受造物之原则”“以卓越方式”或“以否定方式”解释。两组页码属于同一问的不同论证段落。方法已补入universal-concept Skill：区分名称的排他指称、概念的获得方式与命名行为；命名不等于直接把握本质，也不等于概念内容穷尽对象。
 
 ### d.23 q. unica：个体、数一与位格/假体
 
