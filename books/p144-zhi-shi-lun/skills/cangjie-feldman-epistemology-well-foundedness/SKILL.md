@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-well-foundedness
 description: |
   当「有道理」「合理」「讲得通」这类说法让讨论无法推进时使用：奠基替换——把含糊的辩护换成「他的信念是否由恰当的依据良好奠基」；判据是「一句替换＋一处可查依据」。适用于方案评审、意见采纳、干部考核评价、学术评议。不适用于须依评分细则打分的正式考评（按细则）。英文触发： well-founded, not just plausible.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 变体判定；二 第 4 章 基础主义
+source_chapter: Ch.4: Evidentialist Theories; EJ and BJ distinction, especially pp.46–47
+provenance: author_explicit_distinction_between_propositional_justification_and_well_founded_belief
 tags: [feldman, concept, cangjie]
 related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epistemology-jtb-not-enough, cangjie-feldman-epistemology-defeater-check]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## R — 原文 / 原著方法论资源
 
-作者以「良好奠基」（well-foundedness）替代含混的「辩护」（justification）作为知识的核心条件（一 变体判定）。
+第四章区分两种相关评价：EJ指“相信p对主体而言是否得到证据支持”；BJ指主体实际相信p，并且该信念是基于支持p的证据形成。well-foundedness不是替代justification，而是补充区分“有理由相信”与“实际因这些理由而相信”。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-evidentialism, cangjie-feldman-epi
 
 ## A1 — 原著中的应用
 
-解析稿把良好奠基判为本书的核心理论主张之一（一 变体判定）。
+Feldman用EJ与BJ区分命题层面的辩护和信念层面的良好奠基。本卡的“说得出理由/实际依据该理由”两项核查是对该区分的项目级应用。
 
 ## A2 — 触发场景
 
