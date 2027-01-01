@@ -1,66 +1,51 @@
 ---
 name: cangjie-kripke-naming-and-necessity-possible-world-check
 description: |
-  当你断定「事情必然如此」，却从未设想它不如此会怎样时使用：反情形检验——设想三种不同情形，看结论哪一处不变；判据是「三种情形＋一条不变项」。适用于制度设计、风险评估、理论检验、方案比选。不适用于须按既定技术标准验算的工程计算（按标准）。英文触发： test it in another case.
+  当讨论某对象的属性是否必然时使用：先固定正在谈论的对象，再问该对象在不同可能情形中是否仍具有该属性。判据是“同一对象保持不变＋属性是否可变”。适用于模态论证；不把可能世界当作普通预测情景或风险方案。
 source_book: 索尔·克里普克《命名与必然性》
-source_chapter: 讲演三；〇 锚点制度
-tags: [kripke, logic, cangjie]
-related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-a-posteriori-necessity, cangjie-kripke-naming-and-necessity-description-not-definition]
----
+source_chapter: "讲演一；讲演三"
+provenance: author-concept
+tags: [kripke, possible-worlds, modality, cangjie]
+related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-a-posteriori-necessity, cangjie-kripke-naming-and-necessity-contingent-a-priori]
 
-# 换个情形想：它还会是这样吗
+# 先固定对象，再检验属性是否必然
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析以「可能世界语义」为对读背景：追问严格指示词对可能世界语义的冲击（〇 材料限制；讲演三）。
+克里普克以可能世界讨论同一对象在不同反事实情形中的属性。可能世界不是观察者进入的“外国国家”，也不要求先用一组纯描述性性质重新识别对象；可以先用刚性指示词固定对象，再问它本来可能怎样。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+保持对象指称不变，改变反事实条件，判断某属性是本质属性还是偶然属性。
 
-换个情形还成立，才算必然。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把与模态语义对读判为库内指定的对读任务（〇）。
+尼克松可能没有赢得选举，但不可能不是尼克松；“1970年美国总统”不是刚性指示词，“尼克松”则是。克里普克还以桌子及其组成部分讨论跨世界同一性。
 
 ## A2 — 触发场景
 
-「历来如此，所以必然如此」。
+把“对象可能有不同属性”误写成“换一个满足描述的人就是原对象”。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下你的必然判断
-2. 设想三种不同情形
-3. 逐个情形推演结论
-4. 标出哪一处始终不变
-5. 写一句改写后的判断（含条件）
-6. 据此改方案一处
+1. 用专名或其他刚性指示词固定对象。
+2. 写出待检验的属性。
+3. 构造与对象有关的反事实情形。
+4. 检查该情形中是否仍在谈论同一对象。
+5. 判断属性在该对象存在的情形中是否仍成立。
+6. 区分形而上学可能性与我们目前不知道的认识可能性。
 
-**预期产出**：判断、三情形、推演、不变项、改判、改案。
-
-**判停条件**：须按既定技术标准验算的工程计算，按标准。
+**预期产出**：固定对象、反事实情形、属性变化、模态判断。
 
 ## B — 边界
 
-反情形法也会空转：解析要求落具体；故本卡限三种（讲演三）。
+- 可能世界不是未来预测，也不是政策方案的情景分析。
+- 不能在反事实中悄悄换掉对象，再声称原对象的属性发生变化。
+- 对象可能不存在于某些世界；刚性指称不要求对象在所有世界都存在。
+- 现实风险评估仍须使用经验概率和专业模型。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 讲演三、〇 的转述。
-- 须三种情形。
-- 须一条不变项。
+* Naming and Necessity*, Lecture I and III; discussion of Nixon, transworld identity and rigid designation.
 
-## 相关 Skills
-
-- `cangjie-kripke-naming-and-necessity-rigid-designator`
-- `cangjie-kripke-naming-and-necessity-a-posteriori-necessity`
-- `cangjie-kripke-naming-and-necessity-description-not-definition`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索尔·克里普克《命名与必然性》（解析稿：索尔·克里普克《命名与必然性》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
