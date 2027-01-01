@@ -2,6 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-epistle-genre
 description: |
   分析《宽容书简》的受众、争议背景、核心定义、论证顺序和例外条款。判据是“受众＋问题＋论证结构＋文体作用”。书信形式不预设比论文更有说服力。
+source_book: P166 project-level analysis tool based on Locke, *Epistola de Tolerantia* (Gouda, 1689).
 source_chapter: "Rhetorical structure of the letter"
 source_edition: "Project tool"
 provenance: project-tool
