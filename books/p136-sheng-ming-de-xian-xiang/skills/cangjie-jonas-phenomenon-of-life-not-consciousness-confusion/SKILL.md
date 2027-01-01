@@ -1,14 +1,14 @@
 ---
 name: cangjie-jonas-phenomenon-of-life-not-consciousness-confusion
 description: |
-  当你读到「植物也有需求」「系统会自我保护」这类说法，需要判断它是否有根据时使用：三级分辨——有维持（代谢层面）、有关切（对它自己要紧）、有意识（能反思自身）；判据是「三级判定＋一处证据」。适用于科普写作、AI 讨论、生态伦理、教育讲解。不适用于须依法律认定意识与行为能力的场合（按法定）。英文触发： concern is not consciousness.
+  当有人把生命的自我维持直接推成反思意识时使用：区分代谢、自我关切/受感性与人类式反思意识；低阶内在性不等于零意识，也不等于完整的自我反思。三级表是项目边界工具，不是作者明列分类。适用于科普写作、AI 讨论、生态伦理、教育讲解。不适用于须依法律认定意识与行为能力的场合（按法定）。英文触发： concern is not consciousness.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
 source_chapter: 项目级概念边界工具；相关原著论述见第一篇、第三篇、第四篇和第七篇
 tags: [jonas, consciousness, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-analogy-breakpoint]
 ---
 
-# 「有关切」不等于「有意识」
+# 生命的关切不等于反思意识
 
 ## R — 原著论述资源
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## I — 方法论骨架（基于原著思想的项目提炼）
 
-会护着自己，不代表会想自己。
+自我维持与受感性，不等于反思性的自我意识。
 
 ## A1 — 原著内容与项目迁移
 
