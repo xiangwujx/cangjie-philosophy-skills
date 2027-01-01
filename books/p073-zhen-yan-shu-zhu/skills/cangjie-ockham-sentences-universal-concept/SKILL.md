@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-universal-concept
 description: |
   当一个普遍词项被当成独立存在的普遍实体，或把“可以述说许多个体”直接推成“现实中有一个共同实体”时使用。依奥卡姆《Ordinatio》第一卷第二辨第四至第八问，区分个体、普遍概念、语言符号及其述谓关系。英文触发：analyze universals and ontological commitment.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》
-source_chapter: I, distinctiones II, IV–V, VIII, XXII q.1, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
+source_chapter: I, distinctiones II, IV–V, VIII, XXII q.1, XXXVI q.1, quaestiones IV–VIII, d.4 qq.1–2, d.5 qq.1–3, d.8 qq.1–6；尤其 q.7, Opera Theologica II (1970), pp. 250–253
 tags: [ockham, universals, nominalism, semantics, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -96,6 +96,28 @@ d.8 qq.1–6进一步检验属、种差与定义。奥卡姆反对把亚里士�
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.8 qq.1–6, resources *wo8uy7-d1e700*, *wo8uy7-d1e712*, *wo8uy7-d1e724*, *wo8uy7-d1e736*, *wo8uy7-d1e749*, *wo8uy7-d1e761*, Lyon 1495, pp.154v–166r。
 
+## 补充：区分“某物是善的原因”与“某物就是一切善”（Ordinatio I, d.36 q.1）
+
+d.36 q.1中，奥卡姆解释“我将向你显示一切善”时，强调上帝向摩西显示的是一切善的原因，以及能够产生一切善所能产生之效果的原因。上帝具有一切善的圆满，不意味着每一种具体善都在现实上与上帝同一；关键在于上帝是一切善的原因。
+
+这一分析要求区分：
+- **属性同一**：X与某个善本身在现实上同一；
+- **因果来源**：X是某种善或一切善的原因；
+- **述谓理由**：为什么“善”或“具有一切善的圆满”可以述谓于X。
+
+不能从“X是一切善的原因”推出“所有善的具体实例都与X现实同一”；也不能把因果性述谓当作简单的实体同一述谓。该方法与d.22 q.1的神名分析相连：名称能够指称上帝，并不意味着其所表示的每个效果或属性都与上帝现实同一。
+
+**执行步骤：**
+1. 明确命题中的谓词是表示实体同一、因果来源、完善性，还是某种结果。
+2. 若谓词表达原因，写出原因、效果及因果方向，不将原因与每个效果合并。
+3. 检查“X是一切P的原因”是否被错误改写成“每个P都与X同一”。
+4. 分析名称或谓词为何适用于X：是因其本质、因其原因地位，还是因其具有某种完善性。
+5. 将“概念所指”“因果关系”与“述谓根据”分别报告。
+
+**边界：**该论证属于神名与神圣完善性的神学语境。可迁移的是因果述谓与实体同一的区分；不能把所有原因—结果关系都理解为同一关系，也不能将神学上的一切善圆满直接套用为一般价值理论。
+
+来源：Ockham, *Ordinatio* I, d.36 q.1, OTh IV, p.543；Jenny Pelletier对该段的拉丁引文与解释。
+
 ## 补充：名称能否专指某对象，与概念是否由直接认识产生，是两个问题（Ordinatio I, d.22 q.1）
 
 d.22 q.1讨论“在世者能否设定一个名称，以区别地表示神圣本质”。奥卡姆的论证区分：
@@ -147,7 +169,7 @@ d.22 q.1讨论“在世者能否设定一个名称，以区别地表示神圣本
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；d.22, q.1；尤其d.2 q.7与d.4 q.1。
+- 原典锚点：Ordinatio I, d.2, qq.4–8；d.4, qq.1–2；d.5, qq.1–3；d.8, qq.1–6；d.22, q.1；d.36, q.1；尤其d.2 q.7与d.4 q.1。
 - 不把述谓关系等同于实体组成关系。
 - 每次本体论结论都必须指出具体承诺及其文本依据。
 
