@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-form-seized-by-politics, cangji
 
 ### 使用纪律
 
-- R 段为解析稿对 一 的转述。
+- R段依据目标论文第1–6节及第一篇政治社会论述；双重审读程序属于项目级工具。
 - 须一处逻辑复原。
 - 须一条使用史。
 
