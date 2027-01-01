@@ -3,26 +3,26 @@ name: cangjie-tanabe-philosophy-as-metanoetics-absolute-mediation
 description: |
   当你要把一个局部经验（一个村、一个科室、一次试点）推成全局结论时使用：承重审计——标出推论链中承重最大的一步，并查它的证据厚度；判据是「一步承重＋一条证据评估」。适用于经验推广、试点总结、理论外推、汇报拔高。不适用于须依统计抽样推断总体的调查（按统计）。英文触发： which step bears the most weight?
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 范式落地 第 3 层；基本原则 一
+source_chapter: 序言 pp.9–10；第五章「懺悔道の絶対媒介性」p.148起（Chisokudō文本版页码）
 tags: [tanabe, logic, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, cangjie-tanabe-philosophy-as-metanoetics-absolute-critique, cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue]
 ---
 
-# 从个人到国民：承重最大、证据最薄的一环
+# 绝对媒介：自我、他者与社会协同的转化结构
 
 ## R — 原文 / 原著方法论资源
 
-解析指明：「从个人绝望到国民连带」是论证链中承重最大、证据最薄的一环（范式落地 第 3 层）。
+序言把绝对媒介与自我、他者及社会协同联系起来：相对的自我经由其他相对者的媒介而发生转化，绝对作为绝对媒介在这种关系中显现。田边进一步把这一结构联系到社会协同与社会存在论。将“个人经验到国民连带”的推论称为证据最薄，是解析者的评价，不是田边本人的自评。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-最要紧的那一步，往往最没证据。
+自我与他者并非直接拼接；转化通过媒介关系发生。
 
 ## A1 — 原著中的应用
 
-解析稿把该环判为全书论证的薄弱处（第 3 层可检验标准）。
+序言pp.9–10及第五章目录标题构成原文锚点。将推论链中最薄弱的一步单独审查，是项目级批判工具。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ## E — 可执行步骤
 
-1. 写出你的推论链（四步）
-2. 标出承重最大的一步
-3. 为该步找三条证据
-4. 评估证据厚度（强／中／弱）
-5. 弱则降级结论范围
-6. 改后重述结论
+1. 界定论证中的自我、他者及共同体关系
+2. 说明自我如何通过他者而被中介，而非仅凭自力完成转化
+3. 说明绝对如何在相对者之间的媒介关系中被理解
+4. 追踪这一结构如何延伸到社会协同
+5. 区分作者的哲学论证与后世对其社会政治含义的解释
+6. 评估从个人懺悔推到社会连带时还需要哪些历史与经验材料
 
 **预期产出**：四步、承重步、三证据、厚度、降级、重述。
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-self-negation-turn, ca
 
 ### 使用纪律
 
-- R 段为解析稿对 范式落地、基本原则 的转述。
+- R段依据日文样本序言和第五章目录；“证据厚度审计”是项目级工具，不属于作者原文方法。
 - 须一步承重。
 - 须一条证据评估。
 
