@@ -3,7 +3,7 @@ name: cangjie-taylor-sources-of-the-self-inescapable-framework
 description: |
   当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明凭什么这样分；判据是「三个区分词＋一处依据」。适用于政策辩论、新闻评论、学术评审、家庭争论。不适用于纯事实登记与技术核对（按事实）。英文触发： no view from nowhere.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F1 框架论；2 立论一
+source_chapter: 第一章 Inescapable Frameworks, pp.3–24（Perlego公开预览直接支持部分论点；全文未取得）
 tags: [taylor, framework, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-dialogical-self]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-框架不可逃避：任何人都在强评价的框架内理解自己与世界，彻底「无框架」的自我是幻觉（3 F1；2 立论一）。
+Taylor指出，自我与善/道德不可分离；道德判断依赖背景图景与强评价所构成的价值视野。第一章公开预览直接支持背景图景、强评价和道德本体论之间的联系；“完全无法脱离框架”的完整论证仍须核验该章后续正文。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把框架论列为八框架之首，并注明框架可批评可更换但不可整体缺席（3 F1 表）。
+第一章公开预览说明，道德直觉背后的本体论背景常常隐含，只有受到挑战时才会显现；因此本卡要求把判断依据说清。对框架是否可整体脱离的更强命题，当前仍以待核状态处理。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 3、2 的转述。
+- R段目前为解析稿转述与已读原文部分的综合；公开预览直接支持背景图景与强评价的联系，完整“不可脱离框架”论证待核。
 - 须三个词。
 - 须自做一遍。
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-strong-evaluation-map, cangj
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《自我的根源》第一章部分授权预览及项目解析稿；完整章节原文尚未取得
 - **蒸馏日期**：2026-12-23。
