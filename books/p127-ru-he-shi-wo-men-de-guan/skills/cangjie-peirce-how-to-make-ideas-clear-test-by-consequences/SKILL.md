@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-test-by-consequences
 description: |
   当你要检验一个主张是否有实际内容时使用：反设检验——设想该主张为假，世界会哪里不同；若处处相同，则该主张无内容；判据是「一处不同＋一句结论」。适用于识伪科学、审方案、评预测、辨空话。不适用于宗教与审美命题（按各自领域）。英文触发： imagine it false, what changes?
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 2 核心形态；前言
+source_chapter: 初刊 §II–III；CP 5.402–5.410（辅助定位）
 tags: [peirce, test, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie-peirce-how-to-make-ideas-clear-observable-difference, cangjie-peirce-how-to-make-ideas-clear-meaningless-vs-unknown]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-以实践后果界定意义：说明一个概念即在说明「若它为真，世界会有何不同」——无可设想的不同，则该断言没有事实内容（2 核心形态）。
+实用主义准则要求说明概念对象可能具有哪些可设想且具有实践关联的效果（初刊§II）；§III以硬度、钻石、重量和力等例子展开。把它改成“假设主张为假，观察世界会怎样”的反设测试，是项目级辅助工具，不等于准则本身。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 反着想一想，看它还站得住吗。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把实践效果判为意义标准，并强调其用于审查而非否定一切（前言 应用）。
+实践后果准则见初刊§II；硬度、钻石、重量与力的案例见§III。
 
 ## A2 — 触发场景
 
@@ -30,10 +30,12 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 ## E — 可执行步骤
 
-1. 写下那个主张
-2. 设想它为假：会看到什么不同
-3. 写不出：判为无事实内容
-4. 写得出：据此设一项核查
+1. 写下待澄清的概念或主张
+2. 列出对象可能具有的实践效果
+3. 说明这些效果在什么条件下出现
+4. 检查不同概念是否导致不同的可能实践后果
+5. 若采用“设想为假”的反设检验，标为项目级辅助方法
+6. 区分意义是否清楚与主张是否为真
 5. 核查执行
 6. 按结果调整主张
 
