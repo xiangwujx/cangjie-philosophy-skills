@@ -2,10 +2,10 @@
 name: cangjie-greene-laws-of-human-nature-shadows-own
 description: |
   当你对某类人特别反感，反应强度超出事件本身时使用：投射核查——查这份反感是否连着自己的某处；判据是「一处投射线索＋一条自审」。适用于自我检视、干部自律、团队冲突、家庭矛盾。不适用于须依诊疗规范处理心理问题的事项（按诊疗）。英文触发： own your shadow.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Chapter 9: Confront Your Dark Side — The Law of Repression"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Introduction (the shadow personality) and Chapter 9, “Confront Your Dark Side: The Law of Repression”."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-argument
+provenance: author-concept
 tags: [greene, psychology, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-empathy-over-judgement, cangjie-greene-laws-of-human-nature-integrated-person, cangjie-greene-laws-of-human-nature-second-language]
 ---
@@ -14,8 +14,9 @@ related_skills: [cangjie-greene-laws-of-human-nature-empathy-over-judgement, can
 
 ## R — 原著依据与来源边界
 
-导言指出，人会压抑不愿承认的欲望和冲动，并通过借口与合理化掩盖它们；第九章以“面对自己的黑暗面”（Law of Repression）为主题。本卡的自我审查步骤是项目操作化，核心依据是作者要求识别自身被压抑的动机和反复出现的负面模式。
+原著导论谈到被压抑的欲望和阴影人格，第三部分第九章专门讨论压抑法则。把投射、回避和情绪反应转化为自我审计问题，是项目级应用；原著主题本身可归为作者概念。
 
+以上为对原著主题的概括，不是逐字引文；本轮未取得全书，未能逐页核验所有小节。
 ## I — 方法论骨架
 
 最受不了的那点，常在自己身上。
