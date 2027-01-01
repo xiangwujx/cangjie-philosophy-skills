@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 一、二 的转述。
+- R段依据第一篇及第二篇第2节；现代身份分析步骤属于项目级迁移。
 - 须两条限制。
 - 须两条通道。
 
