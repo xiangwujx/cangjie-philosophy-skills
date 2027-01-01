@@ -47,7 +47,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-three-lineages, cangjie-mou-zo
 
 ### 使用纪律
 
-- R 段为本项目此前分析对 3、0 的转述。
+- R段为牟宗三原著相关论述的中文转述或学术引文定位，非逐字引文；全书材料边界见AUDIT.md。
 - 须立标准。
 - 须写风险。
 
