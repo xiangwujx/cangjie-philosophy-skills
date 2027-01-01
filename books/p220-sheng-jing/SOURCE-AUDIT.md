@@ -534,3 +534,15 @@
 - **惩罚边界**：亚拿尼亚和撒非喇的死亡属于叙事中的神学审判，不得被现代组织转化为惩戒授权或强制捐助依据。
 - **原文与研究核对**：SBLGNT《使徒行传》4–5章；Steve Walton, “Sharing Possessions in the Earliest Christian Communities” https://bnts.org.uk/wp-content/uploads/2019/08/Sharing-possessions-BNTS-2019_Walton.pdf；Craig S. Keener, *Acts: An Exegetical Commentary*, vol. 2 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/Acts-an-exegetical-commentary.-2-3-1-14-28-Craig-S.-Keener-by-Keener-Craig-S.-z-lib.org_.pdf；Daniel Marguerat, *The First Christian Historian: Writing the Acts of the Apostles*。
 - **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；互助配置卡增加共同体共享和捐助诚信维度，同时保留自愿与反强制边界。
+
+
+### 《雅各书》5:1–6劳动报酬与财富权力批判的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT《雅各书》5:1–6，将其作为 `cangjie-bible-prophetic-justice-audit` 的比较文本，不新增独立Skill。
+
+- **文本观察**：5:1–3责备富有者积存腐坏的财富；5:4具体指出收割工人的工资被扣留／欺诈扣留，工人的工资和呼声成为控诉；5:5指向奢侈享乐；5:6指向对义人的定罪和杀害。
+- **方法补充**：在公共伦理检验中增加工资支付、财富积累来源、劳动者承担成本及其申诉能力的核查；将劳动报酬与组织／个人的道德身份声明并列检验。
+- **解释边界**：5:4希腊文的词义可译为扣留或欺诈扣留；5:6“定罪、杀害义人”的对象和具体情境存在讨论，不锁定为单一历史人物。该段是先知式控诉，不提供完整工资追索或司法程序。
+- **与既有卡的区别**：互助资源配置卡处理如何自愿筹集和按缺口分配救济；日常经济保障卡处理及时付薪等预防性规范；本卡关注道德／敬虔主张与经济压迫之间的冲突及其公共检验。三者功能互补，不新增重复卡。
+- **原文与研究核对**：SBLGNT《雅各书》5章 https://www.thekoinebible.com/text/sblgnt/james/05.html；William F. Brosend, *James and Jude: The New Cambridge Bible Commentary*；关于工人被扣留工资与劳动处境的研究 https://verbumetecclesia.org.za/index.php/ve/article/view/691/1047；SBLGNT与词义辅助 https://www.biblestudytools.com/sblg/james/5-4.html。
+- **结论**：不新增Skill，P220维持26张文本方法卡和4张项目级工具；先知性公共伦理卡增加劳动报酬与财富权力的具体检验维度。
