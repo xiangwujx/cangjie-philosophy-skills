@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-symposium-praise-genre-risk, cangjie-plato-sympos
 
 ## R — 原文 / 原著方法论资源
 
-饮酒约定：众人宿醉，决定少饮、改以颂辞取乐——对话规则由众人商定，题目统一为颂爱神，按次序轮流发言（一 Survey 场景与饮酒约定）。
+饮酒约定：在前一晚饮酒过量后，泡萨尼亚斯提出不要再强饮；厄律克西马库斯建议让笛女离开、众人以言谈相聚，众人同意按各自意愿饮酒，并决定轮流颂爱若斯（176a–178a）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-plato-symposium-praise-genre-risk, cangjie-plato-sympos
 
 规矩先定，话才说得下去。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把场景设定与饮酒约定并列为浏览看点，并注明「对话规则由众人商定」（一 Survey 表）。
+宴会者共同商定了当晚的饮酒方式与言谈主题；发言时限、记录偏题、会后复盘等并非原文规则，而是本卡的现代会议设计迁移（176a–178a）。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-symposium-praise-genre-risk, cangjie-plato-sympos
 
 ## B — 边界
 
-会规也会压制：解析稿指出阿尔喀比亚德闯入打破了规则；故本卡允许留一个「破例时段」（一 Survey 表）。
+原文中的规则是当场协商的饮酒与言谈安排，不包括现代会议的时限、主持和记录制度。将其迁移到会议管理时，应明确这些是项目级补充，而非柏拉图原有规则（176a–178a；212b–223d）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-symposium-praise-genre-risk, cangjie-plato-sympos
 - `cangjie-plato-symposium-refute-premise`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：按176a–178a明确原文中的饮酒与发言约定，现代会议流程标为项目级迁移。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
