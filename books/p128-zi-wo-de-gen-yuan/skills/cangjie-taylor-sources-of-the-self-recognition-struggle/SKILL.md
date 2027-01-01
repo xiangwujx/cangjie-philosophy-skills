@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-dialogical-self, cangjie-tay
 
 # 被承认，是一场要打的仗
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 本书直接催生九十年代「承认的政治」论战：自我在对话与承认中形成，承认的缺失构成一种真实的伤害（2 学术坐标；第五部分）。
 
