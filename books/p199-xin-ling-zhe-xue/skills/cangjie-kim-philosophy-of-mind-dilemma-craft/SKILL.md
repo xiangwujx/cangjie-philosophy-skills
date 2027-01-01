@@ -6,7 +6,7 @@ source_book: 金在权《心灵哲学》
 provenance: project-tool
 source_chapter: 3rd ed., especially Chapters 4 and 7
 tags: [kim, method, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
+related_skills: [cangjie-kim-mind-causal-exclusion, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
 ---
 
 # 两难构造术：四条路，堵三条
@@ -54,8 +54,7 @@ Kim's treatment of mental causation and physicalism repeatedly isolates competin
 
 ## 相关 Skills
 
-- `cangjie-kim-philosophy-of-mind-two-check-protocol`
-- `cangjie-kim-philosophy-of-mind-exclusion-dilemma`
+- `cangjie-kim-mind-causal-exclusion`
 - `cangjie-kim-philosophy-of-mind-strongest-opponent-first`
 
 ## 审计信息
