@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-textbook-or-casebook
 description: |
   当一件作品、一套方法被广泛当「标准教程」使用，你据此认定它完备可靠时使用：用途核查——查作者本人的自我定位与使用者的实际用法之差；判据是「一处定位差＋一条使用限定」。适用于方法引进、教材选用、标准采纳、经验推广。不适用于须依国家标准执行的技术规范（按国标）。英文触发： use is not intention.
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 前言；1.3 接受史
+source_chapter: Rorty editorial introduction and framing of the anthology
+provenance: author_editorial_positioning_plus_project_level_use_case_audit
 tags: [rorty, use, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-read-the-selection, cangjie-rorty-linguistic-turn-naming-rights, cangjie-rorty-linguistic-turn-diagnosis-not-verdict]
 ---
