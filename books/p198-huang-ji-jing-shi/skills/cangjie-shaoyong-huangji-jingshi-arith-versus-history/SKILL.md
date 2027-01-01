@@ -56,7 +56,7 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-mixed-radix-time, cangjie-shao
 
 - `cangjie-shaoyong-huangji-jingshi-mixed-radix-time`
 - `cangjie-shaoyong-huangji-jingshi-derivation-marking`
-- `cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth`
+- `cangjie-shaoyong-huangji-jingshi-two-readings-of-text`
 
 ## 审计信息
 
