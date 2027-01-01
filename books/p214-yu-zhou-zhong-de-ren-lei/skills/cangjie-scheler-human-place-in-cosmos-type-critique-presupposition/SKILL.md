@@ -56,8 +56,8 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-o
 ## 相关 Skills
 
 - `cangjie-scheler-human-place-in-cosmos-spirit-powerless`
-- `cangjie-scheler-human-place-in-cosmos-ideation-cancels-reality`
-- `cangjie-scheler-human-place-in-cosmos-three-claims-separate`
+- `cangjie-scheler-human-place-in-cosmos-spirit-as-new-principle`
+- `cangjie-scheler-human-place-in-cosmos-three-anthropologies-no-one`
 
 ## 审计信息
 
