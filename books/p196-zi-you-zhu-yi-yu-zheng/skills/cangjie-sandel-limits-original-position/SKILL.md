@@ -3,7 +3,7 @@ name: cangjie-sandel-limits-original-position
 description: 当无知之幕被当作完全中立、没有主体预设的程序时使用；检查原初状态的抽象方式是否预设了特定的人格观。
 source_book: Michael J. Sandel, Liberalism and the Limits of Justice
 source_chapter: Chapter 1, especially Original Position and The Circumstances of Justice
-source_edition: 2nd edition, Cambridge University Press, 1998
+source_edition: 1998 second edition (shared main text with 1982 first edition)
 provenance: author-argument
 tags: [sandel, rawls, original-position, veil-of-ignorance]
 ---
