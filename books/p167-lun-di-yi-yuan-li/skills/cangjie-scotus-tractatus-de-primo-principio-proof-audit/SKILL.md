@@ -1,66 +1,42 @@
 ---
 name: cangjie-scotus-tractatus-de-primo-principio-proof-audit
 description: |
-  当你收到一份论证严密的材料，需要判断它是否真的成立时使用：三段审计——前提是否被接受、推理是否有效、结论是否被推出；判据是「三段各一条＋一处最弱环节」。适用于方案评审、理论研读、政策论证、学术审稿。不适用于须依职权作出裁决的事项（按职权）。英文触发： audit premise, inference, conclusion.
-source_book: 约翰·邓斯·司各脱《论第一原理》
-source_chapter: 全书（经院论证形式）
-tags: [scotus, method, cangjie]
-related_skills: [cangjie-scotus-tractatus-de-primo-principio-necessary-being, cangjie-scotus-tractatus-de-primo-principio-two-translations, cangjie-scotus-tractatus-de-primo-principio-univocity-of-being]
----
+  当建立形而上学分类或证明第一原理时使用。依据司各脱第一、二章明示的论证程序：列出划分成员，证明彼此排斥，再证明划分穷尽对象；随后比较各秩序的关系并逐步推出结论。
+source_book: John Duns Scotus, Tractatus de Primo Principio
+source_chapter: "Chapters I–II, methodological statement and demonstrations"
+source_edition: "Latin critical text; compare Wolter 1966 and Porro 2008"
+provenance: author-method
+tags: [scotus, proof-method, division, scholastic-argument]
+related_skills: [cangjie-scotus-tractatus-de-primo-principio-necessary-being, cangjie-scotus-tractatus-de-primo-principio-three-primacies, cangjie-scotus-tractatus-de-primo-principio-chapter-anchor-four]
+# 以划分、排斥和穷尽组织证明
 
-# 审一条论证：前提、推理、结论
+## R — 原著依据
+司各脱在第一章第二节明确说明，展示一个划分需要三项工作：说明划分的各个成员；证明划分成员彼此排斥；证明这些成员穷尽被划分的对象。第一章先提出本质秩序的四种划分，第二章再论证其成员的排斥性和穷尽性，并比较不同秩序的端点。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+概念划分不能停留在列举类别；必须同时证明类别互不重叠且没有遗漏，再以这些经过检验的类别构建后续推论。
 
-解析判本书类型：原创理论以严密的经院论证系统展开——有明确命题、前提、推理与结论（质控说明·类型判定）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-前提、推理、结论，一段一段查。
-
-## A1 — 原著中的应用
-
-解析稿把经院论证形式判为本书的类型特征（质控说明）。
+## A1 — 原著中的论证
+司各脱先将本质秩序分为卓越性秩序与依赖性秩序，再细分依赖关系，最终得到六种本质秩序。第二章通过“不存在自我依赖”“本质秩序中不可能有循环”等结论检验分类，并比较各类因果关系。
 
 ## A2 — 触发场景
+研究者提出一套分类，却没有说明类别是否重叠、是否穷尽，或直接以分类结果作为后续证明的前提。
 
-被形式唬住，就认为成立。
+## E — 执行步骤
+1. 明确被划分的对象和讨论范围。
+2. 列出所有候选类别及其定义。
+3. 证明每一类别确实属于被划分对象。
+4. 证明不同类别之间彼此排斥。
+5. 证明所有类别合起来穷尽原对象。
+6. 比较各类别之间的依赖和先后关系。
+7. 只在分类通过上述检验后，才用于后续推论。
 
-## E — 可执行步骤
-
-1. 抄下结论
-2. 列前提三条
-3. 查推理是否有效
-4. 标最弱环节
-5. 写一句审计意见
-6. 据此决定采纳或退回
-
-**预期产出**：结论、三前提、推理、最弱、意见、决定。
-
-**判停条件**：须依职权作出裁决的事项，按职权。
+**预期产出**：定义明确、互斥且穷尽的分类表，以及可追溯的推论链。
 
 ## B — 边界
+- 这是从司各脱文本明确程序提炼出的作者方法，不代表所有经院哲学家都使用完全相同的步骤。
+- “互斥”和“穷尽”必须由论证支持，不能仅凭命名实现。
+- 不要把本书后续形而上学结论当作分类方法本身。
 
-审计易生挑剔：解析要求整体判断；故本卡要求给意见（全书）。
-
-### 使用纪律
-
-- R 段为解析稿对 质控说明 的转述。
-- 须三段各一条。
-- 须一处最弱环节。
-
-## 相关 Skills
-
-- `cangjie-scotus-tractatus-de-primo-principio-necessary-being`
-- `cangjie-scotus-tractatus-de-primo-principio-two-translations`
-- `cangjie-scotus-tractatus-de-primo-principio-univocity-of-being`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·邓斯·司各脱《论第一原理》（解析稿：约翰·邓斯·司各脱《论第一原理》LY.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Scotus, *Tractatus de Primo Principio*, Chapters I–II, especially Chapter I, §2 in the Porro 2008 edition.
