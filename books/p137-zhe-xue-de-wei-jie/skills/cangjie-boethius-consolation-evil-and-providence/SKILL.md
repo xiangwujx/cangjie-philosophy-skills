@@ -8,7 +8,7 @@ tags: [boethius, evil, cangjie]
 related_skills: [cangjie-boethius-consolation-false-goods, cangjie-boethius-consolation-providence-vs-fate, cangjie-boethius-consolation-dose-by-stage]
 ---
 
-# 好人受苦、坏人得意，怎么解释
+# 恶人得势，不等于恶有力量
 
 ## R — 原著论述资源
 
