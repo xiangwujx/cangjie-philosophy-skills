@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-effective-history
 description: |
   当你（或一个单位）以为自己的判断是「纯出于当下」而看不出被什么塑造时使用：效果史自检——列出三个你未察觉却一直在起作用的历史影响（传统、旧经验、上一任的做法）；判据是「三条影响＋一处承认」。适用于组织诊断、个人反思、学术定位、地方工作。不适用于须独立客观出具的技术鉴定（按技术）。英文触发： you stand within effective history.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 二部 效果历史；合规说明 五
+source_chapter: 第二部：效果历史意识
 tags: [gadamer, history, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-prejudice-rehabilitate, cangjie-gadamer-truth-and-method-temporal-distance, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
