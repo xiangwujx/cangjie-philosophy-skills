@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-arts-dialogues-soul-chariot, cangjie-plato-arts-d
 
 只追刺激，久了就只剩单调。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「善是三者混合」「快感无尺度」列为 F6 前两条，并记「混合生活」思想实验（第2节 F6；第4节）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-arts-dialogues-soul-chariot, cangjie-plato-arts-d
 - `cangjie-plato-arts-dialogues-art-legitimacy-court`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据Philebus 20b–67b纠正“纯粹快乐=无边界刺激”，补入无限/限度/混合及纯粹快乐的区别。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
