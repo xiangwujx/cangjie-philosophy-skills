@@ -500,7 +500,7 @@ John Kilcullen定位d.40 q.un. OTh IV, pp.594–595：有些命题不能先真�
 
 ### d.41 q. unica：恩宠与坚持
 
-John Kilcullen在《Ockham’s Philosophical Theology》注释220–221定位d.41 q.un. OTh IV, p.600及pp.606–607，讨论恩宠、爱德与是否会失去爱德等问题。当前可核证据是二手研究的主题与页码引用，尚未取得完整问文和奥卡姆论证链。故只记录定位，不提炼Skill，不把研究者的伦理体系解释写成奥卡姆原著方法。
+John Kilcullen在《Ockham’s Philosophical Theology》注释220–221定位d.41 q.un. OTh IV, p.600及pp.606–607，讨论恩宠、爱德与是否会失去爱德等问题。当前可核证据是二手研究的主题与页码引用，尚未取得完整问文和奥卡姆论证链。故只记录定位，不提炼Skill，不把研究者的伦理体系解释写成奥卡姆原著方法。 另需区分Lyon 1495见证d.41 q.1（资源*wo8uy7-d1e1736*）：其题目是被预定者/被弃绝者是否有预定/弃绝原因，内容讨论现实因果与命题推论意义上的“原因”。两者同属第41辨，但问文不同；Lyon 1495 q.1的方法已分别补入priority-relations与will-conformity Skill，不替代OTh IV q.un.的恩宠/坚持问题。
 
 ### d.42 q. unica：即时原因的判准
 
@@ -1238,7 +1238,8 @@ SCTA/LombardPress资源 *wo8uy7-d1e1124* 将该文本标识为 *Ordinatio* I, d.
 | d.12 q.2 | 父与子是否作为一或作为有区别者发出圣灵；讨论reduplicative命题逻辑 | Hagedorn所引d.12 q.2讨论心灵中的项目及其成为word的条件 |
 | d.14 q.2 | 圣灵是否以自身位格被赐予，还是只通过恩赐被赐予 | OTh III d.14 q.2（pp.425–432）讨论上帝有时以更多中介完成本可用更少中介完成之事 |
 | d.17 q.3 | 每个有功德行为是否预设受造爱德 | OTh III d.17 q.3（pp.476–479）讨论上帝以更多中介完成本可用更少中介完成之事 |
-| d.31 q.1 | 同一、相似与相等是否是上帝中的真实关系 | OTh IV d.31 q.un.讨论助范畴词与量化概念 | 
+| d.31 q.1 | 同一、相似与相等是否是上帝中的真实关系 | OTh IV d.31 q.un.讨论助范畴词与量化概念 |
+| d.41 q.1 | 被预定者/被弃绝者是否有预定/弃绝原因 | OTh IV d.41 q.un.讨论恩宠与坚持 | 
 
 这说明第一卷的Lyon 1495印本与OTh III批判版之间存在实质性问文/编排差异，不能仅凭相同的辨号和问号认定文本相同。SCTA的TEI文件虽标记为《箴言集》第一卷的Lyon 1495见证，但尚未提供与OTh III批判版逐问的校勘对照表。
 
@@ -1363,3 +1364,22 @@ SCTA资源 *wo8uy7-d1e1566*、*wo8uy7-d1e1578*、*wo8uy7-d1e1590*、*wo8uy7-d1e1
 **证据边界：**以上为SCTA/LombardPress所录Lyon 1495单一见证，转录状态draft；尚未与OTh IV批判版逐问校勘。其方法可作为奥卡姆第一卷文本传统中的方法资源，但不宣称已完成OTh IV对应问次的原文核验。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.31 q.1 (*wo8uy7-d1e1481*), d.33 q.1 (*wo8uy7-d1e1529*), d.35 qq.1–6 (*wo8uy7-d1e1566* through *wo8uy7-d1e1627*), d.37 q.1 (*wo8uy7-d1e1663*), witness Lyon 1495。
+
+
+## 79. Ordinatio I, d.41 q.1：预定/弃绝的原因与命题推论中的“原因”（Lyon 1495见证）
+
+资源 *wo8uy7-d1e1736*，Lyon 1495, pp.263v–265r，题目为“被预定者是否有其预定的原因，被弃绝者是否有其弃绝的原因”。奥卡姆在本问中区分两种“原因”：
+- **现实因果意义**：一项现实之物以有效因、质料因、形式因或目的因的方式产生另一项现实效果。
+- **命题推论意义**：一个命题作为另一个命题的前件，按推论关系说明后件；它不是现实的有效因或其他范畴原因。
+
+奥卡姆进一步区分预定的整体效果与具体效果之间的因果秩序。某个具体效果（如恩宠）可以作为后续效果（如荣耀）的条件或功德因；但整个预定秩序不能简单归因于受造者，因为使人趋向救恩的初始准备也依赖神圣帮助。对弃绝，未来最终罪行可在对象侧或命题推论层面说明弃绝所指向的对象，但不能直接被当作一个时间上先于并有效造成永恒神圣行动的事件。
+
+奥卡姆还指出，*praedestinatio*与*reprobatio*不是在上帝内部新增的第二行动或独立实体；它们表示上帝将给予某人永生或刑罚，以及相应的对象/效果。对“原因”必须先澄清其语义，才能判断是否涉及现实因果或命题推论。
+
+**方法处置：**“现实因果/命题推论原因”的区分已并入priority-relations Skill；“预定整体效果/局部效果/功德条件”的区分已并入will-conformity Skill。未新增Skill。
+
+**版本差异：**Lyon 1495 d.41 q.1讨论预定与弃绝的原因；OTh IV d.41 q.un.（p.600及pp.606–607）在现有批判版审计材料中讨论恩宠、爱德与坚持。两者不可仅凭同一辨号视为同一问文。
+
+**证据边界：**已取得Lyon 1495完整拉丁转录，足以支持该见证中的方法筛查；尚未与OTh IV批判版逐问映射。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.41 q.1, resource *wo8uy7-d1e1736*, Lyon 1495, pp.263v–265r；OTh IV d.41 q.un.另见John Kilcullen, *Ockham’s Philosophical Theology*, notes 220–221。
