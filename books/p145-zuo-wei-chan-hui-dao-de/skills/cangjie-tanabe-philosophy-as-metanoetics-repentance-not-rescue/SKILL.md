@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 # 忏悔是否彻底：两种评价并存
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 本卡处理的是对田边战后思想转变的二手研究分歧，不是作者原著方法。可检验的比较维度包括：懺悔道是否构成对前期自力哲学的根本断裂；它与此前种的逻辑、国家哲学之间是批判、延续还是重构。不能未经逐项查证就按中文研究与日英研究划分阵营。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 两种读法都有证据时，先别急着定论。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡依据二手研究比较的需要；应分别列出具体作者、文本和证据，不把概括性学界标签当作事实。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
