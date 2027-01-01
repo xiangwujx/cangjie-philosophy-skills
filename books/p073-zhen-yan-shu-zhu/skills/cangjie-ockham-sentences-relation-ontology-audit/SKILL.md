@@ -126,7 +126,7 @@ Lyon 1495的d.33 q.1讨论神圣属性/关系是否在现实中既是本质又�
 
 本问进一步强调：在神学中，构成者与被构成者可以现实同一；这属于三位一体的特殊结构，不能用受造物中“部分与整体”的一般关系直接否定。该论证与d.28 q.un.、d.34 q.1相互补充，已作为关系本体论Skill的神学边界证据，不另建卡。
 
-来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.33 q.1, resource *wo8uy7-d1e1529*, Lyon 1495, pp.245v–246r。
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.33 q.1, resource *wo8uy7-d1e1529*, Lyon 1495, pp.245v–246r；另有研究引用OTh IV, d.33 q.1, pp.416、422，支持本问关于属性/关系与本质、位格的真实同一和形式差异的主题定位。
 
 ### 补充：区分心灵中的关系对象与内在于心灵的关系实体（Ordinatio I, d.35 q.4）
 
