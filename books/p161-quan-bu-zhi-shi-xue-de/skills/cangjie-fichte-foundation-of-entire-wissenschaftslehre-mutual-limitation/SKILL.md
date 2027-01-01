@@ -1,66 +1,50 @@
 ---
 name: cangjie-fichte-foundation-of-entire-wissenschaftslehre-mutual-limitation
 description: |
-  当两边（个人与集体、自由与规则、地方与上级）都想彻底压倒对方时使用：相互限制——写清各自在哪些方面限制对方、在哪些方面不被限制；判据是「两条限制＋一处边界」。适用于权责划分、条块关系、家校关系、组织设计。不适用于须依法律确定职权归属的事项（按法定）。英文触发： mutual limitation.
-source_book: 约翰·戈特利布·费希特《全部知识学的基础》
-source_chapter: 三原理演绎（相互限制）
-tags: [fichte, structure, cangjie]
-related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles, cangjie-fichte-foundation-of-entire-wissenschaftslehre-thesis-antithesis-synthesis, cangjie-fichte-foundation-of-entire-wissenschaftslehre-striving-and-check]
----
+  当分析知识学第三原理中的自我/非我关系时使用：检查双方如何在自我之中被设定为可分割者，并通过相互限制使意识和经验成为可能。判据是“可分割性＋相互限制＋共同设定于自我之中”。不把自我与非我当成两个独立实体。
+source_book: J. G. Fichte《全部知识学的基础》
+source_chapter: "Erster Theil, §3"
+provenance: author-concept
+tags: [fichte, mutual-limitation, non-ego, cangjie]
+related_skills: [cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles, cangjie-fichte-foundation-of-entire-wissenschaftslehre-imagination-middle, cangjie-fichte-foundation-of-entire-wissenschaftslehre-striving-and-check]
 
-# 自我与非我：谁也吃不掉谁
+# 第三原理：自我与非我的相互限制
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述本书的核心结构：自我与非我的相互限制——二者既相互规定，又各自保持其独立性（三原理演绎）。
+第三原理表述为：自我在自我中设定一个可分割的自我，与一个可分割的非我相对立。双方不是两个独立实体；它们都在自我之中被设定，并通过相互限制处理前两原理的对立。第三原理在形式上有条件，是对前两个原理所形成矛盾的进一步规定。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+分析对立双方如何在同一设定结构中互相限定，而不是把一方简单消灭或当成外在独立实体。
 
-谁也别想一口吃掉对方。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把相互限制判为演绎的第三环节（1.1）。
+§3通过可分割性和相互限制说明有限自我与非我如何共同构成意识经验的条件；后续的想象力、感觉和表象分析依赖这一结构。
 
 ## A2 — 触发场景
 
-要么全管，要么全不管。
+解释者把自我和非我理解为两个完全独立的世界，或认为第三原理只是“双方各退一步”的折中方案。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下两方
-2. 写一方限制另一方的两条
-3. 写反向限制的两条
-4. 标不被限制的部分
-5. 写一句边界说明
-6. 据此改一份权责表
+1. 写出第一、第二原理所形成的对立。
+2. 确认第三原理如何把双方设定在自我之中。
+3. 说明“可分割”在该论证中的作用。
+4. 分析自我和非我如何相互限制。
+5. 追踪这一限制如何为意识、感觉和表象提供条件。
+6. 区分原著推导与现实社会关系中的类比应用。
 
-**预期产出**：两方、两向限制、不限制、边界、权责表。
-
-**判停条件**：须依法律确定职权归属的事项，按法定。
+**预期产出**：对立项、可分割性、相互限制和理论后果。
 
 ## B — 边界
 
-相互限制易变推诿：解析以体系保证；故本卡要求写清不限制部分（三原理）。
+- 相互限制不是两个独立实体之间的外部妥协。
+- 不能把该原理直接套成政治协商或组织管理的固定方法。
+- 不得将第三原理简化为“正反合”的第三步。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 三原理演绎、1.1 的转述。
-- 须两条限制。
-- 须一处边界。
+Fichte, *Grundlage der gesammten Wissenschaftslehre* (1794/95), Erster Theil, §3.
 
-## 相关 Skills
-
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-three-principles`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-thesis-antithesis-synthesis`
-- `cangjie-fichte-foundation-of-entire-wissenschaftslehre-striving-and-check`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·戈特利布·费希特《全部知识学的基础》（解析稿：约翰·戈特利布·费希特《全部知识学的基础》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
