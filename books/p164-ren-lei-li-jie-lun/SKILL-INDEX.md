@@ -19,7 +19,7 @@
 | 8 | `cangjie-locke-essay-concerning-human-understanding-limits-of-knowledge` | 知识范围与理解力的边界 | Book IV, chs. I–III |
 | 9 | `cangjie-locke-essay-concerning-human-understanding-degrees-of-knowledge` | 直观、论证与感官知识 | Book IV, ch. II |
 | 10 | `cangjie-locke-essay-concerning-human-understanding-probability-opinion` | 概率、意见与同意程度 | Book IV, chs. XIV–XVIII |
-| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 观念联结：自然联系与习惯联结 | Book II, ch. XXXIII（1700年新增） |
+| 11 | `cangjie-locke-essay-concerning-human-understanding-habit-association` | 观念联结：自然联系与习惯联结 | 1690: Book II, ch. XI, §13（早期论述）；1700: Book II, ch. XXXIII（新增系统专章） |
 
 ## 项目级工具（2项）
 
@@ -31,7 +31,7 @@
 ## 使用纪律
 
 1. 主要引用1700年第四版；不得将1689年实际发行与1690年标题页年份混为一谈。
-2. Book II, Chapter XXXIII“Of the Association of Ideas”属于1700年第四版新增内容。
+2. Book II, Chapter XXXIII“Of the Association of Ideas”属于1700年第四版新增章节；1690年第二卷第十一章§13已有关于疯狂者错误联结观念的早期论述，引用时必须区分两者。
 3. 1700年第四版还新增Book IV, Chapter XIX“Of Enthusiasm”。
 4. 《教育漫话》是独立作品，不将其教育方法混入《人类理解论》。
 5. 实体基底观念模糊，不等于实体不存在或所有实体知识都不可能。
