@@ -3,7 +3,8 @@ name: cangjie-rorty-linguistic-turn-read-the-selection
 description: |
   当你面对一本选集、读本、推荐清单（他人给的或自己列的），只逐篇读而不知其编排用心时使用：编选三问——遗漏了什么、排列暗示了什么、序言暴露了什么焦虑；判据是「三问都有答＋一条编选立场判定」。适用于读书会、培训选材、年度清单、书单评估。不适用于须逐篇精读的专业文献研读（按研读）。英文触发： why these pieces together?
 source_book: 理查德·罗蒂《语言学的转向》
-source_chapter: 前言 应用；1.3
+source_chapter: Rorty Introduction and editorial selection/arrangement; project-level anthology audit
+provenance: project_level_anthology_reading_protocol
 tags: [rorty, reading, cangjie]
 related_skills: [cangjie-rorty-linguistic-turn-editing-as-argument, cangjie-rorty-linguistic-turn-meta-circularity, cangjie-rorty-linguistic-turn-missing-continent]
 ---
