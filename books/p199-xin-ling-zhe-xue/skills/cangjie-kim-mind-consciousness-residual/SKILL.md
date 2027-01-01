@@ -29,4 +29,4 @@ tags: [kim, consciousness, qualia, explanatory-gap]
 - 不把尚未解释等同于原则上不可解释。
 
 ## Sources
-- Kim, *Philosophy of Mind*, 3rd ed. (2011), chs. 8–9.
+- Kim, *Philosophy of Mind*, 3rd ed. (2011), chs. 9–10, especially pp. 271–280 and 302–326.
