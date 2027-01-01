@@ -39,7 +39,7 @@ Rorty导论题为“Metaphilosophical Difficulties of Linguistic Philosophy”�
 
 - 12张卡均保留RIA++六段。
 - 每张卡补充导论、选集结构或1992年增补文本定位及provenance。
-- related_skills仅指向本书现存12张卡；完成回读后记录断链检查结果。
+- 12/12卡片回读通过：RIA++六段齐全，source_chapter与provenance各有且仅有一项，related_skills全部指向本书现存卡片，无断链。
 - README原计数11与SKILL-INDEX的12不一致，已统一为12。
 - 原始中文解析稿未找到，不声称逐行核对。
 
