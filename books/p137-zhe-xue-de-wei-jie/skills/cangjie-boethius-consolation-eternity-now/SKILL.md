@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-eternity-now
 description: |
   当你把「长远」理解为「很久以后」，因此总觉得当下无关紧要时使用：永恒观换框——把永恒理解为「整体的同时在场」，从而把当下放回整体中衡量；判据是「一句分辨＋一次当下重估」。适用于长期规划、代际问题、生态伦理、宗教与哲学讨论。不适用于须按年度计划推进的实务安排（按计划）。英文触发： eternity is not a long time.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷五；1.3 接受史
+source_chapter: Book V Prosa 6: The Definition of Eternity
+provenance: author_definition_of_eternity_plus_project_level_time_horizon_tool
 tags: [boethius, eternity, cangjie]
 related_skills: [cangjie-boethius-consolation-foreknowledge-and-freedom, cangjie-boethius-consolation-providence-vs-fate, cangjie-boethius-consolation-consolation-three-steps]
 ---
