@@ -132,6 +132,14 @@
 | `cangjie-bible-public-grievance-and-restitution-process` | 《尼希米记》5:1–19；比较《路加福音》19:1–10、《民数记》27:1–11、36:1–12 | 汇集群体申诉、个体补偿及个案推动规则修订 | 已写入；群体补偿与法律规则修订情境已区分 |
 | `cangjie-bible-differentiated-community-care` | 《帖撒罗尼迦前书》5:12–15 | 对失序者提醒、对灰心者鼓励、对软弱者扶持，并对所有人保持耐心 | 已写入；共同体劝勉与现代专业支持边界已分层 |
 | `cangjie-bible-speech-governance-and-wisdom-test` | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 检查发言责任、言语扩散后果、言行一致，并以智慧品质和受压回应检验表达 | 已写入；言语治理与举报、异议及安全保护边界已分层 |
+| `cangjie-bible-orderly-communal-speaking` | 《哥林多前书》14:26–33、39–40；参照12:4–27、13:1–13 | 以共同建造为目标，安排轮次、可理解性、评估与让位 | 已写入；与言语伦理、正式集体决策和差异化关怀区分 |
+| `cangjie-bible-personal-responsibility-and-repentance` | 《以西结书》18:1–32 | 区分个人过错与历史后果，按当事人自身行为和转变轨迹判断责任 | 已写入；与约伯记因果克制卡区分为责任继承问题与结果归责问题 |
+| `cangjie-bible-public-reading-and-comprehension` | 《尼希米记》8:1–12；比较《申命记》31:9–13、《列王纪下》22:8–23:3 | 公共阅读、解释、理解确认、周期复习与制度回应 | 已写入；与代际记忆传递、来源核验及聚会发言秩序区分 |
+| `cangjie-bible-low-risk-trial-negotiation` | 《但以理书》1:8–16 | 在制度约束下坚持边界，提出有限试行并按可观察结果调整 | 已写入；与承诺前成本核算和一般冲突调解区分 |
+| `cangjie-bible-textual-record-and-restoration` | 《耶利米书》36:1–32 | 记录口述、核验来源、公开传达、保管文本并在毁损后复原 | 已写入；与公共阅读、代际记忆和引注工具区分 |
+| `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
+| `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
+| `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
 
 
 
