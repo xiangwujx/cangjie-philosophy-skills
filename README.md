@@ -155,7 +155,7 @@
 | 148 | 查尔斯·桑德斯·皮尔士《信念的确立》 | 12 张 | `books/p126-xin-nian-di-que-li/` |
 | 149 | 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》 | 12 张 | `books/p127-ru-he-shi-wo-men-de-guan/` |
 | 150 | 查尔斯·泰勒《自我的根源》 | 12 张 | `books/p128-zi-wo-de-gen-yuan/` |
-| 151 | 格奥尔格·卢卡奇《历史与阶级意识》 | 12 张 | `books/p129-li-shi-yu-jie-ji-yi-shi/` |
+| 151 | 格奥尔格·卢卡奇《历史与阶级意识》 | 10 张（实用验收通过；2张重复卡已合并；主要方法依据英译本在线全文核读） | `books/p129-li-shi-yu-jie-ji-yi-shi/` |
 | 152 | 格奥尔格·黑格尔《历史哲学》 | 12 张 | `books/p130-li-shi-zhe-xue/` |
 | 153 | 格奥尔格·黑格尔《法哲学原理》 | 12 张 | `books/p131-fa-zhe-xue-yuan-li/` |
 | 154 | 格奥尔格·黑格尔《精神现象学》 | 12 张 | `books/p132-jing-shen-xian-xiang-xue/` |
