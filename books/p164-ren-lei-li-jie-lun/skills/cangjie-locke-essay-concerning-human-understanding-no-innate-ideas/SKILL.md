@@ -2,7 +2,7 @@
 name: cangjie-locke-essay-concerning-human-understanding-no-innate-ideas
 description: |
   当某个原则被称为“人人天生都知道”时，检验其是否确实在心灵中先天存在。依据《人类理解论》第一卷：普遍赞同既未被事实证实，也不能单独证明天赋；必须区分天赋能力与实际具有某个观念。
-source_book: John Locke, An Essay Concerning Humane Understanding
+source_book: John Locke, *An Essay Concerning Humane Understanding*, 4th ed. (London, 1700).
 source_chapter: "Book I, Chapters II–IV"
 source_edition: "1700 fourth edition; compare 1690 first edition"
 provenance: author-concept
