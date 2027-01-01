@@ -1,66 +1,52 @@
 ---
 name: cangjie-rickert-cultural-science-objectivity-via-values
 description: |
-  当有人质疑「你既然有选取原则，结论就是主观的」时使用：客观性重述——客观性不在于没有选取，而在于选取原则可公开、可被同行检验、可对同一材料重复使用；判据是「三条客观性条件＋一处公开」。适用于学术方法答辩、评审质疑、调查报告、政策评估。不适用于须依司法证据规则认定的案件事实（按法定）。英文触发： objectivity through shared values.
+  当研究者被质疑“存在价值选择就不可能客观”时使用：解释历史文化研究如何以文化价值的普遍有效性作为选择原则，并公开其选择依据。判据是“价值原则＋有效性论证＋材料选择的一致性”。同行复核等程序是项目级检验，不是作者给出的三条原始标准。英文触发： objectivity and the validity of cultural values.
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
-source_chapter: 三 六步论证；一 第 2 层
-tags: [rickert, objectivity, cangjie]
+source_chapter: "Abschnitt VII–VIII, pp.48–54, 63–64"
+tags: [rickert, objectivity, value, cangjie]
 related_skills: [cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-historical-individual, cangjie-rickert-cultural-science-boundary-not-two-worlds]
----
 
-# 有选取，还能客观吗
+# 以文化价值的普遍有效性支撑历史客观性
 
-## R — 原文 / 原著方法论资源
+## R — 作者的理论依据
 
-文化科学的客观性由其「文化价值的普遍有效性」保证：选取原则若可被共同体承认与检验，则研究仍是客观的（三 六步论证；一 第 2 层）。
+李凯尔特反对把客观性理解为对事实的无选择复制。科学必然选择材料，历史文化研究的客观性取决于其选择原则是否有根据；作者把这种根据联系到文化价值的普遍有效性。价值选择使研究具有方向，但不等于研究者可以任意褒贬或篡改事实。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+公开历史研究的价值选择原则，并论证它为何具有超出个人偏好的有效性。
 
-标准公开，选取就不等于偏心。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把「客观性」列入须掌握的概念组之一（一 第 2 层）。
-
-## A2 — 触发场景
-
-以「无所谓客观」放弃方法说明。
+研究者因为承认选题和材料选择受价值视角影响，就放弃客观性；或反过来把个人偏好包装成客观价值。
 
 ## E — 可执行步骤
 
-1. 写下你的选取原则
-2. 条件一：可公开表述
-3. 条件二：可被同行检验
-4. 条件三：他人用同一原则可重复
-5. 把原则写进方法一节
-6. 请一位同行按原则复做一段
+1. 明确历史研究所依据的文化价值视角。
+2. 说明该价值为何具有超出研究者个人偏好的意义。
+3. 展示该原则如何决定研究对象和重要特征的选择。
+4. 说明事实材料如何约束解释，避免为价值立场修改事实。
+5. 对可能的替代价值视角作出回应。
+6. 将选择原则和证据链公开，接受同行质疑。
 
-**预期产出**：原则、三条件、写入、复做。
+**预期产出**：价值原则、有效性论证、选材规则、事实约束、替代观点回应。
 
-**判停条件**：须依司法证据规则认定案件事实的，按法定程序。
+## B — 边界与使用纪律
 
-## B — 边界
-
-普遍有效性有争议：解析稿要求说明二分失效处；故本卡要求同行复做（一 第 5 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 三、一 的转述。
-- 须三条件。
-- 须公开。
+- 李凯尔特提出的是文化价值普遍有效性与历史客观性的理论关系；他没有在本书给出“公开、同行复核、可重复”三条操作性标准。
+- 同行复核、公开记录和复做，是本项目将作者理论转化为研究规范的操作化。
+- 不能把社会共识简单等同于价值真理，也不能以价值原则取代对史料的尊重。
+- 文化价值的有效性本身可能成为哲学争论对象；本卡不宣称已解决这一争论。
 
 ## 相关 Skills
 
-- `cangjie-rickert-cultural-science-value-relevance`
-- `cangjie-rickert-cultural-science-historical-individual`
-- `cangjie-rickert-cultural-science-boundary-not-two-worlds`
+- `cangjie-rickert-cultural-science-value-relevance`：解释价值视角如何选择研究对象。
+- `cangjie-rickert-cultural-science-historical-individual`：选择与价值相关的独特特征。
+- `cangjie-rickert-cultural-science-boundary-not-two-worlds`：理解方法视角的边界与交叉。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：海因里希·李凯尔特《文化科学和自然科学》（解析稿：海因里希·李凯尔特《文化科学和自然科学》.md）
-- **蒸馏日期**：2026-12-23。
+Heinrich Rickert, *Kulturwissenschaft und Naturwissenschaft* (1899), Abschnitt VII–VIII, pp.48–54, 63–64.
+
+蒸馏日期：2027-01-01。
