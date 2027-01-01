@@ -2,7 +2,7 @@
 name: cangjie-dummett-proof-theoretic-harmony
 description: 当逻辑常项的意义只靠真值表或外部语义说明时使用；检查引入规则和消去规则是否协调，并能否相互支持。
 source_book: Michael Dummett, The Logical Basis of Metaphysics (1991)
-source_chapter: Chapters 9–11, Proof-Theoretic Justification and Harmony
+source_chapter: Chapters 9 and 11, Circularity, Consistency, and Harmony; Proof-Theoretic Justifications of Logical Laws
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, proof-theory, harmony, logical-constants]
