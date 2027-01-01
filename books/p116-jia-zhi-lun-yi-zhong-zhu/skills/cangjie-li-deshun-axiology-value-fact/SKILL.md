@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-value-fact
 description: |
   当有人把「这是价值判断」当作「所以不严谨」时使用：划界——价值事实（某物对某主体确有某种意义，可核）不同于物理事实，但不是虚构；判据是「一类事实的两条核法」。适用于评审争议、社会调查、案例研究、教学。不适用于纯物理测量（按测量）。英文触发： value facts are facts of another kind.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 一 层4；2.2 学科突破
+source_chapter: "第二篇第五章《评价、认知与反映》第二节“价值事实”；解析稿锚点：一层4"
 tags: [li-deshun, fact, cangjie]
 related_skills: [cangjie-li-deshun-axiology-two-scales, cangjie-li-deshun-axiology-value-vs-value-idea, cangjie-li-deshun-axiology-evaluation-dispute-protocol]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-two-scales, cangjie-li-deshun-axiolo
 
 「这是价值判断」不等于「这是没根据的话」。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把价值论与认识论的划界判为全书地基，并指出第五章「价值事实」为读者的卡点之一（2.2；2.1 适读读者）。
 
