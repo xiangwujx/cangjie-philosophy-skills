@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-will-conformity
 description: |
   当“意愿一致”“服从某种意志”或“按他人意愿行事”被当成同一种关系时使用。依奥卡姆《Ordinatio》第一卷第四十八辨唯一问，区分意愿对象相同、符合对方对自己的指令，以及不仅对象符合且意愿方式也符合三种情形。英文触发：distinguish modes of conformity between wills.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三卷《Reportatio》
-source_chapter: I, distinctiones XVII qq.1–3, XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
+source_chapter: I, distinctiones XVII qq.1–3, XLI q.1, XLIII q.1, XLVIII quaestio unica；Reportatio II, q.15；Reportatio III, q.5；Reportatio IV, qq.3–5；qq.10–11；q.16（附加争辩问题，作者归属较可信但非原始Reportatio主体）；Opera Theologica IV (1979), pp.686–691；V (1981), pp.59–61、343–353
 tags: [ockham, ethics, will, conformity, cangjie]
 related_skills: [cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science, cangjie-ockham-sentences-priority-relations]
 ---
@@ -137,6 +137,23 @@ Lyon 1495的d.17 qq.1–3讨论：受造仁爱/爱德（charitas）是否必须�
 **边界：**该方法来自神学恩宠与功德问题。可迁移的是区分事实秩序、绝对可能性、主体习性与行为责任；不能把“神圣接纳”直接等同于现代组织奖惩、法律责任或心理动机。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.17 qq.1–3, resources *wo8uy7-d1e1021*, *wo8uy7-d1e1033*, *wo8uy7-d1e1045*, Lyon 1495, pp.186v–190v。转录状态draft，尚未与OTh III逐行映射。
+
+## 补充：区分预定的对象、效果与受造者的功德（Ordinatio I, d.41 q.1，Lyon 1495见证）
+
+Lyon 1495的d.41 q.1讨论被预定者是否有预定的原因。奥卡姆指出，预定（praedestinatio）并非一个在上帝内部新增、区别于上帝本身的第二行动或实体；该名称表示上帝将给予某人永生，以及将被给予的永生这一对象/效果。预定效果可以按不同方式考察：具体效果之间可能存在目的因或功德因关系，例如恩宠作为获得荣耀的途径；但整个预定效果的总体秩序不能简单归因于受造者，因为使人趋向救恩的初始准备本身也依赖神圣帮助。
+
+对弃绝（reprobatio），奥卡姆区分神圣行动本身的有效原因与行动指向某个对象的理由。预见到某人最终犯罪，可以在命题推论或对象侧理由的意义上说明弃绝为何指向此人；但这不等于一个未来的时间事件在现实中造成了上帝的永恒行动。
+
+**执行步骤：**
+1. 区分预定这一名称所表示的神圣意愿、被预定者、预定效果（恩宠/荣耀）及受造者的行为。
+2. 判断所问的是整个预定秩序，还是其中某个具体效果；不能把局部效果之间的目的/功德因关系扩展为整个预定的原因。
+3. 区分受造者的功德是否是某个后续效果的条件，与它是否是上帝预定行为本身的原因。
+4. 对弃绝问题，分别标记神圣行动的有效原因、对象侧理由及命题推论前件；不要把预见的未来罪行直接当作一个时间上先于神圣行动的有效原因。
+5. 若论证涉及预定与功德，明确区分自然行为、受造恩宠、功德行为与最终荣耀，不将它们合并为同一层级。
+
+**边界：**该论证属于预定与弃绝的神学问题。可迁移的是整体秩序与局部效果的区分、行动者侧原因与对象侧理由的分层；不能将神学预定理论直接推广为一般伦理中的奖惩机制。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.41 q.1, resource *wo8uy7-d1e1736*, Lyon 1495, pp.263v–265r。
 
 ## 补充：区分自然道德理由、积极法义务与救恩性功德（Ordinatio I, d.43 q.1）
 
