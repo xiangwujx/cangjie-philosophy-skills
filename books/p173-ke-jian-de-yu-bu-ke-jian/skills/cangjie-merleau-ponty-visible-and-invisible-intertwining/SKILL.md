@@ -1,66 +1,43 @@
 ---
 name: cangjie-merleau-ponty-visible-and-invisible-intertwining
 description: |
-  当你把「人」和「环境／制度／他人」当成两个东西来回推责时使用：交织分析——查二者在哪一处其实是同一件事的两面；判据是「一处交织点＋一条双向作用」。适用于基层治理、组织诊断、家校沟通、乡村工作。不适用于须依职责划分认定责任的行政事项（按职责）。英文触发： intertwining of self and world.
-source_book: 莫里斯·梅洛-庞蒂《可见的与不可见的》
-source_chapter: 二（主张二）；《交错—交织》
-tags: [merleau-ponty, relation, cangjie]
-related_skills: [cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter, cangjie-merleau-ponty-visible-and-invisible-reversibility-model, cangjie-merleau-ponty-visible-and-invisible-gap-analysis]
----
+  当主体与世界、观看者与可见者、触摸者与被触摸者被理解成彼此隔绝或完全同一时使用。依据“交织—交叉”（entrelacs—chiasme）：双方相互卷入，但可逆性始终只是即将实现、从未完全重合；差异不是空洞。
+source_book: Maurice Merleau-Ponty, Le Visible et l'Invisible
+source_chapter: "L'Entrelacs — Le Chiasme, pp. 172–204; working notes pp. 292–293"
+source_edition: "Gallimard, 1964; text established by Claude Lefort"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [merleau-ponty, chiasm, intertwining, reversibility, écart]
+related_skills: [cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter, cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-hyper-reflection]
+# 交织与可逆性：相互卷入，但不重合
 
-# 我和世界，是同一块肉的两面褶
+## R — 原著依据
+“交织—交叉”一章讨论观看者与可见者、触摸者与被触摸者之间的可逆性。梅洛-庞蒂明确强调：可逆性始终是即将发生、却从未在事实上完全实现的关系。工作笔记进一步指出，触摸者与被触摸者的可逆性不是当前的完全同一；二者之间保留一定的“écart”，但这个间距不是空无，而由肉身充实。
 
-## R — 原文 / 原著方法论资源
+## I — 概念骨架
+主体与世界不是两个互不相干的实体，也不是完全融为一体。双方通过身体和感知相互卷入，同时保留差异、间距和不可完全占有的部分。可逆性意味着关系可以转换方向，不意味着双方完全对称或同一。
 
-解析述主张二：身体不是对象，而是「可见的—能见的」；世界与我是同一肉身的两个褶（总纲·主张二；《交错—交织》）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-不是谁影响谁，是同一件事的两面。
-
-## A1 — 原著中的应用
-
-解析稿把交织判为全书本体论核心（总纲·主张二）。
+## A1 — 原著中的论证
+观看者本身也处在可见世界之中；触摸自己的手时，触摸者与被触摸者可以交换位置，但这种交换无法在同一瞬间实现为完全重合。正是这种未完成的可逆性和间距，使感知关系保持开放。
 
 ## A2 — 触发场景
+分析互动关系时，只看到单向影响，或反过来把双方说成完全相同，无法解释回应、差异和边界。
 
-「是他们不配合」「是政策不好」——两头推。
+## E — 项目级执行步骤
+1. 明确关系中的两个位置或两个方向。
+2. 说明每一方如何参与另一方的经验或行动。
+3. 检查双方能否转换位置，以及转换受什么条件限制。
+4. 标出无法完全重合的差异和间距。
+5. 说明这些差异如何构成关系，而不是把它们当作无意义空缺。
+6. 检查该关系是否仍保留各方的独立性和边界。
 
-## E — 可执行步骤
-
-1. 写下这个僵局
-2. 列人与环境各自的表现
-3. 找一处二者同源的地方
-4. 写这条双向作用
-5. 据此改一条做法
-6. 看局面有无松动
-
-**预期产出**：僵局、表现、同源处、双向、做法、松动。
-
-**判停条件**：须依职责划分认定责任的行政事项，按职责。
+**预期产出**：关系双方、相互卷入方式、可逆条件、不可重合之处及边界。
 
 ## B — 边界
+- 可逆性不等于身份同一；原文明确说它并非触摸者与被触摸者的现实同一。
+- 交织不意味着消除主体与对象之间的一切差异。
+- 把这一结构迁移到组织、医疗或社会关系时，必须说明类比边界，不能直接声称原文讨论了这些现代场景。
 
-交织说容易被用来和稀泥：解析仍要求分析；故本卡要求双向具体（《交错—交织》）。
-
-### 使用纪律
-
-- R 段为解析稿对 总纲·主张二、《交错—交织》 的转述。
-- 须一处交织点。
-- 须一条双向作用。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter`
-- `cangjie-merleau-ponty-visible-and-invisible-reversibility-model`
-- `cangjie-merleau-ponty-visible-and-invisible-gap-analysis`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《可见的与不可见的》（解析稿：莫里斯·梅洛-庞蒂《可见的与不可见的》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Le Visible et l'Invisible* (1964), pp. 172–204, especially pp. 193–194; working notes, pp. 292–293.
+- Digital text: https://classiques.uqam.ca/classiques/merleau_ponty_maurice/visible_et_invisible/Le_visible_et_l_invisible.pdf
