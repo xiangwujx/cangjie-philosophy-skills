@@ -3,7 +3,8 @@ name: cangjie-nussbaum-fragility-of-goodness-three-voices
 description: |
   当你引用一段经典（剧本、对话、评注）做论据，却分不清是角色说的、古人说的还是研究者主张的时使用：三声分离——给每句话贴「剧中人／哲学家／研究者」标签；判据是「一句话＋一个标签」。适用于经典研读、理论写作、培训讲义、政策解读。不适用于须依原文直引的文献考证（按考证）。英文触发： whose voice is this?
 source_book: 玛莎·努斯鲍姆《善的脆弱性》
-source_chapter: 一 第 1 层；二 忠于文本
+source_chapter: Whole book: interwoven literary and philosophical texts; project-level voice attribution
+provenance: project_level_voice_attribution_tool
 tags: [nussbaum, reading, cangjie]
 related_skills: [cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, cangjie-nussbaum-fragility-of-goodness-thick-theory, cangjie-nussbaum-fragility-of-goodness-six-questions]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, 
 
 ## R — 原文 / 原著方法论资源
 
-解析要求区分「剧中人立场」「哲学家立场」「努斯鲍姆主张」，不把三者混为「古希腊人的观点」（一 第 1 层；二 忠于文本）。
+全书交织分析悲剧人物、古代哲学家的论证和Nussbaum自己的解释。本卡把三者分成“剧中人/古代哲学家/研究者”标签，是项目级引文归属工具，不是作者明确提出的三声分类法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, 
 
 ## A1 — 原著中的应用
 
-解析稿把三声分离判为第 1 层信息识别的检验标准（一 第 1 层）。
+Nussbaum的文本细读要求读者辨明文学角色与哲学论证的层次；本卡标签是读者为避免误引而建立的项目工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-nussbaum-fragility-of-goodness-literature-as-evidence, 
 
 ## B — 边界
 
-归属也会争：解析明示未获全文，凡引语标【转述·推断】；故本卡要求标核验状态（合规说明）。
+三声标签不能替代原文核验；直接引语仍须核对剧本、哲学原典或Nussbaum文本的具体版本和页码。
 
 ### 使用纪律
 
