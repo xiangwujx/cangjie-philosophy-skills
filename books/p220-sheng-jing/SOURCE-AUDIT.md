@@ -322,3 +322,12 @@
 - **现代应用边界**：庇哩亚听众核验的是宣讲与其经文传统之间的关系；现代事实问题须使用与问题类型相适配的原始证据，不可把某一宗教文本当作所有事实问题的唯一证据。
 - **原文核对入口**：《使徒行传》17:11 SBLGNT https://www.biblegateway.com/verse/grc/Acts%2017%3A11；SBLGNT《使徒行传》官方PDF https://www.sbl-site.org/wp-content/uploads/2024/12/65-SBLGNT-Acts.pdf。
 - **结论**：新增一张卡，P220文本方法卡总数由20增至21；项目级工具仍为4张。
+
+
+### 《民数记》35章庇护城程序的交叉核对（2027-01-02）
+
+《民数记》35:9–34补充了古代以色列对非故意致死案件的处理：设立庇护城，使涉事者在共同体审判前免受血亲复仇；文本区分故意与非故意致死，并规定由会众按证据作出判断。此处有独立的重要性，但其核心仍属于司法证据卡覆盖的程序范围：先保护人身安全，阻止未经裁判的私力报复，再进入事实与意图判断。因此本轮不另建第22张卡，避免把同一司法程序拆成过多碎片；后续整体验收时，应将《民数记》35章作为司法证据卡的比较文本或补充来源，并保留其与《申命记》17章法律结构的差异。
+
+- **原文核对入口**：Sefaria《民数记》35:9–34希伯来文与译文 https://www.sefaria.org/Numbers.35.9-34。
+- **辅助研究**：Cambridge University Press, Pamela Barmash, *Homicide in the Biblical World*, “Blood Feud and State Control” https://www.cambridge.org/core/books/abs/homicide-in-the-biblical-world/blood-feud-and-state-control/32275660A1C8CDE9661E5D5654A3688F。
+- **边界**：古代庇护城制度不等同现代保释、证人保护或刑事司法制度；现代迁移只可讨论防止私刑、保障审理前人身安全和保持裁决程序，不可照搬其刑罚与宗教制度。
