@@ -48,7 +48,7 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ### 使用纪律
 
-- R 段为解析稿对 核心弧线、1.2、合规说明 的转述。
+- R段依据对应章节主题作中文概括；不是逐字引文。
 - 须三史实。
 - 须核书名。
 
@@ -60,8 +60,8 @@ related_skills: [cangjie-priest-logic-short-intro-dialetheism-limit, cangjie-pri
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以OUP正式目录和出版信息定位；R段为中文概括，不是逐字引文。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
+- **底本**：Graham Priest, Logic: A Very Short Introduction（2000年第一版；2013年中译本《简明逻辑学》）。原始中文解析稿J.md本轮未找到。
 - **蒸馏日期**：2026-12-23。
