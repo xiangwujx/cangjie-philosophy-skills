@@ -1,66 +1,59 @@
 ---
 name: cangjie-derrida-of-grammatology-material-declaration
 description: |
-  当你不得不据通行版本与二手回校写一份解析，需要把限度交代清楚时使用：交代核——版本、锚点、金句三处各自声明；判据是「三条声明齐备＋一处待核标记」。适用于未获原文的经典、外文著作、课程讲义、综述。不适用于须依原文校勘本作考证的研究（按校勘本）。英文触发： declare versions, anchors, quotes.
+  用于《论文字学》的版本、原文、译本、引文和同期著作归属控制。记录本轮核读的1974年印次（版权页标1967年）、法文页码、辅助译本与第三方扫描限制；防止将项目转述冒充原文。
 source_book: 雅克·德里达《论文字学》
-source_chapter: 合规说明
-tags: [derrida, citation, cangjie]
-related_skills: [cangjie-derrida-of-grammatology-quote-grading-dr, cangjie-derrida-of-grammatology-three-in-1967, cangjie-derrida-of-grammatology-universal-key-risk]
+source_chapter: 全书版本与引证控制
+provenance: project_source_control
+tags: [derrida, source-control, edition, citation, cangjie]
+related_skills: [cangjie-derrida-of-grammatology-book-end, cangjie-derrida-of-grammatology-off-track-reading]
 ---
 
-# 没拿到原书：写明版本、锚点、金句三级
+# 原文、版本与引文证据控制
 
-## R — 原文 / 原著方法论资源
+## R — 来源事实
 
-解析述材料与制度：本次解析未获该书原文，按通行版本系统执行——法文原版 1967 年初版；中译参照汪堂家译本（1999）之通行措辞，版本差异大处随文注明；英译参照 Spivak 译本（1976）对关键术语回校；锚点至部分／章层级，无法逐字核验者标【转述·推断】（合规说明）。
+本轮已取得《论文字学》完整法文扫描文本。版权页标注1967年 Les Éditions de Minuit，实际印刷记录为1974年1月15日。该扫描不是1967年首次印刷本，也不是出版社授权开放电子版。引用应标注“1967年作品文本，1974年印次”。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+1967年德里达另有《声音与现象》《书写与差异》两部重要著作。三书的思想关系可作为思想史背景，但不得把其中一书的具体论点未经核对就归入《论文字学》。
 
-## I — 方法论骨架
+## I — 控制骨架
 
-版本、锚点、金句，一样一样交代。
+确认作品与印次 → 核对法文页码 → 区分译本与辅助资料 → 标记引文等级 → 确认同期著作归属 → 记录材料限制。
 
-## A1 — 原著中的应用
+## A1 — 项目应用
 
-解析稿把三级交代判为本书前置制度（合规说明）。
+本轮法文底本在线地址：  
+https://www.arsmagica.fr/sites/default/files/Textes/Derrida_grammatologie_1967.pdf
 
-## A2 — 触发场景
+英译本：Gayatri Chakravorty Spivak译 *Of Grammatology*（1976），只作术语辅助。中文译本只作译名比较。Princeton Derrida's Margins用于追踪德里达个人藏书、边注和参考文献，属于辅助研究平台，不是原著全文。
 
-什么都没交代，直接写「据原书」。
+## A2 — 适用场景
 
-## E — 可执行步骤
+- 引用法文原著或比较不同译本。
+- 讨论1967年版与后续印次。
+- 同期作品观点容易混淆。
+- 需要区分直接原文、项目转述和二手解释。
 
-1. 写版本与译本
-2. 写锚点层级
-3. 写金句处理
-4. 标待核处
-5. 通读改越界句
-6. 请人抽核
+## E — 执行步骤
 
-**预期产出**：版本、锚点、金句、待核、改、抽核。
+1. 记录书名、作者、出版者、作品年份和实际印次。
+2. 引用时使用书内印刷页码，并注明扫描印次。
+3. 保留法文术语：écriture、archi-écriture、trace、différance、supplément、logocentrisme、phonocentrisme。
+4. 区分原著、英译、中译、边注研究和二手文献。
+5. 将直接核读、转述、推断和待核分开标注。
+6. 对《声音与现象》《书写与差异》等同期著作，分别确认文本出处。
+7. 对第三方托管和版权状态作明确声明，不将在线可见等同于授权下载。
 
-**判停条件**：须依原文校勘本作考证的研究，按校勘本。
+**预期产出**：版本记录、页码锚点、术语表、材料分层、引文等级和来源限制。
 
 ## B — 边界
 
-三级交代会显得繁琐：解析视为必要；故本卡坚持（合规说明）。
+- 1974年印次不等于1967年首次印刷本。
+- 第三方扫描可供核读，不自动构成合法下载或再分发授权。
+- 不能把Spivak英译或中译措辞冒充法文原句。
+- 不把三部1967年作品的思想分工说成德里达在《论文字学》中明确提出的分类。
 
-### 使用纪律
+## 使用纪律
 
-- R 段为解析稿对合规说明的转述。
-- 须三条声明齐备。
-- 须一处待核标记。
-
-## 相关 Skills
-
-- `cangjie-derrida-of-grammatology-quote-grading-dr`
-- `cangjie-derrida-of-grammatology-three-in-1967`
-- `cangjie-derrida-of-grammatology-universal-key-risk`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：雅克·德里达《论文字学》（解析稿：雅克·德里达《论文字学》Y.md）
-- **蒸馏日期**：2026-12-23。
+重要引文至少标明法文页码、印次和材料类型；未核原文的内容不得加引号。
