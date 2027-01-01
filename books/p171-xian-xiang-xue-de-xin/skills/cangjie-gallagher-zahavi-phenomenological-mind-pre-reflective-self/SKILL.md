@@ -1,66 +1,43 @@
 ---
 name: cangjie-gallagher-zahavi-phenomenological-mind-pre-reflective-self
 description: |
-  当一项工作要求人人时时自省、事事留痕，反而让人干不成事时使用：前反思核查——区分「做事时的自我在场」与「事后反观」；判据是「一处多余的自省环节＋一条取消或简化」。适用于作风建设、流程简化、教学管理、团队协作。不适用于须依规定留存过程记录的事项（按规定）。英文触发： pre-reflective self-awareness.
-source_book: 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》
-source_chapter: 第五章（自身性）
-tags: [phenomenology, self, cangjie]
+  当研究者把经验中的自我觉知与事后反省混为一谈时使用。依据第三版第三章：意识经验具有前反思的自我意识，反思是另一层次的自我关系；不能由此推导出取消记录或减少监督的管理规则。
+source_book: Gallagher & Zahavi, The Phenomenological Mind
+source_chapter: "Third edition, Chapter 3, pp. 49–72"
+source_edition: "Third edition, Routledge, 2021"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [phenomenology, pre-reflective-self-awareness, consciousness]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-epoch, cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity]
----
+# 前反思自我意识：经验先于事后反观
 
-# 不必盯着自己，也知道是自己在做
+## R — 原著依据
+第三版第三章专门讨论意识与自我意识，目录列有“意识与前反思自我意识”“前反思自我意识与what it is like”“自我意识与反思”等部分。作者在第三版序言中说明，该章更新了关于前反思自我意识的近期争论。
 
-## R — 原文 / 原著方法论资源
-
-解析述本书的自身性论题：经验带有前反思的自我觉知——不必反观也知道经验是自己的（第五章；第三版新增自身性小节）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-一直盯着自己，就干不成事。
+## I — 方法骨架
+区分经验发生时隐含的自我觉知，与主体事后把自己作为对象进行反思、描述或叙述。前者不必先经过显式自我观察才成立；后者则会引入回忆、概念和解释。
 
 ## A1 — 原著中的应用
-
-解析稿把前反思自我觉知判为第五章论题（第五章）。
+作者将前反思自我意识作为意识结构问题讨论，并考察它与反思性自我意识的关系。该理论不意味着反思无价值，也不意味着经验报告可以免于检验。
 
 ## A2 — 触发场景
+研究者把事后访谈中的叙述直接当作经验发生当时的完整状态，或把没有明确自我报告误认为当时没有自我觉知。
 
-每件事都要写三次记录。
+## E — 项目级执行步骤
+1. 区分正在发生的经验与事后回忆。
+2. 记录主体当时的注意、行动和体验线索。
+3. 单独记录事后反思和叙述。
+4. 标明两者一致、补充或冲突之处。
+5. 不把事后叙述直接投射回经验发生时。
+6. 在需要时结合行为和情境资料复核。
 
-## E — 可执行步骤
-
-1. 写下一项被反复留痕的工作
-2. 列现有自省与记录环节
-3. 标其中多余的一项
-4. 写取消或简化的办法
-5. 试行一月
-6. 看产出与心情变化
-
-**预期产出**：工作、环节、多余、简化、试行、变化。
-
-**判停条件**：须依规定留存过程记录的事项，按规定。
+**预期产出**：即时经验线索、事后反思记录和两者差异。
 
 ## B — 边界
+- 前反思自我意识不等于主体时刻在心里说“这是我的经验”。
+- 该理论不支持取消必要的过程记录、审计或自我反省。
+- 上述研究区分属于项目级操作化，不是作者提出的管理制度。
 
-简化会削弱可追溯性：解析仍留必要记录；故本卡限一项（第五章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第五章 的转述。
-- 须一处多余的自省环节。
-- 须一条取消或简化。
-
-## 相关 Skills
-
-- `cangjie-gallagher-zahavi-phenomenological-mind-first-person-method`
-- `cangjie-gallagher-zahavi-phenomenological-mind-epoch`
-- `cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》（解析稿：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Gallagher & Zahavi, *The Phenomenological Mind*, 3rd ed. (2021), Chapter 3, pp. 49–72; Preface, p. xiv.
+- Routledge official preview: https://api.pageplace.de/preview/DT0400.9781000202816_A39737698/preview-9781000202816_A39737698.pdf
