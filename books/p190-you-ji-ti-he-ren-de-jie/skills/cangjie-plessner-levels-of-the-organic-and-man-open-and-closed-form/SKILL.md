@@ -1,66 +1,50 @@
 ---
 name: cangjie-plessner-levels-of-the-organic-and-man-open-and-closed-form
 description: |
-  当两个团队一个靠规矩、一个靠灵活，互相说对方不对时使用：形式核——查各自适合的组织形式；判据是「两种形式各一条＋一条搭配方法」。适用于组织设计、班组管理、项目管理、乡村组织。不适用于须依机构设置规范执行的事项（按规范）。英文触发： open and closed forms.
+  当比较植物与动物的有机组织形式时使用：分析开放形式和封闭形式如何规定活物与环境的关系；判据是“组织形式＋边界结构＋环境关系”。将其用于团队或组织设计时，必须标为项目级类比。英文触发： open and closed forms of organic organization.
 source_book: 赫尔穆特·普列斯纳《有机体和人的阶段》
-source_chapter: 第五章（Pflanze und Tier）；纠偏 1
-tags: [plessner, concept, cangjie]
+source_chapter: 第五章（Pflanze und Tier）
+tags: [plessner, organic-organization, open-form, closed-form, cangjie]
 related_skills: [cangjie-plessner-levels-of-the-organic-and-man-positionality, cangjie-plessner-levels-of-the-organic-and-man-eccentric-positionality, cangjie-plessner-levels-of-the-organic-and-man-artificial-naturalness]
----
 
-# 开放与封闭：两种组织形式
+# 开放与封闭：植物和动物的两种组织形式
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述第五章：开放形式与封闭形式是两种「组织形式」的启发式类型——不是高低之分，而是与环境关系的两种方式（第五章；纠偏 1）。
+普列斯纳以植物和动物说明有机体的两种组织形式：植物的开放形式与环境保持较直接的连续关系；动物的封闭形式则通过更明确的身体边界和中心化组织与环境相区分。两者是不同的生命组织方式，不是高低等级的价值评判。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从活物的组织形式出发，分析其如何建立边界、维持自身并与环境交换。
 
-一个靠边界活，一个靠敞开活。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把开放／封闭形式判为第五章论题（第五章）。
-
-## A2 — 触发场景
-
-「他们那样太松」「你们那样太死」。
+研究者把植物和动物仅按复杂程度排序，忽略它们与环境建立关系的组织方式不同。
 
 ## E — 可执行步骤
 
-1. 写下这两个团队
-2. 写各自的组织形式
-3. 各举一个成功例
-4. 找一处搭配
-5. 试一个月
-6. 比较
+1. 明确所分析的生命形式。
+2. 描述其组织方式和身体结构。
+3. 分析它与环境之间的边界如何形成。
+4. 检查它如何获取资源、维持自身并回应环境变化。
+5. 比较开放形式与封闭形式各自的结构特征和限制。
+6. 若迁移到组织设计，明确哪些只是结构类比，不能把组织直接等同于生物体。
 
-**预期产出**：团队、形式、成功例、搭配、试、比较。
-
-**判停条件**：须依机构设置规范执行的事项，按规范。
+**预期产出**：生命形式、组织结构、边界方式、环境关系、比较结果和类比边界。
 
 ## B — 边界
 
-类型化会固化标签：解析要求搭配；故本卡要求比较（第五章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第五章、纠偏 1 的转述。
-- 须两种形式各一条。
-- 须一条搭配方法。
+- 开放形式和封闭形式是有机组织的分析类型，不是组织管理中的固定标签。
+- 植物和动物内部存在多样性，不能把理想类型当作每个物种的完整经验描述。
+- 将其迁移到团队“灵活/规则”的比较，是项目级类比，不是普列斯纳的原著应用。
+- 本卡步骤是项目级操作化，不是作者原文的固定程序。
 
 ## 相关 Skills
 
-- `cangjie-plessner-levels-of-the-organic-and-man-positionality`
-- `cangjie-plessner-levels-of-the-organic-and-man-eccentric-positionality`
-- `cangjie-plessner-levels-of-the-organic-and-man-artificial-naturalness`
+- `cangjie-plessner-levels-of-the-organic-and-man-positionality`：理解生命体的定位性。
+- `cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin`：分析活物与介质之间的界限。
+- `cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder`：理解不同组织层次。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：赫尔穆特·普列斯纳《有机体和人的阶段》（解析稿：赫尔穆特·普列斯纳《有机体和人的阶段》.md）
-- **蒸馏日期**：2026-12-23。
+Helmuth Plessner, *Die Stufen des Organischen und der Mensch* (1928), Chapter V, “Die Organisationsweisen des lebendigen Daseins. Pflanze und Tier”.
