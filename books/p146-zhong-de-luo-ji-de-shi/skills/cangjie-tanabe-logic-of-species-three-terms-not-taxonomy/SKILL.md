@@ -3,7 +3,7 @@ name: cangjie-tanabe-logic-of-species-three-terms-not-taxonomy
 description: |
   当讨论「个人与集体」「局部与全局」时只剩二元对立、怎么谈都僵住时使用：三阶插入——在两极之间找出那个既限定又开放的中项；判据是「一个中项＋它为何在中间」。适用于组织设计、基层治理、群体与个体争论、课程编排。不适用于须按法定层级确定权责的行政体制（按法定）。英文触发： a middle term, not a taxonomy.
 source_book: 田边元《种的逻辑的世界图式》
-source_chapter: 一 第 1 层；二 第一、五条
+source_chapter: 「種の論理と世界図式」第1–2節；参照第一篇「社会存在の逻辑」第1–2节
 tags: [tanabe, logic, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tanabe-logic-of-species-species-as-subject-risk, cangjie-tanabe-logic-of-species-practice-as-medium]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ## R — 原文 / 原著方法论资源
 
-个、种、类三阶不是分类学，而是「存在如何被中介」的三个环节；须说出「为何种在中间，而不在两端」（一 第 1 层）。
+个、种、类不是静态分类表。田边将种理解为具有社会历史内容的否定性媒介：个体以种的共同体为基体，同时又与种形成否定性对立；类也不是把种简单相加，而是在个与种的对立被媒介、扬弃后形成的更高统一。种若只剩“类与个之间的中间层”，便失去其积极媒介内容。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ## A1 — 原著中的应用
 
-解析稿把三阶之辨判为读本书的第一道坎（一 第 1 层）。
+原著第二篇第1–2节直接论证逻辑、媒介与种；第一篇第1–2节提供社会存在及个—种—类关系的展开。现代组织中的“找一个中间层”只是项目级迁移，不是原著的三步分类法。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ## E — 可执行步骤
 
-1. 写下争论的两极
-2. 找出中间层（家庭、班组、村、行业）
-3. 写它如何限定个体（三条）
-4. 写它如何通向更大范围（三条）
-5. 写一句「它在中间的理由」
-6. 据此提一条具体做法
+1. 界定论证中的个体、种与类分别指什么
+2. 说明种作为具体社会共同体具有什么历史内容和约束力
+3. 说明个体如何以种为基体，又如何与种形成否定性对立
+4. 说明类如何通过个与种的对立关系而被媒介，不把它当作种的简单总和
+5. 检查三者是否被误写成静态分类或线性层级
+6. 用一个具体社会情境检验这种关系结构
 
 **预期产出**：两极、中项、限定、开放、理由、做法。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tan
 
 ## B — 边界
 
-三阶会僵成层级：解析警告「线性读法必失其义」；故本卡要求写相互媒介而非逐级上升（一 第 1 层）。
+不可把“种”泛化为任何组织中间层；田边所说的种具有具体历史、共同体与强制性内容。三者相互媒介也不意味着个体应无条件服从共同体。
 
 ### 使用纪律
 
