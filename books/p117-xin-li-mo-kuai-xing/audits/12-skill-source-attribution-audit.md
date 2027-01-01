@@ -80,3 +80,42 @@ Jerry A. Fodor, *The Modularity of Mind: An Essay on Faculty Psychology*, MIT Pr
 3. 对Skill 2的“九项”计数、Skill 3的“程度论”、Skill 10的“原则上不能”诊断保持待核状态。
 4. 不将第三方PDF认定为合法开放全文。
 5. 若未获得MIT CogNet授权或其他可读取的完整原文，只保留本轮书目与来源初审，不宣称完成全书核验。
+
+
+## 七、本轮新增证据与已解决问题（2027-01-01）
+
+### 7.1 福多本人1985年Précis
+
+Jerry A. Fodor, “Précis of *The Modularity of Mind*,” *Behavioral and Brain Sciences* 8 (1985): 1–42。可读取文本：
+https://media.pluto.psy.uconn.edu/Fodor%20modularity%20precis%20w%20comment.pdf
+
+该文由福多本人撰写，是对1983年专著论点的作者自述性摘要，不等同于专著全文，但可作为一手辅助材料。核读确认：
+- 感知加工可以是推理性的，同时仍受信息封装约束（pp.1–3）。
+- 信息封装是模块的核心性质；其他心理特征形成特征簇（p.3）。
+- 输入系统通常快速、强制、浅表、封装且领域特异；高级思维过程则更慢、更整体且通常非封装（pp.3–4）。
+- 反驳知觉模块论的经验研究须证明背景信息确实影响知觉加工，且须排除后知觉判断偏差等替代解释（pp.4–5）。
+
+### 7.2 Stanford Encyclopedia of Philosophy
+
+Philip Robbins, “Modularity of Mind,” *Stanford Encyclopedia of Philosophy*, substantive revision 2025-07-08：
+https://plato.stanford.edu/entries/modularity-mind/
+
+该条目明确列出Fodor (1983)九项模块特征：领域特异性、强制运作、有限中央可及性、快速加工、信息封装、浅表输出、固定神经架构、特征性特定损伤模式、特征性发展速度与顺序。它还解释“to some interesting extent”意味着模块性是程度性的特征簇概念，不是九项等权的必要充分条件；并区分信息封装（限制信息流入）与有限中央可及性（限制信息流出）。
+
+条目还重建Fodor关于中央系统的论证：信念固定具有各向同性和Quinean整体性，不能由信息封装系统完成；因此中央系统不具Fodor意义上的模块性。此为权威二手解释，不替代原著。
+
+### 7.3 对原审计的修正
+
+- Skill 2“九项”数目已由SEP对Fodor (1983)的明确归纳确认，不再列为未知。
+- Skill 3“模块性是程度概念”有Fodor原著p.37的直接引文及SEP解释支持；应避免把它误写成九项等权打分量表。
+- Skill 5/6的各向同性与Quinean整体确认论证有SEP对Fodor原著pp.105、107–108的明确引述。
+- Skill 1中“领域特异性≠信息封装”的区分得到Fodor本人1985年Précis的直接支持。
+- Skill 7/8所依赖的强制运作、浅表输出特征也得到Fodor本人1985年Précis的重述支持。
+
+## 八、现阶段待核边界与处理决定
+
+1. 1983年英文原著完整正文仍未取得，不能声称全书逐章核验。
+2. 现有卡片中每个具体执行步骤是否准确对应原书例证，仍须逐卡核对。
+3. “叫停试验”“浅输出界面设计”“架构先于内容”、组织/软件迁移等操作步骤应保留为项目级操作化，不冒充Fodor提出的原方法。
+4. 对中央系统的结论须保留Fodor的论证范围，不泛化成对所有时代、所有研究路线的永久否定。
+5. 保留现有12张Skill；后续审计明确区分1983年原著、福多1985年作者自述、SEP等二手解释及项目级操作化。不将第三方PDF认定为合法开放全文。
