@@ -1,7 +1,7 @@
 ---
 name: cangjie-tanabe-logic-of-species-three-terms-not-taxonomy
 description: |
-  当讨论「个人与集体」「局部与全局」时只剩二元对立、怎么谈都僵住时使用：三阶插入——在两极之间找出那个既限定又开放的中项；判据是「一个中项＋它为何在中间」。适用于组织设计、基层治理、群体与个体争论、课程编排。不适用于须按法定层级确定权责的行政体制（按法定）。英文触发： a middle term, not a taxonomy.
+  当一段社会理论把个体与整体简化为二元对立，或把类、种、个当作静态分类表时使用：三项媒介复原——分别界定个体、具体共同体与更广泛类，并重建其否定性关系；判据是“一条个—种关系＋一条种—类关系”。适用于社会哲学、组织理论与政治共同体分析。不适用于仅需做生物分类或法定层级识别的场合。英文触发： genus, species, individual as mediated relations.
 source_book: 田边元《种的逻辑的世界图式》
 source_chapter: 「種の論理と世界図式」第1–2節；参照第一篇「社会存在の逻辑」第1–2节
 tags: [tanabe, logic, cangjie]
