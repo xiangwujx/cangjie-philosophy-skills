@@ -1,6 +1,6 @@
 # P116《价值论：一种主体性的研究》12项Skill来源归属审计
 
-> 状态：版本与目录初审完成；尚未取得可读取的2013年第3版中文原文全文，不得标记为最终原著逐章验收。
+> 状态：版本与目录初审完成；2027-01-01实用性初审通过；尚未取得可读取的2013年第3版中文原文全文，不得标记为最终原著逐章验收。
 
 ## 一、底本判定
 
@@ -49,15 +49,15 @@
 | 11 | nonhuman-subject | 第三篇“价值冲突与当代文明”中人类中心主义、环境价值部分 | 作者讨论人类中心主义与环境价值，但“非人类主体”是否被作者明确承认为价值主体，必须核对原文；把动物、生态系统、未来世代纳入主体清单应暂标为项目扩展。 |
 | 12 | universal-particular | 第三篇“价值冲突与当代文明” | 普遍主义与特殊主义是章节论题；“三问”或底线测试属于项目操作化，不能称为作者给出的通用流程。 |
 
-## 四、可能的结构性合并
+## 四、结构性合并的实用性复核
 
-在取得中文正文后，优先评估以下合并：
-1. relation-not-attribute + relational-thinking：统一为“以主体—客体关系分析价值”。
-2. objective-not-subjective + two-scales：统一为“区分价值的客观基础、主体尺度与对象尺度”。
-3. evaluation-dispute-protocol + collective-aggregation：统一为“分析社会评价的形成、冲突与合理化”。
-4. value-vs-value-idea、standard-vs-criterion、value-fact各自具有不同概念对象，暂不合并。
-5. conflict-type-check与universal-particular可以作为价值冲突分析的不同层次；是否合并需看原著结构。
-6. nonhuman-subject须保留作者原文边界，不能把项目扩展写成李德顺的原命题。
+2027-01-01实用性初审后，暂不合并：
+1. relation-not-attribute + relational-thinking：共享关系思维基础，但前者专用于价值关系判断，后者用于一般问题重构；通过触发范围区分后可分别调用。
+2. objective-not-subjective + two-scales：前者处理主体性与任意主观性的区分，后者处理客体尺度与主体尺度的混用，概念对象不同。
+3. evaluation-dispute-protocol + collective-aggregation：前者推进争议，后者分析集体评价的范围、加权与少数影响。
+4. value-vs-value-idea、standard-vs-criterion、value-fact各自具有不同概念对象，保留。
+5. conflict-type-check与universal-particular分别处理冲突类型诊断与普遍/特殊标准的适用层次，保留；事实/标准/利益三分法明确标记为项目分析框架。
+6. nonhuman-subject已改为非人对象影响评估与代理安排，不再预设作者承认非人主体。
 
 ## 五、跨学科方法论调用
 
@@ -76,3 +76,12 @@
 3. 现有12张Skill暂不修改，等待取得完整中文正文或可靠授权文本。
 4. Springer英译本可作术语和目录辅助，不替代中文原文。
 5. 如果无法取得完整中文正文，只能保留版本和目录初审结论，不能伪称完成全书原著核验。
+
+
+## 七、2027-01-01实用性复核补充
+
+12张Skill均完成触发、步骤、产出、边界和协作检查。正式出版章节元数据已统一，解析稿内部锚点仅作辅助定位。两张卡完成边界修订：
+- `conflict-type-check`标题改为“事实、标准还是利益冲突”，并明确三分法是项目分析框架；
+- `nonhuman-subject`改为“非人对象的价值影响：谁来代表其利益”，不再将非人对象直接称为作者已确认的价值主体。
+
+完整记录见[2027-01-01实用性验收](2027-01-01-practical-acceptance.md)。本轮不构成中文原著全文验收。
