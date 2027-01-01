@@ -83,3 +83,28 @@ Google Books正式目录显示：
 3. 区分Fodor明确提出的模块特征、作者对输入系统/中央系统的论证，以及项目向组织和软件系统的迁移。
 4. 不把Fodor的模块论直接扩展为“整个心智完全模块化”；作者对中央系统的非模块性有明确保留。
 5. 若未取得可读取的完整原文，只能做目录和片段初审，不得宣称完成全书原著审计。
+
+
+## 7. 新增可读取的一手辅助文本（2027-01-01）
+
+### 7.1 福多本人1985年Précis
+
+Jerry A. Fodor, “Précis of *The Modularity of Mind*,” *Behavioral and Brain Sciences* 8 (1985): 1–42。
+- 可读取PDF：https://media.pluto.psy.uconn.edu/Fodor%20modularity%20precis%20w%20comment.pdf
+- 该文由福多本人撰写，是对1983年专著的作者自述性摘要，不等同于专著全文。
+- 已核读Fodor署名的Précis部分，确认核心区分、信息封装的核心地位、模块特征簇、输入系统与中央系统的对照，以及检验知觉认知渗透的证据要求。
+- PDF同时包含后续评论文章；只将Fodor署名部分作为作者一手辅助材料，不把评论者文字归于Fodor。
+
+### 7.2 Stanford Encyclopedia of Philosophy
+
+Philip Robbins, “Modularity of Mind,” substantive revision 2025-07-08：
+https://plato.stanford.edu/entries/modularity-mind/
+- 直接列出Fodor (1983)九项模块特征。
+- 明确说明模块性是“to some interesting extent”的程度性特征簇，而非九项等权的必要充分条件。
+- 区分信息封装（限制信息流入）与有限中央可及性（限制信息流出）。
+- 重建各向同性、Quinean整体确认与中央系统非模块性论证。
+- 该条目为权威二手解释，不能替代1983年原著。
+
+### 7.3 当前证据结论
+
+1983年MIT Press原著完整正文仍未取得；但九项特征、模块性的程度性、信息封装与有限中央可及性的区别，以及中央系统论证的主要结构，已获得作者1985年自述与SEP条目的交叉支持。后续逐卡核验应继续标明证据层级，不能将辅助文本说成1983年专著全文。
