@@ -1198,3 +1198,26 @@ SCTA/LombardPress资源 *wo8uy7-d1e1124* 将该文本标识为 *Ordinatio* I, d.
 **证据边界：**SCTA转录由Jeffrey C. Witt负责，状态标记为draft，唯一见证Lyon 1495；本轮获得完整拉丁转录，足以筛查该见证中的整问方法。尚未与OTh III批判版逐行校勘，也未取得Lyon 1495扫描页进行独立影像核验。前文第13节的OTh III d.12 q.2英译候选仍独立保留，不用本问替代。
 
 来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.12 q.2, resource *wo8uy7-d1e906*, Lyon 1495, pp.181r–183r；Eric W. Hagedorn, “Ockham’s Mental Language in Aristotelian Science,” 对OTh III d.12 q.2, pp.401–406的英译引文。
+
+
+## 73. Ordinatio I, d.9 q.3、d.11 q.2、d.13 q.1：里昂版文本补充与版本映射限制
+
+本轮取得三问的SCTA/LombardPress拉丁转录，均为Lyon 1495单一见证，文件状态为draft。
+
+### d.9 q.3：起源先后与时间先后的区分
+
+资源 *wo8uy7-d1e815*，Lyon 1495, pp.169v–172v。该问题目为“圣子的生成是否永恒”（*Utrum generatio filii sit eterna*）。奥卡姆承认父在起源上先于子，但将此解释为父是子之来源/生产者，不表示时间上先存在而子后存在。他反对把起源顺序拆成若干“起源瞬间/标志”（signa originis），因为这些标志若是现实项就必须说明其本体范畴；若只是理智存在，在排除理智存在后，起源先后仍然成立，故并非必要。该方法已补入priority-relations Skill。
+
+**重要编号差异：**Paasch所引OTh III d.9 q.3讨论时间、自然、因果、逻辑、完善性等先后类型；本轮Lyon 1495 d.9 q.3却讨论圣子生成是否永恒。两者同属第一卷第九辨，但问文内容不同。不得把Lyon 1495 d.9 q.3当作Paasch引文的原文见证，也不得仅凭同号问次推断两者逐字对应。
+
+### d.11 q.2：以真实关系差异检验位格区别
+
+资源 *wo8uy7-d1e876*，Lyon 1495, pp.177v–179r。题目为“如果圣灵不由圣子发出，圣灵是否仍能与圣子区别”。奥卡姆反对只有相反关系才能区分位格的原则，认为任何真实不同的关系都可能具有区分作用；关键是关系是否真实不同，而非是否构成逻辑上的相反关系。他采用受控删减论证：保留圣子的生子关系、移除共同或待检验的主动发出关系后，若仍能由生子关系与被发出关系的真实差异区分圣子与圣灵，则该区别并不依赖被删去的关系。方法已补入relation-ontology-audit Skill。
+
+### d.13 q.1：主动/被动生产关系与生成的严格含义
+
+资源 *wo8uy7-d1e936*，Lyon 1495, pp.183v–184v。题目为“圣子的生成是否就是圣灵的发出”。奥卡姆区分主动生产与被动生产：主动生成与主动发出可在同一位格中成立；被动生成与被动发出则不能在同一位格中共存。关系区别须检验其主体共存条件。奥卡姆还区分生成的宽泛意义（任何非从无中产生的生产）与严格意义（生命者由生命者产生，并作为同类、相似者出生）；圣灵作为礼物被发出，不等于圣子严格意义上的生成。文本反对把“排出/挤出”当作一种独立于生成的生产方式：若只是局部位置变化，就属于运动而非生成。方法已补入relation-ontology-audit Skill。
+
+**证据边界：**上述转录足以支持各自文本见证中的整问方法筛查；尚未与OTh III批判版逐行映射。第一卷的Lyon 1495文本与OTh III批判版在同一辨内可能出现问次/问文差异；后续引用必须同时注明文本见证，不能仅凭d./q.编号进行跨版本等同。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 1, d.9 q.3 (*wo8uy7-d1e815*), d.11 q.2 (*wo8uy7-d1e876*), d.13 q.1 (*wo8uy7-d1e936*), witness Lyon 1495。
