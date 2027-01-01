@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-affinity-argument, cangjie-plato-phaedo-fo
 
 有些判断，好像没人教过我们。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「灵魂」「理念」「回忆」「净化」「第二次航行」列为本篇五个核心概念（一 层2）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-affinity-argument, cangjie-plato-phaedo-fo
 - `cangjie-plato-phaedo-second-voyage`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据72e–77a限定回忆论证的对象与结论范围，避免将其当作现代先天知识测试。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
