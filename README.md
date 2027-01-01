@@ -237,7 +237,7 @@
 | 229 | 雅克·德里达《论文字学》 | 19 张 | `books/p207-lun-wen-zi-xue/` |
 | 230 | 霍克海默、阿多诺《启蒙辩证法》 | 18 张 | `books/p208-qi-meng-bian-zheng-fa/` |
 | 231 | 马丁·海德格尔《关于技术的追问》 | 19 张 | `books/p209-guan-yu-ji-shu-de-zhui/` |
-| 232 | 马丁·海德格尔《存在与时间》 | 23 张 | `books/p210-cun-zai-yu-shi-jian-2/` |
+| 232 | 马丁·海德格尔《存在与时间》 | 15 张 | `books/p210-cun-zai-yu-shi-jian-2/` |
 | 233 | 马丁·海德格尔《形而上学导论》 | 16 张 | `books/p211-xing-er-shang-xue-dao/` |
 | 234 | 马丁·海德格尔《林中路》 | 15 张 | `books/p212-lin-zhong-lu/` |
 | 235 | 马克·贝道、卡罗尔·克莱兰《The Nature of Life》 | 17 张 | `books/p213-thenatureoflife/` |
