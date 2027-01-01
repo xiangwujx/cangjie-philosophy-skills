@@ -5,7 +5,6 @@ description: |
 source_book: 格奥尔格·黑格尔《历史哲学》
 source_chapter: Introduction: Philosophical History; Reason Governs the World
 provenance: hegel_textual_thesis_plus_project_level_historical_writing_tool
-provenance: hegel_textual_thesis_plus_project_level_historical_writing_tool
 tags: [hegel, history, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-history-cunning-of-reason, cangjie-hegel-philosophy-of-history-lecture-text-caution, cangjie-hegel-philosophy-of-history-four-kingdoms-periodization]
 ---
