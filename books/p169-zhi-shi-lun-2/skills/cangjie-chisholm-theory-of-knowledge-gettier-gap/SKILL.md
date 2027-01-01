@@ -1,66 +1,42 @@
 ---
 name: cangjie-chisholm-theory-of-knowledge-gettier-gap
 description: |
-  当一项结论碰巧对了、依据却不牢（猜对、传对），事后被当成「我们早就知道」时使用：偶然性核查——查结论为真是靠依据还是靠运气；判据是「一处偶然环节＋一条加固」。适用于案例复盘、事故调查、经验总结、成果评估。不适用于须依既定验收标准判定的事项（按标准）。英文触发： true and justified, yet lucky.
-source_book: 罗德里克·奇泽姆《知识论》
-source_chapter: 第一章；第四章（葛梯尔式案例）
-tags: [chisholm, knowledge, cangjie]
-related_skills: [cangjie-chisholm-theory-of-knowledge-defeater-check, cangjie-chisholm-theory-of-knowledge-internalism-requirement, cangjie-chisholm-theory-of-knowledge-principle-counterexample]
----
+  当判断“有理由的真信念”是否足以构成知识时使用。依据奇泽姆的版本修订史：Gettier反例暴露了早期知识分析的缺口，奇泽姆在1977和1989年版本中修改定义。
+source_book: Roderick M. Chisholm, Theory of Knowledge
+source_chapter: "Analysis of knowledge and revisions following Gettier"
+source_edition: "1966 first edition; 1977 second edition; 1989 third edition"
+provenance: project-tool
+tags: [chisholm, gettier, knowledge, epistemic-luck, project-tool]
+related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-defeater-check, cangjie-chisholm-theory-of-knowledge-three-editions]
+# 真信念与证成仍可能因认识运气而不足
 
-# 「有理由的真判断」还差一点
+## R — 项目级依据
+Gettier式反例表明，一个人可能拥有真实且有证据支持的信念，却因为证据链中的偶然因素而没有知识。奇泽姆1966年的早期知识分析受到这一问题挑战；他在1977年第二版和1989年第三版中对定义作出重要修订。把“是否存在认识运气”作为检查项，是本项目的分析工具。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+判断知识时，除检查命题是否为真、主体是否相信以及是否达到相应证成等级外，还要检查真信念是否依赖偶然巧合，或证据链是否存在缺陷。
 
-解析标本书以葛梯尔式案例为对照：确证的真信念仍可能因运气成分而不成其为知识（第一、四章；案例标注制度）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-对了，但可能是碰巧对的。
-
-## A1 — 原著中的应用
-
-解析稿把葛梯尔式案例判为书中标注的哲学案例（案例标注制度）。
+## A1 — 原著与修订史
+奇泽姆在第一版中讨论知识分析及相关困难；Gettier反例揭示了“明证的真信念”仍可能不足以构成知识。奇泽姆随后在第二版和第三版修订定义。不同版本的条件不可混为一套不变公式。
 
 ## A2 — 触发场景
+主体依据一条有缺陷的证据链得出真实结论，结果碰巧为真；研究者却把结果真实等同于主体确实知道。
 
-结果对了，就写进经验总结。
+## E — 执行步骤
+1. 确认命题是否为真。
+2. 确认主体是否相信该命题。
+3. 按指定版次判断其证据是否达到明证要求。
+4. 检查证据链中是否存在错误推理、偶然巧合或被隐藏的反向事实。
+5. 判断真值是否以偶然方式与主体的证据相吻合。
+6. 对照奇泽姆不同版次的知识定义，说明采用哪一版及其应对方式。
 
-## E — 可执行步骤
-
-1. 写下那个成功结论
-2. 列当时的依据
-3. 找偶然环节（运气、他人代劳）
-4. 标哪一步靠运气
-5. 写一条加固办法
-6. 下次复用前先加固
-
-**预期产出**：结论、依据、偶然、靠运气、加固、复用。
-
-**判停条件**：须依既定验收标准判定的事项，按标准。
+**预期产出**：真信念、证据链、认识运气风险、版次对应的知识条件。
 
 ## B — 边界
+- 本卡是项目级反例检查工具，不是奇泽姆原文命名的“Gettier检查法”。
+- 不应把1966年第一版的知识定义直接当作1989年第三版的最终定义。
+- 识别认识运气并不自动给出唯一正确的知识分析。
 
-过苛会否定一切成功：解析要求分层；故本卡只标偶然环节（第四章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第一、四章 的转述。
-- 须一处偶然环节。
-- 须一条加固。
-
-## 相关 Skills
-
-- `cangjie-chisholm-theory-of-knowledge-defeater-check`
-- `cangjie-chisholm-theory-of-knowledge-internalism-requirement`
-- `cangjie-chisholm-theory-of-knowledge-principle-counterexample`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：罗德里克·奇泽姆《知识论》（解析稿：罗德里克·奇泽姆《知识论》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Chisholm, *Theory of Knowledge*, 1st–3rd editions (1966, 1977, 1989).
+- IEP: https://iep.utm.edu/roderick-chisholm-epistemology/
