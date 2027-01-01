@@ -10,7 +10,7 @@
 | 2 | `cangjie-lukacs-history-class-consciousness-totality-method` | 只看局部，永远看不清局部 | 当局部优化无法解释整体问题时，把对象放回社会总体、过程与关系中分析。 |
 | 3 | `cangjie-lukacs-history-class-consciousness-commodity-form-spread` | 追踪商品形式如何从局部交换变成社会结构 | 当计价、量化和可计算逻辑扩展到其他领域时，判断它是否成为支配该领域的普遍原则，并识别质变后果。 |
 | 4 | `cangjie-lukacs-history-class-consciousness-mediation-analysis` | 别从事实直接跳到结论，中间有中介 | 当事实与结论之间缺少解释链条时，识别制度、组织、历史关系等中介环节。 |
-| 5 | `cangjie-lukacs-history-class-consciousness-standpoint-question` | 阶级立场如何关联总体认识 | 当不同社会位置对同一事实形成不同理解时，检查立场、经验和总体关系如何影响认识。 |
+| 5 | `cangjie-lukacs-history-class-consciousness-standpoint-question` | 阶级立场如何关联总体认识 | 分析阶级或社会位置如何影响对资本主义关系的认识，区分现实意识、生产位置与社会总体中的历史可能性；多位置比较仅作辅助。 |
 | 6 | `cangjie-lukacs-history-class-consciousness-false-consciousness-check` | 把现实意识放回阶级处境与社会总体 | 当研究者急于给群体贴“虚假意识”标签时，解释现实意识的形成条件、总体关系和历史功能。 |
 | 7 | `cangjie-lukacs-history-class-consciousness-ascribed-consciousness` | 区分现实意识与被赋予的阶级意识 | 当需要区分经验中的实际想法与特定阶级位置所对应的客观可能意识时使用；不是道德意义上的“本该知道”。 |
 | 8 | `cangjie-lukacs-history-class-consciousness-party-as-form` | 组织作为理论与实践的中介 | 当组织被简化为技术执行装置，无法解释理论判断、集体行动和实践反馈如何连接时使用；原著语境是无产阶级政党。 |
