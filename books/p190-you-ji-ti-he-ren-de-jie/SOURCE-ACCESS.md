@@ -13,11 +13,13 @@ Helmuth Plessner, *Die Stufen des Organischen und der Mensch: Einleitung in die 
 - **De Gruyter 2020年重印版书目入口**：https://doi.org/10.1515/9783111537429
 - **Plessner Society版本书目**：https://helmuth-plessner.de/literatur/verzeichnis-von-plessners-schriften
 - **Bard 17页边注材料（不是全书）**：https://digitalcommons.bard.edu/hapl_marginalia_all/519/
+- **Bard选页PDF**：https://www.bard.edu/library/pdfs/archives/2025/03/Plessner-DieStufendesOrganischenderMensch_EinleitungindiephilosophischeAnthropologie.pdf
+- **2017年De Gruyter系统注释本预览**：https://api.pageplace.de/preview/DT0400.9783110552966_A30455854/preview-9783110552966_A30455854.pdf
 
 ## 获取边界
 
-- 本轮未找到可确认授权的完整免费PDF/EPUB直链。
-- Bard材料只有17页，含Hannah Arendt的边注，不是全书，不得冒充原著全文。
+- 本轮未找到可确认授权的完整免费PDF/EPUB直链；新增取得17页原著选页扫描，但不是完整正文。
+- Bard材料只有17页，含Hannah Arendt的边注；选页涵盖原版页码5–8、211、221、227、232–240、289–293等，不是全书。
 - PagePlace链接是预览PDF，不是完整电子书。
 - De Gruyter正式电子版可通过出版社购买/下载；1975年版正文沿用1928年文本，并含后期序言、补记和索引。
 - Plessner Society书目确认：1928年第一版；1965年第二版增加序言、补记和索引；1975年为未改动重印本。
