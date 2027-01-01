@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter
 description: |
-  当有人把一个抽象概念当实体来谈（「文化就是……」），越说越像东西时使用：非实体核查——写清这个概念不是什么；判据是「三条否定＋一个正例」。适用于理论讨论、方案论证、教学讲解、概念澄清。不适用于须依标准定义作技术判定的场景（按标准）。英文触发： flesh is not matter.
-source_book: 莫里斯·梅洛-庞蒂《可见的与不可见的》
-source_chapter: 一（第2层：概念理解）
-tags: [merleau-ponty, concept, cangjie]
-related_skills: [cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-intertwining, cangjie-merleau-ponty-visible-and-invisible-reversibility-model]
----
+  当“肉身”（chair）被误解为普通物质、精神实体或单纯生理身体时使用。依据原文：肉身不是物质、不是精神、不是实体，而是描述身体与世界相互卷入的一种存在要素。
+source_book: Maurice Merleau-Ponty, Le Visible et l'Invisible
+source_chapter: "L'Entrelacs — Le Chiasme, especially pp. 183–185; working notes pp. 268–269"
+source_edition: "Gallimard, 1964; text established by Claude Lefort"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [merleau-ponty, flesh, chair, ontology, embodiment]
+related_skills: [cangjie-merleau-ponty-visible-and-invisible-intertwining, cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-no-body-algorithm-limit]
+# 肉身：超出物质与精神二分的存在要素
 
-# 「肉身」不是身体，也不是物质
+## R — 原著依据
+在“交织—交叉”一章中，梅洛-庞蒂明确写道：肉身不是由微粒累加或延续而成的物质，不是物质事实或精神事实的总和，也不是精神的表象；“肉身不是物质，不是精神，不是实体”，若要命名，应借用古代“元素”（élément）一词。工作笔记又区分身体之肉身与世界之肉身，强调二者不能简单相互还原。
 
-## R — 原文 / 原著方法论资源
+## I — 概念骨架
+肉身不是在物质与精神之间新增一种第三实体，而是描述感知者与可感世界相互卷入的存在维度。身体属于可见者，同时又是观看者；世界可被感知，也以某种方式参与感知关系。
 
-解析述概念界定：chair 既是身体之肉，也是世界之肉，又被称作「元素」；能说明肉身不是什么（不是物质、不是精神、不是实体）是检验标准（一·表1 第2层）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-说清它不是什么，比说它是什么有用。
-
-## A1 — 原著中的应用
-
-解析稿把「能说明不是什么」立为概念层检验标准（一·表1）。
+## A1 — 原著中的论证
+作者从观看者的身体性出发，反对把身体理解为纯粹物体，也反对把世界理解为纯粹表象。肉身概念试图重新描述感知者与被感知者之间的共同场域。
 
 ## A2 — 触发场景
+讨论身体、意识或环境时，解释被迫在“纯物质”与“纯精神”之间二选一，无法说明感知者如何属于其所感知的世界。
 
-把一个关系说成一个东西。
+## E — 项目级执行步骤
+1. 写明正在讨论的身体、主体或环境现象。
+2. 检查解释是否把身体简化为物体，或把世界简化为主观表象。
+3. 标出感知者与被感知者相互依赖的关系。
+4. 区分身体之肉身、世界之肉身及其不可简单还原之处。
+5. 说明这一概念能解释什么，不能直接替代哪些生理或物理解释。
 
-## E — 可执行步骤
-
-1. 写下那个概念
-2. 写它不是 A 的理由
-3. 写它不是 B 的理由
-4. 写它不是 C 的理由
-5. 给一个正例
-6. 请人用一句话复述
-
-**预期产出**：概念、非A、非B、非C、正例、复述。
-
-**判停条件**：须依标准定义作技术判定的场景，按标准。
+**预期产出**：概念边界、感知者／被感知者关系及解释范围。
 
 ## B — 边界
+- “肉身”不能直接翻译成普通生理身体，也不能理解为某种神秘物质。
+- 世界之肉身与身体之肉身相关，但原文明确反对简单还原。
+- 项目步骤是概念澄清工具，不是作者提供的实验或临床方法。
 
-否定法易滑向空泛：解析要求正例；故本卡要求给例（一·表1）。
-
-### 使用纪律
-
-- R 段为解析稿对 一·表1 第2层 的转述。
-- 须三条否定。
-- 须一个正例。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-visible-and-invisible-perceptual-faith`
-- `cangjie-merleau-ponty-visible-and-invisible-intertwining`
-- `cangjie-merleau-ponty-visible-and-invisible-reversibility-model`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《可见的与不可见的》（解析稿：莫里斯·梅洛-庞蒂《可见的与不可见的》.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Le Visible et l'Invisible* (1964), pp. 183–185; working notes, pp. 268–269.
+- Digital text: https://classiques.uqam.ca/classiques/merleau_ponty_maurice/visible_et_invisible/Le_visible_et_l_invisible.pdf
