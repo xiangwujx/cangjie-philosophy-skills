@@ -2,8 +2,9 @@
 name: cangjie-priest-logic-short-intro-paradox-recheck
 description: |
   当一条规则或一句话应用到自己身上就出矛盾（「本规定不适用于本规定」）时使用：自指检验——把规则套回自身，看是否同时推出正反两面；若是，则须改模型而非打补丁；判据是「一处自指＋一处模型改动」。适用于制度漏洞、文本矛盾、算法规则、合同条款。不适用于须依现行条款直接执行的场合（按现行）。英文触发： apply the rule to itself.
-source_book: 格雷厄姆·普里斯特《逻辑学简史》
-source_chapter: 1.2 案例；第 5 章 自指悖论
+source_book: 格雷厄姆·普里斯特《简明逻辑学》
+source_chapter: Ch.5 Self-reference: What is this Chapter About?
+provenance: author_paradox_discussion_plus_project_level_rule_self_application
 tags: [priest, paradox, cangjie]
 related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie-priest-logic-short-intro-explosion-principle, cangjie-priest-logic-short-intro-fuzzy-boundary]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-第 5 章用自指悖论重审第 2 章的结论：不是补充新材料，而是回头改变前面模型的真值假设（1.2 案例；第 5 章）。
+第5章讨论自指及其悖论。将自指问题迁移为“把一条规则套回自身，检查它是否产生冲突”的制度审查，是项目级应用，不是作者在书中提出的通用制度修订流程。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 
 ## A1 — 原著中的应用
 
-解析稿把此「回头改模型」判为本书的核心写作策略（1.2 案例）。
+本章以自指问题说明语言和逻辑系统可能出现的悖论；本卡把自我适用测试用于制度规则，是基于作者讨论的项目级迁移。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 
 ## B — 边界
 
-改模型代价大：解析稿所述为学术策略；故本卡允许先加临时例外并记录（第 5 章）。
+自指检验并不意味着所有规则遇到边界问题都必须整体改写；先确认悖论结构、适用语境和规则层级，再决定修订、限定或保留例外。
 
 ### 使用纪律
 
@@ -62,5 +63,5 @@ related_skills: [cangjie-priest-logic-short-intro-counterexample-method, cangjie
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格雷厄姆·普里斯特《逻辑学简史》（解析稿：格雷厄姆·普里斯特《逻辑学简史》J.md）
+- **底本**：格雷厄姆·普里斯特《逻辑学简史》（原始中文解析稿J.md（本轮未找到））
 - **蒸馏日期**：2026-12-23。
