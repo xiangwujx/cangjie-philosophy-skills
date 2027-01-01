@@ -3,7 +3,7 @@ name: cangjie-tanabe-logic-of-species-absolute-mediation
 description: |
   当你听到「直接就能到」「不必经过中间，一步到位」这类说法，结果总是落空时使用：媒介核查——查从A到C是否必须经过B，B是可选还是不可绕；判据是「一处不可绕环节＋一次验证」。适用于政策落地、渠道设计、说服与传播、政务服务。不适用于须按简易程序直接办理的即办事项（按程序）。英文触发： the unavoidable middle.
 source_book: 田边元《种的逻辑的世界图式》
-source_chapter: 一 第 2、3 层；二 第三条
+source_chapter: 「種の論理と世界図式」第1–2节
 tags: [tanabe, concept, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-practice-as-medium, cangjie-tanabe-logic-of-species-species-as-subject-risk]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## R — 原文 / 原著方法论资源
 
-「绝对」在此不是「最高」，而是「不可被绕过的」；绝对媒介指个体与普遍之间必经的中介结构（一 第 2 层）。
+田边将逻辑的本质规定为推论与媒介：概念判断通过中介成立。绝对媒介不是在两个独立实体之间外加一个不可绕过的第三者，而是任何肯定都以否定为媒介，任何直接态也作为否定契机被包含在媒介结构之中；所谓绝对也不能脱离相对者而无媒介地成立。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## A1 — 原著中的应用
 
-解析稿把「绝对媒介」与「直接同一」之辨判为第 1 层达标条件（一 第 1 层）。
+原著第二篇第1节明确把逻辑界定为绝对媒介，并讨论否定即肯定及直接态如何成为媒介契机。把它转成A到C的流程核查，是项目级迁移，不是作者的定义。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## E — 可执行步骤
 
-1. 写下要从 A 到 C 的目标
-2. 列出必经的中间环节 B
-3. 查 B 是否可绕（举一个绕过失败的例子）
-4. 写 B 的三个具体做法
-5. 执行两周
-6. 记录是否真的绕不过
+1. 找出论证中被当作直接前提的命题
+2. 找出与该命题相对立的否定契机
+3. 说明否定如何成为肯定成立的条件，而非单纯障碍
+4. 追踪两者如何在否定即肯定的结构中相互规定
+5. 检查是否把绝对设成外加的第三实体或无媒介起点
+6. 重述完整的媒介关系，并标出无法经验化迁移的部分
 
 **预期产出**：目标、环节、可绕性、三做法、执行、记录。
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangj
 
 ## B — 边界
 
-不可绕非教条：解析允许循环而非层层包含；故本卡要求验证一次（二 第三条）。
+绝对媒介不是流程设计中的“必经节点”或普通第三方协调者；流程节点核查只是比喻性迁移。
 
 ### 使用纪律
 
