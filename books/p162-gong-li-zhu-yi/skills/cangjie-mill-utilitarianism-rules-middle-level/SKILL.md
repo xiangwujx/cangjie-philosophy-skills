@@ -1,66 +1,41 @@
 ---
 name: cangjie-mill-utilitarianism-rules-middle-level
 description: |
-  当每个具体决定都要从头算一遍得失、效率极低且前后不一，或有人以「这次特殊」为由任意破例时使用：次级原理——把反复验证过的经验固化为中间层规则，只在极端情形复核；判据是「一条中间规则＋一条复核条件」。适用于制度执行、审批裁量、日常管理、村务处理。不适用于须依个案裁量基准作出决定的事项（按基准）。英文触发： settled rules as middle level.
-source_book: 约翰·斯图亚特·密尔《功利主义》
-source_chapter: 第二章（次级原理）；学科定位
-tags: [mill, method, cangjie]
-related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-motive-irrelevant, cangjie-mill-utilitarianism-education-makes-possible]
----
+  当有人认为承认功利原则就必须每次从头计算全部后果时使用。依据密尔第二章：以人类长期经验形成的次级原则指导日常行动，仅在次级原则冲突或疑难情形中回到第一原则。
+source_book: John Stuart Mill, Utilitarianism
+source_chapter: "Chapter II, discussion of secondary principles and conflicts"
+provenance: author-method
+tags: [mill, secondary-principles, practical-reason]
+related_skills: [cangjie-mill-utilitarianism-greatest-happiness, cangjie-mill-utilitarianism-justice-as-part, cangjie-mill-utilitarianism-motive-irrelevant]
+# 次级原则：以经验规则指导行动，并在冲突时回到第一原则
 
-# 别每次都重算，先用成熟的规则
+## R — 原著依据
+密尔指出，人类已有长期经验，逐步认识到某些行为对幸福的通常影响，并将这些经验沉淀为日常道德规则。承认幸福是道德的最终目的，并不意味着可以跳过中间概括、要求每个行动者直接计算第一原则。只有当次级原则彼此冲突、无法单独决定行动时，才需要诉诸第一原则裁决。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+第一原则提供最终标准，次级原则提供可操作的日常指引；次级原则可以改进，也可能发生冲突，不能被视为永远不变或绝无例外。
 
-解析述本书的规则化转向：经由厄姆斯森的诠释，功利主义孕育出规则功利主义——以成熟的次级原理代替逐案计算（学科定位）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-不用每次都重算，先把经验固化成规矩。
-
-## A1 — 原著中的应用
-
-解析稿把规则化转向判为本书塑造的路线之一（学科定位）。
+## A1 — 原著中的论证
+密尔用航海与天文学作类比：航海者不必在每次行动前重新计算天文数据，而是使用已计算好的航海资料。类似地，道德实践依赖历史经验形成的规则。
 
 ## A2 — 触发场景
+一方指责功利主义要求逐案计算所有后果；另一方则以“最终看效用”为由任意推翻既有道德规则。
 
-每次都说「这次特殊」，前后不一。
+## E — 执行步骤
+1. 明确当前情境与待决定的行动。
+2. 找出适用的既有道德次级原则。
+3. 检查该原则的经验依据及通常适用范围。
+4. 若只有一条原则适用且无冲突，依其行动。
+5. 若多条原则冲突，列明冲突的义务与受影响者。
+6. 回到功利原则，比较冲突原则的理由与后果。
+7. 将新经验用于修订次级原则，而非任意破例。
 
-## E — 可执行步骤
-
-1. 写下常遇到的情形
-2. 写一条已反复验证的规则
-3. 写该规则的功利依据
-4. 写一条可复核的极端条件
-5. 按此执行一月
-6. 记录破例次数
-
-**预期产出**：情形、规则、依据、复核条件、执行、破例。
-
-**判停条件**：须依个案裁量基准作出决定的事项，按基准。
+**预期产出**：适用规则、经验依据、冲突清单、最终裁决理由。
 
 ## B — 边界
+- 这不是密尔提出的“规则功利主义”完整理论，也不能直接等同于后世规则功利主义。
+- 次级原则是中间层道德概括，不是不可修订的绝对命令。
+- 诉诸第一原则主要用于冲突和疑难情况，不是日常行动的默认计算方式。
 
-规则化会僵化：解析保留复核条件；故本卡要求写明（第二章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第二章、学科定位 的转述。
-- 须一条中间规则。
-- 须一条复核条件。
-
-## 相关 Skills
-
-- `cangjie-mill-utilitarianism-greatest-happiness`
-- `cangjie-mill-utilitarianism-motive-irrelevant`
-- `cangjie-mill-utilitarianism-education-makes-possible`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·斯图亚特·密尔《功利主义》（解析稿：约翰·斯图亚特·密尔《功利主义》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Mill, *Utilitarianism*, 7th ed. (1879), Chapter II.
