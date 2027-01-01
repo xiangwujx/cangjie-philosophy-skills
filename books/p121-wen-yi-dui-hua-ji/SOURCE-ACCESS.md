@@ -18,7 +18,8 @@
 - Burnet版本：J. Burnet, ed., *Platonis Opera*, vol. III, Oxford: Clarendon Press, 1903。
 - Stephanus页码：281a–304e。
 - Perseus目录记录（编辑、卷次、年份、页码）：https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0059.tlg025.perseus-grc1
-- 希腊文可读取页面：https://plato.johnhboyer.com/HippiasMajor/book/1/
+- Perseus Digital Library希腊文XML：https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg025/tlg0059.tlg025.perseus-grc2.xml（Burnet编校，Tufts/Perseus数字文本，CC BY-SA 4.0）
+- 可读取页面：https://plato.johnhboyer.com/HippiasMajor/book/1/
 - 另一可读取全文（含希腊文与英译）：https://adfonteslibrary.org/work-plato-hippias-major
 - 重点：287c–298a候选定义与反驳；303e–304e结尾“美的事物是困难的”及对话未得定义的状态。
 
@@ -68,6 +69,6 @@
 
 - Burnet希腊文版为19世纪末/20世纪初Oxford Classical Texts校勘本；上述希腊文原著均属公有领域。
 - Modern Translation Project页面注明其希腊文排印文本来自Perseus Digital Library，并标注CC BY-SA 4.0；使用时保留Perseus来源与许可信息。
-- 《大希庇阿斯篇》本轮使用Burnet版本书目记录与可读取希腊文页面交叉核对；其完整页面的具体许可标注不如其他Modern Translation Project页面明确，故仅将其作为核读入口，底本文献身份以Perseus目录为准。
+- 《大希庇阿斯篇》已取得Perseus Digital Library的Burnet希腊文XML，文件头标明Burnet编辑及CC BY-SA 4.0许可；以Perseus目录记录核对其书目身份。
 - 本轮记录书目、版本、来源网址与获取日期（2027-01-01），供后续复用。
 - 当前会话无法直接写入用户Windows本地目录D:\Users\原著；不能声称已在该目录保存原文文件。
