@@ -1,66 +1,46 @@
 ---
 name: cangjie-kierkegaard-fear-and-trembling-story-vs-argument
 description: |
-  当你写材料时故事只用于开场暖场，正文全是抽象结论，读者记不住时使用：故事承重——让故事承担一个判断，而不是装饰；判据是「一个故事＋一句由它推出的结论」。适用于宣讲、党课、事迹材料、培训讲授。不适用于须依统计数据下结论的实证报告（按统计）。英文触发： the story carries the claim.
-source_book: 索伦·克尔凯郭尔《恐惧与战栗》
-source_chapter: 亚伯拉罕颂；质控说明 类型判定
-tags: [kierkegaard, writing, cangjie]
-related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-anxiety-of-choice, cangjie-kierkegaard-fear-and-trembling-pseudonym-distance]
----
+  当研究者使用故事、案例或文学叙述支撑观点时使用：区分叙事材料、概念分析和论证结论，检查故事究竟说明了什么。此为项目级写作工具，受《恐惧与战栗》的“辩证抒情诗”体裁启发，不是作者明示的通用写作法。
+source_book: P155项目级研究工具（受《恐惧与战栗》的叙事与辩证结构启发）
+source_chapter: "项目级工具；参考《心境》《亚伯拉罕颂》与三个问题"
+provenance: project-tool
+tags: [kierkegaard-project, narrative, argument, cangjie]
+related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-pseudonym-distance]
 
-# 故事承担论证，而不是插图
+# 故事、概念与论证分层
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析判本书为思想原典：以假名、抒情与辩证追问的形式展开，而非系统证明；副标题「辩证的抒情诗」（质控说明 类型判定）。
+《恐惧与战栗》副标题为“辩证的抒情诗”，通过故事、抒情和问题式分析展开思想。本卡将“叙事材料与概念论证分层”转化为写作检查工具；不是作者提出的通用故事写作程序。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+故事呈现处境，概念分析说明关系，论证才承担结论；三者不能互相替代。
 
-故事不是开场白，是论据。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把「以故事与抒情承担论证」判为本书体裁特征（质控说明）。
+写亚伯拉罕故事时，先呈现《创世记》情节，再区分伦理普遍者、信仰悖论和个体与绝对者的关系，不能把故事本身当作对现实牺牲行为的证明。
 
 ## A2 — 触发场景
 
-故事讲完，结论跟故事无关。
+文章用故事制造情绪，却没有说明故事与结论之间的逻辑关系。
 
 ## E — 可执行步骤
 
-1. 写下你的核心结论
-2. 找一个能承担它的故事
-3. 删去故事中与结论无关的细节
-4. 在关键处点一句结论
-5. 请人复述结论
-6. 据复述修订
+1. 写出要论证的判断。
+2. 标明故事或案例中可核的事实。
+3. 写出案例涉及的关键概念。
+4. 说明事实如何支持、限制或反驳判断。
+5. 列出案例不能推出的结论。
+6. 将叙事、分析和结论分段呈现。
 
-**预期产出**：结论、故事、删减、点题、复述、修订。
-
-**判停条件**：须依统计数据下结论的实证报告，按统计规范。
+**预期产出**：故事材料、概念表、论证链和推论边界。
 
 ## B — 边界
 
-故事承重也易煽情：解析仍要求辩证追问；故本卡要求配一句反问（亚伯拉罕颂）。
+- 故事的感染力不能代替证据和推理。
+- 文学或宗教叙事不能自动证明现实政策、组织决策或伦理规则。
+- 本卡属于项目级写作工具，不归属克尔凯郭尔原著方法。
 
-### 使用纪律
-
-- R 段为解析稿对 亚伯拉罕颂、质控说明 的转述。
-- 须一个故事。
-- 须一句由它推出的结论。
-
-## 相关 Skills
-
-- `cangjie-kierkegaard-fear-and-trembling-four-versions`
-- `cangjie-kierkegaard-fear-and-trembling-anxiety-of-choice`
-- `cangjie-kierkegaard-fear-and-trembling-pseudonym-distance`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：索伦·克尔凯郭尔《恐惧与战栗》（解析稿：索伦·克尔凯郭尔《恐惧与战栗》SY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
