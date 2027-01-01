@@ -9,7 +9,7 @@ tags: [wangyangming, practice, cangjie]
 related_skills: [cangjie-wang-yangming-chuanxilu-gewu-as-rectifying, cangjie-wang-yangming-chuanxilu-self-examination, cangjie-wang-yangming-chuanxilu-knowing-and-acting]
 ---
 
-# 事上磨：别等静下来再修
+# 事上磨炼：在事务中修养，并与静处体悟配合
 
 ## R — 原文 / 原著方法论资源
 
