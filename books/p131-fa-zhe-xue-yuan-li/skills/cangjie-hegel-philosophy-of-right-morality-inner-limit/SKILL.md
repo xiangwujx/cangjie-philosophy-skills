@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-morality-inner-limit
 description: |
   当有人以「我问心无愧」「我出发点是好的」为行为辩护时使用：良心边界检验——问这个善有无可公共检验的内容、若人人如此会怎样、受害者能否申诉；判据是「三问＋一条外部标准」。适用于干部作风、医患沟通、教育惩戒、志愿行动。不适用于须尊重个人信仰内部事务的场合（按尊重）。英文触发： conscience is not enough.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 3 第三环；2 理论革新
+source_chapter: Morality §§105–141, especially §§129–140
+provenance: hegel_textual_critique_plus_project_level_public_review
 tags: [hegel, conscience, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-hegel-philosophy-of-right-institution-as-carrier]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## A1 — 原著中的应用
 
-解析稿把「对康德道德哲学的批判性超越」判为理论革新之一，并点出「优美灵魂」与道德狂热的诊断（2）。
+§§129–140讨论善、良心及主观确信的限度；§140分析伪善以及主体把自身主观确信抬升为绝对标准的偏差。本卡将其迁移为“动机能否接受公共检验”的检查表。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## B — 边界
 
-制度也可能僵化：解析稿指其兼顾人格权不可侵犯；故本卡要求外部标准须可辩（2 范式意义）。
+公共标准也可能不正当或压制个人；外部检验必须允许受影响者提出理由、申诉和复核，不能以制度权威替代论证。
 
 ### 使用纪律
 
