@@ -3,7 +3,7 @@ name: cangjie-tanabe-philosophy-as-metanoetics-no-full-translation
 description: |
   当你引用一本没有可靠全译本的著作（外文原著、内部资料、未刊稿），需要写进材料又怕失真时使用：转引规矩——标转引来源、标卷次页码、不能核的一律转述并标注；判据是「三处标注＋一句核验范围」。适用于理论写作、调研报告、培训讲义、文献综述。不适用于须依一手档案作考据的史学研究（按考据）。英文触发： cite what you can verify.
 source_book: 田边元《作为忏悔道的哲学》
-source_chapter: 合规说明 二、三；基本原则 二
+source_chapter: 项目级原著访问与引文管理工具；非作者原著章节
 tags: [tanabe, citation, cangjie]
 related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confession, cangjie-tanabe-philosophy-as-metanoetics-repentance-not-rescue, cangjie-tanabe-philosophy-as-metanoetics-metanoetics-limits]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## R — 原文 / 原著方法论资源
 
-解析立规：本书无通行中文全译本，中文引文须标转引来源并注全集卷次页码（T9·页码），不能核到原文者一律转述并标【转述·推断】（合规说明 二）。
+日文原著及英文全译本均存在：1946年日文初版、1986年英文全译本和2016年修订英译版均已确认。当前未确认的是可直接取得并逐页核对的中文全译本。引用时须区分日文原著页码、英文译本页码、全集卷页码和二手转引；本卡是项目级引文管理工具，不是田边提出的方法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## A1 — 原著中的应用
 
-解析稿把转引规矩判为本书首要限制（合规说明 二）。
+本卡依据本项目实际访问范围和版本记录；“无通行中文全译本”在未完成中文版本检索前只能写作“本轮未确认可核中文全译本”。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明、基本原则 的转述。
+- 本卡是项目级引文管理工具；日文原著和英文全译本存在，不得表述为“本书没有全译本”。
 - 须三处标注。
 - 须一句核验范围。
 
