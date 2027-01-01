@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## B — 边界
 
-分层也可能过严：解析稿承认内在性为连续；故本卡只判证据（0）。
+连续不等于同一：约纳斯的生命论讨论生命内在性的连续展开；本卡只要求证据标注，不直接判定意识。
 
 ### 使用纪律
 
