@@ -10,7 +10,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 # 没有全译本时，话该怎么说
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
 日文原著及英文全译本均存在：1946年日文初版、1986年英文全译本和2016年修订英译版均已确认。当前未确认的是可直接取得并逐页核对的中文全译本。引用时须区分日文原著页码、英文译本页码、全集卷页码和二手转引；本卡是项目级引文管理工具，不是田边提出的方法。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 核不到原文，就别加引号。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
 本卡依据本项目实际访问范围和版本记录；“无通行中文全译本”在未完成中文版本检索前只能写作“本轮未确认可核中文全译本”。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-tanabe-philosophy-as-metanoetics-confession-not-confess
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：项目级工具；文本依据与二手材料范围见 SOURCE-ACCESS.md、PROJECT-TOOLS.md。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：田边元《作为忏悔道的哲学》（解析稿：田边元《作为忏悔道的哲学》SY.md）
+- **来源依据**：田边元《懺悔道としての哲学》；本轮直接核读范围及版本限制见 SOURCE-ACCESS.md。
 - **蒸馏日期**：2026-12-23。
