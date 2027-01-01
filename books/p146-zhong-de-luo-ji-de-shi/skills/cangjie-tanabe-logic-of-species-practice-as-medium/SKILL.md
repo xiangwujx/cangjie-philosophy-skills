@@ -8,7 +8,7 @@ tags: [tanabe, practice, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-logic-read-with-politics]
 ---
 
-# 媒介不在脑子里，在事上
+# 实践主体：个体与共同体的否定性媒介
 
 ## R — 原文 / 作者概念与论证资源
 
