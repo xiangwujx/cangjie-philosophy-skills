@@ -1,66 +1,46 @@
 ---
 name: cangjie-foucault-order-of-things-no-quotes-without-text
 description: |
-  当你写材料需要「权威说法」撑场面，手头只有别人的概述时使用：零引规则——把概述改写成转述并注明依据；判据是「零直接引用＋两处依据标注」。适用于理论写作、汇报引用、培训讲义、书评。不适用于须依原文逐字引用的法律文书（按原文）。英文触发： no text, no quotation marks.
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 金句核验；〇 材料限制
-tags: [foucault, citation, cangjie]
-related_skills: [cangjie-foucault-order-of-things-no-quotes-chain, cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-episteme-periods]
----
+  当手头只有目录、摘要或二手解析，却需要引用某部著作时使用：没有核对原文就不制作直接引文，改用有出处的转述并标明证据层级。适用于理论写作、汇报和讲义；不替代必须逐字引用原文的法律或学术规范。
+source_book: P153项目级研究工具（围绕《词与物》的来源审计）
+source_chapter: "项目级工具；不对应福柯原著章节"
+provenance: project-tool
+tags: [foucault-project, citation, evidence-boundary, cangjie]
+related_skills: [cangjie-foucault-order-of-things-no-quotes-chain, cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-version-gap]
 
-# 没有正文，就一条都不引
+# 没有核对正文，就不制作直接引文
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析立规：本次未获正文，金句条数为 0；库内两篇的措辞均系解析者转述，不得移作本书逐字引文（〇 金句核验）。
+本规则源于本项目对原文可得范围的管理：目录、摘要和解析稿可以支持结构判断或转述，不能支持未经核对的逐字引文。它是研究诚信规则，不是福柯提出的引文方法。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+引文必须有可核对的原文；没有原文，就明确转述。
 
-转述就写转述，别加引号。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把零金句判为合规决定（〇）。
+本项目未取得《词与物》连续法文正文，因此只记录可核验的目录、书目和有限法文摘录，不制造未核对的法文或中文直接引文。
 
 ## A2 — 触发场景
 
-把概述抄成「原书有言」。
+写作时只有他人概述，却想用引号把概述包装成作者原话。
 
 ## E — 可执行步骤
 
-1. 列出你要引的两处
-2. 查有无正文
-3. 无则改为转述
-4. 注明依据来自哪一篇解析
-5. 请人核对是否被误当引文
-6. 定稿
+1. 列出准备引用的语句。
+2. 确认是否取得与所引版本相符的原文。
+3. 逐字核对引文及其上下文。
+4. 未取得原文时，删除引号，改为转述。
+5. 标明转述所依据的文献及其性质。
+6. 将未核项目列为待核，不把它写成已证实事实。
 
-**预期产出**：两处、可核性、转述、依据、核对、定稿。
-
-**判停条件**：须依原文逐字引用的法律文书，按原文。
+**预期产出**：可核引文，或明确标注来源的转述与待核项。
 
 ## B — 边界
 
-零引会失气势：解析宁失气势；故本卡坚持（〇）。
+- “无正文不引”不等于不能研究；目录、摘要和研究文献仍可用于有限结论。
+- 引文准确也不保证解释正确，仍须检查上下文。
+- 本工具属于项目级研究规范，不归属福柯。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须零直接引用。
-- 须两处依据标注。
-
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-no-quotes-chain`
-- `cangjie-foucault-order-of-things-scope-statement`
-- `cangjie-foucault-order-of-things-episteme-periods`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
