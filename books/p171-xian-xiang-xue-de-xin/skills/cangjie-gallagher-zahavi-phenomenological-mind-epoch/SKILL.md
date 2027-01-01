@@ -1,66 +1,44 @@
 ---
 name: cangjie-gallagher-zahavi-phenomenological-mind-epoch
 description: |
-  当你的判断被既有成见带着走（一看到某类人就先有结论）时使用：悬置复核——暂时搁置既有预设，只描述眼前呈现的东西；判据是「一条搁置的预设＋一段纯描述」。适用于信访接待、事故调查、课堂观察、纠纷调解。不适用于须依既定标准判定的事项（按标准）。英文触发： bracket the presupposition.
-source_book: 肖恩·加拉格尔、丹·扎哈维《现象学的心灵》
-source_chapter: 方法论章（悬置）
-tags: [phenomenology, method, cangjie]
+  当研究者过早用脑机制、理论模型或常识判断替代经验描述时使用。依据作者对现象学起点的说明：暂缓相关因果和形而上学承诺，先考察经验如何呈现；这不是对一切知识作绝对悬置。
+source_book: Gallagher & Zahavi, The Phenomenological Mind
+source_chapter: "Third edition, Chapter 1, pp. 7–11; Chapter 2, Methodologies"
+source_edition: "Third edition, Routledge, 2021"
+provenance: project-synthesis
+application_type: project-level-transfer
+tags: [phenomenology, bracketing, non-dogmatism, description]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-intentionality, cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation]
----
+# 先把解释性预设放一放
 
-# 先把「本来就是这样」放一放
+## R — 原著依据
+第一章说明，现象学在研究经验时会暂缓“意识是否由某种脑过程产生”等因果和形而上学问题，先从经验本身开始；作者也强调现象学应尽可能保持批判性和非教条性。第三版序言进一步把本书的方法定位为开放、复数的跨学科方法，而非狭窄、正统且僵硬的现象学程序。
 
-## R — 原文 / 原著方法论资源
-
-解析以现象学方法为骨架：先搁置自然的既有预设，只作描述，再作判断（方法论章；双层描述）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-先把自己的成见放到一边。
+## I — 方法骨架
+暂缓会遮蔽经验的解释性预设，不是要求研究者清空全部背景知识。先描述现象，再判断哪些理论解释与经验结构相符。
 
 ## A1 — 原著中的应用
-
-解析稿把悬置判为现象学方法的起点（方法论章）。
+作者以视觉知觉为例：先描述主体如何看见汽车、经验如何带有意义和视角，再讨论脑过程和功能机制如何解释这些经验。现象学并不否认脑过程，只是不让因果解释提前替代经验描述。
 
 ## A2 — 触发场景
+研究者看到某类行为，立即用诊断、人格标签或既有模型解释，尚未弄清当事人实际经历了什么。
 
-一眼看去，就定了性质。
+## E — 项目级执行步骤
+1. 写下当前解释及其依据。
+2. 标出其中尚未验证的因果假设和价值判断。
+3. 暂时搁置这些解释，描述可观察情境与主体经验。
+4. 区分经验描述、行为事实和理论解释。
+5. 再检查原解释是否仍能说明经验结构。
+6. 保留无法由现有材料决定的部分。
 
-## E — 可执行步骤
-
-1. 写下你已有的预设
-2. 把它暂时搁置（写下来）
-3. 只描述眼前三处事实
-4. 标描述与预设的冲突
-5. 重新作判断
-6. 记录差异
-
-**预期产出**：预设、搁置、三事实、冲突、判断、差异。
-
-**判停条件**：须依既定标准判定的事项，按标准。
+**预期产出**：预设清单、经验描述、解释复核和未决问题。
 
 ## B — 边界
+- 本卡是对作者“先从经验开始”立场的项目化提炼，不等同于完整的胡塞尔式epoché技术说明。
+- 不要求悬置法律、医学、安全等必要判断标准。
+- 作者反对把现象学变成僵硬步骤；以上程序不是原著列出的固定规则。
+- 本轮官方预览没有提供方法论章全文，关于严格悬置技术的细节不作超范围归属。
 
-完全悬置不可能：解析标其为方法而非教条；故本卡只要求暂时（方法论章）。
-
-### 使用纪律
-
-- R 段为解析稿对 方法论章 的转述。
-- 须一条搁置的预设。
-- 须一段纯描述。
-
-## 相关 Skills
-
-- `cangjie-gallagher-zahavi-phenomenological-mind-first-person-method`
-- `cangjie-gallagher-zahavi-phenomenological-mind-intentionality`
-- `cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》（解析稿：肖恩·加拉格尔、丹·扎哈维《现象学的心灵》LY.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Gallagher & Zahavi, *The Phenomenological Mind*, 3rd ed. (2021), Chapter 1, pp. 7–11; Preface to the Third Edition, pp. xiv–xv.
+- Routledge official preview: https://api.pageplace.de/preview/DT0400.9781000202816_A39737698/preview-9781000202816_A39737698.pdf
