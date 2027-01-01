@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-relation-not-attribute
 description: |
   当争论「这东西到底有没有价值」僵住时使用：换问法——不问它固有啥，而问它对谁、在什么条件下、满足什么需要；价值是客体属性与主体尺度之间的关系质态；判据是「三问替换＋一句关系表述」。适用于项目评估、文物与景观评价、人才判断、产品定位。不适用于纯物理属性的测定（按测定）。英文触发： value is a relation, not an attribute.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 三 2.1 命题一；一 层1
+source_chapter: "第一篇第一章《价值的基础》第二节“作为关系范畴的主体与客体”；解析稿锚点：三2.1命题一"
 tags: [li-deshun, value, cangjie]
 related_skills: [cangjie-li-deshun-axiology-objective-not-subjective, cangjie-li-deshun-axiology-relational-thinking, cangjie-li-deshun-axiology-two-scales]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-objective-not-subjective, cangjie-li
 
 问「对谁有用、在什么条件下」，比问「有没有价值」好答。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「价值是关系范畴」列为第一核心命题，并把关系质态说列为对客观论与主观论的第三条路（三 2.1；2.2 理论革新）。
 
