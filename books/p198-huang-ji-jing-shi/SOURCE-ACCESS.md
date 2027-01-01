@@ -24,6 +24,7 @@
    - https://www.chinese-classics.org/book/shushu/xiang-shu/huangji-jingshi
    - 仅收观物内篇（观物篇五十一至六十二）与观物外篇上下的散文部分；元会运世表和律吕声音图未收录。
 4. **《皇极经世书传》及后世注释**
+   - 张行成《皇极经世索隐》卷上“月亥十二星”条：https://www.shidianguji.com/book/SK1574/chapter/1l9mfbfej6694。此处明确列出十二会、三十运、十二世、三十年及一元十二万九千六百年的换算，是Skill1精确单位映射的直接注释来源。
    - 《皇极经世书传》卷一：https://www.shidianguji.com/mid-page/7525573029520474162
    - 张行成《皇极经世索隐》相关说明：https://www.diancangwang.cn/xuanxuewushu/96789845562b/72b5af1e241c.html
    - 王植《皇极经世书解》四库本：https://www.shidianguji.com/book/SK1578/chapter/1kg1vs2pihyq2
