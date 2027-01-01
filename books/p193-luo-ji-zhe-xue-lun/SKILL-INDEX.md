@@ -1,23 +1,34 @@
-# 路德维希·维特根斯坦《逻辑哲学论》 · Skill 索引
+# 路德维希·维特根斯坦《逻辑哲学论》· Skill 索引
 
-- 源稿：`路德维希·维特根斯坦《逻辑哲学论》Y.md`
-- 卡片数：16
+- 原著：Ludwig Wittgenstein, *Logisch-philosophische Abhandlung*（1921）；书本版 *Tractatus Logico-Philosophicus*（1922）
+- 原文：德语；以1921年德文原刊数字文本为原始文本入口，并以1922年作者校订德英书本版对照
+- 卡片数：12（10项作者概念／论证资源＋2项项目级工具）
+- 来源审计：2027-01-01；原16张压缩重组，旧卡由中文解析稿锚点改为德文命题号
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 来源／何时用 |
 |---|---|---|---|
-| 1 | `cangjie-wittgenstein-tractatus-world-is-facts-not-things` | 世界是事实的总和，不是东西的清单 | 当一份家底台账只列要素（人、地、物、钱），却说不清这些要素之间实际怎么配、哪些搭配并未成立时使用：事实核——先列要素再列 |
-| 2 | `cangjie-wittgenstein-tractatus-picture-shared-form` | 能画出来，是因为共用一套形式 | 当你用模型、图纸、流程图表达现实，却说不清它凭什么能代表现实时使用：形式核——检查元素对应、关系配置、与实际是否相符三项 |
-| 3 | `cangjie-wittgenstein-tractatus-sense-before-truth` | 先能懂，才谈真假 | 当一场讨论把「不懂你说什么」和「你说的是假的」混在一起时使用：涵义核——先问这句话描绘了什么可成立情形，再问怎么验证；判 |
-| 4 | `cangjie-wittgenstein-tractatus-sinnlos-unsinnig` | 无涵义、无意义、虚假：三个词别混 | 当有人说「这句话没意义」却分不清是废话、越界还是假的时使用：三分核——按「废话式（无涵义）／越界式（无意义）／虚假」分开 |
-| 5 | `cangjie-wittgenstein-tractatus-logic-is-tautology` | 逻辑不报告世界，它显示形式 | 当有人用「这是逻辑必然」来当作事实依据，或把逻辑当一门关于世界的新科学时使用：重言核——查这条逻辑命题是否对事实无所断言 |
-| 6 | `cangjie-wittgenstein-tractatus-philosophy-as-clarification` | 哲学不添知识条目，只把话摆清 | 当一个议题被要求「出一套理论、成立一门学问」，而实际需要的是把混乱的提法澄清时使用：澄清核——查这次工作产出的是知识条目 |
-| 7 | `cangjie-wittgenstein-tractatus-say-show` | 说得出的与只能显示出来的 | 当一件事的道理无法被完整说出来，却能被示范、被呈现出来时使用：说显核——把要说的话与要显的东西分开；判据是「一张说法清单 |
-| 8 | `cangjie-wittgenstein-tractatus-say-show-limit` | 「不可说」不是「不用谈」 | 当有人拿「这个不可说」来终止伦理、价值或现实问题的讨论时使用：限度核——查这条界限是被用来划清表述还是封住话题；判据是「 |
-| 9 | `cangjie-wittgenstein-tractatus-ethics-not-fact` | 价值不在事实清单里，但不等于没有 | 当一份材料把「值得」「应当」硬塞进指标清单，或反过来认为价值只是空话时使用：层级核——分开经验发现、逻辑条件、价值判断三 |
-| 10 | `cangjie-wittgenstein-tractatus-ladder-proposition` | 梯子命题：读完要把它放下 | 当一个理论或模型被用成了「绝对真理」，谁也不敢越出它一步时使用：梯子核——查这套说法自身是否声明了限度；判据是「一处自限 |
-| 11 | `cangjie-wittgenstein-tractatus-two-readings` | 一本硬书，两派读法都成立 | 当一部经典被读成唯一正解、异读被斥为错读时使用：读法核——把主要读法并列，看各自依据哪段；判据是「两种读法各一条依据＋一 |
-| 12 | `cangjie-wittgenstein-tractatus-russell-voice-separate` | 导言是别人的声音，不是作者的话 | 当一本书附有他人序言、导言、评注，被当作作者观点引用时使用：声音核——查这段话是谁说的；判据是「一处作者标注＋一条引证区 |
-| 13 | `cangjie-wittgenstein-tractatus-proposition-number-anchor` | 按命题号定位，不按页码 | 当你引一部按编号组织的著作或文件，页码各版不同时使用：编号核——用编号定位，不标页码；判据是「三处编号引用＋一条不标页码 |
-| 14 | `cangjie-wittgenstein-tractatus-version-and-translation` | 两个英译，一个德文词能读出两样 | 当你引一部有多种译本的书，不同译本的关键词义不同，混在一起会误导时使用：译本核——标清用哪个译本、该词各译何如；判据是「 |
-| 15 | `cangjie-wittgenstein-tractatus-no-quote-without-text` | 引文自己译，就说自己译 | 当你用的中文译文是自己译的、或来自二手转引，却写成「某译本原文」时使用：译文核——标明自译或转引来源；判据是「一处自译标 |
-| 16 | `cangjie-wittgenstein-tractatus-same-token-different-function` | 同一个词，在不同位置干不同的活 | 当一个词（「是」「支持」「落实」）在同一份材料里承担几种逻辑作用，读者误当同一件事时使用：功能核——按位置区分其作用；判 |
+| 1 | `cangjie-wittgenstein-tractatus-world-is-facts-not-things` | 世界是事实的总和，不是东西的清单 | 作者论证，1—2；分析世界、事实、事态与对象的层次。 |
+| 2 | `cangjie-wittgenstein-tractatus-picture-shared-form` | 能画出来，是因为共用一套形式 | 作者论证，2.1—2.225；分析图像如何描绘可能事态及共同逻辑形式。 |
+| 3 | `cangjie-wittgenstein-tractatus-same-token-different-function` | 同一个词，在不同位置干不同的活 | 作者概念资源，3.32—3.325；区分记号与符号及其逻辑功能。 |
+| 4 | `cangjie-wittgenstein-tractatus-sense-before-truth` | 先能懂，才谈真假 | 作者论证，2.201—2.222、4.024；区分命题意义与真值。 |
+| 5 | `cangjie-wittgenstein-tractatus-sinnlos-unsinnig` | 无涵义、无意义、虚假：三个词别混 | 作者概念资源，4.461—4.466、6.54；区分sinnlos、unsinnig与假命题。 |
+| 6 | `cangjie-wittgenstein-tractatus-logic-is-tautology` | 逻辑不报告世界，它显示形式 | 作者论证，5.101、6.1—6.13；理解逻辑命题的重言式地位。 |
+| 7 | `cangjie-wittgenstein-tractatus-philosophy-as-clarification` | 哲学不添知识条目，只把话摆清 | 作者论证，4.003—4.112；理解哲学澄清活动及其边界。 |
+| 8 | `cangjie-wittgenstein-tractatus-say-show` | 说得出的与只能显示出来的 | 作者论证，4.12—4.1212、6.522；区分可说命题与显示的逻辑形式及边界。 |
+| 9 | `cangjie-wittgenstein-tractatus-ethics-not-fact` | 价值不在事实清单里，但不等于没有 | 作者论证，6.4—6.421；分析伦理价值与世界事实的关系。 |
+| 10 | `cangjie-wittgenstein-tractatus-ladder-proposition` | 梯子命题：读完要把它放下 | 作者命题与解释问题，6.54；研究全书的自我限定，不将其泛化为管理技巧。 |
+| 11 | `cangjie-wittgenstein-tractatus-edition-citation-control` | 固定版本、原词与命题号 | 项目级工具；控制1921/1922/1961文本层次、译词、命题号与自译标注。 |
+| 12 | `cangjie-wittgenstein-tractatus-interpretive-boundary` | 区分作者文本、接受史与后世解释 | 项目级工具；区分正文、Russell导言、维也纳学派接受和6.54解释争论。 |
+
+## 来源分层
+
+- 作者概念／论证资源：第1—10项。它们是原著命题的概念重建和方法资源，不意味着维特根斯坦亲自提出了这些现代执行流程。
+- 项目级工具：第11—12项。用于版本引用、文本归属和接受史管理，不归为作者方法。
+- 原著命题编号是主要定位锚点；讨论具体版本差异时仍须记录版次和页码。
+
+## 本轮合并与退役
+
+- 原“不可说不是不用谈”并入“说与显示”的边界说明。
+- 原“按命题号定位”“引文自己译”“两个英译对照”合并为版本、原词与引用控制。
+- 原“Russell导言分离”“两派读法并列”合并为作者文本、接受史与后世解释控制；不再预设所有读法同样成立。
+- 原16张压缩为12张；删除重复或通用卡，不按数量保留。
