@@ -3,7 +3,7 @@ name: cangjie-taylor-sources-of-the-self-dialogical-self
 description: |
   当你把自我成长理解为「独自想清楚」而回避与人对话时使用：对话检验——列出三个能真正反驳你的对话者，各约一次；判据是「三位对话者＋一次被改变的看法」。适用于干部成长、学术写作、家庭教育、心理咨询对谈。不适用于须独立完成的保密判断（按保密）。英文触发： the self is dialogical.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 立论七；第五部分 黑格尔章
+source_chapter: 第二章 The Self in Moral Space, pp.35–39（学术研究引用；原著正文待直接核验）
 tags: [taylor, dialogue, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-taylor-sources-of-the-self-identity-as-orientation, cangjie-taylor-sources-of-the-self-recognition-struggle]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-自我是对话性的：一个人只能在与他者的对话中成为自我，独白式的自我认同概念在概念上不成立（2 立论七；第五部分 黑格尔章）。
+自我定义依赖“对话关系之网”（webs of interlocution）：形成自我定义的早期交谈者、维持自我理解的当下交谈者，以及共同语言和所属共同体，都会参与构成身份。此论点的学术引文定位于本书第二章pp.35–39，尤其p.36；本轮尚未取得该章合法原文直接核对，故此处仍标为待核。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 
 ## A1 — 原著中的应用
 
-解析稿把对话性列为七条立论之一，并把黑格尔的承认与和解标为接续资源（2 立论七）。
+二手学术研究将“webs of interlocution”明确定位于1989年本书第二章p.36。需区分本书的身份关系性论述与1992年《The Politics of Recognition》的政治承认理论；二者相关，但不能互相替代。
 
 ## A2 — 触发场景
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-expressivism-voice, cangjie-
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）；第二章pp.35–39的原著定位目前由学术二手文献引证，尚待合法原文直接核验
 - **蒸馏日期**：2026-12-23。
