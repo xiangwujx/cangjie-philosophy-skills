@@ -1,66 +1,46 @@
 ---
 name: cangjie-foucault-order-of-things-three-audit-reading
 description: |
-  当你读一本理论书觉得「很有名但抓不住」，读后无法使用其方法时使用：三查法——概念界定、论证结构、方法边界各一栏；判据是「三栏记录＋一次试用」。适用于理论学习、课题设计、培训备课、方法引进。不适用于须快速查阅的操作手册（按手册）。英文触发： concept, structure, boundary.
-source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 类型判定；〇 锚点制度
-tags: [foucault, reading, cangjie]
-related_skills: [cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-discourse-units, cangjie-foucault-order-of-things-unfamiliar-in-the-familiar]
----
+  当阅读理论著作时概念很多、论证关系不清、无法判断方法适用范围时使用：分别整理核心概念、论证结构和使用边界。适用于理论阅读与方法迁移；不把三栏表说成福柯原著程序。
+source_book: P153项目级研究工具（理论阅读与方法验收）
+source_chapter: "项目级工具；不对应福柯原著章节"
+provenance: project-tool
+tags: [foucault-project, reading, audit, cangjie]
+related_skills: [cangjie-foucault-order-of-things-scope-statement, cangjie-foucault-order-of-things-episteme-periods, cangjie-foucault-order-of-things-mathesis-taxinomia]
 
-# 读理论书：概念、结构、边界三查
+# 理论阅读：概念、论证、边界三查
 
-## R — 原文 / 原著方法论资源
+## R — 项目级工具依据
 
-解析明示写法：不以义理阐发为主，而以「概念界定—论证结构—方法边界」三重审计为主（〇 类型判定）。
+本工具把理论阅读分为概念、论证和边界三项检查，是本项目的阅读与验收流程。它不是《词与物》的原著方法，也不应因应用于福柯著作而署名为福柯。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+分别弄清概念说什么、论证如何推进、结论不能越过哪里。
 
-读完了要能用，才算读到。
+## A1 — 项目应用示例
 
-## A1 — 原著中的应用
-
-解析稿把三重审计判为其解析方式（〇）。
+阅读“知识型”时，先界定概念，再梳理它如何组织本书分期，最后说明不能把它简化为时代精神。
 
 ## A2 — 触发场景
 
-读完只记住书名与几个术语。
+读完理论著作，只记住若干术语，无法说明概念之间的关系或适用边界。
 
 ## E — 可执行步骤
 
-1. 取一本理论书
-2. 左栏：五个概念的定义（一句各）
-3. 中栏：论证四步
-4. 右栏：三条边界
-5. 写一条可试用的做法
-6. 试用一次并记录
+1. 选定一章或一个核心论题。
+2. 列出关键概念并给出有依据的定义。
+3. 按顺序写出论证的主要环节。
+4. 标出作者使用的材料和推理方式。
+5. 写明适用范围、反例和不能推出的结论。
+6. 用一个新案例试用，并记录迁移是否成立。
 
-**预期产出**：书、五定义、四步、三边界、做法、试用。
-
-**判停条件**：须快速查阅的操作手册，按手册。
+**预期产出**：概念表、论证链、材料依据、边界清单、试用记录。
 
 ## B — 边界
 
-三查耗时：解析以LY处理方式如此；故本卡要求只做一本（〇）。
+- 三查法是项目级阅读流程，不是福柯原著提出的程序。
+- 不能用简化表格替代对原文论证的阅读。
+- 试用失败时应检查概念理解和场景差异，不应强行迁移。
 
-### 使用纪律
-
-- R 段为解析稿对 〇 的转述。
-- 须三栏记录。
-- 须一次试用。
-
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-scope-statement`
-- `cangjie-foucault-order-of-things-discourse-units`
-- `cangjie-foucault-order-of-things-unfamiliar-in-the-familiar`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
