@@ -7,14 +7,14 @@
 |---|---|---|---|
 | 1 | `cangjie-taylor-sources-of-the-self-inescapable-framework` | 没有人能站在框架之外看世界 | 当有人（或你自己）宣称「我不带任何价值判断，只看事实」时使用：框架检验——请他指认自己在用的高低、好坏、轻重之分，并说明 |
 | 2 | `cangjie-taylor-sources-of-the-self-strong-evaluation-map` | 把「好坏轻重」的用词列成一张表 | 当你或团队对一件事反复争论却无法推进，怀疑彼此的价值坐标不同时使用：做词汇表——各自列出常用的高低、荣耻、义利、值得与不 |
-| 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当一个人（或一个单位）陷入身份困惑、说不出自己是谁时使用：定向诊断——问「你在朝什么好、离开什么坏」，答不出即定向丧失； |
+| 3 | `cangjie-taylor-sources-of-the-self-identity-as-orientation` | 「我是谁」其实是「我朝哪儿走」 | 当个人或组织需要澄清身份定位、价值承诺和决策依据时使用：梳理核心承诺、价值视野及其与具体判断的联系。 |
 | 4 | `cangjie-taylor-sources-of-the-self-three-sources-genealogy` | 今天的自我，是三股源流叠出来的 | 当你解释一个现代观念（如「做自己」「平凡生活的价值」「跟着感觉走」）却只给一种来源时使用：三源归位——内在性转向、日常生 |
 | 5 | `cangjie-taylor-sources-of-the-self-inwardness-lineage` | 「往心里找答案」是条有来历的路 | 当有人把「听从内心」「扪心自问」当作不言自明的做法时使用：查这条路的来历——奥古斯丁的内转、笛卡尔的退后式理性、洛克的个 |
 | 6 | `cangjie-taylor-sources-of-the-self-ordinary-life-affirmation` | 把日子过好，本身就是正经事 | 当你（或他人）习惯性地把「有意义」只归于大事、英雄、非凡成就，而瞧不起日常劳作与家庭生活时使用：日常肯定检验——为一件普 |
 | 7 | `cangjie-taylor-sources-of-the-self-expressivism-voice` | 表达不是装饰，是人成为人的方式 | 当你把「表达」（写作、说话、手艺、创作）当成可有可无的附加项时使用：表达检验——为一个被压住的表达找出口，观察表达后本人 |
 | 8 | `cangjie-taylor-sources-of-the-self-disenchantment-loss` | 意义变薄，不是信息太少，是根断了 | 当一个组织或一个人「什么都有、就是没劲」时使用：根源诊断——查它原先靠什么背景支撑意义（信念、传统、共同体、土地），现在 |
-| 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把自我成长理解为「独自想清楚」而回避与人对话时使用：对话检验——列出三个能真正反驳你的对话者，各约一次；判据是「三位 |
-| 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你面试、述职、做自我陈述时说不清自己的经历有何连贯性时使用：叙事检验——把经历写成「从……到……」的一段，含一次转折与 |
+| 9 | `cangjie-taylor-sources-of-the-self-dialogical-self` | 一个人对着自己说，成不了自己 | 当你把身份理解为完全由个人独立生成时使用：识别形成自我定义的早期交谈者、当前对话对象及相关文本传统。 |
+| 10 | `cangjie-taylor-sources-of-the-self-narrative-identity` | 说不成一段话，就说不出自己是谁 | 当你只罗列经历却无法说明过去如何塑造现在及未来方向时使用：梳理过去—现在—未来的身份叙事与价值判断。 |
 | 11 | `cangjie-taylor-sources-of-the-self-recognition-struggle` | 被承认，是一场要打的仗（来源隔离） | **暂停作为P128 Skill调用。** 该框架主要来自Taylor 1992年独立论文《The Politics of Recognition》，待迁移到独立来源项目。 |
 | 12 | `cangjie-taylor-sources-of-the-self-diagnose-not-restore` | 诊断现代性，不等于要回到过去 | 当有人（或你自己）把对现代问题的批评变成「还是从前好」时使用：双栏法——左栏写现代失去什么，右栏写现代得到什么，再问「能 |
 
@@ -23,7 +23,7 @@
 
 - 1989年Harvard University Press原版书目与五部分目录已核对。
 - Perlego授权电子书第一章公开预览已读取；另确认Google Play Books、Kobo、VitalSource有授权英文电子版可购买/订阅（电子版发行记录为1992年，不能误标为1989年初版扫描）；1989年英文纸本在日本大学图书馆有藏，详见SOURCE-ACCESS.md。
-- 12张Skill目前只完成来源初审，尚未逐章核验；特别需要核对dialogical self、narrative identity、recognition struggle是否混入后期作品或其他作者理论。
+- 12张卡中，recognition-struggle已隔离，暂停作为P128 Skill调用；dialogical-self、identity-as-orientation、narrative-identity已根据学术页码引证修正来源定位和方法边界，但仍待1989年原著第二章直接核验。其余卡片继续按风险分层审计。
 - 当前状态：**部分核验、未结案**。尚未取得可由本项目直接读取的授权全文或合法章节扫描件；取得合法可读取的其余章节正文后继续；不转入P129。
 - 原文访问：[SOURCE-ACCESS.md](SOURCE-ACCESS.md)
 - 部分来源审计：[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)
@@ -55,10 +55,10 @@
 本轮已读取12张Skill正文。卡片执行结构基本齐备，但其来源锚点主要为解析稿内部编号（`F1–F8`、`立论一至七`、`学术坐标`），并非1989年原著章节/页码。故“解析稿来源已确认”与“原著来源已核验”必须分开。
 
 优先风险：
-- **recognition-struggle：很高风险。** 可能把Taylor 1992年“The Politics of Recognition”的承认政治论证倒灌到1989年《自我的根源》。须隔离，不可继续作为1989年原著Skill的已确认来源。
-- **dialogical-self：高风险。** “只能在与他者的对话中成为自我”的强命题需原文核验，当前引用的“立论七/黑格尔章”只是解析稿锚点。
+- **recognition-struggle：已隔离。** 核心框架主要来自Taylor 1992年“The Politics of Recognition”，暂停作为P128 Skill调用，待迁移到独立来源项目。
+- **dialogical-self：中等风险。** 学术研究将“webs of interlocution”定位于1989年第二章pp.35–39；已修正原著位置和方法步骤，仍待合法原文直接核验。
 - **disenchantment-loss：高风险。** 四根支撑清单及其修复流程属于项目级工具；当前因果表述需要原文核验。
-- **narrative-identity：中高风险。** 需区分Taylor的道德空间定向/叙事维度与MacIntyre的叙事统一理论。
+- **identity-as-orientation / narrative-identity：中等风险。** 学术研究分别将身份定向定位于pp.27–30、时间性叙事定位于约pp.47–51；方法边界已修订，仍待合法原文直接核验。
 
 其余Skill也需将作者论点、解析稿综合、项目级执行步骤分层。完整分项见[12项Skill来源归属审计](audits/12-skill-source-attribution-audit.md)。在取得足够原文前，不擅自重写卡片，也不将它们整体标为核验通过。
 - 跨文本书目补证：Taylor的《The Politics of Recognition》作为独立文本于1992年由Princeton University Press出版，1994年收入扩展版 *Multiculturalism*；它与1989年《Sources of the Self》是不同作品。`recognition-struggle`当前把承认政治的系统论述归入1989年原著，存在跨文本混入风险。该结论只要求分开核验，不预断1989年原著完全没有承认/主体间性内容。书目见审计文件第七节。
