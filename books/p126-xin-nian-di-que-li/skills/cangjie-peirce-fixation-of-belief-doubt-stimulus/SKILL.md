@@ -1,7 +1,7 @@
 ---
 name: cangjie-peirce-fixation-of-belief-doubt-stimulus
 description: |
-  当一次调研、讨论或学习其实没人真困惑，只是走过场时使用：查怀疑——参与者能否说出一个「我现在答不上来」的具体问题；说不出则先造怀疑（给反例、给数据、给现场）；判据是「一个真问题＋一次被激起的困惑」。适用于调研设计、培训开场、读书会、改革动员。不适用于须按程序完成的例行会议（按程序）。英文触发： no real doubt, no real inquiry.
+  当一次调研、讨论或学习没有真实问题、只是走过场时使用：检查参与者是否能说出一个具体的未知或矛盾；若没有，可提供真实反例、数据或现场材料，帮助形成真实而活的怀疑，不制造虚假困惑。适用于调研设计、培训开场、读书会与改革讨论。英文触发： no real doubt, no real inquiry.
 source_book: 查尔斯·桑德斯·皮尔士《信念的确立》
 source_chapter: 初刊 §IV；CP 5.374（辅助定位）
 tags: [peirce, inquiry, cangjie]
