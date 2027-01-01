@@ -4,6 +4,7 @@ description: |
   当技术工作越做越细，却说不清「我们到底在养护什么」时使用：生命核——先把「活着」这件事说清，再定方法；判据是「一句关于活着的界说＋一条据此的方法调整」。适用于农业、医疗、教育、生态治理、乡村建设。不适用于须依技术规程执行的事项（按规程）。英文触发： philosophical biology first.
 source_book: 赫尔穆特·普列斯纳《有机体和人的阶段》
 source_chapter: 类型判定；第一章（Ziel und Gegenstand）
+provenance: project-tool
 tags: [plessner, method, cangjie]
 related_skills: [cangjie-plessner-levels-of-the-organic-and-man-stage-not-ladder, cangjie-plessner-levels-of-the-organic-and-man-boundary-not-skin, cangjie-plessner-levels-of-the-organic-and-man-three-anthropological-laws]
 ---
