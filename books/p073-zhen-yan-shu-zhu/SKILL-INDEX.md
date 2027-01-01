@@ -7,7 +7,7 @@
 | # | Skill | 核心方法 | 原著锚点 |
 |---|---|---|---|
 | 1 | cangjie-ockham-sentences-real-vs-mental-distinction | 区分现实构成、理智分别理解与现实可分离性 | Ordinatio I, d.2, q.3; d.46, q.1; Reportatio IV, q.13 |
-| 2 | cangjie-ockham-sentences-universal-concept | 区分共相的述谓功能、心灵概念与外在实体承诺 | Ordinatio I, d.2, qq.4–8 |
+| 2 | cangjie-ockham-sentences-universal-concept | 区分共相的述谓功能、心灵概念与外在实体承诺 | Ordinatio I, d.2, qq.4–8；d.4, qq.1–2（涵摄类型、抽象/具体词与命题真值） |
 | 3 | cangjie-ockham-sentences-intuitive-abstract-cognition | 检查直觉/抽象认识、感知错觉、认知中介及个别指向的因果条件 | Ordinatio I, Prol. q.1; d.3, qq.5–8; d.27, q.3; Reportatio II, q.6, qq.12–14, qq.16–17; Reportatio III, qq.2–3; Reportatio IV, qq.2, 14 |
 | 4 | cangjie-ockham-sentences-theology-and-science | 区分自然可知、超自然可知、明证知识、科学、未来偶然与神的确定知识 | Ordinatio I, Prol. qq.1–7; d.38, q. unica; d.39, q.3; d.40, q. unica |
 | 5 | cangjie-ockham-sentences-priority-relations | 区分时间、位置、因果/生产、自然、完善性与逻辑先后，并检验即时原因 | Ordinatio I, d.9, q.3; d.42, q. unica; d.45, q. unica; Reportatio II, q.4（自然/自由行动、全部原因与因果模态）, qq.5, q.10–11（q.11天使时间度量）, q.16, q.19; Reportatio III, qq.2, q.7; Reportatio IV, qq.1, 7, 12 |
