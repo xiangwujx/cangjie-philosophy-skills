@@ -6,7 +6,7 @@ source_book: 邵雍《皇极经世》
 provenance: project-tool
 source_chapter: 全书版本、卷次、篇次与后世注释
 tags: [shaoyong, citation, cangjie]
-related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-anchor-by-system-name, cangjie-shaoyong-huangji-jingshi-system-premise-unprovable]
+related_skills: [cangjie-shaoyong-huangji-jingshi-arith-versus-history, cangjie-shaoyong-huangji-jingshi-two-readings-of-text, cangjie-shaoyong-huangji-jingshi-mixed-radix-time]
 ---
 
 # 我算的，标我算的
