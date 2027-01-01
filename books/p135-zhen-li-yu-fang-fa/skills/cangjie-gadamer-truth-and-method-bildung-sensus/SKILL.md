@@ -3,7 +3,7 @@ name: cangjie-gadamer-truth-and-method-bildung-sensus
 description: |
   当你要挑选能「拿得住场面、判得准分寸」的人，却发现考试分数看不出这种能力时使用：教化验人——看其是否经过广泛接触（书本、人事、异地）、是否有共通感（能站在众人位置判断）；判据是「两条证据＋一次实景考察」。适用于干部选任、师徒选徒、编辑选稿、教育评价。不适用于须依资格条件审查的招录程序（按资格）。英文触发： judgement is cultivated.
 source_book: 汉斯-格奥尔格·伽达默尔《真理与方法》
-source_chapter: 一部 教化与共通感；合规说明 五
+source_chapter: 第一部：人文主义概念（教化、共通感、判断力、趣味）
 tags: [gadamer, bildung, cangjie]
 related_skills: [cangjie-gadamer-truth-and-method-game-as-truth, cangjie-gadamer-truth-and-method-application-is-understanding, cangjie-gadamer-truth-and-method-horizon-fusion]
 ---
