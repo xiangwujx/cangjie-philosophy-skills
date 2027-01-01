@@ -47,7 +47,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-zhu-biezi, cangjie-mou-zongsan
 
 ### 使用纪律
 
-- R 段为本项目此前分析对 0、7 的转述。
+- R段说明仓颉项目工具的归属与使用边界，非牟宗三原著方法；见AUDIT.md。
 - 须一段复述。
 - 须对方确认。
 
