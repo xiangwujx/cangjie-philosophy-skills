@@ -3,7 +3,8 @@ name: cangjie-feldman-epistemology-skepticism-as-one-objection
 description: |
   当一次讨论被「万一一切都是假的呢」「万一数据全错呢」这类无限怀疑卡死时使用：排序处理——先确立可用的常识基线，再把怀疑作为待评估的反对项逐条处理；判据是「一条基线＋一条反对的处置」。适用于调研设计、数据核验、风险评估、理论学习。不适用于须按最坏情形设防的安全与应急设计（按最坏情形）。英文触发： skepticism as one objection among many.
 source_book: 理查德·费尔德曼《知识论》
-source_chapter: 一 写作处境；合规说明
+source_chapter: Ch.1 The Standard View; Ch.6–7 Skepticism
+provenance: author_argumentative_framing_of_skepticism_as_a_challenge_to_the_standard_view
 tags: [feldman, method, cangjie]
 related_skills: [cangjie-feldman-epistemology-defeater-check, cangjie-feldman-epistemology-standard-view, cangjie-feldman-epistemology-textbook-not-neutral]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-feldman-epistemology-defeater-check, cangjie-feldman-ep
 
 ## R — 原文 / 原著方法论资源
 
-本书以「标准观点」组织：我们确实知道反思性常识告诉我们所知道的绝大多数事情；怀疑论只作为对该观点的若干反对之一（一 写作处境；合规说明）。
+第一章提出“标准观点”：我们确实知道反思性常识告诉我们所知道的大多数事情。第六、七章把怀疑论作为对这一立场的挑战来处理，而不是先把全面怀疑当作唯一出发点。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-feldman-epistemology-defeater-check, cangjie-feldman-ep
 
 ## A1 — 原著中的应用
 
-解析稿把「怀疑论降格为反对之一」判为本书的编排选择与理论选择（一 写作处境）。
+把标准观点作为起点、再逐项回应怀疑论，是Feldman的论证组织方式；本卡将其迁移为讨论排序工具。
 
 ## A2 — 触发场景
 
