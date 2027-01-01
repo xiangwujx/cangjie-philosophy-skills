@@ -54,9 +54,8 @@ Kim states that the book is argument-oriented and presents his own point of view
 
 ## 相关 Skills
 
-- `cangjie-kim-philosophy-of-mind-no-neutral-textbook`
 - `cangjie-kim-philosophy-of-mind-dilemma-craft`
-- `cangjie-kim-philosophy-of-mind-two-check-protocol`
+- `cangjie-kim-philosophy-of-mind-chapter-anchor-version`
 
 ## 审计信息
 
