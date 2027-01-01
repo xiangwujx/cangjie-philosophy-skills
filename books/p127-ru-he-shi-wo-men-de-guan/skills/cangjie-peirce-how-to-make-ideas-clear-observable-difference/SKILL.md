@@ -3,7 +3,7 @@ name: cangjie-peirce-how-to-make-ideas-clear-observable-difference
 description: |
   当两方为一个词争得不可开交，却说不清争的是什么时使用：把争论翻译成观察——列出双方在「遇到具体情形时各会怎么做」，若做法相同则争论是词面之争；判据是「两组做法＋一句判定」。适用于术语之争、路线之争、家庭争执、部门扯皮。不适用于纯价值立场之争（按价值）。英文触发： locate the observable difference.
 source_book: 查尔斯·桑德斯·皮尔士《如何使我们的观念清楚》
-source_chapter: 2 核心形态；前言 应用
+source_chapter: 初刊 §II；CP 5.400–5.402（辅助定位）
 tags: [peirce, dispute, cangjie]
 related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie-peirce-how-to-make-ideas-clear-word-misalignment, cangjie-peirce-how-to-make-ideas-clear-meaningless-vs-unknown]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 ## R — 原文 / 原著方法论资源
 
-概念的意义在于可观察的实践差别：若两个说法在任何可设想的情形下导致相同做法，则其差别不在事实上（2 核心形态；前言）。
+Peirce认为，观念的真实差异最终体现为可能的实践差异；习惯的身份取决于它在可能情境中如何引导行动，即使这些情境不常发生（初刊§II；CP 5.400–5.402）。因此“可观察”应理解为可设想、可说明的实践差异，不限于已经发生的行为。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-peirce-how-to-make-ideas-clear-pragmatic-maxim, cangjie
 
 做法一样，吵的就是同一个词。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
-解析稿把「概念的意义＝实践效果」判为本文核心，并指出此问法可用于组织沟通审计（前言 应用）。
+可能实践差异的论述见初刊§II；组织沟通对齐是项目级迁移。
 
 ## A2 — 触发场景
 
