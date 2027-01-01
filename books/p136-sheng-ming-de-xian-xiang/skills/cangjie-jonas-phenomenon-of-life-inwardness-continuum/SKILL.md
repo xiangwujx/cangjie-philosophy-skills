@@ -22,7 +22,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## A1 — 原著内容与项目迁移
 
-本项目此前分析「自由阶梯」「心灵被预先勾画」判为可重建的核心论证环节（项目级综合判断）。
+本卡以“内在性连续谱”综合多篇论述；具体五级表是项目分析工具，不是作者明列的分类。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-concern-and-value, cangjie-jon
 
 ## B — 边界
 
-连续不等于同一：本项目此前分析说明类比在哪一步断裂；故本卡须写缺失项（项目级迁移边界）。
+内在性连续不意味着不同生命形式具有相同能力；比较时须标明结构差异与证据缺口。
 
 ### 使用纪律
 
