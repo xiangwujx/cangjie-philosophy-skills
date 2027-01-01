@@ -11,7 +11,7 @@ related_skills: [cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy, cangjie-m
 
 # 一本还是二本：源头有几个
 
-## R — 原文 / 原著方法论资源
+## R — 原文依据与项目抽象
 
 本书讨论心性为一、道德本心与超越之理的关系，以及伊川朱子将理与后天之心对列的结构。本卡用“一本/二本”概括本体根据是否内在统一，是项目级抽象，不是可脱离语境使用的普遍计数法。
 
