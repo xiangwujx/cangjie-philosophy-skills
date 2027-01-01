@@ -42,3 +42,6 @@
 
 
 - **第二章补充审计：**dialogical-self已补入pp.35–36的学术引文定位，并明确Taylor提供的是身份的语言/关系构成论，不是完整的经验性社会化机制；narrative-identity补入p.47时间性论点，并明确不与MacIntyre的叙事统一理论混同。详见SOURCE-ACCESS.md第21节及审计文件第十五节。
+
+
+- **第一章/第二章边界纠正：**inescapable-framework现标为Part I第1–2章。第一章授权预览支持背景图景与强评价；“完全不可脱离框架”的强论证定位在第二章pp.31–32，目前有学术引文支持，原著段落尚未直接核验。详见SOURCE-ACCESS.md第22节。
