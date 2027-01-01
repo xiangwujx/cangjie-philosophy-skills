@@ -382,3 +382,15 @@ Charles Taylor, “Précis of *Sources of the Self*,” *Philosophy and Phenomen
 - 因此，inescapable-framework应标记Part I第1–2章为来源范围：第一章部分文本直接可读，第二章强论证目前仅有学术二手页码引证，未直接取得原著正文。
 
 这项修正避免把章节标题“Inescapable Frameworks”误当作全书所有相关论证都发生在第一章。
+
+
+## 23. Google Books 1989年版记录与可见范围（2027-01-01）
+
+Google Books可访问1989年Harvard University Press版本的书目记录与部分页面摘要：
+<https://books.google.com/books/about/Sources_of_the_Self.html?id=XPXWAAAAMAAJ>
+
+该页面确认书名、作者、HUP 1989年出版信息、ISBN 9780674824256，并显示第一至第三章开头目录。页面标注Snippet view，当前可见范围主要是书目介绍、部分目录及主题词；没有提供可连续读取的第二至第五部分正文，也不能据此称取得了原著电子全文。
+
+另一个Google Books记录对应1992年Cambridge University Press版，目录显示第三部分《The Affirmation of Ordinary Life》始于p.209、第四部分《The Voice of Nature》始于p.305、第20章《Nature as Source》始于p.355、第21章《The Expressivist Turn》始于p.368。此版可用于辅助确认章节与页码，不得与1989年HUP版本混称。
+
+本轮未将来源不明的整本扫描网页纳入原文证据；只使用Google Books书目/片段信息及可访问的开放学术研究。
