@@ -43,7 +43,7 @@ related_skills: [cangjie-jonas-phenomenon-of-life-image-and-theory, cangjie-jona
 
 ## B — 边界
 
-用途论易滑向功利：解析稿兼采思想史谱系；故本卡要求写局限（第八篇）。
+用途论易滑向功利：约纳斯同时维护理论活动自身的价值，并批判现代知识的工具化；本卡要求写明局限。
 
 ### 使用纪律
 
