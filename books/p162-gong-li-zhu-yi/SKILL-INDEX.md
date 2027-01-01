@@ -1,20 +1,43 @@
-# 约翰·斯图亚特·密尔《功利主义》 · Skill 索引
+# 约翰·斯图亚特·密尔《功利主义》· Skill 索引
 
-- 源稿：`约翰·斯图亚特·密尔《功利主义》Y.md`
-- 卡片数：13
+- 原著：*Utilitarianism*
+- 作者：John Stuart Mill
+- 本轮底本：1879年伦敦Longmans, Green, and Co.第七版
+- 数字文本：Project Gutenberg #11224，完整英文文本
+- 全书结构：五章
+- 卡片数：10（8项作者方法资源＋2项项目级工具）
 
-| # | Skill | 名称 | 何时用 |
+## 作者方法资源（8项）
+
+| # | Skill | 名称 | 原著锚点 |
 |---|---|---|---|
-| 1 | `cangjie-mill-utilitarianism-quality-of-pleasure` | 快乐还分高低，不只算多少 | 当一项投入产出计算只看数量（多少人次、多少户、多少件），导致低质服务与高质服务同分时使用：质的分层——在量之外加一列「质 |
-| 2 | `cangjie-mill-utilitarianism-competent-judge` | 谁有资格判定「哪个更好」 | 当你需要在一个专业领域评定优劣，而参与者只有一方发言时使用：评者资格核——查评者是否两种体验都经历过、是否有资格判定；判 |
-| 3 | `cangjie-mill-utilitarianism-higher-pleasure` | 宁做不满足的苏格拉底 | 当有人主张「大家满意就行」，用低标准换取高满意度时使用：高低分辨——查这个满意是否建立在能力被压低之上；判据是「一处能力 |
-| 4 | `cangjie-mill-utilitarianism-greatest-happiness` | 最大幸福：不是自己最多，是总数最多 | 当一项决策被质疑「照顾了多数，牺牲了少数」，需要把标准说清时使用：总量与分配双说——先说明按总量判断，再说明对少数的保护 |
-| 5 | `cangjie-mill-utilitarianism-justice-as-part` | 正义不是功利的对手，是它最神圣的一块 | 当有人把「讲效率」与「讲公平」对立起来、只能二选一时使用：缝合核查——把公平要求还原为它保护的长期功利，并说明为何它近乎 |
-| 6 | `cangjie-mill-utilitarianism-sanction-internal` | 外在的罚有用，内在的良心更管用 | 当一项制度只靠考核奖惩维系，一旦无人监督就失效时使用：制裁两栏——外在制裁（奖惩、舆论）与内在制裁（良心、自我尊重）分别 |
-| 7 | `cangjie-mill-utilitarianism-motive-irrelevant` | 评行为看结果，评人看品格 | 当一次争论把「他动机不纯」与「事情做对了」混在一起，导致有功不赏、有错不罚时使用：两轴分开——行为按结果评，品格另作一栏 |
-| 8 | `cangjie-mill-utilitarianism-rules-middle-level` | 别每次都重算，先用成熟的规则 | 当每个具体决定都要从头算一遍得失、效率极低且前后不一，或有人以「这次特殊」为由任意破例时使用：次级原理——把反复验证过的 |
-| 9 | `cangjie-mill-utilitarianism-objection-from-pig` | 回应「猪的哲学」这类指控 | 当你的立场被一个流行标签污名化（冷血、功利、算计），而你只会生气时使用：正面接招——把指控拆成三条具体主张，逐条给出回应 |
-| 10 | `cangjie-mill-utilitarianism-no-proof-but-test` | 第一原理不需要证明，需要检验 | 当有人追问你「凭什么这个原则是对的」，你无法给出更高依据而陷入循环时使用：适当性检验——不再要求演绎证明，改问它能否安顿 |
-| 11 | `cangjie-mill-utilitarianism-bentham-vs-mill` | 在家族内部做最重的手术 | 当你要修正一套自己所属的传统或体系，又怕被指背叛时使用：内部改良——先申明忠诚，再指出两处硬伤并动刀；判据是「两处硬伤＋ |
-| 12 | `cangjie-mill-utilitarianism-education-makes-possible` | 这代人不选，不等于不可能 | 当有人以「现在的人做不到」否定一项更高的可能时使用：可能性的经验论证——指出这种「做不到」是教育与环境造成的，而非人性上 |
-| 13 | `cangjie-mill-utilitarianism-quality-citation` | 引这本书，先说清是哪一版 | 当你引用一部有多版本、多译本的经典，却发现页码与措辞对不上时使用：版本核对——锁定版次、译者、章节；判据是「一条版本信息 |
+| 1 | `cangjie-mill-utilitarianism-quality-of-pleasure` | 快乐的质与量：胜任评者比较法 | 第二章 |
+| 2 | `cangjie-mill-utilitarianism-greatest-happiness` | 最大幸福原则：无偏地衡量所有相关者 | 第二章 |
+| 3 | `cangjie-mill-utilitarianism-motive-irrelevant` | 区分动机、意图与行为者品格 | 第二章及脚注B |
+| 4 | `cangjie-mill-utilitarianism-rules-middle-level` | 次级原则：以经验规则指导行动，并在冲突时回到第一原则 | 第二章 |
+| 5 | `cangjie-mill-utilitarianism-sanction-internal` | 道德制裁：外部约束、良心与社会感情 | 第三章 |
+| 6 | `cangjie-mill-utilitarianism-no-proof-but-test` | 终极目的的论证：证明边界与经验依据 | 第一、四章 |
+| 7 | `cangjie-mill-utilitarianism-virtue-as-part-of-happiness` | 德性成为幸福的组成部分：联想、欲望与习惯 | 第四章 |
+| 8 | `cangjie-mill-utilitarianism-justice-as-part` | 正义分析：从权利、应得与安全感追溯效用 | 第五章 |
+
+## 项目级工具（2项）
+
+| # | Skill | 名称 | 用途 |
+|---|---|---|---|
+| 9 | `cangjie-mill-utilitarianism-bentham-vs-mill` | 比较边沁与密尔：从原文差异而非标签出发 | 跨文本比较 |
+| 10 | `cangjie-mill-utilitarianism-quality-citation` | 《功利主义》版本与引文管理 | 版本管理 |
+
+## 使用纪律
+
+1. 第二章的快乐质差异必须连同胜任评者条件解释；不得把它转成专家身份等级。
+2. 最大幸福原则指向所有相关者的幸福，且须区分道德标准与行动动机。
+3. “动机无涉”不能误写为“意图无涉”；密尔在脚注B明确区分 motive 与 intention。
+4. 次级原则是经验形成的中间规则；密尔并未在本书中提出后世完整的规则功利主义体系。
+5. 第三章区分外部制裁与内部良心，并以社会感情解释功利道德的最终制裁。
+6. 第四章的可欲性论证须作为有争议的心理—经验论证重建，不得说成无争议的演绎证明。
+7. 德性可通过联想成为幸福的组成部分；意志可经习惯获得稳定性。
+8. 第五章须保留权利、应得、守信、公正、平等、惩罚感与安全利益之间的论证结构。
+9. 作者方法资源与项目级比较/版本工具必须分层标注。
+
+- 原著获取、版本与文本范围：SOURCE-ACCESS.md
+- 原著对照与来源归属审计：SOURCE-AUDIT.md
