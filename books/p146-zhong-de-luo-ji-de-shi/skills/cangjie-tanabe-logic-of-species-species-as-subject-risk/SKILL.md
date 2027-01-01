@@ -8,7 +8,7 @@ tags: [tanabe, critique, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-three-terms-not-taxonomy, cangjie-tanabe-logic-of-species-absolute-mediation, cangjie-tanabe-logic-of-species-form-seized-by-politics]
 ---
 
-# 最大的危险：把中项读成主体
+# 共同体主体化与个体主体性审查
 
 ## R — 来源依据与归属层级
 
