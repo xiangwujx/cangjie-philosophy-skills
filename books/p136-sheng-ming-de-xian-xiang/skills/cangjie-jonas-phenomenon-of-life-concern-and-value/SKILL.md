@@ -3,32 +3,32 @@ name: cangjie-jonas-phenomenon-of-life-concern-and-value
 description: |
   当有人主张「价值只是人主观赋予的、自然界本无意义」时使用：关切检验——指出凡自我维持者都已有「对它自己而言要紧」的结构，故价值不是事后添加；判据是「一处关切证据＋一句限定」。适用于生态伦理、医学伦理、AI 伦理、教育目的讨论。不适用于须依法律认定权利义务的场合（按法定）。英文触发： concern precedes valuation.
 source_book: 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》
-source_chapter: 1.2；2 概念 关切；结语 自然伦理
+source_chapter: 第三篇：Is God a Mathematician? The Meaning of Metabolism；结语：Nature and Ethics（跨篇概念综合）
 tags: [jonas, value, cangjie]
 related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas-phenomenon-of-life-inwardness-continuum, cangjie-jonas-phenomenon-of-life-nihilism-diagnosis]
 ---
 
 # 有关切，才有价值可言
 
-## R — 原文 / 原著方法论资源
+## R — 原著论述资源
 
-约纳斯要问：如果生命本身就是具有内在性与关切的存在方式，那么价值是否只能由主体「赋予」？其结语以自然伦理收束（1.2；结语）。
+约纳斯的生命哲学将有机体的自我维持、内在目的性和生命价值问题联系起来；将其概括为“关切”是本项目的解释性提炼，不能等同意识或主体自觉的价值判断。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
-## I — 方法论骨架
+## I — 方法论骨架（基于原著思想的项目提炼）
 
 会为自己打算的东西，就已经有「要紧」了。
 
-## A1 — 原著中的应用
+## A1 — 原著内容与项目迁移
 
-解析稿把「关切」列为须能举正反例的核心概念（0 第 2 层）。
+本项目此前分析「关切」列为须能举正反例的核心概念（项目级概念理解）。
 
 ## A2 — 触发场景
 
 「自然只是资源，谈价值是抒情」。
 
-## E — 可执行步骤
+## E — 项目级执行流程（仓颉操作化，非约纳斯原著步骤）
 
 1. 写下那个对象
 2. 找一处关切证据（趋利避害、修复、护幼）
@@ -43,11 +43,11 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## B — 边界
 
-防止拟人化：解析稿明示不得把「有关切」误读为「有意识」（0 第 1 层）。
+防止拟人化：本项目此前分析不得把「有关切」误读为「有意识」（项目级信息识别）。
 
 ### 使用纪律
 
-- R 段为解析稿对 1.2、0 的转述。
+- R段为原著相关论述的中文转述或项目归纳，非逐字引文；证据边界见AUDIT.md。
 - 须一处证据。
 - 须加限定。
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-jonas-phenomenon-of-life-needful-freedom, cangjie-jonas
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：按原著篇名与可核页码定位；项目级工具不冒充作者原著方法。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：汉斯·约纳斯《生命的现象：迈向一种哲学生物学》（解析稿：汉斯·约纳斯《生命的现象：迈向一种哲学生物学》.md）
+- **原著基准**：Hans Jonas, *The Phenomenon of Life: Toward a Philosophical Biology*（Harper & Row, 1966）；本轮可得文本与版本边界见AUDIT.md。
 - **蒸馏日期**：2026-12-23。
