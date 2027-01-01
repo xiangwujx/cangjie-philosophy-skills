@@ -47,7 +47,7 @@ related_skills: [cangjie-tanabe-logic-of-species-logic-read-with-politics, cangj
 
 ### 使用纪律
 
-- R 段为解析稿对 合规说明 的转述。
+- R段依据SOURCE-ACCESS.md所列初刊、全集、选集与数字转录版本信息；引用步骤属于项目级工具。
 - 须三处标注。
 - 须一句范围声明。
 
