@@ -1,66 +1,50 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-illocutionary-forces
 description: |
-  当你写一段话给人办，对方总误解你的意图（以为在建议、其实在要求）时使用：力量分类——先标这句话属于五种力量中的哪一种；判据是「一种力量标注＋一句改写」。适用于公文写作、指令下达、群众工作、谈判用语。不适用于须依法律效力层级判断文书性质的事项（按法定）。英文触发： which force is this?
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅺ—Ⅻ讲（五种力）
-tags: [austin, language, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-three-layers, cangjie-austin-how-to-do-things-with-words-perlocution-gap, cangjie-austin-how-to-do-things-with-words-explicit-formula]
----
+  当分析一句话在说出时实施了何种行为时使用：识别裁决、行使、承诺、行为表态和阐述等施事力量。判据是“语句内容＋施事力量＋语境”。适用于语用分析；不把五类当作穷尽且互斥的最终分类。
+source_book: J. L. Austin《如何以言行事》
+source_chapter: "讲演十二"
+provenance: author-concept
+tags: [austin, illocutionary-force, classification, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-three-layers, cangjie-austin-how-to-do-things-with-words-perlocution-gap, cangjie-austin-how-to-do-things-with-words-total-speech-situation]
 
-# 五种力量：判定、行使、承诺、表态、阐述
+# 施事力量：一句话在说出时实施了什么行为
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列施事行为的五种力：判定式 verdictives、行使式 exercitives、承诺式 commissives、表态式 behabitives、阐述式 expositives（第Ⅺ—Ⅻ讲）。
+Austin在讲演十二提出五类施事行为：verdictives（裁决类）、exercitives（行使/行权类）、commissives（承诺类）、behabitives（行为/态度表态类）、expositives（阐述类）。这是一种尝试性分类，类别之间可能重叠，不能当作穷尽且互斥的最终分类表。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+不只分析句子表达了什么内容，还要识别说话者借此实施了什么行为。
 
-先标清这一句是哪一种力。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把五种力判为核心立论第⑤条的后半（第Ⅺ—Ⅻ讲）。
+Austin用判决、任命、承诺、道歉、感谢、说明和论证等动词展示施事力量的差异，并讨论分类边界的困难。
 
 ## A2 — 触发场景
 
-明明是要求，写成「可以考虑」。
+分析者只翻译一句话的字面意思，却忽略它是在承诺、命令、判定、道歉还是解释。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 抄下那句被误解的话
-2. 判定属五种力之哪一种
-3. 查原句是否标错
-4. 改写为对应力的句式
-5. 请对方复述他要做什么
-6. 据复述再改
+1. 写出语句的字面内容。
+2. 记录说话者、听者和具体语境。
+3. 判断说话者在说出语句时实施的行为。
+4. 用五类施事力量作初步定位。
+5. 检查该行为是否同时跨越多个类别。
+6. 说明分类只是分析工具，不把类别当作自然界固定边界。
 
-**预期产出**：原话、归类、错标、改写、复述、再改。
-
-**判停条件**：须依法律效力层级判断文书性质的事项，按法定。
+**预期产出**：语句内容、语境、施事力量和分类边界。
 
 ## B — 边界
 
-五类并非穷尽：解析明标属分析尝试；故本卡要求标归类理由（第Ⅻ讲）。
+- 五类分类是Austin的尝试性方案，不能当作最终完整分类。
+- 同一施为动词在不同语境中可能具有不同力量。
+- 不能只凭动词词形判断施事力量。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第Ⅺ—Ⅻ讲 的转述。
-- 须一种力量标注。
-- 须一句改写。
+*How to Do Things with Words*, Lecture XII, “A Classification of Illocutionary Acts”。
 
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-three-layers`
-- `cangjie-austin-how-to-do-things-with-words-perlocution-gap`
-- `cangjie-austin-how-to-do-things-with-words-explicit-formula`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
