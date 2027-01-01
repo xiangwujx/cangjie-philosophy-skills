@@ -1,14 +1,14 @@
 ---
 name: cangjie-rickert-cultural-science-historical-individual
 description: |
-  当你需要为一件独一无二的事（一个村的历史、一次事故、一个人的一生）确立研究价值，别人却说「样本只有一个不算研究」时使用：个体论证——说明它在哪些方面不可重复、为何这些不可重复之处正值得研究；判据是「三处不可重复＋一句价值」。适用于个案研究、村史、传记、事故复盘。不适用于须依统计显著性判断的量化研究（按统计）。英文触发： a historical individual.
+  当你需要研究一个独特历史对象时使用：说明其个别结构如何与文化价值相关、为何具有历史意义；独一无二本身不自动构成研究价值。判据是“一处个别结构＋一条价值关联”。
 source_book: 海因里希·李凯尔特《文化科学和自然科学》
 source_chapter: 1926版：XII. Die quantitative Individualität；XIII. Die wertindifferente Individualität；XIV. Die Objektivität der Kulturgeschichte
 tags: [rickert, individual, cangjie]
 related_skills: [cangjie-rickert-cultural-science-generalizing-idiographic, cangjie-rickert-cultural-science-value-relevance, cangjie-rickert-cultural-science-objectivity-via-values]
 ---
 
-# 「历史个体」：一次就够独特的东西
+# 历史个体：独特性如何成为历史意义
 
 ## R — 原著论述资源
 
