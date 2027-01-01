@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-identity-as-orientation, can
 
 # 说不成一段话，就说不出自己是谁
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 定向总以叙事形式被把握：自我理解是在时间中被叙述出来的定向，而非一份静态清单（3 F3；2 立论二）。
 
