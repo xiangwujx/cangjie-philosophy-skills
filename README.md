@@ -219,7 +219,7 @@
 | 213 | 赫拉克利特、巴门尼德、德谟克利特《前苏格拉底残篇》 | 14 张 | `books/p191-qian-su-ge-la-di-can/` |
 | 214 | 路德维希·维特根斯坦《哲学研究》 | 16 张 | `books/p192-zhe-xue-yan-jiu/` |
 | 215 | 路德维希·维特根斯坦《逻辑哲学论》 | 16 张 | `books/p193-luo-ji-zhe-xue-lun/` |
-| 216 | 路德维希·费尔巴哈《基督教的本质》 | 16 张 | `books/p194-ji-du-jiao-de-ben-zhi/` |
+| 216 | 路德维希·费尔巴哈《基督教的本质》 | 3 张作者方法Skill（另有5项项目级研究工具） | `books/p194-ji-du-jiao-de-ben-zhi/` |
 | 217 | 迈克尔·桑德尔《公正：该如何做是好？》 | 17 张 | `books/p195-gong-zheng-gai-ru-he-zuo/` |
 | 218 | 迈克尔·桑德尔《自由主义与正义的局限》 | 19 张 | `books/p196-zi-you-zhu-yi-yu-zheng/` |
 | 219 | 迈克尔·达米特《形而上学的逻辑基础》 | 15 张 | `books/p197-xing-er-shang-xue-de-luo/` |
