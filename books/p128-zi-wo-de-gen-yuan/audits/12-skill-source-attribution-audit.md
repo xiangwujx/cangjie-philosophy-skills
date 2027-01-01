@@ -262,3 +262,16 @@ Perlego授权电子书公开预览本轮读取到第一章1.1及1.2开头部分�
 - disenchantment-loss：确认R段、A1和步骤均为项目综合工具；V1字段改为项目工具来源状态，避免残留“解析稿转述”标签。
 - diagnose-not-restore：双面盘点流程属于项目工具。A1理论背景改为Taylor本人1994年摘要所呈现的多条历史线索及现代性冲突，不再未经核实地归因于1989年序言中的特定表述。
 - recognition-struggle：继续隔离为1992年独立论文项目；V1字段改为跨文本来源纠正，不再保留P128解析稿来源标签。
+
+
+## 十八、R段来源标签与V1字段最终一致性（2027-01-01）
+
+本轮将仍可能误导调用者的笼统“解析稿转述（待原文核验）”进一步细化：
+- inescapable-framework：第一章授权预览与第二章二手引文的综合转述，未完整核验。
+- identity-as-orientation、dialogical-self、narrative-identity：明确为二手研究所引原著论点的中文转述，1989年原文尚未直接取得。
+- three-sources-genealogy、inwardness-lineage、ordinary-life-affirmation、expressivism-voice：明确标为Taylor本人1994年摘要的转述，不伪装成1989年逐章正文。
+- strong-evaluation-map：明确标为第一章授权预览所见论点的转述，核心定义直接支持，执行流程属项目应用。
+- disenchantment-loss、diagnose-not-restore：项目综合工具。
+- recognition-struggle：1992年独立论文来源隔离。
+
+以上调整只澄清证据来源和核验状态，不将二手页码引证或作者1994年摘要冒充1989年全书正文。
