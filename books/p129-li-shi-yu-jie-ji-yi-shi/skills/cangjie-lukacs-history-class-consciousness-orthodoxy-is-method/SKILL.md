@@ -62,5 +62,5 @@ related_skills: [cangjie-lukacs-history-class-consciousness-totality-method, can
 - **V1 来源定位**：依据《什么是正统马克思主义？》开篇；本卡步骤为项目操作化。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
+- **文本依据**：Rodney Livingstone英译本《历史与阶级意识》，CUNY Manifold在线章节“What is Orthodox Marxism?”；项目解析稿仅作辅助整理。
 - **蒸馏日期**：2026-12-23。
