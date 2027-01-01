@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-institution-as-carrier
 description: |
   当你有一个被认可的理念（服务、公平、敬业），但一离开会议就消失时使用：载体检查——列出承载它的三个具体制度（岗位、流程、例会、记录、奖惩），缺一个就补一个；判据是「三个载体＋一处新设」。适用于作风建设、企业文化、家风、公益项目落地。不适用于须依上级统一制度执行的场合（按统一）。英文触发： ideas need institutions.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 2 认知贡献；3 第四环
+source_chapter: Ethical Life §§142–157; Family §§158–181; Civil Society §§230–256; State §§257–260
+provenance: hegel_textual_institutional_account_plus_project_level_implementation
 tags: [hegel, institution, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-hegel-philosophy-of-right-morality-inner-limit, cangjie-hegel-philosophy-of-right-recognition-legal]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-h
 
 ## A1 — 原著中的应用
 
-解析稿把「制度作为伦理的载体」判为三项认知贡献之一（2）。
+§§142–157说明伦理生活的客观现实性，§157列出家庭、市民社会和国家；§§230–256及§§257–260进一步展示公共制度与国家形态。本卡的岗位、流程、记录和奖惩清单是项目级实施工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-ethical-life-three, cangjie-h
 
 ## B — 边界
 
-制度也会形式化：解析稿提示其需与自由相配；故本卡要求载体须能改变行为（1 定调）。
+制度载体可能僵化为形式主义；现代应用必须检查它是否实际扩大行动能力、权利保障与参与，而不是只增加流程。
 
 ### 使用纪律
 
