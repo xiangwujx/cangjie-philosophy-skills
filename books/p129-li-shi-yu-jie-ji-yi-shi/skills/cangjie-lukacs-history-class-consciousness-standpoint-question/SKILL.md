@@ -8,7 +8,7 @@ tags: [lukacs, standpoint, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-check, cangjie-lukacs-history-class-consciousness-ascribed-consciousness, cangjie-lukacs-history-class-consciousness-totality-method]
 ---
 
-# 同一个事实，站在谁的立场看是两回事
+# 阶级立场如何关联总体认识
 
 ## R — 原文 / 原著方法论资源
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-
 
 ## I — 方法论骨架
 
-不是谁撒谎，是站的地方不同。
+立场差异必须放回阶级关系、社会总体与历史实践中解释。
 
 ## A1 — 原著中的应用
 
