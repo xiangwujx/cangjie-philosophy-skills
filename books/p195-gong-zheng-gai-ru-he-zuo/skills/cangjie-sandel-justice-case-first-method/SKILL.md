@@ -3,18 +3,19 @@ name: cangjie-sandel-justice-case-first-method
 description: |
   当一上来就讲原则、听众听不进去，或原则讲完仍不知该怎么办时使用：案例核——先摆具体情形让人表态，再抽出背后的理由；判据是「一个具体案例＋一条由表态抽出的原则」。适用于宣讲、培训、党课、群众工作、伦理讨论。不适用于须依条文逐条解释的事项（按条文）。英文触发： case first, then principle.
 source_book: 迈克尔·桑德尔《公正：该如何做是好？》
-source_chapter: 一 阅读（第四层）；2.1
+provenance: author-method
+source_chapter: 第 1 章；作者官方课程第 1—24 讲
 tags: [sandel, method, cangjie]
-related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-trolley-and-shepherd, cangjie-sandel-justice-approaches-not-answers]
+related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice-utility-two-objections, cangjie-sandel-justice-market-moral-limits]
 ---
 
 # 先讲案子，再讲道理
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与论证资源
 
-解析述第四层与作者风格：能说明「苏格拉底式诘问法」与「案例先行」；本书以苏格拉底式对话法授课，千余人挤满罗马剧场式的教室（阅读·第四层；2.1）。
+桑德尔从具体困境邀请听众先作判断，再追问判断背后的原则，并用后续案例检验原则是否一致。作者官方课程从电车难题、救生艇案例开始，随后以市场、康德、罗尔斯、亚里士多德和忠诚义务等案例推进讨论。该方法是桑德尔的教学与公共哲学路径；案例的功能在于显化理由、制造反例和修正判断，不是以情绪冲击代替论证（第1章；哈佛官方课程第1—24讲）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为对原著章节及作者官方课程材料的中文转述，不是逐字引文；现代执行步骤属于项目操作化，不得反向归为作者原文。
 
 ## I — 方法论骨架
 
@@ -59,8 +60,8 @@ related_skills: [cangjie-sandel-justice-three-approaches, cangjie-sandel-justice
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2009年第一版目录、授权节选及作者官方课程讲次定位；R段为有限材料范围内的中文转述。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（解析稿：迈克尔·桑德尔《公正：该如何做是好？》LY.md）
+- **底本**：迈克尔·桑德尔《公正：该如何做是好？》（2009年第一版；出版社授权节选及作者官方课程材料）
 - **蒸馏日期**：2026-12-23。
