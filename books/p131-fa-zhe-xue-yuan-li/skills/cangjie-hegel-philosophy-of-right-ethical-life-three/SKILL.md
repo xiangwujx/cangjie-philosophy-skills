@@ -3,7 +3,8 @@ name: cangjie-hegel-philosophy-of-right-ethical-life-three
 description: |
   当你分析一个组织或社区的凝聚力从哪来时使用：三种黏合核对——情感型（家）、交换型（社会）、规则型（国家）；看三者各占多少、哪一层缺失；判据是「三层评估＋一处补强」。适用于社区治理、单位文化、合作社、村民自治。不适用于须依行政层级设置的机构改革（按编制）。英文触发： love, need, and rule.
 source_book: 格奥尔格·黑格尔《法哲学原理》
-source_chapter: 3 第四环；1 定调
+source_chapter: Ethical Life §§142–157; Family §§158–181; Civil Society §§182–256; State §§257–360
+provenance: hegel_textual_structure_plus_project_level_group_analysis
 tags: [hegel, sittlichkeit, cangjie]
 related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, cangjie-hegel-philosophy-of-right-civil-society-invention, cangjie-hegel-philosophy-of-right-institution-as-carrier]
 ---
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## A1 — 原著中的应用
 
-解析稿把家庭—市民社会—国家判为伦理生活的辩证链条，并注明其为具体自由的实现场（3 第四环）。
+§157明确区分家庭、市民社会和国家三个环节，并说明伦理理念如何在这些形态中展开。本卡把它们转成组织凝聚力的三层分析，是项目级类比，不是黑格尔列出的管理工具。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-philosophy-of-right-abstract-right-to-ethics, can
 
 ## B — 边界
 
-三层有高下预设：解析稿指出本书具国家优先倾向；故本卡只作黏合分析（1 范式意义）。
+三环节在黑格尔体系中并非价值中立的并列选项；本卡迁移到组织分析时，只比较情感、交换和规则的功能，不把国家优先的哲学排序直接转成组织治理的等级命令。
 
 ### 使用纪律
 
