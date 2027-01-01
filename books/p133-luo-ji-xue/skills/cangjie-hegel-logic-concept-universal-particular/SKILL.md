@@ -3,7 +3,8 @@ name: cangjie-hegel-logic-concept-universal-particular
 description: |
   当你的表述要么空泛（只讲普遍）要么琐碎（只讲个案）时使用：三层句法——一句里同时有普遍规定、特殊情形、个别事例；判据是「一句三层齐全」。适用于公文写作、教学讲解、汇报、学术摘要。不适用于须按固定格式填写的表格字段（按格式）。英文触发： universal, particular, singular.
 source_book: 格奥尔格·黑格尔《逻辑学》
-source_chapter: 合规说明 结构；1.1
+source_chapter: Science of Logic: Doctrine of the Concept; The Concept in General
+provenance: hegel_textual_concept_structure_plus_project_level_writing_template
 tags: [hegel, concept, cangjie]
 related_skills: [cangjie-hegel-logic-abstract-to-concrete, cangjie-hegel-logic-being-essence-concept, cangjie-hegel-logic-sublation-three]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-logic-abstract-to-concrete, cangjie-hegel-logic-b
 
 ## R — 原文 / 原著方法论资源
 
-概念以普遍、特殊、个别三环节为结构：概念不是抽象的共同点，而是能自我规定并包含个别性的具体普遍（合规说明 结构）。
+概念论把普遍性、特殊性和个别性作为概念自身的环节；具体普遍并非抽象共同点，而是在自身规定中包含特殊性与个别性。将三环节迁移为一句话写作模板，是项目级工具。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-logic-abstract-to-concrete, cangjie-hegel-logic-b
 
 ## A1 — 原著中的应用
 
-解析稿把概念论判为三段结构的收束环节（合规说明）。
+概念论从概念的一般规定展开到普遍、特殊、个别及其关系。本卡把这一逻辑结构迁移为写作表达，提醒读者同时交代一般规定、适用情形和具体个体；“个别”不能简单等同随手举出的例子。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-logic-abstract-to-concrete, cangjie-hegel-logic-b
 
 ## B — 边界
 
-三层句不等于堆砌：解析稿要求可理解的思维操作；故本卡要求一句话内完成（1.1）。
+普遍—特殊—个别不是机械的句法模板；在具体论证中，三者的关系须由对象内容决定，不能为凑齐三项而拼接空泛原则和无关案例。
 
 ### 使用纪律
 
