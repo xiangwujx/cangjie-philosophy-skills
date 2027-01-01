@@ -1,66 +1,42 @@
 ---
 name: cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech
 description: |
-  当一次讲话、宣讲、通知被当成「传达信息」，讲完没有任何变化时使用：表达施为核——查这次表达要引起什么、在哪个词上转向；判据是「一个要引起的变化＋一句转身的话」。适用于宣讲、群众动员、课堂讲授、团队沟通。不适用于须依公文格式行文的事项（按公文）。英文触发： speech as expression and act.
-source_book: 莫里斯·梅洛-庞蒂《知觉现象学》
-source_chapter: 一·6（作为表达与言语的身体）
-tags: [merleau-ponty, language, cangjie]
-related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-habit-and-skill, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject]
----
+  当语言被解释为把已经完成的思想编码并传递出去时使用。依据第一部分第六章：语言不是预先完成思想的外在包装，言语作为表达活动使思想获得实现。
+source_book: Maurice Merleau-Ponty, Phénoménologie de la perception
+source_chapter: "Part I, Chapter VI, Le corps comme expression et la parole, pp. 203–248"
+source_edition: "Gallimard, NRF, 1945"
+provenance: author-concept
+application_type: project-level-transfer
+tags: [merleau-ponty, expression, speech, language]
+related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-schema, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+# 言语作为表达：思想在表达中获得实现
 
-# 说话本身就是做事
+## R — 原著依据
+第一部分第六章讨论身体作为表达和言语。作者批判把语言理解为自然符号或纯粹约定符号的理论，指出言语并非简单传递已经完成的思想；语言具有意义，思想在词语中实现，表达活动本身具有创造性。
 
-## R — 原文 / 原著方法论资源
-
-解析述第一部分第六章：作为表达与言语的身体——言语不是内在思想的包装，而是身体性的表达举动（一·6）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-讲完没变，等于没讲。
+## I — 方法骨架
+理解语言时，不把话语仅当作内部思想的外部编码。要考察说话者如何借表达组织意义，以及听者如何在语言、姿态和情境中把握表达。
 
 ## A1 — 原著中的应用
-
-解析稿把言语判为身体性表达（一·6）。
+作者以失语症研究和手势理解说明，语言能力不能只解释为符号储存或规则运算。说话和理解都涉及身体性的表达能力；词语的意义在具体表达中被实现，而不是先完整存在于意识中再被搬运出来。
 
 ## A2 — 触发场景
+沟通中只检查关键词是否出现，却忽略说话者如何组织表达、听者如何理解以及双方共享的情境。
 
-照着稿子念完，散会。
+## E — 项目级执行步骤
+1. 记录具体表达，而非只归纳关键词。
+2. 识别表达中的语气、动作、情境和对象指向。
+3. 区分说话者想表达的内容与实际表达出来的意义。
+4. 检查听者如何理解并回应。
+5. 通过追问和复述核对双方是否形成共同意义。
+6. 根据理解差异修正表达方式。
 
-## E — 可执行步骤
-
-1. 写下这次表达
-2. 写你要引起的一个变化
-3. 找一句能转身的话
-4. 删掉一半套话
-5. 讲一次并观察反应
-6. 记录变化
-
-**预期产出**：表达、变化、一句话、删减、讲、变化。
-
-**判停条件**：须依公文格式行文的事项，按公文。
+**预期产出**：表达记录、情境信息、理解差异和修订结果。
 
 ## B — 边界
+- 语言不是把思想从一个封闭内心搬到另一个内心，但也不意味着词语可以脱离语境任意解释。
+- 表达具有创造性，不等于说话者完全控制表达的全部意义。
+- 上述沟通步骤属于项目级应用。
 
-强调表达效果会滑向煽情：解析要求具体；故本卡要求转身的话（一·6）。
-
-### 使用纪律
-
-- R 段为解析稿对 一·6 的转述。
-- 须一个要引起的变化。
-- 须一句转身的话。
-
-## 相关 Skills
-
-- `cangjie-merleau-ponty-phenomenology-of-perception-habit-and-skill`
-- `cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field`
-- `cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：莫里斯·梅洛-庞蒂《知觉现象学》（解析稿：莫里斯·梅洛-庞蒂《知觉现象学》Y.md）
-- **蒸馏日期**：2026-12-23。
+## Sources
+- Merleau-Ponty, *Phénoménologie de la perception* (1945), Part I, Chapter VI, pp. 203–248.
