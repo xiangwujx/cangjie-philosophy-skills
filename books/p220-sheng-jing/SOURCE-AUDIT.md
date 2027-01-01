@@ -433,3 +433,15 @@
 - **解释边界**：不得将该段扩展成“任何人只要表示不舒服，其他人就必须放弃权利”；文本情境涉及良心和共同体建造，不可用于压制举报、掩盖侵害或剥夺基本权利。10:28中“有人指出”的身份与动机不宜过度推定。
 - **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-corinthians/10.html；Joel F. Heil, *The Rhetorical Role of Scripture in 1 Corinthians*相关章节 https://www.sbl-site.org/wp-content/uploads/2024/11/HeilCorinthians.pdf；《新约》偶像与偶像崇拜背景综述 https://academic.oup.com/reference/62341/reference-article-abstract/554111547。
 - **结论**：不新增Skill，P220仍为24张文本方法卡和4张项目级工具；良心分歧卡获得更具体的情境比较和决策测试。
+
+
+### 《彼得前书》5:1–4领导者非支配式履职的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《彼得前书》5:1–4，未另建独立Skill，而是将其纳入《申命记》17:14–20王权约束卡的比较文本：
+
+- **文本观察**：5:2要求长老甘心而非勉强地承担牧养职责，不以不正当利益为动机；5:3要求不可辖制托付给他们的人，而应成为群体榜样；5:4以“牧长”意象说明领导者仍处于更高权柄之下。
+- **与《申命记》17章的关系**：《申命记》限制君王的资源积累，并要求其持续诵读共同律法，防止自高和偏离规范；《彼得前书》则约束共同体长老的履职动机、权力行使方式和示范责任。两段都拒绝领导者把权力变成私人支配，但制度对象、权威结构和历史语境不同。
+- **方法处理**：不新增卡，更新 `cangjie-bible-power-restraint-through-law`，补入“动机审查—非支配式履职—以身作则”的领导行为检查；保留资源积累限制、共同规范和独立监督的原有主线。
+- **解释边界**：不能把《彼得前书》中的长老牧养责任直接等同现代行政管理、企业治理或宪政结构；文本中“牧长”与群体榜样属于其共同体语境。
+- **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-peter/05.html；Karen H. Jobes, *1 Peter*相关注释 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/1-Peter-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Karen-H.-Jobes-z-lib.org_.epub_.pdf；关于《彼得前书》长老领导角色的研究 https://scielo.org.za/scielo.php?pid=S0259-94222008000200001&script=sci_arttext。
+- **结论**：不新增Skill，P220仍为24张文本方法卡和4张项目级工具；权力约束卡增加了新约共同体领导实践的比较维度。
