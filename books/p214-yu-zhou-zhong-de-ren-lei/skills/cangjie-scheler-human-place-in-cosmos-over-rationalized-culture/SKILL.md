@@ -57,7 +57,7 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-spirit-powerless, cangjie
 
 - `cangjie-scheler-human-place-in-cosmos-same-process-mind-body`
 - `cangjie-scheler-human-place-in-cosmos-spirit-powerless`
-- `cangjie-scheler-human-place-in-cosmos-guidance-vs-regulation`
+- `cangjie-scheler-human-place-in-cosmos-spirit-powerless`
 
 ## 审计信息
 
