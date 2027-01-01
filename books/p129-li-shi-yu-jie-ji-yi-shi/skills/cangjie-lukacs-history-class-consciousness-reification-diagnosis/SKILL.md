@@ -6,9 +6,8 @@ source_book: 格奥尔格·卢卡奇《历史与阶级意识》
 source_chapter: "《物化与无产阶级意识》第一节“The Phenomenon of Reification”"
 tags: [lukacs, reification, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-totality-method, cangjie-lukacs-history-class-consciousness-mediation-analysis, cangjie-lukacs-history-class-consciousness-commodity-form-spread]
----
 
-# 看一件事怎样变成了「东西」
+# 看一件事怎样变成了“东西”
 
 ## R — 作者的理论依据
 
@@ -42,14 +41,12 @@ related_skills: [cangjie-lukacs-history-class-consciousness-totality-method, can
 
 ## 相关 Skills
 
-- `cangjie-lukacs-history-class-consciousness-totality-method`
-- `cangjie-lukacs-history-class-consciousness-mediation-analysis`
-- `cangjie-lukacs-history-class-consciousness-commodity-form-spread`
+- `cangjie-lukacs-history-class-consciousness-totality-method`：把物化现象放回社会总体。
+- `cangjie-lukacs-history-class-consciousness-mediation-analysis`：追出形成物化结构的中介环节。
+- `cangjie-lukacs-history-class-consciousness-commodity-form-spread`：专门分析商品形式向其他领域扩展。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：格奥尔格·卢卡奇《历史与阶级意识》（解析稿：格奥尔格·卢卡奇《历史与阶级意识》.md）
-- **蒸馏日期**：2026-12-23。
+Georg Lukács, “Reification and the Consciousness of the Proletariat,” Part I, “The Phenomenon of Reification,” in *History and Class Consciousness*, trans. Rodney Livingstone. 在线章节文本见 CUNY Manifold 项目。
+
+蒸馏日期：2027-01-01。
