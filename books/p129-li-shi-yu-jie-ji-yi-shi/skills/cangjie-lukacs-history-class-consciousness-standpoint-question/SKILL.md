@@ -3,7 +3,7 @@ name: cangjie-lukacs-history-class-consciousness-standpoint-question
 description: |
   当你确信自己的分析客观，却总有人反驳时使用：立场检查——把同一事实从三个位置（受益者、承担者、组织者）各看一遍，看结论差在哪；判据是「三个位置＋一处差异」。适用于群众工作、舆情判断、历史评价、组织决策。不适用于须依司法认定的案件事实（按法定）。英文触发： from whose standpoint?
 source_book: 格奥尔格·卢卡奇《历史与阶级意识》
-source_chapter: 三 解析重点·阶级意识；一 第 4 层
+source_chapter: "《阶级意识》；《物化与无产阶级意识》第三节“The Standpoint of the Proletariat”"
 tags: [lukacs, standpoint, cangjie]
 related_skills: [cangjie-lukacs-history-class-consciousness-false-consciousness-check, cangjie-lukacs-history-class-consciousness-ascribed-consciousness, cangjie-lukacs-history-class-consciousness-totality-method]
 ---
