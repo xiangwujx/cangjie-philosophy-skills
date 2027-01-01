@@ -1,10 +1,10 @@
-# 迈克尔·桑德尔《公正：该如何做是好？》 · 仓颉 Skill 项目
+# 迈克尔·桑德尔《公正：该如何做是好？》· 仓颉 Skill 项目
 
 - 编号：P195
 - 原著：Michael J. Sandel, *Justice: What's the Right Thing to Do?*
-- 目标版本：Farrar, Straus and Giroux，2009年第一版
-- 原文：英语
-- 卡片：12项（11项作者论证／教学资源＋1项项目级工具）
-- 原17张压缩重组为12张，合并重复理论卡和案例卡，纠正作者观点与被介绍理论的归属
-- 原著完整正文未取得；核验范围限于正式书目、10章目录、第一章授权节选、作者官方课程24讲及作者公开讲座
-- 详见 [Skill索引](SKILL-INDEX.md)、[原著获取记录](SOURCE-ACCESS.md)、[原著与Skill审计](SOURCE-AUDIT.md)
+- 初版：2009年，Farrar, Straus and Giroux，英语
+- 全书结构：10章；基于哈佛课程，以案例和哲学理论讨论正义
+- Skill数：11项（2项作者方法＋8项理论应用工具＋1项来源控制）
+- 原17张压缩合并，区分作者教学方法与功利主义、康德、罗尔斯、亚里士多德等理论应用
+- 证据范围：出版社书目与节选、可见目录及哈佛课程材料；未取得全书全文
+- 详见 [Skill索引](SKILL-INDEX.md)、[来源与获取记录](SOURCE-ACCESS.md)、[原著与Skill审计](SOURCE-AUDIT.md)
