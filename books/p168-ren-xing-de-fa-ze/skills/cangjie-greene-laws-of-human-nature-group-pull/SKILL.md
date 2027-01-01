@@ -2,10 +2,10 @@
 name: cangjie-greene-laws-of-human-nature-group-pull
 description: |
   当一个团队里没人说真话、人人跟着表态，你想弄清怎么会这样时使用：拉力识别——查从众、沉默、极化的具体表现；判据是「三处表现＋一条抗拉办法」。适用于班子会议、项目复盘、舆情应对、校园与班组。不适用于须依组织纪律统一行动的事项（按纪律）。英文触发： the downward pull of the group.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Chapter 14: Resist the Downward Pull of the Group — The Law of Conformity"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Chapter 14, “Resist the Downward Pull of the Group: The Law of Conformity”."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
-provenance: author-argument
+provenance: author-concept
 tags: [greene, group, cangjie]
 related_skills: [cangjie-greene-laws-of-human-nature-play-role-cost, cangjie-greene-laws-of-human-nature-farsighted-check, cangjie-greene-laws-of-human-nature-integrated-person]
 ---
@@ -14,8 +14,9 @@ related_skills: [cangjie-greene-laws-of-human-nature-play-role-cost, cangjie-gre
 
 ## R — 原著依据与来源边界
 
-第十四章以抵抗群体向下拉力为主题。作者导言说明，人会无意识模仿他人、受群体情绪感染，并通过部落化倾向区分内群体和外群体；社交媒体和虚拟回音室会放大这种力量。本卡关于算法推荐的部分属于当代应用，不应误称为作者对推荐算法的原始分析。
+原著第十四章讨论群体从众及其对个人判断的向下拉力。算法推荐强化同质社群、回音室等内容属于当代项目延伸，并非原著对数字平台的直接分析。
 
+以上为对原著主题的概括，不是逐字引文；本轮未取得全书，未能逐页核验所有小节。
 ## I — 方法论骨架
 
 一个人不说，慢慢就没人说。
