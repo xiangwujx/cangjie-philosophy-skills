@@ -8,7 +8,7 @@ tags: [tanabe, critique, cangjie]
 related_skills: [cangjie-tanabe-logic-of-species-species-as-subject-risk, cangjie-tanabe-logic-of-species-logic-read-with-politics, cangjie-tanabe-logic-of-species-concrete-universal]
 ---
 
-# 一套逻辑不必主张侵略，也能被用来作注
+# 原著政治主张与后世使用分层审计
 
 ## R — 来源依据与归属层级
 
