@@ -457,3 +457,15 @@
 - **边界**：不能将谨慎言语变成压制举报、异议和揭露侵害的借口；和平不等于回避冲突，温柔不等于无条件接受意见；教师责任较重也不意味着其他人免除言语责任。
 - **原文核对**：SBLGNT全文 https://www.thekoinebible.com/text/sblgnt/james/03.html；SBLGNT异文辅助 https://adfonteslibrary.org/nt-james；Andrea L. Robinson, “Exegesis of James 3:1–12,” *Evangelical Review of Theology* 44-4 (2020) https://theology.worldea.org/wp-content/uploads/2020/10/ERT-44-4.pdf；智慧传统研究辅助 https://www.sbl-site.org/wp-content/uploads/2024/11/WrightWills.pdf。
 - **结论**：新增1张文本方法卡，P220从24张增至25张；项目级工具仍为4张。该卡是对《雅各书》3章论证结构的操作化，不把现代传播治理流程冒称为经文原有制度。
+
+
+### 《彼得前书》3:8–17受压处境中的非报复与温和说明（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《彼得前书》3:8–17，未另建Skill，而是作为比较文本补入《雅各书》3:1–18言语治理卡：
+
+- **文本观察**：3:8列出同心、同情、弟兄之爱、怜悯和谦卑；3:9禁止以恶报恶、以辱骂报辱骂，要求转而祝福；3:10–12引用诗篇传统，将言语离恶、弃绝诡诈与寻求和平联系起来；3:13–14讨论因行善和公义而受苦的处境；3:15要求预备好向询问者说明内心盼望，并以温柔和敬重回应；3:16强调良心清洁与良好行为；3:17区分因行善受苦与因作恶受苦。
+- **与《雅各书》3章的关系**：《雅各书》侧重言语影响力、教师责任、言行一致和智慧的行为果实；《彼得前书》侧重遭遇敌意、诽谤或质疑时不报复、继续行善并温和说明信念。两段互补，未达到需要单独建卡的独立程度。
+- **方法补充**：更新 `cangjie-bible-speech-governance-and-wisdom-test`，增加“不以恶报恶—保持良心清洁—继续可验证的善行—对询问温和说明理由”的受压回应环节。
+- **边界**：不得将非报复解释为不设边界、不寻求保护或放弃法律救济；不得要求受害者保持沉默；温和说明只针对适当的沟通场景，不要求在暴力或胁迫环境中与施害者直接对话。
+- **原文与研究核对**：SBLGNT文本 https://www.thekoinebible.com/text/sblgnt/1-peter/03.html；希腊文辅助 https://www.greekdoc.com/DOCUMENTS/nt-poly/1pet03.html；Karen H. Jobes, *1 Peter*，相关段落 https://www.thetbs.org/study-materials/wp-content/uploads/2022/09/1-Peter-Baker-Exegetical-Commentary-on-the-New-Testament-BECNT-by-Karen-H.-Jobes-z-lib.org_.epub_.pdf；比较注释 https://www.bible.org/seriespage/i-peter-3。
+- **结论**：不新增Skill，P220仍为25张文本方法卡、4张项目级工具；言语治理卡增加受压处境的比较证据与执行步骤。
