@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctiones XXVIII, XXX, XXXV, quaestiones unica, XXX q.1–3, XXXV q.4；Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR，OTh V页码待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（1495年里昂版OCR，OTh V页码待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -75,6 +75,8 @@ Ordinatio I, d.30, q.1的相关论证由Rondo Patten Keele及《斯坦福哲学�
 ### 补充：在特定神学关系中，奥卡姆也承认区别于关系项的真实关系
 
 Reportatio III, q.1（OTh VI, pp.1–43）讨论圣子是否独自将人性联合于自身位格。奥卡姆明确指出，基督的人性与圣言的联合是一种真实关系（*respectus realis*），并且真实地区别于关系两端；该关系奠基于人性，而非神性。它不是一个把两端连接起来的第三种“纽带”，而是使两端在形式上和述谓上被称为联合的关系（OTh VI, pp.8–10）。
+
+Ordinatio I, d.30, q.4, OTh IV, pp.366–374（尤其pp.373–374）也讨论基督人性与圣言结合所需的真实关系项；这与Reportatio III, q.1形成跨文本互证。另d.26 q.1, OTh IV, pp.152–157涉及三位一体中关系的真实地位：奥卡姆先讨论绝对属性解释，继而在信仰权威约束下承认父性、子性等真实关系。两处都属于基督论/三位一体的特殊教义语境，不能据此推出一般受造关系都必须是额外实体。
 
 该问还给出一组反证：如果联合只是一个不增加任何东西的名称，只表示两端的存在，那么凡是同一理性下的其他个体也应以同样方式被联合；但这会推出并非所有人性个体都与圣言联合的错误结论。并且，人性可以在不发生自身形式或位置变化的情况下被解除联合，说明联合不能仅由两端的绝对性质说明。奥卡姆由此承认特定真实关系。
 
