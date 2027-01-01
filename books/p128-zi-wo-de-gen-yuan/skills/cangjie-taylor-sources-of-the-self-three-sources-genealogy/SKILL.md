@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 # 今天的自我，是三股源流叠出来的
 
-## R — 原文 / 原著方法论资源
+## R — 原著论点的解析稿转述（待原文核验）
 
 现代自我由三大道德源头塑造：内在性的转向、日常生活的肯定、自然与表现主义之声；源头之间既有叠加也有张力（3 F4；2 立论四）。
 
