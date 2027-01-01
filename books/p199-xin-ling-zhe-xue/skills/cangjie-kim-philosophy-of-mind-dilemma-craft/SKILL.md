@@ -3,18 +3,19 @@ name: cangjie-kim-philosophy-of-mind-dilemma-craft
 description: |
   当一个争议看似路子很多，实际只有两条能站住时使用：两难核——把选项列全，逐条查其前提是否可同时成立；判据是「选项清单＋一条不可共存说明」。适用于方案比选、制度设计、路线讨论、伦理两难。不适用于须依评估程序择优的事项（按评估程序）。英文触发： build the dilemma.
 source_book: 金在权《心灵哲学》
-source_chapter: 前言；2.1
+provenance: project-tool
+source_chapter: 3rd ed., especially Chapters 4 and 7
 tags: [kim, method, cangjie]
-related_skills: [cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
+related_skills: [cangjie-kim-philosophy-of-mind-exclusion-dilemma, cangjie-kim-philosophy-of-mind-strongest-opponent-first]
 ---
 
 # 两难构造术：四条路，堵三条
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据与边界
 
-解析述哲学级定调：心身问题的百年巡演在逻辑上收敛于一个两难——随附性保证心理依赖物理，因果封闭保证物理因果自主，二者合取则心理因果要么多余要么幻觉；非还原物理主义是不稳定的立场：还原论或副现象论，没有第三条路（2.1）。
+Kim's treatment of mental causation and physicalism repeatedly isolates competing commitments and examines the consequences of accepting them together. This card turns that argumentative practice into a project-level tool: list the available positions, state their premises, test compatibility, and identify which commitment must be revised. It is not claimed as a named technique invented by Kim.
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+— 以上为依据2011年第三版授权预览所作的中文转述，不是逐字引文；现代执行步骤属于项目操作化。
 
 ## I — 方法论骨架
 
@@ -59,7 +60,7 @@ related_skills: [cangjie-kim-philosophy-of-mind-two-check-protocol, cangjie-kim-
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以2011年第三版章名和页码定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **底本**：金在权《心灵哲学》（解析稿：金在权《心灵哲学》Y.md）
