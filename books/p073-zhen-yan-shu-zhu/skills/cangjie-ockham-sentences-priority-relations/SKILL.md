@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-priority-relations
 description: |
   当论证使用“先于”“优先”“依赖”“原因”或“基础”等表达，却没有说明关系类型时使用。依奥卡姆《Ordinatio》第一卷第九辨第三问，区分时间、位置、因果/生产、自然、完善性与逻辑先后，防止把一种先后关系未经论证地转换成另一种。英文触发：distinguish types of priority and posteriority.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.10, q.11, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7, 12；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
+source_chapter: I, distinctio IX, quaestio III；I, distinctiones XLII, XLV, quaestiones unicae；Reportatio II, qq.5, q.9, q.10–11, q.16, q.19；Reportatio III, qq.2, 7；Reportatio IV, qq.1, 7, 12；Opera Theologica III (1977)、IV (1979)、V (1981) 与 VII (1984)
 tags: [ockham, metaphysics, priority, relations, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-intuitive-abstract-cognition, cangjie-ockham-sentences-theology-and-science]
 ---
@@ -176,20 +176,6 @@ Reportatio IV, q.7（OTh VII, p.119及后续页）讨论身体作用是否必须
 
 此论证是中世纪自然哲学中的远距作用分析，不能直接等同现代物理场论或现代力学；其方法价值在于检验“必须接触/必须经由媒介”的未经证明假设。
 
-### 补充：测量者不必在本体上优于被测者
-
-《Reportatio》第二卷第十一问C、E处，奥卡姆指出：“*mensura aliquando immo ut saepius est imperfectior mensurato*”（测量者有时、甚至通常比被测者更不完善）。他给出的理由是：测量者或者在灵魂中具有客观存在（*esse obiective in anima*），或者在灵魂之外存在；若属于前者，它只是理性存在（*ens rationis*），其完善性低于现实存在者。Philotheus Boehner逐字引录该段，并将其用于说明《Reportatio》中概念的客观存在与主体存在之分（*Collected Articles on Ockham*, p.101）。
-
-分析测量关系时：
-
-1. 先区分测量者、测量标准、测量行为与被测对象。
-2. 检查测量者是灵魂之外的现实事物，还是仅在心灵中具有客观存在的概念。
-3. 若测量者只是理性存在，不得因其承担测量功能就把它实体化为与被测对象同等的现实存在。
-4. 不从“X能够测量Y”推出“X在本体上优于Y”或“X比Y更真实”；测量关系与本体完善性是不同判准。
-5. 分开检验测量结果是否有效，以及测量标准本身具有什么存在方式。
-
-证据边界：现有引文明确定位于Reportatio II, q.11, C、E，但尚未找到该段在OTh V批判版中的具体页码，也未逐问核验q.11的完整论证。因此本补充只固化该段明确支持的区分，不宣称q.11全问已审计，也不将奥卡姆的*ens rationis*直接等同现代测量模型。
-
 ### 补充：天使持续时间也须区分被测持续与运动过程
 
 Reportatio II, q.11还直接讨论天使持续时间的度量。Richard Cross将该问的两段论证分别定位于OTh V, p.234与p.236：奥卡姆先论证，凡其持续长短取决于与较长或较短的先后/时间相共存者，都由时间测量；天使的持续也符合这一条件。随后明确结论：天使由时间测量，而非由aevum测量，因为aevum并非实在之物。Cross强调，这一立场涉及天使活动的时间度量与运动的物理问题，不应误读为单纯关于不变实体如何持续存在的形而上学理论。
@@ -201,6 +187,31 @@ Reportatio II, q.11还直接讨论天使持续时间的度量。Richard Cross将
 4. 对象由时间测量，不等于它必须是物质对象，也不等于其时间序列必须依赖天体运动。
 
 证据边界：Cross给出OTh V, pp.234、236的精确定位并转引结论，但本轮仍未直接取得q.11完整拉丁原文。该证据可支持上述核心论证的定位与方法补充，不代表q.11逐段审计完成。天使论证属于中世纪神学自然哲学语境，不能未经论证推广为现代时间理论。
+
+### 补充：天使持续由时间测量，不需要另设aevum实体（Reportatio II, q.11）
+
+《Reportatio》第二卷q.11（SCTA/LombardPress标识 *wo-b2q11*；1495年里昂版标为 *Quaestio XIII*，页304v–306v）直接讨论“时间是否是天使的量度”。该问先区分四种量度：延展量度（如尺量布）、多数/数量量度（如数的单位）、持续时间量度（如时间量度运动）与完善性量度（如上帝作为受造物完善性的标准）。
+
+奥卡姆的核心结论是：**天使的持续由时间量度，不由aevum量度**。其论证分为几步：
+
+1. **排除aevum作为实体或偶性。** 若aevum属于实体范畴，它只能是天使本身或天使的一部分；前者导致自我量度，后者导致天使由两个实体构成。若属于偶性范畴，它既不是绝对偶性，也不是关系偶性：天使可以在没有其他绝对偶性的情况下被创造并保存，故绝对偶性不能作为其持续量度；关系项也不比天使本身更可知，不能满足量度的认识条件。
+2. **排除上帝或另一位天使作为持续量度。** 如果某物不能让我们判断一位天使的持续比另一位更长或更短，它就不能量度天使持续。上帝或任一天使都不能单独提供这种长短比较。
+3. **以共存于时间序列解释持续长短。** 某物的持续长短若只因它在现实或可能意义上与较长或较短的时间相共存而不同，那么它就由时间量度。天使持续正符合此条件。
+4. **区分持续与运动。** 天使由时间量度，不表示天使必须发生物质运动，也不表示天使的存在依赖天体运动。奥卡姆反驳“可朽物因天体运动而产生、天使则不然”的区分：天体运动的作用在于使施动者与受动者适当接近；若天体静止但保持适当位置与接近关系，仍可能产生相同的可朽物。因此，运动过程与持续量度不能混为一谈。
+5. **区分持续量度与完善性量度。** 天使在持续方面由时间量度；在完善性方面，若通过对上帝与受造物的直观认识能够比较完善程度，则以上帝为完善性量度。不能因有多种“量度”便推导出多种时间实体。
+
+奥卡姆进一步指出，天使之所以持续较长或较短，是因为它与较长或较短的时间序列共存；天使持续的长短并非由其本性自动决定。上帝的永恒也不应被解释为上帝受到一个外在量度实体的测量：所谓“以永恒量度上帝”，只是说上帝与所有时间部分共存，不能据此在上帝之外增设一个量度实体。
+
+**执行步骤：**
+1. 明确所讨论的是实体持续、活动先后、运动过程，还是完善性比较。
+2. 若讨论持续长短，检查对象是否与较长或较短的时间序列在现实或可能意义上共存。
+3. 检查所提出的特殊度量（如aevum）是否具有独立的本体地位；分别排除实体、绝对偶性与关系偶性的可能，不以传统名称代替论证。
+4. 区分“由时间量度”与“由天体运动造成”；测量关系不自动等于生产性因果关系。
+5. 将持续量度与完善性量度分开，不把上帝作为完善性标准理解为一个外在持续量度实体。
+
+**证据边界：**SCTA/LombardPress拉丁转录标识为 *Reportatio* II, q.11（*wo-b2q11*），唯一见证为Lyon 1495，原书页304v–306v；转录者/编码者为Jeffrey C. Witt，版本状态为draft。该文本足以支持q.11的整问方法筛查；尚未与1981年OTh V批判版逐行校勘。里昂版印刷问号XIII与SCTA标识的Reportatio问次q.11不同，引用时须并列注明。
+
+来源：SCTA/LombardPress, *William of Ockham, Scriptum in libros sententiarum*, Liber 2, Quaestio 11, resource *wo8uy7-d1e2028*, witness Lyon 1495, pp.304v–306v；https://reader.lombardpress.org/text/wo8uy7/wo8uy7-d1e2028。另参Richard Cross, “Angelic Time and Motion: Bonaventure to Duns Scotus,” in *A Companion to Angels in Medieval Philosophy* (Brill, 2012), pp.117–147，引用OTh V, pp.234、236。
 
 ### 补充：时间、运动与测量行为不能混成一个实体
 
@@ -247,7 +258,7 @@ Reportatio II, q.10讨论时间与运动、灵魂测量之间的关系。奥卡�
 
 ### 使用纪律
 
-- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212；Reportatio II, q.11 C、E（OTh V页码待核）；OTh VII, pp.17、119及后续页、248–250。
+- 原典锚点：Ordinatio I, d.9, q.3；d.42, q. unica；d.45, q. unica；Reportatio II, qq.5, q.10, q.16, q.19；Reportatio III, qq.2, 7；OTh III, pp.292–307；OTh IV, pp.610–622、661–669；OTh V, p.73、185–197、212；Reportatio II, q.9（Lyon 1495, pp.297v–299v；SCTA转录）与q.11（Lyon 1495, pp.304v–306v；SCTA转录）；OTh VII, pp.17、119及后续页、248–250。
 - 重点复核：OTh III, 298.8–14、298.23–299.7、299.8–28、300.1–6、302.5–22、305.3–9。
 - 不以“先于”“依赖”“基础”等词语本身代替关系定义。
 
