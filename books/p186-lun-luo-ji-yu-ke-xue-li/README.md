@@ -1,7 +1,10 @@
-# 让·卡瓦耶斯《论逻辑与科学理论》 · 仓颉 Skill 项目
+# 让·卡瓦耶斯《论逻辑与科学理论》· 仓颉 Skill 项目
 
-- 源稿：`让·卡瓦耶斯《论逻辑与科学理论》Y.md`（名著简牍 · 哲学卷）
-- 编号：`p186`
-- 卡片：11 个，见 [Skill 索引](SKILL-INDEX.md)
-- 格式：RIA++（R 原文转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 蒸馏日期：2026-12-23
+- 编号：P186
+- 原著：Jean Cavaillès, *Sur la logique et la théorie de la science*
+- 初版：1947年，PUF，法语，78页
+- 文本性质：遗著，由Georges Canguilhem与Charles Ehresmann整理；书名由编者拟定
+- Skill数：3项（2项作者论证资源＋1项项目级遗著版本控制）
+- 原11张压缩，纠正1938年独立著作、1943年未完成《逻辑论稿》及1946年预刊的来源混淆
+- 证据范围：正式书目、遗著编辑记录、专业书目研究及Google Books文本片段；未取得整本全文
+- 详见 [来源与获取记录](SOURCE-ACCESS.md)、[原典与Skill审计](SOURCE-AUDIT.md)、[Skill索引](SKILL-INDEX.md)
