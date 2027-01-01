@@ -2,8 +2,8 @@
 name: cangjie-greene-laws-of-human-nature-observe-decode-translate
 description: |
   当你处理一个人际难题，只做了「判断对方是什么人」就下结论、结果办砸时使用：三步法——观察解码他人→回溯审计自己→转译为有边界的行动；判据是「三步各一条＋一条边界」。适用于干部接访、团队管理、家庭矛盾、协作冲突。不适用于须依规作出处置决定的事项（按规）。英文触发： observe, audit, translate.
-source_book: 罗伯特·格林《人性的法则》
-source_chapter: "Cross-chapter project synthesis; Introduction and Chapters 2–3"
+source_book: Robert Greene, *The Laws of Human Nature* (New York: Viking, 2018; London: Profile Books, 2018).
+source_chapter: "Introduction; project-level synthesis of the book’s stated learning goals, not an author-defined three-step method."
 source_edition: "The Laws of Human Nature (Viking, 2018); limited verification via authorized Profile Books 2020 concise-edition excerpt and catalog contents"
 provenance: project-tool
 tags: [greene, method, cangjie]
