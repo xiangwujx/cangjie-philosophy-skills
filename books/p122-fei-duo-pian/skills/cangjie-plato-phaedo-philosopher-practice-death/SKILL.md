@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-phaedo-purification-separation, cangjie-plato-pha
 
 先分清「我难受」和「事如何」。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「哲学家不该怕死是道德命令还是逻辑结论」列为首问，并把脚镣细节判为主题隐喻（一 Question；一 Survey）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-phaedo-purification-separation, cangjie-plato-pha
 - `cangjie-plato-phaedo-argument-to-action`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：依据61c–69e明确“练习死亡”的哲学语境与反自杀边界，避免把身体信息一概当作干扰。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
