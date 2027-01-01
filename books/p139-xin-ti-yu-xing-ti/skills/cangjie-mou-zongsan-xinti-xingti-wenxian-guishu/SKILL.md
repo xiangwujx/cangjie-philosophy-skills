@@ -3,7 +3,8 @@ name: cangjie-mou-zongsan-xinti-xingti-wenxian-guishu
 description: |
   当你引用一段话（语录、笔记、弟子记录）作为某人的主张时使用：归属甄别——查它出自本人著作、弟子记录、还是后人编排；判据是「三层归属＋一句保留」。适用于经典研读、语录引用、培训讲义、学术写作。不适用于须依正式出版文本直接引用（按正式文本）。英文触发： whose sentence is this?
 source_book: 牟宗三《心体与性体》
-source_chapter: 0 第 1 层；合规声明
+source_chapter: Project-level research protocol; no direct author method in this book
+provenance: project_level_source_attribution_protocol
 tags: [mou, source, cangjie]
 related_skills: [cangjie-mou-zongsan-xinti-xingti-strongest-version-first, cangjie-mou-zongsan-xinti-xingti-scope-declare, cangjie-mou-zongsan-xinti-xingti-three-lineages]
 ---
