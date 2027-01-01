@@ -1,9 +1,9 @@
 ---
 name: cangjie-taylor-sources-of-the-self-three-sources-genealogy
 description: |
-  当你解释一个现代观念（如「做自己」「平凡生活的价值」「跟着感觉走」）却只给一种来源时使用：三源归位——内在性转向、日常生活之肯定、自然之声与表现主义；判据是「三源各一句＋一处张力」。适用于观念辨析、文化评论、课程设计、思想史写作。不适用于须快速定性的实务判断（按实务）。英文触发： locate the three sources.
+  当你解释现代身份或现代文化观念时，需要避免单一来源解释时使用：三面向谱系——分别检查内在性、日常生活肯定、表现主义的自然观；判据是「三条历史线索＋一处交汇或张力」。适用于观念辨析、文化评论、课程设计、思想史写作。不适用于须快速定性的实务判断（按实务）。英文触发： locate the three sources.
 source_book: 查尔斯·泰勒《自我的根源》
-source_chapter: 3 F4；2 立论四
+source_chapter: 序言（Preface, pp.ix–xi）及全书Part II–IV（学术研究引文定位；原著正文待直接核验）
 tags: [taylor, genealogy, cangjie]
 related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-taylor-sources-of-the-self-ordinary-life-affirmation, cangjie-taylor-sources-of-the-self-expressivism-voice]
 ---
@@ -12,17 +12,17 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 ## R — 原著论点的解析稿转述（待原文核验）
 
-现代自我由三大道德源头塑造：内在性的转向、日常生活的肯定、自然与表现主义之声；源头之间既有叠加也有张力（3 F4；2 立论四）。
+Taylor在序言中把现代身份的历史研究聚焦于三个主要面向：现代内在性、日常生活的肯定、以及表现主义地把自然理解为内在道德来源。它们是作者组织全书历史分析的三条主线，不应改写成穷尽一切现代自我的封闭分类。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-一个现代观念，往往不止一个爹。
+理解现代身份，需要追踪多条历史形成路径及其相互作用。
 
 ## A1 — 原著中的应用
 
-解析稿把三源谱系判为全书地质学作业的主干，并列出各源头的代表人物（3 F4；2 立论四）。
+学术研究引述Taylor序言，确认这三项是作者明确提出的现代身份研究主线。三线之间的交汇、冲突及后续延伸仍须结合全书具体章节分析。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 
 ## B — 边界
 
-三源非穷尽：解析稿为通行概括；故本卡允许补其他来源（2 立论四 转述）。
+三面向是Taylor在序言中用来组织全书的主要历史主线，不是穷尽性分类，也不表示每个现代观念都同时包含三者。分析时须允许不同历史路径的权重不同，并补充书中未覆盖的来源。
 
 ### 使用纪律
 
@@ -62,5 +62,5 @@ related_skills: [cangjie-taylor-sources-of-the-self-inwardness-lineage, cangjie-
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：查尔斯·泰勒《自我的根源》（解析稿：查尔斯·泰勒《自我的根源》.md）
+- **理论参照**：Taylor《自我的根源》序言提出的三条现代身份历史主线；当前方法步骤为项目应用，原文待直接核验
 - **蒸馏日期**：2026-12-23。
