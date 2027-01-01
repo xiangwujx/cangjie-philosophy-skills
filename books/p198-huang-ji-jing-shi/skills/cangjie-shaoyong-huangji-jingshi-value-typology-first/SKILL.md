@@ -54,8 +54,8 @@ related_skills: [cangjie-shaoyong-huangji-jingshi-two-readings-of-text, cangjie-
 
 ## 相关 Skills
 
-- `cangjie-shaoyong-huangji-jingshi-framework-cost`
-- `cangjie-shaoyong-huangji-jingshi-numbers-tidy-not-truth`
+- `cangjie-shaoyong-huangji-jingshi-observe-things-through-their-patterns`
+- `cangjie-shaoyong-huangji-jingshi-arith-versus-history`
 - `cangjie-shaoyong-huangji-jingshi-two-readings-of-text`
 
 ## 审计信息
