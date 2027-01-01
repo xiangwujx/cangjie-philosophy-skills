@@ -1,19 +1,31 @@
 # 牟宗三《心体与性体》 · Skill 索引
 
-- 源稿：`牟宗三《心体与性体》.md`
-- 卡片数：12
+- 原著：牟宗三《心體與性體》，正中书局1968–1969年初版，三册；1999年上海古籍出版社重印本为三册。
+- 原文可得范围：全书尚未取得；已核验第一册关键原文摘录、书目记录及有明确卷册页码的学术引文。证据边界见 [AUDIT.md](AUDIT.md)。
+- 当前保留：7张Skill。原有12张中有5张被合并或移出，避免把项目研究纪律、跨书概念和相近流程机械拆成独立Skill。
 
-| # | Skill | 名称 | 何时用 |
+| # | Skill | 名称 | 适用场景与方法归属 |
 |---|---|---|---|
-| 1 | `cangjie-mou-zongsan-xinti-xingti-three-lineages` | 分系不按人分，按义理分 | 当你要梳理一个学派、一条传统内部的流派，按人名与师承越分越乱时使用：义理分系——先定一条判别标准（如「本体是否即活动」） |
-| 2 | `cangjie-mou-zongsan-xinti-xingti-activity-ontology` | 「只是有」还是「又活动」：一条判别线 | 当你要分辨两种看似相近的理论（都讲本体、都讲理）到底差在哪时使用：活动性判别——问这个本体是只作为根据存在，还是本身即活 |
-| 3 | `cangjie-mou-zongsan-xinti-xingti-moral-metaphysics` | 道德的形上学，不是道德底形上学 | 当有人把「讲道德的哲学」与「由道德通向本体」混为一谈时使用：两层分辨——道德底形上学（为道德找形上根据）与道德的形上学（ |
-| 4 | `cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy` | 自律还是他律：法则从哪儿来 | 当你要判断一套道德要求是「自己立法」还是「外面压来」时使用：来源追问——这条要求的立法者是谁、服从的理由是什么、若无外部 |
-| 5 | `cangjie-mou-zongsan-xinti-xingti-one-root-two-roots` | 一本还是二本：源头有几个 | 当两套解释对同一现象的源头给出不同数量（一个本源／两个并列本源）时使用：本源计数——问两个本源之间是否有本末关系、能否归 |
-| 6 | `cangjie-mou-zongsan-xinti-xingti-zhu-biezi` | 把主流判为旁支：这招怎么用、怎么防 | 当你要在传统内部重新排序（指出某个被奉为正宗的做法其实偏离本源）时使用：判教三步——立标准、指偏离、说代价；并同时写出这 |
-| 7 | `cangjie-mou-zongsan-xinti-xingti-panjiao-method` | 判教法：先立标准，再谈高下 | 当你必须给几种做法、几套理论排出高下，又怕落入门户之见时使用：判教程序——公开标准、逐条对照、明示未判者、留复审条件；判 |
-| 8 | `cangjie-mou-zongsan-xinti-xingti-wenxian-guishu` | 这句话真是他说的吗 | 当你引用一段话（语录、笔记、弟子记录）作为某人的主张时使用：归属甄别——查它出自本人著作、弟子记录、还是后人编排；判据是 |
-| 9 | `cangjie-mou-zongsan-xinti-xingti-strongest-version-first` | 先替对手把话说得最强 | 当你要批评一种观点、一套做法，对方总说「你误解了我的意思」时使用：最强版本法——先用对方认可的话复述其主张，再提出批评； |
-| 10 | `cangjie-mou-zongsan-xinti-xingti-two-layer-ontology` | 两层存有：执与无执怎么分 | 当你要区分「被建构出来的现象」与「不依建构的实相」时使用：两层定位——问该对象是否依主体执取而成、去掉执取后还剩什么；判 |
-| 11 | `cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt` | 读完之后：采纳、修正、存疑、拒绝 | 当你读完一本重要著作或一套理论，却发现「很有道理但用不上」时使用：四栏落账——各写一条采纳、修正、存疑、拒绝，并写明理由 |
-| 12 | `cangjie-mou-zongsan-xinti-xingti-scope-declare` | 没读到原书，就别说作者如此主张 | 当你依据二手文献、目录、选介写一份解析或讲义时使用：限度声明——写明据哪些材料、哪些为转引、哪些待核实；判据是「三层材料 |
+| 1 | `cangjie-mou-zongsan-xinti-xingti-three-lineages` | 分系不按人分，按义理分 | 依据牟宗三的宋明儒学三系说整理体系结构；“一本圆教”作为五峰蕺山系的重要理论背景，不另立独立Skill。 |
+| 2 | `cangjie-mou-zongsan-xinti-xingti-activity-ontology` | 「只是有」还是「又活动」：一条判别线 | 依据“即存有即活动”与“只存有而不活动”区分纵贯/横摄系统；“活动”指道德创造与本体宇宙论活动义，不是物理运动。 |
+| 3 | `cangjie-mou-zongsan-xinti-xingti-moral-metaphysics` | 道德的形上学，不是道德底形上学 | 依据第一册综论中的术语区分，辨析由道德实践进路建立形上学与以道德为研究对象的形上学研究。 |
+| 4 | `cangjie-mou-zongsan-xinti-xingti-autonomy-heteronomy` | 自律还是他律：法则从哪儿来 | 依据牟宗三借康德自律/他律评价宋明儒学的论证；须标明这是作者的规范性判准。 |
+| 5 | `cangjie-mou-zongsan-xinti-xingti-zhu-biezi` | 把主流判为旁支：这招怎么用、怎么防 | 以“朱子别子为宗”为案例，合并判教流程、公开判准、最强版本重建、文本核对、反证和可修订条件；作者结论不等于无争议史实。 |
+| 6 | `cangjie-mou-zongsan-xinti-xingti-strongest-version-first` | 先替对手把话说得最强 | 仓颉项目的理论评估纪律：先重建最强版本，再批评，并将结论分为采纳、修正、存疑、拒绝；不是牟宗三原著方法。 |
+| 7 | `cangjie-mou-zongsan-xinti-xingti-wenxian-guishu` | 这句话真是他说的吗 | 仓颉项目的文献归属与阅读范围工具：追踪原文、转引、后人编排和推断，并声明版本、页码与未核验范围。 |
+
+## 合并与移出记录
+
+- `one-root-two-roots` → 合并进 `three-lineages`：“一本义”作为五峰蕺山系的理论背景，不再泛化为通用本源计数法。
+- `two-layer-ontology` → 从本书Skills中移出：当前证据不足以将其作为《心体与性体》的独立方法；可能涉及牟宗三其他著作的跨书理论。
+- `panjiao-method` → 合并进 `zhu-biezi`：作为“朱子别子为宗”案例的项目评估流程。
+- `adopt-modify-doubt` → 合并进 `strongest-version-first`：作为最强版本重建后的评估结论分类。
+- `scope-declare` → 合并进 `wenxian-guishu`：将来源归属与阅读范围声明整合为一条证据链。
+
+## 使用纪律
+
+- R：只转述可核验的牟宗三原著论述；作者的规范性体系判断须标明归属。
+- I：基于原著思想的项目提炼，不代表牟宗三提出同名操作方法。
+- A1：区分原著内容、作者判教与项目迁移。
+- E：仓颉项目操作化流程，不得归为牟宗三原著步骤。
+- 对朱子、三系说和道统正旁的判断，须保留独立文本检验与反证空间。
