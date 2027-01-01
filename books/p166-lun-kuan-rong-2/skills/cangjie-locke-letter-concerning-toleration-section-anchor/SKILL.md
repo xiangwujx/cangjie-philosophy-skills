@@ -1,66 +1,46 @@
 ---
 name: cangjie-locke-letter-concerning-toleration-section-anchor
 description: |
-  当你引用一部结构特殊（书信体、无章节）的著作，页码各家不同、无法互认时使用：节号锚定——以通行标准本的节号为主锚，存疑处标区间；判据是「一处节号引用＋一条版本说明」。适用于学术写作、宣讲稿、教材编写、书评。不适用于须依特定纸本页码引用的出版事项（按该版）。英文触发： anchor by section, not page.
-source_book: 约翰·洛克《论宽容》
-source_chapter: 合规说明（锚点制度）
-tags: [locke, citation, cangjie]
-related_skills: [cangjie-locke-letter-concerning-toleration-atheist-exclusion, cangjie-locke-letter-concerning-toleration-epistle-genre, cangjie-locke-letter-concerning-toleration-definition-driven]
----
+  当引用《宽容书简》时使用。原作是一封连续书信，没有作者编排的章节；不同现代版本可能增加段落编号。引用必须注明拉丁原文或Popple译本的具体版次和页码。
+source_book: Project-level bibliographic tool for John Locke's Epistola de Tolerantia
+source_chapter: "Edition and paragraph-anchor management"
+source_edition: "1689 Latin original; 1689/1690 Popple English translations; 1963/1968 critical editions"
+provenance: project-tool
+tags: [locke, bibliography, citation, section-numbering]
+related_skills: [cangjie-locke-letter-concerning-toleration-epistle-genre, cangjie-locke-letter-concerning-toleration-toleration-limits]
+# 《宽容书简》版本与段落锚点管理
 
-# 引一本无章节的书简，按节号锚定
+## R — 项目级依据
+1689年拉丁原作是连续书信，不以作者编排的章节或统一的§1—§52结构呈现。现代校勘本、译本和数字文本可能增加段落编号、页码或段落ID；这些是具体版本的定位工具，不能倒推为原作的统一章节结构。
 
-## R — 原文 / 原著方法论资源
+## I — 方法骨架
+引用时先标明语言文本、版次、译者和出版信息，再使用该版本自己的页码或段落编号；不可跨版本混用编号。
 
-解析标锚点制度：全书为一封书简，通行版本分 52 节（§1—§52），以节号为主锚，节号存疑处注明区间（合规说明）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
-
-## I — 方法论骨架
-
-页码各家不同，就用节号。
-
-## A1 — 原著中的应用
-
-解析稿把节号锚定判为引用规范（合规说明）。
+## A1 — 本项目的版本锚点
+- 拉丁原作：*Epistola de Tolerantia*, Gouda, 1689。
+- 英译：William Popple, *A Letter Concerning Toleration*, London, 1689。
+- Popple英译第二版：1690年修订本，存在多处文字和排印修订。
+- 1765年重印本保留拉丁原文及英译，可作为拉丁文本的后期见证。
+- 1963/1968年校勘版提供拉丁文本、英译及版本对照。
+- David M. Hart数字文本加入唯一段落ID，并保留原版页码；段落ID是数字编辑锚点。
 
 ## A2 — 触发场景
+中文材料将文本称为“52节”，但引用的拉丁版、Popple英译或现代校勘本并未说明使用同一套节号。
 
-引「第 30 页」——别人的版本没有这一页。
+## E — 执行步骤
+1. 记录原文语言、版次、译者和出版年份。
+2. 确认该版本是否有作者原有的章节或段落编号。
+3. 若使用现代段落ID，标注编辑者或数字版本。
+4. 同时记录原书页码，便于跨版本复核。
+5. 对无统一编号的原文使用主题段落和页码定位。
+6. 不把译本或数字编辑编号写成原作固有结构。
 
-## E — 可执行步骤
-
-1. 写下要引的句子
-2. 查它在通行本节号
-3. 标节号与区间
-4. 写一条版本说明
-5. 核中译措辞差异
-6. 请人复核
-
-**预期产出**：引句、节号、区间、版本、措辞、复核。
-
-**判停条件**：须依特定纸本页码引用的出版事项，按该版。
+**预期产出**：版本信息、页码、段落ID和可复核引用锚点。
 
 ## B — 边界
+- “52节”不能在未说明版本时当作原作结构。
+- 1765年重印本不是1689年原始印本；引用时须标明重印版本。
+- Popple英译不能代替拉丁原文；有争议的关键词须回到拉丁文本核对。
 
-节号也有版本差异：解析标区间；故本卡要求写区间（合规说明）。
-
-### 使用纪律
-
-- R 段为解析稿对 合规说明 的转述。
-- 须一处节号引用。
-- 须一条版本说明。
-
-## 相关 Skills
-
-- `cangjie-locke-letter-concerning-toleration-atheist-exclusion`
-- `cangjie-locke-letter-concerning-toleration-epistle-genre`
-- `cangjie-locke-letter-concerning-toleration-definition-driven`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·洛克《论宽容》（解析稿：约翰·洛克《论宽容》Y.md）
-- **蒸馏日期**：2026-12-23。
+## 来源
+Locke, *Epistola de Tolerantia* (Gouda, 1689); William Popple's English translation (1689; corrected 1690); critical editions by Klibansky and Gough (1968).
