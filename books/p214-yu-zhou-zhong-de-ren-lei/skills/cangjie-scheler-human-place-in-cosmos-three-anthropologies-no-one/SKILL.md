@@ -55,7 +55,7 @@ related_skills: [cangjie-scheler-human-place-in-cosmos-layer-not-stage, cangjie-
 
 ## 相关 Skills
 
-- `cangjie-scheler-human-place-in-cosmos-lecture-expanded-not-system`
+- `cangjie-scheler-human-place-in-cosmos-layer-not-stage`
 - `cangjie-scheler-human-place-in-cosmos-layer-not-stage`
 - `cangjie-scheler-human-place-in-cosmos-type-critique-presupposition`
 
