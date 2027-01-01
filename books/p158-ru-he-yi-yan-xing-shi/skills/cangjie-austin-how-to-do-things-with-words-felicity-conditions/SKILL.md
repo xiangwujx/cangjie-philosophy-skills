@@ -1,66 +1,57 @@
 ---
 name: cangjie-austin-how-to-do-things-with-words-felicity-conditions
 description: |
-  当一件事没办成，大家习惯说「他说错了／说假了」，其实是程序不当或资格不足时使用：适当性核查——按程序、环境、主体、诚意四项查失当处；判据是「一项失当＋一条补救」。适用于仪式与会议主持、任命与授权、承诺与保证、程序审查。不适用于须依法律要件判定行为效力的司法事项（按法定）。英文触发： unhappy, not false.
-source_book: 约翰·兰肖·奥斯汀《如何以言行事》
-source_chapter: 第Ⅴ—Ⅶ讲
-tags: [austin, norm, cangjie]
-related_skills: [cangjie-austin-how-to-do-things-with-words-saying-is-doing, cangjie-austin-how-to-do-things-with-words-misuse-typology, cangjie-austin-how-to-do-things-with-words-explicit-formula]
----
+  当判断一个施为行为是否成功时使用：按A1、A2、B1、B2、Γ1、Γ2检查惯例程序、适当情境、参与者和执行方式。判据是“程序存在＋参与者适格＋执行正确完整＋必要意图/情感”。适用于言语行为分析；不能把六项压成笼统的四条。
+source_book: J. L. Austin《如何以言行事》
+source_chapter: "讲演二至四"
+provenance: author-concept
+tags: [austin, felicity, performative, cangjie]
+related_skills: [cangjie-austin-how-to-do-things-with-words-misuse-typology, cangjie-austin-how-to-do-things-with-words-explicit-formula, cangjie-austin-how-to-do-things-with-words-total-speech-situation]
 
-# 失败不是「假」，而是「不当」
+# 施为行为的六项适切条件
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-奥斯汀提出「适当条件」：施为话语的失败方式是「不当」（unhappy）而非虚假（第Ⅴ—Ⅶ讲）。
+Austin在讲演二提出六项适切条件：
+- A1：存在被接受的惯例程序，并具有某种惯例效果；
+- A2：相关人员和情境必须适合该程序；
+- B1：参与者必须正确执行程序；
+- B2：程序必须完整执行；
+- Γ1：若程序预设参与者具有某种思想、感情或意图，参与者必须确实具有；
+- Γ2：参与者必须随后按相应方式行事。
+A、B类条件失败通常导致“失误”（misfire）；Γ类条件失败则构成“滥用”（abuse）。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+依次检查程序、情境、参与者、执行和真诚条件，不用一句“说了就算”代替检验。
 
-没办成，先查程序，再查人。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把不当类型学判为核心立论第②条（第Ⅴ—Ⅶ讲）。
+Austin以婚姻、命名、承诺等惯例行为说明：程序必须存在，参与者和场景必须适当，程序须正确且完整执行；某些行为还要求参与者有相应意图并后续履行。
 
 ## A2 — 触发场景
 
-仪式没走对，被说成「他说谎」。
+有人声称已经承诺、命名或宣布某事，却没有确认自己是否具备权限、程序是否成立或执行是否完整。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下那件没办成的事
-2. 查程序是否齐全
-3. 查场合与时机是否合适
-4. 查主体是否有资格
-5. 查是否真诚执行
-6. 写补救办法并执行
+1. 对照A1：是否存在被接受的惯例程序？
+2. 对照A2：参与者和情境是否适当？
+3. 对照B1：程序是否正确执行？
+4. 对照B2：程序是否完整执行？
+5. 对照Γ1：必要的思想、感情和意图是否真实存在？
+6. 对照Γ2：参与者是否按承诺或程序要求继续行动？
 
-**预期产出**：事、程序、场合、主体、诚意、补救。
-
-**判停条件**：须依法律要件判定行为效力的司法事项，按法定。
+**预期产出**：A/B/Γ六项检查表及失败位置。
 
 ## B — 边界
 
-适当性也会被滥用为挑刺：解析限四类；故本卡四项逐查（第Ⅴ—Ⅶ讲）。
+- 六项条件不是所有语言行为的统一法律规则；它们分析的是特定惯例施为行为。
+- Γ类条件失败与A/B类失败不同，不能混称为程序无效。
+- 现实合同或公权力行为仍须按具体法律制度判断。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第Ⅴ—Ⅶ讲 的转述。
-- 须一项失当。
-- 须一条补救。
+*How to Do Things with Words*, Lecture II, “Conditions for Happy Performative”。
 
-## 相关 Skills
-
-- `cangjie-austin-how-to-do-things-with-words-saying-is-doing`
-- `cangjie-austin-how-to-do-things-with-words-misuse-typology`
-- `cangjie-austin-how-to-do-things-with-words-explicit-formula`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·兰肖·奥斯汀《如何以言行事》（解析稿：约翰·兰肖·奥斯汀《如何以言行事》.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
