@@ -1,66 +1,49 @@
 ---
 name: cangjie-plessner-levels-of-the-organic-and-man-three-anthropological-laws
 description: |
-  当你要给人下定义（什么是人、什么算人的能力）却只能列举特征时使用：三定律核——按三条结构定律下定义；判据是「三条定律各一条＋一句界说」。适用于课程目标、评价框架、伦理讨论、人工智能边界讨论。不适用于须依法律界定主体资格的事项（按法律）。英文触发： three anthropological laws.
+  当需要综合说明人的存在结构时使用：分别检查自然的人工性、中介的直接性和乌托邦立场三条人类学定律；判据是“三条定律各自的含义＋它们如何共同刻画人的存在方式”。适用于哲学人类学、教育与文化分析。不用于把三条定律变成一般人格测评量表。英文触发： the three anthropological laws.
 source_book: 赫尔穆特·普列斯纳《有机体和人的阶段》
-source_chapter: 第七章（三条人类学定律）
+source_chapter: 第七章（Die Sphäre des Menschen；三条人类学定律）
 tags: [plessner, anthropology, cangjie]
 related_skills: [cangjie-plessner-levels-of-the-organic-and-man-artificial-naturalness, cangjie-plessner-levels-of-the-organic-and-man-mediated-immediacy, cangjie-plessner-levels-of-the-organic-and-man-eccentric-positionality]
----
 
-# 三条定律：人造、中介、定位
+# 三条定律：自然的人工性、中介的直接性、乌托邦立场
 
-## R — 原文 / 原著方法论资源
+## R — 原著依据
 
-解析述第七章：人的领域以三条人类学定律刻画——自然的人工性、中介的直接性、定位性（离心）（第七章；核验范围）。
+普列斯纳在人的领域提出三条人类学定律：自然的人工性（natürliche Künstlichkeit）、中介的直接性（vermittelte Unmittelbarkeit）和乌托邦立场（utopischer Standort）。它们共同刻画人如何依靠人工创造生活、如何通过中介获得直接经验，以及为何无法在任何固定位置上完全安顿自身。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从人的自然不足、经验中介和无固定终点的自我定位三个方面，综合刻画人的存在结构。
 
-不是列特征，是说结构。
+## A — 触发场景
 
-## A1 — 原著中的应用
-
-解析稿把三条定律判为第七章骨架（第七章）。
-
-## A2 — 触发场景
-
-「人是有理性的动物」——然后没了。
+定义人或人的能力时，只能列出理性、语言、工具使用等特征，却无法说明这些特征如何构成一种整体存在方式。
 
 ## E — 可执行步骤
 
-1. 写下你要定义的东西
-2. 写它在人工性上的表现
-3. 写它在中介性上的表现
-4. 写它在定位性上的表现
-5. 合成一句界说
-6. 用两个例子检验
+1. 检查人的自然人工性：人需要通过工具、制度、语言和文化创造生活条件。
+2. 检查中介的直接性：人的直接经验如何通过身体、符号、实践和文化中介形成。
+3. 检查乌托邦立场：人为何无法在某个固定位置上完全安顿自己，并持续与自身和世界保持距离。
+4. 说明三条定律之间的联系，而不是把它们写成互不相关的特征清单。
+5. 用具体的人类实践检验这套界说是否能解释其结构。
 
-**预期产出**：对象、三表现、界说、两例、检验。
-
-**判停条件**：须依法律界定主体资格的事项，按法律。
+**预期产出**：三条定律的定义、相互关系、实践例证和适用边界。
 
 ## B — 边界
 
-定律式定义较抽象：解析要求举例；故本卡要求两例（第七章）。
-
-### 使用纪律
-
-- R 段为解析稿对 第七章、核验范围 的转述。
-- 须三条定律各一条。
-- 须一句界说。
+- 第三条定律是“乌托邦立场”，不是“定位性”。定位性和离心定位性是相关基础概念，但不能代替第三条定律。
+- 乌托邦立场不等于政治理想主义，也不只是“人能换位思考”。
+- 三条定律是普列斯纳哲学人类学中的结构性命题，不是可直接用于个体打分的三项指标。
+- 将三条定律转化为课程、组织或AI分析表，是项目级操作化，不是作者原文程序。
 
 ## 相关 Skills
 
-- `cangjie-plessner-levels-of-the-organic-and-man-artificial-naturalness`
-- `cangjie-plessner-levels-of-the-organic-and-man-mediated-immediacy`
-- `cangjie-plessner-levels-of-the-organic-and-man-eccentric-positionality`
+- `cangjie-plessner-levels-of-the-organic-and-man-artificial-naturalness`：自然的人工性。
+- `cangjie-plessner-levels-of-the-organic-and-man-mediated-immediacy`：中介的直接性。
+- `cangjie-plessner-levels-of-the-organic-and-man-eccentric-positionality`：理解乌托邦立场的定位结构基础。
 
-## 审计信息
+## 来源
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：赫尔穆特·普列斯纳《有机体和人的阶段》（解析稿：赫尔穆特·普列斯纳《有机体和人的阶段》.md）
-- **蒸馏日期**：2026-12-23。
+Helmuth Plessner, *Die Stufen des Organischen und der Mensch* (Berlin: Walter de Gruyter, 1928), Chapter VII, “Die Sphäre des Menschen”.
