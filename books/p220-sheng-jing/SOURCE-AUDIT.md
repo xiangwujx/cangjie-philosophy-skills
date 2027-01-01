@@ -482,3 +482,16 @@
 - **语义边界**：《箴言》31:8的“不能说话者”按上下文多解释为缺乏能力或条件为自己辩护的人，不应简单限定为生理性语言障碍；31:9的“为贫穷者伸辩”属于维护其权利，不是谴责贫困者。
 - **原文与解释核对**：希伯来文文本 https://www.sefaria.org/Proverbs.31.1-9；NET Bible注释 https://classic.net.bible.org/passage.php?passage=Pro+31%3A8%2C9；SIL翻译注释 https://tips.translation.bible/tip_verse/prov-31-8/；传统注释辅助 https://biblicalstudies.org.uk/pdf/e-books/whybray_r-n/proverbs_new-century_bible_whybray_r-n.pdf。
 - **结论**：不新增Skill，P220仍为25张文本方法卡、4张项目级工具；王权约束卡获得“限制自身权力”与“积极维护弱者权利”两个互补维度。
+
+
+### 《路加福音》19:1–10撒该故事：个体补偿与群体问责的边界（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《路加福音》19:1–10，并将其作为 `cangjie-bible-public-grievance-and-restitution-process` 的比较文本，不新增独立Skill。
+
+- **文本观察**：19:1–7叙述撒该接待耶稣及群众的议论；19:8中撒该提出将财产一半分给穷人，并对若曾欺诈取得的财物按四倍偿还；19:9–10将事件置于救恩临到和寻找失丧者的叙事框架。
+- **解释争议**：δίδωμι（“给”）与 ἀποδίδωμι（“偿还”）为现在时形式。研究中既有将其理解为惯常行为、从而强调撒该获得平反的读法，也有将其理解为当下提出的未来行动承诺、从而强调生命转变的读法。现有材料不足以把争议压成唯一结论。
+- **方法处理**：不新增卡；在既有群体申诉与补偿卡中补入个体责任回应的比较维度：识别不义获利、区分慈善分享与受害者补偿、提出可核查的返还承诺，并以实际履行检验改变。
+- **与《尼希米记》5章的区别**：《尼希米记》叙述多户家庭的群体申诉、公开质询、责任主体承诺及制度性纠正；撒该故事聚焦个体与耶稣相遇后的资源分享和补偿声明，没有展示完整的受害者申诉、调查、裁决与监督机制。两者互补，不能把个体自愿补偿等同于制度问责。
+- **边界**：不得把撒该此前实施欺诈写成文本已无争议证明的事实；不得以慈善捐赠替代对具体受害者的补偿；不得以责任人自愿承诺取代合法调查、受害者权利和制度监督。
+- **原文与研究核对**：SBLGNT希腊文《路加福音》19章 https://www.biblegateway.com/passage/?search=Luke+19%3A1-10&version=SBLGNT；IVP New Testament Commentary, “Saving the Lost: Zacchaeus (19:1–10)” https://www.biblegateway.com/resources/ivp-nt/Saving-Lost-Zacchaeus；Sigurd Grindheim, “Luke, Paul, and the Law,” *Novum Testamentum* 56 (2014), 335–358 https://www.sigurdgrindheim.com/Luke%20Paul%20Law.pdf；“The Enthymeme in Luke 19:9 and the Salvation of Zacchaeus,” *Tyndale Bulletin* 73 (2022), 119–147 https://www.tyndalebulletin.org/article/38680-the-enthymeme-in-luke-19-9-and-the-salvation-of-zacchaeus。
+- **结论**：不新增Skill；P220维持25张文本方法卡和4张项目级工具。既有补偿卡从群体层面的制度纠正，增加个体层面的责任回应对照，同时明确两种情境不可互相替代。
