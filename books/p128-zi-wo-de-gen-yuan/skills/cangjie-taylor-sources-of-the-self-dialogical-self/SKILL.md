@@ -1,7 +1,7 @@
 ---
 name: cangjie-taylor-sources-of-the-self-dialogical-self
 description: |
-  当你把自我成长理解为「独自想清楚」而回避与人对话时使用：对话检验——列出三个能真正反驳你的对话者，各约一次；判据是「三位对话者＋一次被改变的看法」。适用于干部成长、学术写作、家庭教育、心理咨询对谈。不适用于须独立完成的保密判断（按保密）。英文触发： the self is dialogical.
+  当你把身份理解为完全由个人独立生成，忽略关系、语言和共同体的塑造时使用：对话关系网检验——识别形成自我定义的早期交谈者、当前对话对象及相关文本传统，再通过对话澄清自我理解。判据是「关系网＋关键语言＋一处经对话澄清的判断」。适用于干部成长、学术写作、家庭教育、心理咨询对谈。不适用于须独立完成的保密判断（按保密）。英文触发： the self is dialogical.
 source_book: 查尔斯·泰勒《自我的根源》
 source_chapter: 第二章 The Self in Moral Space, pp.35–39（学术研究引用；原著正文待直接核验）
 tags: [taylor, dialogue, cangjie]
