@@ -3,7 +3,8 @@ name: cangjie-boethius-consolation-false-goods
 description: |
   当一个人不断追逐（钱、名、权、享乐）却始终不满足时使用：赝品识别——查这类善为何「越多越缺」（可分割、可比较、需他人承认），再找它模仿的是哪种真善；判据是「一处赝品判定＋一处替代」。适用于消费批判、成功焦虑、组织激励、青年引导。不适用于须依市场规则做经营决策的场合（按经营）。英文触发： counterfeit goods of the soul.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: 卷三；1.2 个人压力
+source_chapter: Book III Prosa 2–8: Wealth, Honour, Power, Fame and Pleasure
+provenance: author_critique_of_partial_goods_plus_project_level_value_audit
 tags: [boethius, goods, cangjie]
 related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-evil-and-providence]
 ---
