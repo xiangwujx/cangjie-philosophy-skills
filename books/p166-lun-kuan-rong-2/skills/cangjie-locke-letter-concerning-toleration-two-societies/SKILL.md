@@ -8,7 +8,7 @@ source_edition: "1689 Latin original; compare Popple's 1689 English translation 
 provenance: author-argument
 tags: [locke, toleration, civil-government, church, jurisdiction]
 related_skills: [cangjie-locke-letter-concerning-toleration-cannot-force-belief, cangjie-locke-letter-concerning-toleration-voluntary-church, cangjie-locke-letter-concerning-toleration-boundary-analysis]
-# 区分公民政府与教会的目的和权限
+# 公民政府与教会：目的与管辖分立
 
 ## R — 原著依据
 洛克把公民政府的职责限定为保护生命、自由、健康和财产等公民利益；政府的强制权不能扩展到灵魂得救。教会则是人们自愿联合、为公共敬拜和灵魂得救而形成的社团。两者目的不同，权限和可使用的手段也不同：政府拥有法律与强制力，教会依靠教导、规约和成员自愿遵守。
