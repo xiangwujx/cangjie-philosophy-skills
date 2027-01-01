@@ -10,7 +10,7 @@ related_skills: [cangjie-taylor-sources-of-the-self-inescapable-framework, cangj
 
 # 「我是谁」其实是「我朝哪儿走」
 
-## R — 原著论点的解析稿转述（待原文核验）
+## R — 二手研究所引原著论点的转述（原文待直接核验）
 
 身份与道德空间中的定向密切相关：一个人通过其承诺和认同所构成的视野，判断何者有价值、何者值得做，以及自己赞成或反对什么。学术研究将该论证定位于第二章“The Self in Moral Space”，尤其pp.27–30；本轮尚未取得该章合法原文直接核对。
 
