@@ -12,7 +12,7 @@ related_skills: [cangjie-plato-apology-identity-by-negation, cangjie-plato-apolo
 
 ## R — 原文 / 原著方法论资源
 
-牛虻隐喻：哲学家作为城邦的牛虻，其存在价值恰恰在于对集体自满的刺痛；苏格拉底因此提出以「公费供养」为「刑罚」（3 第四环；4 第四章）。
+苏格拉底把自己比作神赐给城邦的牛虻，职责是唤醒、劝告并刺痛这匹庞大的马（30e–31c）。他后来提出自己更应获得公餐（36d–37a），那是他认为应得的荣誉，不是刑罚；其后才提出罚款方案（38b）。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-plato-apology-identity-by-negation, cangjie-plato-apolo
 
 ## A1 — 原著中的应用
 
-解析稿把牛虻隐喻列为核心概念，并把「哲学家的尊严」判为第四章要义（4 第四章；3 第四环）。
+牛虻隐喻见30e–31c；公餐提议见36d–37a，两者在论证中位置和功能不同。
 
 ## A2 — 触发场景
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-plato-apology-identity-by-negation, cangjie-plato-apolo
 
 ## B — 边界
 
-牛虻会死：解析稿记录了其代价；故本卡要求先算代价（3 第四环）。
+牛虻隐喻说明苏格拉底理解自己的公共哲学使命；现代批评者的表达方式、事实核验与代价评估属于项目级应用。不能把公餐提议误称为刑罚（30e–31c；36d–37a）。
 
 ### 使用纪律
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-apology-identity-by-negation, cangjie-plato-apolo
 - `cangjie-plato-apology-elenchus`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：区分30e–31c牛虻隐喻与36d–37a公餐提议；公餐是荣誉，不是刑罚。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
