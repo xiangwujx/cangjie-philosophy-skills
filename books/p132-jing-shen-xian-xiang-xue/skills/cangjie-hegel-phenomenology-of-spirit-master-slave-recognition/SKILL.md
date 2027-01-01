@@ -3,7 +3,8 @@ name: cangjie-hegel-phenomenology-of-spirit-master-slave-recognition
 description: |
   当你分析一段支配关系（主仆、上下级、家长与孩子、平台与劳动者）到底谁依赖谁时使用：承认分析——查双方各自从对方那里得到什么、谁承担了转化的劳动、谁能离开；判据是「一处依赖判断＋一处反转证据」。适用于劳动关系、家庭关系、组织权力、国际关系。不适用于须依合同与法律处理的权利义务（按法定）。英文触发： who depends on whom?
 source_book: 格奥尔格·黑格尔《精神现象学》
-source_chapter: 质控说明 承认理论法源；第四章
+source_chapter: B.I Self-Consciousness: Lordship and Bondage
+provenance: hegel_textual_recognition_dialectic_plus_project_level_power_relation_transfer
 tags: [hegel, recognition, cangjie]
 related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangjie-hegel-phenomenology-of-spirit-unhappy-consciousness, cangjie-hegel-phenomenology-of-spirit-spirit-ethical-world]
 ---
@@ -12,7 +13,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## R — 原文 / 原著方法论资源
 
-主奴辩证法：主人通过奴隶获得承认，却因不亲自面对对象而失去实质；奴隶在劳动与塑形中获得自我意识——承认关系的实质是相互的（质控说明 引《法哲学原理》篇；第四章）。
+主奴关系展示自我意识对另一自我意识的依赖：主人要求承认，却从一个被支配者那里获得承认，因而其承认具有不充分性；奴隶通过恐惧、服务和劳动改变对象并形成自我关系。此处属于《精神现象学》的自我意识辩证法。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +23,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## A1 — 原著中的应用
 
-解析稿引库内《法哲学原理》篇，把「人格承认」判为主奴辩证法的法权延伸（质控说明）。
+主奴关系的原文论证位于自我意识部分B.I。本卡将其迁移到现代组织关系时，需明确这是结构类比；法权上的人格、所有权与契约承认应另引《法哲学原理》。
 
 ## A2 — 触发场景
 
@@ -43,7 +44,7 @@ related_skills: [cangjie-hegel-phenomenology-of-spirit-ladder-not-system, cangji
 
 ## B — 边界
 
-承认不等于平权：解析稿所述为意识结构；故本卡要求配实际制度（质控说明）。
+主奴关系不能直接作为现代雇佣、家庭或平台关系的经验模型；劳动本身也不自动带来解放。现代应用必须补充法律权利、退出能力、议价结构和制度保障。
 
 ### 使用纪律
 
