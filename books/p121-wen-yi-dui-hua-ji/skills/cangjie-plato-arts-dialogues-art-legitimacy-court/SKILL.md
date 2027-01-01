@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-arts-dialogues-mimetic-two-layers, cangjie-plato-
 
 好看是入场券，做了什么才是判词。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「法庭—阶梯—天平」判为全书思维模型，并以「灵魂功效主义」为推理引擎（第3节）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-arts-dialogues-mimetic-two-layers, cangjie-plato-
 - `cangjie-plato-arts-dialogues-pleasure-scale`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：限定《理想国》第十卷批判对象为模仿性诗歌，补入607c–608b申辩空间及《伊安篇》《斐德若篇》跨篇差异。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
