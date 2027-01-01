@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-theaetetus-koina-test, cangjie-plato-theaetetus-t
 
 看到是材料，判断才是知识。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把这条链判为须还原的核心论证，并要求说出哪个前提最可争议（一 层3）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-theaetetus-koina-test, cangjie-plato-theaetetus-t
 - `cangjie-plato-theaetetus-transfer-to-judgment`
 
 ## 审计信息
+
+- **2027-01-01原文核验修订**：限定为反驳“知识等同感知”，不泛化为否定感官认识。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
