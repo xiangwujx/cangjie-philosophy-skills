@@ -3,7 +3,7 @@ name: cangjie-ockham-sentences-relation-ontology-audit
 description: |
   当关系、过程、运动或其他理论项目被直接当作额外实体，或有人认为不承认独立实体就等于否认相关事实时使用。依奥卡姆《Ordinatio》第一卷第三十辨第一问、第三十五辨第四问及《Reportatio》第二卷相关问题，区分关系/过程事实与额外实体，并检验新增本体承诺是否必要。英文触发：audit whether a relation or process requires an extra entity.
 source_book: 威廉·奥卡姆《彼得·伦巴德〈箴言集〉注释》第一卷《Ordinatio》及第二、三、四卷《Reportatio》
-source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
+source_chapter: Ordinatio I, d.7 qq.1–2, d.10 q.1, d.11 q.2, d.23 q. unica, d.13 q.1, d.14 qq.1–2, d.15 q.1, d.18 q.1, d.26 q.1, d.28 q. unica, d.30 qq.1–4, d.35 q.4；Reportatio II, qq.1–2, q.7, q.9（SCTA拉丁转录，Lyon 1495, pp.297v–299v；OTh V逐行映射待核）, q.18；Reportatio III, q.1；Reportatio IV, qq.6, 8–9；Opera Theologica IV (1979), pp.270–321, 396, 470–473；V (1981)
 tags: [ockham, metaphysics, relations, ontology, nominalism, cangjie]
 related_skills: [cangjie-ockham-sentences-real-vs-mental-distinction, cangjie-ockham-sentences-universal-concept, cangjie-ockham-sentences-priority-relations]
 ---
@@ -42,6 +42,28 @@ Reportatio II, q.7（OTh V, p.119及后续页）讨论局部运动是否在运�
 
 这与d.30 q.1的关系分析采用相同的审查结构：承认“运动发生”这一事实，不等于承认另有一个独立的“运动小实体”。但不能把中世纪局部运动论直接等同现代事件本体论或物理学的运动定义。
 
+### 补充：用排除条件构造“位格/假体”的名义定义（Ordinatio I, d.23, q. unica）
+
+奥卡姆在d.23 q.un.给出位格的定义：*persona est natura intellectualis completa quae nec sustentificatur ab alio, nec est nata facere per se unum cum alio sicut pars*。可拆为四个判准：
+
+1. **理智性（intellectualis）**：排除偶性、非感知性对象及非理性实体。
+2. **完整性（completa）**：排除作为实体部分的理智灵魂；它虽是理智性的，却不是实体范畴中的完整自然。
+3. **不由他者支持（nec sustentificatur ab alio）**：排除基督的人性；它不是位格，因为它由神圣假体支持。
+4. **不作为部分与他者构成一个自为整体（nec est nata facere per se unum cum alio sicut pars）**：排除不满足该独立性条件的候选项；奥卡姆在此用它排除神圣本质作为位格的候选。
+
+这一定义不是简单列举“理智、完整”等正面属性，而是通过不同排除条件筛选候选者。每个限定语都处理不同的失败类型：非理性、部分性、被支持性，以及作为部分参与构成一个自为整体的结构。不能将四个条件压缩为“独立存在”一个含混概念。
+
+**执行步骤：**
+1. 先写出待定义对象的正面类型：它是否属于理智性自然。
+2. 检查其是否为完整实体，还是某个更大实体的部分。
+3. 检查它是否由另一假体/主体支持而存在；区分被支持与一般因果依赖。
+4. 检查它是否本性上适合与另一项作为部分构成一个自为整体。
+5. 对每个不满足条件的候选者，明确是哪一条排除条件起作用；不要用一个宽泛的“独立性”标签代替分析。
+6. 区分“位格”与“假体”在此处的名义定义及其神学应用，不把定义条件直接推广为所有个体的普遍个体化原则。
+
+**边界：**该定义用于位格/假体的形而上学与三位一体、基督论讨论。可迁移的是以互不重复的排除条件构造名义定义；不能把“由他者支持”与现代因果依赖、制度依赖或社会关系简单等同。
+
+来源：Ockham, *Ordinatio* I, d.23, q. unica, OTh IV, pp.61–63；拉丁定义及逐项排除说明见OTh VI, vol.6, *Introductio*, 引用OTh IV, pp.61–63；另参“概念人格在奥卡姆《箴言集注》中的形成”相关研究。
 ### 补充：区分行动者、行动原则与构成主体的关系（Ordinatio I, d.7, qq.1–2）
 
 这一角色区分可由Lyon 1495的d.10 q.1进一步限定：奥卡姆在讨论圣灵是否由意志作为生产原则时，称意志是圣灵发出的生产原则；但“意志”作为属性名称不能因此被理解为一个与神圣本质并列的独立实体。它可以指称神圣本质，同时内涵意愿活动及其特定生产方式。因而应同时保留两点：不同生产方式（自然/理智与意志）在论证上有区别；其原则名称不必对应多个现实绝对实体。来源：SCTA/LombardPress, *Ordinatio* I, d.10 q.1, resource *wo8uy7-d1e834*, Lyon 1495, pp.172v–174r。
