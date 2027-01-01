@@ -3,7 +3,7 @@ name: cangjie-li-deshun-axiology-two-scales
 description: |
   当你把「符合事实」当成「应该如此」，或反过来用「我们需要」取代事实核查时使用：双尺并量——客体尺度（是不是这样）与主体尺度（对我们意味着什么），两者不可互相顶替；判据是「双尺各一句＋一处混用纠正」。适用于方案评审、调研报告、新闻报道、宣讲。不适用于纯事实核查（按事实）。英文触发： the object's measure and the subject's measure.
 source_book: 李德顺《价值论：一种主体性的研究》
-source_chapter: 三 2.1 命题三；一 层3 主链
+source_chapter: "第一篇第二章《价值的本性》第一节；解析稿锚点：三2.1命题三"
 tags: [li-deshun, method, cangjie]
 related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-deshun-axiology-value-fact, cangjie-li-deshun-axiology-universal-particular]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-li-deshun-axiology-relation-not-attribute, cangjie-li-d
 
 说得对，和对我有用，是两件事。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「两个尺度」列为全书方法核心，并指出其为第二章难点之一（三 2.1；一 层3）。
 
