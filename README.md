@@ -175,7 +175,7 @@
 | 168 | 田边元《种的逻辑的世界图式》 | 12 张 | `books/p146-zhong-de-luo-ji-de-shi/` |
 | 169 | 《目录索引》 | 未开工 | — |
 | 170 | 第欧根尼·拉尔修《名哲言行录》 | 12 张 | `books/p148-ming-zhe-yan-xing-lu/` |
-| 171 | 米夏埃尔·兰德曼‌《哲学人类学》 | 12 张 | `books/p149-zhe-xue-ren-lei-xue/` |
+| 171 | 米夏埃尔·兰德曼《哲学人类学》 | 9 张作者方法Skill（另有3项项目级工具；完整正文未取得） | `books/p149-zhe-xue-ren-lei-xue/` |
 | 172 | 米歇尔·福柯《疯癫与文明》 | 12 张 | `books/p150-feng-dian-yu-wen-ming/` |
 | 173 | 米歇尔·福柯《知识考古学》 | 12 张 | `books/p151-zhi-shi-kao-gu-xue/` |
 | 174 | 米歇尔·福柯《规训与惩罚》 | 12 张 | `books/p152-gui-xun-yu-cheng-fa/` |
