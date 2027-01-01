@@ -164,7 +164,7 @@
 | 157 | 汉斯-格奥尔格·伽达默尔《真理与方法》 | 12 张 | `books/p135-zhen-li-yu-fang-fa/` |
 | 158 | 汉斯·约纳斯《生命的现象：迈向一种哲学生物学》 | 12 张 | `books/p136-sheng-ming-de-xian-xiang/` |
 | 159 | 波爱修斯《哲学的慰藉》 | 12 张 | `books/p137-zhe-xue-de-wei-jie/` |
-| 160 | 海因里希·李凯尔特《文化科学和自然科学》 | 12 张 | `books/p138-wen-hua-ke-xue-he-zi-ran/` |
+| 160 | 海因里希·李凯尔特《文化科学和自然科学》 | 6 张作者方法Skill（另有5项项目级研究工具） | `books/p138-wen-hua-ke-xue-he-zi-ran/` |
 | 161 | 牟宗三《心体与性体》 | 12 张 | `books/p139-xin-ti-yu-xing-ti/` |
 | 162 | 王阳明《传习录》 | 12 张 | `books/p140-chuan-xi-lu/` |
 | 163 | 玛莎·努斯鲍姆《善的脆弱性》 | 12 张 | `books/p141-shan-de-cui-ruo-xing/` |
