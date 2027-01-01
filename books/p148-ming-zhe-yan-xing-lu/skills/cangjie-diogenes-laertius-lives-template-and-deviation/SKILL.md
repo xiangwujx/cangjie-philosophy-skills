@@ -1,66 +1,60 @@
 ---
 name: cangjie-diogenes-laertius-lives-template-and-deviation
 description: |
-  当你用一套统一格式整理资料，某个对象怎么也套不进去，你想硬塞时使用：偏离记录——保留模板，同时单列偏离项并说明原因；判据是「一处偏离＋一条原因」。适用于档案编目、案例库、教材编写、考核材料。不适用于须严格按格式报送的法定报表（按报表）。英文触发： note the deviation.
+  当整理人物或案例材料时，统一模板容易遗漏对象特有信息时使用：最小字段＋例外字段——保留可比较的共同字段，同时记录无法纳入的独特材料；判据是“共同字段表＋例外说明”。适用于人物档案、案例库和研究资料整理。不适用于把第欧根尼的全书误说成使用严格统一模板。英文触发： common fields and documented exceptions.
 source_book: 第欧根尼·拉尔修《名哲言行录》
-source_chapter: 一 第 3 层；卷十 10.16–21
-tags: [laertius, structure, cangjie]
-related_skills: [cangjie-diogenes-laertius-lives-skeleton-first, cangjie-diogenes-laertius-lives-citation-chain, cangjie-diogenes-laertius-lives-variant-reading]
+source_chapter: 项目级资料编排工具；比较各卷人物条目
+tags: [laertius, structure, archive, cangjie]
+related_skills: [cangjie-diogenes-laertius-lives-skeleton-first, cangjie-diogenes-laertius-lives-four-layers-of-material, cangjie-diogenes-laertius-lives-archive-not-answer]
 ---
 
-# 统一模板，与那一卷的偏离
+# 统一字段与例外记录：不强迫每个人物套同一模板
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据与归属层级
 
-各卷用统一模板，但卷十以书信支撑学说、含遗嘱等内容，属偏离模板者（一 第 3 层；10.16–21）。
-
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+《名哲言行录》各人物条目并非严格统一模板：有些详述生平、师承和教义，有些保存大量言论、轶事、著作目录、遗嘱或书信。把共同字段与例外字段分开，是现代档案整理工具，不是第欧根尼的固定编纂程序。
 
 ## I — 方法论骨架
 
-套不进去的，往往最有信息。
+统一字段用于比较，例外字段用于保留对象差异；模板服务于材料，不让材料服从模板。
 
-## A1 — 原著中的应用
+## A1 — 项目工具依据
 
-解析稿把「指出哪一卷偏离模板」判为第 3 层达标条件（一 第 3 层）。
+全书各卷与第十卷伊壁鸠鲁条目呈现不同的材料密度和文体组合，说明不能假定每个人物都按相同格式记录。
 
 ## A2 — 触发场景
 
-为了整齐，把特别的一份删掉。
+某个人物有遗嘱、书信或著作目录，现有模板没有对应栏目，整理者准备删除或硬塞。
 
 ## E — 可执行步骤
 
-1. 找出套不进模板的条目
-2. 写它特殊在哪（三条）
-3. 写它承载的独有信息
-4. 单列一栏并注原因
-5. 告知使用者如何检索
-6. 定期复查是否可并回
+1. 设定最少的共同字段，如姓名、时代、师承、主要思想。
+2. 对每个人物按实际材料填写共同字段。
+3. 将书信、遗嘱、轶事、著作目录等放入独立例外字段。
+4. 说明例外材料为何重要、来源何在。
+5. 检查模板是否遮蔽人物之间的真实差异。
+6. 根据使用目的调整字段，不把模板当作原著结构。
 
-**预期产出**：条目、特殊处、独有信息、单列、检索、复查。
+**预期产出**：共同字段、例外字段、材料来源、缺项说明。
 
-**判停条件**：须严格按格式报送的法定报表，按报表格式。
+**判停条件**：法定报表或有强制规范的正式材料，遵循相应格式要求。
 
 ## B — 边界
 
-偏离会破坏可比性：解析保留模板主体；故本卡要求单列不并毁（一 第 3 层）。
-
-### 使用纪律
-
-- R 段为解析稿对 一、卷十 的转述。
-- 须一处偏离。
-- 须一条原因。
+- 第欧根尼没有为所有人物设置严格统一模板。
+- 条目长短不一不必然表示重要性差异，也可能反映资料保存状况。
+- 本卡是现代档案工具，不是作者原著方法。
 
 ## 相关 Skills
 
 - `cangjie-diogenes-laertius-lives-skeleton-first`
-- `cangjie-diogenes-laertius-lives-citation-chain`
-- `cangjie-diogenes-laertius-lives-variant-reading`
+- `cangjie-diogenes-laertius-lives-four-layers-of-material`
+- `cangjie-diogenes-laertius-lives-archive-not-answer`
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：第欧根尼·拉尔修《名哲言行录》（解析稿：第欧根尼·拉尔修《名哲言行录》.md）
-- **蒸馏日期**：2026-12-23。
+- **V1 来源定位**：全书各卷与第十卷10.16–154。
+- **V2 可执行性**：含共同字段、例外字段和缺项说明。
+- **V3 归属纪律**：明确为项目级整理工具。
+- **底本**：Hicks 1925希腊文数字文本；详见 SOURCE-ACCESS.md。
+- **蒸馏日期**：2027-01-01。
