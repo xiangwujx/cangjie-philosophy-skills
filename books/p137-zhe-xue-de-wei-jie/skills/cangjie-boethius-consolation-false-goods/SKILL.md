@@ -3,7 +3,7 @@ name: cangjie-boethius-consolation-false-goods
 description: |
   当一个人不断追逐（钱、名、权、享乐）却始终不满足时使用：赝品识别——查这类善为何「越多越缺」（可分割、可比较、需他人承认），再找它模仿的是哪种真善；判据是「一处赝品判定＋一处替代」。适用于消费批判、成功焦虑、组织激励、青年引导。不适用于须依市场规则做经营决策的场合（按经营）。英文触发： counterfeit goods of the soul.
 source_book: 波爱修斯《哲学的慰藉》
-source_chapter: Book III Prosa 2–8: Wealth, Honour, Power, Fame and Pleasure
+source_chapter: Book III Prosa IV–VIII: Honour, Power, Fame, Pleasure and the critique of external goods; Prosa IX summarizes false happiness
 provenance: author_critique_of_partial_goods_plus_project_level_value_audit
 tags: [boethius, goods, cangjie]
 related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-consolation-wheel-of-fortune, cangjie-boethius-consolation-evil-and-providence]
@@ -13,7 +13,7 @@ related_skills: [cangjie-boethius-consolation-true-happiness, cangjie-boethius-c
 
 ## R — 原文 / 原著方法论资源
 
-卷三分别考察财富、荣誉、权力、名声与快乐，指出这些外在或局部之善不能单独提供自足、稳定而完整的幸福。把“可分割、可比较、依赖他人承认”列为检查维度，是本项目对相关论证的分析性归纳，并非原著统一提出的三项判准。
+Book III Prosa IV–VIII分别考察荣誉、权力、名声与身体快乐等外在或局部之善；Prosa IX总结虚假幸福的形式及其不足。财富问题在此前相关论证中已出现。文本指出这些局部之善不能单独提供自足、稳定而完整的幸福。把“可分割、可比较、依赖他人承认”列为检查维度，是本项目对相关论证的分析性归纳，并非原著统一提出的三项判准。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
