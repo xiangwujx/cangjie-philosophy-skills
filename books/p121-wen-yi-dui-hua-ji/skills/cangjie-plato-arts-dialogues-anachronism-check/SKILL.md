@@ -20,7 +20,7 @@ related_skills: [cangjie-plato-arts-dialogues-art-legitimacy-court, cangjie-plat
 
 他没有「艺术」这个词，别替他造。
 
-## A1 — 原著中的应用
+## A1 — 对应论述与分析依据
 
 解析稿把「艺术体系是 18 世纪的发明」判为研究者层的关键提醒（第2节 层级价值）。
 
@@ -58,6 +58,8 @@ related_skills: [cangjie-plato-arts-dialogues-art-legitimacy-court, cangjie-plat
 - `cangjie-plato-arts-dialogues-mimetic-two-layers`
 
 ## 审计信息
+
+- **2027-01-01来源核验修订**：纠正“古希腊没有艺术概念”的表述，区分technē/poiēsis/mousikē与现代艺术范畴；概念史结论需独立文献。
 
 - **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
