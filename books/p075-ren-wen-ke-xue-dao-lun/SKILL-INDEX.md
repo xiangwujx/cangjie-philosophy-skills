@@ -4,8 +4,10 @@
 - 原著：*Einleitung in die Geisteswissenschaften: Versuch einer Grundlegung für das Studium der Gesellschaft und der Geschichte. Erster Band*
 - 底本：Leipzig: Duncker & Humblot, 1883，德文初版第一卷
 - 原著全文：<https://www.textgridrep.de/browse/4bjc2.0?lang=de>
+- 原版PDF下载及文本格式：见 [SOURCE-ACCESS.md](SOURCE-ACCESS.md)
+- 原著验收记录：见 [SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 - 当前核心 Skill：6 项（由原有14张重组）
-- 状态：进行中，尚未结案
+- 状态：完成（以1883年德文初版第一卷为底本）
 
 ## 核心 Skill
 
