@@ -121,7 +121,7 @@
 | `cangjie-bible-periodic-debt-release-and-land-restoration` | 《申命记》15:1–18；《利未记》25:8–55 | 周期性豁免债务、开放困难借贷、释放时给予资源并保留土地赎回路径 | 已写入；古代盟约法律与现代制度类比已分层 |
 | `cangjie-bible-status-bias-audit` | 《雅各书》2:1–9；比较《哥林多前书》11:17–34 | 比较相似情境下不同身份者的接待与待遇，识别地位偏待 | 已写入；合理差异化需要与身份歧视已区分 |
 | `cangjie-bible-eager-reception-and-source-verification` | 《使徒行传》17:10–12 | 积极接收信息，同时每日回到原始经文核验其主张 | 已写入；现代应用所需证据类型与经文内部核验已区分 |
-| `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 《申命记》24:10–22 | 限制抵押取用、及时支付贫困雇工工资、保护弱势者权利并保留收割剩余 | 已写入；古代律法与现代担保、劳动和社会保障制度已分层 |
+| `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36 | 限制抵押取用、及时支付贫困雇工工资、保护弱势者权利并保留收割剩余 | 已写入；古代律法与现代担保、劳动和社会保障制度已分层 |
 | `cangjie-bible-public-grievance-and-restitution-process` | 《尼希米记》5:1–19 | 汇集群体申诉、公开问责、停止不当索取、恢复资源并核查承诺 | 已写入；古代省长与共同体程序同现代申诉问责制度已分层 |
 
 
@@ -383,3 +383,14 @@
 - **方法处理**：将《出埃及记》23:1–9写入 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，增加对群体压力、虚假证言、利益输送和身份偏私的检查，不新增重复卡。
 - **原文核对**：WLC对照 https://www.biblegateway.com/passage/?search=Exodus+23&version=WLC%3BNKJV；NET Bible注释及词义说明 https://classic.net.bible.org/passage.php?passage=exo+23%3A1-9；关于法律伦理结构的研究 https://edoc.ub.uni-muenchen.de/16011/1/Vadackumkara_Saviour_Thomas.pdf。
 - **结论**：此段增强司法证据卡的原文覆盖与程序伦理边界，文本方法卡总数仍为23。
+
+
+### 《利未记》19章社会经济保护条款与《申命记》24章的交叉核对（2027-01-02）
+
+本轮复核《利未记》19:9–18、19:33–36，确认这些条款与《申命记》24章存在明确平行关系，但未形成需要独立建卡的新流程，因此纳入既有日常经济保障卡：
+
+- **文本观察**：19:9–10要求收割时留下田角和遗落果实供贫者与寄居者取得；19:11–13禁止偷盗、欺骗、欺压和抢夺，并禁止把雇工工资留到次日；19:15要求司法不偏袒贫者也不尊崇权势者；19:33–34禁止欺压寄居者并要求如同本地人对待；19:35–36要求公平度量衡。
+- **与《申命记》24章的关系**：两段都涉及收割剩余、雇工报酬、弱势者权利和历史记忆，但《申命记》24章另有抵押物及必要衣物返还的具体规定；《利未记》19章则补充司法不偏私、对寄居者的平等对待和度量衡诚信。
+- **方法处理**：把《利未记》19章作为 `cangjie-bible-daily-economic-safeguards-and-gleaning-access` 的比较文本，不新增重复卡。先前“《利未记》19章没有独立流程”的判断仍然成立：它补充既有保护原则，但没有形成超出当前卡的独立程序链。
+- **原文核对**：希伯来文与英文对照 https://www.mechon-mamre.org/e/et/et0319.htm；WLC对照 https://www.biblegateway.com/passage/?search=Leviticus+19&version=TLV%3BWLC；旧约法律社会伦理研究 https://www.saet.ac.uk/Christianity/LawintheOldTestament。
+- **结论**：增加比较文本覆盖，不增加Skill数量；P220仍为23张文本方法卡和4张项目级工具。
