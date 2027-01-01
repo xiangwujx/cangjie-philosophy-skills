@@ -1,66 +1,51 @@
 ---
 name: cangjie-foucault-order-of-things-episteme-periods
 description: |
-  当不同年代的文本读起来「根本不像在谈同一件事」，你用「进步/落后」解释不通时使用：知识型比对——找出各时期共有的分类原则与相似性规则；判据是「一条分类原则＋一处跨期差异」。适用于思想史写作、政策话语变迁、行业术语演化、教材比对。不适用于须依现行标准解释术语的规范性文件（按标准）。英文触发： what counts as intelligible then?
+  当比较不同时期的知识时，不能只用进步、落后或时代精神解释差异时使用：重建各时期知识对象、分类方式与可接受论证的历史条件。判据是“知识秩序＋形成条件＋跨期变化”。适用于思想史与知识史研究；不适用于把某一时代标签直接套在单个文本上。
 source_book: 米歇尔·福柯《词与物》
-source_chapter: 〇 类型判定；一 1.1
-tags: [foucault, episteme, cangjie]
-related_skills: [cangjie-foucault-order-of-things-table-and-taxonomy, cangjie-foucault-order-of-things-shift-not-progress, cangjie-foucault-order-of-things-same-concern-different-method]
----
+source_chapter: "序言；第二、三、七至十章"
+provenance: author-concept
+tags: [foucault, episteme, archaeology, cangjie]
+related_skills: [cangjie-foucault-order-of-things-shift-not-progress, cangjie-foucault-order-of-things-table-and-taxonomy, cangjie-foucault-order-of-things-mathesis-taxinomia]
 
-# 知识型：一个时代「什么算说得通」的底子
+# 知识型：知识得以形成的历史秩序
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-本书以「知识型」（épistémè）为原创概念系统，整体重写西洋思想史的分期方式（〇 类型判定）。
+福柯以“知识型”（épistémè）分析特定历史时期知识形成、组织和关联的条件。它不是一个时代所有人的共同信念，也不是笼统的“时代精神”；研究重点是哪些对象能够成为知识对象、哪些分类和表述关系能够成立，以及不同知识领域如何共享某种历史秩序。本书通过文艺复兴、古典时代和现代知识配置的分析展示这种变化。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+从知识内容退一步，考察知识得以成立的历史条件和关系结构。
 
-不是谁更聪明，是「什么算说得通」变了。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把知识型判为本书的核心概念系统（〇）。
+全书由序言的分类秩序问题展开，第二章讨论文艺复兴的相似性，第三至六章分析古典知识秩序，第二部分考察现代知识配置及人文科学的形成。
 
 ## A2 — 触发场景
 
-把前人的说法当「幼稚」一笔带过。
+不同时期对“生命”“语言”“财富”或“人”的理解差异很大，单用观念进步或作者个人观点无法解释。
 
-## E — 可执行步骤
+## E — 项目应用步骤
 
-1. 取三个年代的三份同类文本
-2. 各写其分类原则（一句）
-3. 各写其「什么算证据」
-4. 标出跨期差异
-5. 写一句知识型判断
-6. 据此重读一份旧文本
+1. 确定比较的时期与知识领域。
+2. 列出各时期主要知识对象及其分类方式。
+3. 追问何种证据、表述和关系在该时期被视为可理解。
+4. 比较不同领域是否共享某种组织原则。
+5. 标出秩序变化的具体位置，并以文本材料支持。
+6. 将判断限定在所研究的时期与领域。
 
-**预期产出**：三文本、三原则、证据观、差异、判断、重读。
-
-**判停条件**：须依现行标准解释术语的规范性文件，按标准。
+**预期产出**：时期范围、知识对象、分类原则、可接受的论证形式、跨期变化及证据。
 
 ## B — 边界
 
-知识型易被当作时代精神：解析强调以话语构型为单位；故本卡要求落文本（〇）。
+- 知识型不是社会成员一致持有的心理信念，也不是无所不包的时代性格。
+- 本书的历史分期是分析性重建，不应直接转化为适用于所有文明和学科的普遍分期表。
+- 六步比较流程是项目级操作化，不是福柯原文给出的标准程序。
+- 当前未取得连续法文正文；章节定位和概念说明以正式目录、可核法文摘录及既有研究范围为限，不声称全书逐页核读。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 〇 的转述。
-- 须一条分类原则。
-- 须一处跨期差异。
+Michel Foucault, *Les mots et les choses* (Gallimard, 1966), Préface; chapitres II–III, VII–X. 本项目所据版本与文本范围见 SOURCE-ACCESS.md。
 
-## 相关 Skills
-
-- `cangjie-foucault-order-of-things-table-and-taxonomy`
-- `cangjie-foucault-order-of-things-shift-not-progress`
-- `cangjie-foucault-order-of-things-same-concern-different-method`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：米歇尔·福柯《词与物》（解析稿：米歇尔·福柯《词与物》LY.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
