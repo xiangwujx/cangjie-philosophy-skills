@@ -5,7 +5,7 @@ description: |
 source_book: 牟宗三《心体与性体》
 source_chapter: 第一册：三系论中对道德自律/他律的运用（与康德道德哲学的对话）
 tags: [mou, autonomy, cangjie]
-related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou-zongsan-xinti-xingti-one-root-two-roots, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
+related_skills: [cangjie-mou-zongsan-xinti-xingti-moral-metaphysics, cangjie-mou-zongsan-xinti-xingti-adopt-modify-doubt]
 ---
 
 # 自律还是他律：法则从哪儿来
