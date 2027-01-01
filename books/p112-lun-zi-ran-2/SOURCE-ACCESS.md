@@ -163,3 +163,14 @@ Chapter VIII pp.82–95继续把精神、行动和“build your own world”联�
 - 新发现的在线阅读入口：https://sourcelibrary.org/book/nature-ralph-waldo-emerson。页面将该书标为1836年Boston: James Munroe and Company版，说明馆藏来源为University of California Libraries、扫描来自Internet Archive，提供110页扫描图像及约85% OCR文本。
 - 该入口可用于在线逐页复核原版页面，作为Internet Archive直链暂时无法由当前访问通道读取时的辅助阅读来源。其OCR属于检索和阅读辅助，涉及关键措辞仍应以扫描页为准。
 - 本次仅确认在线页面与扫描页数信息；未下载PDF，未保存至用户Windows目录。因此本地原始PDF待办及P112未结案状态不变。
+
+
+## 14. 2027-01-01补充：Source Library下载选项与访问限制
+
+- 已通过用户当前浏览器标签实际读取Source Library书目页。该页对应1836年版，110页扫描，馆藏来源为University of California Libraries，扫描来自Internet Archive，许可标注Public Domain。
+- 页面提供“Read as one document”在线阅读入口，以及下载菜单中的OCR原始文本、TEI XML、PDF、EPUB和全部页面扫描ZIP选项。
+- 页面明确提示：登录后可免费使用所有格式；扫描ZIP下载会附带来源署名及CC BY-NC-SA 4.0许可说明。原始扫描图像本身的书目页许可标为Public Domain；下载包的附加转录/整理材料应遵循其单独许可说明。
+- 当前页面可直接在线阅读，不需要先下载；但下载按钮进入登录下载流程。本轮未登录、未触发下载，也未取得本地文件。不得将菜单中出现PDF选项视为PDF已下载。
+- 在线阅读入口：https://sourcelibrary.org/book/nature-ralph-waldo-emerson/read
+- 第一页扫描入口：https://sourcelibrary.org/book/6adb0626868dbf7d07afb88e/page/6adb0627868dbf7d07afb88f
+- 逐页阅读可从书目页“阅读这本书”进入；每页均可将OCR文本与扫描图像对照。该入口解决在线核验问题，但不替代用户指定目录中的原始PDF本地保存。
