@@ -2,7 +2,7 @@
 name: cangjie-locke-letter-concerning-toleration-voluntary-church
 description: |
   当宗教组织主张成员资格、纪律或惩罚权时使用。依据洛克《宽容书简》：教会是自愿社团，成员可自愿加入或退出，组织可制定内部规则和除名，但不能对非成员实施民事强制。
-source_book: John Locke, Epistola de Tolerantia
+source_book: John Locke, *Epistola de Tolerantia* (Gouda, 1689); auxiliary translation: William Popple, *A Letter Concerning Toleration* (London, 1689).
 source_chapter: "Definition of the church; its internal laws, membership and excommunication"
 source_edition: "1689 Latin original; compare Popple's English translation"
 provenance: author-argument
