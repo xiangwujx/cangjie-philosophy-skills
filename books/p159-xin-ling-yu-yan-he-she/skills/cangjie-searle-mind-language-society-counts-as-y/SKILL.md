@@ -1,66 +1,50 @@
 ---
 name: cangjie-searle-mind-language-society-counts-as-y
 description: |
-  当你需要把一个普通东西变成有制度效力的东西（一块地成为承包地、一张纸成为凭证），却说不清靠什么成立时使用：构成性规则拆解——写清 X、C、Y 三格；判据是「三格填全＋一处缺格」。适用于制度落地、凭证管理、村规民约、权责设计。不适用于须依法律规定的形式要件认定效力的行为（按法定形式）。英文触发： X counts as Y in C.
+  当解释某物如何获得货币、职位、身份或其他制度地位时使用：分析物理对象/行为、赋予的地位功能和适用情境。判据是“X＋Y地位功能＋情境C＋集体承认”。适用于制度事实分析；不把公式当成所有社会现象的完整因果解释。
 source_book: 约翰·塞尔《心灵、语言和社会》
-source_chapter: 第 4 章（制度事实）
-tags: [searle, institution, cangjie]
-related_skills: [cangjie-searle-mind-language-society-three-ontologies, cangjie-searle-mind-language-society-collective-intentionality, cangjie-searle-mind-language-society-deontic-powers]
----
+source_chapter: "第五章《社会宇宙的结构》；与1995年《社会实在的建构》对读"
+provenance: author-concept
+tags: [searle, constitutive-rules, status-function, cangjie]
+related_skills: [cangjie-searle-mind-language-society-collective-intentionality, cangjie-searle-mind-language-society-deontic-powers, cangjie-searle-mind-language-society-social-construction-critique]
 
-# 「X 在情境 C 中算作 Y」
+# X在情境C中算作Y：制度地位如何形成
 
-## R — 原文 / 原著方法论资源
+## R — 原著概念依据
 
-解析列制度事实的本体论公式：X 在情境 C 中算作 Y——货币、婚姻、政府皆由此建造（第 4 章）。
+塞尔用“X counts as Y in C”概括制度地位赋予的形式：某个对象或行为X，在特定情境C中被赋予地位功能Y。1998年《心灵、语言和社会》第五章重述并应用制度现实模型；这一公式的经典系统阐述见其1995年《社会实在的建构》。制度事实依赖集体意向性、地位功能和构成性规则，而非单凭物理属性。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 方法骨架
 
-## I — 方法论骨架
+区分对象的物理事实、被赋予的制度地位以及使该地位有效的情境和规则。
 
-普通东西变成制度东西，靠这条公式。
+## A1 — 原著中的分析资源
 
-## A1 — 原著中的应用
-
-解析稿把 X counts as Y 判为制度事实的核心公式（第 4 章）。
+纸张的物理结构不足以使它成为货币；它在相应社会情境中被承认为货币，才具有货币地位及其制度功能。
 
 ## A2 — 触发场景
 
-一张纸被当成凭证，但没人说得清凭什么。
+分析者只描述一个物品的物理属性，却无法解释它为何具有货币、所有权或职位等制度地位。
 
-## E — 可执行步骤
+## E — 分析步骤
 
-1. 写下要成立的那个 Y
-2. X：用什么载体
-3. C：在什么情境与程序下
-4. 查三格是否齐
-5. 补缺的那一格
-6. 写一句成立条件说明
+1. 识别作为基础的对象或行为X。
+2. 写出被赋予的地位功能Y。
+3. 明确该地位生效的情境C。
+4. 找出相应的集体承认和构成性规则。
+5. 区分构成性规则与仅规范既有行为的调节性规则。
+6. 追踪该地位带来的权利、义务或其他制度后果。
 
-**预期产出**：Y、X、C、齐否、补格、说明。
-
-**判停条件**：须依法律规定的形式要件认定效力的行为，按法定形式。
+**预期产出**：X、Y、C、集体承认、规则及制度后果。
 
 ## B — 边界
 
-公式不能替代法律：解析只作本体论分析；故本卡要求与法定形式衔接（第 4 章）。
+- “X counts as Y in C”是制度地位形式的概括，不是每个社会事实的完整因果理论。
+- 不能把所有社会事实都简化成单次投票或明确约定。
+- 公式的经典展开主要见1995年《社会实在的建构》；本书第五章是相关总结与应用。
 
-### 使用纪律
+## 来源
 
-- R 段为解析稿对 第 4 章 的转述。
-- 须三格填全。
-- 须一处缺格。
+John R. Searle, *Mind, Language and Society* (1998), ch. 5, esp. “A Simple Model of the Construction of Institutional Reality”; compare *The Construction of Social Reality* (1995), ch. 2.
 
-## 相关 Skills
-
-- `cangjie-searle-mind-language-society-three-ontologies`
-- `cangjie-searle-mind-language-society-collective-intentionality`
-- `cangjie-searle-mind-language-society-deontic-powers`
-
-## 审计信息
-
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：约翰·塞尔《心灵、语言和社会》（解析稿：约翰·塞尔《心灵、语言和社会》Y.md）
-- **蒸馏日期**：2026-12-23。
+蒸馏修订：2027-01-01。
