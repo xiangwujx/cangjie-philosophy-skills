@@ -7,6 +7,7 @@ source_chapter: "问题二；问题三"
 provenance: author-concept
 tags: [kierkegaard, absurd, paradox, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-knight-of-faith, cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-single-individual]
+---
 
 # “荒谬”不是任意胡说
 
