@@ -7,6 +7,7 @@ source_chapter: "讲演一；讲演三"
 provenance: author-concept
 tags: [kripke, possible-worlds, modality, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-a-posteriori-necessity, cangjie-kripke-naming-and-necessity-contingent-a-priori]
+---
 
 # 先固定对象，再检验属性是否必然
 
