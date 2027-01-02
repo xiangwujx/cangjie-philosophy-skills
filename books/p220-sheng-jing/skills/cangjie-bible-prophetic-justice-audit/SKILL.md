@@ -3,7 +3,7 @@ name: cangjie-bible-prophetic-justice-audit
 description: |
   当某种宗教、道德或公共身份宣称与现实行为可能不一致时使用：先识别礼仪／身份主张，再检查司法公正、弱者处境与权力行为，最后提出可观察的纠正要求。源自《阿摩司书》5:21–24、《以赛亚书》1:10–17、《弥迦书》6:6–8 的先知性论证结构；不适用于把所有宗教仪式一概判为虚伪的场景。
 source_book: 《圣经》
-source_chapter: 《阿摩司书》5:21–24；《以赛亚书》1:10–17；《弥迦书》6:6–8；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14
+source_chapter: 《阿摩司书》5:21–24；《以赛亚书》1:10–17；《弥迦书》6:6–8；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
 tags: [bible, prophets, justice, ethics, public-practice]
 related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, cangjie-bible-status-bias-audit, cangjie-bible-periodic-debt-release-and-land-restoration, cangjie-bible-public-grievance-and-restitution-process]
 ---
@@ -107,6 +107,13 @@ related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, ca
 
 现代应用只提炼公正、慈爱、反压迫和倾听责任，不把古代流散的神学解释转化为对现代灾难的道德归因，也不将特定禁食规定移植为普遍宗教制度。
 
+
+### 比较文本：《玛拉基书》3:5对劳动者与弱势者的司法保护
+
+《玛拉基书》3:5以审判者作证的意象，列举对行邪术、奸淫、虚假起誓者的追究，并特别指出欺压雇工、寡妇、孤儿和寄居者，以及不敬畏上主的行为。该段把劳动报酬、家庭脆弱者、外来者保护和公共敬畏放在同一审查场景中。
+
+它补充本卡的**弱势者保护对象清单**：检查劳动报酬是否被侵占、寡妇和孤儿是否遭到剥夺、外来者是否被欺压，以及掌权者是否因其地位而逃避审查。此段属于先知对特定共同体的审判宣告，不是现代劳动监察或社会福利的完整制度；现代应用必须依独立证据和适用法律处理。
+
 ## I — 方法论骨架
 
 **敬虔或道德身份的可信度，必须接受其社会实践的检验。**
@@ -181,10 +188,10 @@ related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, ca
 
 ## 审计信息
 
-- **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、10:1–4；《弥迦书》6:6–8、6:9–16；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14。
+- **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、10:1–4；《弥迦书》6:6–8、6:9–16；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5。
 - **来源层级**：经文结构为原文依据；“公共伦理检验”是本项目的结构提炼与当代操作化，不冒称经文原句或现代作者原有术语。
 - **文本范围**：本项目暂按新教 66 卷正典；此范围不代表其他传统正典。
-- **底本入口**：WLC《撒迦利亚书》7章 https://ebible.org/hebwlc/ZEC07.htm；《诗篇》82篇 https://ebible.org/hebwlc/PSA082.htm；https://ebible.org/hebwlc/
+- **底本入口**：WLC《玛拉基书》3章 https://ebible.org/hebwlc/MAL03.htm；《撒迦利亚书》7章 https://ebible.org/hebwlc/ZEC07.htm；《诗篇》82篇 https://ebible.org/hebwlc/PSA082.htm；https://ebible.org/hebwlc/
 - **比较文本**：《以赛亚书》10:1–4 NET Bible https://classic.net.bible.org/passage.php/b/o/passage.php?passage=Isa+10%3A1-4；UBS Helps for Translators, Isaiah 10:1–2 https://tips.translation.bible/story/translation-commentary-on-isaiah-101/；Keil & Delitzsch, Isaiah 10:1–4 https://bible-strong.app/commentary/en/kd/isa/10。
 - **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。
 - **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
