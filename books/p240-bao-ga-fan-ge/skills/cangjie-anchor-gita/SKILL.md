@@ -5,7 +5,7 @@ description: |
 source_book: Bhagavadgītā / 《薄伽梵歌》
 source_chapter: citation and textual identity
 tags: [gita, citation, anchor, edition, project-tool, cangjie]
-related_skills: [cangjie-translation-trio, cangjie-no-sanskrit-read, cangjie-three-paths]
+related_skills: [cangjie-translation-trio, cangjie-sanskrit-evidence-scope, cangjie-three-paths]
 ---
 
 # 引注锚点：章.偈＋版本＋译本
@@ -59,7 +59,7 @@ related_skills: [cangjie-translation-trio, cangjie-no-sanskrit-read, cangjie-thr
 ## 相关 Skills
 
 - `cangjie-translation-trio`
-- `cangjie-no-sanskrit-read`
+- `cangjie-sanskrit-evidence-scope`
 - `cangjie-three-paths`
 
 ## 审计信息
