@@ -960,3 +960,14 @@
 - **解释边界**：夜间勘察、少数人陪同和暂不公开计划是特定叙事情境，不提升为普遍保密原则；现代操作须考虑合法性、透明度、隐私和安全。现场记录、事实与推测分层、资源状态表和启动决议为现代操作化，非原文明确程序。
 - **原文与研究核对**：WLC《尼希米记》2章 https://ebible.org/hebwlc/NEH02.htm；NET Bible《尼希米记》2章 https://classic.net.bible.org/bible.php?book=Neh&chapter=2&mode=print&theme=false；Cambridge Bible for Schools and Colleges, Nehemiah 2:11–20 https://biblehub.com/commentaries/cambridge/nehemiah/2.htm；Moody Bible Commentary, Nehemiah 2 https://www.raptureofchurch.com/MoodyBibleCommentary/OldTestament/Nehemiah.htm。
 - **结论**：新增1张文本方法卡；P220现为35张文本方法卡、4张项目级研究工具。
+
+
+### 《箴言》27:23–27牧群照料与生计持续性的筛查（2027-01-02）
+
+本轮核对 WLC《箴言》27:23–27，**不新增Skill**。
+
+- **文本观察**：27:23以加强语气要求牧者熟悉羊群的实际状况并用心照料；27:24指出财富和王权地位都不能保证永久持续；27:25–27转向草场季节变化，以及羊毛、牲畜交易价值和羊奶对家庭生计的支持。
+- **方法判断**：该段确实提醒管理者持续了解生产性资源的状态，并认识到财富、地位和资源条件具有时间性；但文本以牧业家庭为具体语境，主要给出照料原则及其生计理由，没有形成独立的检查周期、记录方式、预警阈值或资源配置程序。
+- **与既有卡的关系**：它可作为日常经济保障和资源管理讨论中的智慧文学参照，但不能据此扩写出完整的现代资产管理制度；与《尼希米记》2:11–18的现场勘察卡也不同，后者有明确的实地勘察—形成问题判断—向相关人员提出行动—组织共同承诺的叙事顺序。
+- **原文与研究核对**：WLC《箴言》27章 https://ebible.org/hebwlc/PRO27.htm；UBS《箴言》翻译手册对27:23的词义说明 https://tips.translation.bible/tip_verse/prov-2723/；R. N. Whybray, *Proverbs* 对27:23–27的释义 https://biblicalstudies.org.uk/pdf/e-books/whybray_r-n/proverbs_new-century_bible_whybray_r-n.pdf；Moody Bible Commentary关于27:23–27的说明 https://pastorpaulfedena.weebly.com/uploads/1/2/1/6/12161577/9780802490186.pdf。
+- **结论**：不新增Skill；P220维持35张文本方法卡和4张项目级研究工具。保留其作为资源照料、持续生计和财富非永久性的经文参照。
