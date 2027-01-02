@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book II, Dialectic, Chapter II, sections VII–IX
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 理性信仰与知识边界
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 在处理超感性命题时，分别标明理论证明状态、实践必要性与主体确信类型。
+
+## A1 — 原著中的论证线索
+
+康德把实践理性所要求的信念与理论知识严格区分。理性信仰的根据来自实践理性对至善及其条件的要求，具有实践上的正当性，但不提供对超感性对象的理论证明；因此既不能把它降为任意意见，也不能把它冒充知识。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
