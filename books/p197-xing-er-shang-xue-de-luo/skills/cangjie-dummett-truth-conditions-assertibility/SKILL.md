@@ -6,6 +6,7 @@ source_chapter: Chapters 3–6, Theories of Truth; Meaning and Truth-Theories
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, truth-conditions, assertibility, semantics]
+related_skills: [cangjie-dummett-metaphysics-from-meaning, cangjie-dummett-manifestation-acquisition, cangjie-dummett-antirealism-bivalence]
 related_skills: [cangjie-dummett-manifestation-acquisition, cangjie-dummett-antirealism-bivalence, cangjie-dummett-metaphysics-from-meaning]
 ---
 # 比较真理条件与可断言条件意义理论
@@ -21,6 +22,19 @@ Dummett借助不同真理理论和意义理论，分析实在论与反实在论�
 
 ## A2 — 触发场景
 当真理条件语义与可证成／可断言条件语义被混为一谈，或有人将Dummett的立场简化为“真理就是可证明性”时，使用本卡。
+
+
+## I — 方法骨架
+
+真理条件理论与可断言条件理论对理解和真理的说明不同。比较时要检查两者如何解释语言使用者掌握意义，以及不可判定情形给理论带来的压力。
+
+## A1 — 原著/项目中的应用
+
+达米特在第3—6章讨论真理理论与意义理论的关系，比较以真理条件说明意义的方案与以可识别的证成条件说明理解的方案。
+
+## A2 — 触发场景
+
+当真理条件语义与可证成/可断言条件语义被混为一谈时，使用本卡比较两种意义理论。
 
 ## E — 比较步骤
 1. 明确被分析的陈述及其逻辑类型。
