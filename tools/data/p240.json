@@ -21,7 +21,7 @@
       ],
       "related": [
         "cangjie-translation-trio",
-        "cangjie-no-sanskrit-read",
+        "cangjie-sanskrit-evidence-scope",
         "cangjie-three-paths"
       ],
       "r": "《薄伽梵歌》属于《摩诃婆罗多》毗湿摩篇。Belvalkar 1945年版是从BORI《摩诃婆罗多》批判版相关部分抽印的《薄伽梵歌》单行本；BORI《毗湿摩篇》批判版第VII卷于1947年出版。二者属于同一批判版出版脉络，但应分别著录。批判版为6.23—40，通行本常见6.25—42。通行本18章、约700颂。GRETIL提供Tokunaga与John D. Smith整理的数字梵文本。引用常用BhG 2.47、4.7–8、11.32、18.66；第十三章开头偈在不同版本中存在编号差异。章偈是主要内部坐标，但精确引文和版本校勘仍可补页码。",
@@ -144,7 +144,7 @@
       ],
       "related": [
         "cangjie-anchor-gita",
-        "cangjie-no-sanskrit-read"
+        "cangjie-sanskrit-evidence-scope"
       ],
       "r": "徐梵澄1957年初版、1990年再版，本人说明原意在述而非译，合并、重编、移置并省略第二、三、五、六、七、十六章。张保胜1989年中国社会科学出版社版（ISBN 978-7-5004-0529-0）依据北京民族图书馆藏梵语写本第182号并参照其他梵本。黄宝生2010年商务印书馆版（ISBN 978-7-100-06501-6）由梵语研究者翻译。梵文底本可参照Belvalkar 1945 BORI版和GRETIL数字文本。",
       "i": "按译本底本和翻译性质分层，再逐偈对照中文译文与梵文；将徐梵澄述本作为解释史材料。",
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "name": "cangjie-no-sanskrit-read",
+      "name": "cangjie-sanskrit-evidence-scope",
       "title": "梵文底本可用：逐偈核验与证据范围",
       "one_line": "底本已取得、局部已核和全书校勘必须分开。",
       "desc": "管理《薄伽梵歌》梵文核验范围时使用：确认Belvalkar 1945梵文文本和GRETIL数字文本可用，但区分底本已取得、某一偈颂已核和全书已逐偈校勘；逐条记录证据状态，不再使用永久性的未读梵文声明。",
