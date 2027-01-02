@@ -4,9 +4,12 @@ description: |
   当一个知识体系只有概念分类，却没有判断关系和推理过程时使用：检查范畴、判断、推理三个逻辑层次是否完整；判据是“范畴规定＋判断联系＋推理推进”。适用于构建系统化知识体系和逻辑论证。不要求所有报告或项目机械套用三段式。英文触发： categories, judgments, inferences.
 source_book: 赫尔曼·柯亨《纯粹认识的逻辑》
 source_chapter: "全书结构：范畴、判断与推理"
+source_edition: 1902 first edition; cross-checked against the 1914 second edition
+provenance: author-method
 tags: [cohen, logic, system, cangjie]
 related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
 
+---
 # 范畴—判断—推理：让认识形成逻辑体系
 
 ## R — 作者的理论依据
@@ -17,7 +20,12 @@ related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie
 
 从对象的基本规定出发，经由判断建立关系，再以推理形成系统性认识。
 
-## A — 触发场景
+
+## A1 — 原著中的应用
+
+《纯粹认识的逻辑》以范畴、判断和推理组织逻辑体系，展示对象规定、关系建立和系统推进之间的结构联系。
+
+## A2 — 触发场景
 
 一个研究框架只有概念清单或分类表，却没有明确判断和由此得出的结论。
 
