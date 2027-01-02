@@ -6,6 +6,7 @@ source_chapter: Chapters 11–12, Proof-Theoretic Justifications of Logical Laws
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, constructivism, existence, proof]
+related_skills: [cangjie-dummett-proof-theoretic-harmony, cangjie-dummett-antirealism-bivalence, cangjie-dummett-circularity-fundamental-assumption]
 related_skills: [cangjie-dummett-proof-theoretic-harmony, cangjie-dummett-circularity-fundamental-assumption, cangjie-dummett-truth-conditions-assertibility]
 ---
 # 检查存在断言的构造性见证
@@ -21,6 +22,19 @@ Dummett在证明论正当化逻辑法则的讨论中，以引入规则说明逻�
 
 ## A2 — 触发场景
 当数学或逻辑中的存在断言只被要求形式上可推出，却未说明证明如何提供对象或见证时，使用本卡。
+
+
+## I — 方法骨架
+
+存在断言的证明论分析应围绕存在量词的引入规则和证明见证展开，并明确所采用的逻辑系统。构造性要求不能直接推广为所有现实存在判断都必须由主体制造对象。
+
+## A1 — 原著/项目中的应用
+
+达米特在第11—12章以逻辑常项的引入规则讨论证明论正当化，并将存在量词与析取的引入规则联系起来，说明它们如何传达更具体的真理。
+
+## A2 — 触发场景
+
+当数学或逻辑中的存在断言只被要求形式上可推出，却未说明证明如何给出对象或见证时，使用本卡。
 
 ## E — 分析步骤
 1. 明确存在命题的形式、论域及所采用的逻辑系统。
