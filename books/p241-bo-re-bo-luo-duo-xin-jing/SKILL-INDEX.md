@@ -1,4 +1,4 @@
-# 玄奘译《般若波罗蜜多心经》 · Skill 索引
+# 玄奘题署《般若波罗蜜多心经》 · Skill 索引
 
 - 源稿：`《心经》论证次第_最终斧正稿.docx`（名著简牍·宗教学卷）
 - 卡片数：4
@@ -13,9 +13,11 @@
 
 ## 本轮重蒸馏说明（2027-01-02）
 
-- 原`cangjie-short-text-anchor`与`cangjie-electronic-only`整合为短经定位与证据声明卡；补入CBETA T0251页面含明太祖序、慧忠序等附属文本的区分要求。
-- 原`cangjie-version-pair-xinjing`与`cangjie-translation-attribution`整合为T250/T251对读卡；按源稿统一使用“题署罗什本”，区分大藏经题署和历史译者归属，不把争议写成定论。
-- 原`cangjie-argument-reconstruction`重建为三种次第、五分功能结构和六环节义理链的分析方法；明确这些是分析者模型，不是经文自带的唯一科判或形式逻辑证明。
+- 原`cangjie-short-text-anchor`与`cangjie-electronic-only`整合为短经定位与证据声明卡；CBETA T0251确实收录明太祖御制序、慧忠序等附属文本，引用时与经文正文分开。
+- 原`cangjie-version-pair-xinjing`与`cangjie-translation-attribution`整合为T250/T251对读卡；按源稿统一使用“题署罗什本”，区分大藏经题署和历史译者归属。
+- T250/T251对读补入七组可观察差异，并特别标明“无眼界乃至无意识界”为两本共有句，不得误列为单本增文。
+- 原`cangjie-argument-reconstruction`重建为三种次第、五分功能结构和六环节义理链；明确这些是分析者模型，不是经文自带的唯一科判或形式逻辑证明。
 - 原`cangjie-negation-structure`补入五蕴、十二处、十八界、十二缘起、四谛与智得的层次，明确否定自性实有不取消世俗因果、认识和修行功能。
+- 学术文献补入Jan Nattier 1992、纪赟2012及Sai Yau Siu关于玄奘《心经》翻译史的研究；Siu文章的期号出版年份存在2023/2024目录记录差异，正式引注保留期号和页码。
 - 本轮没有新增Skill；7张整合为4张，减少重复。
 - 证据边界：主要依据用户提供的最终斧正稿、CBETA T0250/T0251电子文本和公开研究；不声称完成梵文、藏文或全部写本校勘。
