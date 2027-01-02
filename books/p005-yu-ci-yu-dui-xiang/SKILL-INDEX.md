@@ -1,5 +1,7 @@
 # W.V.O. 蒯因《语词与对象》 · Skill 索引
 
+> **原著重建版：** 12 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1960-original/SKILL-INDEX.md)及[来源记录](rebuild-1960-original/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`W.V.O. 蒯因《语词与对象》LY.md`
 - 卡片数：8
 
