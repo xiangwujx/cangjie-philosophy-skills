@@ -4,6 +4,7 @@ description: |
   用于项目级检验解构性批判的规范性根据：区分对概念前提的解构、对具体不公的批判主张，以及支撑该主张的规范理由。德里达在本书中反对将其立场简单归为相对主义，但这不等于本书已完整解决所有规范性基础问题。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Project-level issue; compare Part I, Chapter III, p.116
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: project_critical_tool
 tags: [derrida, normativity, relativism, critique, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-grammatology-paradox, cangjie-derrida-of-grammatology-violence-of-writing, cangjie-derrida-of-grammatology-universal-key-risk]
