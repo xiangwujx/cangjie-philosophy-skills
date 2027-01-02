@@ -1,5 +1,8 @@
 # 托比·奥德《深渊》 · Skill 索引
 
+- 当前有效作者Skill：2张。
+- 项目级研究工具：8项，见 [PROJECT-TOOLS.md](PROJECT-TOOLS.md)；不计入作者方法Skill数量。
+
 ## 当前有效作者Skill
 
 | # | Skill | 类型 | 来源边界 |
