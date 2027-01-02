@@ -7,6 +7,7 @@ source_chapter: "问题三；跋"
 provenance: author-concept
 tags: [kierkegaard, silence, ethics, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-single-individual]
+---
 
 # 亚伯拉罕的沉默：不可传达性与伦理公开要求
 
