@@ -15,7 +15,7 @@
 ## 本轮重蒸馏说明（2027-01-02）
 
 - 原`cangjie-juan-anchor-shurangama`、`cangjie-no-paper-claim`与`cangjie-anchor-shurangama`合并为统一引注与证据边界卡；补入T19 No.945与T15 No.642《首楞严三昧经》的区分。
-- 原`cangjie-translation-bureau`并入`cangjie-authenticity-dispute`；将现存题记、早期目录、译场重建和现代学术观点分层，纳入Keyworth 2022与Jia 2022/2024的不同解释。
+- 原`cangjie-translation-bureau`并入`cangjie-authenticity-dispute`；将现存题记、早期目录、译场重建和现代学术观点分层，纳入Keyworth 2022（Hualin 5.2：92–130）、Jia 2022（Religions 13(6):474）及Jia 2024（《世界宗教研究》第2期：22–35）的不同解释。
 - 原`cangjie-tathagatagarbha-doctrine`重写：如来藏为重要思想轴线，但全经还包括识心辨析、四科七大、圆通、戒律、魔境辨识和修证位次，不再简化成单一命题。
 - 原`cangjie-practice-sequence`重写：区分破妄显真、二十五圆通、耳根选择、四种清净明诲、五十阴魔、三渐次与五十五位的不同功能；不将全经压成单一线性训练法。
 - 本轮没有新增Skill；7张整合为4张。
