@@ -7,6 +7,7 @@ source_chapter: "项目级工具；综合§1、§2、§4.1、§4.2"
 provenance: project-tool
 tags: [gert-project, screening, ethics, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-meta-not-substantive, cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-why-be-moral]
+---
 
 # 四步筛查一场道德定义争论
 
