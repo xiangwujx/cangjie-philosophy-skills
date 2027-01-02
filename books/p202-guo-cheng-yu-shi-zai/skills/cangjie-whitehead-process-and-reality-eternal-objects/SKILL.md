@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-eternal-objects
 description: |
   当分析需要区分形式潜能与具体实现时使用：永恒对象核——把永恒对象理解为特定化的纯潜能，追踪其如何进入实际实有，而不是把它当成另一个现实物体。适用于形式、模式、数学结构和实现条件分析。英文触发： eternal objects and ingression.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II；原版印刷页70–73
 provenance: author_concept_with_project_application
 tags: [whitehead, eternal-objects, potentiality, cangjie]
