@@ -1,14 +1,25 @@
 # 铃木大拙《禅学入门》 · Skill 索引
 
-- 源稿：`铃木大拙《禅学入门》.md`
-- 卡片数：7
+- 作者：Daisetz Teitaro Suzuki（铃木大拙，1870—1966）
+- 原题：`An Introduction to Zen Buddhism`
+- 原作语言：英语
+- 初版：京都Eastern Buddhist Society，1934年，约160页，九章
+- 中译本：谢思炜译，生活·读书·新知三联书店，1988年8月，157页
+- 卡片数：4
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-chapter-only-zen` | 锚点精度至章 | 这本书只锚到章，不再往下。 |
-| 2 | `cangjie-koan-source` | 公案引文：注禅宗传统出处 | 公案不是作者的话，是传统的话。 |
-| 3 | `cangjie-scholar-not-master` | 学者而非传法禅师：身份决定读法 | 向西方传禅的人，本人不是禅师。 |
-| 4 | `cangjie-zen-not-proposition` | 禅不可命题化：指月之指不是月 | 说出来的禅，已经不是禅。 |
-| 5 | `cangjie-edition-chain-zen` | 版本链：1934 初版→荣格序英译→三联中译 | 英文本先于日文本流通，中译从英译来。 |
-| 6 | `cangjie-inference-mark` | 无法定位者标【推断】 | 定位不到，就别硬给章号。 |
-| 7 | `cangjie-anchor-zen-intro` | 锚点：An Introduction to Zen Buddhism 1934＋章 | 英文题、初版年、章次、中译版次。 |
+| 1 | `cangjie-edition-chain-zen` | 版本链与章级引注：1914旧文—1934初版—荣格序版—1988中译 | 区分旧文、初版、荣格序和中译本，按九章定位。 |
+| 2 | `cangjie-koan-source` | 公案来源与参究：传统语录、铃木解释和修行功能 | 追溯公案出处并区分传统原型、铃木转述和参究功能。 |
+| 3 | `cangjie-scholar-not-master` | 作者身份与文本体裁：禅修者、学者和跨文化解释者 | 把本书作为面向西方读者的入门阐释，而非宗门传法记录。 |
+| 4 | `cangjie-zen-not-proposition` | 概念说明与直接体验：语言指向禅，不替代禅 | 区分禅的体验与概念说明，保留语言的引导功能和可批判性。 |
+
+## 本轮重蒸馏说明（2027-01-02）
+
+- 原`cangjie-chapter-only-zen`、`cangjie-inference-mark`、`cangjie-anchor-zen-intro`与`cangjie-edition-chain-zen`合并为版本链与章级引注卡；补入1914年旧文、1927年《禅学随笔》、1934年英文初版、1939年德译本荣格序、1948/49年含荣格序的英文本和1988年中译本。
+- 纠正荣格序不属于1934年初版正文；同时明确1934年书的九章目录和章级锚点。
+- 重写`cangjie-koan-source`：从单纯出处标注扩展为公案传统来源、铃木转述、铃木解释和参究功能四层。
+- 重写`cangjie-scholar-not-master`：不再把铃木简化成“只有学者身份”，承认其禅修训练，同时说明本书不是宗门内部传法文书。
+- 重写`cangjie-zen-not-proposition`：纠正“禅不可命题化”的绝对表述，改为区分概念说明与直接体验。
+- 本轮没有新增Skill；7张整合为4张。
+- 证据边界：原项目`SY.md`和1934年初版完整纸本未在资料库取得；本轮以1934年书目、作者序和目录节选、1939/1948—49年荣格序版本记录及1988年中译本书目为依据，不声称已通读全书。
