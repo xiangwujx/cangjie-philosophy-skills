@@ -4,6 +4,7 @@ description: |
   当一个叙事把某个社会描写为原本纯洁、无等级、无暴力，后来才被书写或外来文化污染时，使用德里达对列维-施特劳斯“文字课”的批判性细读。并可对照欧洲关于中国文字的理想化想象；不能把“文字必然制造一切暴力”当作结论。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapter III, pp.111–119; Part II, Chapter I, pp.149–202
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_argument
 tags: [derrida, violence-of-writing, ethnocentrism, Levi-Strauss, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-trace]
