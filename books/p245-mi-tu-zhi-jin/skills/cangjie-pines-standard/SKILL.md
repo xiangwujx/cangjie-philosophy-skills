@@ -28,7 +28,7 @@ related_skills: [cangjie-judeo-arabic, cangjie-esoteric-writing]
 
 ## A1 — 原著中的应用
 
-分析“属性”“本质”“神名”等关键术语时，比较Pines、Friedländer和Goodman/Lieberman的译词，并在重要争议处回查Munk所收阿拉伯文本；引用中文译文时注明1998初版、2007第二版或2024商务印书馆版，避免混用页码。
+分析“属性”“本质”“神名”等关键术语时，比较Pines、Friedländer和Goodman/Lieberman的译词，并在重要争议处回查Munk所收阿拉伯文本；引用中文译文时注明1998初版、2004第二版或2024商务印书馆版，避免混用页码；如使用标注2007年的二手书目，先核实所用实物的版权页。
 
 ## A2 — 触发场景
 
@@ -60,7 +60,7 @@ related_skills: [cangjie-judeo-arabic, cangjie-esoteric-writing]
 - 不把Goodman/Lieberman 2024新译误说成已被学界长期验证的唯一标准。
 - 不把Munk法文版中的阿拉伯文本误认作希伯来语原作。
 - 不把公开可读或已下载说成已经通读。
-- 不混用1998、2007和2024中译本页码。
+- 不混用1998、2004和2024中译本页码；不把未经版权页确认的2007年记录标为第二版。
 
 ## 相关 Skills
 
