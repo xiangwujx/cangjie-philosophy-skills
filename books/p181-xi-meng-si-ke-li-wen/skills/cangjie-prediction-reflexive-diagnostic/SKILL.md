@@ -6,16 +6,28 @@ source_chapter: Cross-source diagnostic
 provenance: project-tool
 tags: [prediction, reflexivity, causal-analysis, diagnosis]
 related_skills: [cangjie-prediction-merton-self-fulfilling, cangjie-prediction-popper-oedipus-effect, cangjie-prediction-simon-publication-adjustment]
+related_skills: [cangjie-prediction-merton-self-fulfilling, cangjie-prediction-popper-oedipus-effect, cangjie-prediction-simon-publication-adjustment]
 ---
 # 诊断预测偏差：模型错误还是行为反馈
 
 ## I — 方法骨架
 
 诊断预测偏差时，必须区分模型或数据错误与预测被知晓后产生的行为反馈；两者可能同时存在。
+
+诊断预测偏差时，必须区分模型或数据错误与预测被知晓后产生的行为反馈；两者可能同时存在。
 预测未命中至少有两类不同原因：模型或数据错误；预测被知晓后改变了行为和结果。若不区分，就会把行为反馈误记成模型误差，或把普通预测错误包装成反身性。
 
 
 ## A1 — 原著/项目中的应用
+
+本卡综合Merton、Popper和Simon关于自我实现、俄狄浦斯效应及预测发布反馈的论述，形成项目级诊断工具。
+
+## A2 — 触发场景
+
+当预测公布后未按预期发生时，使用本卡。
+
+
+## A1 — 项目中的应用
 
 本卡综合Merton、Popper和Simon关于自我实现、俄狄浦斯效应及预测发布反馈的论述，形成项目级诊断工具。
 
