@@ -7,6 +7,7 @@ source_chapter: "项目级工具；对读Frege、Russell、Searle等原始文本
 provenance: project-tool
 tags: [kripke-project, comparative-reading, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-description-not-definition, cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-scope-declaration]
+---
 
 # 对读：被批评理论与反驳必须同时核验
 
