@@ -17,7 +17,7 @@ related_skills: [cangjie-jinyuelin-theory-of-knowledge-given-is-object, cangjie-
 事实判断需要同时说明材料来源和概念组织方式；既不抹去所与的约束，也不隐去意念的参与。
 
 
-## A1 — 原著中的应用
+## A1 — 原著与项目中的应用
 
 第三章和第十四章分别讨论所与与事实，使材料呈现和意念组织都进入事实分析；“硬料/软框”是本项目的分析标记。
 
