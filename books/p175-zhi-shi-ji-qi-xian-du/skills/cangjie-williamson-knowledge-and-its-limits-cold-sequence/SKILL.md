@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: epistemological-framework
 tags: [williamson, anti-luminosity, self-knowledge, discrimination]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-modal-epistemology, cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state]
+---
 # 反明证性：状态成立，不保证主体当下知道它成立
 
 ## R — 原著依据
