@@ -7,6 +7,7 @@ source_chapter: "项目级工具；不对应作者原著方法"
 provenance: project-tool
 tags: [gert-project, translation, citation, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-version-update-check, cangjie-gert-definition-of-morality-hidden-stance-check, cangjie-gert-definition-of-morality-meta-not-substantive]
+---
 
 # 自译标自译，转引标转引
 
