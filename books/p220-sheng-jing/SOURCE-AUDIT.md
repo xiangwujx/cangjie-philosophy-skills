@@ -1018,3 +1018,14 @@
 - **应用边界**：本段属于早期教会纪律语境；公开责备不能直接转化为现代组织的公开羞辱或不受隐私约束的信息披露。现代调查、处分和领导者问责仍须遵守适用法律、保密义务和正当程序。
 - **原文与研究核对**：SBLGNT《提摩太前书》5:19–21 https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；S. Krauter, “1 Tim 5:19‒21: The Beginnings of Ecclesiastical Disciplinary Law?”（2026）https://www.degruyterbrill.com/document/doi/10.1515/zrgk-2026-0008/html；UBS Helps for Translators, 1 Timothy 5:19–20 https://tips.translation.bible/tip_source/arichea-hatton-ubs-helps-for-translators-1995/page/9/。
 - **结论**：不新增Skill；将《提摩太前书》5:19–21补入司法证据与疑难上送卡，强化对权力职位的双向约束与裁决者无偏要求。P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《申命记》25:1–3裁决后刑罚限度与人格尊严筛查（2027-01-02）
+
+本轮核对 WLC 希伯来文本《申命记》25:1–3，将其作为 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：25:1要求裁判者宣告无辜者无罪、定有罪者有罪；25:2规定特定可施鞭刑的案件按罪责计数，并由裁判者监督执行；25:3设定不得超过的刑罚上限，理由是防止受罚者在众人眼中被贬损。
+- **方法补充**：司法程序不止于证据和定罪，还包括裁决后的处置边界。即使被认定有罪，处罚仍须受责任程度和明确限制约束，且不得因其有罪而取消其人格尊严。
+- **解释边界**：本段的鞭刑与“四十下”上限属于古代以色列法律制度，不构成现代惩罚建议。现代应用仅保留处罚须有合法依据、与责任相称、受明确限制并维护人的尊严这一有限原则，具体标准须依现行法律和人权规范。
+- **原文与研究核对**：Mechon Hadar《申命记》25:1–3希伯来文与英译 https://mechonhadar.s3.amazonaws.com/mh_torah_source_sheets/HHD5782MMCCBeyondtheBoxBW.pdf；TorahCloud《申命记》25章希伯来文与英译 https://torahcloud.org/devarim/25；Chabad《申命记》25章及传统注释 https://www.chabad.org/library/bible_cdo/aid/9989。
+- **结论**：不新增Skill；将《申命记》25:1–3补入司法证据与疑难上送卡的裁决后处置边界。P220仍为35张文本方法卡、4张项目级研究工具。
