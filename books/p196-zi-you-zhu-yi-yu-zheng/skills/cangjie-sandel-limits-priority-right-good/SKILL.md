@@ -19,7 +19,7 @@ related_skills: [cangjie-sandel-limits-constituted-self, cangjie-sandel-limits-o
 2. **正当化的独立性**：权利与正义原则能否完全不依赖善生活观念而获得辩护。
 3. **善的规范来源**：正义若依赖善，依据是共同体现存习俗，还是对相关目的之道德价值作可批判的实质判断。
 
-同时检查主体如何理解自身、如何通过反思和选择认识其目的，以及共同体关系如何进入正义判断。揭示价值前提，不等于允许多数传统或既有习俗自动决定权利。
+同时检查主体如何理解自身、如何通过反思和选择认识其目的，以及共同体关系如何进入正义判断。善的理论还必须提供评价即时欲望的规范标准：若所谓最终目的只是即时欲望的产物，就难以说明它为何有资格反过来评价这些欲望。应区分欲望的强度与欲望的质性价值，并检查个人及共同体的目的是否具有可辩护的价值秩序。揭示价值前提，不等于允许多数传统或既有习俗自动决定权利。
 
 ## A1 — 原著中的应用
 导论区分正义优先性的道德意义与基础／正当化意义；第四章检验罗尔斯关于主体、自我统一和善的理论能否支持其正义优先性；结论进一步指出，无负担主体观与一种缺乏内在目的秩序的道德宇宙观相互关联。1998年新增序言则明确区分以共同体共享价值为基础的社群主义论证，与以目的之内在道德价值为基础的目的论论证，不能把两者混为一谈。
@@ -35,7 +35,9 @@ related_skills: [cangjie-sandel-limits-constituted-self, cangjie-sandel-limits-o
 5. 若论证诉诸共同体或善，区分它依据的是现存共享习俗，还是对相关目的之道德价值作实质评价。
 6. 检验相关传统和目的能否接受批判，避免把社会流行、历史延续或多数认可直接等同于道德正当。
 7. 分析正义与善之间是完全分离、单向依赖还是相互关联，并说明该判断对权利保护和公共论证的影响。
-8. 汇总隐含的主体观、善观念及其正当化作用，标明尚需额外论证的规范前提。
+8. 检查善观念是否只是即时欲望的汇总，还是包含能够评价和规范欲望的独立标准；区分欲望强度与欲望的质性价值。
+9. 检查该价值标准能否说明个人目的的优先次序，以及共同体共享价值是否形成可批判的目的秩序。
+10. 汇总隐含的主体观、善观念及其正当化作用，标明尚需额外论证的规范前提。
 
 **输入**：正义原则、权利主张、主体模型、公共生活设定和相关善观念。
 **预期产出**：正义优先性的层次、隐含善观念、善的规范来源、主体预设和正当化关系。
@@ -45,10 +47,13 @@ related_skills: [cangjie-sandel-limits-constituted-self, cangjie-sandel-limits-o
 - 不把正义依赖善简化为多数主义、传统主义或现存习俗决定论。
 - 不把共同体共享价值的论证与目的之道德价值的目的论论证混为一谈。
 - 不把“构成性归属”本身当成充分的道德理由；相关目的和实践仍须接受实质评价。
+- 不把欲望强度当成善的规范标准；也不假定一切共同体共享价值天然具有道德优越性。
+- 对“善的地位”的批判不意味着桑德尔已经提供了一套完整、无争议的善生活内容清单。
 - 本卡提炼的是桑德尔的论证，不是对所有自由主义理论的统一否定，也不直接给出具体政策结论。
 
 ## Sources
-- Sandel, *Liberalism and the Limits of Justice*, Introduction, ch. 4 and Conclusion.
+- Sandel, *Liberalism and the Limits of Justice*, Introduction, ch. 4, especially “The Status of the Good” (pp. 165–168), “The Moral Epistemology of Justice” (pp. 168–172), and “Justice and Community” (pp. 172–174), and Conclusion.
+- Cambridge University Press, chapter 4 official summary: https://www.cambridge.org/core/books/abs/liberalism-and-the-limits-of-justice/justice-and-the-good/D1A0E5A337FBDF9E0EE146666755389C
 - Sandel, *Liberalism and the Limits of Justice*, 2nd ed. (1998), Preface, “The Limits of Communitarianism”.
 - Cambridge University Press, chapter summary: https://www.cambridge.org/core/books/abs/liberalism-and-the-limits-of-justice/justice-and-the-good/D1A0E5A337FBDF9E0EE146666755389C
 - Cambridge University Press, 2nd edition preview, Preface, pp. ix–xvi.
