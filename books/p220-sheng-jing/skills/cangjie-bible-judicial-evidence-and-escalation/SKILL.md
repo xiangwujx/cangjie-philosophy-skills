@@ -75,6 +75,20 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 该段的公开责备属于早期教会共同体纪律语境，不可直接移植为现代组织的公开羞辱或未经隐私审查的披露程序；现代问责须遵守适用法律、保密义务和正当程序。
 
+
+
+### 比较文本：《申命记》25:1–3裁决后的刑罚限度与人格尊严
+
+《申命记》25:1–3从争议进入裁判开始，先要求裁判者宣告无辜者为无辜、定有罪者为有罪；随后对特定可施鞭刑的案件规定，刑罚须按罪责计数，且不得超过文本设定的上限，理由是避免受罚者在众人眼中被贬为不值得尊重的人。
+
+该段补充本卡的**裁决后处置边界**：
+
+- 先区分无罪与有罪，不得把处罚当作调查手段。
+- 即使认定有罪，处罚仍受罪责程度和明确上限约束。
+- 执行处罚时仍须把受罚者视为共同体中的“弟兄”，不能因其有罪就取消其人格地位。
+
+本段规定的鞭刑及“四十下”上限属于古代以色列法律情境，不是现代惩罚建议。现代应用仅保留“处罚须有合法依据、与责任相称、受明确限制并维护人的尊严”这一有限的规范性参照；具体标准由现行法律和人权规范决定。
+
 ## I — 方法论骨架
 
 **严重指控不能仅凭传闻处理；先查证，再达到文本规定的证据门槛；地方无法裁决的疑难事项，提交具有制度权限的裁判者。**
@@ -154,11 +168,11 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》17:2–13；比较文本《申命记》19:15–21、《提摩太前书》5:19–21、《民数记》35:9–34、《出埃及记》23:1–9。
+- **原文锚点**：WLC，《申命记》17:2–13；比较文本《申命记》19:15–21、25:1–3、《提摩太前书》5:19–21、《民数记》35:9–34、《出埃及记》23:1–9。
 - **原文可核范围**：希伯来文数字底本；重点核对《申命记》17:4、17:6–11及17:12–13的连续程序，并以《民数记》35:9–34补充审判前庇护和故意／非故意区分。
 - **来源层级**：调查、多证人门槛、疑难上送和裁判执行来自文本；现代独立调查、利益回避、申诉与纠错是当代程序正义的操作化补充，不归为原文明确规定。
 - **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm
-- **比较文本**：《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《提摩太前书》5:19–21（SBLGNT）https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
+- **比较文本**：《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《申命记》25:1–3 https://torahcloud.org/devarim/25；《提摩太前书》5:19–21（SBLGNT）https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
 - **司法证言与公正伦理比较**：https://www.biblegateway.com/passage/?search=Exodus+23%3A1-9&version=WLC
 - **辅助核对**：https://www.blueletterbible.org/wlc/deu/17/8/s_170008
 - **释义争议研究**：S. Krauter, “1 Tim 5:19‒21: The Beginnings of Ecclesiastical Disciplinary Law?”（2026），讨论 ἐπὶ δύο ἢ τριῶν μαρτύρων 的两种主要理解及其与《申命记》17、19章的关系：https://www.degruyterbrill.com/document/doi/10.1515/zrgk-2026-0008/html。\n- **蒸馏日期**：2027-01-02
