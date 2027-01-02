@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-nexus
 description: |
   当一个整体被当成个体的简单相加，或只按组织架构理解关系时使用：联结／社会核——区分nexus与society，追踪实际实有之间的相互摄受，以及共同形式如何通过生成关系延续。适用于组织、生态、产业链和社会关系分析。英文触发： nexus and society.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II；Part I, Chapter III, Section II；原版印刷页32–34、51–53、137–138
 provenance: author_concept_with_project_application
 tags: [whitehead, nexus, society, cangjie]
