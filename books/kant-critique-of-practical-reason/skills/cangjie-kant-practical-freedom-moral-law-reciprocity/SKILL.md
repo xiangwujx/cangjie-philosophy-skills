@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter I, deduction; Chapter III, critical examination
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 自由与道德法则的互证关系
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 区分自由的本体论地位与其认识路径：理论上不可认识其对象，实践上通过道德法则获得现实性根据。
+
+## A1 — 原著中的论证线索
+
+康德指出，自由若被当作理论对象，不能由经验或思辨理性证明；但主体意识到自己受无条件道德法则约束时，便必须从实践观点把自己视为自由。由此，道德法则提供自由的认识根据，而自由是道德法则的存在根据。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
