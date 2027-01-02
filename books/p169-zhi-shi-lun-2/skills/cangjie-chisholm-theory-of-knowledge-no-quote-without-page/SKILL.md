@@ -8,6 +8,7 @@ source_edition: "1966, 1977 and 1989 editions"
 provenance: project-tool
 tags: [chisholm, citation, page-reference, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-three-editions, cangjie-chisholm-theory-of-knowledge-glossary-unify]
+---
 # 引文必须可回溯到版次和页码
 
 ## R — 项目级依据
