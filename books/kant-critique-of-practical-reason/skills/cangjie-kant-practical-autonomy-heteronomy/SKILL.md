@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter I; discussion of material practical principles and autonomy
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 意志自律与他律辨析
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 追问行动的最终决定根据，而非只看行动表面是否服从某条规则。
+
+## A1 — 原著中的论证线索
+
+康德对质料性实践原则的批判表明：若意志因某个欲求对象而行动，原则便依赖对象引发的愉悦或欲望；自律则要求意志仅凭准则可普遍立法的形式决定自身。判断时应追问最终决定根据，而非只看行为是否合乎外在规则。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
