@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-living-tradition
 description: |
   当需要理解传统如何在历史变化、内部争论和共同实践中延续时使用。核心是把传统理解为历史延展、社会体现的论辩，而非静止规则；并将“新的圣本笃”作为全书结论性呼吁理解，不改写成小团体建设流程。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapters 15–18, especially Chapter 18
 provenance: author_concept
 tags: [macintyre, living-tradition, rationality, community, cangjie]
