@@ -4,6 +4,8 @@ description: |
   当一个文化、组织或学科默认「说出来的最真、写下来的次之」，因而轻看文字、记录、转述时使用：语音核——查这种声音优先的排序；判据是「一处声音优先的实例＋一条文字被贬的痕迹」。适用于会议文化、口述传统、文书工作、档案。不适用于须依公文效力认定的事项（按公文效力）。英文触发： phonocentrism.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·收束（语音中心主义诊断）
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_concept_interpretation
 tags: [derrida, critique, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-iterability, cangjie-derrida-voice-and-phenomenon-writing-vs-voice]
 ---
