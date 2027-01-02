@@ -4,6 +4,7 @@ description: |
   当自我保存要求主体克制欲望、服从规则并压抑自身自然时，使用《启蒙辩证法》对奥德修斯的辩证分析。重点同时看到生存策略、主体形成、自我牺牲和阶级支配；不能把桅杆自缚简化成纯粹的自律成功学。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Exkurs I: Odysseus oder Mythos und Aufklärung, pp.50–87
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: author_argument
 tags: [horkheimer, adorno, odysseus, self-preservation, self-renunciation, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-instrumental-reason]
