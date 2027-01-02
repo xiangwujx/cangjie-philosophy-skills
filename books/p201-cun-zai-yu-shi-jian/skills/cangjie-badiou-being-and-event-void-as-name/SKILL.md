@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-void-as-name
 description: |
   当分析一个形式化情势的存在基础、空集地位或未被呈现的结构条件时使用：空核——区分数学意义上的空集、情势中的空与日常所说的缺失。适用于本体论阅读、集合论基础和概念分析；现实组织中的「无人负责」只能作为有限类比。英文触发： void as proper name of being.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思四至五
 provenance: author_concept_with_project_application
 tags: [badiou, ontology, cangjie]
