@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-family-resemblance
 description: |
   当一个概念的多个实例彼此相似，却找不到贯穿所有实例的单一共同特征时，使用家族相似分析。重点描述交叉重叠的相似关系和概念边界；不能把它当作所有分类问题的通用方法。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第9章§3
 provenance: author_conceptual_resource
 tags: [chenjiaying, wittgenstein, family-resemblance, cangjie]
