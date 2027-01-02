@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, contentment, limits, desire]
 related_skills: [cangjie-laozi-daodejing-reversal-motion, cangjie-laozi-daodejing-learn-increase-lose, cangjie-laozi-daodejing-know-self]
+---
 # 知足知止：辨认欲望的止点
 
 ## R — 原典依据
