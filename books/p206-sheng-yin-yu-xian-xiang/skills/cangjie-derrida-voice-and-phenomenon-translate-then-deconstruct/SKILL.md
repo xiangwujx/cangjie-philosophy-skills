@@ -4,6 +4,8 @@ description: |
   当一个人对某位前辈、某个体系的态度从学习转为批判，被说成「背叛」或「断裂」时使用：转位核——指出译介与解构是同一对象上的两步；判据是「一处早期译介＋一处后期解剖」。适用于学术传承、师徒关系、机构沿革、思想史。不适用于须依师承关系认定的事项（按师承认定）。英文触发： translate, then deconstruct.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 2.1（1962 年导论）
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_historical_interpretation
 tags: [derrida, history, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-crowning-year, cangjie-derrida-voice-and-phenomenon-deconstruct-from-inside, cangjie-derrida-voice-and-phenomenon-three-books-division]
 ---
