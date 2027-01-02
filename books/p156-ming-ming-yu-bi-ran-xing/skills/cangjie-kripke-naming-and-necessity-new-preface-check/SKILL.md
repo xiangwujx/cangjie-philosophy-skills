@@ -7,6 +7,7 @@ source_chapter: "项目级工具；涉及1980年版序言与附录"
 provenance: project-tool
 tags: [kripke-project, edition, citation, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-three-lectures-order, cangjie-kripke-naming-and-necessity-scope-declaration, cangjie-kripke-naming-and-necessity-relations-not-content]
+---
 
 # 区分1970年讲演、1972年发表与1980年版增补
 
