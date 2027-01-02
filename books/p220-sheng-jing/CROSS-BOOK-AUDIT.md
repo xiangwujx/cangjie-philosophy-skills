@@ -138,4 +138,4 @@
 - Julie M. Smith, “The Resurrection,” New Testament History, Culture, and Society（复活显现叙事的共同点和差异）：https://rsc.byu.edu/new-testament-history-culture-society/resurrection
 - E. J. Davila, “Does Mark Care That Jesus Was Raised from the Dead? On Resurrecting the King and the Kingdom (Mark 16.1–8),” New Testament Studies 71.4 (2025)（马可较短结尾与神国主题）：https://www.cambridge.org/core/journals/new-testament-studies/article/does-mark-care-that-jesus-was-raised-from-the-dead-on-resurrecting-the-king-and-the-kingdom-mark-1618/38D02EE65DBAAD30E9ACC4D53509A635
 
-**本轮结论**：完成天国／神国、登山宝训与平原宝训、四福音受难与复活叙事三项跨卷专题审查。既有37张文本方法卡足以承接其中可操作的局部方法；本轮不新增Skill。P220进入最终验收前的最后一步：检查README、SKILL-INDEX、SOURCE-AUDIT和哲学库总索引之间的状态一致性，并确认分支整合边界。
+**本轮结论**：完成天国／神国、登山宝训与平原宝训、四福音受难与复活叙事三项跨卷专题审查。既有33张文本方法卡足以承接其中可操作的局部方法；本轮不新增Skill。P220按33张文本方法卡与4项项目工具的用户确认范围结案；仓库整体分支整合另行处理，不阻断本书结案。
