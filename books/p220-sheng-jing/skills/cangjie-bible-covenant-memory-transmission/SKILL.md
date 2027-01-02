@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《申命记》6:4–9、6:20–25；26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；比较《提摩太后书》2:1–2、《提多书》2:1–10
 tags: [bible, exodus, joshua, deuteronomy, covenant, memory, intergenerational-transmission]
-related_skills: []
+related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-textual-record-and-restoration, cangjie-bible-eager-reception-and-source-verification]
 ---
 
 # 盟约记忆的代际传递：把规范嵌入叙事与日常
