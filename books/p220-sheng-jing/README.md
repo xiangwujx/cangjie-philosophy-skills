@@ -28,7 +28,8 @@
 ## 项目文件
 
 - [SKILL-INDEX.md](SKILL-INDEX.md)：37张文本方法卡与4个项目级工具的总索引。
-- [SOURCE-AUDIT.md](SOURCE-AUDIT.md)：底本、原文锚点、逐卷结构审查、跨卷分析、Skill整合和历史边界记录。
+- [SOURCE-AUDIT.md](SOURCE-AUDIT.md)：底本、原文锚点、逐卷结构审查、方法去重和历史边界记录。
+- [CROSS-BOOK-AUDIT.md](CROSS-BOOK-AUDIT.md)：天国／神国、登山宝训与平原宝训、四福音受难与复活的跨卷比较。
 - [skills/](skills/)：方法卡和项目级工具正文。
 
 ## 方法体系覆盖
