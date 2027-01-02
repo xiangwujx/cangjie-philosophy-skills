@@ -6,6 +6,7 @@ source_chapter: Introduction; chs. 3, 6–7, 14–15
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, antirealism, bivalence, excluded-middle]
+related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-manifestation-acquisition, cangjie-dummett-constructive-existence]
 related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-manifestation-acquisition, cangjie-dummett-holism-logic-revision]
 ---
 # 检查二值原则是否适用于该领域
@@ -21,6 +22,19 @@ Dummett以数学等领域的实在论争论说明，若意义理论要求理解�
 
 ## A2 — 触发场景
 当某领域的命题被默认必须非真即假，或研究者把反实在论直接解释为否认现实、否认客观性时，使用本卡。
+
+
+## I — 方法骨架
+
+双值原则是否适用，取决于领域中的陈述如何获得意义，以及理解是否要求掌握可识别的证成条件。必须区分暂时未知、事实上不可判定和原则上不可判定。
+
+## A1 — 原著/项目中的应用
+
+达米特把实在论与反实在论之争联系到意义理论和逻辑原则，讨论某些原则上不可判定命题对经典二值原则和排中律的挑战。
+
+## A2 — 触发场景
+
+当某领域的命题被默认必须非真即假，或排中律被当作不需说明的普遍原则时，使用本卡检查该领域的意义理论是否支持无条件二值原则。
 
 ## E — 分析步骤
 1. 明确命题所属领域及其意义理论。
