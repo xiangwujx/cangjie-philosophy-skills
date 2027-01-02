@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-quantity-ethics
 description: |
   当需要解释第二部“荒诞的人”如何以有限生命和经验数量回应永恒诉求时使用。用于概念分析与文本细读，不将唐璜、演员、征服者当作行为榜样，也不把“数量伦理”简化为越多越好。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part II, “L'homme absurde”
 provenance: author_concept
 tags: [camus, absurd-man, quantity, cangjie]
