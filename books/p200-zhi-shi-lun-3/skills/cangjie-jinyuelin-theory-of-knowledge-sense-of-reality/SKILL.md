@@ -17,7 +17,7 @@ related_skills: [cangjie-jinyuelin-theory-of-knowledge-not-from-i-think, cangjie
 理论可以抽象，但不能与它试图解释的对象完全脱离；必须说明概念如何来自经验，又如何帮助理解和处理经验。
 
 
-## A1 — 原著中的应用
+## A1 — 项目中的应用
 
 导言、第一至第三章和第九章讨论官觉经验、正觉与自然；本项目将其转为检查理论是否仍能回到经验呈现的回检工具。
 
