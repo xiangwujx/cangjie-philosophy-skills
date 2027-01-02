@@ -64,7 +64,7 @@ related_skills: [cangjie-translation-trio, cangjie-no-sanskrit-read, cangjie-thr
 
 ## 审计信息
 
-- **V1 来源定位**：Belvalkar 1945；BORI《毗湿摩篇》批判版；GRETIL；Oxford Centre for Hindu Studies Guide。
+- **V1 来源定位**：Belvalkar 1945单行重印本；BORI 1947《毗湿摩篇》批判版第VII卷；GRETIL；Oxford Centre for Hindu Studies Guide。
 - **V2 可执行性**：底本确认、编号核对、章偈引用、译本标注和注疏分层。
 - **V3 边界审查**：区分批判版和通行本编号；纠正“所有版本章偈编号恒定”和“页码一律从缺”的绝对表述。
 - **底本**：S. K. Belvalkar, *The Bhagavadgītā*, BORI, 1945；GRETIL电子文本。
