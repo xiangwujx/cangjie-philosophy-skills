@@ -29,18 +29,25 @@ Sandel在第一章分析自由主义道德主体观，质疑把自我与其目�
 4. 区分偶然偏好与构成性归属。
 5. 分析这些归属是否影响主体理解自身及其责任。
 6. 检查理论能否在不抹去这些关系的情况下说明自由和责任。
+7. 区分反思与脱离一切关系的任意选择：反思可以识别、解释和评价构成性承诺，不应预设主体必须先站到所有身份之外才能思考。
+8. 对具体归属分别判断其形成来源、对自我理解的构成作用及其规范正当性；构成身份这一事实本身不能证明该归属值得保留。
+9. 若主体修正或拒绝某项归属，说明其反思理由、现实关系代价及对其他构成性承诺的影响，避免把身份修正简化为无成本的偏好切换。
 
 **输入**：主体模型、身份关系、价值承诺和相关制度理论。
 **预期产出**：主体模型、可选择目的、构成性归属和理论解释限度。
 
 ## B — 边界
-- 构成性归属不意味着个人不能反思或修正身份。
+- 构成性归属不意味着个人不能反思或修正身份；反思也不等于可以从完全中立、无关系的位置任意重选全部目的。
 - 不把共同体身份当作不可质疑的命令。
+- 不从“某种归属构成了我”直接推出“我应当永远保留它”；身份事实与规范评价必须分开。
+- 上述反思步骤是依据第四章议题及全书论证作出的操作化补充，不冒充作者逐字给出的固定流程。
 - 不把桑德尔的批评简化为个人必须服从传统。
 - 本卡提炼的是作者论证，不是对所有主体理论的最终裁决。
 
 ## Sources
 - Sandel, *Liberalism and the Limits of Justice*, ch. 1.
+- Sandel, *Liberalism and the Limits of Justice*, ch. 4, “Justice and the Good” (chapter structure and publisher summary; full chapter text not obtained).
+- Sandel, *Liberalism and the Limits of Justice*, 2nd ed. (1998), Preface, pp. ix–xvi, as a later clarification on critical judgment of communal practices and the moral evaluation of constitutive commitments.
 
 ## 版本边界
 本卡提炼的是1982年第一版主体论证所代表、并由1998年第二版主体正文延续的理论资源；不以1998年新增序言或新增回应章作为本卡的原始依据。涉及桑德尔对“社群主义”标签的后期澄清或对《政治自由主义》的回应，须调用对应的项目级版本工具。
