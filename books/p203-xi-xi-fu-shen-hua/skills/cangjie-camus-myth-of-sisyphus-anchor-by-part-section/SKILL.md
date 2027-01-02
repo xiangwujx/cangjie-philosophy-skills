@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-anchor-by-part-section
 description: |
   用于《西西弗神话》的版本与引文证据控制。处理1942初版与战后增订版、Kafka附录、部章锚点、译名差异及原文核读状态；不得把在线可检索文本误称为已逐页校勘的初版。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: 全书版本与引证规则
 provenance: project_source_control
 tags: [camus, source-control, edition, citation, translation, cangjie]
