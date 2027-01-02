@@ -4,7 +4,7 @@
 - 项目现有卡片：23项
 - 审计状态：in_progress；原始解析稿Y.md未找到，原典全文尚未取得
 - 结构抽查：23/23具备frontmatter、RIA++六段及related_skills字段
-- 来源元数据：第21、23项项目工具已补齐source_edition与provenance；第2、22项项目工具已标注provenance，source_edition不适用；其余19项作者概念／论证资源仍缺两项元数据
+- 来源元数据：第21、23项项目工具已补齐source_edition与provenance；第2、22项项目工具已标注provenance，source_edition不适用；其余19项作者概念／论证资源已添加待核占位字段（source_edition候选与unverified-source-attribution），不代表来源核验通过
 - 当前分类仅为初步归属，不等于方法验收通过；尚未确定有效作者方法Skill的最终数量
 
 | # | Skill | 名称 | 初步来源归属 |
@@ -37,6 +37,9 @@
 
 - 初步归类为作者概念／论证资源的19项，不自动计作19项作者方法Skill。只有原典核验后确有可操作方法者，才纳入作者方法数量；现代步骤必须标注为项目操作化。
 - 初步归类为项目级工具的4项，用于学科概念审查、版本／出版状态控制、作者背景与接受史、译本来源控制，不计入作者方法Skill。
-- 19张作者概念／论证资源卡仍缺source_edition与provenance；第2、22项项目工具已标注provenance但不设单一source_edition；第21、23项项目工具已补齐两项字段。
+- 19张作者概念／论证资源卡已添加待核source_edition占位与provenance: unverified-source-attribution；其source_chapter已降级为解析稿内部定位，非原著章节锚点。第2、22项项目工具已标注provenance但不设单一source_edition；第21、23项项目工具已补齐两项字段。
 - 关联引用目标存在性检查已完成：23/23张卡均有related_skills字段，共69条目标，69/69均解析到本书现存Skill；语义关联质量与运行时协作仍待核验。
 - 章节锚点须统一为原著的导论、第一部、第一部第一篇／第二篇及具体节号（§），不得沿用来源不明的“第三部分／第四部分”编号。
+
+
+2027-01-02补充：19/19张作者概念／论证资源卡的来源锚点已统一隔离；待核占位不等于原典核验完成。
