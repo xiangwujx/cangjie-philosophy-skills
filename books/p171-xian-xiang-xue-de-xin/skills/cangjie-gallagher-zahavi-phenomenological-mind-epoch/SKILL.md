@@ -9,6 +9,7 @@ provenance: project-synthesis
 application_type: project-level-transfer
 tags: [phenomenology, bracketing, non-dogmatism, description]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-intentionality, cangjie-gallagher-zahavi-phenomenological-mind-eidetic-variation]
+---
 # 先把解释性预设放一放
 
 ## R — 原著依据
