@@ -4,6 +4,7 @@ description: |
   用于项目级解构式细读：当文本的明确主张与其概念使用、等级安排或论证依赖之间出现张力时，追踪文本自身的结构，而不是只依赖作者自述意图或心理推测。此方法是从德里达的阅读实践提炼，不是可任意套用的作者心理分析。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapter III, pp.122–125; Part II, Chapters II–III, especially pp.226, 235–378
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: project_reading_tool
 tags: [derrida, deconstructive-reading, textual-analysis, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-grammatology-paradox, cangjie-derrida-of-grammatology-trace]
