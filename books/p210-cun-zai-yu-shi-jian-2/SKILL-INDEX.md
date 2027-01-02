@@ -31,7 +31,7 @@
 | 20 | cangjie-heidegger-being-and-time-hermeneutic-circle | 理解与解释学循环 | 作者方法论资源，具体步骤待核 |
 | 21 | cangjie-heidegger-being-and-time-unfinished-book | 标注出版完成度与续篇边界 | 项目级工具，已修订并补齐来源元数据 |
 | 22 | cangjie-heidegger-being-and-time-author-shadow | 作者政治经历与思想接受史并读 | 项目级工具 |
-| 23 | cangjie-heidegger-being-and-time-translation-first-print | 1987年中译本首印与接受史 | 项目级工具 |
+| 23 | cangjie-heidegger-being-and-time-translation-first-print | 核对《存在与时间》的中译本源流与接受史 | 项目级工具，已改写并补齐source_edition与provenance |
 
 ## 来源分层与验收纪律
 
