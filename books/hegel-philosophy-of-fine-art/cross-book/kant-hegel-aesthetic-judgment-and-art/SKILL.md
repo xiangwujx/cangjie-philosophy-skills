@@ -5,6 +5,7 @@ description: |
 source_book: G. W. F. Hegel, Vorlesungen über die Ästhetik（Osmaston 英译本 The Philosophy of Fine Art, vols. I–IV）
 source_chapter: 《判断力批判》与《美术哲学》第一卷的美、艺术理念和理想。
 tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
+related_skills: [art-as-sensuous-appearance-of-idea, art-beauty-and-natural-beauty, unity-of-content-and-form]
 ---
 
 # 康德审美判断与黑格尔艺术哲学比较
@@ -18,6 +19,10 @@ tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
 ## I — 方法论骨架
 
 先分别重建两套理论的核心问题和概念，再比较它们解释对象、论证层级及适用边界。
+
+## A1 — 原著中的应用
+
+以康德趣味判断的无利害性、主观普遍性，与黑格尔艺术美、理念的感性显现及艺术理想为对照，分别重建两者的问题起点、论证对象和结论层级。
 
 ## A2 — 触发场景
 
