@@ -12,7 +12,7 @@ related_skills: [cangjie-anchor-gita, cangjie-translation-trio, cangjie-three-pa
 
 ## R — 原文 / 原著方法论资源
 
-项目可使用S. K. Belvalkar 1945年《薄伽梵歌》文本（从BORI《摩诃婆罗多》批判版重印）和GRETIL提供的数字梵文本。Belvalkar版为十八章、七百颂；在《摩诃婆罗多》批判版中对应《毗湿摩篇》6.23—40。GRETIL数字文本由Muneo Tokunaga整理并经John D. Smith维护。
+项目可使用S. K. Belvalkar 1945年《薄伽梵歌》单行重印本（从BORI《摩诃婆罗多》批判版相关部分抽印）、BORI 1947年《毗湿摩篇》批判版第VII卷，以及GRETIL提供的Tokunaga输入、John D. Smith修订的数字梵文本。1945年单行本与1947年批判版属于同一出版脉络，但应按各自书目形态分别著录。Belvalkar版为十八章、七百颂；在《摩诃婆罗多》批判版中对应《毗湿摩篇》6.23—40。GRETIL数字文本由Muneo Tokunaga整理并经John D. Smith维护。
 
 取得完整梵文本不等于已经完成全书逐偈校勘。本项目必须区分三个状态：底本已取得；某一偈颂已与梵文逐句核验；全书已系统校勘。只有第二种状态才能对具体偈句作“已核梵文”声明，第三种状态需要独立的全书审计记录。
 
@@ -63,7 +63,7 @@ related_skills: [cangjie-anchor-gita, cangjie-translation-trio, cangjie-three-pa
 
 ## 审计信息
 
-- **V1 来源定位**：Belvalkar 1945 BORI；GRETIL Tokunaga/Smith数字梵文文本。
+- **V1 来源定位**：Belvalkar 1945单行重印本；BORI 1947《毗湿摩篇》批判版第VII卷；GRETIL Tokunaga/Smith数字梵文文本。
 - **V2 可执行性**：底本登记、逐偈核验、证据分层和局部更新。
 - **V3 边界审查**：将“未读梵文”声明改为具体偈颂的核验状态管理。
 - **底本**：Belvalkar 1945；GRETIL。
