@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, self-knowledge, self-mastery, reflection]
 related_skills: [cangjie-laozi-daodejing-know-when-enough, cangjie-laozi-daodejing-three-treasures]
+---
 # 知人、自知与自胜
 
 ## R — 原典依据
