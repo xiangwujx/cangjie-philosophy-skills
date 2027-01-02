@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, learning, subtraction, wuwei]
 related_skills: [cangjie-laozi-daodejing-dao-unnamable, cangjie-laozi-daodejing-wuwei-not-inaction, cangjie-laozi-daodejing-know-when-enough]
+---
 # 为学日益，为道日损：积累与减损分向处理
 
 ## R — 原典依据
