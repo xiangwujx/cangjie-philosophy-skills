@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [merleau-ponty, attention, judgement, motivation]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-double-critique, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field]
+---
 # 注意与判断：不是给被动感觉追加解释
 
 ## R — 原著依据
