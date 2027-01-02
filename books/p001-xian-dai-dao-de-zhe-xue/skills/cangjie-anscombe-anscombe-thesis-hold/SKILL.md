@@ -1,9 +1,9 @@
 ---
 name: cangjie-anscombe-anscombe-thesis-hold
 description: |
-  当文献反复引「某命题」而你说不出它是什么时使用：把它当作待核项而非已知项——记下引用处、标注未展开、禁止代为补全；做法是四步：摘出全部引用句→标出各自的引用目的（撑腰／划界／溯源）→写出「该命题内容未载」→给出替代说法（只称其名、不释其义）；判据是「引用句清单＋未载声明」。不适用于你确实读过原文并能引证的场合。英文触发：hold the unnamed thesis.
+  当文献反复援引一个未定义、未展开或来源不明的命题时使用：把它列为待核项，不把命题名称误当作已知内容。此卡是通用的认识论防错流程；“Anscombe thesis”并非《现代道德哲学》原文中定义的正式术语。英文触发：hold the unnamed thesis.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第5节、8.2节）
+source_chapter: "通用认识论防错流程；本文未定义正式的 Anscombe thesis"
 tags: [method, citation, epistemics, cangjie]
 related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-position-map]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## R — 原文 / 原著方法论资源
 
-解析稿记载「Anscombe 命题」仅以「德性伦理学复兴（Anscombe 命题的学院化）」一处出现，并明确「该篇仅载其被学院化，未展开其内容」，本篇不代拟。
+《现代道德哲学》本文未定义一个名为“Anscombe thesis”的单一正式命题。若其他解析稿使用这一标签，须回到该解析稿或其引用文献核验；不得将标签归于本文。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## A1 — 原著中的应用
 
-解析稿第8.2节把「Anscombe 命题的具体内容」列入「存疑」，理由是该篇未展开。
+本文没有定义一个名为“Anscombe thesis”的正式命题。本卡只处理二手文献中未展开的命题标签；遇到该标签时应追溯其实际出处，而不能以本文为其内容背书。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ### 使用纪律
 
-- R 段为解析稿存疑条目的转述。
+- R 段说明原著未定义该正式术语；本卡流程是通用认识论防错方法。
 - 不得以通行印象代填命题内容。
 - 引用目的须与原句语境相符，不夸大其分量。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-no-quote-no-claim, cangjie-anscombe-genealogy-
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。

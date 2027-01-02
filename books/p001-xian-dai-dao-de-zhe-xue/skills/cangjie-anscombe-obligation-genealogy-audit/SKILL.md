@@ -3,7 +3,7 @@ name: cangjie-anscombe-obligation-genealogy-audit
 description: |
   当一段道德话语以「义务」「应当」「必须」为中枢而不交代来路时使用：把义务当作有历史来源的概念来审，而不是当作自明的规范形式；做法是四步：摘出话语中的义务词（应当／必须／有责任）→追问它依托哪套规范框架（法律、宗教、职业伦理、习俗）→判断该框架是否仍在场→对已不在场者标出「靠惯性使用」；判据是「义务词清单＋框架在场判定」。不适用于已明确援引现行法规或契约条款的场合。英文触发：obligation genealogy.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.1节、第5节）
+source_chapter: "pp. 5–8（特殊道德义务概念的历史谱系）"
 tags: [ethics, obligation, genealogy, cangjie]
 related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-institution-vs-life-boundary]
 ---
@@ -12,17 +12,17 @@ related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-ins
 
 ## R — 原文 / 原著方法论资源
 
-解析稿把本文的核心工作记为「对义务概念的谱系学质询」，即不从「什么是义务」问起，而从「义务这个概念从哪里来、在现代道德哲学中还能否成立」问起（据解析稿第2.1.1、第5节所载定位）。
+原著 pp. 5–8 将特殊道德意义的 obligation、duty 与 moral ought 追溯到 law conception of ethics，尤其是基督教历史中的神法观念；作者讨论的是这一特定概念谱系，不能泛化为所有社会规则或一切普通义务语言。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-审计的关键是把「应当」从语法形式还原为建制产物：每个义务词都预设一套仍在运作的规范框架（神法、自然法、契约、职业守则）。框架在场，义务词有分量；框架退场，义务词只剩语气。故第一步不是评判对错，而是查框架。
+审计首先区分普通 should/ought/needs 与带有特殊道德裁决意味的 moral ought。安斯康姆的谱系论证针对后者：它承继了法概念伦理观念的历史结构；不能据此断言一切义务词都依赖同一种制度框架，也不能从概念谱系直接推出某项要求无效。现代职业、家庭或组织规则分析属于扩展应用。
 
 ## A1 — 原著中的应用
 
-解析稿记载本文为「义务概念批判的起点」与「道德建制批判的谱系源头」，其批判对象是以义务、应当、可归咎性为中枢的历史性道德体系。
+原著 pp. 5–8 追溯特殊道德意义的 obligation、duty 与 moral ought 的历史来源，并说明它们与法概念伦理观的关系。
 
 ## A2 — 触发场景
 
@@ -31,8 +31,8 @@ related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-ins
 ## E — 可执行步骤
 
 1. 摘出话语中全部义务词，逐条记原句
-2. 为每个义务词标注它预设的规范框架（法规／宗教／职业／习俗／家规）
-3. 判断该框架当下是否仍在运作（有制裁、有共同体承认）
+2. 先筛出特殊道德意义的义务词；再记录其可能预设的 law conception。法规、职业、习俗与家规仅作为另行标注的现代迁移案例
+3. 判断原著所讨论的 law conception 是否仍被主张或接受；不得把“有无制裁／共同体承认”冒充原著判据
 4. 对框架已退场者，标「靠惯性使用」并写明它如今靠什么维持
 5. 对框架在场者，写明具体条款或来源
 6. 汇总成一张「义务词—框架—在场否」三列表
@@ -47,9 +47,9 @@ related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-ins
 
 ### 使用纪律
 
-- R 段为解析稿定位记载的转述，非安斯康姆原文。
+- R 段依据安斯康姆1958年原刊相关页码作中文概括；当代操作步骤不归于作者。
 - 审计产出是来路清单，不是道德判决。
-- 框架在场与否须给出可核证据（条文、判例、共同体实践）。
+- 原著历史主张须给出文本或思想史证据；现代制度迁移另行说明分析框架及证据。
 
 ## 相关 Skills
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-should-talk-source-check, cangjie-anscombe-ins
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。

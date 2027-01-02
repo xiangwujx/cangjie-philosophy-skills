@@ -3,7 +3,7 @@ name: cangjie-anscombe-genealogy-position-map
 description: |
   当需要判断一份批判性文本究竟「开创了什么」时使用：用五个定位槽——源头文本、批判对象、接续者、向后发展、同列谱系——把它放进路线图，而不是孤立评价；做法是四步：填五槽（每槽须有可核出处）→标出空缺槽→对空缺槽不作推断→用一句话写出「它在路线上做了什么」；判据是「五槽表＋一句定位」。不适用于需要评价文本内部论证质量的场合。英文触发：genealogical positioning.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第1节Survey、8.3节）
+source_chapter: "pp. 1–3、8–14（本文直接讨论的哲学家；后续谱系另需来源）"
 tags: [method, genealogy, positioning, cangjie]
 related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-anscombe-thesis-hold]
 ---
@@ -12,17 +12,17 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-a
 
 ## R — 原文 / 原著方法论资源
 
-解析稿以五槽记载本文位置：上游源头（义务概念批判的起点）、批判谱系（与尼采《道德谱系》、休谟《道德原则研究》并列）、接续者（威廉姆斯《伦理学与哲学的限度》）、向后发展（德性伦理学复兴）、收藏栏位（伦理学栏补充书目）。
+本文直接讨论 Aristotle、Butler、Hume、Kant、Bentham、Mill、Moore、Sidgwick 等思想家（原刊 pp. 1–3、8–14）。五槽定位表是蒸馏者构建的思想史工具；尼采、维特根斯坦、威廉姆斯及后续德性伦理学发展等谱系判断不由本文单独证明，须为每一槽补充独立文献来源。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-定位与评价是两件事。定位回答「它在路线上做了什么」，只需可核的谱系证据；评价回答「它说得对不对」，需要论证细节。把两者混谈，常在无全文时凭印象补足论证——解析稿对此明确标为「不代拟」。
+定位与评价是两件事。定位回答「它在路线上做了什么」，只需可核的谱系证据；评价回答「它说得对不对」，需要论证细节。把两者混谈，容易以谱系地位替代对具体论证的检验。
 
 ## A1 — 原著中的应用
 
-解析稿第8.3节以三段弧线给出该定位：上游（尼采／休谟／维特根斯坦）→本文（1958）→下游（德性伦理学复兴、分析伦理学自我清算）。
+本文可直接证明的是作者在1958年对若干既有伦理学家的批评与论证；上游影响、后续接续者及学科发展史须分别以独立文献核验，不能从本文反推。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-a
 
 ### 使用纪律
 
-- R 段为解析稿五槽记载的转述。
+- R 段列出原刊直接讨论的思想家；五槽工具及后续影响判断均属蒸馏者构建。
 - 空缺槽一律标未载，不以通行印象补足。
 - 证据等级须随句标注，便于他人复核。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-a
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。

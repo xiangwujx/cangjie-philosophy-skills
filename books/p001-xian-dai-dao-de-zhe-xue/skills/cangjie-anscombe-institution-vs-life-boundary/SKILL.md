@@ -3,7 +3,7 @@ name: cangjie-anscombe-institution-vs-life-boundary
 description: |
   当有人把「批判现代道德哲学」听成「否定道德」时使用：区分两层——建制层（以义务、应当、可归咎性为中枢的历史性道德体系）与生活层（人实际的伦理关系、信任、承诺）；批评前者不等于否定后者；做法是四步：把被批评的话拆成「针对哪一层」→若指建制，具体到哪条规范、哪个机构、哪段历史→若指生活，指出被伤及的具体关系→重述批评句使其只落在目标层；判据是「一句分层重述＋一层证据」。不适用于批评者确实在否定一切伦理约束的场合。英文触发：institution vs ethical life.
 source_book: G.E.M.安斯康姆《现代道德哲学》
-source_chapter: 论文—论题层（解析稿第2.2.2、7.5节）
+source_chapter: "pp. 5–8、14–19（法概念伦理观及伦理生活问题；分析性重构）"
 tags: [ethics, institution, misreading, cangjie]
 related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-virtue-turn-decision]
 ---
@@ -12,17 +12,17 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ## R — 原文 / 原著方法论资源
 
-解析稿标明「道德建制」的边界为「批判针对建制而非伦理生活本身——此区别是最易被误读处」，并把安斯康姆的批判对象列为该概念的「近亲」。
+原著对特定历史形成的 law conception of ethics 作出批判，并继续讨论行动、德性与正义问题。这里的「建制层／生活层」是蒸馏者的分析性重构，不是安斯康姆本文正式提出的术语二分；原著可核依据见 pp. 5–8、14–19。
 
 — 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
 ## I — 方法论骨架
 
-误读来自层级混淆：建制是可指认的历史产物（有条款、有机构、有罚则），生活层是关系与品质。对建制的批评若被听成对生活的否定，讨论立刻失焦，且批评者被迫为「 nihilism」辩护。分层之后，批评可以既彻底又不自毁。
+作为分析性重构，可把特定历史形成的道德法则体系与人的具体伦理实践分开讨论。条款、机构、罚则是现代制度分析中可观察的指标，不是安斯康姆在本文中给出的建制定义；分层的作用是避免把对一种道德理论框架的批评误读为否定一切伦理评价。
 
 ## A1 — 原著中的应用
 
-解析稿第7.5节把这一边界列为「最易被误读处」，并记载该批判的对象是「以义务、应当、可归咎性为中枢的历史性道德体系」。
+原著批判特定的 law conception of ethics，并继续讨论行动、德性、正义与人的 flourishing（pp. 5–8、14–19）。本卡将其重构为“建制批判不等于否定伦理生活”，该二分属于分析者的解释工具。
 
 ## A2 — 触发场景
 
@@ -47,7 +47,7 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ### 使用纪律
 
-- R 段为解析稿所载边界界定的转述。
+- R 段依据原刊论证作分析性重构；“建制层／生活层”是本卡术语，不是作者原词。
 - 分层是分析工具，不构成对任一方立场的背书。
 - 重述须忠于原意，不得柔化批评以换取接受。
 
@@ -58,8 +58,8 @@ related_skills: [cangjie-anscombe-obligation-genealogy-audit, cangjie-anscombe-v
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：以安斯康姆1958年原刊页码定位；R 段为中文概括／分析性重构，现代操作化单独标注。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：G.E.M.安斯康姆《现代道德哲学》（解析稿：G.E.M.安斯康姆《现代道德哲学》LY.md）
+- **底本**：Anscombe, “Modern Moral Philosophy,” *Philosophy*, 33(124), 1958, pp. 1–19；Cambridge University Press 原刊 PDF。原项目解析稿 LY.md 未包含在当前仓库目录，本轮不以其作为可独立核验的原始证据。
 - **蒸馏日期**：2026-12-23。
