@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: epistemological-framework
 tags: [williamson, knowability, Fitch-paradox, verificationism, anti-realism]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-knowledge-first, cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge]
+---
 # 结构性不可知：真理与可知性不能简单等同
 
 ## R — 原著依据
