@@ -4,6 +4,8 @@ description: |
   当一个区分看似只是分类，实则偷偷把某一类抬成「纯正的」、另一类贬为「附属的」时使用：区分核——查这条区分靠什么才立得住；判据是「一条区分＋一条它所依赖的预设」。适用于概念分类、制度分等、学科划界、文件分类。不适用于须依分类标准归档的事项（按分类标准）。英文触发： expression versus indication.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·对胡塞尔「表达／指号」区分的解剖
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_concept_interpretation
 tags: [derrida, language, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-soliloquy-self-presence, cangjie-derrida-voice-and-phenomenon-deconstruct-from-inside]
 ---
