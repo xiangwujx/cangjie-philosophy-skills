@@ -1041,3 +1041,15 @@
 - **释义边界**：2:2的 `διὰ πολλῶν μαρτύρων` 可理解为“通过许多见证人”或“在许多见证人面前”，译释存在差异；本卡不依赖该短语的单一译法。可信任和能够教导他人的要求则由句中后续表达直接支持。
 - **原文与研究核对**：SBLGNT《提摩太后书》2:1–2 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A1-2&version=SBLGNT；NET Bible词汇与语法注释 https://classic.net.bible.org/verse.php?book=2ti&chapter=2&verse=2；UBS Helps for Translators https://tips.translation.bible/tip_verse/2tim-22/；Cambridge Greek Testament Commentary https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/2/2。
 - **结论**：不新增Skill；将《提摩太后书》2:1–2补入规范记忆与代际传递卡，强化传递者可靠性、教导能力和多层传承。P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《弥迦书》6:9–16交易诚信与财富权力审查（2027-01-02）
+
+本轮核对《弥迦书》6:9–16，将其补入 `cangjie-bible-prophetic-justice-audit`，不新增独立Skill。
+
+- **文本结构**：6:9向城市发出警告；6:10–11列举不义积财、短少量器、诡诈天平和欺骗性砝码；6:12将富有者充满暴力与居民说谎、言语欺诈并列；6:13–15以吃而不饱、积存不能保全、播种却不能收获等意象宣告不义后果；6:16将当时的行为与暗利、亚哈王朝的政策及实践联系起来。
+- **方法补充**：交易诚信不能只看经营者是否口头承诺诚实，还须核对计量、定价、结算和信息披露是否可靠；同时检查财富积累是否伴随暴力、欺诈或对弱势交易者的权力压迫。
+- **与既有卡的关系**：《利未记》19:35–36已在日常经济保障卡中作为公平度量衡的比较文本；该卡主要处理抵押、工资和生计保障。《弥迦书》6:9–16则将虚假计量置于先知性公共伦理审查中，与财富权力和制度行为共同检验，因此补入先知卡，不另建Skill。
+- **解释边界**：6:9部分希伯来语句法及译法存在争议；6:14有难解词句，不据此推导具体经济因果模型。6:16对暗利、亚哈的提及属于古代以色列王权背景，不直接映射现代政治组织。
+- **原文与研究核对**：NET Bible《弥迦书》6:9–16 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE《弥迦书》6:9–16 https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；Dr. Constable's Notes on Micah（2025版），6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf；M. B. Fallon, *Micah 6–7: Book of Contention and Conciliation* https://www.mbfallon.com/prophets_commentary/21.micah6-7.pdf。
+- **结论**：不新增Skill；将《弥迦书》6:9–16补入先知性公共伦理检验卡，强化交易计量诚信与财富权力审查。P220仍为35张文本方法卡、4张项目级研究工具。
