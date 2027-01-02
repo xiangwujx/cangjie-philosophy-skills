@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, three-treasures, compassion, frugality, humility]
 related_skills: [cangjie-laozi-daodejing-know-self, cangjie-laozi-daodejing-water-goodness]
+---
 # 三宝：慈、俭、不敢为天下先
 
 ## R — 原典依据
