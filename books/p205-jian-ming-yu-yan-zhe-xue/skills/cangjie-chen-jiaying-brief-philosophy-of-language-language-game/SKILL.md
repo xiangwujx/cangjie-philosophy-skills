@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-language-game
 description: |
   当一句话脱离其活动、规则和生活形式后容易被误解时，使用语言游戏概念分析语言与活动的整体关系。适用于语用分析、跨场景沟通和哲学文本细读；不能把语言游戏简化为“说话场景”。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第9章§1
 provenance: author_conceptual_resource
 tags: [chenjiaying, wittgenstein, language-game, cangjie]
