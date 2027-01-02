@@ -7,6 +7,7 @@ source_chapter: "§4.2 Morality as a Public System"
 provenance: author-concept
 tags: [gert, public-system, norm, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-endorse-four-readings, cangjie-gert-definition-of-morality-three-contrast-domains]
+---
 
 # 公开系统：适用者可知，遵守不非理性
 
