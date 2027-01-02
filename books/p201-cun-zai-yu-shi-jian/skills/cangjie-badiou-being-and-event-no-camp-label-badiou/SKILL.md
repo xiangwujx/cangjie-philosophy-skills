@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-no-camp-label-badiou
 description: |
   当一个思想家被快速归入「后现代」「结构主义」或其他流派时使用：谱系核——核对作者自己的批判对象、理论承接和明确自我定位，再决定是否使用标签。适用于书评、课程、研究定位和思想史比较。英文触发： verify philosophical lineage before labeling.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 导论及全书思想史对话；具体段落待原文核验
 provenance: project_tool
 tags: [badiou, reading, intellectual-history, cangjie]
