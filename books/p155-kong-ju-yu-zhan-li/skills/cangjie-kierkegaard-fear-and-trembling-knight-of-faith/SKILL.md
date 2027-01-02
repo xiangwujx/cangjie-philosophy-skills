@@ -7,6 +7,7 @@ source_chapter: "《亚伯拉罕颂》；问题三"
 provenance: author-concept
 tags: [kierkegaard, knight-of-faith, resignation, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-absurd-not-nonsense, cangjie-kierkegaard-fear-and-trembling-single-individual]
+---
 
 # 无限弃绝骑士与信仰骑士
 
