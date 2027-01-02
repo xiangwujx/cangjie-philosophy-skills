@@ -14,7 +14,7 @@
 - 作者归属：复合经典；由不同时期的作者、传统、抄写群体与编者共同形成。部分经卷匿名，部分传统作者归属存在学术争议。不得将“圣经”登记为单一作者著作，也不得把传统归属一律写成已证实的历史事实。
 - 本轮核验日期：2027-01-02
 - 工作分支：`rebuild/philosophy-originals`
-- 当前状态：原著范围与文本底本已建立；旧卡归属审查完成初判；已写入 33 张文本方法卡，继续核验中，未结案。
+- 当前状态：原著范围与文本底本已建立；旧卡归属审查完成初判；已写入 34 张文本方法卡，继续核验中，未结案。
 
 ## 一、书目身份与范围
 
@@ -923,6 +923,19 @@
 - **解释边界**：洗脚是否构成持续性礼仪／圣礼实践，以及其象征意义，各基督教传统有不同解释。本轮只提炼文本明确呈现的行动示范与彼此服事原则，不裁定礼仪争议，也不将服事解释为取消职责、授权或安全边界。
 - **原文与研究核对**：SBLGNT《约翰福音》13章 https://www.thekoinebible.com/text/sblgnt/john/13.html；Working Preacher关于约翰福音13:1–17的叙事与服事主题分析 https://www.workingpreacher.org/commentaries/revised-common-lectionary/maundy-thursday/commentary-on-john-131-17-31b-35-11；IVP新约注释关于洗脚的古代社会角色背景 https://classic.biblegateway.com/resources/ivp-nt/Jesus-Washes-Disciples-Feet。
 - **结论**：不新增 Skill；P220维持33张文本方法卡和4张项目级工具。已将约翰福音13:1–17补入权力约束卡的比较文本、来源锚点与解释边界。
+
+
+### 《传道书》11:3–6持续行动方法卡（2027-01-02）
+
+本轮核对 WLC《传道书》11:3–6，新增 `cangjie-bible-persistent-action-under-uncertainty`。
+
+- **文本结构**：11:3–5以云雨、树倒、风的路径及孕育生命的奥秘说明人的预测限度；11:4批评因持续观察风云而不播种、不收割；11:6要求从早到晚持续播种和劳作，因为人不知道哪一项会成功。
+- **提炼方法**：承认结果不可完全预测，同时持续采取当下可行、风险可承受的行动。核心不是无条件冒险，而是不把认知不完备自动变成行动瘫痪。
+- **与既有卡的区分**：不同于《路加福音》14章的高成本承诺前代价核算，也不同于《但以理书》1章在制度限制下提出短期试行；本卡处理预测不完备时避免无限等待、维持可行行动的问题。
+- **解释边界**：《传道书》11:1–2的“把粮食送到水面”及“分成七份、甚至八份”存在贸易与施予等不同解释。本卡不以这两节证明现代投资分散原则，方法卡仅以11:3–6为核心依据。
+- **现代操作化**：风险上限、行动窗口、阶段反馈和停止条件是现代执行设计，不冒充原文明确列出的程序。
+- **原文与研究核对**：WLC《传道书》11章 https://www.mechon-mamre.org/p/pt/pt3111.htm；NET Bible《传道书》11:1–6 https://classic.net.bible.org/passage.php?mode=print&passage=ecc+11%3A1-6；Kyle C. Dunham, “Cast Your Bread Upon the Waters (Eccl 11:1): A Call to Bold Action” https://biblefacultysummit.org/wp-content/uploads/2025/07/DunhamKyleCastYourBreadUponTheWaters.pdf。
+- **结论**：新增1张文本方法卡；P220现为34张文本方法卡、4张项目级研究工具。
 
 
 ### 智慧文学与王权叙事补充筛查（2027-01-02）
