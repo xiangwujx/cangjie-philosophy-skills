@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [phenomenology, intentionality, consciousness, world]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity]
+---
 # 意识具有对象指向：经验总在关于某物
 
 ## R — 原著依据
