@@ -1,5 +1,7 @@
 # 乔治·贝克莱《视觉新论》 · Skill 索引
 
+> **原著重建版：** 14 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1709-first-edition/SKILL-INDEX.md)及[来源记录](rebuild-1709-first-edition/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`乔治·贝克莱《视觉新论》Y.md`
 - 卡片数：10
 
