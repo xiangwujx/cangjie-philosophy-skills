@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 1–7, 90–100; compar
 provenance: author-method
 tags: [chisholm, philosophical-method, problem-of-criterion, counterexample, theory-building]
 related_skills: [cangjie-chisholm-theory-of-knowledge-three-editions, cangjie-chisholm-theory-of-knowledge-gettier-gap, cangjie-chisholm-theory-of-knowledge-nine-principles]
+---
 # 从问题与实例出发，以原则和反例修订理论
 
 ## R — 原著依据
