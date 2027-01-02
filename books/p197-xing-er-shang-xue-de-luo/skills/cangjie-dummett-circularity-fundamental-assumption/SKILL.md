@@ -6,6 +6,7 @@ source_chapter: Chapters 8–9, 11–13; especially ch. 12, The Fundamental Assu
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, circularity, justification, fundamental-assumption]
+related_skills: [cangjie-dummett-proof-theoretic-harmony, cangjie-dummett-constructive-existence, cangjie-dummett-metaphysics-from-meaning]
 related_skills: [cangjie-dummett-proof-theoretic-harmony, cangjie-dummett-constructive-existence, cangjie-dummett-logical-basis-of-metaphysics-source-control]
 ---
 # 检查逻辑正当化的循环、基础假设与适用边界
@@ -21,6 +22,19 @@ Dummett分别讨论演绎正当化、循环性／一致性／和谐、证明论�
 
 ## A2 — 触发场景
 当逻辑规则的正当化似乎预设待证明规则，或研究者把“基础假设”当作适用于所有逻辑常项的自明原则时，使用本卡。
+
+
+## I — 方法骨架
+
+逻辑规则的证明论正当化需要明确其基础假设、逻辑常项差异及语义前提。不能把某一常项上的成功推广到所有常项，也不能把解释依赖一概判为恶性循环。
+
+## A1 — 原著/项目中的应用
+
+达米特分别讨论演绎正当化、循环性、和谐、证明论正当化、基础假设和稳定性。第12章强调基础假设依赖具体逻辑常项及意义理论，且某些逻辑原则还需二值性等额外前提。
+
+## A2 — 触发场景
+
+当逻辑规则的正当化可能预设待证明原则，或证明论正当化依赖某项基础假设时，使用本卡逐案检验循环、假设和理论边界。
 
 ## E — 分析步骤
 1. 明确待正当化的逻辑规则、逻辑常项及其引入规则。
