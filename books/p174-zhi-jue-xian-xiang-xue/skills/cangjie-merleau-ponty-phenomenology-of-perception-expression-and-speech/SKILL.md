@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, expression, speech, language]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-schema, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+---
 # 言语作为表达：思想在表达中获得实现
 
 ## R — 原著依据
