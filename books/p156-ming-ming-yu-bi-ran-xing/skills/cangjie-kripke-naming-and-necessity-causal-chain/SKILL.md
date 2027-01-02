@@ -7,6 +7,7 @@ source_chapter: "讲演二"
 provenance: author-concept
 tags: [kripke, reference, communication-chain, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-description-not-definition]
+---
 
 # 名称的传递链：传播不是描述的累加
 
