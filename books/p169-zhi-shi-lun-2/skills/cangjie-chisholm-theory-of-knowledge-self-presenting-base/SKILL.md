@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 18–25"
 provenance: author-argument
 tags: [chisholm, self-presenting, certainty, foundationalism]
 related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-defeater-check, cangjie-chisholm-theory-of-knowledge-own-house-duty]
+---
 # 自身显现状态提供确定性基础
 
 ## R — 原著依据
