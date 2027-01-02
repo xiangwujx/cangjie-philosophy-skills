@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-disquieting-suggestion
 description: |
   当分析一种思想语言为何在原有知识结构与社会实践崩解后仍被沿用时，使用麦金太尔“令人忧虑的联想”作为诊断性思想实验。它用于提出历史解释问题，不是识别空话的通用管理流程。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 1, “A Disquieting Suggestion”
 provenance: author_argument
 tags: [macintyre, moral-language, historical-diagnosis, cangjie]
