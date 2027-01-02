@@ -4,6 +4,8 @@ description: |
   当一场学术或业务争论被归结为「对方没读懂」，因而无法推进时使用：论战核——把争点还原为双方所依的合理性标准；判据是「双方各一条标准＋一处真正分歧」。适用于学术论战、评审争议、部门辩论、跨行沟通。不适用于须依裁定结论执行的事项（按裁定结论）。英文触发： the Searle-Derrida debate.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·2.2；八·具名对手
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_interpretive_tool
 tags: [derrida, history, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-three-books-division, cangjie-derrida-voice-and-phenomenon-not-mere-negation, cangjie-derrida-voice-and-phenomenon-material-not-full-text]
 ---
