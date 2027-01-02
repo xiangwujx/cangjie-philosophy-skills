@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-speculative-scheme-testing
 description: |
   当需要从具体经验形成一般理论，并检验理论能否解释更广泛经验时使用：思辨图式核——从具体观察出发，经想象性概括形成连贯图式，跨领域应用并推演后果，再回到经验检验；依据符合程度修订、限缩或重构。适用于跨学科研究、理论建模和复杂问题分析。英文触发： speculative scheme and imaginative generalization.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter I, Sections I–VI；原版印刷页4–17
 provenance: author_method
 tags: [whitehead, speculative-philosophy, methodology, cangjie]
