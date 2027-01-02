@@ -3,7 +3,7 @@ name: cangjie-bible-personal-responsibility-and-repentance
 description: |
   当责任判断受到家族、群体或前任行为影响，或当事人过去与现在的行为发生变化时使用：区分个人过错与承受的历史后果，依据本人实际行为判断责任，同时检验其是否已经改变行为路径；不得把父辈罪责自动转嫁给子女，也不得用个人责任抹去制度和群体层面的共同责任。依据《以西结书》18:1–32。
 source_book: 《圣经》
-source_chapter: 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《启示录》2:1–3:22
+source_chapter: 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《加拉太书》6:1–5、《启示录》2:1–3:22
 tags: [bible, prophets, personal-responsibility, repentance, accountability, change]
 related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit]
 ---
@@ -75,6 +75,16 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 该段属于先知叙事中的尼尼微集体回应，不构成现代社会治理或刑事司法的完整程序；文本中的王室公告也不能成为强迫个人进行宗教仪式的依据。现代应用只提炼“公开回应必须伴随可观察的停止侵害”，并保留个人权利和独立核验。
 
+
+### 比较文本：《加拉太书》6:1–5的温柔纠正、共同承担与个人责任
+
+保罗要求属灵的人在有人被过犯所胜时，以温柔的心挽回他，同时谨慎自己，免得也受试探；又要求彼此担当重担，并提醒各人要察验自己的行为，承担自己的担子。该段把**恢复关系、共同支持和个人责任**放在同一段劝勉中：
+- 纠正他人时保持温柔，并检查自己是否也可能犯错，避免以优越感羞辱对方。
+- 对暂时无法独自承担的困难提供共同支持，不把“个人负责”变成拒绝帮助。
+- 共同承担不等于替他人取消责任；每个人仍须对自己的行为和选择作出回应。
+
+该段是早期教会的伦理劝勉，不是现代纪律处分或心理治疗的完整程序；现代应用须区分可修复的过错、持续侵害和需要专业／法律介入的情形。
+
 ## I — 方法论骨架
 
 **个人层面：区分个人过错与承受的历史后果，按当事人自己的行为判断责任，并允许真实的行为转变改变对其当前状态的评价。共同体层面：根据实际处境确认有效实践与关键偏离，提出相应纠正行动并复核。**
@@ -131,10 +141,10 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 ## 审计信息
 
-- **原文锚点**：WLC，《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10；SBLGNT《启示录》2:1–3:22。
+- **原文锚点**：WLC，《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10；SBLGNT《加拉太书》6:1–5；SBLGNT《启示录》2:1–3:22。
 - **原文可核范围**：《历代志上》21:1–30：21:1–6命令与约押异议，21:7–17灾祸及大卫承认责任，21:18–30购买禾场和建坛；《以西结书》18:1–4俗语与论题；5–18三代人行为对照；19–20个人责任原则；21–29行为转向及责任动态；30–32总结性呼吁。
 - **来源层级**：经文中的三代人案例、个人行为责任、悔改和行为变化为文本依据；《启示录》2:1–3:22的七封教会信息提供按处境诊断、肯定与批评并置、提出差异化行动要求的共同体复盘结构；责任主体清单、行为时间线、补救核查和结构责任拆分为当代操作化。
-- **底本入口**：WLC《约拿书》3章 https://ebible.org/hebwlc/JON03.htm；《诗篇》51篇 https://ebible.org/hebwlc/PSA051.htm；《历代志上》21章 https://ebible.org/hebwlc/1CH21.htm；《以西结书》希伯来文本 https://mechon-mamre.org/e/et/et1218.htm
+- **底本入口**：SBLGNT《加拉太书》6章 https://ebible.org/grcsbl/GAL06.htm；WLC《约拿书》3章 https://ebible.org/hebwlc/JON03.htm；《诗篇》51篇 https://ebible.org/hebwlc/PSA051.htm；《历代志上》21章 https://ebible.org/hebwlc/1CH21.htm；《以西结书》希伯来文本 https://mechon-mamre.org/e/et/et1218.htm
 - **辅助核对**：NET Bible《以西结书》18章 https://classic.net.bible.org/passage.php?passage=Eze+18%3A1-32&theme=false
 - **研究辅助**：John M. G. Barclay, “Corporate Responsibility in the Hebrew Bible”相关讨论；“The Role of Repentance in the Book of Ezekiel: A Second Chance for the Second Generation” https://eprints.whiterose.ac.uk/id/eprint/95287/1/Repentance%20in%20Ezek%20-%20JTS%20Submission.pdf；Working Preacher关于18:1–4、25–32的解释 https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26/commentary-on-ezekiel-181-4-25-32-5。
 - **比较文本**：SBLGNT《启示录》2:1–3:22 https://www.biblegateway.com/passage/?search=Revelation+2-3&version=SBLGNT；《启示录》2章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+2&tab=interlinear&version=SBLGNT%3BNIV%3BESV；《启示录》3章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+3&version=NET%3BSBLGNT%3BNIV；NET Bible《启示录》3:1–6注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rev.pdf。
