@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-narrative-unity
 description: |
   当需要理解人的行动、责任或美德时，避免把行为拆成孤立事件，使用麦金太尔关于人生叙事统一性的分析。重点将行动放回意图、情境、历史关系和长期目的中理解；不能用整体叙事淡化具体责任。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 15, “The Virtues, the Unity of a Human Life and the Concept of a Tradition”
 provenance: author_concept
 tags: [macintyre, narrative-unity, human-life, telos, cangjie]
