@@ -7,6 +7,7 @@ source_chapter: "第四章《同时代门徒的处境》；第五章"
 provenance: author-concept
 tags: [kierkegaard, contemporaneity, faith, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-second-hand-follower, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
+---
 
 # 同时性：历史上的同时，不等于信仰中的同时
 
