@@ -4,6 +4,7 @@ description: |
   用于项目级比较海德格尔《关于技术的追问》与霍克海默、阿多诺《启蒙辩证法》的技术／理性批判。重点区分存在论的解蔽分析与社会历史、权力和经济结构批判；不能把两者统称为同一种“技术异化理论”。
 source_book: 海德格尔《关于技术的追问》；霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Project-level comparison; Heidegger 1954 pp.9–40; Horkheimer/Adorno 1947 sections on enlightenment and culture industry
+source_edition: 1954 original publication in the Jahrbuch / lecture volume; 1954 Vorträge und Aufsätze edition; 2000 Gesamtausgabe GA 7 corrected text (author's copy revisions); Bard scan of 1954 original printing includes Hannah Arendt's annotations, which are not Heidegger's text
 provenance: project_comparative_tool
 tags: [heidegger, adorno, horkheimer, technology, critical-theory, cangjie]
 related_skills: [cangjie-heidegger-question-concerning-technology-essence-not-technical, cangjie-heidegger-question-concerning-technology-enframing]
