@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-fidelity-as-subject
 description: |
   当分析事件介入之后，真理程序如何持续展开并形成主体时使用：忠诚／主体核——区分事件介入、忠诚操作、真理程序和主体的局部位置。适用于巴迪欧哲学阅读及事件理论分析；不适用于把任何坚持或组织忠诚都称为真理主体。英文触发： fidelity and subject.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思二十、二十三至二十四、三十五至三十七
 provenance: author_concept_with_project_application
 tags: [badiou, subject, fidelity, cangjie]
