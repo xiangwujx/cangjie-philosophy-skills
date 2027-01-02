@@ -5,6 +5,7 @@ description: |
 source_book: G. W. F. Hegel, Vorlesungen über die Ästhetik（Osmaston 英译本 The Philosophy of Fine Art, vols. I–IV）
 source_chapter: 《美术哲学》艺术理想与艺术门类；《判断力批判》审美判断。
 tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
+related_skills: [unity-of-content-and-form, artistic-medium-and-sensuous-material, art-as-sensuous-appearance-of-idea]
 ---
 
 # 形式—内容统一的跨文本分析
@@ -18,6 +19,10 @@ tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
 ## I — 方法论骨架
 
 先分别重建两套理论的核心问题和概念，再比较它们解释对象、论证层级及适用边界。
+
+## A1 — 原著中的应用
+
+以黑格尔关于艺术理想及建筑、雕塑、绘画等媒介的分析为例，追踪精神内容如何获得特定感性形式；与康德形式合目的性分析并置时，分别保留作品结构与主体判断的理论层级。
 
 ## A2 — 触发场景
 
