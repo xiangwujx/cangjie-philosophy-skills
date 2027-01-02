@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-private-language
 description: |
   当讨论一种原则上只有单个主体能够识别和校正其正确使用的语言符号时，使用维特根斯坦的私有语言论题。重点分析规则、正确性标准与可理解性的条件；不能把它简化为“私人感受不存在”或“个人经验必须人人相同”。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第9章§4
 provenance: author_conceptual_resource
 tags: [chenjiaying, wittgenstein, private-language, rule-following, cangjie]
