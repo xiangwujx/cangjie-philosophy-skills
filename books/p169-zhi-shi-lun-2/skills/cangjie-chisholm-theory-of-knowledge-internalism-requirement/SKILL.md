@@ -8,6 +8,7 @@ source_edition: "Third edition (1989), with earlier formulations in 1966 and 197
 provenance: author-argument
 tags: [chisholm, internalism, justification, evidence]
 related_skills: [cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-own-house-duty, cangjie-chisholm-theory-of-knowledge-evident-core]
+---
 # 证成根据须对认识者可及
 
 ## R — 原著依据
