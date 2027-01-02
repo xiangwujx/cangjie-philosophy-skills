@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《阿摩司书》5:21–24；《以赛亚书》1:10–17；《弥迦书》6:6–8
 tags: [bible, prophets, justice, ethics, public-practice]
-related_skills: []
+related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, cangjie-bible-status-bias-audit, cangjie-bible-periodic-debt-release-and-land-restoration, cangjie-bible-public-grievance-and-restitution-process]
 ---
 
 # 先知性公共伦理检验：用社会实践检验敬虔主张
