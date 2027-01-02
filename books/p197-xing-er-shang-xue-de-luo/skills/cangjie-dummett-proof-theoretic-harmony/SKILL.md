@@ -6,6 +6,7 @@ source_chapter: Chapters 9 and 11, Circularity, Consistency, and Harmony; Proof-
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, proof-theory, harmony, logical-constants]
+related_skills: [cangjie-dummett-circularity-fundamental-assumption, cangjie-dummett-constructive-existence, cangjie-dummett-truth-conditions-assertibility]
 related_skills: [cangjie-dummett-circularity-fundamental-assumption, cangjie-dummett-constructive-existence, cangjie-dummett-antirealism-bivalence]
 ---
 # 检查逻辑规则的引入与消去是否协调
@@ -21,6 +22,19 @@ Dummett把逻辑常项的意义与其推理规则联系起来，并通过循环�
 
 ## A2 — 触发场景
 当逻辑常项的意义只靠真值表或外部语义说明，或某套规则的消去规则似乎允许推出引入规则没有提供根据的内容时，使用本卡。
+
+
+## I — 方法骨架
+
+逻辑常项的意义可通过推理规则说明；引入规则与消去规则需要协调，消去规则不能引入超出引入规则所授权的内容。
+
+## A1 — 原著/项目中的应用
+
+达米特在第9、11章讨论逻辑常项的意义、引入与消去规则的协调，以及逻辑法则的证明论正当化。
+
+## A2 — 触发场景
+
+当逻辑常项的意义只靠真值表或外部语义说明，或需要检验引入规则和消去规则是否协调时，使用本卡。
 
 ## E — 分析步骤
 1. 选定一个逻辑常项，如合取、析取、条件或量词。
