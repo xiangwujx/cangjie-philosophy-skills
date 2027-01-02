@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-the-one-does-not-exist
 description: |
   当一个分类、总体或组织单位被当成天然存在时使用：计为一核——追问多如何被组织成一个情势、采用了什么计数规则、哪些差异被纳入或排除。适用于统计口径、组织整合、代表性判断和总体性叙事。统计归并只是哲学命题的类比应用，不等同于巴迪欧的本体论。英文触发： count-as-one.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思一；沉思三
 provenance: author_concept_with_project_application
 tags: [badiou, ontology, cangjie]
