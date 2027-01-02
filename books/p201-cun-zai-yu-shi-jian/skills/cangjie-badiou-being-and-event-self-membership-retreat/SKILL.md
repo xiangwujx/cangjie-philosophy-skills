@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-self-membership-retreat
 description: |
   当一套理论使用形式系统、数学公理或普遍性主张时使用：理论压力测试——检查定义与公理是否一致、选择公理体系的理由是否交代、规范性前提是否清楚、结论是否超出证据。适用于哲学批评和理论审查；不得未经形式推导就指控作者违反公理。英文触发： theory stress test.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思十七至十八、二十三至二十四、三十三至三十六（批判性对读）
 provenance: project_tool
 tags: [badiou, critique, methodology, cangjie]
