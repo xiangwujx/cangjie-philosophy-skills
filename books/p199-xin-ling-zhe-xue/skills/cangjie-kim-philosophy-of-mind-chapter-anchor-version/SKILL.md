@@ -2,7 +2,8 @@
 name: cangjie-kim-philosophy-of-mind-chapter-anchor-version
 description: |
   当你引一部多次修订、章次有变的教材或文件时使用：版次核——先声明依据哪一版章次；判据是「一处版次声明＋一条章次差异说明」。适用于教材、规范、标准、政策文本。不适用于须依现行有效版本文本执行的事项（按现行版本）。英文触发： declare the edition.
-source_book: 金在权《心灵哲学》
+source_book: Jaegwon Kim, Philosophy of Mind (2011)
+source_edition: 3rd edition, Westview Press, 2011
 provenance: project-tool
 source_chapter: 3rd ed. (2011), Preface and full contents
 tags: [kim, citation, cangjie]
