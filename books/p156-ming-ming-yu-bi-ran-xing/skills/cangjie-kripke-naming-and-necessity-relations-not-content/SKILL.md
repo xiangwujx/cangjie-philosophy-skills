@@ -7,6 +7,7 @@ source_chapter: "项目级工具；不对应作者原著方法"
 provenance: project-tool
 tags: [kripke-project, evidence, scope, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-scope-declaration, cangjie-kripke-naming-and-necessity-paired-reading, cangjie-kripke-naming-and-necessity-new-preface-check]
+---
 
 # 没有正文时只写关系；取得正文后升级判断
 
