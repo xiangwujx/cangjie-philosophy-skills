@@ -10,5 +10,5 @@
 |---|---|---|---|
 | 1 | `cangjie-conversion-narrative` | 忏悔文体：祈祷、认罪、赞美与自我诠释 | 分析全书文体、叙事功能与十三卷结构。 |
 | 2 | `cangjie-time-theory` | 时间理论：三重当下与心灵延展 | 分析卷十一的时间经验与测量。 |
-| 3 | `cangjie-beauty-ladder` | 美的上升：身体、心灵与不变真理 | 对读卷四、卷七、卷十的美学段落。 |
+| 3 | [复合文体与美学效应](skills/cangjie-genre-variant/SKILL.md) | 区分原著体裁、美学段落与后世接受史 | 对读卷四、卷七、卷十，并审计后世影响证据。 |
 | 4 | `cangjie-anchor-confessions` | 引注：Confessiones＋卷/章/节＋译本版本 | 规范版本、段落定位和引文。 |
