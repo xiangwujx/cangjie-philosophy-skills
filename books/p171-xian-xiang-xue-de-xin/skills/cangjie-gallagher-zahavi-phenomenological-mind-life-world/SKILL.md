@@ -9,6 +9,7 @@ provenance: project-synthesis
 application_type: project-level-tool
 tags: [phenomenology, context, situated-cognition, lifeworld]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 经验的情境背景：把经验放回世界
 
 ## R — 原著依据
