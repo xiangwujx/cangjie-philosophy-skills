@@ -1139,13 +1139,15 @@
 - **结论**：补充现有规范记忆与代际传递卡的榜样示范和实践指导维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
 
 
-### 《启示录》2:1–7以弗所教会的集体自检与实践恢复筛查（2027-01-02）
+### 《启示录》2:1–3:22七教会书信的集体自检与实践恢复筛查（2027-01-02）
 
-本轮核对 SBLGNT《启示录》2:1–7，将其作为 `cangjie-bible-personal-responsibility-and-repentance` 的比较文本，不新增独立Skill。
+本轮在已核对 SBLGNT《启示录》2:1–7的基础上，扩展核对2:1–3:22七封教会信息，并将其作为 `cangjie-bible-personal-responsibility-and-repentance` 的比较文本，不新增独立Skill。
 
-- **文本结构**：2:2–3先确认以弗所教会的劳苦、忍耐、辨别虚假使徒和持续坚持；2:4指出其离弃起初的爱；2:5要求记念自己从何处坠落、悔改并恢复起初的行为；2:6再次指出其仍有值得肯定的辨别；2:7要求听取对众教会的劝告。
-- **方法补充**：评价共同体时，既要如实承认其已履行的责任和有效实践，也要指出当前偏离；纠正应回顾共同体原先承诺的核心价值与实践，承认偏离，形成可验证的恢复行动，并在后续复核中检查是否真正改进。
-- **与既有Skill的关系**：《以西结书》18章主要处理个人行为责任、代际归责和个人行为转变；《启示录》2:1–7以教会整体为对象，呈现“确认已有实践—指出偏离—回顾起点—悔改—恢复行动”的集体纠错结构。它补充了责任判断的组织层面，不与个人责任判断混同。
-- **解释边界**：“起初的爱”可涉及对基督的爱、共同体成员之间的爱或两者的关联，不锁定为单一现代管理指标；“灯台”属于启示文学意象，不等同现代组织牌照、法人资格或具体处分制度。本段针对特定教会的启示性劝告，不作为现代组织绩效考核标准；现代应用只提炼共同体回顾、诊断、纠正和恢复实践的结构。
-- **原文与研究核对**：SBLGNT《启示录》2:1–7 https://www.biblegateway.com/passage/?search=Revelation+2%3A1-7&version=SBLGNT；NET Bible注释 https://classic.net.bible.org/passage.php/xml/passage.php?mode=print&passage=rev+2%3A1-7；希腊文与逐节译文 https://thekoinebible.com/text/sblgnt/revelation/02.html。
-- **结论**：补充现有个人责任与行为转变卡的集体层面比较结构，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
+- **文本结构**：七封信息分别面向以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非和老底嘉教会。它们反复出现指定对象、发言者自我呈现、对教会状况的认知、肯定或批评、行动劝告、呼吁聆听及给得胜者的应许等形式要素。
+- **结构差异**：各封信息并非完全相同：士每拿和非拉铁非没有通常形式的责备，老底嘉没有通常形式的正面称许；有的重点是悔改，有的重点是坚守、忍耐或警醒。七封信息作为整体具有稳定形式，但不能把它们简化为每封都必须包含全部要素的僵硬模板。
+- **方法补充**：评价共同体时，先对应其实际处境和行为证据；同时承认已有的有效实践与关键偏离；再根据具体问题提出差异化行动要求，并要求共同体听取、回应和持续复核。以弗所教会被要求回顾、悔改并恢复起初的行为；撒狄被要求警醒、坚固余剩之事、记念所领受的教导并持守；非拉铁非则主要受到坚守已有实践的劝勉。
+- **与既有Skill的关系**：《以西结书》18章主要处理个人行为责任、代际归责和个人行为转变；《启示录》2:1–3:22以七个教会为对象，呈现按处境诊断、肯定与批评并置、提出差异化行动要求的集体复盘结构。它补充责任判断的组织层面，不与个人责任判断混同。
+- **解释边界**：“起初的爱”可涉及对基督的爱、共同体成员之间的爱或两者的关联，不锁定为单一现代管理指标；“灯台”等属于启示文学象征意象。七封信息中的发言权威、末世应许和审判警告属于特定神学语境，不能转写为现代组织领导者不受质疑的绝对权威或具体绩效处分制度。现代应用只提炼按实际处境诊断、并置肯定与批评、提出差异化行动和持续复核的结构。
+- **原文与研究核对**：SBLGNT《启示录》2:1–3:22 https://www.biblegateway.com/passage/?search=Revelation+2-3&version=SBLGNT；《启示录》2章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+2&tab=interlinear&version=SBLGNT%3BNIV%3BESV；《启示录》3章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+3&version=NET%3BSBLGNT%3BNIV；NET Bible《启示录》3:1–6注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rev.pdf。
+- **结构研究**：Martin Stowasser, “Die Sendschreiben der Offenbarung des Johannes: Literarische Gestaltung – Buchkompositorische Funktion – Textpragmatik,” *New Testament Studies* 61.1 (2015), 50–66，论述七封信息的稳定形式要素及整体结构 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/die-sendschreiben-der-offenbarung-des-johannes-literarische-gestaltung-buchkompositorische-funktion-textpragmatik/629DA1B01DC3857788C63C45A5E39F2B；Charles H. H. Scobie, “Local References in the Letters to the Seven Churches,” *New Testament Studies* 39.4 (1993), 606–624，讨论七封信息作为整体发布的观点 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/local-references-in-the-letters-to-the-seven-churches/136D8612FBB07DA839825EF6D54FAC9F。
+- **结论**：补充现有个人责任与行为转变卡的集体层面比较结构，不新增独立Skill；P220仍为35张文本方法卡、4张项目级研究工具。
