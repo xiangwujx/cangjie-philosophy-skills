@@ -93,3 +93,9 @@
 - 测试只证明所选代表性卡在所给场景中能够触发并遵守其边界，不等于所有卡片均已测试，也不替代原著核验。
 - P200另发现并修复1张卡的重复A1/A2段落。
 - 结合各书既有结构、来源与证据边界记录，P200—P209的方法验收可记为passed_with_limits；剩余限制仍按各书SOURCE-AUDIT／SOURCE-ACCESS记录执行。
+
+## Git版本控制与写回验证
+
+- 运行环境检查：Git CLI 2.47.3已安装；当前工作目录“/”不是Git仓库工作树，git rev-parse与git status均返回not a git repository。
+- 因无本地工作树，本轮P200—P209项目README、测试记录及中央主账的修改均通过GitHub API完成；未声称执行本地git status或git diff。
+- 关键文件在提交后均通过GitHub API回读验证。验证口径为GitHub API提交验证＋文件回读验证。
