@@ -16,7 +16,7 @@
 ## 文件结构
 - FRAMEWORK.md：全书理论框架
 - BOOKS.md：原书结构、版本与文本边界
-- SKILL-INDEX.md：14 个原著 Skill 索引
+- SKILL-INDEX.md：15 个原著 Skill 索引
 - skills/：可执行 Skill 文件
 - audits/source-and-quality-audit.md：来源、证据与质量审计
 
