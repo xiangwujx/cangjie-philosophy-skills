@@ -3,7 +3,7 @@ name: cangjie-bible-personal-responsibility-and-repentance
 description: |
   当责任判断受到家族、群体或前任行为影响，或当事人过去与现在的行为发生变化时使用：区分个人过错与承受的历史后果，依据本人实际行为判断责任，同时检验其是否已经改变行为路径；不得把父辈罪责自动转嫁给子女，也不得用个人责任抹去制度和群体层面的共同责任。依据《以西结书》18:1–32。
 source_book: 《圣经》
-source_chapter: 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《加拉太书》6:1–5、《创世记》38:24–26；比较《启示录》2:1–3:22
+source_chapter: 《以西结书》18:1–32；比较《何西阿书》14:1–9、《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《加拉太书》6:1–5、《创世记》38:24–26；比较《启示录》2:1–3:22
 tags: [bible, prophets, personal-responsibility, repentance, accountability, change]
 related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit]
 ---
@@ -75,6 +75,11 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 该段属于先知叙事中的尼尼微集体回应，不构成现代社会治理或刑事司法的完整程序；文本中的王室公告也不能成为强迫个人进行宗教仪式的依据。现代应用只提炼“公开回应必须伴随可观察的停止侵害”，并保留个人权利和独立核验。
 
+
+
+### 比较文本：《何西阿书》14:1–9的归回、认罪与依靠转向
+
+《何西阿书》14:1–3呼吁以色列归回，带着言语承认过犯，并放弃依靠亚述、战马和手造偶像；随后14:4–8以医治、重新生长和果实丰盛的意象描写恢复。该段补充本卡的**悔改不仅是口头承认，也包括放弃错误依赖和改变行为方向**。它是针对北国共同体的先知呼吁，不是个人心理治疗流程；“依靠亚述、战马、偶像”的具体内容须保留在古代政治和宗教语境。
 
 ### 比较文本：《加拉太书》6:1–5的温柔纠正、共同承担与个人责任
 
