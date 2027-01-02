@@ -3,7 +3,7 @@ name: cangjie-bible-covenant-memory-transmission
 description: |
   当一个共同体需要把核心规范传给下一代或新成员时使用：把规范放进共同体的历史记忆，再嵌入日常对话、重复实践与可见提醒；遇到提问时用可复述的历史叙事解释规范来源。依据《申命记》6:4–9、6:20–25、26:5–11，并比较《出埃及记》12:24–27、《约书亚记》24:1–28；不适用于把特定宗教盟约直接强加给不同信仰或无信仰者的场景。
 source_book: 《圣经》
-source_chapter: 《申命记》6:4–9、6:20–25；26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；比较《提摩太后书》2:1–2、《提多书》2:1–10
+source_chapter: 《申命记》6:4–9、6:20–25；26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；比较《提摩太后书》2:1–2、《提多书》2:1–10
 tags: [bible, exodus, joshua, deuteronomy, covenant, memory, intergenerational-transmission]
 related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-textual-record-and-restoration, cangjie-bible-eager-reception-and-source-verification]
 ---
@@ -33,6 +33,18 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 该段补充本卡的**公共记忆与可追溯承诺**维度：共同体不仅要反复讲述过去，也可以在重要节点公开重述历史、明确当前承诺、形成书面记录，并设置可见的见证物，供后代回忆和核查。它与《申命记》6章的家庭日常教导、《出埃及记》12章的礼仪问答互补，但属于特定以色列盟约更新场景。
 
 现代应用可借鉴公开说明共同历史、明确自愿承诺、形成可追溯记录的结构；不得以此强迫不同信仰或无信仰者作宗教宣誓，也不能把集体公开承诺当作取消个人异议和退出权的理由。
+
+
+### 比较文本：《以斯拉记》7:10的学习、实践与教导次序
+
+《以斯拉记》7:10说明以斯拉预备自己的心，考察上主的律法，并且遵行，随后在以色列中教导律例和典章。文本把学习、实践和教导连成一个次序，强调教导者应先认真理解所传递的规范，并以自身实践支撑教导。
+
+该段补充本卡的**传承者先学习并实践，再承担教导责任**：
+- 学习阶段：理解文本、规范及其适用边界。
+- 实践阶段：在自身行为中落实所学，并接受检验。
+- 教导阶段：向他人说明依据、示范做法并回应问题。
+
+该次序与《提摩太后书》2:1–2的可信传递者和《提多书》2章的生活示范互补，但《以斯拉记》7:10是特定律法传统中的人物描述，不是所有学科课程都必须采用的统一教学法。
 
 希伯来文底本：WLC。《申命记》内部的“记念—教导—实践”结构是本卡依据；不把它说成所有文化或教育场景都必须照搬的普遍制度。
 
@@ -75,6 +87,7 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 4. 《提多书》2:1–10：通过有经验者的生活示范、分层教导和实践训练，使规范在具体关系中得到传递；教导者的行为须与其教导相称。
 5. 《出埃及记》12:24–27：以重复礼仪、子孙提问和历史解释连接实践与共同记忆。
 6. 《约书亚记》24:1–28：在共同体聚集时重述历史、明确承诺、形成书面记录并设置可见见证。
+7. 《以斯拉记》7:10：先学习、再实践、后教导，使传递者的行为与所教内容相互印证。
 
 ## A2 — 触发场景
 
@@ -94,6 +107,7 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 8. **安排榜样示范与实践指导**：在自愿、平等和安全的关系中，由有经验者示范具体做法，解释判断依据，并让学习者在反馈中逐步独立实践；不得把身份资历本身当作正确性的证明。
 9. **解释重复实践的意义**：若通过节期、仪式或固定活动承载共同记忆，应预设参与者会提问，并用可核验的历史叙事解释实践的来由；不得让重复活动取代理解。
 10. **在重要节点留下可追溯记录**：若共同体需要公开重申自愿承诺，应同时记录其历史依据、承诺内容、参与范围和后续复核方式；可设置纪念物或档案作为提醒，但不得以象征物代替持续实践。
+11. **要求传递者先学习并实践**：教导者先理解内容及边界，再在自身行动中落实，最后向他人解释和示范；定期检查所教内容是否被准确理解、是否在实践中产生偏差。
 
 **预期产出**：核心规范、共同记忆、解释叙事、日常实践、提醒机制、问答记录和一致性检查。
 
@@ -109,12 +123,13 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 - 《申命记》的文本形成、作者归属与历史背景存在学术争议；本卡不对其单一作者或具体定稿年代作未经核实的断言。
 - 《出埃及记》12章的逾越节礼仪属于特定以色列宗教记忆传统；现代应用只提炼“重复实践须配合意义解释”的传承结构，不要求不同群体采用该仪式。
 - 《约书亚记》24章的盟约更新属于古代以色列共同体的宗教承诺场景；现代应用只借鉴历史说明、公开承诺和记录的有限结构，不得以集体仪式强迫个人作出宗教或政治表态。
+- 《以斯拉记》7:10处于祭司和文士研习、遵行及教导律法的宗教背景；现代应用只提炼学习—实践—教导的顺序，不将其误称为完整的现代课程设计或普遍教学理论。
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；比较 SBLGNT《提摩太后书》2:1–2、《提多书》2:1–10。
+- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；比较 SBLGNT《提摩太后书》2:1–2、《提多书》2:1–10。
 - **来源层级**：经文中的盟约记忆与代际教导结构，以及《提多书》所述榜样示范和分层教导为文本依据；步骤表为本项目的当代操作化。
-- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm ；https://ebible.org/hebwlc/EXO12.htm ；https://ebible.org/hebwlc/JOS24.htm
+- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm ；https://ebible.org/hebwlc/EXO12.htm ；https://ebible.org/hebwlc/JOS24.htm ；https://www.bible.com/bible/3585/EZR.7.WLC
 - **比较文本**：SBLGNT《提摩太后书》2:1–2 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A1-2&version=SBLGNT；NET Bible词汇与语法注释 https://classic.net.bible.org/verse.php?book=2ti&chapter=2&verse=2；UBS Helps for Translators https://tips.translation.bible/tip_verse/2tim-22/；Cambridge Greek Testament Commentary https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/2/2
 - **比较文本**：SBLGNT《提多书》2:1–10 https://thekoinebible.com/text/sblgnt/titus/02.html；NET Bible《提多书》2:1–10及注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/tit.pdf；希腊文与翻译对照 https://www.biblegateway.com/passage/?search=Titus+2&version=SBLGNT%3BNIV。
 - **蒸馏日期**：2027-01-02
