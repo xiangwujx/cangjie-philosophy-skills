@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [williamson, assertion, knowledge-norm, communication]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-knowledge-first, cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge]
+---
 # 断言规范：只断言自己知道为真的内容
 
 ## R — 原著依据
