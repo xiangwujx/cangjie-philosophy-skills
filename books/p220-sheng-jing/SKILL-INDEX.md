@@ -39,7 +39,7 @@
 | 26 | `cangjie-bible-orderly-communal-speaking` | 共同聚会的有序表达：以共同建造约束轮次、理解与评估 | 《哥林多前书》14:26–33、39–40；参照12:4–27、13:1–13 | 书信中的聚会发言秩序与内容评估 |
 | 27 | `cangjie-bible-personal-responsibility-and-repentance` | 个人责任与行为转变检验：不继承罪责，按行为轨迹判断 | 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10 | 个人行为责任、领导决策责任与第三方后果 |
 | 28 | `cangjie-bible-public-reading-and-comprehension` | 公共文本学习与理解确认：共读、解释、理解、行动与共享 | 《尼希米记》8:1–12；比较《申命记》31:9–13、《列王纪下》22:8–23:3 | 公共阅读、理解确认、周期复习与制度回应 |
-| 29 | `cangjie-bible-low-risk-trial-negotiation` | 受限条件下的低风险试行谈判：提出边界、识别风险、用试行争取空间 | 《但以理书》1:8–16 | 叙事中的原则边界、替代方案与短期试行 |
+| 29 | `cangjie-bible-low-risk-trial-negotiation` | 受限条件下的低风险试行谈判：提出边界、识别风险、用试行争取空间 | 《但以理书》1:8–16；比较3:16–18 | 叙事中的原则边界、替代方案与短期试行 |
 | 30 | `cangjie-bible-textual-record-and-restoration` | 重要文本的记录与复原：从口述转写到毁损后的重新形成 | 《耶利米书》36:1–32 | 先知叙事中的记录、传播、毁损与复原 |
 | 31 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 权力不对等下的高风险倡议：准备支持、选择时机、分阶段提出请求 | 《以斯帖记》4:12–17；5:1–8；7:1–6；比较《腓利门书》8–21 | 高风险倡议、第三方代言、关系重新定位与责任分担 |
 | 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37 | 比喻中的即时救助、转介与持续照护 |
