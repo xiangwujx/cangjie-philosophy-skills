@@ -5,6 +5,7 @@ description: |
 source_books: [Immanuel Kant, Kritik der praktischen Vernunft; Immanuel Kant, Kritik der Urteilskraft]
 source_chapter: 《实践理性批判》导论、第一部分析论及第二部辩证论；与《判断力批判》反思判断及目的论边界作比较
 tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
+related_skills: []
 ---
 
 # 理论理性与实践理性的权限边界
@@ -18,6 +19,10 @@ tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
 ## I — 比较方法
 
 把命题按理论知识、实践要求、反思规约三种功能分类，再检查是否发生权限越界。
+
+## A1 — 原著中的论证线索
+
+《实践理性批判》使自由等理念在实践观点下具有正当意义，但不把它们转化为理论对象知识；《判断力批判》的反思原则也不构成对象的规定性知识。分析超感性命题时，须分别说明理论证明、实践必要性与反思规约。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
