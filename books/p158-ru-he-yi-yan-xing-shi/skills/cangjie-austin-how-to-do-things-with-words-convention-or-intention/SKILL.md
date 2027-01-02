@@ -7,6 +7,7 @@ source_chapter: "项目级工具；对照Austin讲演与Grice 1957年论文Meani
 provenance: project-tool
 tags: [austin-project, grice, convention, intention, cangjie]
 related_skills: [cangjie-austin-how-to-do-things-with-words-felicity-conditions, cangjie-austin-how-to-do-things-with-words-explicit-formula, cangjie-austin-how-to-do-things-with-words-three-layers]
+---
 
 # 区分惯例程序与说话者意图
 
