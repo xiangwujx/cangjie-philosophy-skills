@@ -4,7 +4,7 @@
 - 项目现有卡片：23项
 - 审计状态：in_progress；原始解析稿Y.md未找到，原典全文尚未取得
 - 结构抽查：23/23具备frontmatter、RIA++六段及related_skills字段
-- 来源元数据：23/23缺少source_edition与provenance；第21项已在本轮单独补齐并改为project-tool
+- 来源元数据：21/23仍缺少source_edition与provenance；第21项与第23项已补齐并改为project-tool
 - 当前分类仅为初步归属，不等于方法验收通过；尚未确定有效作者方法Skill的最终数量
 
 | # | Skill | 名称 | 初步来源归属 |
