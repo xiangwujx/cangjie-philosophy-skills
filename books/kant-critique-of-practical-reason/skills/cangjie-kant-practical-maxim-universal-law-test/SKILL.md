@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter I, especially the Fundamental Law of Pure Practical Reason
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 行动准则与普遍法则检验
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 把行为还原为可普遍表达的准则，检查其普遍化后是否自我破坏，以及行动者是否能够理性意愿该世界。
+
+## A1 — 原著中的论证线索
+
+普遍法则检验针对行动者实际采用的准则。先将准则写成“在情境C中，为达到目的E而采取行动M”，再设想所有理性行动者都按此准则行动，检查它能否被一致思考并被理性意愿；检验结果针对准则，不以行为后果是否受欢迎代替。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
