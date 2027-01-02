@@ -65,6 +65,7 @@ related_skills: [cangjie-translation-trio, cangjie-no-sanskrit-read, cangjie-thr
 
 - **V1 来源定位**：Oxford Centre for Hindu Studies《Bhagavad-gita: The Oxford Centre for Hindu Studies Guide》；Pustakālaya “The Bhagavad Gītā”。
 - **V2 可执行性**：形成底本确认、编号核对、章偈引用、译本标注和注疏分层流程。
-- **V3 边界审查**：纠正“章偈编号跨所有版本恒定”和“页码一律从缺”的绝对化表达。
+- **V3 边界审查**：纠正“所有版本章偈编号恒定”和“页码一律从缺”的绝对化表达。
 - **底本范围**：本项目未在GitHub目录中保存梵文原本；本卡为引注项目工具，不冒充梵文校勘成果。
 - **蒸馏日期**：2026-12-24；本轮重蒸馏：2027-01-02
+---
