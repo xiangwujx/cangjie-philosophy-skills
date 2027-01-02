@@ -6,7 +6,7 @@ source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translatio
 source_chapter: 1953 English translation, Chapter XII, "Art and Play in Callimachus", pp. 264–280 (based on German 2nd ed., 1948; currently visible as an excerpt); German 9th ed. (2011), Chapter XV, "Über das Spielerische bei Kallimachos", pp. 244–256; separate comparison case: German 9th ed. Chapter XVI, "Arkadien. Die Entdeckung einer geistigen Landschaft", pp. 257–274 (1944 article metadata and searchable fragments located, full text not obtained)
 method_origin: author_text_directly_available_earlier_edition
 tags: [snell, reception-history, intertextuality, literary-comparison, historical-context]
-related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-discovery-abductive-alternatives]
+related_skills: [cangjie-snell-historical-distance-calibration, cangjie-snell-genre-comparison-of-self-presentation, cangjie-snell-discovery-abductive-alternatives]
 ---
 
 # 文学接受链与跨时代比较
