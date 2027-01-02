@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-verifiability-limit
 description: |
   当讨论逻辑实证主义的可证实理论，或有人用可验证性作为意义标准时使用。重点重建可证实原则的含义、适用范围与困难；不把它简化成“这条原则自己无法验证”的自反陷阱。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第3章§5；第8章§§2–3
 provenance: author_conceptual_resource
 tags: [chenjiaying, verification, logical-positivism, cangjie]
