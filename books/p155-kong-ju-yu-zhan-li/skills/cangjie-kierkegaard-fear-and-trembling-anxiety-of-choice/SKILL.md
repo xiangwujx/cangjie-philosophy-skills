@@ -7,6 +7,7 @@ source_chapter: "项目级工具；不对应作者原著方法"
 provenance: project-tool
 tags: [kierkegaard-project, decision, risk, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-single-individual]
+---
 
 # 现实决策的代价盘点
 
