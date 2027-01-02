@@ -911,3 +911,15 @@
 - **历史解释边界**：不少研究把海兽与罗马帝国或帝国权力联系起来，也有不同解释；应区分“互文联系较明确”与“具体历史指涉存在争论”，不得把单一历史认定当作文本唯一答案。
 - **原文与研究核对**：WLC《但以理书》7章 https://ebible.org/hebwlc/DAN07.htm；SBLGNT《启示录》13章 https://www.mainlinechristian.org/bible/read/revelation/13/；Oxford Bibliographies, “Revelation (Apocalypse)” https://academic.oup.com/reference/62341/reference-article-abstract/554104292；Rick Van de Water, “Reconsidering the Beast from the Sea (Rev 13.1),” *New Testament Studies* 46.2 (2000), 245–261 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/reconsidering-the-beast-from-the-sea-rev-131/9C8599B394240BFD25D32F3BDB9FB291。
 - **结论**：不新增Skill，P220维持33张文本方法卡和4张项目级工具；启示异象卡补入《但以理书》与《启示录》的互文比较及历史指涉争议。
+
+
+### 《约翰福音》13:1–17洗脚行动与非支配式领导的交叉核对（2027-01-02）
+
+本轮核对 SBLGNT 希腊文《约翰福音》13:1–17，将其纳入 `cangjie-bible-power-restraint-through-law` 的比较文本，不新增独立 Skill。
+
+- **文本观察**：13:3交代耶稣知道父已将万有交在他手中、自己从上帝而来并将归向上帝；13:4–5叙述他起身、束上毛巾并洗门徒的脚；13:12–15说明门徒称他为主和夫子并无不当，但他既为门徒洗脚，门徒也应彼此洗脚，并明确称自己的行动为榜样；13:16–17进一步将身份、受差关系与实践行动联系起来。
+- **方法补充**：领导者不能以职位和权威为由拒绝承担低位服务；应以实际行动示范其要求成员共同履行的责任。权威约束既包括外部规则和资源边界，也包括领导者自身是否实践服务原则。
+- **与《马可福音》10:42–45的关系**：马可福音强调拒绝辖制、以服事定义领导；约翰福音以洗脚的具体行动示范主与夫子主动承担低位服务，并要求门徒彼此实践。两段互补，不构成新的独立方法流程。
+- **解释边界**：洗脚是否构成持续性礼仪／圣礼实践，以及其象征意义，各基督教传统有不同解释。本轮只提炼文本明确呈现的行动示范与彼此服事原则，不裁定礼仪争议，也不将服事解释为取消职责、授权或安全边界。
+- **原文与研究核对**：SBLGNT《约翰福音》13章 https://www.thekoinebible.com/text/sblgnt/john/13.html；Working Preacher关于约翰福音13:1–17的叙事与服事主题分析 https://www.workingpreacher.org/commentaries/revised-common-lectionary/maundy-thursday/commentary-on-john-131-17-31b-35-11；IVP新约注释关于洗脚的古代社会角色背景 https://classic.biblegateway.com/resources/ivp-nt/Jesus-Washes-Disciples-Feet。
+- **结论**：不新增 Skill；P220维持33张文本方法卡和4张项目级工具。已将约翰福音13:1–17补入权力约束卡的比较文本、来源锚点与解释边界。
