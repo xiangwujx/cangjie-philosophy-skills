@@ -5,6 +5,7 @@ description: |
 source_book: 约翰·洛克《教育漫谈》
 source_chapter: 见本册 BOOKS.md 结构说明
 tags: [locke, comparative-education, philosophy-of-education, critical-comparison, cangjie]
+related_skills: [cangjie-locke-education-curiosity-play-and-delight-in-learning, cangjie-locke-education-custom-habit-formation, cangjie-locke-education-example-imitation-and-environment]
 ---
 
 # 洛克与蒙台梭利：经验教育、观察与环境设计
@@ -52,7 +53,9 @@ tags: [locke, comparative-education, philosophy-of-education, critical-compariso
 
 ## 相关 Skills
 
-- `cangjie-cross-book-locke-education-02-locke-froebel-self-activity`
+- `cangjie-locke-education-curiosity-play-and-delight-in-learning`
+- `cangjie-locke-education-custom-habit-formation`
+- `cangjie-locke-education-example-imitation-and-environment`
 
 ## 审计信息
 
