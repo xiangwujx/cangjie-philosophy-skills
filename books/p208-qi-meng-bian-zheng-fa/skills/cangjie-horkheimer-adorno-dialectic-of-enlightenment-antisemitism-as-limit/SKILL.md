@@ -4,6 +4,7 @@ description: |
   当现代社会把反犹主义解释为文明之外的偶发疯狂时，使用《启蒙辩证法》对反犹主义与现代理性、社会支配和投射机制关系的分析。必须标明1944／1947版本差异及共同作者信息，不把本章变成解释所有偏见的万能公式。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Elemente des Antisemitismus. Grenzen der Aufklärung, pp.177–217
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: author_argument
 tags: [horkheimer, adorno, antisemitism, projection, enlightenment, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-instrumental-reason]
