@@ -4,6 +4,8 @@ description: |
   当一份引用连章节结构都没掌握，只能确知属哪本书、哪个论题时使用：粗锚核——锚到能核的层级并标待核；判据是「一处论题级锚定＋一条待核说明」。适用于结构未明的书、口头材料、内部文件、外文未译作。不适用于须依章节页码精确引证的写作（按精确引证）。英文触发： anchor at the topic level.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 〇·锚点制度
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_source_control
 tags: [derrida, citation, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-material-not-full-text, cangjie-derrida-voice-and-phenomenon-quote-downgrade, cangjie-derrida-voice-and-phenomenon-three-books-division]
 ---
