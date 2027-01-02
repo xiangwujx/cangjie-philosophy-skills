@@ -7,6 +7,7 @@ source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, manifestation, acquisition, understanding]
 related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-metaphysics-from-meaning, cangjie-dummett-antirealism-bivalence]
+related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-metaphysics-from-meaning, cangjie-dummett-antirealism-bivalence]
 ---
 # 检查理解是否能够显现和习得
 
@@ -21,6 +22,19 @@ Dummett将意义理论与语言理解、知识和学习联系起来，检验理�
 
 ## A2 — 触发场景
 当意义理论依赖主体永远无法识别、学习或展示的条件，或研究者把“理解”直接等同于当下外在行为时，使用本卡。
+
+
+## I — 方法骨架
+
+意义理论必须说明理解者如何掌握表达的意义，以及这种理解如何在语言实践中显现并被习得。显现要求不是把理解简化成外在行为清单。
+
+## A1 — 原著/项目中的应用
+
+达米特在第4—5章讨论意义、知识、理解及意义的构成要素，要求意义理论说明语言使用者如何理解陈述，并考察相关能力能否在实践中显现和习得。
+
+## A2 — 触发场景
+
+当意义理论依赖主体原则上无法识别、展示或学习的条件时，使用本卡检查理解是否能够在语言实践中显现。
 
 ## E — 分析步骤
 1. 明确理论声称理解某句子需要掌握什么。
