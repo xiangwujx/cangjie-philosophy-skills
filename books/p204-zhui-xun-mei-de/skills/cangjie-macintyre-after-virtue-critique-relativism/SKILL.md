@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-critique-relativism
 description: |
   当对亚里士多德传统或活传统的辩护被质疑为相对主义、保守主义或文化封闭时，使用这一项目级反驳检验工具。要求先重建质疑的最强版本，再区分传统内部合理性与任意相对主义；不把本工具归为麦金太尔在《追寻美德》中明示的操作流程。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapters 9, 15–18
 provenance: project_interpretive_tool
 tags: [macintyre, relativism, tradition, critique, cangjie]
