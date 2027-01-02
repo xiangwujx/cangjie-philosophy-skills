@@ -1202,3 +1202,16 @@
 - **解释边界**：本段处于早期基督教神学语境，不是现代资产受托责任法的完整制度，也不支持组织任意占用成员劳动或将属灵恩赐转化为固定职位等级。
 - **原文核对**：SBLGNT《彼得前书》4:7–11 https://www.thekoinebible.com/text/sblgnt/1-peter/04.html；比较《罗马书》12:3–8的恩赐与身体意象 https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/1-peter/introduction。
 - **结论**：补充既有分层授权卡的受托使用与共同服务原则，不新增Skill；文本方法卡仍为35张。
+
+
+### 《腓利门书》8–21第三方代言、关系重新定位与责任分担筛查（2027-01-02）
+
+本轮核对 SBLGNT《腓利门书》8–21。该段不只是个人请求，还呈现第三方为处于从属身份者代言、重新界定双方关系并承担部分修复成本的倡议结构。
+
+- **文本结构**：8–9节保罗指出自己虽有权柄提出要求，却选择以爱作请求；10–13节为阿尼西母代言并说明其与保罗的关系；14节表示不愿绕过腓利门同意，使善行不出于勉强；15–17节提出以亲爱的弟兄身份接纳阿尼西母；18–19节表示若有亏欠由保罗承担；20–21节表达对腓利门回应的期待。
+- **方法增量**：可信第三方可在当事人授权范围内代言；通过重新审视身份标签，避免既有等级关系遮蔽当事人的人格与正当权利；倡议者在适当情况下承担部分修复成本，降低接纳与关系修复障碍。补充高风险倡议卡，不新增独立Skill。
+- **与既有Skill的关系**：《以斯帖记》主要呈现受影响者及其群体进入高权力决策渠道的分阶段倡议；《腓利门书》补充由第三方代言、尊重当事人同意、关系重新定位和成本分担。两者构成不同的倡议路径。
+- **历史与解释边界**：文本处于古代奴隶制社会语境。阿尼西母是否为逃奴、保罗是否明确要求释放他，以及“接纳为弟兄”对其法律身份的具体影响，学界存在争论。文本没有明文宣布废除奴隶制度，不得将其描述为已经完成的制度废奴，也不得用它为奴隶制辩护。现代应用不得由第三方替当事人决定或擅自处分其权利。
+- **原文核对**：SBLGNT《腓利门书》https://www.sblgnt.com/download/revint/78-Philemon.pdf；《腓利门书》8–21文本 https://www.biblegateway.com/passage/?search=Philemon+8-21&version=NRSVUE%3BNIV。
+- **研究辅助**：Scott S. Elliott, “ ‘Thanks, but no Thanks’: Tact, Persuasion, and the Negotiation of Power in Paul's Letter to Philemon,” *New Testament Studies* https://www.cambridge.org/core/journals/new-testament-studies/article/abs/thanks-but-no-thanks-tact-persuasion-and-the-negotiation-of-power-in-pauls-letter-to-philemon/CE33148DE9F38643F5FD7358EEDD0A17；关于《腓利门书》8–21的修辞结构和奴隶身份问题，参见相关注释研究 https://www.evangel.edu/wp-content/uploads/2023/08/Philemon-The-Power-of-Grace-A-Commentary-on-Philemon-8-21-by-Anissa-Martin.pdf。
+- **结论**：补充既有高风险倡议卡的第三方代言、当事人同意、关系重新定位和修复成本分担维度，不新增Skill；文本方法卡仍为35张。
