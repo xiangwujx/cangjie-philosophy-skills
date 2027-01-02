@@ -7,6 +7,7 @@ source_chapter: "第一章；第二章《上帝作为教师和救世主》"
 provenance: author-concept
 tags: [kierkegaard, teacher, condition, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-second-hand-follower]
+---
 
 # 教师作为给予者：真理与理解条件从何而来
 
