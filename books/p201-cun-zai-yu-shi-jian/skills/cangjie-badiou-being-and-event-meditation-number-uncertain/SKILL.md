@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-meditation-number-uncertain
 description: |
   当引用跨语言、多版次的哲学著作时使用：来源分级核——记录原文版、译本、沉思编号、页码、引文状态和材料范围。适用于外文巨著、译本比较、研究写作和引文核验。英文触发： edition and evidence control.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 全书来源控制
 provenance: project_tool
 tags: [badiou, citation, source-control, cangjie]
