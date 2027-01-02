@@ -9,6 +9,7 @@ provenance: author-approach
 application_type: project-level-transfer
 tags: [phenomenology, empathy, intersubjectivity, social-cognition]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-intentionality, cangjie-gallagher-zahavi-phenomenological-mind-life-world, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 理解他人：超越单纯模拟与类比推断
 
 ## R — 原著依据
