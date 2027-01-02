@@ -10,7 +10,7 @@ related_skills: []
 
 # 三类陈述：文本说了、我推断、史料可证
 
-## R — 原文 / 原著方法论资源
+## R — 项目规则来源
 
 仓颉项目研究协议规定：分析时区分三类陈述——〔文本〕文本说了什么；【推断】分析者据材料重建；〔史实〕可由外部史料佐证的年代与事件（0 节·审查立场）。
 
@@ -20,7 +20,7 @@ related_skills: []
 
 三类标记，是把证据等级写在句子上。
 
-## A1 — 原著中的应用
+## A1 — 项目中的应用
 
 项目研究协议明列三类陈述的定义。
 
@@ -52,7 +52,7 @@ related_skills: []
 ## 相关 Skills
 
 - `cangjie-bracket-metaphysics`
-- `cangjie-sy-wy-double`
+- `cangjie-bible-citation-anchor`
 
 ## 审计信息
 
