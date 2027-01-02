@@ -1,5 +1,7 @@
 # 九鬼周造《九鬼周造著作精粹》 · Skill 索引
 
+> **原著重建版：** 8 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-original-essays-1930s/SKILL-INDEX.md)及[来源记录](rebuild-original-essays-1930s/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`九鬼周造《九鬼周造著作精粹》.md`
 - 卡片数：10
 
