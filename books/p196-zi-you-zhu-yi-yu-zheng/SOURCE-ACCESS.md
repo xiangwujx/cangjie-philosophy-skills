@@ -178,3 +178,15 @@
 - 紀伊國屋会员服务条款第11条规定，购买电子书授予个人、私人使用权；不得出借、转让或让他人使用，也不得规避、修改或移除版权保护机制。官方条款：https://store.kinokuniya.co.jp/terms/ 。
 - 后续如购买本书，仅在Kinoppy授权环境中阅读、离线阅读及作必要研究笔记；不采用第三方解密、DRM移除或未经授权的格式转换／导出方式。
 - 当前尚未购买、下载或阅读该电子版；此项只确认Windows阅读方式和授权边界，不计入原著正文核读进度。
+
+
+## 2027-01-02补充：Cambridge Core出版社授权章节获取入口
+
+- 全书第二版页面：https://www.cambridge.org/core/books/liberalism-and-the-limits-of-justice/6800BAC97E92FF5D64FF99DE858A900C
+- 结论章独立页面（pp.175–183）：https://www.cambridge.org/core/books/abs/liberalism-and-the-limits-of-justice/conclusion-liberalism-and-the-limits-of-justice/6663A220B60224D42320A9DA69E57D9C
+- 1998年新增回应章独立页面（pp.184–218）：https://www.cambridge.org/core/books/abs/liberalism-and-the-limits-of-justice/response-to-rawls-political-liberalism/470FDC941156A2126BA08D10A9E3CE96
+- Cambridge Core页面提供个人／机构登录的“Check access”及章节“Get access”入口。全书页面亦提供在获得访问权限后将内容下载为PDF、保存至Kindle、Dropbox或Google Drive的功能；是否能取得指定章节，须以登录后的实际权限和页面选项为准。
+- 结论章页面公开内容目前只有摘要及开篇“Deontology's Liberating Project”部分，未显示第二节“Character, Self-Knowledge, and Friendship”（p.178起）正文。
+- 新增回应章页面公开extract目前只展示章节开头和前三场争论框架的前两场开头，未提供完整章节。
+- 这是出版社授权的优先获取路径。若个人或机构账号有权限，可按平台提供的PDF下载方式保存至本地 D:\Users\原著；必须遵守出版社个人使用条款，不绕过访问控制。
+- 当前项目尚未通过Cambridge Core登录取得目标章节PDF；不能写成已获得正文或已保存本地文件。
