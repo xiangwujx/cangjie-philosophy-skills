@@ -473,7 +473,7 @@
 
 | # | 书目 | Skill 数 | 目录 |
 |---|---|---|---|
-| 241 | 《圣经》 | 7 张 | `books/p220-sheng-jing/` |
+| 241 | 《圣经》 | 33 张文本方法卡＋4 项项目级研究工具（已结案） | `books/p220-sheng-jing/` |
 | 242 | 《金刚般若波罗蜜经》 | 6 张 | `books/p221-jin-gang-bo-re-bo-luo-mi-jing/` |
 | 243 | 中国社会科学院《中华宗教思想通史编》 | 4 张 | `books/p222-zhong-hua-zong-jiao-si-xiang-tong-shi-bian/` |
 | 244 | 休斯顿·史密斯《人的宗教》 | 5 张 | `books/p223-ren-de-zong-jiao/` |
