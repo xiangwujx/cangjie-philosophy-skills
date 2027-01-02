@@ -121,7 +121,7 @@
 | `cangjie-bible-job-causal-restraint` | 《约伯记》1:1、1:8、2:3、42:7–8 | 以叙事反例限制“苦难证明有罪”的归责推论 | 已写入，待与约伯记全书结构复核 |
 | `cangjie-bible-parable-question-reversal` | 《路加福音》10:25–37 | 从资格边界问题转向行动责任 | 已写入，待福音书叙事语境复核 |
 | `cangjie-bible-covenant-memory-transmission` | 《申命记》6:4–9、6:20–25；26:5–11 | 将共同记忆嵌入日常教导、代际问答与实践 | 已写入，待申命记整体结构复核 |
-| `cangjie-bible-lament-structured-complaint` | 《诗篇》13:1–6；比较22、88、137篇 | 将个人／群体处境、申诉、请求和未解决的愤怒纳入多种哀歌表达 | 已写入；明确不强迫积极结尾和不将咒诅转为伤害授权 |
+| `cangjie-bible-lament-structured-complaint` | 《诗篇》13:1–6；比较22、88、137篇及《耶利米哀歌》1–5章 | 将个人／群体处境、申诉、请求和未解决的愤怒纳入多种哀歌表达 | 已写入；增加共同体创伤记录与未完成哀诉边界 |
 | `cangjie-bible-paul-scriptural-precedent` | 《罗马书》4:1–12 | 以共同先例和时间顺序检验身份标记是否为必要条件 | 已写入，待与保罗其他论证及书信语境复核 |
 | `cangjie-bible-apocalyptic-symbol-reading` | 《但以理书》7:1–28 | 先用文本内部解释约束象征解读，再核对历史语境 | 已写入，待与《启示录》等其他启示文本比较 |
 | `cangjie-bible-delegation-and-escalation` | 《出埃及记》18:13–27；《申命记》1:9–18；比较《历代志上》28:9–21 | 以能力与诚信选任负责人，分层处理常规事项，并将书面方案、资源和职责交接给接任者 | 已写入；增加项目型知识与职责交接 |
