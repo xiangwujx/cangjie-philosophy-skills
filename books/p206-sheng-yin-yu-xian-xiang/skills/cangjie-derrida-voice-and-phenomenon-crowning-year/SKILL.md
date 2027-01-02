@@ -4,6 +4,8 @@ description: |
   当一个人的思想转变被拉成十几年慢慢演化，因而看不出那一步跨越在哪时使用：节点核——找到转折的集中时刻；判据是「一处集中产出＋一条前后差异」。适用于人物研究、机构变革、技术代际、个人成长。不适用于须依年表逐项著录的事项（按年表）。英文触发： the crowning year.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 2.1 学术弧位置
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_historical_interpretation
 tags: [derrida, history, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-three-books-division, cangjie-derrida-voice-and-phenomenon-translate-then-deconstruct, cangjie-derrida-voice-and-phenomenon-not-mere-negation]
 ---
