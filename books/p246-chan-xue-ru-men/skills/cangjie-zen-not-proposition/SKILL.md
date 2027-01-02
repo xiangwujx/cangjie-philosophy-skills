@@ -68,5 +68,5 @@ related_skills: [cangjie-koan-source, cangjie-scholar-not-master, cangjie-editio
 - **V1 来源定位**：An Introduction to Zen Buddhism, Chapters II, IV, V, VI, VII；作者序。
 - **V2 可执行性**：命题提取、表达功能识别、经验指向、语言边界和论证核验。
 - **V3 边界审查**：纠正原卡“说出来的禅已经不是禅”的绝对化表述；保留概念说明的引导功能和可批判性。
-- **底本**：1934年英文本；后加荣格序与本卡方法无关。
+- **底本**：1964年Evergreen Black Cat完整英文本；核心分析只取铃木正文，不把荣格序的心理学解释归为铃木观点，也不把1964年页码移用于1934年本。
 - **蒸馏日期**：2026-12-24；本轮重蒸馏：2027-01-02
