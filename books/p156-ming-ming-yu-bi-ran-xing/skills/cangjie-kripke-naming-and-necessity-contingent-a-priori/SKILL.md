@@ -7,6 +7,7 @@ source_chapter: "讲演一；一米标准杆例子"
 provenance: author-concept
 tags: [kripke, contingent-a-priori, reference-fixing, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-a-posteriori-necessity, cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-rigid-designator]
+---
 
 # 偶然的先验：定义固定指称，不保证必然性
 
