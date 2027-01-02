@@ -75,5 +75,5 @@ related_skills: [cangjie-edition-chain-zen, cangjie-scholar-not-master, cangjie-
 - **V1 来源定位**：An Introduction to Zen Buddhism, Chapter VIII “The Koan”；明确例子包括Hakuin's one hand、Joshu's cypress-tree、Sixth Patriarch's original face；赵州“狗子无佛性”须另核《无门关》等传统来源。
 - **V2 可执行性**：从原文摘录、传统出处、异文、作者转述、作者解释到参究功能形成步骤。
 - **V3 边界审查**：将原单纯出处标注卡扩展为来源与方法双层卡；明确铃木不是公案原创者，也不把公案化约为逻辑谜题。
-- **底本**：1934年英文本第八章；后加荣格序不影响公案章归属。
+- **底本**：1964年Evergreen Black Cat完整英文本第八章；该版含后加荣格序，不是1934年初版影印本。公案章内容以章级锚点引用，不将1964年页码移用于1934年本。
 - **蒸馏日期**：2026-12-24；本轮重蒸馏：2027-01-02
