@@ -5,6 +5,7 @@ description: |
 source_book: G. W. F. Hegel, Vorlesungen über die Ästhetik（Osmaston 英译本 The Philosophy of Fine Art, vols. I–IV）
 source_chapter: 《美术哲学》四卷整体结构。
 tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
+related_skills: [historical-development-of-art-forms, art-as-sensuous-appearance-of-idea, unity-of-content-and-form]
 ---
 
 # 美学体系的结构检验与自我修正
@@ -18,6 +19,10 @@ tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
 ## I — 方法论骨架
 
 先分别重建两套理论的核心问题和概念，再比较它们解释对象、论证层级及适用边界。
+
+## A1 — 原著中的应用
+
+以《美术哲学》第二卷的象征型、古典型、浪漫型关系及第三、四卷的艺术门类为例，检查艺术理念、历史类型和媒介门类之间是否构成连贯体系；再用具体作品与跨文明材料检验其解释力和反例。
 
 ## A2 — 触发场景
 
