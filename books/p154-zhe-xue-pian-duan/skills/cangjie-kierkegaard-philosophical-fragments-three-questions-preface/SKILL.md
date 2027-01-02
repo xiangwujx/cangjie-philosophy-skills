@@ -7,6 +7,7 @@ source_chapter: "题名页；第一章命题"
 provenance: author-structure
 tags: [kierkegaard, questions, structure, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-against-system]
+---
 
 # 题名页三问：历史起点能否关涉永恒幸福
 
