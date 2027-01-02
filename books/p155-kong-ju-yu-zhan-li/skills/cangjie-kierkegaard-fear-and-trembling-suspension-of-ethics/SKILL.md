@@ -7,6 +7,7 @@ source_chapter: "问题一《是否存在伦理的目的论悬置？》"
 provenance: author-concept
 tags: [kierkegaard, ethics, teleological-suspension, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-single-individual, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
+---
 
 # “目的论悬置伦理”：悖论，不是道德豁免
 
