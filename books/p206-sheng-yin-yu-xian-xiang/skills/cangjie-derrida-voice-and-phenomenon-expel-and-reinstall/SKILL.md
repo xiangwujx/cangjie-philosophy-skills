@@ -4,6 +4,8 @@ description: |
   当一个改革清掉了旧毛病、同时偷偷装回了同一类假设（只是换了名字）时使用：换引擎核——查新方案是否以另一种形式恢复了旧假设；判据是「一处旧假设＋一处它的新形式」。适用于机构改革、教改、评估体系、理论更新。不适用于须依上级部署执行的事项（按上级部署）。英文触发： expelled and reinstalled.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 三·3.1；3.2
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_argument_interpretation
 tags: [derrida, critique, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-deconstruct-from-inside, cangjie-derrida-voice-and-phenomenon-not-mere-negation]
 ---
