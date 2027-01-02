@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein（1797）
 source_chapter: 将本书自我观察与当代医学/心理学研究并置时使用。
 tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
+related_skills: [psychophysical-reciprocity, voluntary-attention, sleep-rhythm-and-self-command]
 ---
 
 # 意志、身体与现代证据的层级
@@ -18,6 +19,10 @@ tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
 ## I — 方法论骨架
 
 意志、身体与现代证据的层级的核心，是把文本中的观察转化为可区分、可检验、可修正的分析程序，避免把经验相关性直接当作普遍因果律。
+
+## A1 — 原著中的应用
+
+以康德关于注意、呼吸、睡眠和病态感受的书信观察为例，先区分观察报告、因果解释与调节建议，再分别寻找现代医学和心理学证据，标明哪些结论得到支持、修正或否定。
 
 ## A2 — 触发场景
 
