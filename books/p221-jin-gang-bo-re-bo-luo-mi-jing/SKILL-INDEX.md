@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | `cangjie-six-translations` | 六种汉译：译本谱系与逐本比较 | 研究汉译谱系、比较同一段落的不同译本。 |
 | 2 | `cangjie-anchor-diamond` | 引用锚点：先标译本，再标经文位置 | 引用经文并区分原经结构与后起科判。 |
-| 3 | `cangjie-verbatim-ok` | 经文可直引：金句不作转述替代 | 使用可核验的公版经文原文。 |
-| 4 | `cangjie-three-readers` | 三种读法：义学、功德、禅悟 | 区分同一文本的不同阅读目的。 |
+| 3 | `cangjie-verbatim-ok` | 经文可直引：原文与转述必须分开 | 使用可核验的公版经文原文。 |
+| 4 | `cangjie-three-readers` | 三种阅读取向：义理、功德与禅修 | 区分同一文本的不同阅读目的。 |
 | 5 | `cangjie-missing-verses` | 结尾偈的梵汉差异：六喻与多项意象 | 对读梵汉结尾偈，区分译文差异与缺文。 |
 | 6 | `cangjie-commentary-history` | 诠释史分层：不设单线终点 | 梳理不同传统的解释路径及其分歧。 |
