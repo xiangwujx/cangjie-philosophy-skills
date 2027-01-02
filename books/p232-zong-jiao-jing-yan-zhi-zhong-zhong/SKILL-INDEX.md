@@ -1,14 +1,13 @@
 # 威廉·詹姆斯《宗教经验之种种》 · Skill 索引
 
 - 源稿：`威廉·詹姆斯《宗教经验之种种》SY.md`
-- 卡片数：7
+- 卡片数：4（原7项整合为4项）
+- 原著方法：个人宗教经验的心理学研究；健康心灵/病态灵魂的经验类型分析。
+- 项目级工具：讲次、版本、旧译和页码引注规范。
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-lecture-anchor` | 锚点：讲次＋中译起始页 | 二十讲的书，报讲次最稳。 |
-| 2 | `cangjie-old-translation-bracket` | 旧译照录，方括号补今语 | 民国白话不动，译文后加今语。 |
-| 3 | `cangjie-merged-lectures` | 合讲为一单元：第四第五讲 | 中译本把几讲并成一个单元，别按单讲拆。 |
-| 4 | `cangjie-page-verified-only` | 只引已核验的讲次与起始页 | 页码核过才写，没核过就写“页待核”。 |
-| 5 | `cangjie-experiential-not-doctrinal` | 研究对象是宗教经验，不是教义真伪 | 他问人怎么经验，不问神是否存在。 |
-| 6 | `cangjie-sick-souls` | 健康心态与病态灵魂：两类宗教气质 | 一次生的宗教，与二次生的宗教。 |
-| 7 | `cangjie-anchor-varieties` | 锚点：The Varieties 1902＋讲次 | 书名全称、初版年份、讲次、中译版次。 |
+| 1 | `cangjie-anchor-varieties` | 版本与讲次引注：原版结构＋中译版次＋页码核验 | 核对1902原版、唐钺译本、讲次和页码。 |
+| 2 | `cangjie-experiential-not-doctrinal` | 个人宗教经验：经验描述与果效评价分层 | 分析詹姆斯的研究对象与方法边界。 |
+| 3 | `cangjie-old-translation-bracket` | 旧译术语：保留原译，必要时在引文外解释 | 引用唐钺旧译及历史术语。 |
+| 4 | `cangjie-sick-souls` | 健康心灵与病态灵魂：宗教经验的两种取向 | 分析宗教经验中的健康心灵与病态灵魂类型。 |
