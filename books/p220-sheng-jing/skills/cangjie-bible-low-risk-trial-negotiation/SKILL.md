@@ -3,7 +3,7 @@ name: cangjie-bible-low-risk-trial-negotiation
 description: |
   当个人或团队在制度约束下坚持一项重要边界，但直接拒绝可能使对方承担风险、也可能导致请求无法通过时使用：先说明自身边界，识别审批者的风险，再提出范围有限、期限明确、结果可观察的替代试行，并依据约定结果决定后续安排。依据《但以理书》1:8–16；不把叙事中的饮食选择当作现代营养学证据。
 source_book: 《圣经》
-source_chapter: 《但以理书》1:8–16
+source_chapter: 《但以理书》1:8–16；比较《但以理书》3:16–18
 tags: [bible, daniel, negotiation, pilot-test, low-risk-trial, institutional-constraints]
 related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-delegation-and-escalation]
 ---
@@ -21,6 +21,13 @@ related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-delegation-
 - **1:16**：太监据此调整供给安排，持续提供他们提出的饮食。
 
 本段的可提炼结构是：坚持边界、理解对方承担的风险、寻找有权限且可协商的执行层、提出有限试行、约定观察指标、根据结果调整安排。
+
+
+### 对照文本：《但以理书》3:16–18说明谈判的红线边界
+
+沙得拉、米煞、亚伯尼歌面对王要求敬拜金像的命令，明确表示不需要为此再作辩解：他们相信上帝有能力拯救，但即使不获拯救，也不会敬拜金像。该段与第1章的低风险试行形成对照：第1章存在可协商的执行空间，因此采用有限试行；第3章所面对的是要求放弃核心信仰忠诚的强制命令，人物拒绝把核心边界转化为可交易条件。
+
+本卡因此增加一项判断：**先判断争议是否存在不损害核心边界的替代方案**。若存在，可设计有限试行；若所有方案都要求越过不可让渡的底线，继续谈判可能只会把原则逐步消耗，应明确停止协商并评估安全、支持和正式救济。第3章是特定信仰忠诚与迫害叙事，不能被转化为要求员工、学生、受害者或其他弱势者冒险殉道的普遍义务；也不保证坚持原则者一定得到现实中的安全救助。
 
 ## I — 方法论骨架
 
@@ -64,9 +71,9 @@ related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-delegation-
 
 ## 审计信息
 
-- **原文锚点**：WLC，《但以理书》1:8–16。
-- **原文可核范围**：1:8原则边界与请求；1:10审批者风险；1:11–14替代方案与十天试行；1:15–16结果和安排调整。
+- **原文锚点**：WLC，《但以理书》1:8–16；比较《但以理书》3:16–18。
+- **原文可核范围**：《但以理书》3:16–18：不可协商的信仰红线与拒绝服从；1:8原则边界与请求；1:10审批者风险；1:11–14替代方案与十天试行；1:15–16结果和安排调整。
 - **来源层级**：请求、风险顾虑、试行、比较和调整为叙事依据；试行设计表、授权图和风险指标为现代操作化。
-- **底本入口**：WLC／Bible Gateway https://www.biblegateway.com/passage/?search=Daniel+1&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=Dan+1%3A8-16。
+- **底本入口**：WLC《但以理书》3章 https://ebible.org/hebwlc/DAN03.htm；WLC／Bible Gateway https://www.biblegateway.com/passage/?search=Daniel+1&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=Dan+1%3A8-16。
 - **研究辅助**：Allan M. Harman, *A Study Commentary on Daniel*，对太监长风险顾虑和但以理提出十天试行的注释；NET Bible关于“玷污”原因的解释注释。
 - **蒸馏日期**：2027-01-02
