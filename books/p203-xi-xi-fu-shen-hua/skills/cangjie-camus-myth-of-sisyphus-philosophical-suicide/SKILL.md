@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-philosophical-suicide
 description: |
   当一个论证承认理性或经验的限度后，随即借助超越性希望取消原有矛盾时，用于重建加缪对“哲学的自杀”的批判。重点是检查论证是否保留荒诞的构成条件，而不是泛化为对所有宗教或信仰的否定。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part I, “Le suicide philosophique”
 provenance: author_argument
 tags: [camus, philosophical-suicide, critique, cangjie]
