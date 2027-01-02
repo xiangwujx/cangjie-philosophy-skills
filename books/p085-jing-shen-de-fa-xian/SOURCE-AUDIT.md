@@ -2187,3 +2187,19 @@ Persée收录Jean Audiat对1954年 *La notion du divin depuis Homère jusqu'à P
 4. 18张Skill保持不变；本发现只补强原文获取路径，不构成新方法Skill的证据。
 
 来源：UCLA Library Special Collections, *Finding Aid for the Paul Friedländer Papers, 1848–1976*, Collection 1551, Box 40, Item 2051; OAC record states “No online items” and identifies the physical location as SRLF/off-site storage.
+
+
+## 95. 1952年独立论文全文检索子任务结案（用户决定，2026-12-31）
+
+本节记录用户对独立论文检索子任务的结案决定，不改变P085《精神的发现》整本书项目的状态。
+
+目标文献：Bruno Snell, “Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen,” in `Varia Variorum. Festgabe für Karl Reinhardt` (1952), pp. 2–12。
+
+结案边界：
+- 未取得该1952年原始论文全文；不得将书目记录、同期书评、1955年修订章节或二级文献引文写成已取得原文。
+- 已确认文献身份及页码pp. 2–12。
+- 已确认五所日本大学的馆藏线索，并查明京都大学等馆的校外阅览/复制规则。
+- 已找到实体购买线索；该线索不等于已购买或取得全文。
+- 用户于2026-12-31明确要求按现有证据结案。后续不得重复已走过的检索路径；只有出现新的可访问全文、明确新馆藏线索或用户重新要求时，才重新开启该子任务。
+
+**状态区分**：1952年独立论文全文检索子任务已结案（材料受限）；P085《精神的发现》整本书仍处于进行中，因为后期德文定型版/2025年中文全译本全文及若干章节核验仍未完成。不得把子任务结案误写成整本书结案，也不得因整本书仍进行中而重开该论文的旧检索。
