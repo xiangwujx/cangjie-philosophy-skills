@@ -7,6 +7,7 @@ source_chapter: "项目级工具；核对2002、2005及2025版本"
 provenance: project-tool
 tags: [gert-project, version, citation, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-self-translation-discipline, cangjie-gert-definition-of-morality-hidden-stance-check, cangjie-gert-definition-of-morality-two-senses-split]
+---
 
 # 引用持续修订的条目，先核对版本和作者
 
