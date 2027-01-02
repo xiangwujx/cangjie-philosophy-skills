@@ -4,6 +4,8 @@ description: |
   当一个「原话」「原件」「原创」被视为意义的唯一保障，而忽略它们本就靠可重复性成立时使用：重复核——指出可重复性既是符号的条件也是在场的瓦解；判据是「一处重复性证据＋一条不在场说明」。适用于原创性争议、档案原件、口述整理、版权。不适用于须依权属登记确认权利的事项（按权属登记）。英文触发： iterability.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·符号的可重复性
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_concept_interpretation
 tags: [derrida, language, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-soliloquy-self-presence, cangjie-derrida-voice-and-phenomenon-phonocentrism]
 ---
