@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-four-procedures
 description: |
   当讨论巴迪欧哲学中真理程序与哲学自身职能时使用：四程序核——区分科学、艺术、政治、爱四种真理程序，以及哲学对其共存关系的思考。适用于哲学体系阅读和学科边界分析；不适用于把四程序当成每个项目都必须配齐的管理清单。英文触发： four truth procedures and philosophy.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 导论及全书相关案例；精确段落锚点待原文核验
 provenance: author_concept_with_project_application
 tags: [badiou, truth, philosophy, cangjie]
