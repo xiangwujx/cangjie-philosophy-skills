@@ -7,6 +7,7 @@ source_chapter: "§2 Descriptive Definitions; §4.3 The Content of Morality"
 provenance: author-concept
 tags: [gert, harm, scope, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-three-contrast-domains, cangjie-gert-definition-of-morality-public-system-test]
+---
 
 # 影响他人是重要边界，但不是无争议定义
 
