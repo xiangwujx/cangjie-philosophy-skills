@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-clear-eyed-victory
 description: |
   当需要解释西西弗结尾中的清醒、反抗与幸福关系时使用。核心是理解意识如何改变人与自身命运的关系，不把幸福解释为处境改善、乐观情绪或对他人苦难的劝忍。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part IV, “Le mythe de Sisyphe”
 provenance: author_concept
 tags: [camus, sisyphus, lucidity, revolt, cangjie]
