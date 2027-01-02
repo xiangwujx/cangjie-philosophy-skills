@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 8–17"
 provenance: author-argument
 tags: [chisholm, evidence, epistemic-hierarchy, justification]
 related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-nine-principles, cangjie-chisholm-theory-of-knowledge-glossary-unify]
+---
 # 按13级认识论分类评价命题
 
 ## R — 原著依据
