@@ -3,7 +3,7 @@ name: cangjie-bible-project-continuity-under-threat
 description: |
   当重要工程或公共任务遭遇外部威胁、人员疲劳和工作面分散，项目可能被迫停摆时使用：持续收集风险信息，识别暴露点，分配工作与安全职责，建立统一警报和集合机制，调整轮班与驻守安排，并在威胁变化后恢复任务。依据《尼希米记》4:7–23；现代应用必须遵守法律与专业安全规范，不复制古代武装防卫方式。
 source_book: 《圣经》
-source_chapter: 《尼希米记》4:7–23
+source_chapter: 《尼希米记》4:7–23；比较《以西结书》33:1–9
 tags: [bible, nehemiah, project-continuity, risk-management, contingency, coordination]
 related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-high-risk-advocacy-and-staged-disclosure]
 ---
@@ -22,6 +22,16 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-high-ris
 - **4:21–23**：工程继续进行，并安排夜间留城警戒、白天施工，以保持防护和生产连续性。
 
 本章的重点是威胁监测、暴露点保护、角色安排、统一通信和任务连续性，不是提供现代安保装备或武装行动指南。
+
+
+### 比较文本：《以西结书》33:1–9的预警责任与信息传达
+
+《以西结书》33:1–9以守望者为比喻：守望者看见刀剑临近，应吹角警告百姓；听见警告的人若不作准备，其后果不能简单归给已经发出警告的人；若守望者看见危险却不警告，则其失职需要承担责任。该段为本卡补充**预警职责和警告可追溯性**：
+- 明确谁负责观察风险、谁有义务发出警告、警告应传达给哪些受影响者。
+- 规定危险达到何种阈值必须报告，以及采用何种可识别、可留痕的传达方式。
+- 记录风险事实、警告时间、接收对象和回应情况，使组织能够区分未预警、未传达和收到警告后未采取行动等不同责任。
+
+该段是先知职分的比喻性论证，不是现代安全责任法的完整规则。现代应用必须考虑报告者是否拥有信息、权限、资源和安全渠道；不得把系统性失灵或管理者不作为全部归咎于一线观察者，也不得因已发出警告就免除组织采取合理保护措施的责任。
 
 ## I — 方法论骨架
 
@@ -49,7 +59,8 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-high-ris
 6. **制定应急支援路径**：当某个工作面遭遇威胁时，明确谁提供支援、如何安全撤离、如何保护受影响人员。
 7. **调整轮班与工作节奏**：安排合理的昼夜值守、休息和人员轮换，避免疲劳导致判断和操作失误。
 8. **在安全条件恢复后恢复任务**：确认威胁状态、人员安全和资源可用后，分阶段恢复工作，并记录中断和恢复过程。
-9. **复核威胁与连续性**：定期检查风险是否变化、警报是否有效、职责是否清楚、人员是否过劳，并调整方案。
+9. **明确预警责任并留痕**：指定风险观察者、警告责任人和接收对象，设置预警阈值及可识别的报告方式；记录风险事实、报告时间、接收确认和后续回应，区分未发现、未报告、未传达和未处置等不同失效环节。
+10. **复核威胁与连续性**：定期检查风险是否变化、警报是否有效、职责是否清楚、人员是否过劳，并调整方案。
 
 **预期产出**：风险情报记录、薄弱点清单、人员与任务分工表、警报和集合规则、应急支援路径、轮班安排、恢复条件和复核记录。
 
@@ -66,9 +77,9 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-high-ris
 
 ## 审计信息
 
-- **原文锚点**：WLC，《尼希米记》4:7–23（马所拉文本章节编号）。
-- **原文可核范围**：4:7–9威胁与昼夜警戒；10–12疲劳和情报；13–18暴露点、人员分工和施工；19–20统一号角信号；21–23工作时段和夜间安排。
+- **原文锚点**：WLC，《尼希米记》4:7–23（马所拉文本章节编号）；比较《以西结书》33:1–9。
+- **原文可核范围**：《以西结书》33:1–9：33:1–6守望者预警责任与听者回应；33:7–9先知受托警告的责任。《尼希米记》4:7–9威胁与昼夜警戒；10–12疲劳和情报；13–18暴露点、人员分工和施工；19–20统一号角信号；21–23工作时段和夜间安排。
 - **来源层级**：风险信息、暴露点安排、工作与警戒分工、号角通信和日夜任务安排为叙事依据；风险矩阵、轮班、应急撤离和恢复条件为现代操作化。
-- **底本入口**：WLC／Bible Gateway https://www.biblegateway.com/passage/?search=Nehemiah+4&version=WLC；NET Bible https://classic.net.bible.org/passage.php?mode=print&passage=Neh+4%3A7-23。
+- **底本入口**：WLC《以西结书》33章 https://ebible.org/hebwlc/EZK33.htm；WLC／Bible Gateway https://www.biblegateway.com/passage/?search=Nehemiah+4&version=WLC；NET Bible https://classic.net.bible.org/passage.php?mode=print&passage=Neh+4%3A7-23。
 - **研究辅助**：NET Bible《尼希米记》4:7–23注释；关于工程威胁、警戒和任务恢复的注释 https://icotb.org/wp-content/uploads/2024/12/Ezra-Nehemiah-and-Esther-by-Ruben-Ratzlaff-and-Paul-T.-Butler.pdf。
 - **蒸馏日期**：2027-01-02
