@@ -21,7 +21,7 @@
 - **康德《论心灵的力量》**：13 张 → [书目索引](books/kant-power-of-mind-dietetics/SKILL-INDEX.md)
 - **弗洛伊德《精神分析概论》**：13 张 → [书目索引](books/freud-general-introduction-to-psychoanalysis/SKILL-INDEX.md)
 - **洛克《政府论》下篇**：21 张 → [书目索引](books/locke-second-treatise/SKILL-INDEX.md)
-- **洛克《教育漫谈》**：24 张 → [书目索引](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
+- **洛克《教育漫谈》**：22 项（18 项原著方法 + 4 项跨书目研究方向）→ [书目索引](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
 - **黑格尔《精神哲学》**：25 张 → [书目索引](books/hegel-philosophy-of-mind/SKILL-INDEX.md)
 - **黑格尔《精神现象学》**：26 张 → [书目索引](books/hegel-phenomenology-of-spirit/SKILL-INDEX.md)
 - **黑格尔《美术哲学》**：23 张 → [书目索引](books/hegel-philosophy-of-fine-art/SKILL-INDEX.md)
