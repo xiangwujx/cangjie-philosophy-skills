@@ -1,5 +1,7 @@
 # 乔治·贝克莱《人类知识原理》 · Skill 索引
 
+> **原著重建版：** 16 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1710-original/SKILL-INDEX.md)及[来源记录](rebuild-1710-original/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`乔治·贝克莱《人类知识原理》.md`
 - 卡片数：10
 
