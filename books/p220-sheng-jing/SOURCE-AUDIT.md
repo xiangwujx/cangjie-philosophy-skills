@@ -1178,3 +1178,27 @@
 - **原文与研究核对**：SBLGNT《以弗所书》4:7–16 https://www.biblestudytools.com/sblg/ephesians/4.html；Bible Gateway SBLGNT文本 https://www.biblegateway.com/passage/?search=Ephesians+4&version=NET%3BSBLGNT；《以弗所书》希腊文词汇与语法辅助 https://www.misselbrook.org.uk/GNT/Ephesians.pdf。
 - **研究辅助**：关于4:12目的短语句法不同解释的讨论 https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Exegetical-Gems-from-Biblical-Greek-by-Benjamin-L.-Merkle-Merkle-Benjamin-L.-z-lib.org_.epub_.pdf；关于装备成员参与共同体服事的讨论 https://repository.sbts.edu/bitstream/handle/10392/6502/Kearney_sbts.pdp_0207A_10581.pdf?isAllowed=y&sequence=1。
 - **结论**：补充既有分层授权卡的成员装备、能力建设与共同参与维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《罗马书》12:3–8成员审慎自评、角色差异与按职分履责筛查（2027-01-02）
+
+本轮核对 SBLGNT《罗马书》12:3–8。该段与《哥林多前书》12章及《以弗所书》4章同样使用身体与不同恩赐的共同体图景，但增加了审慎自我判断及按角色实际履职的明确要求。
+
+- **文本结构**：12:3要求成员不高估自己，而以合宜判断看待自身；12:4–5以一个身体有多个肢体、各有不同功能且彼此相属说明共同体互赖；12:6–8列举不同恩赐及相应实践，包括服事、教导、劝勉、施予、带领和怜悯，并要求按各自性质认真履行。
+- **方法增量**：在角色分工前，要求承担者审慎评估自身能力与角色要求，避免自我膨胀或不当自我贬低；承担角色后，将能力落实为相应行动。它可补充分层授权卡的角色匹配和履职复核，但不足以形成独立的现代人才测评工具。
+- **与既有Skill的关系**：《哥林多前书》12:12–27侧重成员互赖、弱势成员尊荣和共同关怀；《以弗所书》4:7–16侧重成员装备与共同成长；《罗马书》12:3–8补充审慎自评和按恩赐履责。三段共同扩展分层授权卡，不新增Skill。
+- **解释边界**：“恩赐”处于保罗的神学语境，不应直接转写为固定的人才测评、职位分类或组织能力量表；不同角色不构成成员尊严和基本权利的等级。
+- **原文核对**：SBLGNT《罗马书》12 https://www.thekoinebible.com/text/sblgnt/romans/12.html；Bible Gateway SBLGNT《罗马书》12 https://www.biblegateway.com/passage/?search=rom+12&version=NET%3BSBLGNT。
+- **结论**：补充既有分层授权卡的角色匹配、审慎自评和履职要求，不新增Skill；文本方法卡仍为35张。
+
+
+### 《彼得前书》4:7–11受托管理、恩赐服务与共同体责任筛查（2027-01-02）
+
+本轮核对 SBLGNT《彼得前书》4:7–11。该段以“好管家”说明成员如何运用所领受的恩赐，补充分层授权卡中职责与能力的受托使用维度。
+
+- **文本结构**：4:9要求成员彼此接待且不发怨言；4:10要求各人按自己所领受的恩赐彼此服事，如同管理上帝多样恩典的好管家；4:11区分言语服务与实际服事，并指出承担者所需能力由上帝供应，最终指向上帝得荣耀。
+- **方法增量**：能力、资源和角色应被视为受托使用的条件；承担者应将其用于共同体服务，并对使用方式负责。该段将“获得资源”与“承担服务责任”连接起来。
+- **与既有Skill的关系**：《罗马书》12:3–8强调审慎自评和按角色履责；《以弗所书》4:7–16强调成员装备与共同成长；《彼得前书》4:7–11以管家意象强调受托能力的服务用途。共同补充分层授权卡，不新增Skill。
+- **解释边界**：本段处于早期基督教神学语境，不是现代资产受托责任法的完整制度，也不支持组织任意占用成员劳动或将属灵恩赐转化为固定职位等级。
+- **原文核对**：SBLGNT《彼得前书》4:7–11 https://www.thekoinebible.com/text/sblgnt/1-peter/04.html；比较《罗马书》12:3–8的恩赐与身体意象 https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/1-peter/introduction。
+- **结论**：补充既有分层授权卡的受托使用与共同服务原则，不新增Skill；文本方法卡仍为35张。
