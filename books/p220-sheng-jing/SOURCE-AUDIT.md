@@ -1053,3 +1053,15 @@
 - **解释边界**：6:9部分希伯来语句法及译法存在争议；6:14有难解词句，不据此推导具体经济因果模型。6:16对暗利、亚哈的提及属于古代以色列王权背景，不直接映射现代政治组织。
 - **原文与研究核对**：NET Bible《弥迦书》6:9–16 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE《弥迦书》6:9–16 https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；Dr. Constable's Notes on Micah（2025版），6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf；M. B. Fallon, *Micah 6–7: Book of Contention and Conciliation* https://www.mbfallon.com/prophets_commentary/21.micah6-7.pdf。
 - **结论**：不新增Skill；将《弥迦书》6:9–16补入先知性公共伦理检验卡，强化交易计量诚信与财富权力审查。P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《阿摩司书》8:4–7市场操纵与贫困者剥夺核验（2027-01-02）
+
+本轮核对《阿摩司书》8:4–7，将其补入 `cangjie-bible-prophetic-justice-audit`，不新增独立Skill。
+
+- **文本结构**：8:4指出商人践踏贫困者；8:5描写商人急于结束朔日和安息日休市，计划缩小以法容量、加大舍客勒重量并操纵天平；8:6指出以银买贫困者、以一双鞋买困乏者，并把糠秕当作粮食出售；8:7宣告这些行为不会被遗忘。
+- **方法补充**：将市场诚信检查细化为数量短给、价格／重量标准操纵、称量欺诈、商品掺假，以及利用贫困削弱交易者议价能力。交易公平须同时检查计量工具、商品质量、交易条件和劳动／债务关系。
+- **与《弥迦书》6:9–16的关系**：两段都谴责短量器、欺诈天平和财富剥削。《弥迦书》将交易不公与富有者暴力、社会谎言及王权政策并列；《阿摩司书》8章则更具体描绘买卖双方使用不对称计量、掺假商品和利用贫困者的行为。共同补强先知性公共伦理检验卡，不另建Skill。
+- **解释边界**：8:6“以银买贫穷人”常被理解为债务奴役或将贫困者买为奴仆，但具体法律机制不能仅凭此句完全重建。朔日与安息日休市属于古代社会宗教经济背景，不推导为现代市场必须统一休市的制度要求。现代应用聚焦交易透明、计量公平、商品质量、反强迫劳动和防止利用贫困剥夺议价能力。
+- **原文与研究核对**：Sefaria《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible《阿摩司书》8:4–6注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的历史背景和计量解释 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf；Free Bible Commentary, Amos 8:4–6 https://www.freebiblecommentary.org/old_testament_studies/VOL10OT/VOL10AOT_08.html。
+- **结论**：不新增Skill；将《阿摩司书》8:4–7补入先知性公共伦理检验卡。P220仍为35张文本方法卡、4张项目级研究工具。
