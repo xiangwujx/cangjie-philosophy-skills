@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-philosophy-presupposes-sociology
 description: |
   当评价一种道德哲学或规范理论时，检查它对行动者、理由、动机、意图与社会关系作了哪些隐含假设。麦金太尔明确提出：道德哲学通常预设某种社会学；理论必须说明其道德主体如何在现实社会中得到体现。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 3, “Emotivism: Social Content and Social Context”
 provenance: author_methodological_proposition
 tags: [macintyre, sociology, moral-philosophy, social-embodiment, cangjie]
