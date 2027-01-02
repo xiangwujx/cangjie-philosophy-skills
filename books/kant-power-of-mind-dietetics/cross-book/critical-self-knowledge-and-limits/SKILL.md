@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein（1797）
 source_chapter: 与《实践理性批判》的意志规定、《判断力批判》的反思判断及批判哲学的限界意识联合使用。
 tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
+related_skills: [self-regulation-and-dietetics, limits-of-willpower, aging-and-cognitive-capacity]
 ---
 
 # 自我认识、能力边界与批判性自我修正
@@ -18,6 +19,10 @@ tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
 ## I — 方法论骨架
 
 自我认识、能力边界与批判性自我修正的核心，是把文本中的观察转化为可区分、可检验、可修正的分析程序，避免把经验相关性直接当作普遍因果律。
+
+## A1 — 原著中的应用
+
+以康德对病态感受、注意与自我规约的个人观察为材料，区分主体可通过习惯和注意调节的部分、不能由意志直接控制的身体限制，再与批判哲学关于认识和实践能力边界的论证比较。
 
 ## A2 — 触发场景
 
