@@ -9,6 +9,7 @@ provenance: author-thesis
 application_type: epistemological-framework
 tags: [williamson, knowledge-first, epistemology, primeness]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-knowledge-as-mental-state, cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge, cangjie-williamson-knowledge-and-its-limits-assertion-norm]
+---
 # 知识优先：以知识解释其他认识论概念
 
 ## R — 原著依据
