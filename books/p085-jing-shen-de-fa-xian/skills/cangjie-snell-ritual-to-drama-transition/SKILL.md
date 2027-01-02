@@ -6,7 +6,7 @@ source_book: Bruno Snell, The Discovery of the Mind (T. G. Rosenmeyer translatio
 source_chapter: 1953 English ch. 5, "Myth and Reality in Greek Tragedy", pp. 91–112; later German 9th ed. ch. VI, pp. 95–110
 method_origin: author_text_directly_available_in_early_translation; later_edition_collation_pending
 tags: [snell, ritual, drama, chorus, performance-history, myth]
-related_skills: [cangjie-snell-discovery-genre-comparison-of-self-presentation, cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-abductive-alternatives]
+related_skills: [cangjie-snell-genre-comparison-of-self-presentation, cangjie-snell-historical-distance-calibration, cangjie-snell-discovery-abductive-alternatives]
 ---
 
 # 从共同仪式到戏剧再现：追踪参与结构的变化
