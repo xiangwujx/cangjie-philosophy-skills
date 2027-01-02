@@ -6,13 +6,27 @@ source_chapter: Heraclitus DK 22 B12; compare B49a and B91 with attribution cave
 source_edition: Diels 4th edition, 1922; DK 5th edition, 1934
 provenance: author-concept
 tags: [presocratic, heraclitus, change, river-fragments]
+related_skills: [cangjie-presocratic-heraclitus-logos, cangjie-presocratic-heraclitus-opposites, cangjie-presocratic-reception-control]
 ---
 # 从河流残篇分析变化与持续
 
-## 原始材料
+## R — 原著依据
 DK 22 B12描述人踏入同一条河时，流来的水已经不同。B49a和B91常被用于说明“不能两次踏入同一条河”，但其文本传承和归属须分别标注；不能把流行概括当作单一、无争议的原句。
 
-## 分析步骤
+
+## I — 方法骨架
+
+河流残篇要求同时考察变化与同一性。变化并不自动意味着对象完全消失；持续性也不能被理解为水流保持不变。
+
+## A1 — 原著/项目中的应用
+
+DK 22 B12描述人踏入同一条河时，流来的水已经不同。B49a和B91常被用于说明不能两次踏入同一条河，但文本传承和归属须分别标注。
+
+## A2 — 触发场景
+
+当赫拉克利特被简化成“万物瞬息变化”或“没有任何持续性”时，使用本卡回到具体残篇。
+
+## E — 分析步骤
 1. 先定位具体残篇编号和保存该句的古代作者。
 2. 区分原文明确说出的变化，与后世概括出的“万物流变”。
 3. 分析河流之“同一”依赖什么持续关系。
@@ -21,7 +35,7 @@ DK 22 B12描述人踏入同一条河时，流来的水已经不同。B49a和B91�
 
 **产出**：残篇编号、传承来源、变化描述、持续关系和解释边界。
 
-## 边界
+## B — 边界
 - “人不能两次踏入同一条河”是常见概括，不能不核原文就加引号。
 - 不把赫拉克利特简化为“什么都在变、没有任何稳定”。
 - B49a、B91的文本和归属问题须与B12分开处理。
