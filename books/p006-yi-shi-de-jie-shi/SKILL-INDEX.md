@@ -1,5 +1,7 @@
 # 丹尼尔·丹尼特《意识的解释》 · Skill 索引
 
+> **原著重建版：** 14 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1991-original/SKILL-INDEX.md)及[来源记录](rebuild-1991-original/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`丹尼尔·丹尼特《意识的解释》@.md`
 - 卡片数：10
 
