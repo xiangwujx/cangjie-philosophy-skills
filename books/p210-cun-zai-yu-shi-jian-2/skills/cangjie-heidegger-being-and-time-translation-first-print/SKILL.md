@@ -1,55 +1,52 @@
 ---
 name: cangjie-heidegger-being-and-time-translation-first-print
 description: |
-  当你引一部译本时，需要同时交代译本源流与其在本地的接受史时使用：译本源流核——写译者、版次、印量影响；判据是「一条译本信息＋一条接受史说明」。适用于外文经典、理论译丛、教材引进。不适用于须依原文校读作辨析的研究（按原文校读）。英文触发： the translation's first printing.
+  当引用《存在与时间》的中文译本或讨论其在中文世界的传播时使用：译本源流核——核对译者、版次、印次与接受史证据；判据是「一条可核实的版本记录＋一条明确标注来源的接受史说明」。适用于外文经典引用、译本比较与学术传播史研究。不适用于替代德文原文进行概念辨析。英文触发： verify the translation and reception history.
 source_book: 马丁·海德格尔《存在与时间》
-source_chapter: 导论（版本与接受）
-tags: [heidegger, citation, cangjie]
+source_chapter: 中文译本版权页、版本记录及译者访谈
+source_edition: 1987 Sanlian first Chinese edition; 2006 Sanlian edition; 2012 revised translation; 2015 Commercial Press Chinese revised second edition (edition-specific details require title-page verification)
+provenance: project-tool
+tags: [heidegger, bibliography, translation-history, cangjie]
 related_skills: [cangjie-heidegger-being-and-time-author-shadow, cangjie-heidegger-being-and-time-unfinished-book, cangjie-heidegger-being-and-time-hermeneutic-circle]
 ---
 
-# 1987 年首印五万册，一代人的入口
+# 核对《存在与时间》的中译本源流与接受史
 
-## R — 原文 / 原著方法论资源
+## R — 来源依据
 
-解析述版本与接受：中译本为陈嘉映、王庆节合译，熊伟校，三联书店（1987 年初版；修订译本 1999／2006／2012／2014 各版）；商务印书馆 2016 年《中文修订第二版》；1987 年译本初版恰逢八十年代文化热，首印五万余册（导论；版本信息）。
+1987年三联书店版由陈嘉映、王庆节合译，熊伟校。陈嘉映在后来的访谈中回顾，该译本首印五万余册，并称累计销售约十万册。馆藏目录亦确认1987年三联书店版的书名、译者和出版年份。后续可确认的版本记录包括2006年三联版、2012年修订译本及2015年商务印书馆中文修订第二版；不同版本的底本、译文修订和页码须分别核对。
 
-— 以上为章节主题的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+## I — 工具逻辑
 
-## I — 方法论骨架
+引用译本时，分开记录原著版本、译本版本和接受史材料。译者、校订者、版次、印次、印数是不同信息；接受史陈述必须注明是版权页、馆藏记录还是访谈回忆。
 
-哪一版、谁译的、印了多少，都算信息。
+## A1 — 项目中的适用
 
-## A1 — 原著中的应用
-
-解析稿把译本信息判为引用前提（导论）。
+本项目需要说明中文译本的来源与传播背景。1987年版首印五万余册可作为传播史线索，但印数本身不能证明读者实际读完、理解或接受了原著的具体思想。
 
 ## A2 — 触发场景
 
-只说「中译本」三个字。
+当书稿只写“中译本”，或把不同年份的译本页码、译者和修订情况混为一谈时，使用本工具。
 
-## E — 可执行步骤
+## E — 项目级执行步骤
 
-1. 查译者与版次
-2. 标印量与影响
-3. 写一条译本说明
-4. 统一引用格式
-5. 复核
-6. 记录
+1. 从版权页记录译者、校订者、出版社、出版年月和版次。
+2. 将版次、印次、印数分栏记录，不相互替代。
+3. 用馆藏目录或出版社书目交叉核对书目身份。
+4. 若讨论首印规模，优先引用版权页；若引用访谈回忆，明确标注说话者和访谈日期。
+5. 分别记录后续修订版的底本、修订者、页数和ISBN。
+6. 引用具体段落时回到所用译本，并记录该版页码；关键术语必要时对照德文原词。
 
-**预期产出**：译者、版次、印量、说明、格式、记录。
-
-**判停条件**：须依原文校读作辨析的研究，按原文校读。
+**输入**：译本实物／版权页、馆藏目录、出版社记录、访谈材料。  
+**预期产出**：译本版本表、印次信息、接受史证据及准确引用格式。
 
 ## B — 边界
 
-交代接受史会显得啰嗦：解析要求；故本卡坚持（导论）。
-
-### 使用纪律
-
-- R 段为解析稿对导论的转述。
-- 须一条译本信息。
-- 须一条接受史说明。
+- 本卡是项目级书目与接受史工具，不是海德格尔的原著方法。
+- 首印数量不等于实际阅读人数，更不等于思想影响程度。
+- 不把后来的访谈回忆写成1987年版权页原文。
+- 不把2006、2012、2015等不同版次的页码和译文自动视为相同。
+- 中译本不能替代德文原文进行关键概念的最终辨析。
 
 ## 相关 Skills
 
@@ -57,10 +54,10 @@ related_skills: [cangjie-heidegger-being-and-time-author-shadow, cangjie-heidegg
 - `cangjie-heidegger-being-and-time-unfinished-book`
 - `cangjie-heidegger-being-and-time-hermeneutic-circle`
 
-## 审计信息
+## Sources
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《存在与时间》（解析稿：马丁·海德格尔《存在与时间》Y.md）
-- **蒸馏日期**：2026-12-23。
+- 陈嘉映访谈，澎湃新闻：《专访丨陈嘉映：还没有读完〈存在与时间〉，这也很正常》：https://www.thepaper.cn/newsDetail_forward_3847232
+- 1987年版馆藏书目记录：https://pear.ilovelibrary.cn/sxswdx/book.aspx?BiblioRecPath=%E5%9B%BE%E4%B9%A6%E6%80%BB%E5%BA%93%2F142772
+- 2006年三联版馆藏记录：https://opac.gxu.edu.cn/bookInfo_01h0067113.html
+- 2012年修订译本馆藏记录：https://libm.nwupl.edu.cn/bookInfo_01h0028554.html
+- 2015年商务印书馆中文修订第二版馆藏记录：https://opac.uibe.edu.cn/opac/book/d7b68bbb08624b9b978d522b72bb6ba0
