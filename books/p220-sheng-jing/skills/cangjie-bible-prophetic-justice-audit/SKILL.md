@@ -56,6 +56,23 @@ related_skills: []
 
 **文本边界：**6:14部分希伯来语词句有难解之处，译本处理存在差异；不据此推导具体经济因果模型。6:16对暗利、亚哈的提及属于古代以色列王权背景，不直接对应现代某一政党、政府或组织。
 
+
+
+### 比较文本：《阿摩司书》8:4–7对市场操纵与贫困者剥夺的审查
+
+《阿摩司书》8:4–7进一步具体描绘不公正交易如何形成系统性剥夺：
+
+- **8:4**：先指出商人践踏贫困者、消灭地上困乏者的生计。
+- **8:5**：他们厌烦朔日和安息日的休市，急于恢复交易；计划缩小以法计量的容量、加大作为付款标准的舍客勒重量，并操纵天平。其结果是卖方少给货物，却要求买方支付更多。
+- **8:6**：他们把贫困者当作可交易对象，以低价使其陷入依附，并把谷物中的糠秕当作粮食出售。
+- **8:7**：文本宣告这些行为不会被遗忘，强调交易剥削具有道德和公共责任。
+
+该段将交易操纵拆成可识别的行为：**数量短给、价格／重量标准操纵、称量欺诈、商品质量掺假，以及利用贫困把人转化为可支配对象。** 它还指出，经营者若只把宗教休息日视为妨碍逐利的时间，就暴露出礼仪与经济行为之间的冲突。
+
+**与《弥迦书》6:9–16的关系：**两段都谴责短量器、欺诈天平和财富剥削。《弥迦书》把这些行为与富有者的暴力、社会谎言和王权政策并列；《阿摩司书》8章进一步说明商人如何通过买卖双方使用不对称计量、掺假商品和债务／贫困依附来攫取利益。两者共同补强本卡的交易诚信检查，不另建独立Skill。
+
+**解释边界：**8:6“以银买贫穷人”常被理解为债务奴役或将贫困者买为奴仆；具体法律机制不能仅凭这一表达完全重建。朔日和安息日的休市背景也不应被泛化为所有现代市场必须采用同一休市安排。现代应用关注交易透明、计量公平、商品质量、反强迫劳动和防止利用贫困剥夺议价能力。
+
 ## I — 方法论骨架
 
 **敬虔或道德身份的可信度，必须接受其社会实践的检验。**
@@ -130,10 +147,10 @@ related_skills: []
 
 ## 审计信息
 
-- **原文锚点**：WLC，《阿摩司书》5:21–24；《以赛亚书》1:10–17；《弥迦书》6:6–8、6:9–16。
+- **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17；《弥迦书》6:6–8、6:9–16。
 - **来源层级**：经文结构为原文依据；“公共伦理检验”是本项目的结构提炼与当代操作化，不冒称经文原句或现代作者原有术语。
 - **文本范围**：本项目暂按新教 66 卷正典；此范围不代表其他传统正典。
-- **底本入口**：https://ebible.org/hebwlc/\n- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。
+- **底本入口**：https://ebible.org/hebwlc/\n- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。\n- **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
 - **中文工作译本**：1919 年《和合本》；引用时须标明译本。
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT，《雅各书》5:1–6 https://www.thekoinebible.com/text/sblgnt/james/05.html。
