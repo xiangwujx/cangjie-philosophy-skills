@@ -6,6 +6,7 @@ source_book: 约翰·罗尔斯《政治自由主义》
 source_chapter: "Lecture II, The Powers of Citizens and Their Representation"
 tags: [rawls, reasonable-pluralism, burdens-of-judgment, cangjie]
 related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, cangjie-rawls-political-liberalism-overlapping-consensus]
+---
 
 # 从判断负担理解合理多元
 
@@ -17,7 +18,11 @@ related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, can
 
 先判断分歧是否来自合理判断条件，再决定政治制度应如何容纳分歧。
 
-## A — 触发场景
+## A1 — 原著中的应用
+
+罗尔斯在Lecture II中以自由制度长期运行下的判断负担解释完备性学说的持续多元，并由此说明政治自由主义需要容纳合理分歧；本卡将这一论证转成判断分歧来源与制度回应的分析路径。
+
+## A2 — 触发场景
 
 公共讨论把持续分歧简单归因于无知、恶意或道德败坏，并试图用统一世界观消除分歧。
 
