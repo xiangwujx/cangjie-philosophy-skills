@@ -5,7 +5,7 @@ description: |
 source_book: Augustine, Confessiones / 《忏悔录》
 source_chapter: 全书结构与文体
 tags: [augustine, genre, narrative, cangjie]
-related_skills: [cangjie-time-theory, cangjie-beauty-ladder]
+related_skills: [cangjie-time-theory, cangjie-genre-variant]
 ---
 
 # 忏悔文体：祈祷、认罪、赞美与自我诠释
