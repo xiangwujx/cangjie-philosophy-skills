@@ -1151,3 +1151,16 @@
 - **原文与研究核对**：SBLGNT《启示录》2:1–3:22 https://www.biblegateway.com/passage/?search=Revelation+2-3&version=SBLGNT；《启示录》2章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+2&tab=interlinear&version=SBLGNT%3BNIV%3BESV；《启示录》3章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+3&version=NET%3BSBLGNT%3BNIV；NET Bible《启示录》3:1–6注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rev.pdf。
 - **结构研究**：Martin Stowasser, “Die Sendschreiben der Offenbarung des Johannes: Literarische Gestaltung – Buchkompositorische Funktion – Textpragmatik,” *New Testament Studies* 61.1 (2015), 50–66，论述七封信息的稳定形式要素及整体结构 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/die-sendschreiben-der-offenbarung-des-johannes-literarische-gestaltung-buchkompositorische-funktion-textpragmatik/629DA1B01DC3857788C63C45A5E39F2B；Charles H. H. Scobie, “Local References in the Letters to the Seven Churches,” *New Testament Studies* 39.4 (1993), 606–624，讨论七封信息作为整体发布的观点 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/local-references-in-the-letters-to-the-seven-churches/136D8612FBB07DA839825EF6D54FAC9F。
 - **结论**：补充现有个人责任与行为转变卡的集体层面比较结构，不新增独立Skill；P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《哥林多前书》12:12–27成员互赖、弱势成员尊荣与共同关怀筛查（2027-01-02）
+
+本轮核对 SBLGNT《哥林多前书》12:12–27，将其补入 `cangjie-bible-status-bias-audit`，不新增独立Skill。
+
+- **文本结构**：12:12–13以一个身体具有多个肢体比喻共同体的合一，并指出犹太人、希腊人、为奴的和自主的成员同在一个身体中；12:14–21反驳成员因不具备另一成员的功能就否认自身归属，也反驳显眼成员声称不需要其他成员；12:22–24指出看似软弱、较不体面的肢体同样不可缺少，并得到更多尊荣；12:25–26要求成员彼此关怀，一个受苦，其他成员共同受苦，一个得尊荣，其他成员共同欢喜。
+- **方法补充**：检查共同体是否把可见度、声望、能力或权力误当作成员价值；是否忽略维持整体运作却不显眼的工作；是否让处境较弱者承担被忽视、被羞辱或无法获得支持的代价。盘点不可见贡献，检查其承认、资源、信息和参与机会；当成员承受困难时，检查共同体是否提供合理支持。
+- **与既有Skill的关系**：《雅各书》2:1–9聚焦富人与穷人受到的差别接待；《哥林多前书》11:17–34聚焦共同餐食中的资源与参与不平等；12:12–27进一步提出成员功能差异、相互依赖、弱势成员尊荣和共同承担苦乐。三者可共同扩展身份偏待审查卡，无需拆分新卡。
+- **解释边界**：身体比喻处于教会及属灵恩赐语境，不是现代组织架构的直接蓝图；不能用“身体合一”要求成员压制异议、牺牲基本权利或无条件服从领导者。角色不同不意味着权利和尊严等级不同；强调互赖也不能成为要求弱势者无限付出或隐忍伤害的理由。
+- **原文核对**：SBLGNT《哥林多前书》12:12–27 https://www.sbl-site.org/wp-content/uploads/2024/12/67-SBLGNT-1Corinthians.pdf；希腊文逐节文本 https://www.thekoinebible.com/text/sblgnt/1-corinthians/12.html；Bible Gateway SBLGNT文本 https://www.biblegateway.com/passage/?search=1+Corinthians+12&version=SBLGNT。
+- **研究辅助**：Craig S. Keener, *1–2 Corinthians*, New Cambridge Bible Commentary, 对12:12–27的释义与身体隐喻讨论 https://matlana.wordpress.com/wp-content/uploads/2015/10/craig_s-_keener_1-2_corinthians_new_cambridge_bbookfi-org.pdf；关于该段与群体内族群差异、较弱成员尊荣关系的学术讨论 https://www.cambridge.org/core/books/ethnic-stereotypes-and-the-letters-of-paul/conclusion/62079BFFA1426EB3FFF23138659AEF9D。
+- **结论**：补充既有身份偏待审查卡的结构性尊荣、不可见贡献盘点和互相关怀维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
