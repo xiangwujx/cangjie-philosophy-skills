@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-anchor-chapter-section
 description: |
   用于《追寻美德》的版本、译名、章次、作者后期自我修订与引文证据控制。统一项目书名，同时保留不同译本信息；区分1981第一版、1984第二版和2007第三版，不把后期序跋混作初版正文。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: 全书书目、版本及引证控制
 provenance: project_source_control
 tags: [macintyre, source-control, editions, translation, citation, cangjie]
