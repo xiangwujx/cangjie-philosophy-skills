@@ -5,7 +5,9 @@ description: |
 source_book: 马丁·海德格尔《存在与时间》
 source_edition: "待核；优先核验候选：Martin Heidegger, Sein und Zeit, 17. Aufl., M. Niemeyer, 1993；尚未取得正文，不代表本卡实际使用该版。"
 provenance: unverified-source-attribution
-source_chapter: "待核；解析稿内部定位：1.2 立论一；第二部分（学科突破）；非原著章节编号"
+source_edition: "待核；优先核验候选：Martin Heidegger, Sein und Zeit, 17. Aufl., M. Niemeyer, 1993；尚未取得正文，不代表本卡实际使用该版。"
+provenance: unverified-source-attribution
+source_chapter: "待核；解析稿内部定位：待核；解析稿内部定位：1.2 立论一；第二部分（学科突破）；非原著章节编号；非原著章节编号"
 tags: [heidegger, ontology, cangjie]
 related_skills: [cangjie-heidegger-being-and-time-dasein-as-questioner, cangjie-heidegger-being-and-time-ready-to-hand, cangjie-heidegger-being-and-time-disciplinary-self-check]
 ---
