@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, phenomenal-field, lived-experience, science]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see, cangjie-merleau-ponty-phenomenology-of-perception-double-critique, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+---
 # 现象场：经验不是封闭的内心世界
 
 ## R — 原著依据
