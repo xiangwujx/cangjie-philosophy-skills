@@ -515,6 +515,7 @@
 ## 原著驱动重建进度（独立于旧卡审计）
 
 - **p001《现代道德哲学》**：已从 Cambridge University Press 1958 年原刊全文重新蒸馏 8 张 RIA++ Skills，位于 `books/p001-xian-dai-dao-de-zhe-xue/rebuild-1958-original/`。本组是独立新建成果，不与旧目录7张卡片合并计数；原文依据、版本范围和归属纪律见该目录的 `SOURCE-RECORD.md`。
+- **P247《中论》**：已依据CBETA《大正藏》T30 No.1564电子校勘全文完成本轮原著对照与实用验收；保留3张作者方法Skills和4张项目级研究工具，不新增卡片。详见 `books/p247-zhong-lun/SOURCE-AUDIT.md`。
 - 旧版 README 规模统计仍按旧目录口径暂存；在逐书重建完成并替换目录口径前，不将新旧卡片简单相加。
 - 当前仓库没有 `catalog.json` 文件；本次以书目 README、SKILL-INDEX 和逐书来源记录维护索引，不创建不完整的全库 catalog。
 
