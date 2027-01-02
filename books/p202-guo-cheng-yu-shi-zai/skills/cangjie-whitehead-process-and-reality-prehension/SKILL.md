@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-prehension
 description: |
   当分析一个生成过程时，需要说明它如何吸纳既有现实、又如何排除某些资料时使用：摄受核——分别追踪正摄受与负摄受，说明资料怎样进入实际实有的内在构成，或以排除方式影响其生成。英文触发： positive and negative prehension.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II；Part III, Chapters I–III；原版印刷页32–34、69–73、373起
 provenance: author_concept_with_project_application
 tags: [whitehead, prehension, process, cangjie]
