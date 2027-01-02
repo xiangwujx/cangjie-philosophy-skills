@@ -1,7 +1,7 @@
 ---
 name: cangjie-bible-high-risk-advocacy-and-staged-disclosure
 description: |
-  当需要向权力明显不对等的决策者提出高风险请求，直接表达可能导致拒绝、报复或无法进入决策程序时使用：先核实风险和制度门槛，组织必要支持，选择合适的接触方式与时机，分阶段建立对话，最终清楚提出事实、受影响者和所需行动。依据《以斯帖记》4:12–17、5:1–8、7:1–6；《腓利门书》8–21补充第三方代言、关系重新定位与责任分担；不把叙事策略变成操纵、胁迫或拖延紧急救助的许可。
+  当需要向权力明显不对等的决策者提出高风险请求，直接表达可能导致拒绝、报复或无法进入决策程序时使用：先核实风险和制度门槛，组织必要支持，选择合适的接触方式与时机，分阶段建立对话，最终清楚提出事实、受影响者和所需行动。依据《以斯帖记》4:12–17、5:1–8、7:1–6；《腓利门书》8–21、《撒母耳记上》25:14–35补充第三方代言、关系重新定位与责任分担；不把叙事策略变成操纵、胁迫或拖延紧急救助的许可。
 source_book: 《圣经》
 source_chapter: 《以斯帖记》4:12–17；5:1–8；7:1–6；8:3–17；比较《腓利门书》8–21
 tags: [bible, esther, advocacy, power-asymmetry, staged-disclosure, risk-management]
@@ -38,6 +38,19 @@ related_skills: [cangjie-bible-public-grievance-and-restitution-process, cangjie
 - 将决定及时传达到受影响地区，并检查实际执行是否覆盖目标群体。
 
 这是古代波斯王权和特定迫害叙事中的制度安排，不构成现代法律中的自力救济或武装行动授权。现代应用必须通过合法程序和独立保护机制实现补救。
+
+
+### 比较文本：《撒母耳记上》25:14–35的第三方紧急斡旋
+
+拿八拒绝大卫使者后，大卫决定带人前往报复。仆人向亚比该报告冲突经过，亚比该迅速准备食物和礼物，主动迎向大卫；她承认自己未能及时接待使者，劝大卫不要亲手流无辜人的血，并指出报复可能成为其未来王权的负担。大卫接受她的劝告和礼物，停止报复行动。
+
+该段补充本卡的**第三方紧急斡旋**：
+- 及时识别冲突正在从言语争执转为不可逆伤害的风险，不能等到正式申诉程序完成才介入。
+- 由了解现场情况且能接触决策者的第三方迅速传递信息，解释可能后果。
+- 提出能立即降低冲突的具体安排或资源，而非只作抽象道德劝告。
+- 将决策者眼前的情绪性报复与其长期责任、声誉和未来角色联系起来，促使其暂停行动。
+
+**历史与伦理边界**：亚比该采取了古代家户社会中的顺服性表达和礼物交涉方式；这不构成要求受威胁者以自我贬抑、个人财产或冒险接触施暴者来承担调停责任的规范。现代场景中，第三方斡旋须评估人身风险，优先保护潜在受害者；涉及现实暴力时应启动安全和正式干预，不能以谈判替代保护。
 
 ## I — 方法论骨架
 
@@ -89,7 +102,7 @@ related_skills: [cangjie-bible-public-grievance-and-restitution-process, cangjie
 - **原文锚点**：WLC，《以斯帖记》4:12–17、5:1–8、7:1–6、8:3–17；比较 SBLGNT《腓利门书》8–21。
 - **原文可核范围**：4:12–17风险、责任与共同支持；5:1–8进入宫廷和分阶段沟通；7:1–6公开身份、威胁和请求；8:3–17补救性命令、授权和跨地区传达；《腓利门书》8–21第三方代言、尊重同意、关系重新定位及责任分担。
 - **来源层级**：共同支持、进入王宫、宴席安排和明确请求为叙事依据；风险矩阵、授权网络、证据清单和后续行动表为现代操作化。
-- **底本入口**：WLC《以斯帖记》4–7章 https://www.biblegateway.com/passage/?search=Esther+4-8&version=WLC；SBLGNT《腓利门书》https://www.sblgnt.com/download/revint/78-Philemon.pdf。
+- **底本入口**：WLC《撒母耳记上》25章 https://ebible.org/hebwlc/1SA25.htm；《以斯帖记》4–7章 https://www.biblegateway.com/passage/?search=Esther+4-8&version=WLC；SBLGNT《腓利门书》https://www.sblgnt.com/download/revint/78-Philemon.pdf。
 - **研究辅助**：David Firth, *Esther: An Introduction and Commentary*相关章节 https://www.thegospelcoalition.org/commentary/Esther/；Gregory R. Goswell, “Keeping God out of the Book of Esther” https://wp.ces.org.tw/wp-content/uploads/2023/04/Goswell-Gregory-R-EQ-82-2010-99-110-Keeping-God-out-of-the-book-of-Esther.pdf；关于宴席、禁食与叙事策略的研究 https://journals.co.za/doi/full/10.17159/2312-3621/2021/v34n1a5。
 - **比较研究**：Scott S. Elliott, “ ‘Thanks, but no Thanks’: Tact, Persuasion, and the Negotiation of Power in Paul's Letter to Philemon,” *New Testament Studies*，讨论腓利门书中的修辞、身份与权力协商 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/thanks-but-no-thanks-tact-persuasion-and-the-negotiation-of-power-in-pauls-letter-to-philemon/CE33148DE9F38643F5FD7358EEDD0A17。
 - **蒸馏日期**：2027-01-02
