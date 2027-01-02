@@ -1,5 +1,7 @@
 # 九鬼周造《「粹」的构造》 · Skill 索引
 
+> **原著重建版：** 15 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1930-japanese-original/SKILL-INDEX.md)及[来源记录](rebuild-1930-japanese-original/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`九鬼周造《「粹」的构造》SY.md`
 - 卡片数：11
 
