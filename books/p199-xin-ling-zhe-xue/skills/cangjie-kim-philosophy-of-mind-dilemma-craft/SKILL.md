@@ -2,7 +2,8 @@
 name: cangjie-kim-philosophy-of-mind-dilemma-craft
 description: |
   当争议被说成“只有两条路”或候选方案彼此冲突时使用：两难检验——列全候选项，检查是否穷尽、是否互斥、前提能否共存；判据是「完整选项表＋穷尽性与相容性判断」。适用于方案比选、制度设计、路线讨论、伦理争议。不适用于须依正式评估程序择优的事项（按评估程序）。英文触发： test a dilemma.
-source_book: 金在权《心灵哲学》
+source_book: Jaegwon Kim, Philosophy of Mind (2011)
+source_edition: 3rd edition, Westview Press, 2011 (project-level derivation based on this edition)
 provenance: project-tool
 source_chapter: 3rd ed., Chapters 1, 4, and 7; project-level derivation
 tags: [kim, method, cangjie]
