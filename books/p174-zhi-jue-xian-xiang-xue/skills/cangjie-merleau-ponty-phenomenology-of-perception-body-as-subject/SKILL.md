@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, lived-body, body-subject, embodiment]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-schema, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+---
 # 身体主体：身体既是对象，也是行动的主体
 
 ## R — 原著依据
