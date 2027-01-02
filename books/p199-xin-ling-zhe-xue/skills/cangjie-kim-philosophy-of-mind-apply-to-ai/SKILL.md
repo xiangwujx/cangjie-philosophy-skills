@@ -2,7 +2,8 @@
 name: cangjie-kim-philosophy-of-mind-apply-to-ai
 description: |
   当讨论「AI 是否有自己的心智／特殊科学的自主性」时，需要一把不靠直觉的检验尺时使用：迁移核——把随附性与排他两检移到新对象上；判据是「两检在新对象上的结论＋一条限度说明」。适用于 AI 应用评估、技术路线争论、跨学科方法讨论。不适用于须依技术测评结论判断的事项（按测评）。英文触发： apply the checks to AI.
-source_book: 金在权《心灵哲学》
+source_book: Jaegwon Kim, Philosophy of Mind (2011)
+source_edition: 3rd edition, Westview Press, 2011 (project-level application based on this edition)
 provenance: project-tool
 source_chapter: 3rd ed., Chapters 1, 5–7 and 9–10; project application
 tags: [kim, application, cangjie]
