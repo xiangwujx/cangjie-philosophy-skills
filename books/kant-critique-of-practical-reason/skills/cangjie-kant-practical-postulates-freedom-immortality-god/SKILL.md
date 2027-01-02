@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book II, Dialectic, Chapter II, sections IV–VI
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 实践理性的悬设：自由、不朽与上帝
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 对每个悬设分别追问：它服务于何种实践要求、凭何种论证被提出、其认识论权限到哪里为止。
+
+## A1 — 原著中的论证线索
+
+康德从至善的实践要求讨论自由、灵魂不朽与上帝三个悬设。悬设的正当性来自实践理性的需要，不表示理论理性已经证明这些对象存在；因此必须把实践上的必要信念与对象性的知识区分开。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
