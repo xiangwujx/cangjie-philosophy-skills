@@ -4,6 +4,8 @@ description: |
   当一位作者的多部同期著作被混着引、说不清哪本讲什么时使用：分工核——给同期作品逐一派活；判据是「一条各书分工＋一条引用指向」。适用于思想史写作、课程设计、文献综述、读书会。不适用于须依单本作专论的研究（按单本）。英文触发： three books, three jobs.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 一·Survey；2.1
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_historical_interpretation
 tags: [derrida, reading, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-crowning-year, cangjie-derrida-voice-and-phenomenon-not-mere-negation, cangjie-derrida-voice-and-phenomenon-material-not-full-text]
 ---
