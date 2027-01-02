@@ -1,14 +1,24 @@
 # 米尔恰·伊利亚德《神圣与世俗》 · Skill 索引
 
-- 源稿：`米尔恰·伊利亚德《神圣与世俗》SY.md`
-- 卡片数：7
+- 原作语言：法文
+- 出版次序：德文本1957年先出；英文本1959年版权版；法文本1965年正式出版。
+- 中译本：王建光译，华夏出版社，2002年12月第1版，170页，ISBN 9787508028347。
+- 卡片数：4
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-translation-order` | 版本次序：德→英→法，反常识 | 法文写的手稿，先出德文本。 |
-| 2 | `cangjie-chapter-five-supplement` | 第五章是中译增补，不是原书结构 | 英译四章，中译五章，多出来那章要另注。 |
-| 3 | `cangjie-hierophany-debate` | 显圣物：译名争议与事件性 | 它不是物件，是一次显现。 |
-| 4 | `cangjie-chapter-page-anchor` | 锚点：章次＋已核页码 | 核过页的写页，没核的只写章。 |
-| 5 | `cangjie-sacred-profane-dialectic` | 神圣与世俗：不是两界，是两种存在方式 | 不是划地盘，是两种空间经验的差别。 |
-| 6 | `cangjie-homo-religiosus` | 宗教人：现象学的方法预设 | 「宗教人」是方法装置，不是人类学结论。 |
-| 7 | `cangjie-anchor-sacred-profane` | 锚点：三语书名＋中译版次＋章页 | 三语书名都要报，中译报王建光本。 |
+| 1 | `cangjie-translation-order` | 版本结构与引注：法文原作、德英法版本及中译本 | 核对三语版本、第五章来源、2002年中译本章页锚点。 |
+| 2 | `cangjie-hierophany-debate` | 显圣物：神圣显现及其承载物 | 辨析hierophany的译名、显现行为和具体媒介。 |
+| 3 | `cangjie-sacred-profane-dialectic` | 神圣与世俗：两种存在方式的现象学分析 | 从空间、时间、自然和生命活动分析神圣/世俗经验。 |
+| 4 | `cangjie-homo-religiosus` | 宗教人：现象学类型、经验描述与历史边界 | 使用宗教人概念并控制普遍化和去语境化风险。 |
+
+## 本轮重蒸馏说明（2027-01-02）
+
+- 原`cangjie-translation-order`、`cangjie-chapter-five-supplement`、`cangjie-chapter-page-anchor`和`cangjie-anchor-sacred-profane`合并为版本结构与引注卡。
+- 纠正第五章“中译本增补”的错误：王建光译者序说明中译本以英文本为底本、参照德文本；第五章对应英文本的宗教史年代综述，不是王建光自行撰写。法文本四章结构与英文本附加部分需分别说明。
+- 纠正页码归属：中译本第121页的马克思末世论讨论属于第四章，不是第三章。
+- 重写`cangjie-hierophany-debate`：hierophany是神圣显现行为，可通过具体物件显现；对象仍保持其自然属性，不能简化为“纯事件”或“神圣物件”。
+- 重写`cangjie-sacred-profane-dialectic`：把神圣/世俗作为两种存在方式分析，并补入历史文化语境限制。
+- 重写`cangjie-homo-religiosus`：区分作者理论类型、译者注释和现代学术批评。
+- 本轮没有新增Skill；7张整合为4张。
+- 证据边界：本轮未检索到原项目`SY.md`；以王建光2002年中译本全文、1959版权信息英文本和相关出版/研究资料核验，不声称完成所有语种版本的逐页校勘。
