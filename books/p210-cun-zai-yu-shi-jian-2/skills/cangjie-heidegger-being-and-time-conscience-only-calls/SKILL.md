@@ -3,14 +3,16 @@ name: cangjie-heidegger-being-and-time-conscience-only-calls
 description: |
   当一个「该做点什么」的冲动被期待给出具体方案，因而被搁置时使用：呼唤核——承认呼唤只把人叫回自身，内容要自己做；判据是「一条呼唤＋一条自己定的内容」。适用于职业转向、道德困境、组织使命、个人决断。不适用于须依上级指示执行的事项（按上级指示）。英文触发： the call gives no content.
 source_book: 马丁·海德格尔《存在与时间》
-source_chapter: 第三部分（第五十四至六十章）
+source_edition: "待核；优先核验候选：Martin Heidegger, Sein und Zeit, 17. Aufl., M. Niemeyer, 1993；尚未取得正文，不代表本卡实际使用该版。"
+provenance: unverified-source-attribution
+source_chapter: "待核；解析稿内部定位：第三部分（第五十四至六十章）；非原著章节编号"
 tags: [heidegger, ontology, cangjie]
 related_skills: [cangjie-heidegger-being-and-time-authenticity-in-world, cangjie-heidegger-being-and-time-being-toward-death, cangjie-heidegger-being-and-time-the-them]
 ---
 
 # 良知只喊你回来，不告诉你做什么
 
-## R — 原文 / 原著方法论资源
+## R — 解析稿转述／推断（待原典核验）
 
 解析述良知与决断：良知呼唤此在回到最本己的能在；良知的呼唤不给予任何内容，只呼唤「愿有良知」的决断——决断是向自身可能性的自由筹划（第三部分 第五十四至六十章）。
 
@@ -59,8 +61,8 @@ related_skills: [cangjie-heidegger-being-and-time-authenticity-in-world, cangjie
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：原解析稿内部锚点已降级为待核，不作为原著章节定位；R段为解析稿转述／推断，尚未核对原典。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《存在与时间》（解析稿：马丁·海德格尔《存在与时间》Y.md）
+- **当前依据**：卡片自述依据解析稿“马丁·海德格尔《存在与时间》Y.md”；该解析稿当前未取得，不能视为已核读底本。
 - **蒸馏日期**：2026-12-23。
