@@ -4,14 +4,14 @@
 
 | Skill | 经文锚点 | 方法摘要 | 状态 |
 |---|---|---|---|
-| `cangjie-bible-personal-responsibility-and-repentance` | 《以西结书》18:1–32；比较《历代志上》21:1–30 | 区分个人过错、领导决策责任与第三方后果，按行为和转变轨迹判断责任 | 已写入；增加决策异议、外部成本与补救责任检查 |
+| `cangjie-bible-personal-responsibility-and-repentance` | 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10 | 区分个人过错、领导决策责任、群体行为改变与第三方后果 | 已写入；增加决策异议、外部成本、认罪转向和停止暴力的检查 |
 | `cangjie-bible-public-reading-and-comprehension` | 《尼希米记》8:1–12；比较《申命记》31:9–13、《列王纪下》22:8–23:3 | 公开阅读、解释、理解确认、周期复习与制度回应 | 已写入；与代际记忆传递、来源核验及聚会发言秩序区分 |
 | `cangjie-bible-low-risk-trial-negotiation` | 《但以理书》1:8–16 | 在制度约束下坚持边界，提出有限试行并按可观察结果调整 | 已写入；与承诺前成本核算和一般冲突调解区分 |
 | `cangjie-bible-textual-record-and-restoration` | 《耶利米书》36:1–32 | 记录口述、核验来源、公开传达、保管文本并在毁损后复原 | 已写入；与公共阅读、代际记忆和引注工具区分 |
 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
 | `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
 | `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
-| `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17 | 在预测不完备时，限定风险后持续行动并按反馈调整 | 已写入 |
+| `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17、《哈巴谷书》1:1–4、2:1–4 | 在预测不完备时持续行动，并将长期目标清楚记录、允许延迟兑现和复核 | 已写入；补充书面愿景和等待边界 |
 | `cangjie-bible-field-reconnaissance-before-mobilization` | 《尼希米记》2:11–18 | 启动前实地勘察、修正问题定义，再提出方案并组织共同承诺 | 已写入 |
 | `cangjie-bible-voluntary-project-resource-mobilization` | 《出埃及记》35:4–36:7；比较《历代志上》29:1–9、《历代志下》31:2–19、《以斯拉记》8:24–34 | 组织自愿贡献、专业分工、资产交接、资源台账与分层分发 | 已写入；增加名册核对、责任分离和送达检查 |
 
@@ -115,16 +115,16 @@
 
 | Skill | 经文锚点 | 提炼结构 | 当前状态 |
 |---|---|---|---|
-| `cangjie-bible-prophetic-justice-audit` | 《阿摩司书》5:21–24；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；比较《雅各书》5:1–6 | 以公共公正与弱者处境检验礼仪／敬虔主张 | 已写入，待全书边界复核 |
+| `cangjie-bible-prophetic-justice-audit` | 《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、10:1–4、58:1–12；《弥迦书》6:6–8、6:9–16；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5、《雅各书》5:1–6 | 以公共公正、裁判权力和弱者处境检验礼仪／敬虔主张 | 已写入；补充权力者职责、倾听与弱势者保护维度 |
 | `cangjie-bible-proverb-context-choice` | 《箴言》26:4–5 | 从相邻反向格言识别风险与适用情境 | 已写入，待智慧文学整体语境复核 |
 | `cangjie-bible-job-causal-restraint` | 《约伯记》1:1、1:8、2:3、42:7–8 | 以叙事反例限制“苦难证明有罪”的归责推论 | 已写入，待与约伯记全书结构复核 |
 | `cangjie-bible-parable-question-reversal` | 《路加福音》10:25–37 | 从资格边界问题转向行动责任 | 已写入，待福音书叙事语境复核 |
 | `cangjie-bible-covenant-memory-transmission` | 《申命记》6:4–9、6:20–25；26:5–11 | 将共同记忆嵌入日常教导、代际问答与实践 | 已写入，待申命记整体结构复核 |
-| `cangjie-bible-lament-structured-complaint` | 《诗篇》13:1–6 | 将处境、申诉、请求与信靠组织为哀歌表达 | 已写入，待与其他哀歌比较，防止固定模板化 |
+| `cangjie-bible-lament-structured-complaint` | 《诗篇》13:1–6；比较22、88、137篇 | 将个人／群体处境、申诉、请求和未解决的愤怒纳入多种哀歌表达 | 已写入；明确不强迫积极结尾和不将咒诅转为伤害授权 |
 | `cangjie-bible-paul-scriptural-precedent` | 《罗马书》4:1–12 | 以共同先例和时间顺序检验身份标记是否为必要条件 | 已写入，待与保罗其他论证及书信语境复核 |
 | `cangjie-bible-apocalyptic-symbol-reading` | 《但以理书》7:1–28 | 先用文本内部解释约束象征解读，再核对历史语境 | 已写入，待与《启示录》等其他启示文本比较 |
 | `cangjie-bible-delegation-and-escalation` | 《出埃及记》18:13–27；《申命记》1:9–18；比较《历代志上》28:9–21 | 以能力与诚信选任负责人，分层处理常规事项，并将书面方案、资源和职责交接给接任者 | 已写入；增加项目型知识与职责交接 |
-| `cangjie-bible-staged-community-conflict-resolution` | 《马太福音》18:10–20、18:21–35；比较《哥林多前书》6:1–8、《哥林多后书》2:5–11 | 以私下沟通、见证者和共同体程序分阶段处理冲突，以寻回和修复限定程序目的 | 已写入，待与《路加福音》及保罗书信中的冲突处理文本比较 |
+| `cangjie-bible-staged-community-conflict-resolution` | 《马太福音》18:10–20、18:21–35；比较5:23–26、《哥林多前书》6:1–8、《哥林多后书》2:5–11 | 以早期安全修复、见证者和共同体程序分阶段处理冲突，以寻回和修复限定程序目的 | 已写入；明确不得绕过安全筛查和外部救济 |
 | `cangjie-bible-communal-deliberation-and-resolution` | 《使徒行传》15:1–35；比较《加拉太书》2:1–14 | 汇集代表、实践证言与经文解释，形成正式决定，并复核执行一致性 | 已写入；保留《使徒行传》与《加拉太书》事件对应关系的争议 |
 | `cangjie-bible-cost-before-commitment` | 《路加福音》14:25–33 | 以建塔与交战比喻说明高成本承诺前先估算资源、评估能力并考虑替代方案 | 已写入；现代项目管理步骤明确标为类比迁移 |
 | `cangjie-bible-hear-both-sides-before-judgment` | 《箴言》18:13、18:17 | 先完整听取一方陈述，再让另一方回应并通过查问修正判断 | 已写入；已限定安全例外与证据不对称边界 |
