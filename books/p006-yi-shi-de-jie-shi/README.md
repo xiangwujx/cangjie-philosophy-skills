@@ -1,5 +1,7 @@
 # 丹尼尔·丹尼特《意识的解释》 · 仓颉 Skill 项目
 
+> **原著重建版：** 已依据目标作者原始文本独立建立 14 张方法 Skill，见[重建版索引](rebuild-1991-original/SKILL-INDEX.md)与[来源记录](rebuild-1991-original/SOURCE-RECORD.md)。原目录既有卡片继续保留，数量与重建版分别统计。
+
 - 源稿：`丹尼尔·丹尼特《意识的解释》@.md`（名著简牍 · 哲学卷）
 - 编号：`p006`
 - 卡片：10 个，见 [Skill 索引](SKILL-INDEX.md)
