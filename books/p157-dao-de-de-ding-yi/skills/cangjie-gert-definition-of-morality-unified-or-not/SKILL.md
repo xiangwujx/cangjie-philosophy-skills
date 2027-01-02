@@ -7,6 +7,7 @@ source_chapter: "§1 Is Morality Unified Enough to Define?; §2"
 provenance: author-concept
 tags: [gert, unity, moral-diversity, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-endorse-four-readings, cangjie-gert-definition-of-morality-harm-to-others-scope]
+---
 
 # 道德是否统一到足以定义？
 
