@@ -8,6 +8,8 @@ source_edition: "1690 first edition precursor; systematic chapter added in 1700 
 provenance: author-concept
 tags: [locke, association, habit, judgment, version-history]
 related_skills: [cangjie-locke-essay-concerning-human-understanding-probability-opinion, cangjie-locke-essay-concerning-human-understanding-words-and-ideas, cangjie-locke-essay-concerning-human-understanding-cross-check-not-arbitrate]
+---
+
 # 识别观念联结的自然与习惯来源，并追踪理论发展
 
 ## R — 原著依据
