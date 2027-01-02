@@ -3,7 +3,7 @@ name: cangjie-bible-persistent-action-under-uncertainty
 description: |
   当未来结果无法准确预测、行动窗口却正在开放时使用：区分不可知结果与当下可做之事，不以等待完美条件为由无限拖延；在风险可承受的前提下及时开始，并持续推进多个可行行动，事后依据结果调整。依据《传道书》11:3–6。它不是鼓励鲁莽冒险，也不提供成功保证。
 source_book: 《圣经》
-source_chapter: 《传道书》11:3–6
+source_chapter: 《传道书》11:3–6；比较《哈巴谷书》1:1–4、2:1–4
 tags: [bible, wisdom, ecclesiastes, uncertainty, action, persistence]
 related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-low-risk-trial-negotiation, cangjie-bible-project-continuity-under-threat]
 ---
@@ -24,6 +24,16 @@ related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-low-risk-tr
 **比较文本：《雅各书》4:13–17。** 雅各以商人计划前往某城、停留一年、经商获利为例，指出人并不知道明日如何，生命短暂，不应把计划和收益说成必然实现；文本提出“若主愿意，我们就可以活着，也可以做这事或那事”的条件表达，并批评自夸。它补充了计划的谦抑边界：可以安排行动，但不能把未来结果当作自己完全掌控的确定事实。此段不取代《传道书》11:3–6关于持续行动的主线，也不要求放弃合理规划。
 
 **文本边界：**《传道书》11:1–2的“把你的粮食送到水面”和“分成七份、甚至八份”存在贸易活动与施予他人等不同解释。本卡不以这两节证明现代投资分散原则，也不把“七或八”直接转化为投资配置规则。核心方法只依据解释相对稳定的11:3–6。
+
+
+### 比较文本：《哈巴谷书》1:1–4、2:1–4的申诉、明确记录与延迟兑现
+
+哈巴谷先对暴力、不义和司法扭曲提出申诉，随后像守望者一样等待回应；得到异象后，文本要求将其写在版上，使传递者能够清楚宣读，并说明异象有其指定的时间，即使迟延也要等候。该段补充本卡的**长期目标可见化与延迟兑现管理**：
+- 将重要目标和依据写成清晰、可传递的文本，避免只存在于负责人的口头表达中。
+- 区分当前可观察的现实、对未来的承诺或预期，以及预期实现的时间范围。
+- 当目标尚未兑现时，持续检查其依据和现实条件，不因短期延迟就轻率放弃，也不把延迟当作免于复核的理由。
+
+该段是先知面对不义和神谕等待的信仰文本，不是现代项目计划或投资回报承诺。现代应用只借鉴明确记录、可传达和对时间延迟保持审慎的结构；不能把“异象必定实现”迁移为任何商业目标或个人预测必然成功的保证。
 
 ## I — 方法论骨架
 
@@ -72,9 +82,9 @@ related_skills: [cangjie-bible-cost-before-commitment, cangjie-bible-low-risk-tr
 
 ## 审计信息
 
-- **原文锚点**：WLC，《传道书》11:3–6。
+- **原文锚点**：WLC，《传道书》11:3–6；比较《哈巴谷书》1:1–4、2:1–4。
 - **来源层级**：自然观察、对观望行为的批评及持续播种的劝勉来自文本；风险上限、反馈调整和行动记录属于现代操作化。
-- **底本入口**：https://www.mechon-mamre.org/p/pt/pt3111.htm
+- **底本入口**：WLC《哈巴谷书》1–2章 https://ebible.org/hebwlc/HAB01.htm；https://ebible.org/hebwlc/HAB02.htm；《传道书》https://www.mechon-mamre.org/p/pt/pt3111.htm
 - **辅助释经**：NET Bible，《传道书》11:1–6，特别注意11:1–2的词义和解释分歧：https://classic.net.bible.org/passage.php?mode=print&passage=ecc+11%3A1-6
 - **比较文本**：SBLGNT《雅各书》4:13–17 https://www.biblegateway.com/passage/?search=James+4%3A13-17&version=SBLGNT；相关文本研究 https://cranfordville.com/IBC%20Cologne/JasStudy13_4_13-17.pdf
 - **补充研究**：Kyle C. Dunham, “Cast Your Bread Upon the Waters (Eccl 11:1): A Call to Bold Action”，讨论11:1解释分歧及11:1–6的风险与行动主题：https://biblefacultysummit.org/wp-content/uploads/2025/07/DunhamKyleCastYourBreadUponTheWaters.pdf
