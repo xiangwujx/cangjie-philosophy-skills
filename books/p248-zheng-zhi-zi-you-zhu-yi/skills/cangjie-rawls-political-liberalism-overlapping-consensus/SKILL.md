@@ -6,6 +6,7 @@ source_book: 约翰·罗尔斯《政治自由主义》
 source_chapter: "Lecture IV, The Idea of an Overlapping Consensus"
 tags: [rawls, overlapping-consensus, modus-vivendi, cangjie]
 related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, cangjie-rawls-political-liberalism-stability-right-reasons]
+---
 
 # 用重叠共识区别权宜妥协
 
@@ -17,7 +18,11 @@ related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, can
 
 检验不同立场是否真正认可共同政治原则，而不只是暂时接受对自己有利的安排。
 
-## A — 触发场景
+## A1 — 原著中的应用
+
+罗尔斯在Lecture IV中将重叠共识与modus vivendi区分，说明各合理完备性学说可以从自身内部理由支持共同政治正义观念，而非仅因利益或力量平衡接受它。
+
+## A2 — 触发场景
 
 一个社会虽然暂时维持制度稳定，但不同群体只是因为彼此制衡或无法取胜才接受制度。
 
