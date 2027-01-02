@@ -6,6 +6,7 @@ source_chapter: Preface and full-book structure
 source_edition: Harvard University Press, 1991
 provenance: project-tool
 tags: [dummett, source-control, edition, citation]
+related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-circularity-fundamental-assumption, cangjie-dummett-metaphysics-from-meaning]
 related_skills: [cangjie-dummett-circularity-fundamental-assumption, cangjie-dummett-constructive-existence, cangjie-dummett-metaphysics-from-meaning]
 ---
 # 区分讲演来源、书本结构与可引用材料
@@ -21,6 +22,19 @@ related_skills: [cangjie-dummett-circularity-fundamental-assumption, cangjie-dum
 
 ## A2 — 触发场景
 当引用《形而上学的逻辑基础》、比较讲演与书本结构，或使用预览、目录、教学节选和二手研究时，若无法确定材料层级，使用本卡。
+
+
+## I — 方法骨架
+
+引用本书时必须区分1976年讲演、1991年扩展修订本、不同地区版本、出版社预览、课程节选和旁证。只有实际取得并核对的文本才能支持逐字引文。
+
+## A1 — 原著/项目中的应用
+
+《形而上学的逻辑基础》是1976年William James Lectures的大幅扩展和修订版，1991年由Harvard University Press出版，包含导论、15章和索引。
+
+## A2 — 触发场景
+
+当引用《形而上学的逻辑基础》或使用其讲演材料，无法确定所据版本、章节页码或材料层级时，使用本卡。
 
 ## E — 项目级执行步骤
 1. 记录引用目标：1976年讲演、1991年美国版或1991年英国版。
