@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《路加福音》14:25–33；比较《士师记》11:29–40
 tags: [bible, luke, cost-assessment, commitment, decision-making, planning]
-related_skills: []
+related_skills: [cangjie-bible-field-reconnaissance-before-mobilization, cangjie-bible-voluntary-project-resource-mobilization, cangjie-bible-low-risk-trial-negotiation, cangjie-bible-project-continuity-under-threat]
 ---
 
 # 承诺前核算代价：先确认能否承担，再决定是否开始
