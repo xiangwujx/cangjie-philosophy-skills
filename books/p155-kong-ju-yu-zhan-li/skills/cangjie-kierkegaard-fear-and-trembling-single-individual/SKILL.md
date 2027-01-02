@@ -7,6 +7,7 @@ source_chapter: "问题一；问题二"
 provenance: author-concept
 tags: [kierkegaard, single-individual, universal, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
+---
 
 # “那个个人”：个体与普遍者的悖论关系
 
