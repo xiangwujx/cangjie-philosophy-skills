@@ -10,7 +10,7 @@
 | `cangjie-bible-textual-record-and-restoration` | 《耶利米书》36:1–32 | 记录口述、核验来源、公开传达、保管文本并在毁损后复原 | 已写入；与公共阅读、代际记忆和引注工具区分 |
 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
 | `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
-| `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
+| `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23；比较《以西结书》33:1–9 | 监测威胁、明确预警责任、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；增加预警责任和信息留痕 |
 | `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17、《哈巴谷书》1:1–4、2:1–4 | 在预测不完备时持续行动，并将长期目标清楚记录、允许延迟兑现和复核 | 已写入；补充书面愿景和等待边界 |
 | `cangjie-bible-field-reconnaissance-before-mobilization` | 《尼希米记》2:11–18 | 启动前实地勘察、修正问题定义，再提出方案并组织共同承诺 | 已写入 |
 | `cangjie-bible-voluntary-project-resource-mobilization` | 《出埃及记》35:4–36:7；比较《历代志上》29:1–9、《历代志下》31:2–19、《以斯拉记》8:24–34 | 组织自愿贡献、专业分工、资产交接、资源台账与分层分发 | 已写入；增加名册核对、责任分离和送达检查 |
@@ -148,7 +148,7 @@
 | `cangjie-bible-textual-record-and-restoration` | 《耶利米书》36:1–32 | 记录口述、核验来源、公开传达、保管文本并在毁损后复原 | 已写入；与公共阅读、代际记忆和引注工具区分 |
 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
 | `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
-| `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
+| `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23；比较《以西结书》33:1–9 | 监测威胁、明确预警责任、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；增加预警责任和信息留痕 |
 | `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17 | 承认预测限度，在风险可承受范围内持续行动，并依据反馈调整 | 已写入；与高成本承诺核算及受限条件下的低风险试行区分 |
 | `cangjie-bible-field-reconnaissance-before-mobilization` | 《尼希米记》2:11–18 | 先实地核实问题和约束，再形成共同问题定义并组织行动 | 已写入；与执行阶段的威胁应对及日常分层授权区分 |
 | `cangjie-bible-voluntary-project-resource-mobilization` | 《出埃及记》35:4–36:7 | 明确项目资源需求，组织自愿物资与技能贡献，监测供给并在足量后停止募集 | 已写入；与救济资源分配、日常分层授权及启动前现场勘察区分 |
