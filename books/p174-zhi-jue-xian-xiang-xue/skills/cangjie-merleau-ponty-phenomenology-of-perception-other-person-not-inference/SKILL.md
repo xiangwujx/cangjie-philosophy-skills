@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [merleau-ponty, other-minds, intersubjectivity, embodied-subject]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom]
+---
 # 他人不是隐藏心灵：在共同世界中相遇
 
 ## R — 原著依据
