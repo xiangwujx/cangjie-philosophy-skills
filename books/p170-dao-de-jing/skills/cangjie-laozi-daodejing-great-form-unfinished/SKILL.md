@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, completion, function, appearance]
 related_skills: [cangjie-laozi-daodejing-know-when-enough, cangjie-laozi-daodejing-learn-increase-lose]
+---
 # 大成若缺：以实际效用校正表面完整
 
 ## R — 原典依据
