@@ -5,6 +5,7 @@
 - 学术引用建议版：*Process and Reality: Corrected Edition*，ed. David Ray Griffin and Donald W. Sherburne，Free Press，1978
 - 主要中译本：李步楼译，商务印书馆，2011，ISBN 978-7-100-08314-0
 - 卡片：8项，见 [Skill 索引](SKILL-INDEX.md)
+- 结构：8/8具备RIA++六段、完整来源元数据和关联字段；23条关联引用全部解析
 - 结构：6项作者概念／方法资源＋1项项目比较工具＋1项来源控制工具
 - 重蒸馏日期：2027-01-01
 - 原15项压缩为8项；纠正actual entity与event混淆、正负摄受缺失、创造性进展线性化、永恒对象实体化等问题
