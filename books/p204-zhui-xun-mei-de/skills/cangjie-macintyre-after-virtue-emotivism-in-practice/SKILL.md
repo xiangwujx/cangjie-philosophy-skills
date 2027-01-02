@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-emotivism-in-practice
 description: |
   当需要分析情感主义既作为元伦理学理论、又作为现代社会关系诊断时使用。重点区分道德判断表达态度的理论主张，与管理者、审美享乐者、治疗师等社会角色如何体现操纵性关系；不能把它简化为“谁声音大谁有理”。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 2, “The Nature of Moral Disagreement Today and the Claims of Emotivism”; Chapter 3, “Emotivism: Social Content and Social Context”
 provenance: author_argument
 tags: [macintyre, emotivism, social-embodiment, cangjie]
