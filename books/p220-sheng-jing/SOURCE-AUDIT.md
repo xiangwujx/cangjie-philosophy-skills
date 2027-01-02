@@ -1164,3 +1164,17 @@
 - **原文核对**：SBLGNT《哥林多前书》12:12–27 https://www.sbl-site.org/wp-content/uploads/2024/12/67-SBLGNT-1Corinthians.pdf；希腊文逐节文本 https://www.thekoinebible.com/text/sblgnt/1-corinthians/12.html；Bible Gateway SBLGNT文本 https://www.biblegateway.com/passage/?search=1+Corinthians+12&version=SBLGNT。
 - **研究辅助**：Craig S. Keener, *1–2 Corinthians*, New Cambridge Bible Commentary, 对12:12–27的释义与身体隐喻讨论 https://matlana.wordpress.com/wp-content/uploads/2015/10/craig_s-_keener_1-2_corinthians_new_cambridge_bbookfi-org.pdf；关于该段与群体内族群差异、较弱成员尊荣关系的学术讨论 https://www.cambridge.org/core/books/ethnic-stereotypes-and-the-letters-of-paul/conclusion/62079BFFA1426EB3FFF23138659AEF9D。
 - **结论**：补充既有身份偏待审查卡的结构性尊荣、不可见贡献盘点和互相关怀维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《以弗所书》4:7–16成员装备、共同服事与身体成长筛查（2027-01-02）
+
+本轮核对 SBLGNT《以弗所书》4:7–16，将其补入 `cangjie-bible-delegation-and-escalation`，不新增独立Skill。
+
+- **文本结构**：4:7指出恩典按基督所赐分给各人；4:11列出使徒、先知、传福音者、牧者和教师等职分；4:12–13将装备、服事和基督身体建立联系，并指向共同体在信仰与认识上的成熟；4:14–15强调不再被各种教导摇动，并在爱中持守真理、持续成长；4:16描写整体由各部分按其作用彼此连接、共同运作而成长。
+- **方法补充**：授权不能停留在任务转交，还要培养承担者完成任务所需的知识、技能、判断和协作能力；通过示范、训练、反馈和逐步增加责任，使成员能按其作用参与共同工作，避免组织长期依赖少数负责人。
+- **与既有Skill的关系**：《出埃及记》18章和《申命记》1章聚焦负荷诊断、选任、分层处理和疑难上收；《民数记》11章及《使徒行传》6章提供共同分担和职责区分的平行叙事；《以弗所书》4:7–16补充授权之后的成员装备、实际参与和共同成长。属于同一分权与能力建设链条，不另建Skill。
+- **语法解释边界**：4:12三个目的短语（`πρὸς τὸν καταρτισμὸν… εἰς ἔργον διακονίας… εἰς οἰκοδομὴν…`）的句法关系存在不同解释。主流解释之一认为带领者装备信徒，使信徒承担服事并建立共同体；也有将几个短语视为并列目的的解释。本卡不把一种句法分析写成毫无争议的结论。4:16“各部分按其作用运作”则直接支持成员贡献共同体成长这一较稳妥判断。
+- **解释边界**：本段处于教会论和属灵职分语境，不将特定教会职分直接换算为现代管理岗位；“合一”不能被用来压制异议或要求成员无条件服从。现代应用只提炼成员装备、能力培养、实际参与和协作成长的原则。
+- **原文与研究核对**：SBLGNT《以弗所书》4:7–16 https://www.biblestudytools.com/sblg/ephesians/4.html；Bible Gateway SBLGNT文本 https://www.biblegateway.com/passage/?search=Ephesians+4&version=NET%3BSBLGNT；《以弗所书》希腊文词汇与语法辅助 https://www.misselbrook.org.uk/GNT/Ephesians.pdf。
+- **研究辅助**：关于4:12目的短语句法不同解释的讨论 https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Exegetical-Gems-from-Biblical-Greek-by-Benjamin-L.-Merkle-Merkle-Benjamin-L.-z-lib.org_.epub_.pdf；关于装备成员参与共同体服事的讨论 https://repository.sbts.edu/bitstream/handle/10392/6502/Kearney_sbts.pdp_0207A_10581.pdf?isAllowed=y&sequence=1。
+- **结论**：补充既有分层授权卡的成员装备、能力建设与共同参与维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
