@@ -4,9 +4,12 @@ description: |
   当分析数学自然科学中的连续变化、运动和生成时使用：考察无限小方法如何使连续性、变化与有限规定进入严格的数学认识；判据是“连续性问题＋数学构造＋推导关系”。不用于把日常渐变或组织变化直接等同于微积分。英文触发： the infinitesimal method and continuity.
 source_book: 赫尔曼·柯亨《纯粹认识的逻辑》
 source_chapter: "第二部分“数学判断”中“Das Infinitesimale und die Kontinuität”"
+source_edition: 1902 first edition; cross-checked against the 1914 second edition
+provenance: author-method
 tags: [cohen, infinitesimal, continuity, cangjie]
 related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
 
+---
 # 用无限小方法理解连续生成
 
 ## R — 作者的理论依据
@@ -17,7 +20,12 @@ related_skills: [cangjie-cohen-logic-of-pure-knowledge-origin-principle, cangjie
 
 以数学构造说明连续变化如何可能，并展示有限规定如何在连续关系中得到确定。
 
-## A — 触发场景
+
+## A1 — 原著中的应用
+
+柯亨在“无限小与连续性”部分讨论无限小方法如何使运动、变化和连续过程获得严格数学规定。
+
+## A2 — 触发场景
 
 讨论数学自然科学中的运动、连续性、变化或微分—积分关系，需要解释无限小方法在知识构成中的作用。
 
