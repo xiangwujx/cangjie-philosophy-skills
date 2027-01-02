@@ -34,7 +34,7 @@
 | 21 | `cangjie-bible-eager-reception-and-source-verification` | 开放接收与回到原文核验：不盲从权威，也不预先拒绝 | 《使徒行传》17:10–12 | 叙事中的开放接收与经文核验 |
 | 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36、《路得记》2:1–23、《路加福音》3:10–14 | 交易边界、劳动报酬、生计资源保障、角色化经济纠偏与安全拾遗可及性 |
 | 23 | `cangjie-bible-public-grievance-and-restitution-process` | 群体性申诉与公开补偿：从听取控诉到落实制度纠正 | 《尼希米记》5:1–19 | 历史叙事中的公共问责与恢复性补偿 |
-| 24 | `cangjie-bible-differentiated-community-care` | 差异化共同体关怀：按处境选择提醒、鼓励与扶持 | 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46 | 书信中的差异化支持与共同体耐心 |
+| 24 | `cangjie-bible-differentiated-community-care` | 差异化共同体关怀：按处境选择提醒、鼓励与扶持 | 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23 | 书信中的差异化支持与共同体耐心 |
 | 25 | `cangjie-bible-speech-governance-and-wisdom-test` | 言语治理与智慧检验：从发言责任到行为果实 | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 书信中的言语责任、言行一致与受压回应 |
 | 26 | `cangjie-bible-orderly-communal-speaking` | 共同聚会的有序表达：以共同建造约束轮次、理解与评估 | 《哥林多前书》14:26–33、39–40；参照12:4–27、13:1–13 | 书信中的聚会发言秩序与内容评估 |
 | 27 | `cangjie-bible-personal-responsibility-and-repentance` | 个人责任与行为转变检验：不继承罪责，按行为轨迹判断 | 《以西结书》18:1–32；比较《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10 | 个人行为责任、领导决策责任与第三方后果 |
