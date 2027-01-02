@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-generic-truth
 description: |
   当分析真理如何超出既有情势的可辨识知识，并通过持续程序逐步展开时使用：类性／力迫核——区分类性真理、不可辨识性、忠诚程序和集合论力迫。适用于哲学及数学基础阅读；不可把力迫法泛化成日常决策或政策裁决程序。英文触发： generic truth and forcing.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思三十一至三十四、三十六
 provenance: author_concept_with_project_application
 tags: [badiou, truth, cangjie]
