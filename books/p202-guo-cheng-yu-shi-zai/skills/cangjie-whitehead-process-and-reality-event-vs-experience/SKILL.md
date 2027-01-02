@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-event-vs-experience
 description: |
   当比较怀特海与柏格森，或讨论「事件」和「经验」时使用：概念对读核——先核对actual occasion、experience、event与durée各自的含义，再比较它们如何说明生成和时间。适用于跨作者比较和概念史研究。英文触发： compare event, occasion and experience.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II；Part III；与柏格森著作的项目级对读
 provenance: project_tool
 tags: [whitehead, bergson, comparison, cangjie]
