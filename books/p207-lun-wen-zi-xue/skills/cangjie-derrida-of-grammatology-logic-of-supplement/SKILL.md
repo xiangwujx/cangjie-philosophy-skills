@@ -4,6 +4,7 @@ description: |
   当文本把某物称为外在附加物、替代品或补救手段，却又显示原物依赖它才能成立时，使用德里达对supplément双重逻辑的分析。核心是区分“增加”与“替代”两义，并追踪原初完整性如何被补充关系动摇；不将一切辅助工具都判为原物的真正来源。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part II, Chapters II–IV, especially pp.203–234, 235–378, 379–448
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, supplement, Rousseau, origin, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-off-track-reading]
