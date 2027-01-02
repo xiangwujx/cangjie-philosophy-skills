@@ -3,7 +3,7 @@ name: cangjie-bible-differentiated-community-care
 description: |
   当共同体成员处于不同困难状态，需要决定如何支持而非一律训诫时使用：对持续扰乱共同秩序的行为作必要提醒，对灰心者给予鼓励，对软弱者提供持续支持，并对所有人保持耐心；同时避免以恶报恶。依据《帖撒罗尼迦前书》5:12–15，重点5:14。该卡是共同体牧养劝勉，不是临床诊断或专业治疗方案。
 source_book: 《圣经》
-source_chapter: 《帖撒罗尼迦前书》5:12–15
+source_chapter: 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23
 tags: [bible, paul, community-care, differentiated-support, patience, pastoral-care]
 related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-staged-community-conflict-resolution, cangjie-bible-conscience-disagreement-accommodation, cangjie-bible-cross-boundary-emergency-care]
 ---
@@ -27,6 +27,15 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 末世审判场景以六类实际行动作为区分：给饥饿者食物、给口渴者水、接纳陌生人、给赤身者衣服、照顾病者、探望监狱中的人。该段补充本卡的**需要识别维度**：共同体照护不能只处理内部纪律、灰心或软弱，也要留意基本生活资源、陌生人接纳、疾病和监禁等处境。
 
 “这些最小的弟兄”究竟主要指耶稣的门徒／宣教者，还是更广泛的贫困和脆弱者，学界存在解释争议。本卡不把其中一种解释当作定论；六类行动可作为文本呈现的照护项目，但不能直接变成现代福利资格或资源分配规则。
+
+
+### 比较文本：《希伯来书》13:1–3与《犹大书》22–23的扩展关怀
+
+《希伯来书》13:1–3要求持续保持弟兄之爱、不可忘记款待陌生人，并记念被囚者和遭受虐待者，如同自己与他们一同受苦。它补充本卡的**共同体边界之外的照护对象**：关怀不应只限于日常相处成员，还应留意陌生人、被监禁者和受虐待者。
+
+《犹大书》22–23则要求对受疑惑影响的人施以怜悯，对处于危险中的人采取拯救行动，对另一些人以谨慎方式施怜悯。该段的希腊文抄本存在重要异文，部分抄本呈现两类回应，另一些呈现三类回应；因此本卡只提炼“按对象处境差异化施以怜悯”的方向，不将具体人数和分类写成唯一原文结构。
+
+两段均属于共同体劝勉和信仰语境，不是现代社会工作或监狱探访的完整流程；现代应用须尊重受助者意愿、专业边界和安全要求。
 
 ## I — 方法论骨架
 
@@ -59,6 +68,8 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 6. **禁止报复性回应**：出现冲突时，不以羞辱、排斥或恶意报复回应；必要时使用正式、公正的问责程序。
 7. **复核支持是否有效**：观察行为是否改善、灰心者是否恢复参与、软弱者是否获得实际支持，并按变化调整方式。
 
+7. **扩展识别共同体外的脆弱者**：检查是否存在陌生人、被监禁者、受虐待者或处于信仰与生活危机中的人；按其具体处境提供安全、适当且尊重意愿的支持，必要时转介专业服务。
+
 **预期产出**：具体困难描述、主要需要判断、匹配的提醒／鼓励／扶持方案、责任与支持安排、后续复核记录。
 
 **判停条件**：若问题涉及暴力、虐待、犯罪、严重精神或身体健康风险，或存在明显权力胁迫，应优先启动安全保护和专业／正式程序，不以一般共同体劝勉代替。
@@ -89,10 +100,10 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14。
-- **原文可核范围**：希腊文数字文本；重点核对5:14四个命令动词及其对象类别，并结合5:12–13共同体关系和5:15不报复原则。
+- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14；比较《希伯来书》13:1–3、《犹大书》22–23。
+- **原文可核范围**：希腊文数字文本；重点核对帖前5:14四个命令动词及其对象类别，来13:1–3款待陌生人和记念囚犯，犹22–23的差异化怜悯及其文本异文。
 - **来源层级**：针对失序者、灰心者、软弱者分别提醒、鼓励、扶持，并对所有人保持耐心，为原文依据；情境记录、支持计划和复核流程为当代操作化。
-- **底本入口**：https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
+- **底本入口**：SBLGNT《希伯来书》13章 https://ebible.org/grcsbl/HEB13.htm；《犹大书》https://ebible.org/grcsbl/JUD01.htm；https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
 - **辅助核对**：https://www.biblegateway.com/passage/?search=1+Thessalonians+5&version=SBLGNT
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT《马太福音》25:31–46 https://www.thekoinebible.com/text/sblgnt/matthew/25.html。
