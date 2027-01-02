@@ -14,7 +14,7 @@
 - 作者归属：复合经典；由不同时期的作者、传统、抄写群体与编者共同形成。部分经卷匿名，部分传统作者归属存在学术争议。不得将“圣经”登记为单一作者著作，也不得把传统归属一律写成已证实的历史事实。
 - 本轮核验日期：2027-01-02
 - 工作分支：`rebuild/philosophy-originals`
-- 当前状态：原著范围与文本底本已建立；旧卡归属审查完成初判；已写入 34 张文本方法卡，继续核验中，未结案。
+- 当前状态：原著范围与文本底本已建立；旧卡归属审查完成初判；已写入 35 张文本方法卡，继续核验中，未结案。
 
 ## 一、书目身份与范围
 
@@ -948,3 +948,15 @@
 **本轮判断：** 两处文本均有解释价值，但没有发现足以支持新增独立方法卡或修改现有卡核心步骤的证据。筛查到此为止，不扩大为智慧文学或王权叙事的穷尽检索。
 
 **核验来源：** WLC《传道书》8章：https://www.bible.com/en-GB/bible/3585/ECC.8.WLC；NET《传道书》8:16–17：https://classic.net.bible.org/passage.php?passage=Ecc+8%3A16-17&theme=wiki；《列王纪上》3:16–28的司法智慧研究辅助：https://www.cambridge.org/core/books/abs/cambridge-companion-to-biblical-wisdom-literature/wisdom/E6EF27CE987CFFFB9C0CB7E71C43182C。
+
+
+### 《尼希米记》2:11–18启动前现场勘察与共同动员方法卡（2027-01-02）
+
+本轮核对 WLC《尼希米记》2:11–18，新增 `cangjie-bible-field-reconnaissance-before-mobilization`。
+
+- **文本结构**：2:11–12记抵达耶路撒冷后暂作准备，并由少数人陪同夜间出行；2:13–15沿城门和城墙实地查看损毁情况，途中因现场条件受阻而调整路线；2:16说明在勘察前尚未向相关群体公开计划；2:17向众人指出共同处境并提出重建；2:18说明获得的支持和王的回应，众人决定开始行动。
+- **提炼方法**：任务启动前，先通过直接勘察核实问题与实际约束；据此形成可共享的问题描述，再向相关人员说明行动建议、依据和支持条件，争取真实的共同承诺。
+- **与既有卡的区分**：不同于《尼希米记》4:7–23处理执行阶段的威胁监测、职责调整、警报和任务连续性；本卡处理启动前的信息不足、现场诊断和行动动员。也不同于《出埃及记》18章的日常分层授权。
+- **解释边界**：夜间勘察、少数人陪同和暂不公开计划是特定叙事情境，不提升为普遍保密原则；现代操作须考虑合法性、透明度、隐私和安全。现场记录、事实与推测分层、资源状态表和启动决议为现代操作化，非原文明确程序。
+- **原文与研究核对**：WLC《尼希米记》2章 https://ebible.org/hebwlc/NEH02.htm；NET Bible《尼希米记》2章 https://classic.net.bible.org/bible.php?book=Neh&chapter=2&mode=print&theme=false；Cambridge Bible for Schools and Colleges, Nehemiah 2:11–20 https://biblehub.com/commentaries/cambridge/nehemiah/2.htm；Moody Bible Commentary, Nehemiah 2 https://www.raptureofchurch.com/MoodyBibleCommentary/OldTestament/Nehemiah.htm。
+- **结论**：新增1张文本方法卡；P220现为35张文本方法卡、4张项目级研究工具。
