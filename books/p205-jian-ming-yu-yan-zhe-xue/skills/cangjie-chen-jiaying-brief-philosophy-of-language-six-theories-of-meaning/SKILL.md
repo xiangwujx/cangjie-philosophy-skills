@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-six-theories-of-meaning
 description: |
   当需要比较不同意义理论如何解释词语、句子和语言理解时使用。把六类理论作为历史与概念地图，辨认各自解释对象、核心假设和困难；不能把它们说成同样正确，也不要求每个问题都强行选定唯一理论。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第3章§§1–7
 provenance: author_conceptual_map
 tags: [chenjiaying, theories-of-meaning, philosophy-of-language, cangjie]
