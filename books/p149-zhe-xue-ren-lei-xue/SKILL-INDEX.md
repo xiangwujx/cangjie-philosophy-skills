@@ -10,7 +10,7 @@
 
 | # | Skill | 方法单元 |
 |---:|---|---|
-| 1 | cangjie-landmann-philosophical-anthropology-three-uses | 区分哲学人类学的三种用法 |
+| 1 | cangjie-landmann-philosophical-anthropology-three-uses-of-anthropology | 区分哲学人类学的三种用法 |
 | 2 | cangjie-landmann-philosophical-anthropology-philosophy-as-premise | 从各门科学关于人的前提出发追问哲学人类学 |
 | 3 | cangjie-landmann-philosophical-anthropology-four-types | 以四种主要人类自我解释组织分析 |
 | 4 | cangjie-landmann-philosophical-anthropology-critique-from-within | 先重建最强论证，再作内在批判 |
