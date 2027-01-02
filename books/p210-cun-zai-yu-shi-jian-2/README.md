@@ -7,4 +7,6 @@
 - 蒸馏日期：2026-12-23
 
 
-- 状态：2027-01-02恢复审计，保持in_progress；原始解析稿Y.md尚未找到，23张卡均缺source_edition/provenance，且存在概念归属和过度操作化问题。详见 [原典与Skill初步审计](SOURCE-AUDIT.md) 与 [原著获取记录](SOURCE-ACCESS.md)。
+- 状态：2027-01-02恢复审计，保持in_progress；原始解析稿Y.md尚未找到，21张卡缺source_edition/provenance，2张项目级工具已补齐，且存在概念归属和过度操作化问题。详见 [原典与Skill初步审计](SOURCE-AUDIT.md) 与 [原著获取记录](SOURCE-ACCESS.md)。
+
+- 2027-01-02定点修订：第21项“未完成著作”与第23项“中译本源流”已纠正为项目级来源控制工具，补齐版次和provenance；其余21项仍待原典核验及来源分类。
