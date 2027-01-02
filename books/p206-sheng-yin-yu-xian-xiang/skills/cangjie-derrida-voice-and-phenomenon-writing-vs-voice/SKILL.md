@@ -4,6 +4,8 @@ description: |
   当一个「记录」被当成对真实过程的附属补充，因而可写可不写时使用：替补核——指出记录本身参与了事情的形成；判据是「一处记录改变做法的实例＋一条先后次序的倒转说明」。适用于台账、会议纪要、考核留痕、口述史。不适用于须依档案规范归档的事项（按档案规范）。英文触发： writing is not a supplement.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·书写与痕迹（跨书参照）
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_cross_book_interpretation
 tags: [derrida, critique, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-phonocentrism, cangjie-derrida-voice-and-phenomenon-three-books-division, cangjie-derrida-voice-and-phenomenon-iterability]
 ---
