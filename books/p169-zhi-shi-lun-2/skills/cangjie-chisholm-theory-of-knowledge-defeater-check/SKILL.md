@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 49–60"
 provenance: project-tool
 tags: [chisholm, defeat, defeasibility, total-evidence, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-gettier-gap, cangjie-chisholm-theory-of-knowledge-levels-of-evidence]
+---
 # 检查总证据是否击败初步支持倾向
 
 ## R — 原著依据
