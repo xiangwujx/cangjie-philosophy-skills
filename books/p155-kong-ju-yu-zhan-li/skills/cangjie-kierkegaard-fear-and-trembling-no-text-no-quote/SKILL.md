@@ -7,6 +7,7 @@ source_chapter: "项目级工具；不对应作者原著方法"
 provenance: project-tool
 tags: [kierkegaard-project, citation, source-check, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-pseudonym-distance, cangjie-kierkegaard-fear-and-trembling-story-vs-argument, cangjie-kierkegaard-fear-and-trembling-abraham-story]
+---
 
 # 未核原文，不制作直接引文
 
