@@ -5,7 +5,7 @@ description: |
 source_book: Augustine, Confessiones / 《忏悔录》
 source_chapter: 版本与引注
 tags: [augustine, citation, anchor, cangjie]
-related_skills: [cangjie-time-theory, cangjie-beauty-ladder, cangjie-conversion-narrative]
+related_skills: [cangjie-time-theory, cangjie-genre-variant, cangjie-conversion-narrative]
 ---
 
 # 引注：Confessiones＋卷/章/节＋译本版本
