@@ -42,7 +42,7 @@
 | 34 | 乔治·赫伯特·米德《十九世纪的思想运动》 | 8 张 | `books/p012-shi-jiu-shi-ji-de-si/` |
 | 35 | 九鬼周造《「粹」的构造》 | 11 张 | `books/p013-cui-de-gou-zao/` |
 | 36 | 九鬼周造《九鬼周造著作精粹》 | 10 张 | `books/p014-jiu-gui-zhou-zao-zhu-zuo/` |
-| 37 | 井上哲次郎《日本古学派之哲学》 | 10 张 | `books/p015-ri-ben-gu-xue-pai-zhi/` |
+| 37 | 井上哲次郎《日本古学派之哲学》 | 10 张原有卡＋2 张待核候选（原著审计进行中） | `books/p015-ri-ben-gu-xue-pai-zhi/` |
 | 38 | 井上哲次郎《日本朱子学派之哲学》 | 11 张 | `books/p016-ri-ben-zhu-zi-xue-pai/` |
 | 39 | 井上哲次郎《日本阳明学派之哲学》 | 11 张 | `books/p017-ri-ben-yang-ming-xue-pai/` |
 | 40 | 亚历克修斯·迈农《价值论奠基》 | 12 张 | `books/p018-jia-zhi-lun-dian-ji/` |
