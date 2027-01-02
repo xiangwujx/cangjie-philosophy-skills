@@ -9,6 +9,8 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [nishi-amane, physics, psychology, knowledge-integration]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+---
+
 # 物理与心理：区分之后再相互参照
 
 ## R — 原著依据
@@ -16,6 +18,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, can
 
 ## I — 方法骨架
 区分不同知识对象和研究路径，避免概念混用；同时检查它们能否在更高层次相互参照。区分不是隔绝，综合也不是混同。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 原著中的应用
+
+西周在"Volume II, concluding discussion of philosophy; quoted in Harimoto 2019, pp. 135–137"中围绕展开讨论；本卡将原著论点与现代执行步骤分开呈现。
 
 ## E — 项目级执行步骤
 1. 明确研究对象属于自然事实、身体事实、心理活动还是规范问题。
