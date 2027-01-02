@@ -10,7 +10,7 @@ related_skills: [cangjie-presocratic-fragment-testimony-dk, cangjie-presocratic-
 ---
 # 固定Diels与Diels-Kranz版次
 
-## 来源依据
+## R — 项目工具依据
 《前苏格拉底残篇》1903年初版由Hermann Diels编纂；1922年第四版仍由Diels修订；1934年第五版由Walther Kranz编辑增补；1951–52年第六版基本是第五版的影印重印并附Kranz补遗。不同版次的卷次、页码和编号不能混用。
 
 
