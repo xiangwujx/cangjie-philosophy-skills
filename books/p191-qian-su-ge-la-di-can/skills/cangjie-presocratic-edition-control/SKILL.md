@@ -6,13 +6,27 @@ source_chapter: Edition history and citation control
 source_edition: 1903 first edition; 1922 fourth edition; 1934 fifth edition; 1951–52 sixth edition
 provenance: project-tool
 tags: [presocratic, edition, textual-criticism, citation]
+related_skills: [cangjie-presocratic-fragment-testimony-dk, cangjie-presocratic-reception-control, cangjie-presocratic-reconstruction-inference]
 ---
 # 固定Diels与Diels-Kranz版次
 
 ## 来源依据
 《前苏格拉底残篇》1903年初版由Hermann Diels编纂；1922年第四版仍由Diels修订；1934年第五版由Walther Kranz编辑增补；1951–52年第六版基本是第五版的影印重印并附Kranz补遗。不同版次的卷次、页码和编号不能混用。
 
-## 执行步骤
+
+## I — 方法骨架
+
+DK编号必须与具体版次、编辑者、卷页和文本来源绑定。不同版本的编号、补遗和页码不能相互替代。
+
+## A1 — 原著/项目中的应用
+
+Diels于1903年编纂初版，1922年第四版仍由Diels修订；1934年第五版由Kranz编辑增补，1951–52年第六版基本为第五版影印重印并附补遗。
+
+## A2 — 触发场景
+
+当引用DK编号、比较不同前苏格拉底版本或引用数字转录时，使用本卡固定版次和来源层级。
+
+## E — 执行步骤
 1. 记录所用版次、出版年、卷次和编辑者。
 2. 区分Diels单独编辑的早期版与Diels-Kranz版。
 3. 先按DK编号定位，再记录该版的卷页。
@@ -22,7 +36,7 @@ tags: [presocratic, edition, textual-criticism, citation]
 
 **产出**：版本记录、DK编号、卷页锚点、文本异文和译文来源。
 
-## 边界
+## B — 边界
 - 1934年第五版不是1903年初版的简单重印。
 - 第六版不能误称为一部完全独立的新校勘版。
 - 现代网页转录不是印刷原版的影印本。
