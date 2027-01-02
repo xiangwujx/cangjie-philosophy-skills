@@ -6,33 +6,19 @@ source_chapter: Cross-source diagnostic
 provenance: project-tool
 tags: [prediction, reflexivity, causal-analysis, diagnosis]
 related_skills: [cangjie-prediction-merton-self-fulfilling, cangjie-prediction-popper-oedipus-effect, cangjie-prediction-simon-publication-adjustment]
-related_skills: [cangjie-prediction-merton-self-fulfilling, cangjie-prediction-popper-oedipus-effect, cangjie-prediction-simon-publication-adjustment]
 ---
 # 诊断预测偏差：模型错误还是行为反馈
 
-## I — 方法骨架
+## R — 项目依据
+Merton、Popper和Simon分别讨论自我实现预言、俄狄浦斯效应及公开预测对行为的影响。本卡综合这些研究形成项目级诊断工具，不能归为任一作者的原文方法。
 
-诊断预测偏差时，必须区分模型或数据错误与预测被知晓后产生的行为反馈；两者可能同时存在。
-
-诊断预测偏差时，必须区分模型或数据错误与预测被知晓后产生的行为反馈；两者可能同时存在。
+## I — 工具逻辑
 预测未命中至少有两类不同原因：模型或数据错误；预测被知晓后改变了行为和结果。若不区分，就会把行为反馈误记成模型误差，或把普通预测错误包装成反身性。
 
-
-## A1 — 原著/项目中的应用
-
-本卡综合Merton、Popper和Simon关于自我实现、俄狄浦斯效应及预测发布反馈的论述，形成项目级诊断工具。
-
-## A2 — 触发场景
-
-当预测公布后未按预期发生时，使用本卡。
-
-
 ## A1 — 项目中的应用
-
-本卡综合Merton、Popper和Simon关于自我实现、俄狄浦斯效应及预测发布反馈的论述，形成项目级诊断工具。
+本卡把跨文献关于预测反身性的论述转为诊断程序，要求同时检查预测质量、信息传播和行动者反馈。
 
 ## A2 — 触发场景
-
 当预测公布后未按预期发生时，使用本卡。
 
 ## E — 执行步骤
@@ -53,5 +39,5 @@ related_skills: [cangjie-prediction-merton-self-fulfilling, cangjie-prediction-p
 
 ## Sources
 - Merton (1948), https://www.jstor.org/stable/4609267
-- Popper (1957), *The Poverty of Historicism*, ch. 4
+- Popper (1957), *The Poverty of Historicism*.
 - Simon (1954), https://academic.oup.com/poq/article/18/3/245/1907955
