@@ -6,7 +6,7 @@
 ## 一、现有项目资产
 - 现有Skill：23项。
 - 已逐项检查23张卡的文件结构：23/23具备frontmatter、RIA++六段（R/I/A1/A2/E/B）、related_skills字段及审计信息段。
-- 23/23均缺少统一的source_edition与provenance字段。
+- 初始检查时23/23均缺少统一的source_edition与provenance字段；第21项和第23项后续已补齐，目前21/23仍缺少。
 - 本轮尚未对全部related_skills目标作解析验证；不得将“字段存在”写成“关联全部解析”。
 - 当前README与索引没有作者理论资源／项目级工具的明确分类，也没有独立SOURCE-ACCESS或SOURCE-AUDIT文件。
 - 23张卡均把R段称为“原文／原著方法论资源”，但其中若干卡的步骤明显属于解析者或项目的现代操作化，不能直接算作海德格尔的方法。
