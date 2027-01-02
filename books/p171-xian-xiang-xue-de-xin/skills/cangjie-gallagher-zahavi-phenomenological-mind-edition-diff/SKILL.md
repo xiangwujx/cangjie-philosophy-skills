@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: project-level-tool
 tags: [phenomenology, edition-control, citation]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-no-quote-without-page-phen, cangjie-gallagher-zahavi-phenomenological-mind-case-as-evidence, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 版本不同，章节顺序与内容会变化
 
 ## R — 原著依据
