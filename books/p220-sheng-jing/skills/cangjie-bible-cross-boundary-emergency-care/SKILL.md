@@ -3,7 +3,7 @@ name: cangjie-bible-cross-boundary-emergency-care
 description: |
   当遇到身份、群体或关系边界之外的人处于明显急迫困境，需要把同情转化为持续、可落实的帮助时使用：先确保安全并接近当事人，提供能力范围内的即时帮助，安排其转入合适照护，承担必要的后续成本并确认照护不中断。依据《路加福音》10:30–37；不把比喻当作医疗急救手册或要求个人在不安全条件下冒险。
 source_book: 《圣经》
-source_chapter: 《路加福音》10:30–37
+source_chapter: 《路加福音》10:30–37；比较《申命记》23:15–16
 tags: [bible, luke, emergency-care, cross-boundary-help, practical-compassion, follow-up]
 related_skills: [cangjie-bible-parable-question-reversal, cangjie-bible-differentiated-community-care, cangjie-bible-equitable-mutual-aid-allocation]
 ---
@@ -20,6 +20,18 @@ related_skills: [cangjie-bible-parable-question-reversal, cangjie-bible-differen
 - **10:36–37**：耶稣将问题从“谁是我的邻舍”转为“谁成为受伤者的邻舍”，并要求听者照样行动。
 
 本卡提炼的是叙事中从即时接近到后续照护的行动链；身份边界的反转仍由相邻的“比喻中的问题反转”卡处理。
+
+
+### 比较文本：《申命记》23:15–16对逃亡者的庇护与不遣返
+
+本段禁止把逃到共同体中的奴仆交还给主人，允许其在所选择的城镇居住，并禁止压迫他。它把保护责任从一次性接纳推进为不强制遣返、允许当事人选择居住地点和禁止继续压迫。
+
+该段补充本卡的**庇护与不遣返边界**：
+- 当求助者正在逃离控制、暴力或严重压迫时，不能仅因原控制者提出要求，就自动将其交回。
+- 先确保求助者有安全停留地点和可选择的后续安排，避免把临时收留变成新的控制关系。
+- 对庇护对象持续提供基本生活保障，并禁止因其脆弱身份而剥削、胁迫或羞辱。
+
+**解释与历史边界**：希伯来文 עֶבֶד 的具体指涉存在讨论，许多研究者认为该法主要涉及逃入以色列的外邦奴仆或外国逃亡者，也有研究提出其他解释；不能把适用对象写成完全没有争议。该法限制了遣返和压迫，但并未废除古代奴隶制度。现代应用只提炼保护逃离压迫者的安全、选择和不遣返原则，必须结合现行难民法、反人口贩运和人身保护规范；不能以古代文本替代现代法律认定。
 
 ## I — 方法论骨架
 
@@ -64,9 +76,9 @@ related_skills: [cangjie-bible-parable-question-reversal, cangjie-bible-differen
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《路加福音》10:30–37，重点10:33–35。
+- **原文锚点**：SBLGNT，《路加福音》10:30–37，重点10:33–35；比较WLC《申命记》23:15–16。
 - **原文可核范围**：10:33接近和怜悯；10:34伤口处理、运输、客店和持续照料；10:35支付费用并承诺补足；10:36–37行动命令。
 - **来源层级**：即时帮助、转运、照料、付款和后续承诺来自叙事；现场安全、同意、专业转介和回访为现代操作化。
-- **底本入口**：SBLGNT https://ebible.org/grcsbl/LUK10.htm；NET Bible https://classic.net.bible.org/passage.php?mode=print&passage=Luk+10%3A32-37。
+- **底本入口**：WLC《申命记》23章 https://ebible.org/hebwlc/DEU23.htm；SBLGNT https://ebible.org/grcsbl/LUK10.htm；NET Bible https://classic.net.bible.org/passage.php?mode=print&passage=Luk+10%3A32-37。
 - **研究辅助**：Olivia Remie Constable, *Housing the Stranger in the Mediterranean World*, ch. 1 https://www.cambridge.org/core/books/abs/housing-the-stranger-in-the-mediterranean-world/accepting-all-comers-a-crosscultural-institution-in-late-antiquity/A7E5F187F079D27E77A24809EEC707BD；Trevor J. Burke关于撒玛利亚人实际行动的研究 https://www.tyndalebulletin.org/article/29357.pdf。
 - **蒸馏日期**：2027-01-02
