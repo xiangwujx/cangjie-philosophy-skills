@@ -7,6 +7,7 @@ source_chapter: "题名页；序言；《亚伯拉罕颂》；跋"
 provenance: author-structure
 tags: [kierkegaard, pseudonymity, authorship, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-story-vs-argument, cangjie-kierkegaard-fear-and-trembling-abraham-story]
+---
 
 # Johannes de silentio：假名叙述者的理解边界
 
