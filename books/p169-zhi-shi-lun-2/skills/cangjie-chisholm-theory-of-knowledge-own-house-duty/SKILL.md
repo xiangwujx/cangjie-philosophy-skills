@@ -8,6 +8,7 @@ source_edition: "Project tool based on Chisholm's epistemology, especially 1977/
 provenance: project-tool
 tags: [chisholm, self-audit, evidence, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-internalism-requirement, cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-principle-counterexample]
+---
 # 先审查自己实际拥有的证据
 
 ## R — 项目级依据
