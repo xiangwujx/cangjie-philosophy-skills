@@ -4,6 +4,8 @@ description: |
   当「我心里明白」被当成意义的最终保证，因而拒绝外部检验时使用：独白核——查那种自我理解是否已经依赖了公共语言；判据是「一处独白式断言＋一条公共性证据」。适用于自我评价、内心确信、创作意图、审稿。不适用于须依外部事实核验的事项（按事实核验）。英文触发： the self-presence of soliloquy.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 二·独白问题
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_argument_interpretation
 tags: [derrida, language, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-iterability, cangjie-derrida-voice-and-phenomenon-phonocentrism]
 ---
