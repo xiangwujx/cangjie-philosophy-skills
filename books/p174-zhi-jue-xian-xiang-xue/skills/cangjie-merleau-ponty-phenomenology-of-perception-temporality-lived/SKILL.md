@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, temporality, lived-time, horizon]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-situated-freedom, cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see]
+---
 # 生活时间：现在总带着过去与未来的视域
 
 ## R — 原著依据
