@@ -9,9 +9,9 @@
 - 项目级工具：复合文体与接受效应审计；卷章节/版本引注。
 - 当前材料边界：已核验拉丁原文公开文本、英文译本及周士良中译本书目；未取得项目源稿全文。
 
-| # | Skill | 名称 | 何时用 |
-|---|---|---|---|
-| 1 | `cangjie-conversion-narrative` | 忏悔文体：祈祷、认罪、赞美与自我诠释 | 分析全书文体、叙事功能与十三卷结构。 |
-| 2 | `cangjie-time-theory` | 时间理论：三重当下与心灵延展 | 分析卷十一的时间经验与测量。 |
-| 3 | [复合文体与美学效应](skills/cangjie-genre-variant/SKILL.md) | 区分原著体裁、美学段落与后世接受史 | 对读卷四、卷七、卷十，并审计后世影响证据。 |
-| 4 | `cangjie-anchor-confessions` | 引注：Confessiones＋卷/章/节＋译本版本 | 规范版本、段落定位和引文。 |
+| # | Skill | 类型 | 名称 | 何时用 |
+|---|---|---|---|---|
+| 1 | `cangjie-conversion-narrative` | 作者文本方法/思想资源 | 忏悔文体：祈祷、认罪、赞美与自我诠释 | 分析全书文体、叙事功能与十三卷结构。 |
+| 2 | `cangjie-time-theory` | 作者理论资源 | 时间理论：三重当下与心灵延展 | 分析卷十一的时间经验与测量。 |
+| 3 | [复合文体与美学效应](skills/cangjie-genre-variant/SKILL.md) | 项目级工具 | 区分原著体裁、美学段落与后世接受史 | 对读卷四、卷七、卷十，并审计后世影响证据。 |
+| 4 | [版本与卷章节引注](skills/cangjie-anchor-confessions/SKILL.md) | 项目级工具 | 引注：Confessiones＋卷/章/节＋译本版本 | 规范版本、段落定位和引文。 |
