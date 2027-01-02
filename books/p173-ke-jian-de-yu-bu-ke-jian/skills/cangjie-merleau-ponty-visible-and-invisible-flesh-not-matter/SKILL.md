@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, flesh, chair, ontology, embodiment]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-intertwining, cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-no-body-algorithm-limit]
+---
 # 肉身：超出物质与精神二分的存在要素
 
 ## R — 原著依据
