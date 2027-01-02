@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-event-not-in-situation
 description: |
   当分析一个既有情势无法依据自身知识充分判定、却可能改变情势结构的事件时使用：事件／场所核——识别事件性场所、事件的补充性及其事后介入。适用于哲学阅读、历史断裂和政治事件分析；不适用于把普通意外或事后包装成「事件」。英文触发： evental site and event.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思十六至十八
 provenance: author_concept_with_project_application
 tags: [badiou, event, cangjie]
