@@ -3,7 +3,7 @@ name: cangjie-bible-covenant-memory-transmission
 description: |
   当一个共同体需要把核心规范传给下一代或新成员时使用：把规范放进共同体的历史记忆，再嵌入日常对话、重复实践与可见提醒；遇到提问时用可复述的历史叙事解释规范来源。依据《申命记》6:4–9、6:20–25、26:5–11，并比较《出埃及记》12:24–27、《约书亚记》24:1–28；不适用于把特定宗教盟约直接强加给不同信仰或无信仰者的场景。
 source_book: 《圣经》
-source_chapter: 《申命记》6:4–9、6:20–25；26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；比较《提摩太后书》2:1–2、《提多书》2:1–10
+source_chapter: 《申命记》6:4–9、6:20–25；26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；《以斯帖记》9:20–32；比较《提摩太后书》2:1–2、《提多书》2:1–10
 tags: [bible, exodus, joshua, deuteronomy, covenant, memory, intergenerational-transmission]
 related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-textual-record-and-restoration, cangjie-bible-eager-reception-and-source-verification]
 ---
@@ -45,6 +45,13 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 - 教导阶段：向他人说明依据、示范做法并回应问题。
 
 该次序与《提摩太后书》2:1–2的可信传递者和《提多书》2章的生活示范互补，但《以斯拉记》7:10是特定律法传统中的人物描述，不是所有学科课程都必须采用的统一教学法。
+
+
+### 比较文本：《以斯帖记》9:20–32的书面纪念与周期性记忆
+
+《以斯帖记》9章记载末底改将相关事件写成书信，送达各省犹太人，要求他们按日期记念；以斯帖和末底改随后再次发出有关普珥节的书信，使纪念安排得到确认。该段把危机经历转化为跨地区传递的书面记录和周期性共同纪念。
+
+它补充本卡的**事件记录—共同传递—周期性纪念**结构：重大共同体经历若要进入代际记忆，需要留下可传递的记录，明确纪念时间和实践方式，并解释纪念所指向的历史事件。该文本属于犹太共同体普珥节传统，现代应用只借鉴书面记录和周期性回顾的结构，不要求不同群体采用同一节期或宗教仪式。
 
 希伯来文底本：WLC。《申命记》内部的“记念—教导—实践”结构是本卡依据；不把它说成所有文化或教育场景都必须照搬的普遍制度。
 
@@ -88,6 +95,7 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 5. 《出埃及记》12:24–27：以重复礼仪、子孙提问和历史解释连接实践与共同记忆。
 6. 《约书亚记》24:1–28：在共同体聚集时重述历史、明确承诺、形成书面记录并设置可见见证。
 7. 《以斯拉记》7:10：先学习、再实践、后教导，使传递者的行为与所教内容相互印证。
+8. 《以斯帖记》9:20–32：将共同体经历写成可传递记录，并以周期性纪念维持跨地区共同记忆。
 
 ## A2 — 触发场景
 
@@ -108,6 +116,7 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 9. **解释重复实践的意义**：若通过节期、仪式或固定活动承载共同记忆，应预设参与者会提问，并用可核验的历史叙事解释实践的来由；不得让重复活动取代理解。
 10. **在重要节点留下可追溯记录**：若共同体需要公开重申自愿承诺，应同时记录其历史依据、承诺内容、参与范围和后续复核方式；可设置纪念物或档案作为提醒，但不得以象征物代替持续实践。
 11. **要求传递者先学习并实践**：教导者先理解内容及边界，再在自身行动中落实，最后向他人解释和示范；定期检查所教内容是否被准确理解、是否在实践中产生偏差。
+12. **将重要共同经历形成周期性记忆**：以书面记录保存事件、责任和共同体回应，明确纪念的时间、参与者和解释方式；周期性回顾时允许核对记录和讨论其意义，避免纪念活动脱离事实。
 
 **预期产出**：核心规范、共同记忆、解释叙事、日常实践、提醒机制、问答记录和一致性检查。
 
@@ -124,12 +133,13 @@ related_skills: [cangjie-bible-public-reading-and-comprehension, cangjie-bible-t
 - 《出埃及记》12章的逾越节礼仪属于特定以色列宗教记忆传统；现代应用只提炼“重复实践须配合意义解释”的传承结构，不要求不同群体采用该仪式。
 - 《约书亚记》24章的盟约更新属于古代以色列共同体的宗教承诺场景；现代应用只借鉴历史说明、公开承诺和记录的有限结构，不得以集体仪式强迫个人作出宗教或政治表态。
 - 《以斯拉记》7:10处于祭司和文士研习、遵行及教导律法的宗教背景；现代应用只提炼学习—实践—教导的顺序，不将其误称为完整的现代课程设计或普遍教学理论。
+- 《以斯帖记》9:20–32属于犹太共同体普珥节传统；现代应用只借鉴书面记忆和周期性回顾结构，不把特定宗教节期移植为其他群体的强制仪式。
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；比较 SBLGNT《提摩太后书》2:1–2、《提多书》2:1–10。
+- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11；《出埃及记》12:24–27；《约书亚记》24:1–28；《以斯拉记》7:10；《以斯帖记》9:20–32；比较 SBLGNT《提摩太后书》2:1–2、《提多书》2:1–10。
 - **来源层级**：经文中的盟约记忆与代际教导结构，以及《提多书》所述榜样示范和分层教导为文本依据；步骤表为本项目的当代操作化。
-- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm ；https://ebible.org/hebwlc/EXO12.htm ；https://ebible.org/hebwlc/JOS24.htm ；https://www.bible.com/bible/3585/EZR.7.WLC
+- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm ；https://ebible.org/hebwlc/EXO12.htm ；https://ebible.org/hebwlc/JOS24.htm ；https://www.bible.com/bible/3585/EZR.7.WLC ；WLC《以斯帖记》9章 https://www.biblegateway.com/passage/?search=Esther+9&version=WLC
 - **比较文本**：SBLGNT《提摩太后书》2:1–2 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A1-2&version=SBLGNT；NET Bible词汇与语法注释 https://classic.net.bible.org/verse.php?book=2ti&chapter=2&verse=2；UBS Helps for Translators https://tips.translation.bible/tip_verse/2tim-22/；Cambridge Greek Testament Commentary https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/2/2
 - **比较文本**：SBLGNT《提多书》2:1–10 https://thekoinebible.com/text/sblgnt/titus/02.html；NET Bible《提多书》2:1–10及注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/tit.pdf；希腊文与翻译对照 https://www.biblegateway.com/passage/?search=Titus+2&version=SBLGNT%3BNIV。
 - **蒸馏日期**：2027-01-02
