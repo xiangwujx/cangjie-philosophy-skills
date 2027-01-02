@@ -4,6 +4,7 @@ description: |
   当知识、科学和技术以解放人类为名，却同时扩大对自然、社会和主体自身的支配时，使用《启蒙辩证法》的核心论证分析其内在反转。必须同时把握“神话已经是启蒙”与“启蒙倒退为神话”两条命题；不能把本书误读为反对一切启蒙或进步。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Vorrede, pp.1–8; Begriff der Aufklärung, pp.9–49
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: author_argument
 tags: [horkheimer, adorno, enlightenment, domination, myth, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-instrumental-reason, cangjie-horkheimer-adorno-dialectic-of-enlightenment-odysseus-self-binding, cangjie-horkheimer-adorno-dialectic-of-enlightenment-fragments-not-system]
