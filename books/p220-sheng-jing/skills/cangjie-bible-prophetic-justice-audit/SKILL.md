@@ -3,7 +3,7 @@ name: cangjie-bible-prophetic-justice-audit
 description: |
   当某种宗教、道德或公共身份宣称与现实行为可能不一致时使用：先识别礼仪／身份主张，再检查司法公正、弱者处境与权力行为，最后提出可观察的纠正要求。源自《阿摩司书》5:21–24、《以赛亚书》1:10–17、《弥迦书》6:6–8 的先知性论证结构；不适用于把所有宗教仪式一概判为虚伪的场景。
 source_book: 《圣经》
-source_chapter: 《阿摩司书》5:21–24；《以赛亚书》1:10–17；《弥迦书》6:6–8；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
+source_chapter: 《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；《何西阿书》4:1–6、6:4–6；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
 tags: [bible, prophets, justice, ethics, public-practice]
 related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, cangjie-bible-status-bias-audit, cangjie-bible-periodic-debt-release-and-land-restoration, cangjie-bible-public-grievance-and-restitution-process]
 ---
@@ -21,6 +21,13 @@ related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, ca
 原文底本：Westminster Leningrad Codex（WLC）希伯来文数字文本；中文核对可使用 1919 年《和合本》。本卡概括的是具体段落的修辞与规范结构，不是逐字引文，也不声称这些书卷只有单一作者。
 
 
+
+
+### 比较文本：《何西阿书》4:1–6、6:4–6的盟约忠诚与礼仪实践
+
+《何西阿书》4:1–2以“没有诚信、没有慈爱、没有认识神”概括土地上的盟约危机，并列举发誓、欺骗、杀害、偷盗和奸淫；4:4–6进一步批评祭司拒绝知识、忘记律法所造成的共同体后果。6:4指出以法莲和犹大的忠诚如早晨云雾、转瞬消散；6:6强调上主所要的是慈爱／忠诚和对神的认识，而非仅增加祭物。
+
+该段为本卡补充一项辨析：**宗教仪式是否与持续的盟约忠诚、真实知识和社会行为一致**。这里的“慈爱”带有盟约忠诚含义，不能缩减为一般好感；也不能把经文理解成所有祭祀或宗教仪式本身都没有价值。审查重点是仪式是否被用来遮蔽欺骗、暴力和对规范的遗忘。
 
 ### 比较文本：《雅各书》5:1–6的劳动报酬与财富权力批判
 
