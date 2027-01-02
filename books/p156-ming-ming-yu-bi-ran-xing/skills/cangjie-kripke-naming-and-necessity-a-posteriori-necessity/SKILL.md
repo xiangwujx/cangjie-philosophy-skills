@@ -7,6 +7,7 @@ source_chapter: "讲演一；讲演三"
 provenance: author-concept
 tags: [kripke, necessity, epistemology, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-contingent-a-priori, cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-rigid-designator]
+---
 
 # 必然性与先验性：两条不同的轴
 
