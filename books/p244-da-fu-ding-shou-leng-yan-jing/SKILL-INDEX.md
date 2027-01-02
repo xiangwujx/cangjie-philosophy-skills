@@ -1,14 +1,22 @@
-# 般剌蜜帝译《大佛顶首楞严经》 · Skill 索引
+# 《大佛顶如来密因修证了义诸菩萨万行首楞严经》 · Skill 索引
 
-- 源稿：`般剌蜜帝《大佛顶首楞严经》SY.md`
-- 卡片数：7
+- 经号：T19 No.945，十卷
+- 传本题署：般剌蜜帝译；唐代早期目录与现代研究对译者、译场和文本形成史有不同解释
+- 卡片数：4
+- 类型：SY（思想原典）；含修证方法、戒行要求和禅定境相警戒，但不等于单一实修手册
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-translation-bureau` | 译场署名四级：译主、译语、笔授、证译 | 一部经的汉文，是四个人分工的产物。 |
-| 2 | `cangjie-authenticity-dispute` | 真伪争议单列，不预设结论 | 它是真经还是中土所造，先挂起来。 |
-| 3 | `cangjie-tathagatagarbha-doctrine` | 如来藏义理：主线不散 | 全书一条线：众生本具如来藏。 |
-| 4 | `cangjie-practice-sequence` | 修证次第：层层递进不可跳跃 | 先破妄，再显真，次第是有理由的。 |
-| 5 | `cangjie-juan-anchor-shurangama` | 锚点：卷次（十卷） | 十卷的经，报卷。 |
-| 6 | `cangjie-no-paper-claim` | 未获纸本：不声称通读 | 没有纸本，就别写“通读全经”。 |
-| 7 | `cangjie-anchor-shurangama` | 锚点：T19 No.945＋译场＋卷次 | 册号、译场、卷次，三项齐。 |
+| 1 | `cangjie-anchor-shurangama` | 引注锚点：T19 No.945＋卷次＋CBETA行首 | 引用十卷经文并区分题记、版本和材料状态。 |
+| 2 | `cangjie-authenticity-dispute` | 文本来源与译史争议：题记、目录、版本和学术假说 | 比较传本题记、唐代目录及Keyworth/Jia等现代研究。 |
+| 3 | `cangjie-tathagatagarbha-doctrine` | 如来藏主轴：破妄显真与四科七大的义理展开 | 分析妄心、见性、四科七大与如来藏关系。 |
+| 4 | `cangjie-practice-sequence` | 修证结构：破妄显真—圆通选择—戒行—辨魔—菩萨位次 | 区分二十五圆通、耳根圆通、四种清净明诲、五十阴魔和五十五位。 |
+
+## 本轮重蒸馏说明（2027-01-02）
+
+- 原`cangjie-juan-anchor-shurangama`、`cangjie-no-paper-claim`与`cangjie-anchor-shurangama`合并为统一引注与证据边界卡；补入T19 No.945与T15 No.642《首楞严三昧经》的区分。
+- 原`cangjie-translation-bureau`并入`cangjie-authenticity-dispute`；将现存题记、早期目录、译场重建和现代学术观点分层，纳入Keyworth 2022与Jia 2022/2024的不同解释。
+- 原`cangjie-tathagatagarbha-doctrine`重写：如来藏为重要思想轴线，但全经还包括识心辨析、四科七大、圆通、戒律、魔境辨识和修证位次，不再简化成单一命题。
+- 原`cangjie-practice-sequence`重写：区分破妄显真、二十五圆通、耳根选择、四种清净明诲、五十阴魔、三渐次与五十五位的不同功能；不将全经压成单一线性训练法。
+- 本轮没有新增Skill；7张整合为4张。
+- 证据边界：本轮未检索到原项目`SY.md`；直接核对CBETA T19 No.945电子文本，并参考唐代目录、现存译场题记和2022—2024年现代研究。未声称完成全部写本、梵本或藏译本校勘。
