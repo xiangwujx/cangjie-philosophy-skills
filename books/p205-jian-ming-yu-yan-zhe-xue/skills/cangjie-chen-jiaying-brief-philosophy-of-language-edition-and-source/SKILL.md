@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-edition-and-source
 description: |
   用于《简明语言哲学》的版本、译名、译者身份和引文证据控制。区分2003年《语言哲学》、2013年翻写版及2023／2026年同名版本；不得跨版套用页码，也不得因作者是译者就假定所有术语均沿用其译法。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 全书书目与版本控制
 provenance: project_source_control
 tags: [chenjiaying, edition-control, source-control, translation, cangjie]
