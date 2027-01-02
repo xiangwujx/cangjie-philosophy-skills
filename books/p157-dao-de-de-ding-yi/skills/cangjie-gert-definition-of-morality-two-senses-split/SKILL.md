@@ -7,6 +7,7 @@ source_chapter: "§1; §2; §4"
 provenance: author-concept
 tags: [gert, descriptive, normative, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-unified-or-not, cangjie-gert-definition-of-morality-meta-not-substantive, cangjie-gert-definition-of-morality-public-system-test]
+---
 
 # 描述义与规范义：两种不同的道德定义对象
 
