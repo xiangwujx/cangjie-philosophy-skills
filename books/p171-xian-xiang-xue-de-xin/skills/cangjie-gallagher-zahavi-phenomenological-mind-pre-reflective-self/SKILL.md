@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [phenomenology, pre-reflective-self-awareness, consciousness]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-epoch, cangjie-gallagher-zahavi-phenomenological-mind-empathy-intersubjectivity]
+---
 # 前反思自我意识：经验先于事后反观
 
 ## R — 原著依据
