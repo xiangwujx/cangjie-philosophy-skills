@@ -4,6 +4,7 @@ description: |
   当文化产品看似多样、个性化和自由选择，实际却受集中生产、标准化和消费分类支配时，使用《启蒙辩证法》的文化工业分析。重点检查生产结构、产品形式、表面差异与娱乐—劳动关系；不把“伪个性化”误写成本书德文原文术语。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Kulturindustrie, Aufklärung als Massenbetrug, pp.128–176
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: author_concept
 tags: [horkheimer, adorno, culture-industry, standardization, mass-culture, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-audience-agency, cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination]
