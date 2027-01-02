@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, sublime, aesthetics, tourism]
 related_skills: [cangjie-thomas-meaning-of-travel-space-view-shift, cangjie-thomas-meaning-of-travel-travel-philosophy-loop]
+---
 # 崇高审美：观念如何改变人们观看自然的方式
 
 ## R — 原著依据
