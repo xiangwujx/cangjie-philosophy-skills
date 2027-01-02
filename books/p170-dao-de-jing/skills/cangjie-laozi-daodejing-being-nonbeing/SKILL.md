@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, being, nonbeing, function]
 related_skills: [cangjie-laozi-daodejing-dao-unnamable, cangjie-laozi-daodejing-wuwei-not-inaction]
+---
 # 有无相生：看见空处的功能
 
 ## R — 原典依据
