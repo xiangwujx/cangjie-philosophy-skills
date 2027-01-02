@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [merleau-ponty, empiricism, intellectualism, perception]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see, cangjie-merleau-ponty-phenomenology-of-perception-attention-and-judgement, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field]
+---
 # 双重批判：经验论与智性论都错过知觉整体
 
 ## R — 原著依据
