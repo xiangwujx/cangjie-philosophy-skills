@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, perceptual-faith, perception, world]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-hyper-reflection, cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter, cangjie-merleau-ponty-visible-and-invisible-intertwining]
+---
 # 感知信仰：经验先于明确命题，但并非盲信
 
 ## R — 原著依据
