@@ -3,7 +3,7 @@ name: cangjie-bible-personal-responsibility-and-repentance
 description: |
   当责任判断受到家族、群体或前任行为影响，或当事人过去与现在的行为发生变化时使用：区分个人过错与承受的历史后果，依据本人实际行为判断责任，同时检验其是否已经改变行为路径；不得把父辈罪责自动转嫁给子女，也不得用个人责任抹去制度和群体层面的共同责任。依据《以西结书》18:1–32。
 source_book: 《圣经》
-source_chapter: 《以西结书》18:1–32；比较《启示录》2:1–3:22
+source_chapter: 《以西结书》18:1–32；比较《历代志上》21:1–30、《启示录》2:1–3:22
 tags: [bible, prophets, personal-responsibility, repentance, accountability, change]
 related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit]
 ---
@@ -43,11 +43,24 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 该结构可作为共同体复盘的有限参照，但其发言权威、末世性应许和审判警告属于启示文学神学语境，不可转写为现代组织领导者不受质疑的绝对权威。
 
+
+### 比较文本：《历代志上》21:1–30的领导决策责任与第三方后果
+
+大卫命令约押统计以色列人数，约押提出异议，指出这一命令可能使以色列陷入罪责，但大卫仍坚持执行。灾祸发生后，大卫承认自己作了愚妄之事，并明确说自己犯罪、行恶，百姓如同羊群，没有造成这项决策；他请求责任落在自己和父家身上。随后，大卫按足价购买阿珥楠的禾场，不接受无偿取得的土地和祭物。
+
+该段为本卡补充**领导者决策责任及其外部成本**：
+- 记录重大决策前是否出现过专业人员或执行者的反对意见，以及领导者如何回应。
+- 发生损害后，区分决策者、执行者和承受后果的第三方，不把领导者的错误自动归责于普通成员。
+- 要求决策者明确承认自身决策责任，并承担与其责任相称的纠正成本。
+- 检查补救是否尊重第三方的财产权和同意，不能以公共目标为由无偿占用他人资源。
+
+该段是古代以色列王权、人口统计与神学灾祸叙事。灾祸原因及人口统计为何构成过犯，存在解释问题；文本不能直接提供现代人口普查或公共政策的伦理规则。现代应用只提炼决策异议留痕、责任归属、第三方影响评估和补救成本承担，不把叙事中的灾祸解释当作现实事件的因果诊断。
+
 ## I — 方法论骨架
 
 **个人层面：区分个人过错与承受的历史后果，按当事人自己的行为判断责任，并允许真实的行为转变改变对其当前状态的评价。共同体层面：根据实际处境确认有效实践与关键偏离，提出相应纠正行动并复核。**
 
-本卡分别处理两个责任层次，不把个人归责和共同体整体诊断混为一谈：个人层面追问行为是谁实施、当事人当前实际做了什么、其行为路径是否发生可验证的改变；共同体层面追问共同体实际履行了什么、偏离了哪些核心承诺、需要采取何种纠正行动。
+本卡分别处理三个责任层次，不把个人归责、领导决策责任和共同体整体诊断混为一谈：个人层面追问行为是谁实施、当事人当前实际做了什么、其行为路径是否发生可验证的改变；领导决策层面追问决策者是否听取异议、是否把成本转嫁给无决策权者、是否承担补救责任；共同体层面追问共同体实际履行了什么、偏离了哪些核心承诺、需要采取何种纠正行动。
 
 ## A1 — 原著中的应用
 
@@ -89,6 +102,7 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 - 本卡依据《以西结书》18章的先知论辩，提炼个人罪责与行为转变的判断结构；不代表整部希伯来圣经只承认个人责任。
 - 个人不自动继承父辈的个人罪责，不等于子女不会承受历史、制度、经济或社会后果；更不等于继承者无需处理自己继续获益或延续侵害的行为。
 - 不得用“个人责任”否认制度性、群体性或结构性责任；应分别识别个人行为、组织决策和制度条件。
+- 《历代志上》21章是王权决策失误及灾祸的神学叙事；现代应用不得把灾难直接归因于某项政策或某个领导者的道德过失，也不得以个人认罪替代对受影响者的实际救济。
 - “恶人转向公义”不能只凭自我声明判定；现实应用须检查停止侵害、承担责任、补救损害和持续改变。
 - 本章处于流亡和盟约神学语境；经文中的“存活／死亡”及上帝审判不能直接等同现代法律责任、刑罚或心理评估。
 - 与《约伯记》因果克制卡不同：约伯卡反对从不幸结果反推当事人有罪；本卡处理个人责任能否因家族关系而继承，以及行为改变是否应改变当前责任评价。
@@ -97,10 +111,10 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 ## 审计信息
 
-- **原文锚点**：WLC，《以西结书》18:1–32；比较 SBLGNT《启示录》2:1–3:22。
-- **原文可核范围**：18:1–4俗语与论题；5–18三代人行为对照；19–20个人责任原则；21–29行为转向及责任动态；30–32总结性呼吁。
+- **原文锚点**：WLC，《以西结书》18:1–32；比较《历代志上》21:1–30；SBLGNT《启示录》2:1–3:22。
+- **原文可核范围**：《历代志上》21:1–30：21:1–6命令与约押异议，21:7–17灾祸及大卫承认责任，21:18–30购买禾场和建坛；《以西结书》18:1–4俗语与论题；5–18三代人行为对照；19–20个人责任原则；21–29行为转向及责任动态；30–32总结性呼吁。
 - **来源层级**：经文中的三代人案例、个人行为责任、悔改和行为变化为文本依据；《启示录》2:1–3:22的七封教会信息提供按处境诊断、肯定与批评并置、提出差异化行动要求的共同体复盘结构；责任主体清单、行为时间线、补救核查和结构责任拆分为当代操作化。
-- **底本入口**：WLC希伯来文本 https://mechon-mamre.org/e/et/et1218.htm
+- **底本入口**：WLC《历代志上》21章 https://ebible.org/hebwlc/1CH21.htm；《以西结书》希伯来文本 https://mechon-mamre.org/e/et/et1218.htm
 - **辅助核对**：NET Bible《以西结书》18章 https://classic.net.bible.org/passage.php?passage=Eze+18%3A1-32&theme=false
 - **研究辅助**：John M. G. Barclay, “Corporate Responsibility in the Hebrew Bible”相关讨论；“The Role of Repentance in the Book of Ezekiel: A Second Chance for the Second Generation” https://eprints.whiterose.ac.uk/id/eprint/95287/1/Repentance%20in%20Ezek%20-%20JTS%20Submission.pdf；Working Preacher关于18:1–4、25–32的解释 https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26/commentary-on-ezekiel-181-4-25-32-5。
 - **比较文本**：SBLGNT《启示录》2:1–3:22 https://www.biblegateway.com/passage/?search=Revelation+2-3&version=SBLGNT；《启示录》2章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+2&tab=interlinear&version=SBLGNT%3BNIV%3BESV；《启示录》3章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+3&version=NET%3BSBLGNT%3BNIV；NET Bible《启示录》3:1–6注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rev.pdf。
