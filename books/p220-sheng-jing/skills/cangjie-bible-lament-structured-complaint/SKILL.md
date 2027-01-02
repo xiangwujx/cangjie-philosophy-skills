@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《诗篇》13篇
 tags: [bible, psalms, lament, prayer, articulation]
-related_skills: []
+related_skills: [cangjie-bible-public-grievance-and-restitution-process, cangjie-bible-differentiated-community-care, cangjie-bible-cross-boundary-emergency-care]
 ---
 
 # 哀歌的结构化表达：陈述、申诉、请求与信靠
