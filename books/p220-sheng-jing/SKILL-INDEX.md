@@ -57,3 +57,72 @@
 | 4 | `cangjie-bracket-metaphysics` | 形而上学加括号：只审文本，不判真伪 | 可选研究立场；不得强制所有任务采用 |
 
 旧项目工具归档映射见 [archive/legacy-project-tools-20261224.md](archive/legacy-project-tools-20261224.md)。项目级工具不计入文本方法卡数量。
+
+## 三、方法体系结构与调用导航
+
+以下分组是本项目为实际调用建立的工作分类，不是《圣经》自身提出的统一方法体系，也不意味着不同经卷具有同一作者或完全一致的神学立场。每张文本方法卡只列入一个主类；实际调用时可跨类组合。
+
+### 1. 文本、证据与解释判断（10）
+
+- `cangjie-bible-eager-reception-and-source-verification`：开放接收信息并回到原文核验。
+- `cangjie-bible-public-reading-and-comprehension`：组织公共阅读、解释与理解确认。
+- `cangjie-bible-textual-record-and-restoration`：记录、传播、保管和复原重要文本。
+- `cangjie-bible-apocalyptic-symbol-reading`：以文本内部解释约束启示象征解读。
+- `cangjie-bible-paul-scriptural-precedent`：用经典先例和时间顺序检验论证。
+- `cangjie-bible-proverb-context-choice`：结合情境辨别相反格言的适用条件。
+- `cangjie-bible-hear-both-sides-before-judgment`：延迟判断并核对双方陈述。
+- `cangjie-bible-parable-question-reversal`：识别比喻如何改变提问框架。
+- `cangjie-bible-lament-structured-complaint`：组织处境、申诉、请求与信靠表达。
+- `cangjie-bible-job-causal-restraint`：限制从苦难结果反推道德罪责。
+
+### 2. 个人判断与伦理自我约束（7）
+
+- `cangjie-bible-personal-responsibility-and-repentance`：按个人行为及转变轨迹判断责任。
+- `cangjie-bible-self-examination-before-correction`：纠正他人前先检查自身盲点。
+- `cangjie-bible-conscience-disagreement-accommodation`：处理非核心实践分歧并尊重良心。
+- `cangjie-bible-speech-governance-and-wisdom-test`：审查发言责任、传播后果与言行一致。
+- `cangjie-bible-orderly-communal-speaking`：安排共同聚会中的轮次、理解与评估。
+- `cangjie-bible-cost-before-commitment`：高成本承诺前估算资源和承担能力。
+- `cangjie-bible-persistent-action-under-uncertainty`：在预测不完备时维持可行行动并按反馈调整。
+
+### 3. 治理、权力与公共程序（6）
+
+- `cangjie-bible-delegation-and-escalation`：分层授权、疑难上收与成员能力建设。
+- `cangjie-bible-judicial-evidence-and-escalation`：证据查验、裁判公正和程序俘获审查。
+- `cangjie-bible-power-restraint-through-law`：以共同规范、资源边界和服务责任约束权力。
+- `cangjie-bible-communal-deliberation-and-resolution`：汇集证言、解释规范并形成共同决定。
+- `cangjie-bible-staged-community-conflict-resolution`：在适用条件下分阶段处理共同体冲突。
+- `cangjie-bible-public-grievance-and-restitution-process`：处理群体申诉、公开问责与损害补偿。
+
+### 4. 经济正义与资源分配（5）
+
+- `cangjie-bible-prophetic-justice-audit`：以公共公正和弱者处境检验敬虔主张。
+- `cangjie-bible-status-bias-audit`：识别身份和地位对待遇判断的扭曲。
+- `cangjie-bible-equitable-mutual-aid-allocation`：按能力筹集、按缺口调配并保持经办透明。
+- `cangjie-bible-daily-economic-safeguards-and-gleaning-access`：约束抵押、付薪和基本生计资源取得。
+- `cangjie-bible-periodic-debt-release-and-land-restoration`：防止债务和资产损失造成永久依附。
+
+### 5. 任务启动、协商与执行韧性（4）
+
+- `cangjie-bible-field-reconnaissance-before-mobilization`：启动前勘察现场并形成共同问题定义。
+- `cangjie-bible-low-risk-trial-negotiation`：在制度约束下提出有限、可逆的试行方案。
+- `cangjie-bible-high-risk-advocacy-and-staged-disclosure`：在权力不对等下组织支持并分阶段倡议。
+- `cangjie-bible-project-continuity-under-threat`：执行受威胁时维护安全、通信和任务连续性。
+
+### 6. 共同体照护与紧急救助（2）
+
+- `cangjie-bible-differentiated-community-care`：按成员处境提供提醒、鼓励或扶持。
+- `cangjie-bible-cross-boundary-emergency-care`：实施跨边界即时救助、转介和持续照护。
+
+### 7. 共同记忆与代际传承（1）
+
+- `cangjie-bible-covenant-memory-transmission`：把共同记忆嵌入日常教导、问答与实践。
+
+### 8. 跨卡组合路径
+
+- **从信息到决定**：开放接收与原文核验 → 公共阅读与理解确认 → 双方陈述核验 → 集体审议。具体任务不必机械经过全部环节。
+- **从发现问题到组织行动**：现场勘察 → 成本与能力评估 → 低风险试行或高风险倡议 → 分层授权 → 执行连续性复核。
+- **从损害到恢复**：识别身份偏待或经济损害 → 证据与程序审查 → 申诉和责任确认 → 补偿、照护或规则修订。
+- **从个人纠错到共同体修复**：自我检查 → 温和纠正 → 适用条件下的分阶段冲突处理 → 复归与后续关怀。
+
+这些路径是项目层面的组合建议。不得把它们反向说成《圣经》作者共同制定的一套现代管理流程；涉及暴力、胁迫、虐待、重大权力不对等或紧急安全风险时，优先启动保护和正式问责，不得机械套用私下沟通或调解步骤。
