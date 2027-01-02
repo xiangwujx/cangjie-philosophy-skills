@@ -3,7 +3,7 @@ name: cangjie-bible-personal-responsibility-and-repentance
 description: |
   当责任判断受到家族、群体或前任行为影响，或当事人过去与现在的行为发生变化时使用：区分个人过错与承受的历史后果，依据本人实际行为判断责任，同时检验其是否已经改变行为路径；不得把父辈罪责自动转嫁给子女，也不得用个人责任抹去制度和群体层面的共同责任。依据《以西结书》18:1–32。
 source_book: 《圣经》
-source_chapter: 《以西结书》18:1–32；比较《启示录》2:1–7
+source_chapter: 《以西结书》18:1–32；比较《启示录》2:1–3:22
 tags: [bible, prophets, personal-responsibility, repentance, accountability, change]
 related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit]
 ---
@@ -25,13 +25,23 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 
 希伯来文底本：WLC。全章的论证包含两个相连维度：不把父辈的个人罪责自动转给子女；也不把个人过去的善恶固定为永不改变的身份，当前行为和转向仍具有意义。
 
-### 比较文本：《启示录》2:1–7以共同体实践为对象的纠错
+### 比较文本：《启示录》2:1–3:22七教会书信的集体自检与实践恢复
 
 《启示录》2:1–7写给以弗所教会。2:2–3先指出其劳苦、忍耐、辨别虚假使徒和持续坚持；2:4指出其离弃了起初的爱；2:5要求记念自己从何处坠落、悔改并恢复起初的行为；2:6再次指出其仍有值得肯定的辨别；2:7要求听取对众教会的劝告。
 
 该段补充本卡的**集体层面行为转变**：评价一个共同体时，既要如实承认其已经做到的事，也要识别其偏离核心使命或关系责任的地方；纠正不能停留在批评，应回顾原有标准、承认偏离、悔改并恢复相应实践。它与《以西结书》18章的个人责任论辩属于不同层次：前者针对共同体整体的实践状态，后者主要讨论个人行为与代际归责。
 
 **解释边界：**“起初的爱”可涉及对基督的爱、共同体成员之间的爱或两者的关联，不应在缺乏论证时锁定为单一现代管理指标；“灯台”是启示文学意象，不能直接等同现代组织牌照、法人资格或具体处分制度。
+
+**七封书信的整体核对：**《启示录》2:1–3:22分别写给以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非和老底嘉七个教会。七封信息存在反复出现的形式要素：指定对象、发言者自我呈现、对教会实际状况的认知、肯定或批评、行动劝告、呼吁聆听，以及给得胜者的应许。学术研究通常承认其具有稳定的共同结构，但具体要素并非每封都齐全：士每拿和非拉铁非没有同样形式的责备，老底嘉没有通常意义上的正面称许；各封信息还针对不同处境提出不同要求。因此，不能把它机械化为每个组织都必须填满的统一考核表。
+
+从集体自检角度，七封信息支持以下方法判断：
+- **以具体处境为起点**：评价须对应共同体实际处境，而非套用抽象统一指标。
+- **肯定与批评并置**：有问题不抹去已有忠实实践；已有成绩也不遮蔽关键偏离。
+- **把诊断转为行动**：不同共同体收到的劝告不同，有的要求悔改，有的要求坚守和忍耐；纠正措施必须与实际问题对应。
+- **共同体相互聆听**：七封信息作为整体被宣读给众教会，个别共同体的经验也成为其他共同体的警示与参照。
+
+该结构可作为共同体复盘的有限参照，但其发言权威、末世性应许和审判警告属于启示文学神学语境，不可转写为现代组织领导者不受质疑的绝对权威。
 
 ## I — 方法论骨架
 
@@ -62,7 +72,7 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 7. **分别分配责任与补救**：个人对其行为承担相应责任；组织或制度对其结构性安排、持续获益和未纠正的损害承担另行评估的责任。
 8. **允许重新评价**：当新证据或持续行为变化出现时，更新对当事人的判断；不得把人永久固定在“善人”或“恶人”的身份标签中。
 
-**共同体层面的补充检查（依据《启示录》2:1–7，勿与个人归责混同）：**
+**共同体层面的补充检查（依据《启示录》2:1–3:22，勿与个人归责混同）：**
 1. 先记录共同体已履行的责任、有效实践和持续投入，不以单一缺点抹去全部既有成果。
 2. 指出当前偏离的具体表现，区分可观察行为与抽象评价，避免用模糊口号替代诊断。
 3. 回顾共同体原先承诺的核心价值、使命和实践，查明偏离发生在哪些关系与行动上。
@@ -82,15 +92,16 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 - 本章处于流亡和盟约神学语境；经文中的“存活／死亡”及上帝审判不能直接等同现代法律责任、刑罚或心理评估。
 - 与《约伯记》因果克制卡不同：约伯卡反对从不幸结果反推当事人有罪；本卡处理个人责任能否因家族关系而继承，以及行为改变是否应改变当前责任评价。
 - 关于以西结18章与其他经文中群体性后果、代际影响之间的关系，学界有讨论；不得把本章简化为否认一切集体后果的现代个人主义宣言。
-- 《启示录》2:1–7针对特定教会的启示性劝告，不是现代组织绩效考核标准；“起初的爱”存在解释空间，“灯台”是象征意象。现代应用仅提炼共同体先确认已有实践、再识别偏离、回顾核心承诺并恢复行动的结构，不移植其神学审判和象征性后果。
+- 《启示录》2:1–3:22针对七个特定教会的启示性劝告，不是现代组织绩效考核标准；各封信息的肯定、责备和行动要求并不完全相同。“起初的爱”存在解释空间，“灯台”等属于象征意象。现代应用仅提炼按实际处境诊断、同时确认已有实践与关键偏离、采取相应行动并复核的结构，不移植其神学审判和象征性后果。
 
 ## 审计信息
 
-- **原文锚点**：WLC，《以西结书》18:1–32；比较 SBLGNT《启示录》2:1–7。
+- **原文锚点**：WLC，《以西结书》18:1–32；比较 SBLGNT《启示录》2:1–3:22。
 - **原文可核范围**：18:1–4俗语与论题；5–18三代人行为对照；19–20个人责任原则；21–29行为转向及责任动态；30–32总结性呼吁。
-- **来源层级**：经文中的三代人案例、个人行为责任、悔改和行为变化为文本依据；《启示录》2:1–7提供共同体整体回顾、纠正与恢复实践的比较结构；责任主体清单、行为时间线、补救核查和结构责任拆分为当代操作化。
+- **来源层级**：经文中的三代人案例、个人行为责任、悔改和行为变化为文本依据；《启示录》2:1–3:22的七封教会信息提供按处境诊断、肯定与批评并置、提出差异化行动要求的共同体复盘结构；责任主体清单、行为时间线、补救核查和结构责任拆分为当代操作化。
 - **底本入口**：WLC希伯来文本 https://mechon-mamre.org/e/et/et1218.htm
 - **辅助核对**：NET Bible《以西结书》18章 https://classic.net.bible.org/passage.php?passage=Eze+18%3A1-32&theme=false
 - **研究辅助**：John M. G. Barclay, “Corporate Responsibility in the Hebrew Bible”相关讨论；“The Role of Repentance in the Book of Ezekiel: A Second Chance for the Second Generation” https://eprints.whiterose.ac.uk/id/eprint/95287/1/Repentance%20in%20Ezek%20-%20JTS%20Submission.pdf；Working Preacher关于18:1–4、25–32的解释 https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26/commentary-on-ezekiel-181-4-25-32-5。
-- **比较文本**：SBLGNT《启示录》2:1–7 https://www.biblegateway.com/passage/?search=Revelation+2%3A1-7&version=SBLGNT；NET Bible注释 https://classic.net.bible.org/passage.php/xml/passage.php?mode=print&passage=rev+2%3A1-7；希腊文与逐节译文 https://thekoinebible.com/text/sblgnt/revelation/02.html。
+- **比较文本**：SBLGNT《启示录》2:1–3:22 https://www.biblegateway.com/passage/?search=Revelation+2-3&version=SBLGNT；《启示录》2章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+2&tab=interlinear&version=SBLGNT%3BNIV%3BESV；《启示录》3章希腊文及英译 https://www.biblegateway.com/passage/?search=Revelation+3&version=NET%3BSBLGNT%3BNIV；NET Bible《启示录》3:1–6注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/rev.pdf。
+- **结构研究**：Martin Stowasser, “Die Sendschreiben der Offenbarung des Johannes: Literarische Gestaltung – Buchkompositorische Funktion – Textpragmatik,” *New Testament Studies* 61.1 (2015), 50–66，论述七封信息的稳定形式要素及整体结构 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/die-sendschreiben-der-offenbarung-des-johannes-literarische-gestaltung-buchkompositorische-funktion-textpragmatik/629DA1B01DC3857788C63C45A5E39F2B；Charles H. H. Scobie, “Local References in the Letters to the Seven Churches,” *New Testament Studies* 39.4 (1993), 606–624，讨论七封信息作为整体发布的观点 https://www.cambridge.org/core/journals/new-testament-studies/article/abs/local-references-in-the-letters-to-the-seven-churches/136D8612FBB07DA839825EF6D54FAC9F。
 - **蒸馏日期**：2027-01-02
