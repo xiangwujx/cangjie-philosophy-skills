@@ -4,6 +4,7 @@ description: |
   当一个理论把意义、真理或主体理解为能够在声音／意识中直接自我呈现，并将书写视为次级记录时，使用德里达对在场形而上学与语音中心主义的分析。适用于哲学文本细读和概念史，不把它简化为“现场证据不可靠”。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapters I–II, especially pp.22, 70–71
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, metaphysics-of-presence, logocentrism, phonocentrism, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-violence-of-writing]
