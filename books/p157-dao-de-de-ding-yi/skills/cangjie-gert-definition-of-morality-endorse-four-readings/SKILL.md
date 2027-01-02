@@ -7,6 +7,7 @@ source_chapter: "§6 Variations; §4.2"
 provenance: author-concept
 tags: [gert, endorsement, normative-definition, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-unified-or-not]
+---
 
 # “认可”有四种理论化方式
 
