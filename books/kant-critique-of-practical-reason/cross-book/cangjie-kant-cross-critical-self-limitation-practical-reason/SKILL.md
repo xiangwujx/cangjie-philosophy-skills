@@ -5,6 +5,7 @@ description: |
 source_books: [Immanuel Kant, Kritik der praktischen Vernunft; Immanuel Kant, Kritik der Urteilskraft]
 source_chapter: 《实践理性批判》第二部辩证论；《判断力批判》审美与目的论二律背反及其批判性解决
 tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
+related_skills: []
 ---
 
 # 批判哲学中的自我限界与实践确信
@@ -18,6 +19,10 @@ tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
 ## I — 比较方法
 
 把冲突显式化，追溯其前提来源，再限定结论权限；不因形式相似就假定论证同构。
+
+## A1 — 原著中的论证线索
+
+两部批判著作分别处理至善二律背反与审美/目的论判断二律背反。比较时先还原各自的冲突项，再说明批判解决方式及其适用范围；不能因都使用“二律背反”就视为同一问题。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
