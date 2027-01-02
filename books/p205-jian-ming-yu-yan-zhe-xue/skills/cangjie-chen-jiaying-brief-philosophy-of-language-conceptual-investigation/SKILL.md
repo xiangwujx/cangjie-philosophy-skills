@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-conceptual-investigation
 description: |
   当哲学争论因概念含混而无法推进时，使用概念考察与语义上行：先辨认关键语词的用法、语法位置和问题背景，再判断是否需要把对象层争论转成语词层讨论，最后回到原问题。不可把一切事实争论都改写成词义问题。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第1章§1、§5；第2章§6
 provenance: author_method_resource
 tags: [chenjiaying, conceptual-analysis, semantic-ascent, cangjie]
