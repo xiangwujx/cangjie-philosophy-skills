@@ -25,6 +25,12 @@
 | 18 | `cangjie-heidegger-being-and-time-time-as-temporality` | 时间是「将来优先」，不是钟表刻度 | 当时间被当成均匀的刻度（进度表、工期、KPI 周期），因而看不见人其实是从「将要去哪儿」倒着活时使用：时间性核——按将来 |
 | 19 | `cangjie-heidegger-being-and-time-vulgar-time` | 钟表时间是从源始时间里掉出来的 | 当「时间不够」被当成纯客观事实，而忽视它是某种生活方式造成的时使用：派生核——查这套时间观从哪儿来；判据是「一条流俗时间 |
 | 20 | `cangjie-heidegger-being-and-time-hermeneutic-circle` | 先有前理解，不是恶性循环 | 当有人说「你先有预设，所以你的解释不算数」，因而取消一切理解的可能性时使用：循环核——承认前理解并把它们写出来；判据是「 |
-| 21 | `cangjie-heidegger-being-and-time-unfinished-book` | 这本书只有第一卷，后半永远没写 | 当一部作品的「体系」被当成完整闭环来引用，而它其实中途截断时使用：未完核——标出完成度与承诺未兑现处；判据是「一条完成度 |
+| 21 | `cangjie-heidegger-being-and-time-unfinished-book` | 标注《存在与时间》的出版完成度与续篇边界（项目级工具） | 区分已出版文本、未出版计划续篇与后续相关讲授；不得将GA24课程等同于续卷。 |
 | 22 | `cangjie-heidegger-being-and-time-author-shadow` | 他的政治履历，是读他绕不开的题 | 当一位作者的思想被完全剥离其政治经历来称引，或反过来被其经历一笔勾销时使用：并读核——两边都写，不互相抵销；判据是「一条 |
 | 23 | `cangjie-heidegger-being-and-time-translation-first-print` | 1987 年首印五万册，一代人的入口 | 当你引一部译本时，需要同时交代译本源流与其在本地的接受史时使用：译本源流核——写译者、版次、印量影响；判据是「一条译本信 |
+
+
+## 当前来源分层（初步审计）
+
+- 项目级版本控制工具：第21项（已从作者方法资源纠正为项目工具，并补齐source_edition与provenance）。
+- 其余22项仍待原典核验和来源归属复核；本表暂不将它们统一计为作者方法Skill。
