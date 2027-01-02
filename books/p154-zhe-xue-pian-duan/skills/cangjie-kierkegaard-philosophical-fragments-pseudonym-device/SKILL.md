@@ -7,6 +7,7 @@ source_chapter: "题名页；序言"
 provenance: author-structure
 tags: [kierkegaard, pseudonymity, authorship, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-indirect-communication, cangjie-kierkegaard-philosophical-fragments-against-system, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
+---
 
 # 假名作者与出版责任分层
 
