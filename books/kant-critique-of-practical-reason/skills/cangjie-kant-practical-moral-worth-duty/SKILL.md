@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter III; Critical Examination of the Analytic
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 义务、动机与道德价值
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 建立“行为结果—外在合规—行动准则—决定根据”四层分析，避免从行为表象直接推断道德价值。
+
+## A1 — 原著中的论证线索
+
+康德区分“合乎义务的行动”与“出于义务的行动”：外在行为即使符合规则，也不足以单独证明其道德价值；还须考察行动准则是否以义务和法则本身为决定根据。分析动机时必须避免仅凭外部结果推断内在道德价值。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
