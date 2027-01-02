@@ -4,6 +4,7 @@ description: |
   用于项目级阅读《启蒙辩证法》的断片形式与内部论证顺序。不要把它当作随机札记，也不要强行改写成完整封闭的系统；应按作者序言说明的理论基础、两个附论、文化工业、反犹主义和札记之间的关系阅读。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Vorrede, pp.1–8; Aufzeichnungen und Entwürfe, pp.218 ff.
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: project_reading_tool
 tags: [horkheimer, adorno, fragments, reading-method, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-quote-as-paraphrase]
