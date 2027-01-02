@@ -10,7 +10,7 @@ related_skills: [cangjie-three-labels]
 
 # 形而上学加括号：只审文本，不判真伪
 
-## R — 原文 / 原著方法论资源
+## R — 项目规则来源
 
 仓颉项目的一种可选研究立场：本任务只做文本、逻辑、方法与接受史的审查，对「神是否真实存在、启示是否真实」这一形而上学问题悬置判断（方法论上的「加括号」）；凡神学真伪判断，不进入论证（0 节·审查立场）。
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-three-labels]
 
 加括号不是否认，是把问题放到旁边。
 
-## A1 — 原著中的应用
+## A1 — 项目中的应用
 
 项目研究协议将形而上学悬置列为可选研究立场。
 
@@ -52,7 +52,7 @@ related_skills: [cangjie-three-labels]
 ## 相关 Skills
 
 - `cangjie-three-labels`
-- `cangjie-canon-not-one-book`
+- `cangjie-bible-canon-scope-and-boundary`
 
 ## 审计信息
 
