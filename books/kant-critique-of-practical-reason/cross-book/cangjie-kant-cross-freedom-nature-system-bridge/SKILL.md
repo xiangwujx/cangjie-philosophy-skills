@@ -5,6 +5,7 @@ description: |
 source_books: [Immanuel Kant, Kritik der praktischen Vernunft; Immanuel Kant, Kritik der Urteilskraft]
 source_chapter: 《实践理性批判》序言；《判断力批判》导论关于自然与自由领域的连接
 tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
+related_skills: []
 ---
 
 # 自由与自然的体系连接
@@ -18,6 +19,10 @@ tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
 ## I — 比较方法
 
 先分别重建自然因果、自由因果和判断力的中介任务，再讨论体系关联，避免概念偷换。
+
+## A1 — 原著中的论证线索
+
+《实践理性批判》从现象与实践自由的双重观点说明自然因果和自由因果如何并存；《判断力批判》再讨论判断力如何连接自然领域与自由领域。连接的是体系位置，判断力的合目的性原则不取代道德法则。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
