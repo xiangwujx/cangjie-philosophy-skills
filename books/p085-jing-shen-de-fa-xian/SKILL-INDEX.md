@@ -114,9 +114,7 @@ Loukidelis对第十七章的引文显示，斯内尔有关中国、印度理论/
 
 ## C. 第十二章暂定方法（英译本章节编号与德文版映射已校正）
 
-| # | Skill | 方法 | 证据范围 |
-|---|---|---|---|
-| 1 | `cangjie-snell-linguistic-conditions-of-abstraction` | 追踪冠词、名词化、系词等语言形式如何为抽象概念和逻辑表达提供条件 | 1953年英译本第十章“The Origin of Scientific Thought”，对应德文第九版第十二章“Die naturwissenschaftliche Begriffsbildung im Griechischen”（2011，pp.205–218）；英译转录有字符缺损和编辑补注，尚未完成后期定型版校勘 |
+本节补充前文C节同一Skill的章节映射和证据边界，不新增Skill。现行卡片为`cangjie-snell-linguistic-conditions-of-abstraction`，版本校正及共时分析已合并入该卡；详见前文C节及对应Skill文件。
 
 
 ## 第十三章候选方法线索（不新增Skill）
