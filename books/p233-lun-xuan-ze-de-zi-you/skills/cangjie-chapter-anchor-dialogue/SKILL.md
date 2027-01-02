@@ -1,63 +1,66 @@
 ---
 name: cangjie-chapter-anchor-dialogue
 description: |
-  当引用分章对话体著作时使用：三步——用章次（第 1—14 章）锚定、说明所据为 Schmitt 校勘本十四章结构、最后不标页码；判据是「章锚一句＋校勘本一句＋无页码一句」。不适用于不分章的著作。英文触发：chapter-level anchor for a dialogue.
-source_book: 安瑟尔谟《论选择的自由》
-source_chapter: 合规说明·锚点
+  当引用安瑟尔谟《论选择的自由》时使用：标明拉丁题名De libertate arbitrii、约1080年代的写作范围和Schmitt校勘本；以十四章章次为主要定位，必要时补Schmitt《全集》第一卷1946年版页码205—226；不得把“不标页码”设为绝对规则。
+source_book: Anselm, De libertate arbitrii / 《论选择的自由》
+source_chapter: 版本与引注
 tags: [anselm, citation, anchor, cangjie]
-related_skills: [cangjie-own-translation-strict, cangjie-anchor-de-libertate]
+related_skills: [cangjie-own-translation-strict, cangjie-dialogue-genre, cangjie-freedom-for-rectitude]
 ---
 
-# 锚点：章次（1—14）
+# 引注：拉丁题名＋Schmitt校勘本＋十四章
 
 ## R — 原文 / 原著方法论资源
 
-解析稿据合规说明指出：本书为安瑟尔谟（Anselmus Cantuariensis，1033/34—1109）《论选择的自由》（De Libertate Arbitrii），约写于 1080 年代，为其三篇哲学对话之一，师生对话体，共 14 章；锚点制度采用「章次」定位（第 1—14 章）；以 Schmitt 校勘本十四章结构为执行基准（合规说明·锚点）。
+安瑟尔谟《论选择的自由》（De libertate arbitrii）为师生对话体，共十四章。Schmitt编《S. Anselmi Cantuariensis Archiepiscopi Opera Omnia》第一卷收录该作，Edinburgh 1946年版页码205—226；全套《全集》跨1938—1961年出版，但引用本书时应标明具体卷册和年份，而不只笼统写全集出版区间。
 
-— 以上为解析稿对应章节的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
+写作年代通常置于1080年代，精确年份有不同意见。章次可作为跨版本主要锚点；精确引文可同时给出Schmitt版页码。
 
 ## I — 方法论骨架
 
-章次锚在对话体上最合用。
+先固定拉丁文本和校勘本，再以章次定位；页码作为具体版本的补充坐标。
 
 ## A1 — 原著中的应用
 
-解析稿明列章次锚点与校勘本依据（合规说明）。
+引用自由定义时可标De libertate arbitrii 3；讨论定义的完整性时标第13章；讨论自由种类时标第14章。使用Schmitt版时可补第一卷1946年版页码。
 
 ## A2 — 触发场景
 
-做中世纪哲学课；做引注规范；做课程讲义；做论文写作。
+中世纪哲学课程；拉丁文引注；文本细读；论文写作；译文校核。
 
 ## E — 可执行步骤
 
-1. 用章次
-2. 标校勘本
-3. 不标页码
-4. 判一句：这条在第几章
+1. 标明拉丁题名De libertate arbitrii。
+2. 声明Schmitt《全集》第一卷1946年版。
+3. 使用第1—14章中的具体章次定位。
+4. 精确引文补Schmitt版页码205—226范围内的对应页。
+5. 中文自译或转引时另标译者与版本。
 
-**预期产出**：章次锚＋校勘本声明＋无页码说明。
+**预期产出**：拉丁题名＋校勘本卷册＋章次锚点＋必要页码。
 
-**判停条件**：当著作不分章时停止章锚，改按段落或问答单元定位。
+**判停条件**：章次和校勘本已确认后，不重复追查其他无关版本；页码仅在精确引用时核对。
 
 ## B — 边界
 
-★以 Schmitt 本十四章为准★。
+★本书十四章结构与Schmitt第一卷1946年版可核；全套《全集》的出版区间不能替代本书具体卷册信息。★
 
 ### 使用纪律
 
-- R 段已标锚点。
-- 须用章次。
-- 须标校勘本。
+- 不只写“Schmitt 1938—1961”，应标第一卷1946年版。
+- 不把章次定位与页码定位对立；需要时二者并用。
+- 不将约1080年代写成无争议的精确年份。
+- 不把章节标题概括冒充拉丁原文。
 
 ## 相关 Skills
 
 - `cangjie-own-translation-strict`
-- `cangjie-anchor-de-libertate`
+- `cangjie-dialogue-genre`
+- `cangjie-freedom-for-rectitude`
 
 ## 审计信息
 
-- **V1 来源定位**：解析稿 合规说明·锚点；R 段为中文转述或转述·推断。
-- **V2 可执行性**：含触发条件、编号步骤、预期产出与判停条件。
-- **V3 边界审查**：区分原著论证、解析稿评价与当代迁移应用。
-- **底本**：安瑟尔谟《论选择的自由》（解析稿：安瑟尔谟《论选择的自由》Y.md）
-- **蒸馏日期**：2026-12-24
+- **V1 来源定位**：S. Anselmi Cantuariensis Archiepiscopi Opera Omnia, vol. I, ed. F. S. Schmitt (Edinburgh, 1946), pp.205–226。
+- **V2 可执行性**：整合原“十四章章锚”与“拉丁题名＋Schmitt本”两项工具。
+- **V3 边界审查**：补足具体卷册、出版年份和页码，取消不标页码的绝对规则。
+- **底本**：Schmitt 1946年第一卷；De libertate arbitrii。
+- **蒸馏日期**：2026-12-24；本轮修订：2027-01-02
