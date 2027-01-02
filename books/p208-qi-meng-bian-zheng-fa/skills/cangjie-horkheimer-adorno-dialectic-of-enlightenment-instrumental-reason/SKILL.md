@@ -4,6 +4,7 @@ description: |
   当理性主要被用来计算手段、组织系统和实现既定目标，却不再反思目标本身及其社会后果时，使用《启蒙辩证法》对形式化理性、自我保存和自然支配的分析。这里的“工具理性”是项目概括，不应当作本书中一个边界清晰、可直接量化的单一术语。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Begriff der Aufklärung, pp.9–49; Exkurs II: Juliette oder Aufklärung und Moral, pp.88–127
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: author_conceptual_argument
 tags: [horkheimer, adorno, instrumental-reason, formal-rationality, self-preservation, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-enlightenment-as-domination, cangjie-horkheimer-adorno-dialectic-of-enlightenment-odysseus-self-binding]
