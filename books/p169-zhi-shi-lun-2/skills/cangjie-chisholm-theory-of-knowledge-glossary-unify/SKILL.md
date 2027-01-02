@@ -8,6 +8,7 @@ source_edition: "Compare 1966, 1977 and 1989 editions"
 provenance: project-tool
 tags: [chisholm, terminology, translation, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-levels-of-evidence, cangjie-chisholm-theory-of-knowledge-three-editions]
+---
 # 统一奇泽姆认识论术语译法
 
 ## R — 项目级依据
