@@ -7,6 +7,7 @@ source_chapter: "第一章《思想计划》；题名页"
 provenance: author-concept
 tags: [kierkegaard, recollection, truth, condition, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-teacher-as-giver, cangjie-kierkegaard-philosophical-fragments-second-hand-follower]
+---
 
 # 苏格拉底式回忆与基督教假设：真理如何被学习
 
