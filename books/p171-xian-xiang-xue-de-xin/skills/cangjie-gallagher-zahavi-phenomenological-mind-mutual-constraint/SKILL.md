@@ -9,6 +9,7 @@ provenance: author-approach
 application_type: project-level-transfer
 tags: [phenomenology, interdisciplinary, cognitive-science, methodology]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-first-person-method, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-case-as-evidence]
+---
 # 多学科互补：让经验分析与科学研究相互校正
 
 ## R — 原著依据
