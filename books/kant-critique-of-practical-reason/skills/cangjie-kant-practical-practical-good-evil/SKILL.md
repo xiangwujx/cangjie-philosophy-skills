@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter II, Of the Concept of an Object of Pure Practical Reason
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 善恶概念与实践对象
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 把“我想要的好东西”与“道德意义上的善”分开，追查价值判断是否以欲望为前提。
+
+## A1 — 原著中的论证线索
+
+康德反转传统上先规定善的对象、再据此制定意志原则的路径：纯粹实践理性先由道德法则规定意志，善恶概念随后才获得实践意义。由此，不能以幸福、快感或利益等经验对象预先定义道德上的善。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
