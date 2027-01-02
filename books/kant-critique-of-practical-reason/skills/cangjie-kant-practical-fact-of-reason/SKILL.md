@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter I, section on the deduction of the fundamental principles; Chapter III
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 理性事实与道德意识的根据
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 先区分经验事实、逻辑证明与实践理性事实，再说明道德法则如何在意识中直接呈现为无条件约束。
+
+## A1 — 原著中的论证
+
+康德以道德法则意识作为“理性的事实”：它不能由经验归纳，也不能从自由的理论知识演绎出来；但实践理性正是通过道德法则的无条件约束，显示其自身的立法能力，并使自由获得实践上的确证。此处应保留“实践确证”与“理论认识”的区分。
 
 ## A2 — 触发场景
 
