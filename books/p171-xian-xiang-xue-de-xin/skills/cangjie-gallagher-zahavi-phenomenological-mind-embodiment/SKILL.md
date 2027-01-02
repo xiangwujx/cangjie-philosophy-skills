@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [phenomenology, embodiment, enactivism, situated-cognition]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-intentionality, cangjie-gallagher-zahavi-phenomenological-mind-life-world, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 具身心灵：身体、行动与环境共同构成认知条件
 
 ## R — 原著依据
