@@ -1029,3 +1029,15 @@
 - **解释边界**：本段的鞭刑与“四十下”上限属于古代以色列法律制度，不构成现代惩罚建议。现代应用仅保留处罚须有合法依据、与责任相称、受明确限制并维护人的尊严这一有限原则，具体标准须依现行法律和人权规范。
 - **原文与研究核对**：Mechon Hadar《申命记》25:1–3希伯来文与英译 https://mechonhadar.s3.amazonaws.com/mh_torah_source_sheets/HHD5782MMCCBeyondtheBoxBW.pdf；TorahCloud《申命记》25章希伯来文与英译 https://torahcloud.org/devarim/25；Chabad《申命记》25章及传统注释 https://www.chabad.org/library/bible_cdo/aid/9989。
 - **结论**：不新增Skill；将《申命记》25:1–3补入司法证据与疑难上送卡的裁决后处置边界。P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《提摩太后书》2:1–2传递者可信度与教导能力的补充核验（2027-01-02）
+
+本轮核对 SBLGNT《提摩太后书》2:1–2，将其补入 `cangjie-bible-covenant-memory-transmission` 的比较文本，不新增独立Skill。
+
+- **文本观察**：2:1先要求提摩太在基督的恩典中得力量；2:2要求他把从保罗及众多见证人那里领受的教导，托付给可信任且有能力教导其他人的人。
+- **方法补充**：规范和知识的传承不仅依靠重复讲述，还依赖传递者的可靠性、对内容的忠实，以及将内容继续教给他人的能力；由此形成多层次传递链。
+- **与《申命记》6章的关系**：《申命记》侧重家庭日常、共同记忆和代际问答；《提摩太后书》侧重传递者筛选、托付责任和教导能力。两者互补，但不属于同一历史制度。
+- **释义边界**：2:2的 `διὰ πολλῶν μαρτύρων` 可理解为“通过许多见证人”或“在许多见证人面前”，译释存在差异；本卡不依赖该短语的单一译法。可信任和能够教导他人的要求则由句中后续表达直接支持。
+- **原文与研究核对**：SBLGNT《提摩太后书》2:1–2 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A1-2&version=SBLGNT；NET Bible词汇与语法注释 https://classic.net.bible.org/verse.php?book=2ti&chapter=2&verse=2；UBS Helps for Translators https://tips.translation.bible/tip_verse/2tim-22/；Cambridge Greek Testament Commentary https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/2/2。
+- **结论**：不新增Skill；将《提摩太后书》2:1–2补入规范记忆与代际传递卡，强化传递者可靠性、教导能力和多层传承。P220仍为35张文本方法卡、4张项目级研究工具。
