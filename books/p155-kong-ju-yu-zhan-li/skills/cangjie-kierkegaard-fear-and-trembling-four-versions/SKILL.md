@@ -7,6 +7,7 @@ source_chapter: "心境；四种亚伯拉罕叙述"
 provenance: author-structure
 tags: [kierkegaard, narrative, abraham, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-pseudonym-distance, cangjie-kierkegaard-fear-and-trembling-story-vs-argument]
+---
 
 # 四种亚伯拉罕叙述：同一故事的不同伦理后果
 
