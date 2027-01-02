@@ -6,6 +6,7 @@ source_chapter: Chapters 10, 13–15, Holism; Stability; Truth-Conditional Meani
 source_edition: Harvard University Press, 1991
 provenance: author-argument
 tags: [dummett, holism, logic, meaning, revision]
+related_skills: [cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-metaphysics-from-meaning, cangjie-dummett-proof-theoretic-harmony]
 related_skills: [cangjie-dummett-metaphysics-from-meaning, cangjie-dummett-truth-conditions-assertibility, cangjie-dummett-antirealism-bivalence]
 ---
 # 检查逻辑变更是否改变命题意义
@@ -21,6 +22,19 @@ Dummett分别讨论意义整体论、逻辑体系的稳定性、真值条件意�
 
 ## A2 — 触发场景
 当逻辑规则的改变被认为只影响推理形式、不影响命题意义，或有人把意义整体论理解为任何局部改动都会摧毁整种语言时，使用本卡。
+
+
+## I — 方法骨架
+
+逻辑规则变化可能影响命题意义，但影响范围取决于规则在推理网络和语言实践中的位置。应区分局部规则修订、意义理论变更与整体逻辑框架替换。
+
+## A1 — 原著/项目中的应用
+
+达米特分别讨论意义整体论、逻辑体系稳定性、真值条件意义理论以及实在论与意义理论的关系，说明逻辑规则与意义之间可能存在系统性依赖。
+
+## A2 — 触发场景
+
+当逻辑规则的改变被认为只影响推理形式、不影响命题意义时，使用本卡检验规则变化的语义和形而上学后果。
 
 ## E — 分析步骤
 1. 明确拟改变的逻辑规则、逻辑常项或意义理论假设。
