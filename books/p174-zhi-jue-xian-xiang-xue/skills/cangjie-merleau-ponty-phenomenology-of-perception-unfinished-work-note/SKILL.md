@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: cross-book-comparison-tool
 tags: [merleau-ponty, conceptual-development, flesh, lived-body, source-criticism]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject, cangjie-merleau-ponty-phenomenology-of-perception-body-schema, cangjie-merleau-ponty-phenomenology-of-perception-source-anchor-discipline]
+---
 # 跨著作演进：区分早期身体主体论与晚期肉身本体论
 
 ## R — 来源依据
