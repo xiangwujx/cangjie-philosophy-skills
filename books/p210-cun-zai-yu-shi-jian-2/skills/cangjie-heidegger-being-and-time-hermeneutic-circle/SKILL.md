@@ -3,14 +3,16 @@ name: cangjie-heidegger-being-and-time-hermeneutic-circle
 description: |
   当有人说「你先有预设，所以你的解释不算数」，因而取消一切理解的可能性时使用：循环核——承认前理解并把它们写出来；判据是「三条前理解＋一条修正方式」。适用于调研、审稿、评审、历史研究。不适用于须依盲评程序评审的事项（按盲评程序）。英文触发： the hermeneutic circle.
 source_book: 马丁·海德格尔《存在与时间》
-source_chapter: 第四部分 第五章
+source_edition: "待核；优先核验候选：Martin Heidegger, Sein und Zeit, 17. Aufl., M. Niemeyer, 1993；尚未取得正文，不代表本卡实际使用该版。"
+provenance: unverified-source-attribution
+source_chapter: "待核；解析稿内部定位：第四部分 第五章；非原著章节编号"
 tags: [heidegger, method, cangjie]
 related_skills: [cangjie-heidegger-being-and-time-idle-talk, cangjie-heidegger-being-and-time-vulgar-time, cangjie-heidegger-being-and-time-projection-as-possibility]
 ---
 
 # 先有前理解，不是恶性循环
 
-## R — 原文 / 原著方法论资源
+## R — 解析稿转述／推断（待原典核验）
 
 解析述解释学：解释奠基在理解之上，解释学循环是理解的本质结构（第四部分 第五章）；本书以现象学描述为方法，以解释学（理解的自我澄清）为进路（1.3）。
 
@@ -59,8 +61,8 @@ related_skills: [cangjie-heidegger-being-and-time-idle-talk, cangjie-heidegger-b
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：原解析稿内部锚点已降级为待核，不作为原著章节定位；R段为解析稿转述／推断，尚未核对原典。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《存在与时间》（解析稿：马丁·海德格尔《存在与时间》Y.md）
+- **当前依据**：卡片自述依据解析稿“马丁·海德格尔《存在与时间》Y.md”；该解析稿当前未取得，不能视为已核读底本。
 - **蒸馏日期**：2026-12-23。
