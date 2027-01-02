@@ -4,6 +4,7 @@ description: |
   当一门研究试图建立自己的对象和方法，却发现其核心概念本身属于它正在批判的思想传统时，使用德里达关于文字学科学性的讨论。核心要求是让正面经验研究与概念史解构相互校验；不要将其简化为“自我注销的科学”。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapter III, especially pp.122–125
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_methodological_argument
 tags: [derrida, grammatology, positive-science, deconstruction, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-off-track-reading, cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-book-end]
