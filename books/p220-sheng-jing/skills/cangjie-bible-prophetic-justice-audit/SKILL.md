@@ -150,7 +150,9 @@ related_skills: []
 - **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17；《弥迦书》6:6–8、6:9–16。
 - **来源层级**：经文结构为原文依据；“公共伦理检验”是本项目的结构提炼与当代操作化，不冒称经文原句或现代作者原有术语。
 - **文本范围**：本项目暂按新教 66 卷正典；此范围不代表其他传统正典。
-- **底本入口**：https://ebible.org/hebwlc/\n- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。\n- **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
+- **底本入口**：https://ebible.org/hebwlc/
+- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。
+- **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
 - **中文工作译本**：1919 年《和合本》；引用时须标明译本。
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT，《雅各书》5:1–6 https://www.thekoinebible.com/text/sblgnt/james/05.html。
