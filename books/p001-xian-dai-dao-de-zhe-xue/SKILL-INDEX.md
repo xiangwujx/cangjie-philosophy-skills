@@ -1,5 +1,7 @@
 # G.E.M.安斯康姆《现代道德哲学》 · Skill 索引
 
+> **原著重建版：** 8 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1958-original/SKILL-INDEX.md)及[来源记录](rebuild-1958-original/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`G.E.M.安斯康姆《现代道德哲学》LY.md`
 - 卡片数：7
 
