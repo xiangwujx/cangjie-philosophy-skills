@@ -4,9 +4,12 @@ description: |
   当你要解释宗教教义、神性谓词或宗教表象的人的意义时使用：从宗教对象和谓词出发，辨认其中被对象化的人类能力、情感与关系，再把神学表达还原为人本学表达；判据是“宗教谓词—人的对应能力/关系—对象化过程—还原解释”。适用于宗教思想文本分析，不等于对所有信仰作单一心理解释。英文触发： translate theological predicates into human terms.
 source_book: 路德维希·费尔巴哈《基督教的本质》
 source_chapter: "导论第一章第二节；第一部分；第二部分；1843年第二版序言"
+source_edition: 1841 first German edition; compare 1843 second-edition preface and George Eliot translation
+provenance: author-method
 tags: [feuerbach, anthropology, projection, cangjie]
 related_skills: [cangjie-feuerbach-essence-of-christianity-species-being, cangjie-feuerbach-essence-of-christianity-dependence-feeling]
 
+---
 # 从宗教对象还原人的本质
 
 ## R — 作者的理论依据
@@ -17,7 +20,12 @@ related_skills: [cangjie-feuerbach-essence-of-christianity-species-being, cangji
 
 先忠实理解宗教如何表达自己，再分析其神性谓词对应什么人的本质能力或关系，以及这些属性如何被表现为独立的神圣主体。
 
-## A — 触发场景
+
+## A1 — 原著中的应用
+
+费尔巴哈先分析宗教如何理解神的属性，再追查这些属性所表达的人类能力和关系。他把神学表达译回人本学语言，说明宗教对象如何成为人的本质的对象化表达；分析时仍需保留宗教文本自身的概念结构和历史语境。
+
+## A2 — 触发场景
 
 分析“上帝是爱”“上帝是智慧”“上帝全能”“神意安排”等教义表达，避免只作真假断言，却没有解释这些谓词在人类经验中意味着什么。
 
