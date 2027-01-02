@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Introduction; Book I, Analytic, Chapter I
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 纯粹实践理性与道德法则
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 先识别行动准则及其决定根据，再检验决定根据是否经验性的；若以理性自身的普遍立法形式决定意志，才进入纯粹实践原则的讨论。
+
+## A1 — 原著中的论证线索
+
+康德从纯粹实践理性的可能性出发，追问理性是否能不依赖经验欲求而直接规定意志。论证最终落在道德法则的普遍立法形式：行动准则必须能够被意愿为普遍法则，不能由幸福、利益或外在奖惩决定其道德根据。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
