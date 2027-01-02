@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, doom-tourism, ethics, environment]
 related_skills: [cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-space-view-shift]
+---
 # 末日旅游：在濒危地点审查旅行伦理
 
 ## R — 原著依据
