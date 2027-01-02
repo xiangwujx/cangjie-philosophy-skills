@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter III, Of the Motives of Pure Practical Reason
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 敬重作为道德动机
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 先确立法则，再分析法则对主体感性能力的影响；不以同情、赞许或愉悦替代义务根据。
+
+## A1 — 原著中的论证线索
+
+康德把敬重解释为道德法则对有限理性者的影响：法则本身决定意志，敬重是主体意识到法则权威时产生的特殊感受。由此，敬重不能先于法则成为道德根据，也不能被还原为对奖赏、惩罚或他人评价的情绪反应。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
