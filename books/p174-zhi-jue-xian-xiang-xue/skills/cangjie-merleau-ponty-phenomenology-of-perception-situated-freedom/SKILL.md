@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [merleau-ponty, freedom, situation, facticity]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-temporality-lived, cangjie-merleau-ponty-phenomenology-of-perception-other-person-not-inference]
+---
 # 处境中的自由：选择既有条件，也创造意义
 
 ## R — 原著依据
