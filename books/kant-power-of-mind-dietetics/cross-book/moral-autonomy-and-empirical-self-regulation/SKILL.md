@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Von der Macht des Gemüts, durch den bloßen Vorsatz seiner krankhaften Gefühle Meister zu sein（1797）
 source_chapter: 比较《实践理性批判》自律/他律与本书调摄原则。
 tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
+related_skills: [self-regulation-and-dietetics, limits-of-willpower, habit-formation-and-automaticity]
 ---
 
 # 道德自律与经验性自我调节的区分
@@ -18,6 +19,10 @@ tags: [kant, philosophy, mind-body, self-regulation, cangjie, cross-book]
 ## I — 方法论骨架
 
 道德自律与经验性自我调节的区分的核心，是把文本中的观察转化为可区分、可检验、可修正的分析程序，避免把经验相关性直接当作普遍因果律。
+
+## A1 — 原著中的应用
+
+面对一项自我调节策略，先用《实践理性批判》的自律概念检验其行动准则，再用《论心灵的力量》的经验材料评估其实际效果；两种判断分别给出，不互相替代。
 
 ## A2 — 触发场景
 
