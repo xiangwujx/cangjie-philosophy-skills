@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-absurd-as-relation
 description: |
   当需要分析荒诞感如何产生，或避免把荒诞简单归因于人的心理、世界的属性时使用。核心是重建人的统一性／理解要求与世界沉默之间不可拆分的对峙，并从具体日常经验描述其显现。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part I, “L'absurde et le suicide” and “Les murs absurdes”
 provenance: author_concept
 tags: [camus, absurd, relation, phenomenological-description, cangjie]
