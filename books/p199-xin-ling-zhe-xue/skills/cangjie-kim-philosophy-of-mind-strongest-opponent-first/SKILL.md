@@ -2,7 +2,8 @@
 name: cangjie-kim-philosophy-of-mind-strongest-opponent-first
 description: |
   当你要批评一个做法，却只挑它执行中的毛病，被批评方说「你根本没懂我们」时使用：复述核——先把对手按最强版复述、再动刀；判据是「一段最强版复述＋一条对方认可」。适用于方案评审、制度批评、学术争论、督导反馈。不适用于须依上级结论作出评价的事项（按结论）。英文触发： reconstruct the strongest opponent.
-source_book: 金在权《心灵哲学》
+source_book: Jaegwon Kim, Philosophy of Mind (2011)
+source_edition: 3rd edition, Westview Press, 2011 (project-level reading tool based on this edition)
 provenance: project-tool
 source_chapter: 3rd ed., Preface, pp.ix–x
 tags: [kim, method, cangjie]
