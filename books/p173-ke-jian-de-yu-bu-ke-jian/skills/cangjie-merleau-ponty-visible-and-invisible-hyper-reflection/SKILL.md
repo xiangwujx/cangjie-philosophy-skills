@@ -9,6 +9,7 @@ provenance: author-method
 application_type: project-level-transfer
 tags: [merleau-ponty, hyper-reflection, reflection, facticity]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-three-layer-source]
+---
 # 超反思：反思自身的生成与限度
 
 ## R — 原著依据
