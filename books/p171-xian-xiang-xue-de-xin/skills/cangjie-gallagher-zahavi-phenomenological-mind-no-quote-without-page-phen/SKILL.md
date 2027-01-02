@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: project-level-tool
 tags: [phenomenology, citation, source-integrity]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-edition-diff, cangjie-gallagher-zahavi-phenomenological-mind-case-as-evidence, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 只引用实际核到的原文和页码
 
 ## R — 来源依据
