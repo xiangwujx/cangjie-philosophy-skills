@@ -8,6 +8,7 @@ source_edition: "First edition 1966; second edition 1977; third edition 1989"
 provenance: project-tool
 tags: [chisholm, editions, bibliography, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-principle-counterexample, cangjie-chisholm-theory-of-knowledge-nine-principles, cangjie-chisholm-theory-of-knowledge-no-quote-without-page]
+---
 # 按版本追踪认识论定义与原则的修订
 
 ## R — 项目级依据
