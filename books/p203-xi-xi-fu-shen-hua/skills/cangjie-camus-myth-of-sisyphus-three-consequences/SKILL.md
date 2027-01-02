@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-three-consequences
 description: |
   当需要解释加缪如何从荒诞推导生存态度时使用。核心是准确重建反抗、自由、激情三项后果及其相互关系；不可把它们改写为通用管理步骤或完整规范伦理学。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part I, “La liberté absurde”
 provenance: author_concept
 tags: [camus, revolt, freedom, passion, cangjie]
