@@ -1,14 +1,14 @@
 # 休斯顿·史密斯《人的宗教》 · Skill 索引
 
 - 源稿：`休斯顿·史密斯《人的宗教》.md`
-- 卡片数：7
+- 卡片数：5（原7项合并精简2项）
+- 当前材料边界：已核验英文版本谱系、部分前言/目录信息、中文译本书目和相关方法论文献；未取得可逐句核验的全书正文。
+- 当前卡片区分作者的理论纲领与项目级版本、引文及比较方法工具。
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-book-type-split` | 书体按通识读，纲领按主张审 | 当教材读它，当论文审它。 |
-| 2 | `cangjie-perennialism-flag` | 常青哲学纲领：默认不接受 | 各教同峰，是个主张，不是常识。 |
-| 3 | `cangjie-three-editions-smith` | 三版中译：页码互不通用 | 444 页、390 页、插图本，三套页码。 |
-| 4 | `cangjie-page-priority` | 页数以 2006 修订版为准，且逐条待核 | 先指定一个基准版，再谈页码。 |
-| 5 | `cangjie-mysticism-critique` | 神秘主义比较的三条批评线 | 不同传统的神秘经验，未必是同一件事。 |
-| 6 | `cangjie-no-verbatim-smith` | 未获全文：不造一句「史密斯说」 | 没核过的话，不许加引号。 |
-| 7 | `cangjie-anchor-world-religions` | 锚点：The World's Religions＋版次 | 改过名的书，报原名也要报新名。 |
+| 1 | `cangjie-book-type-split` | 书体与解释纲领分开审查 | 区分通识导论的材料价值与作者理论立场。 |
+| 2 | `cangjie-perennialism-flag` | 常青哲学纲领：作为命题检验，不当作常识 | 检验跨宗教共同核心或终极实在主张。 |
+| 3 | `cangjie-three-editions-smith` | 版本谱系与引注：原版、1991修订及三种中译 | 确认版本、篇章差异和页码归属。 |
+| 4 | `cangjie-mysticism-critique` | 比较宗教的三层方法论校正 | 区分Katz、W. C. Smith、J. Z. Smith的不同论题。 |
+| 5 | `cangjie-no-verbatim-smith` | 原文未核：不造直接引语 | 未取得全文时区分原文、目录、评论和转述。 |
