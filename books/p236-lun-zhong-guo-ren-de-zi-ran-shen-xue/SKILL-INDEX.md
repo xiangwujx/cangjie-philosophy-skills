@@ -1,14 +1,27 @@
 # 戈特弗里德·莱布尼茨《论中国人的自然神学》 · Skill 索引
 
 - 源稿：`戈特弗里德·莱布尼茨《论中国人的自然神学》Y.md`
-- 卡片数：7
+- 卡片数：5（原7项整合为5项）
+- 原著文本结构：1716年未完成手稿；四个主题部分；Kortholt编辑的75个小节。
+- 文本史纠错：收信人为Nicolas-François Rémond（德雷蒙）；Kortholt 1734年版卷II、Dutens 1768年版卷IV；不是1731年由Rémusat刊行。
+- 译本状态：秦家懿1997年译文、庞景仁1981—1982年译文，以及商务印书馆2026年第10卷目录收录的新版译文。
+- 方法边界：区分礼仪之争语境、莱布尼茨对“理气”的概念转译，以及伏羲卦象与二进制的形式对应/历史影响。
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-letter-form-anchor` | 长信体无分章：用问题序列作锚 | 没有章节，就按问题排锚点。 |
-| 2 | `cangjie-five-segments` | 五段问题序列 | 唯物论之辨、理气、名实、二进制、传教结论。 |
-| 3 | `cangjie-translation-crosscheck` | 迻译＋中文学界稳定引文互校 | 自己译，但拿别人的引文对一遍。 |
-| 4 | `cangjie-rites-controversy` | 礼仪之争：读它先读禁令 | 不读 1704、1715 两道禁令，读不懂这封信。 |
-| 5 | `cangjie-li-qi-anatomy` | 理与气的解剖 | 他要把「理」从唯物论里救出来。 |
-| 6 | `cangjie-binary-fuxi` | 伏羲与二进制：发现还是附会 | 八卦能对上二进制，不等于古人用了二进制。 |
-| 7 | `cangjie-anchor-chinese-theology` | 锚点：Discours 1716／1731＋问题段 | 写法文年、刊行年、问题段。 |
+| 1 | `cangjie-letter-form-anchor` | 文本结构与引注：四个原稿部分＋Kortholt的75节 | 核对手稿、题名、收信人、版本、结构和引注。 |
+| 2 | `cangjie-translation-crosscheck` | 译本互校：法文底本与中文译本并行 | 比较法文、英文和不同中文译本。 |
+| 3 | `cangjie-rites-controversy` | 历史语境：德雷蒙通信与中国礼仪之争 | 重建写作契机、来源文本和教廷裁决背景。 |
+| 4 | `cangjie-li-qi-anatomy` | 跨传统概念转译：理、气与自然神学 | 分析中国原典、传教士中介与莱布尼茨解释框架。 |
+| 5 | `cangjie-binary-fuxi` | 伏羲卦象与二进制：形式对应和历史影响分开检验 | 区分数学映射、莱布尼茨解释和历史传播证据。 |
+
+## 本轮整合说明
+
+- 原`cangjie-five-segments`删除：所谓“五段”不是原稿结构；原稿四部分，75节是Kortholt编辑编号。
+- 原`cangjie-anchor-chinese-theology`合并入`cangjie-letter-form-anchor`：统一题名、收信人、版本和引注信息。
+- 收信人纠正为Nicolas-François Rémond（德雷蒙），不是Rémusat。
+- 出版史纠正为Kortholt 1734年版卷II、Dutens 1768年版卷IV；1731年刊行说删除。
+- 中译状态纠正：已存在秦家懿1997年译本、庞景仁1981—1982年译文；2026年商务印书馆第10卷目录也收录该文。
+- 礼仪之争背景补入1704年`Cum Deus optimus`、1715年`Ex illa die`和1742年`Ex quo singulari`，并区分德雷蒙寄送的三种文本。
+- “理气解剖”改为原典概念—传教士中介—莱布尼茨范畴投射的分析链。
+- 伏羲与二进制卡明确区分形式映射、莱布尼茨解释和历史影响证据。
