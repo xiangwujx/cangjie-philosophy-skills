@@ -408,3 +408,8 @@ Google Books已定位1952年论文集 *Varia variorum* 的数字化书目记录�
 ## 本轮进度补充（2026-12-31）：第三章原始抽印本馆藏定位
 
 新增定位UCLA Paul Friedländer Papers（Collection 1551）中Snell《Die Welt der Götter bei Hesiod》独立抽印本，Box 40, Item 2051，pp.97–124，带批注。馆藏异地存放，需提前申请调阅，尚无在线扫描；不代表已取得原文。详见SOURCE-AUDIT第94节。
+
+
+## 1952年独立论文检索子任务状态
+
+用户已于2026-12-31决定结案Bruno Snell 1952年论文“Homer und die Entstehung des geschichtlichen Bewußtseins bei den Griechen”（pp.2–12）的全文检索。全文未取得；书目身份、页码、五所日本大学馆藏线索、京都大学等馆的校外阅览/复制规则及实体购买线索已记录。不得重复旧检索路径，除非出现新全文/新馆藏线索或用户重新要求。此子任务结案不改变《精神的发现》整本书项目仍在进行中的状态，详见SOURCE-AUDIT.md第95节。
