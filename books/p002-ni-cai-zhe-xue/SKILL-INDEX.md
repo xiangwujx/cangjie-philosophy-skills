@@ -1,5 +1,7 @@
 # H.L.门肯《尼采哲学》 · Skill 索引
 
+> **原著重建版：** 10 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1913-third-edition/SKILL-INDEX.md)及[来源记录](rebuild-1913-third-edition/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`H.L.门肯《尼采哲学》.md`
 - 卡片数：10
 
