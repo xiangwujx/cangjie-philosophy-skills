@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 61–74"
 provenance: author-argument
 tags: [chisholm, epistemic-principles, foundationalism, empirical-knowledge]
 related_skills: [cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-levels-of-evidence, cangjie-chisholm-theory-of-knowledge-three-editions]
+---
 # 十条实质性认识论原则：从确定性到经验知识
 
 ## R — 原著依据
