@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-use-theory
 description: |
   当需要理解一个词或表达式的意义时，检查它在具体语言实践中的使用方式、规则和语法位置。适用于分析日常语言、专业术语和语境差异；不能把“意义即使用”简化为只列几个场景或搭配。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第3章§7；第9章§2
 provenance: author_conceptual_resource
 tags: [chenjiaying, meaning-as-use, language, cangjie]
