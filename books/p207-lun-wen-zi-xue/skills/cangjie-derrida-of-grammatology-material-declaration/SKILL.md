@@ -4,6 +4,7 @@ description: |
   用于《论文字学》的版本、原文、译本、引文和同期著作归属控制。记录本轮核读的1974年印次（版权页标1967年）、法文页码、辅助译本与第三方扫描限制；防止将项目转述冒充原文。
 source_book: 雅克·德里达《论文字学》
 source_chapter: 全书版本与引证控制
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: project_source_control
 tags: [derrida, source-control, edition, citation, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-book-end, cangjie-derrida-of-grammatology-off-track-reading]
