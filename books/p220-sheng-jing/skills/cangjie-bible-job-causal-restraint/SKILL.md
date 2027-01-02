@@ -5,7 +5,7 @@ description: |
 source_book: 《圣经》
 source_chapter: 《约伯记》1–2；38–42
 tags: [bible, wisdom, job, causal-inference, moral-attribution]
-related_skills: []
+related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-personal-responsibility-and-repentance, cangjie-bible-lament-structured-complaint]
 ---
 
 # 苦难不能自动证明有罪：约伯叙事中的因果克制
