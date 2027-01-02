@@ -7,7 +7,7 @@ source_chapter: Part I, Chapter III, pp.111–119; Part II, Chapter I, pp.149–
 source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_argument
 tags: [derrida, violence-of-writing, ethnocentrism, Levi-Strauss, cangjie]
-related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-trace]
+related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence-dr, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-trace]
 ---
 
 # 文字、分类与暴力：从列维-施特劳斯到卢梭
