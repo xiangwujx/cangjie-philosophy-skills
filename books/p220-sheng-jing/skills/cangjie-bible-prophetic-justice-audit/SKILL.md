@@ -3,7 +3,7 @@ name: cangjie-bible-prophetic-justice-audit
 description: |
   当某种宗教、道德或公共身份宣称与现实行为可能不一致时使用：先识别礼仪／身份主张，再检查司法公正、弱者处境与权力行为，最后提出可观察的纠正要求。源自《阿摩司书》5:21–24、《以赛亚书》1:10–17、《弥迦书》6:6–8 的先知性论证结构；不适用于把所有宗教仪式一概判为虚伪的场景。
 source_book: 《圣经》
-source_chapter: 《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；《何西阿书》4:1–6、6:4–6；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
+source_chapter: 《阿摩司书》1:3–2:16、5:21–24、8:4–7；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；《何西阿书》4:1–6、6:4–6；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
 tags: [bible, prophets, justice, ethics, public-practice]
 related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, cangjie-bible-status-bias-audit, cangjie-bible-periodic-debt-release-and-land-restoration, cangjie-bible-public-grievance-and-restitution-process]
 ---
@@ -22,6 +22,15 @@ related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, ca
 
 
 
+
+
+### 比较文本：《阿摩司书》1:3–2:16的列国判词与一致标准
+
+阿摩司以“三番四次”的公式依次宣告对大马士革、非利士、推罗、以东、亚扪、摩押和犹大的审判，最后将判词转向以色列。前面的判词集中指向战争残暴、人口掳掠、盟约背弃等行为；最后对以色列的控诉则具体指出出卖义人和穷人、压迫贫困者及扭曲司法。
+
+该编排补充本卡的**标准一致性检查**：先明确评价所依据的行为标准，再检验该标准是否同样适用于外部群体和自身群体；不能只谴责外部敌人的暴力，却为本群体的剥削和不公开脱。
+
+**边界**：列国判词属于古代先知对战争和国家暴行的审判修辞，不是现代国际法条文，也不授权对当代民族、国家或群体作集体惩罚。
 
 ### 比较文本：《何西阿书》4:1–6、6:4–6的盟约忠诚与礼仪实践
 
