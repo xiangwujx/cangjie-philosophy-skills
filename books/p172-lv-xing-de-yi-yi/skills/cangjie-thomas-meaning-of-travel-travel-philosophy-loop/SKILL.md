@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, travel, philosophy, inquiry]
 related_skills: [cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-grand-tour, cangjie-thomas-meaning-of-travel-space-view-shift]
+---
 # 旅行与哲学双向塑造：以问题推进认识
 
 ## R — 原著依据
