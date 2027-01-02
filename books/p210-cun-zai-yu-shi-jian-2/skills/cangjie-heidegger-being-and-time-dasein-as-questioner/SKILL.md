@@ -3,14 +3,16 @@ name: cangjie-heidegger-being-and-time-dasein-as-questioner
 description: |
   当一个分析跳过提问者、直接从「客观世界」起步，因而看不见提问者的处境时使用：此在核——把追问者自身的处境写进分析；判据是「一条提问者处境＋一条它如何影响结论」。适用于调研设计、需求分析、政策研究、访谈。不适用于须依客观测量出具报告的事项（按测量报告）。英文触发： start from the one who asks.
 source_book: 马丁·海德格尔《存在与时间》
-source_chapter: 1.1 哲学级定调；第三部分（第一篇）
+source_edition: "待核；优先核验候选：Martin Heidegger, Sein und Zeit, 17. Aufl., M. Niemeyer, 1993；尚未取得正文，不代表本卡实际使用该版。"
+provenance: unverified-source-attribution
+source_chapter: "待核；解析稿内部定位：1.1 哲学级定调；第三部分（第一篇）；非原著章节编号"
 tags: [heidegger, ontology, cangjie]
 related_skills: [cangjie-heidegger-being-and-time-being-in-the-world, cangjie-heidegger-being-and-time-ontological-difference, cangjie-heidegger-being-and-time-attunement-as-lens]
 ---
 
 # 先问「谁在问」，再问「世界是什么」
 
-## R — 原文 / 原著方法论资源
+## R — 解析稿转述／推断（待原典核验）
 
 解析述定调：存在之问必须从此在的日常生活出发，因为存在之理解就寄居于此在的存在之中；这是一场「通道革命」——不问世界是什么，先问世界如何向那个操劳着的、会死的、总在解释自己的存在者显现（1.1）。
 
@@ -59,8 +61,8 @@ related_skills: [cangjie-heidegger-being-and-time-being-in-the-world, cangjie-he
 
 ## 审计信息
 
-- **V1 来源定位**：以解析稿章节锚点定位；R 段为中文转述或转述·推断。
+- **V1 来源定位**：原解析稿内部锚点已降级为待核，不作为原著章节定位；R段为解析稿转述／推断，尚未核对原典。
 - **V2 可执行性**：含触发条件、步骤、预期产出与判停条件。
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
-- **底本**：马丁·海德格尔《存在与时间》（解析稿：马丁·海德格尔《存在与时间》Y.md）
+- **当前依据**：卡片自述依据解析稿“马丁·海德格尔《存在与时间》Y.md”；该解析稿当前未取得，不能视为已核读底本。
 - **蒸馏日期**：2026-12-23。
