@@ -44,3 +44,4 @@ related_skills: [cangjie-sandel-limits-second-edition-response, cangjie-sandel-l
 ## Sources
 - Sandel, *Liberalism and the Limits of Justice*, 2nd ed. (1998), Preface, “The Limits of Communitarianism”, pp. ix–xvi.
 - Sandel's Harvard author page: https://sandel.scholars.harvard.edu/publications/liberalism-and-limits-justice
+- PagePlace公开预览PDF（含1998年第二版序言全文，pp. ix–xvi；非全书全文）：https://api.pageplace.de/preview/DT0400.9781139632492_A23702622/preview-9781139632492_A23702622.pdf

@@ -37,7 +37,10 @@ related_skills: [cangjie-sandel-limits-constituted-self, cangjie-sandel-limits-o
 7. 分析正义与善之间是完全分离、单向依赖还是相互关联，并说明该判断对权利保护和公共论证的影响。
 8. 检查善观念是否只是即时欲望的汇总，还是包含能够评价和规范欲望的独立标准；区分欲望强度与欲望的质性价值。
 9. 检查该价值标准能否说明个人目的的优先次序，以及共同体共享价值是否形成可批判的目的秩序。
-10. 汇总隐含的主体观、善观念及其正当化作用，标明尚需额外论证的规范前提。
+10. 检查权利所保护或促进的具体目的：它是否具有可说明的内在道德价值，还是仅因个人选择、共同体习惯或现行法律而被视为重要。
+11. 对宗教自由、言论自由等争议权利，区分构成性信念／身份受到影响这一事实，与该实践或目的是否值得保护的规范判断；说明权利保护所服务的善及其理由。
+12. 区分一般规则与困难案件：一般规则可减少每案重新论证第一原则的负担；当规则无法妥善处理冲突时，说明是否需要回到权利所服务的道德目的进行判断。
+13. 汇总隐含的主体观、善观念及其正当化作用，标明尚需额外论证的规范前提。
 
 **输入**：正义原则、权利主张、主体模型、公共生活设定和相关善观念。
 **预期产出**：正义优先性的层次、隐含善观念、善的规范来源、主体预设和正当化关系。
@@ -57,6 +60,7 @@ related_skills: [cangjie-sandel-limits-constituted-self, cangjie-sandel-limits-o
 - Sandel, *Liberalism and the Limits of Justice*, 2nd ed. (1998), Preface, “The Limits of Communitarianism”.
 - Cambridge University Press, chapter summary: https://www.cambridge.org/core/books/abs/liberalism-and-the-limits-of-justice/justice-and-the-good/D1A0E5A337FBDF9E0EE146666755389C
 - Cambridge University Press, 2nd edition preview, Preface, pp. ix–xvi.
+- PagePlace公开预览PDF，含第二版序言全文（pp. ix–xvi）：https://api.pageplace.de/preview/DT0400.9781139632492_A23702622/preview-9781139632492_A23702622.pdf
 
 ## 版本边界
 核心论证来自1982年第一版主体文本及1998年第二版延续的主体章节；关于两种“权利优先”主张、共同体习俗与目的论论证的明确区分，引用1998年新增序言作为后续澄清，不倒写为1982年第一版新增文本。
