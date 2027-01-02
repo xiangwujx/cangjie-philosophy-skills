@@ -9,6 +9,8 @@ provenance: project-tool
 application_type: terminology-history-tool
 tags: [nishi-amane, philosophy, translation-history, terminology]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+---
+
 # 术语史：区分概念传统、早期译法与词语创制
 
 ## R — 来源依据
@@ -16,6 +18,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie
 
 ## I — 方法骨架
 研究术语形成时，区分概念何时进入思想交流、此前有哪些译法、某个具体词形由谁何时采用、该词后来如何成为学科名称。词语创制不等于概念凭空诞生，早期译法也不等于现代含义已经固定。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 项目中的适用
+
+本卡把转为项目级阅读或引用工具；其执行步骤属于项目管理，不归为西周提出的原著方法。
 
 ## E — 项目级执行步骤
 1. 确定术语在原始文本中的首次可核用例。
