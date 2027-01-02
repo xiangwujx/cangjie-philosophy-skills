@@ -7,6 +7,7 @@ source_chapter: "第三章《绝对悖论》"
 provenance: author-concept
 tags: [kierkegaard, paradox, reason, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-offense-of-paradox, cangjie-kierkegaard-philosophical-fragments-leap-not-inference, cangjie-kierkegaard-philosophical-fragments-the-moment]
+---
 
 # 悖论是思想的激情
 
