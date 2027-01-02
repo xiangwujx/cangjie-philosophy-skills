@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, chiasm, intertwining, reversibility, écart]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter, cangjie-merleau-ponty-visible-and-invisible-perceptual-faith, cangjie-merleau-ponty-visible-and-invisible-hyper-reflection]
+---
 # 交织与可逆性：相互卷入，但不重合
 
 ## R — 原著依据
