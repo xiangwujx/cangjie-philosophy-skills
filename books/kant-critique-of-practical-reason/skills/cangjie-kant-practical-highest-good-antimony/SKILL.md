@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book II, Dialectic, Chapters I–II, especially the Antinomy of Practical Reason
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 至善概念与实践理性的二律背反
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 将道德法则的决定根据与至善作为完整实践对象的要求分开，识别二者关系中的条件和限制。
+
+## A1 — 原著中的论证线索
+
+康德把至善理解为德性与幸福相结合的完整对象，并分析两者关系为何不能靠经验必然保证。至善的二律背反要求区分：幸福不能成为道德法则的根据，但实践理性仍可要求思考德性与幸福相称的可能性。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
