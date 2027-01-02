@@ -9,6 +9,8 @@ provenance: project-tool
 application_type: text-reading-tool
 tags: [nishi-amane, dialogue, polemic, intellectual-history]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+---
+
 # 对话式论证：分清提问、回应和被批评的立场
 
 ## R — 来源依据
@@ -16,6 +18,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-anchor-by-volume, cangjie
 
 ## I — 方法骨架
 读对话式思想文本时，区分提问者提出的问题、作者的直接回答、作者转述的传统观点和作者最终认可的判断。不要把被引用或被反驳的观点误记为作者自己的立场。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 项目中的适用
+
+本卡把转为项目级阅读或引用工具；其执行步骤属于项目管理，不归为西周提出的原著方法。
 
 ## E — 项目级阅读步骤
 1. 标出对话中的提问者和回答者。
