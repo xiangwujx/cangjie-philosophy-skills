@@ -6,6 +6,7 @@ source_book: 约翰·罗尔斯《政治自由主义》
 source_chapter: "Lectures I and III, Fundamental Ideas; Political Constructivism"
 tags: [rawls, freestanding, political-conception, cangjie]
 related_skills: [cangjie-rawls-political-liberalism-reasonable-pluralism, cangjie-rawls-political-liberalism-overlapping-consensus, cangjie-rawls-political-liberalism-public-reason]
+---
 
 # 建立独立于完备性学说的政治正义观念
 
@@ -17,7 +18,11 @@ related_skills: [cangjie-rawls-political-liberalism-reasonable-pluralism, cangji
 
 将政治合作所需的共同原则与公民各自的终极人生观分开。
 
-## A — 触发场景
+## A1 — 原著中的应用
+
+罗尔斯在Lectures I and III中从民主社会公共政治文化、自由平等公民观念和公平合作出发，说明政治正义观念如何独立于特定完备性学说，并可获得多元支持。
+
+## A2 — 触发场景
 
 某项公共政策或制度原则只能通过某一宗教、道德或哲学教义来证明，无法向持不同合理信念的公民说明。
 
