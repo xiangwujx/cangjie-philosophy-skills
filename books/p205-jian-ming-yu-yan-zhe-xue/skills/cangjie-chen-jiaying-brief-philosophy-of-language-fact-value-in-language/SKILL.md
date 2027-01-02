@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-fact-value-in-language
 description: |
   当一个语言问题涉及表达式如何区分、对应或指向现实，以及语言与思想如何关联时使用。以第十五章为依据分析语言与现实，不把它泛化成未经论证的事实—价值理论。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第15章§§1–3
 provenance: author_conceptual_resource
 tags: [chenjiaying, language-reality, ontology, cangjie]
