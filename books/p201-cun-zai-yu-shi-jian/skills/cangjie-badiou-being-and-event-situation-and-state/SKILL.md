@@ -2,7 +2,8 @@
 name: cangjie-badiou-being-and-event-situation-and-state
 description: |
   当一个体系中的实际呈现与对它的再呈现、统计或管理结构不一致时使用：情势／状态双层核——分别描述情势如何呈现多，以及状态如何对情势进行再计数。适用于制度分析、统计结构、组织代表关系和历史社会研究。英文触发： situation and state.
-source_book: 阿兰·巴迪欧《存在与事件》
+source_book: Alain Badiou, L'être et l'événement (1988)
+source_edition: Seuil, 1988 (French original); Oliver Feltham English translation, Continuum, 2005; Lan Jiang Chinese translation, Nanjing University Press, 2018
 source_chapter: 沉思七至九
 provenance: author_concept_with_project_application
 tags: [badiou, ontology, cangjie]
