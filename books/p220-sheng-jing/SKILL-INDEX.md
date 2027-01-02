@@ -33,7 +33,7 @@
 | 20 | `cangjie-bible-status-bias-audit` | 身份偏待审查：检查地位是否替代了正当标准 | 《雅各书》2:1–9；比较《哥林多前书》11:17–34 | 书信中的身份偏待识别与公平接待 |
 | 21 | `cangjie-bible-eager-reception-and-source-verification` | 开放接收与回到原文核验：不盲从权威，也不预先拒绝 | 《使徒行传》17:10–12 | 叙事中的开放接收与经文核验 |
 | 22 | `cangjie-bible-daily-economic-safeguards-and-gleaning-access` | 日常经济关系中的弱者保障：限制抵押、及时付薪与保留收割剩余 | 《申命记》24:10–22；比较《利未记》19:9–18、19:33–36、《路得记》2:1–23、《路加福音》3:10–14 | 交易边界、劳动报酬、生计资源保障、角色化经济纠偏与安全拾遗可及性 |
-| 23 | `cangjie-bible-public-grievance-and-restitution-process` | 群体性申诉与公开补偿：从听取控诉到落实制度纠正 | 《尼希米记》5:1–19 | 历史叙事中的公共问责与恢复性补偿 |
+| 23 | `cangjie-bible-public-grievance-and-restitution-process` | 群体性申诉与公开补偿：从听取控诉到落实制度纠正 | 《尼希米记》5:1–19；比较《民数记》27:1–11、36:1–13 | 历史叙事中的公共问责与恢复性补偿 |
 | 24 | `cangjie-bible-differentiated-community-care` | 差异化共同体关怀：按处境选择提醒、鼓励与扶持 | 《帖撒罗尼迦前书》5:12–15；比较《撒母耳记下》9:1–13、《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12 | 书信中的差异化支持与共同体耐心 |
 | 25 | `cangjie-bible-speech-governance-and-wisdom-test` | 言语治理与智慧检验：从发言责任到行为果实 | 《雅各书》3:1–18；比较《彼得前书》3:8–17 | 书信中的言语责任、言行一致与受压回应 |
 | 26 | `cangjie-bible-orderly-communal-speaking` | 共同聚会的有序表达：以共同建造约束轮次、理解与评估 | 《哥林多前书》14:26–33、39–40；参照12:4–27、13:1–13 | 书信中的聚会发言秩序与内容评估 |
@@ -45,7 +45,7 @@
 | 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37 | 比喻中的即时救助、转介与持续照护 |
 | 33 | `cangjie-bible-project-continuity-under-threat` | 威胁下的项目连续性：风险监测、职责分配、统一警报与任务恢复 | 《尼希米记》4:7–23；比较《以西结书》33:1–9 | 历史叙事中的工程风险管理与任务连续性 |
 | 34 | `cangjie-bible-persistent-action-under-uncertainty` | 不确定条件下持续行动：不要等待完美时机 | 《传道书》11:3–6；比较《哈巴谷书》1:1–4、2:1–4 | 智慧文学中的认知限度、及时行动与持续劳作 |
-| 35 | `cangjie-bible-field-reconnaissance-before-mobilization` | 启动前的现场勘察：先核实问题，再组织共同承诺 | 《尼希米记》2:11–18 | 叙事中的现场诊断、问题定义与共同动员 |
+| 35 | `cangjie-bible-field-reconnaissance-before-mobilization` | 启动前的现场勘察：先核实问题，再组织共同承诺 | 《尼希米记》2:11–18；比较《民数记》13:17–33、14:6–9 | 叙事中的现场诊断、问题定义与共同动员 |
 | 36 | `cangjie-bible-voluntary-project-resource-mobilization` | 共同项目的自愿资源动员：需求明确、技能匹配与足量即止 | 《出埃及记》35:4–36:7；比较《历代志上》29:1–9、《历代志下》31:2–19、《以斯拉记》8:24–34、《哥林多前书》16:1–4、《哥林多后书》8:1–24、9:1–15 | 自愿资源动员、专业分工、资产交接、名册管理与分层分发 |
 | 37 | `cangjie-bible-long-term-displacement-adaptation` | 长期流散中的生活重建：扎根、维持共同体并寻求寄居地公益 | 《耶利米书》29:1–14 | 长期迁移中的家庭生计、共同体延续、寄居地公共福祉与虚假速返承诺核验 |
 
