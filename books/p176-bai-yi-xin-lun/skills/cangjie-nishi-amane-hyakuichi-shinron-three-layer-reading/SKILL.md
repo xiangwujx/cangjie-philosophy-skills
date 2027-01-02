@@ -9,6 +9,8 @@ provenance: project-synthesis
 application_type: reading-framework
 tags: [nishi-amane, reading-framework, terminology, knowledge-structure, institutions]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching]
+---
+
 # 三层阅读：术语、知识结构与规范应用
 
 ## R — 来源依据
@@ -23,6 +25,11 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, c
 3. **规范应用层**：考察人道、教法、法与教如何进入具体社会秩序。
 
 注意：关于“学属于观门、术属于行门，学先术后”的明确表述，见西周另一文本《知说三》，不能未经核验就归入《百一新论》。
+
+
+## A2 — 触发场景
+
+
 
 ## E — 项目级阅读步骤
 1. 为关键术语建立历史语义表。
