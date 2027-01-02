@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 8–17, 90–100"
 provenance: author-argument
 tags: [chisholm, evident, justification, epistemic-appraisal]
 related_skills: [cangjie-chisholm-theory-of-knowledge-levels-of-evidence, cangjie-chisholm-theory-of-knowledge-self-presenting-base, cangjie-chisholm-theory-of-knowledge-glossary-unify]
+---
 # 明证是知识定义中的必要条件
 
 ## R — 原著依据
