@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [williamson, scepticism, sensitivity, evidence, modality]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-cold-sequence, cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge]
+---
 # 怀疑论论证审查：检查证据透明性假设
 
 ## R — 原著依据
