@@ -9,6 +9,7 @@ provenance: external-method-tool
 application_type: project-level-tool
 tags: [phenomenology, eidetic-variation, concept-analysis]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-epoch, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint, cangjie-gallagher-zahavi-phenomenological-mind-intentionality]
+---
 # 想象变更：区分必要结构与偶然特征
 
 ## R — 方法来源与归属
