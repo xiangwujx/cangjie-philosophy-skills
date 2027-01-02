@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-absurd-cre
 description: |
   当需要分析加缪的荒诞创作观，尤其是艺术如何具体呈现经验、保持清醒并形成纪律时使用。它不主张给抽象观点配图，也不把创作理解为逃离荒诞或获得永恒意义的途径。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part III, “La création absurde”
 provenance: author_concept
 tags: [camus, absurd-creation, art, lucidity, cangjie]
