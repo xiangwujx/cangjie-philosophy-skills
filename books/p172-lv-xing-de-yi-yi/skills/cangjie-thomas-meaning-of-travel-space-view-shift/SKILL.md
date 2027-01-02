@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, space, place, philosophy-of-space]
 related_skills: [cangjie-thomas-meaning-of-travel-sublime-landscape, cangjie-thomas-meaning-of-travel-otherness-core, cangjie-thomas-meaning-of-travel-travel-philosophy-loop]
+---
 # 空间观影响旅行：地点不是可互换的背景
 
 ## R — 原著依据
