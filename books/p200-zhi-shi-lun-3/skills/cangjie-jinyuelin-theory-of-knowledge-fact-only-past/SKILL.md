@@ -17,7 +17,7 @@ related_skills: [cangjie-jinyuelin-theory-of-knowledge-fact-as-mixture, cangjie-
 先标时间状态，再标证据状态，最后决定陈述应称为事实、观察、推断还是预测。
 
 
-## A1 — 原著中的应用
+## A1 — 项目中的应用
 
 本工具把第十四章的事实分析与第十六章的命题证实联系起来，形成报告中区分已发生事实和未来预测的操作规则。
 
