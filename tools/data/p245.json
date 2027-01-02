@@ -3,7 +3,7 @@
   "label": "摩西·迈蒙尼德《迷途指津》",
   "author": "Moses Maimonides（约1138—1204；部分资料作1135—1204）",
   "subject": "宗教学",
-  "src": "Ad Fontes导论犹太—阿拉伯语/希伯来语/英译平行文本；Munk、Friedländer、Pines、Goodman/Lieberman及傅有德等译本书目",
+  "src": "Ad Fontes导论犹太—阿拉伯语/希伯来语/英译平行文本；Munk、Friedländer、Pines、Goodman/Lieberman及傅有德等译本书目；郭鹏山东大学教师履历",
   "cards": [
     {
       "name": "cangjie-esoteric-writing",
@@ -68,15 +68,15 @@
         "cangjie-esoteric-writing",
         "cangjie-faith-reason-jewish"
       ],
-      "r": "《迷途指津》约1190年以阿拉伯语写成，原作以希伯来字母书写，属于犹太—阿拉伯语。原作题名Dalālat al-ḥāʾirīn；后来的希伯来译本题名Moreh Nevukhim（מורה נבוכים）。二者不是同一语言的两个拼写形式。英文版本题名有Guide of/for/to the Perplexed等差异。全书三部分、178章。早期希伯来译本包括Samuel ibn Tibbon（1204）和Yehuda al-Harizi（1213）。",
+      "r": "《迷途指津》约1190年以阿拉伯语写成，原作以希伯来字母书写，属于犹太—阿拉伯语。原作题名Dalālat al-ḥāʾirīn；后来的希伯来译本题名Moreh Nevukhim（מורה נבוכים）。二者不是同一语言的两个拼写形式。英文版本题名有Guide of/for/to the Perplexed等差异。全书三部分、178章。早期希伯来译本包括Samuel ibn Tibbon初译（1204）和Yehuda al-Harizi译本（约1213），两种译本的措辞并不完全相同。Ibn Tibbon另于1213年修订自己的译本，不能把两个1213年事件混为一谈。",
       "i": "先区分原作语言、书写系统和后译题名，再按三部分与章号定位；精确引用注明译本及页码。",
-      "a1": "引用原作题名时写Dalālat al-ḥāʾirīn并说明其为犹太—阿拉伯语；引用Ibn Tibbon译本时写Moreh Nevukhim并注明1204年希伯来译本；引用Pines英译时标Part/Chapter及页码。",
+      "a1": "引用原作题名时写Dalālat al-ḥāʾirīn并说明其为犹太—阿拉伯语；引用Ibn Tibbon译本时写Moreh Nevukhim并注明1204年初译或1213年修订本；引用Pines英译时标Part/Chapter及页码。",
       "a2": "中世纪犹太哲学；阿拉伯哲学；犹太—阿拉伯语文献；多语版本研究；《迷途指津》引注；翻译史。",
       "e": [
         "注明原作语言是阿拉伯语",
         "说明原作以希伯来字母书写，属于犹太—阿拉伯语",
         "使用Dalālat al-ḥāʾirīn标原作题名",
-        "区分Moreh Nevukhim希伯来译名",
+        "区分Moreh Nevukhim希伯来译名，并标明Ibn Tibbon初译/修订本或al-Harizi译本",
         "按具体英译版本照录Guide of/for/to the Perplexed",
         "引用注明Part I/II/III及章号",
         "注明译者和版本，页码不得跨译本迁移"
@@ -90,7 +90,8 @@
         "不把Moreh Nevukhim说成阿拉伯语原题",
         "不把不同英文题名混成同一版本正式书名",
         "不把Ibn Tibbon和al-Harizi希伯来译本视为完全相同",
-        "不只写页码而不标Part/Chapter和译本"
+        "不只写页码而不标Part/Chapter和译本",
+        "不把Ibn Tibbon的1213年修订本与al-Harizi约1213年的竞争性译本混为一事"
       ]
     },
     {
@@ -133,7 +134,7 @@
         "不把Goodman/Lieberman 2024新译说成唯一标准",
         "不把Munk版阿拉伯文本误认作希伯来语原作",
         "不把公开可读或已下载说成已经通读",
-        "不混用1998、2007和2024中译本页码"
+        "不混用1998、2004和2024中译本页码；不把未经版权页确认的2007年记录标为第二版"
       ]
     },
     {
