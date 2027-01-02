@@ -7,6 +7,7 @@ source_chapter: "项目级工具；对应讲演一至三的结构"
 provenance: project-tool
 tags: [kripke-project, structure, reading, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-causal-chain, cangjie-kripke-naming-and-necessity-a-posteriori-necessity]
+---
 
 # 三次讲演：从命名到必然
 
