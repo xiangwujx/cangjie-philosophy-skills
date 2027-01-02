@@ -73,6 +73,24 @@ related_skills: []
 
 **解释边界：**8:6“以银买贫穷人”常被理解为债务奴役或将贫困者买为奴仆；具体法律机制不能仅凭这一表达完全重建。朔日和安息日的休市背景也不应被泛化为所有现代市场必须采用同一休市安排。现代应用关注交易透明、计量公平、商品质量、反强迫劳动和防止利用贫困剥夺议价能力。
 
+
+
+### 比较文本：《以赛亚书》10:1–4对不义立法与制度性剥夺的审查
+
+《以赛亚书》10:1–4把批判推进到规则制定和正式文件层面：
+
+- **10:1**：谴责制定不义法令、持续书写压迫性规定的人。
+- **10:2**：指出这些规定使贫困者无法获得公正裁判，剥夺困苦者的权利，并使寡妇成为掠夺对象、孤儿成为被侵害者。
+- **10:3–4**：追问制定和执行这些不义规则的人，在审判与灾难到来时将如何面对责任、向谁求助。
+
+本段提供一个重要的审查视角：**不公正可能在规则制定时就已被写入制度，不能只检查执行者是否违规，还要检查规则本身是否系统性剥夺弱势者的权利与救济机会。**
+
+现代操作化时，可在制度出台前及实施后检查：规则是否使特定群体难以进入申诉程序；是否把举证、时间、费用或信息负担不成比例地转嫁给弱势者；是否让掌握权力者从规则中获得不受约束的利益；是否存在名义中立、实际排斥的条款。
+
+**与既有卡的关系：**司法证据卡主要处理案件调查、证人和裁决程序；本段提醒还须审查裁判所依据的规则本身。它扩展先知性公共伦理检验卡的制度层面，不另建独立Skill。
+
+**解释边界：**希伯来文“制定不义法令”和“书写压迫”所指的具体官员身份，注释中有立法者、司法官员及书写／登记人员等不同理解；本卡不将其锁定为现代意义上的立法机关。经文谴责的是利用正式权力和文书使弱者失去公正与权利，现代制度审查是有限的规范性操作化。
+
 ## I — 方法论骨架
 
 **敬虔或道德身份的可信度，必须接受其社会实践的检验。**
@@ -147,10 +165,11 @@ related_skills: []
 
 ## 审计信息
 
-- **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17；《弥迦书》6:6–8、6:9–16。
+- **原文锚点**：WLC，《阿摩司书》5:21–24、8:4–7；《以赛亚书》1:10–17、10:1–4；《弥迦书》6:6–8、6:9–16。
 - **来源层级**：经文结构为原文依据；“公共伦理检验”是本项目的结构提炼与当代操作化，不冒称经文原句或现代作者原有术语。
 - **文本范围**：本项目暂按新教 66 卷正典；此范围不代表其他传统正典。
-- **底本入口**：https://ebible.org/hebwlc/\n- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。\n- **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
+- **底本入口**：https://ebible.org/hebwlc/
+- **比较文本**：《以赛亚书》10:1–4 NET Bible https://classic.net.bible.org/passage.php/b/o/passage.php?passage=Isa+10%3A1-4；UBS Helps for Translators, Isaiah 10:1–2 https://tips.translation.bible/story/translation-commentary-on-isaiah-101/；Keil & Delitzsch, Isaiah 10:1–4 https://bible-strong.app/commentary/en/kd/isa/10。\n- **比较文本**：《弥迦书》6:9–16 NET Bible https://classic.net.bible.org/passage.php/o/w/passage.php?passage=mic+6%3A9-16；NRSVUE https://www.biblegateway.com/passage/?search=Micah+6%3A9-16&version=NRSVUE；2025 Dr. Constable's Notes on Micah, section 6:9–16 https://soniclight.com/tcon/notes/pdf/micah.pdf。\n- **比较文本**：《阿摩司书》8:4–7希伯来文及JPS译文 https://www.sefaria.org/Amos.8.4-7；NET Bible注释 https://classic.net.bible.org/passage.php/o/w/passage.php?passage=Amo+8%3A4-6；《犹太研究圣经》对8:4–7的注释见 https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf。
 - **中文工作译本**：1919 年《和合本》；引用时须标明译本。
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT，《雅各书》5:1–6 https://www.thekoinebible.com/text/sblgnt/james/05.html。
