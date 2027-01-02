@@ -4,6 +4,8 @@ description: |
   当你写一份解析、综述而只据二手记载、书目条目与学界通识时使用：材料核——声明未获全文、未逐页核对；判据是「一条材料声明＋一条降级标记」。适用于外文未译著作、绝版书、内部资料、课程讲义。不适用于须依原文逐字校勘的研究（按原文校勘）。英文触发： no full text, no claim.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 〇·质控说明
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_source_control
 tags: [derrida, citation, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-anchor-to-work-topic, cangjie-derrida-voice-and-phenomenon-quote-downgrade, cangjie-derrida-voice-and-phenomenon-three-books-division]
 ---
