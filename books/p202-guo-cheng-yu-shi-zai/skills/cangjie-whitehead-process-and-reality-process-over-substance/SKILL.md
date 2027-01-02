@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-process-over-substance
 description: |
   当分析把对象当成静态实体，无法说明它如何生成、如何成为当前状态时使用：实际实有—合生核——以actual entity/actual occasion为基本单位，追踪其由多种条件和感受合成为一个确定现实的过程。适用于过程分析、组织生成、经验研究和理论建模。英文触发： actual entity and concrescence.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II, Sections I–III；原版印刷页31–37
 provenance: author_concept_with_project_application
 tags: [whitehead, process, ontology, cangjie]
