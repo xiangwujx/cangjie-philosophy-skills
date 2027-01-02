@@ -7,6 +7,7 @@ source_chapter: "讲演一；讲演二"
 provenance: author-concept
 tags: [kripke, names, descriptions, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-rigid-designator, cangjie-kripke-naming-and-necessity-causal-chain]
+---
 
 # 描述可以帮助确定指称，但不必构成名称的意义
 
