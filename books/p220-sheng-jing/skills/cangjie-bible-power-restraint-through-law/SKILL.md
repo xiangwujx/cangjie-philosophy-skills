@@ -3,7 +3,7 @@ name: cangjie-bible-power-restraint-through-law
 description: |
   当设计领导者或权力岗位的自我约束机制时使用：限制权力者对关键资源的无限积累，要求其持续接触并遵循共同规范，以防权力膨胀、与共同体疏离和任意偏离规则。依据《申命记》17:14–20；该段是古代以色列王权规范，不可直接等同现代宪政制度。
 source_book: 《圣经》
-source_chapter: 《申命记》17:14–20；比较《撒母耳记上》8:10–18、《彼得前书》5:1–4、《箴言》31:1–9
+source_chapter: 《申命记》17:14–20；比较《撒母耳记上》8:10–18、《以西结书》34:1–16、《马可福音》10:42–45、《约翰福音》13:1–17、《彼得前书》5:1–4、《箴言》31:1–9
 tags: [bible, deuteronomy, leadership, power, restraint, law]
 related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-prophetic-justice-audit]
 ---
@@ -43,6 +43,16 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 该段与《彼得前书》5:1–4的不可辖制、《以西结书》34章对失职牧者的责备互相呼应，补强本卡的领导方式约束：权力的正当性应通过服务和保护被治理者体现，不能以地位、支配或索取作为领导绩效。
 
+
+
+### 比较文本：《约翰福音》13:1–17的行动示范与彼此服事
+
+《约翰福音》13:1–17叙述耶稣在门徒聚餐时起身、束上毛巾、洗门徒的脚，随后说明门徒称他为主和夫子并没有错，但他既以主和夫子的身份为门徒洗脚，门徒也应彼此洗脚；他把自己的行动明确称为给门徒的“榜样”（13:14–15），并以受差者不高于差遣者说明身份与行动的关系（13:16–17）。
+
+该段为本卡补充**以实际服务约束领导身份**的行动示范：职位和权威不能成为拒绝承担低位服务的理由；领导者应以自身行动示范其要求他人遵循的共同责任。它与《马可福音》10:42–45的非支配式领导相互参照：马可强调拒绝辖制、以服事定义领导；约翰通过洗脚这一具体行动呈现主与夫子主动承担低位服务，并要求门徒彼此实践。两段互补，不另立重复卡。
+
+边界：洗脚在约翰福音中的礼仪、象征及是否构成持续性圣礼／礼仪实践，基督教传统间存在解释差异。本卡只提炼文本明确呈现的行动示范与彼此服事原则，不把特定教派的礼仪解释写成唯一结论，也不把服事误解为取消职责、授权或安全边界。
+
 ## I — 方法论骨架
 
 **权力岗位必须受到外部规范和资源边界的约束；掌权者应持续接触共同规则，并以此抑制自我膨胀和任意偏离。**
@@ -51,7 +61,7 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 ## A1 — 原著中的应用
 
-《申命记》17章并未把君王视为可以不受约束的例外者。君王的军事资源、婚姻关系和财富积累受到限制；君王还必须持有并终身诵读律法，使其统治行为持续处于共同规范之下。文本明确把这种安排与不自高于同胞、不偏离规范联系起来。《撒母耳记上》8章从百姓承担的征用、赋役和资源转移警示权力的外部成本；《彼得前书》5章则要求共同体长老自愿、积极承担牧养职责，不以职位辖制成员，不以不正当利益为动机，并以自身行为作榜样。《箴言》31:1–9进一步要求君王保持判断能力，为无力自辩者发声，并以公义维护贫困者权利。
+《申命记》17章并未把君王视为可以不受约束的例外者。君王的军事资源、婚姻关系和财富积累受到限制；君王还必须持有并终身诵读律法，使其统治行为持续处于共同规范之下。文本明确把这种安排与不自高于同胞、不偏离规范联系起来。《撒母耳记上》8章从百姓承担的征用、赋役和资源转移警示权力的外部成本；《彼得前书》5章则要求共同体长老自愿、积极承担牧养职责，不以职位辖制成员，不以不正当利益为动机，并以自身行为作榜样。《约翰福音》13:1–17通过主和夫子为门徒洗脚，示范领导者主动承担低位服务，并要求门徒彼此实践；《马可福音》10:42–45则从规范层面要求门徒群体拒绝辖制、以服事定义领导。《箴言》31:1–9进一步要求君王保持判断能力，为无力自辩者发声，并以公义维护贫困者权利。
 
 ## A2 — 触发场景
 
@@ -102,7 +112,7 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 
 - 《以西结书》34章以牧者和羊群的先知性比喻批判失职领导，并描写上帝的牧养行动；现代应用可提炼领导者的积极照护责任，但不能把古代神学意象直接等同现代公共管理职位或福利制度。
 
-- 《马可福音》10:42–45针对门徒群体中的领导抱负和权力方式，强调服事与不辖制；不能把“作众人的仆人”解释为取消专业职责、组织授权或保护边界，也不能要求受害者无条件服从领导者。
+- 《马可福音》10:42–45针对门徒群体中的领导抱负和权力方式，强调服事与不辖制；《约翰福音》13:1–17以洗脚行动示范主与夫子主动承担低位服务，并要求门徒彼此实践。两段均不等于取消专业职责、组织授权或保护边界，也不能要求受害者无条件服从领导者。约翰福音中洗脚是否构成持续性礼仪／圣礼实践存在传统解释差异，本卡不裁定该争议。
 
 ## 审计信息
 
@@ -111,7 +121,7 @@ related_skills: [cangjie-bible-delegation-and-escalation, cangjie-bible-propheti
 - **来源层级**：资源限制与持续诵读律法为文本明确内容；独立监督、审计、利益冲突管理和问责是当代制度化补充，不归为原文直接提出的现代制度。
 - **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm
 - **辅助核对**：https://www.biblegateway.com/passage/?search=Deuteronomy+17&version=WLC
-- **比较文本**：WLC《撒母耳记上》8:10–18 https://www.biblegateway.com/passage/?search=1+Samuel+8&version=WLC；SBLGNT《彼得前书》5:1–4 https://www.thekoinebible.com/text/sblgnt/1-peter/05.html；WLC《箴言》31:1–9 https://www.sefaria.org/Proverbs.31.1-9
+- **比较文本**：WLC《撒母耳记上》8:10–18 https://www.biblegateway.com/passage/?search=1+Samuel+8&version=WLC；SBLGNT《彼得前书》5:1–4 https://www.thekoinebible.com/text/sblgnt/1-peter/05.html；SBLGNT《约翰福音》13:1–17 https://www.thekoinebible.com/text/sblgnt/john/13.html；WLC《箴言》31:1–9 https://www.sefaria.org/Proverbs.31.1-9
 - **研究辅助**：https://scielo.org.za/scielo.php?pid=S0259-94222008000200001&script=sci_arttext；NET Bible《箴言》31:8–9注释 https://classic.net.bible.org/passage.php?passage=Pro+31%3A8%2C9
 - **蒸馏日期**：2027-01-02
 - **比较文本**：WLC《以西结书》34:1–16 https://www.biblegateway.com/passage/?search=Ezekiel+34&version=WLC。
