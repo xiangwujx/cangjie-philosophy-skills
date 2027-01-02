@@ -6,8 +6,6 @@
 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
 | `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
 | `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
-| `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17 | 承认预测限度，在风险可承受范围内持续行动，并依据反馈调整 | 已写入；与高成本承诺核算及受限条件下的低风险试行区分 |
-| `cangjie-bible-field-reconnaissance-before-mobilization` | 《尼希米记》2:11–18 | 先实地核实问题和约束，再形成共同问题定义并组织行动 | 已写入；与执行阶段的威胁应对及日常分层授权区分 |
 
 - 项目编号：P220
 - 书目名称：《圣经》
@@ -142,6 +140,8 @@
 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 在权力不对等条件下组织支持、选择接触路径并分阶段提出请求 | 已写入；与正式申诉程序和低风险试行谈判区分 |
 | `cangjie-bible-cross-boundary-emergency-care` | 《路加福音》10:30–37 | 接近受助者、即时帮助、转介、承担后续费用并确认照护连续性 | 已写入；与同段的修辞问题反转卡分工不同 |
 | `cangjie-bible-project-continuity-under-threat` | 《尼希米记》4:7–23 | 监测威胁、保护薄弱点、分配安全与生产职责、建立警报和恢复任务 | 已写入；与日常分层授权和高风险倡议区分 |
+| `cangjie-bible-persistent-action-under-uncertainty` | 《传道书》11:3–6；比较《雅各书》4:13–17 | 承认预测限度，在风险可承受范围内持续行动，并依据反馈调整 | 已写入；与高成本承诺核算及受限条件下的低风险试行区分 |
+| `cangjie-bible-field-reconnaissance-before-mobilization` | 《尼希米记》2:11–18 | 先实地核实问题和约束，再形成共同问题定义并组织行动 | 已写入；与执行阶段的威胁应对及日常分层授权区分 |
 
 
 
