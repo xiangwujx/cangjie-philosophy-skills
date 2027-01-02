@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book II, Dialectic, Chapter II, section III
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 纯粹实践理性的优先性
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 区分理论认识的证明权限与实践理性的必要要求，说明优先性是一种理性使用秩序，不是对理论知识的废除。
+
+## A1 — 原著中的论证线索
+
+康德讨论理论理性与实践理性共同构成理性统一体时，提出纯粹实践理性的优先性。此优先性只在共同理性利益与实践必要性范围内成立，不能被解释为实践信念可以任意推翻理论认识或扩张为对象知识。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
