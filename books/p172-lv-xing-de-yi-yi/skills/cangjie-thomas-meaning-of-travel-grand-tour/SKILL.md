@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, grand-tour, education, travel-history]
 related_skills: [cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-otherness-core]
+---
 # 壮游：旅行的教育功能及其历史条件
 
 ## R — 原著依据
