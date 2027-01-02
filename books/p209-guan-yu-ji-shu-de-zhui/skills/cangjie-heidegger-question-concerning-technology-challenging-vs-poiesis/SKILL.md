@@ -4,6 +4,7 @@ description: |
   当比较不同技术活动如何对待自然和对象时，使用海德格尔对poiesis式带出与现代技术Herausfordern（促逼）的区分。重点不是简单判定某种技术“好／坏”，而是辨认对象以何种方式被揭示和组织。
 source_book: 马丁·海德格尔《关于技术的追问》
 source_chapter: Die Frage nach der Technik, 1954 Vorträge und Aufsätze, pp.20–24; compare GA7, pp.16–20
+source_edition: 1954 original publication in the Jahrbuch / lecture volume; 1954 Vorträge und Aufsätze edition; 2000 Gesamtausgabe GA 7 corrected text (author's copy revisions); Bard scan of 1954 original printing includes Hannah Arendt's annotations, which are not Heidegger's text
 provenance: author_concept
 tags: [heidegger, poiesis, challenging-forth, modern-technology, cangjie]
 related_skills: [cangjie-heidegger-question-concerning-technology-four-causes-inviting, cangjie-heidegger-question-concerning-technology-enframing]
