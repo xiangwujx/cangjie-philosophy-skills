@@ -8,6 +8,8 @@ provenance: project-tool
 application_type: source-management-tool
 tags: [nishi-amane, original-text, citation, edition-control, translation]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+---
+
 # 按卷、丁次和段落首句定位原典
 
 ## R — 来源依据
@@ -15,6 +17,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-name-before-discipline, c
 
 ## I — 方法骨架
 引用历史文本时，先固定版本，再使用原书卷次、丁次／页码和段落首句定位。现代语译本用于辅助理解，不可替代原文；凡译者补充了典故、背景或解释，必须与作者原文分层记录。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 项目中的适用
+
+本卡把转为项目级阅读或引用工具；其执行步骤属于项目管理，不归为西周提出的原著方法。
 
 ## E — 项目级执行步骤
 1. 记录作者、书名、出版年、出版者和卷次。
