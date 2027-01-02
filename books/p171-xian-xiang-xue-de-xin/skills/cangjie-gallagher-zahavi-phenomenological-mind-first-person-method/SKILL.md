@@ -9,6 +9,7 @@ provenance: author-approach
 application_type: project-level-transfer
 tags: [phenomenology, first-person, qualitative-method, cognitive-science]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-epoch, cangjie-gallagher-zahavi-phenomenological-mind-intentionality, cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint]
+---
 # 第一人称取向：描述经验，再与第三人称资料对照
 
 ## R — 原著依据
