@@ -49,3 +49,14 @@ Martin Heidegger, Sein und Zeit，1927年出版。
 - 陈嘉映在澎湃新闻访谈中回顾该译本首印五万余册、累计销售约十万册；首印数量属于译者回忆的接受史材料，不应冒充书籍版权页直接引文：https://www.thepaper.cn/newsDetail_forward_3847232
 - 2006年三联版、2012年修订译本、2015年商务印书馆中文修订第二版分别有馆藏书目记录；版次、底本与页码须按各自版权页核实，不能合并成同一连续修订序列。
 - 本轮未取得1987年版原书版权页的独立合法扫描副本，故首印数量采用译者访谈的表述“首印五万余册”，不写成精确印数。
+
+## 2027-01-02补充：Internet Archive受限借阅入口
+
+- Open Library已将1972年Max Niemeyer版《Sein und Zeit》（ISBN 9783484701090；437页）关联到Internet Archive馆藏条目：`seinundzeit0000heid`。
+- Internet Archive条目明确标注：出版年1972、出版者Max Niemeyer、德文、437页；馆藏集合为`internetarchivebooks`、`inlibrary`、`printdisabled`，并标注`Access-restricted-item: true`。这说明它属于受限馆藏借阅资料，不是可自由下载的开放文本。
+- Open Library页面提供Borrow入口；但本轮无法通过当前检索环境完成登录、借阅或正文阅读，故仅记录为一条新的合法借阅候选路径，不记为已取得正文。
+- 条目：https://archive.org/details/seinundzeit0000heid
+- Open Library版次记录：https://openlibrary.org/books/OL9043684M/Sein_Und_Zeit
+- 后续可由有资格的读者登录Open Library/Internet Archive，检查借阅资格与可用状态；如成功借阅，可在许可范围内阅读并做必要核对。不得绕过访问限制、抓取受限文件或将其改作公开下载。
+- 该馆藏是1972年版，不能未经版权页核实就写成1927年初版或GA2校订本。其与1953年第七版的文本关系可先作为待确认项。
+- 当前取得状态不变：**尚未取得可核读的原著正文**；P210继续保持in_progress。
