@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Second Part, Methodology of Pure Practical Reason; Conclusion
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 纯粹实践理性的方法论与道德陶冶
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 把道德教育的目标设为判断能力与法则意识的形成，而不是仅训练服从、外在表现或结果导向。
+
+## A1 — 原著中的论证线索
+
+康德的方法论讨论如何使道德法则对有限主体产生实践影响。其论证要求把道德法则本身呈现为行动准则的决定根据，使主体认识法则的无条件性；不能通过许诺幸福、奖赏或制造感性情绪来替代道德动机。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
