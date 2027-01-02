@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-internal-goods
 description: |
   当需要判断一种活动是否构成麦金太尔意义上的“实践”，并分析内在善、外在善、制度与美德的关系时使用。适用于伦理学、职业实践与制度分析；不能把任何活动都称为实践，也不能把内在善简化为个人兴趣。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 14, “The Nature of the Virtues”; connected with Chapters 15–16
 provenance: author_concept
 tags: [macintyre, practice, internal-goods, virtues, institutions, cangjie]
