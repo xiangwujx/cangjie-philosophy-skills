@@ -7,6 +7,7 @@ source_chapter: "§4.1 Morality and Rationality; §4.2"
 provenance: author-concept
 tags: [gert, rationality, morality, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-endorse-four-readings, cangjie-gert-definition-of-morality-two-senses-split]
+---
 
 # 道德行为在理性上可允许，不等于总是理性上必须
 
