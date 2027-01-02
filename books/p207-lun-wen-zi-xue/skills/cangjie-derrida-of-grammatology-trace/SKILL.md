@@ -4,6 +4,7 @@ description: |
   当意义或身份被设想为自足、纯粹同一、无需差异关系即可成立时，使用德里达的痕迹与延异概念分析其构成条件。痕迹不是可收集的缺席清单，延异也不是静态差别；需结合差异、间隔、重复和时间化理解。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapter II, especially pp.68–71, 89–96, 102–103; Part II, Chapter II, pp.205–207
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, trace, differance, archi-writing, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-grammatology-paradox]
