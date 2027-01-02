@@ -66,3 +66,4 @@ related_skills: [cangjie-anchor-gita, cangjie-translation-trio, cangjie-three-pa
 - **V3 边界审查**：把原“未读声明”升级为可操作的证据分层规则，避免把未核验当成永久限制。
 - **底本范围**：本项目仓库当前未保存梵文原本和校勘记。
 - **蒸馏日期**：2026-12-24；本轮重蒸馏：2027-01-02
+---
