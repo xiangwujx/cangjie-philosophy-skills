@@ -16,6 +16,16 @@
 | cangjie-three-labels | 区分文本明示、分析推断与外部史料 | 保留为项目级证据分层工具 | 原 Skill 保留 |
 | cangjie-bracket-metaphysics | 对神学真伪问题采取悬置立场 | 保留为可选研究立场，不得强制所有任务采用 | 原 Skill 保留 |
 
+## 旧卡正文存档
+
+以下五张已合并或停用的旧卡正文已从活动 `skills/` 目录移出，完整保存在本归档目录：
+
+- [cangjie-canon-not-one-book.md](legacy-project-tools-20261224/cangjie-canon-not-one-book.md)
+- [cangjie-canon-boundary-stance.md](legacy-project-tools-20261224/cangjie-canon-boundary-stance.md)
+- [cangjie-verse-anchor.md](legacy-project-tools-20261224/cangjie-verse-anchor.md)
+- [cangjie-anchor-bible.md](legacy-project-tools-20261224/cangjie-anchor-bible.md)
+- [cangjie-sy-wy-double.md](legacy-project-tools-20261224/cangjie-sy-wy-double.md)
+
 ## 归档理由
 
 1. 两张正典范围卡关注同一问题链：范围选择、认定传统、分析单元及框架代价，合并后避免重复步骤。
