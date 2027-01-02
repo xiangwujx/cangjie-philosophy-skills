@@ -3,7 +3,7 @@ name: cangjie-bible-differentiated-community-care
 description: |
   当共同体成员处于不同困难状态，需要决定如何支持而非一律训诫时使用：对持续扰乱共同秩序的行为作必要提醒，对灰心者给予鼓励，对软弱者提供持续支持，并对所有人保持耐心；同时避免以恶报恶。依据《帖撒罗尼迦前书》5:12–15，重点5:14。该卡是共同体牧养劝勉，不是临床诊断或专业治疗方案。
 source_book: 《圣经》
-source_chapter: 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12
+source_chapter: 《帖撒罗尼迦前书》5:12–15；比较《撒母耳记下》9:1–13、《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12
 tags: [bible, paul, community-care, differentiated-support, patience, pastoral-care]
 related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-staged-community-conflict-resolution, cangjie-bible-conscience-disagreement-accommodation, cangjie-bible-cross-boundary-emergency-care]
 ---
@@ -48,6 +48,19 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 - **支持应有可说明的理由**：记录接待和资源支持的目的、对象及边界，允许共同体成员提出合理质疑。
 
 两封信的判断标准处于特定基督论争议和早期教会接待巡回传道者的背景，不能将其直接等同现代组织的政治审查或一般性排斥规则。现代应用须依据可验证的欺诈、伤害和利益冲突证据，保护思想表达、合法求助和非暴力异议。
+
+
+### 比较文本：《撒母耳记下》9:1–13对前朝弱势成员的持续照护
+
+大卫询问扫罗家是否还有存留之人，说明自己希望因约拿单的缘故向其施行慈爱。洗巴向大卫报告约拿单的儿子米非波设仍在，并说明其身体状况；大卫召他入宫，明确表示不要惧怕，归还扫罗家土地，并安排洗巴及其家人耕作供养，同时让米非波设常在王桌前吃饭。叙事把既有关系承诺落实为土地、生活供给和持续的共同席位。
+
+该段补充本卡的**持续性与尊严型照护**：
+- 识别因政权更替、家族失势或身体障碍而容易被遗忘的脆弱成员。
+- 将关怀落实为稳定资源、生活保障和持续参与，而非一次性施舍。
+- 不只提供生存物资，也通过共同席位和关系承认维护当事人的社会尊严。
+- 明确谁负责日常供给和土地管理，避免承诺停留在掌权者口头善意。
+
+**历史边界**：该段以古代王室恩惠和王权土地安排为背景，不能将其等同现代社会保障、土地权利或政治庇护制度；现代照护必须尊重当事人的选择、财产权和自主生活，不以依附掌权者作为受助条件。米非波设的身体状况也不应被简化为其个人能力或价值的判断。
 
 ## I — 方法论骨架
 
@@ -114,10 +127,10 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12。
+- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14；比较WLC《撒母耳记下》9:1–13；SBLGNT《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12。
 - **原文可核范围**：希腊文数字文本；重点核对帖前5:14四个命令动词及其对象类别，来13:1–3款待陌生人和记念囚犯，犹22–23的差异化怜悯及其文本异文，约二7–11与约三5–12的款待边界和权力滥用。
 - **来源层级**：针对失序者、灰心者、软弱者分别提醒、鼓励、扶持，并对所有人保持耐心，为原文依据；情境记录、支持计划和复核流程为当代操作化。
-- **底本入口**：SBLGNT《约翰二书》《约翰三书》https://ebible.org/grcsbl/2JN01.htm；https://ebible.org/grcsbl/3JN01.htm；《希伯来书》13章 https://ebible.org/grcsbl/HEB13.htm；《犹大书》https://ebible.org/grcsbl/JUD01.htm；https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
+- **底本入口**：WLC《撒母耳记下》9章 https://ebible.org/hebwlc/2SA09.htm；SBLGNT《约翰二书》《约翰三书》https://ebible.org/grcsbl/2JN01.htm；https://ebible.org/grcsbl/3JN01.htm；《希伯来书》13章 https://ebible.org/grcsbl/HEB13.htm；《犹大书》https://ebible.org/grcsbl/JUD01.htm；https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
 - **辅助核对**：https://www.biblegateway.com/passage/?search=1+Thessalonians+5&version=SBLGNT
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT《马太福音》25:31–46 https://www.thekoinebible.com/text/sblgnt/matthew/25.html。
