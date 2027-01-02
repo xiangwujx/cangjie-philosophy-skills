@@ -9,6 +9,7 @@ provenance: author-thesis
 application_type: epistemological-framework
 tags: [williamson, evidence, knowledge, evidential-probability]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-knowledge-first, cangjie-williamson-knowledge-and-its-limits-modal-epistemology, cangjie-williamson-knowledge-and-its-limits-assertion-norm]
+---
 # 证据与知识：不要把证据等同于可随时报告的信息
 
 ## R — 原著依据
