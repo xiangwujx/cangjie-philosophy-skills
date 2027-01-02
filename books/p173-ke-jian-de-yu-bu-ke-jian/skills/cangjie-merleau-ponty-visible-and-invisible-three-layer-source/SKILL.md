@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: source-audit-tool
 tags: [merleau-ponty, unfinished-manuscript, editorial-history, source-criticism]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-hyper-reflection, cangjie-merleau-ponty-visible-and-invisible-intertwining]
+---
 # 未完成遗稿：区分手稿、工作笔记、编者整理与数字转录
 
 ## R — 来源依据
