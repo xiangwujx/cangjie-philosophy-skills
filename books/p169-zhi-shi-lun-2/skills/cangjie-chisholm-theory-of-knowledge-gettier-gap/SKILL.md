@@ -8,6 +8,7 @@ source_edition: "Third edition, Prentice-Hall, 1989, pp. 90–100"
 provenance: project-tool
 tags: [chisholm, gettier, defective-evidence, knowledge, project-tool]
 related_skills: [cangjie-chisholm-theory-of-knowledge-evident-core, cangjie-chisholm-theory-of-knowledge-defeater-check, cangjie-chisholm-theory-of-knowledge-three-editions]
+---
 # 检查真信念是否具有缺陷性明证
 
 ## R — 原著依据
