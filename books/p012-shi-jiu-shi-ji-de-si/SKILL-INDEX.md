@@ -1,5 +1,7 @@
 # 乔治·赫伯特·米德《十九世纪的思想运动》 · Skill 索引
 
+> **原著重建版：** 18 张方法 Skill，独立依据原始文本建立，见[重建版索引](rebuild-1936-edited-lectures/SKILL-INDEX.md)及[来源记录](rebuild-1936-edited-lectures/SOURCE-RECORD.md)。本页以下仍为原目录卡片索引，不与重建版混计。
+
 - 源稿：`乔治·赫伯特·米德《十九世纪的思想运动》LY.md`
 - 卡片数：8
 
