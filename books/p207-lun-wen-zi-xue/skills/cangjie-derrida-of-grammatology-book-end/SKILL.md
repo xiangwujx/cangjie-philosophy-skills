@@ -4,6 +4,7 @@ description: |
   当知识表达被限制在线性、单向、封闭的“书”式结构时，使用德里达关于线性书写与书籍总体性终结的分析，重新考察信息组织和阅读方式。这里的“书的终结”不是纸质书消失，也不是简单主张碎片化。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Part I, Chapter III, especially pp.128–129
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, end-of-book, linear-writing, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-grammatology-paradox, cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-material-declaration]
