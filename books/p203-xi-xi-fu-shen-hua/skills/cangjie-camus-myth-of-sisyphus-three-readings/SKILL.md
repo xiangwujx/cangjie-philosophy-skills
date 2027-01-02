@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-three-readings
 description: |
   用于《西西弗神话》的项目级文本解释：先辨认作品文体与术语层次，再以四部结构检验不同读法能否解释全书。不得将本项目的“第三种读法”说成加缪本人提出的方法。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: 全书四部；序言及各部结论
 provenance: project_interpretive_tool
 tags: [camus, interpretation, genre, concept-analysis, cangjie]
