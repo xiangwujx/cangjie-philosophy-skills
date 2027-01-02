@@ -7,6 +7,7 @@ source_chapter: "引言；§1"
 provenance: author-structure
 tags: [gert, metaethics, definition, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-four-step-screening, cangjie-gert-definition-of-morality-hidden-stance-check]
+---
 
 # 先界定“道德”这个研究对象，再讨论实质理论
 
