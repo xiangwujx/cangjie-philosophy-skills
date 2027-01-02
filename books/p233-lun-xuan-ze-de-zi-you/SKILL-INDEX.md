@@ -1,14 +1,15 @@
 # 安瑟尔谟《论选择的自由》 · Skill 索引
 
 - 源稿：`安瑟尔谟《论选择的自由》Y.md`
-- 卡片数：7
+- 卡片数：5（原7项整合为5项）
+- 原著方法：师生对话论证；以意志正直性界定自由；与《论真理》《论魔鬼的堕落》形成概念互参。
+- 项目级工具：拉丁文本锚点、校勘本说明和自译标注；不将书目/翻译合规事项机械拆成多个Skill。
+- 材料边界：本轮未找到通行完整单行中译本；《信仰寻求理解》不收录本书。
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-chapter-anchor-dialogue` | 锚点：章次（1—14） | 十四章的对话，报章最准。 |
-| 2 | `cangjie-own-translation-strict` | 据拉丁原文迻译：标清、不掺中译 | 自己译的就写“据拉丁原文迻译”。 |
-| 3 | `cangjie-dialogue-genre` | 师生对话体：问答即论证 | 学生提问不是修辞，是论证的推进器。 |
-| 4 | `cangjie-freedom-for-rectitude` | 自由＝为正直而守的能力 | 自由不是想选什么就选什么。 |
-| 5 | `cangjie-twin-treatises` | 与《论魔鬼的堕落》互参 | 自由的定义，在另一篇里才用起来。 |
-| 6 | `cangjie-no-chinese-standard` | 无通行中译：先交代，再动笔 | 没有标准中译，就先说清楚。 |
-| 7 | `cangjie-anchor-de-libertate` | 锚点：De Libertate Arbitrii＋Schmitt 本 | 报拉丁题、年代、校勘本、章次。 |
+| 1 | `cangjie-chapter-anchor-dialogue` | 引注：拉丁题名＋Schmitt校勘本＋十四章 | 核验拉丁文本、章节与页码。 |
+| 2 | `cangjie-own-translation-strict` | 无完整通行中译时：据拉丁校勘本自译并标明 | 处理中文译本状态与自译责任。 |
+| 3 | `cangjie-dialogue-genre` | 师生对话体：问答即论证 | 还原提问、反驳与定义形成过程。 |
+| 4 | `cangjie-freedom-for-rectitude` | 自由抉择：为正直本身而保存意志正直性的能力 | 解释自由定义及其伦理神学含义。 |
+| 5 | `cangjie-twin-treatises` | 三篇对话互参：真理、自由与魔鬼堕落 | 对读三篇对话中的概念链。 |
