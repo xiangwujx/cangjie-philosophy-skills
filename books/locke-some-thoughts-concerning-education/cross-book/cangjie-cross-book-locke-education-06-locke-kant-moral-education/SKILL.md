@@ -5,6 +5,7 @@ description: |
 source_book: 约翰·洛克《教育漫谈》
 source_chapter: 见本册 BOOKS.md 结构说明
 tags: [locke, comparative-education, philosophy-of-education, critical-comparison, cangjie]
+related_skills: [cangjie-locke-education-virtue-truthfulness-and-good-nature, cangjie-locke-education-discipline-and-corporal-punishment, cangjie-locke-education-reasoned-dialogue-with-children]
 ---
 
 # 洛克与康德：道德教育、纪律与自主
@@ -52,6 +53,9 @@ tags: [locke, comparative-education, philosophy-of-education, critical-compariso
 
 ## 相关 Skills
 
+- `cangjie-locke-education-virtue-truthfulness-and-good-nature`
+- `cangjie-locke-education-discipline-and-corporal-punishment`
+- `cangjie-locke-education-reasoned-dialogue-with-children`
 
 ## 审计信息
 
