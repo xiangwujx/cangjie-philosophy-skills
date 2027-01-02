@@ -4,9 +4,12 @@ description: |
   当你分析宗教情感、祈祷或神圣对象所回应的人类需要时使用：区分自然依赖、社会关系、情感需要、信任与爱，辨认其中哪些被表达为神的属性；判据是“具体情感—现实关系/需要—宗教表达—解释边界”。不能把宗教一概解释为恐惧或无助。英文触发： analyze the human relations expressed in religious feeling.
 source_book: 路德维希·费尔巴哈《基督教的本质》
 source_chapter: "1843年第二版序言；第一部分第四章、第十二章；附录第二、三节"
+source_edition: 1841 first German edition; compare 1843 second-edition preface and George Eliot translation
+provenance: author-concept
 tags: [feuerbach, religious-feeling, dependence, cangjie]
 related_skills: [cangjie-feuerbach-essence-of-christianity-projection-and-restitution, cangjie-feuerbach-essence-of-christianity-species-being]
 
+---
 # 从宗教情感追查人的现实关系
 
 ## R — 作者的理论依据
@@ -17,7 +20,12 @@ related_skills: [cangjie-feuerbach-essence-of-christianity-projection-and-restit
 
 从宗教情感的具体内容出发，追查其对应的人类需要、关系和自我体验，并检查单一解释是否过度。
 
-## A — 触发场景
+
+## A1 — 原著中的应用
+
+费尔巴哈从依赖感、祈祷、信任、愿望和爱等不同情感分析宗教意识。尤其在祈祷问题上，他指出单纯依赖感不足以解释祈祷，还必须考虑心灵的信任、愿望以及对关怀和爱的确信。
+
+## A2 — 触发场景
 
 解释祈祷、神恩、全能、救赎、爱或依赖等宗教经验时，避免直接断言“人只是因为害怕或无助才信神”。
 
