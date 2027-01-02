@@ -1,5 +1,7 @@
 # J. J. C. 斯玛特《功利主义伦理学体系纲要》 · 仓颉 Skill 项目
 
+> **原著重建版：** 已依据目标作者原始文本独立建立 10 张方法 Skill，见[重建版索引](rebuild-1973-cambridge-edition/SKILL-INDEX.md)与[来源记录](rebuild-1973-cambridge-edition/SOURCE-RECORD.md)。原目录既有卡片继续保留，数量与重建版分别统计。
+
 - 源稿：`J. J. C. 斯玛特《功利主义伦理学体系纲要》Y.md`（名著简牍 · 哲学卷）
 - 编号：`p003`
 - 卡片：11 个，见 [Skill 索引](SKILL-INDEX.md)
