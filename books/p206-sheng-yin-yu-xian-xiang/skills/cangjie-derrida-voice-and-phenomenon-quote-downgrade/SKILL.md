@@ -4,6 +4,8 @@ description: |
   当你手上有一句广为流传的「名言」但定不到原书位置时使用：降级核——按能否多源交叉核验分级；判据是「一条降级标记＋一条不录声明」。适用于宣讲、公众号、课件、卡片制作。不适用于须依原文逐字引证的学术写作（按原文引证）。英文触发： downgrade unverified quotes.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 〇·金句核验情况
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_source_control
 tags: [derrida, citation, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-anchor-to-work-topic, cangjie-derrida-voice-and-phenomenon-material-not-full-text, cangjie-derrida-voice-and-phenomenon-not-mere-negation]
 ---
