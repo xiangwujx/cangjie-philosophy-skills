@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: project-level-transfer
 tags: [merleau-ponty, algorithm, embodiment, artificial-intelligence, limits]
 related_skills: [cangjie-merleau-ponty-visible-and-invisible-flesh-not-matter, cangjie-merleau-ponty-visible-and-invisible-intertwining]
+---
 # 算法模型的边界：形式化描述不能自动替代经验结构
 
 ## R — 原文依据
