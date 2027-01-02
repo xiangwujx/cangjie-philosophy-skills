@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, water, softness, non-contention]
 related_skills: [cangjie-laozi-daodejing-wuwei-not-inaction, cangjie-laozi-daodejing-three-treasures, cangjie-laozi-daodejing-reversal-motion]
+---
 # 水德：处下、柔弱、不争
 
 ## R — 原典依据
