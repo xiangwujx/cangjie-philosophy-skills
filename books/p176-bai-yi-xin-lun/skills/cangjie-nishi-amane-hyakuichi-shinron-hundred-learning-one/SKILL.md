@@ -9,6 +9,8 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [nishi-amane, 百教一致, moral-education, comparative-thought]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangjie-nishi-amane-hyakuichi-shinron-politics-vs-teaching]
+---
+
 # 百教一致：从多种教法中辨明共同的人道原则
 
 ## R — 原著依据
@@ -16,6 +18,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-distinguish-field, cangji
 
 ## I — 方法骨架
 比较不同思想传统时，既辨认其具体教义和制度差异，也追问其关于人的生活、行为和规范的共同问题。共同性必须通过比较和论证得出，不能先假定所有教义完全相同。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 原著中的应用
+
+西周在"Volume I discussion of 百教一致; Volume II concluding discussion of philosophy"中围绕展开讨论；本卡将原著论点与现代执行步骤分开呈现。
 
 ## E — 项目级执行步骤
 1. 列出比较对象及其历史语境。
