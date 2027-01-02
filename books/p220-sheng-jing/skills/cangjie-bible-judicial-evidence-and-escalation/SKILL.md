@@ -3,7 +3,7 @@ name: cangjie-bible-judicial-evidence-and-escalation
 description: |
   当处理涉及严重指控、事实争议或复杂案件，且需要明确证据门槛与裁决权限时使用：先充分调查，再要求多名证人支持关键指控；疑难事项提交具备制度权限的裁判者，按其裁决处理。依据《申命记》17:2–13。此卡描述古代以色列法律文本中的制度安排，不可直接当作现代法律程序或普遍司法规范。
 source_book: 《圣经》
-source_chapter: 《申命记》17:2–13；比较《民数记》35:9–34、《出埃及记》23:1–9
+source_chapter: 《申命记》17:2–13；比较《民数记》35:9–34、《出埃及记》23:1–9、《历代志下》19:4–11
 tags: [bible, deuteronomy, law, evidence, adjudication, escalation]
 related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-delegation-and-escalation]
 ---
@@ -89,6 +89,19 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 本段规定的鞭刑及“四十下”上限属于古代以色列法律情境，不是现代惩罚建议。现代应用仅保留“处罚须有合法依据、与责任相称、受明确限制并维护人的尊严”这一有限的规范性参照；具体标准由现行法律和人权规范决定。
 
+
+### 比较文本：《历代志下》19:4–11的地方裁判、中央审理与职责分置
+
+约沙法在犹大各坚固城设立审判者，要求他们敬畏上主、谨慎办事，不可有不义、偏袒或受贿；随后又在耶路撒冷设立由利未人、祭司和族长组成的审理群体，处理较高层级的宗教事务与争议。文本还分别指定亚玛利雅负责“属上主的事”，西巴第雅负责“属王的事”，利未人担任协助人员。
+
+该段为本卡补充**司法管辖与职责分置**：
+- 将日常地方案件与需要更高层级处理的争议区分，明确上送入口。
+- 让不同专业背景的人员参与审理，避免所有问题都由单一角色垄断。
+- 明确各负责人所管辖的事项和协作接口，避免责任空白或相互推诿。
+- 对裁判者强调不义、偏袒和受贿风险，确保层级增加不削弱公正要求。
+
+此段与《申命记》17:8–13的疑难案件上送安排相互参照，但属于《历代志下》对约沙法司法改革的叙事呈现。其“属上主／属王”的事项划分不能直接等同现代政教分离或现代法院层级；现代应用须依现行法律确定管辖权、独立性、回避、申诉和复核机制。
+
 ## I — 方法论骨架
 
 **严重指控不能仅凭传闻处理；先查证，再达到文本规定的证据门槛；地方无法裁决的疑难事项，提交具有制度权限的裁判者。**
@@ -172,7 +185,7 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 - **原文可核范围**：希伯来文数字底本；重点核对《申命记》17:4、17:6–11及17:12–13的连续程序，并以《民数记》35:9–34补充审判前庇护和故意／非故意区分。
 - **来源层级**：调查、多证人门槛、疑难上送和裁判执行来自文本；现代独立调查、利益回避、申诉与纠错是当代程序正义的操作化补充，不归为原文明确规定。
 - **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm
-- **比较文本**：《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《申命记》25:1–3 https://torahcloud.org/devarim/25；《提摩太前书》5:19–21（SBLGNT）https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
+- **比较文本**：WLC《历代志下》19:4–11 https://ebible.org/hebwlc/2CH19.htm；《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《申命记》25:1–3 https://torahcloud.org/devarim/25；《提摩太前书》5:19–21（SBLGNT）https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
 - **司法证言与公正伦理比较**：https://www.biblegateway.com/passage/?search=Exodus+23%3A1-9&version=WLC
 - **辅助核对**：https://www.blueletterbible.org/wlc/deu/17/8/s_170008
 - **释义争议研究**：S. Krauter, “1 Tim 5:19‒21: The Beginnings of Ecclesiastical Disciplinary Law?”（2026），讨论 ἐπὶ δύο ἢ τριῶν μαρτύρων 的两种主要理解及其与《申命记》17、19章的关系：https://www.degruyterbrill.com/document/doi/10.1515/zrgk-2026-0008/html。\n- **蒸馏日期**：2027-01-02
