@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: project-level-tool
 tags: [phenomenology, case-study, evidence, cognitive-science]
 related_skills: [cangjie-gallagher-zahavi-phenomenological-mind-mutual-constraint, cangjie-gallagher-zahavi-phenomenological-mind-embodiment, cangjie-gallagher-zahavi-phenomenological-mind-no-quote-without-page-phen]
+---
 # 病例不是趣闻：说明它检验哪条主张
 
 ## R — 原著依据
