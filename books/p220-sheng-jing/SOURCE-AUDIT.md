@@ -994,3 +994,15 @@
 - **解释边界**：雅各并未否定经商、计划或获利本身；其批评对象是对未来确定性的自夸及对生命有限性的忽视。“若主愿意”属于文本信仰语境，不能被简化成现代计划文件中的免责套话。该段没有提供独立的风险评估或项目管理程序，故不另建Skill。
 - **原文与研究核对**：SBLGNT《雅各书》4:13–17 https://www.biblegateway.com/passage/?search=James+4%3A13-17&version=SBLGNT；Lorin L. Cranford, “Planning for the Future: James 4:13–17” https://cranfordville.com/IBC%20Cologne/JasStudy13_4_13-17.pdf。
 - **结论**：不新增Skill；将《雅各书》4:13–17补入《传道书》11:3–6持续行动卡的比较文本与计划谦抑边界。P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《申命记》19:15–21证人责任与虚假指控反向审查（2027-01-02）
+
+本轮核对 WLC 希伯来文本《申命记》19:15–21，将其补入 `cangjie-bible-judicial-evidence-and-escalation`，**不新增独立Skill**。
+
+- **文本结构**：19:15规定单一证人不足以确立案件，须由两名或三名证人确立；19:16–17处理恶意证人提出指控及争议双方进入裁判程序；19:18要求裁判者仔细查究证人是否作出虚假证言；19:19–21规定古代文本对虚假证人的相应制裁及其共同体威慑目的。
+- **方法补充**：司法调查不仅核实被指控者的行为，也应反向核查指控证人及其证言真实性、来源独立性和可能的恶意动机。多名证人门槛不能替代对证人本身的审查。
+- **与既有卡的关系**：《申命记》17:2–13已经覆盖严重指控调查、多证人门槛和疑难上送；《申命记》19:15–21补充恶意证言的反向审查和证人责任，属于同一司法程序体系的补充环节，不具备另立独立Skill的必要。
+- **解释边界**：19:19“以其所图待之”是古代盟约法律的具体制裁安排，不移植为现代组织或司法中的自动对等惩罚。现代应用只提炼证言真实性与恶意指控的核查要求；处分必须依据现行法律、证据标准和正当程序。
+- **原文与研究核对**：Mechon-Mamre《申命记》19章希伯来文与英译 https://new.mechon-mamre.org/p/pt/pt0519.htm；NET Bible《申命记》19:15–21 https://www.biblegateway.com/passage/?search=Deuteronomy+19%3A15-21&version=NET%3BLEB；Peter Pett, *Commentary on the Bible*, Deuteronomy 19:15–21 https://www.bibliaplus.org/en/commentaries/138/peter-petts-commentary-on-the-bible/deuteronomy/19/15-21；Jewish Theological Seminary, “A Diligent Inquiry” https://www.jtsa.edu/torah/a-diligent-inquiry/。
+- **结论**：不新增Skill；将《申命记》19:15–21补入司法证据与疑难上送卡，P220仍为35张文本方法卡、4张项目级研究工具。
