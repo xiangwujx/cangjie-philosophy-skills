@@ -10,7 +10,7 @@ related_skills: [cangjie-nagel-knowledge-case-counterexample, cangjie-nagel-know
 ---
 # 按八章结构定位知识论问题
 
-## 原著结构
+## R — 原著结构
 1. 导论
 2. 怀疑论
 3. 理性主义与经验主义
