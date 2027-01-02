@@ -103,7 +103,7 @@
 - `cangjie-bible-daily-economic-safeguards-and-gleaning-access`：约束抵押、付薪和基本生计资源取得。
 - `cangjie-bible-periodic-debt-release-and-land-restoration`：防止债务和资产损失造成永久依附。
 
-### 5. 任务启动、协商与执行韧性（4）
+### 5. 任务启动、协商与执行韧性（5）
 
 - `cangjie-bible-field-reconnaissance-before-mobilization`：启动前勘察现场并形成共同问题定义。
 - `cangjie-bible-voluntary-project-resource-mobilization`：组织自愿物资与专业技能投入，监测供给并在足量后停止募集。
