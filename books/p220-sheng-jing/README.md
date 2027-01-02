@@ -49,7 +49,7 @@
 - README、SKILL-INDEX、SOURCE-AUDIT和CROSS-BOOK-AUDIT之间的链接与状态同步。
 
 **尚待完成：**
-- 当前分支 `rebuild/philosophy-originals` 与 `main` 明显分叉，且含其他书目重建成果；暂不合并。
-- 待重建范围整体进入目标分支后，再同步外部 `xiangwujx/cangjie-index` 总索引并作最终结案判断。
+- GitHub分支比较（2027-01-02）：`rebuild/philosophy-originals` 相对 `main` 为 ahead 1,749 commits、behind 6,990 commits；变更涉及P001及其他书目，不是P220单项目分支。
+- 因此暂不合并、不创建合并请求，也不把外部总索引指向该工作分支。待整体重建范围确定整合方案后，再同步 `xiangwujx/cangjie-index` 并作最终结案判断。
 
 当前工作分支：`rebuild/philosophy-originals`。
