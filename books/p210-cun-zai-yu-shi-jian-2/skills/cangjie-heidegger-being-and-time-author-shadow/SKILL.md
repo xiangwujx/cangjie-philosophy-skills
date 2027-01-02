@@ -66,3 +66,11 @@ related_skills: [cangjie-heidegger-being-and-time-unfinished-book, cangjie-heide
 - **V3 边界审查**：区分原著原意、当代解释与迁移应用。
 - **来源边界**：本卡不是《存在与时间》原文内容；不得将作者背景资料标注为原著章节。
 - **蒸馏日期**：2026-12-23。
+
+
+### 历史事实来源（项目工具）
+
+- 《剑桥海德格尔指南》第二版编者年表：1933年4月出任弗莱堡大学校长，1933年5月加入纳粹党，1934年4月27日辞去校长职务。https://assets.cambridge.org/97805218/21360/frontmatter/9780521821360_frontmatter.pdf
+- Internet Encyclopedia of Philosophy：记载1933年5月3日入党、1934年4月23日辞去校长职务，并讨论其纳粹政治参与。https://iep.utm.edu/heidegge/
+- Stanford Encyclopedia of Philosophy：记载1933年5月1日入党、1934年4月辞去校长职务，并指出其党籍延续至纳粹政权结束；哲学影响问题仍有争论。https://plato.stanford.edu/entries/heidegger/
+- 《明镜》1966年访谈英译文本中，海德格尔本人称其辞职“发生在1934年2月”；该说法应作为当事人对辞职过程的回忆，不能取代年表所列的正式离职日期。https://www.lacan.com/heidespie.html
