@@ -7,6 +7,7 @@ source_chapter: "序言；第一章"
 provenance: project-tool
 tags: [kierkegaard, form, project-tool, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-three-questions-preface, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-pseudonym-device]
+---
 
 # 片段写作：完成局部，同时标明未决问题
 
