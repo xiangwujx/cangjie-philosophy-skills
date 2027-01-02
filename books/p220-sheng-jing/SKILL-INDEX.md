@@ -42,10 +42,10 @@
 | 29 | `cangjie-bible-low-risk-trial-negotiation` | 受限条件下的低风险试行谈判：提出边界、识别风险、用试行争取空间 | 《但以理书》1:8–16；比较3:16–18 | 叙事中的原则边界、替代方案与短期试行 |
 | 30 | `cangjie-bible-textual-record-and-restoration` | 重要文本的记录与复原：从口述转写到毁损后的重新形成 | 《耶利米书》36:1–32 | 先知叙事中的记录、传播、毁损与复原 |
 | 31 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 权力不对等下的高风险倡议：准备支持、选择时机、分阶段提出请求 | 《以斯帖记》4:12–17；5:1–8；7:1–6；比较《撒母耳记上》25:14–35、《腓利门书》8–21 | 高风险倡议、第三方代言、关系重新定位与责任分担 |
-| 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37 | 比喻中的即时救助、转介与持续照护 |
+| 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37；比较《申命记》23:15–16 | 比喻中的即时救助、转介与持续照护 |
 | 33 | `cangjie-bible-project-continuity-under-threat` | 威胁下的项目连续性：风险监测、职责分配、统一警报与任务恢复 | 《尼希米记》4:7–23；比较《以西结书》33:1–9 | 历史叙事中的工程风险管理与任务连续性 |
 | 34 | `cangjie-bible-persistent-action-under-uncertainty` | 不确定条件下持续行动：不要等待完美时机 | 《传道书》11:3–6；比较《哈巴谷书》1:1–4、2:1–4 | 智慧文学中的认知限度、及时行动与持续劳作 |
-| 35 | `cangjie-bible-field-reconnaissance-before-mobilization` | 启动前的现场勘察：先核实问题，再组织共同承诺 | 《尼希米记》2:11–18；比较《民数记》13:17–33、14:6–9 | 叙事中的现场诊断、问题定义与共同动员 |
+| 35 | `cangjie-bible-field-reconnaissance-before-mobilization` | 启动前的现场勘察：先核实问题，再组织共同承诺 | 《尼希米记》2:11–18；比较《民数记》13:17–33、14:6–9、《申命记》22:8 | 叙事中的现场诊断、问题定义与共同动员 |
 | 36 | `cangjie-bible-voluntary-project-resource-mobilization` | 共同项目的自愿资源动员：需求明确、技能匹配与足量即止 | 《出埃及记》35:4–36:7；比较《历代志上》29:1–9、《历代志下》31:2–19、《以斯拉记》8:24–34、《哥林多前书》16:1–4、《哥林多后书》8:1–24、9:1–15 | 自愿资源动员、专业分工、资产交接、名册管理与分层分发 |
 | 37 | `cangjie-bible-long-term-displacement-adaptation` | 长期流散中的生活重建：扎根、维持共同体并寻求寄居地公益 | 《耶利米书》29:1–14 | 长期迁移中的家庭生计、共同体延续、寄居地公共福祉与虚假速返承诺核验 |
 
