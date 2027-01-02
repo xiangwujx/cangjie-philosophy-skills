@@ -20,6 +20,23 @@ related_skills: []
 
 希伯来文底本：WLC。《申命记》内部的“记念—教导—实践”结构是本卡依据；不把它说成所有文化或教育场景都必须照搬的普遍制度。
 
+
+
+### 比较文本：《提摩太后书》2:1–2可信任的传递者与可教导能力
+
+《提摩太后书》2:1–2把规范传递推进到传递者的选择：保罗要求提摩太先在基督的恩典中得力量，再把自己从保罗及众多见证人那里听到的教导，托付给可信任、并且有能力教导其他人的人。
+
+该段补充本卡的**传递者质量与多层传承**：
+
+- **内容连续**：传递者应忠实交付自己所领受的核心教导，不随意改写其要点。
+- **可信任**：选择可靠、能够承担托付的人。
+- **有能力教导**：传递者不仅自己理解，还须具备向他人解释和教导的能力。
+- **形成后续传递**：接受者继续教导其他人，使共同体知识与实践能力得以延续。
+
+《申命记》6章重点在家庭日常、共同记忆和代际问答；《提摩太后书》2:2重点在可信任且具备教导能力的传递者及其后续传承。两者互补，但不能混同为同一历史制度。
+
+**文本边界：**2:2的希腊介词短语 διὰ πολλῶν μαρτύρων 可译作“通过许多见证人”或“在许多见证人面前”，注释传统存在差异；本卡不依赖该短语的单一译法来建立传递链。传递者的可靠性和教导能力，则由后续“可信任的人”及“能够教导别人”的表述直接支持。
+
 ## I — 方法论骨架
 
 **共同体规范要能被记住、讲述、实践，并能回答下一代的“为什么”。**
@@ -62,7 +79,7 @@ related_skills: []
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11。
+- **原文锚点**：WLC，《申命记》6:4–9、6:20–25、26:5–11；比较 SBLGNT《提摩太后书》2:1–2。
 - **来源层级**：经文中的盟约记忆与代际教导结构为原文依据；步骤表为本项目的当代操作化。
-- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm
+- **底本入口**：https://ebible.org/hebwlc/DEU06.htm ；https://ebible.org/hebwlc/DEU26.htm\n- **比较文本**：SBLGNT《提摩太后书》2:1–2 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A1-2&version=SBLGNT；NET Bible词汇与语法注释 https://classic.net.bible.org/verse.php?book=2ti&chapter=2&verse=2；UBS Helps for Translators https://tips.translation.bible/tip_verse/2tim-22/；Cambridge Greek Testament Commentary https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/2/2
 - **蒸馏日期**：2027-01-02
