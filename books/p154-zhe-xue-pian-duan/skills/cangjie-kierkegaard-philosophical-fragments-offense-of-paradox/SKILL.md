@@ -7,6 +7,7 @@ source_chapter: "第三章《绝对悖论》及相关讨论"
 provenance: author-concept
 tags: [kierkegaard, paradox, offense, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
+---
 
 # 冒犯：理智面对绝对悖论的一种可能回应
 
