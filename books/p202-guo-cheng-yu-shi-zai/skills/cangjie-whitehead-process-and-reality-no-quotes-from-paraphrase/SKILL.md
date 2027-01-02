@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-no-quotes-from-paraphrase
 description: |
   当使用不同版次、译本或数字文本引用怀特海时使用：版本与引文控制核——明确底本、译本、编章、原版页码和引文等级，确保逐字引文来自可核正文。适用于原典研究、翻译比较和研究写作。英文触发： verify edition and quotation.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: 全书来源控制
 provenance: project_tool
 tags: [whitehead, citation, source-control, cangjie]
