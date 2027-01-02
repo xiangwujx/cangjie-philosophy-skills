@@ -7,6 +7,7 @@ source_chapter: "第三章；关于上帝存在证明的讨论"
 provenance: author-concept
 tags: [kierkegaard, proof, existence, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-the-moment, cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
+---
 
 # 存在不能由证明过程制造
 
