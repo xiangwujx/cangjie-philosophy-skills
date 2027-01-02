@@ -4,9 +4,12 @@ description: |
   当研究或设计从现成对象、既定分类和经验事实直接起步，导致前提不清时使用：追问认识对象如何被构成、其成立依据是什么；判据是“起源式问题＋构成依据＋经验检验”。适用于科学研究、概念建构和理论体系设计。不等于主观意识任意创造现实。英文触发： the principle of origin.
 source_book: 赫尔曼·柯亨《纯粹认识的逻辑》
 source_chapter: "导论；Die Logik des Ursprungs"
+source_edition: 1902 first edition; cross-checked against the 1914 second edition
+provenance: author-method
 tags: [cohen, origin, pure-knowledge, cangjie]
 related_skills: [cangjie-cohen-logic-of-pure-knowledge-three-part-structure, cangjie-cohen-logic-of-pure-knowledge-hypothesis-not-given]
 
+---
 # 从起源原则构造认识对象
 
 ## R — 作者的理论依据
@@ -17,7 +20,12 @@ related_skills: [cangjie-cohen-logic-of-pure-knowledge-three-part-structure, can
 
 从对象的成立依据出发，而不是把经验中的现成状态当作无需解释的最终起点。
 
-## A — 触发场景
+
+## A1 — 原著中的应用
+
+柯亨在导论及“起源逻辑”部分说明，起源是纯粹思维构成认识对象的逻辑原则，而非时间上最早发生的事件。
+
+## A2 — 触发场景
 
 研究者直接采用既有分类或指标，却无法说明对象边界、概念依据和判断条件从何而来。
 
