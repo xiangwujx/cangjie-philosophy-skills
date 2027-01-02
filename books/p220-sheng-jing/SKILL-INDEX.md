@@ -2,12 +2,12 @@
 
 - 项目编号：P220
 - 旧项目工具卡：7（2026-12-24 版本，已完成归档处置）
-- 新文本方法卡：37（2027-01-02 版本）
+- 新文本方法卡：33（按用户确认的结案范围）
 - 项目级研究工具：4（独立分类，不计入文本方法卡）
 - 来源、全卷结构与方法边界审计：[SOURCE-AUDIT.md](SOURCE-AUDIT.md)
 - 跨卷专题审查：[CROSS-BOOK-AUDIT.md](CROSS-BOOK-AUDIT.md)
 
-> **审计状态**：旧 7 张卡主要是正典范围控制、引注规范、文本分类、研究立场与证据分层，不应标记为《圣经》经卷作者提出的方法。新 37 张卡从具体经卷段落提炼文本中的论证／判断结构，并明确区分原文、结构提炼和当代操作化。新教通行66卷全书结构审查和37张文本方法卡去重已完成；P220处于总索引一致性与最终验收阶段，尚未结案。
+> **审计状态**：旧 7 张卡主要是正典范围控制、引注规范、文本分类、研究立场与证据分层，不应标记为《圣经》经卷作者提出的方法。新 33 张卡从具体经卷段落提炼文本中的论证／判断结构，并明确区分原文、结构提炼和当代操作化。新教通行66卷全书结构审查和33张文本方法卡去重已完成；P220处于总索引一致性与最终验收阶段，尚未结案。
 
 ## 一、文本方法卡
 
@@ -46,10 +46,6 @@
 | 31 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 权力不对等下的高风险倡议：准备支持、选择时机、分阶段提出请求 | 《以斯帖记》4:12–17；5:1–8；7:1–6；比较《撒母耳记上》25:14–35、《腓利门书》8–21 | 高风险倡议、第三方代言、关系重新定位与责任分担 |
 | 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37；比较《申命记》23:15–16 | 比喻中的即时救助、转介与持续照护 |
 | 33 | `cangjie-bible-project-continuity-under-threat` | 威胁下的项目连续性：风险监测、职责分配、统一警报与任务恢复 | 《尼希米记》4:7–23；比较《以西结书》33:1–9 | 历史叙事中的工程风险管理与任务连续性 |
-| 34 | `cangjie-bible-persistent-action-under-uncertainty` | 不确定条件下持续行动：不要等待完美时机 | 《传道书》11:3–6；比较《哈巴谷书》1:1–4、2:1–4 | 智慧文学中的认知限度、及时行动与持续劳作 |
-| 35 | `cangjie-bible-field-reconnaissance-before-mobilization` | 启动前的现场勘察：先核实问题，再组织共同承诺 | 《尼希米记》2:11–18；比较《民数记》13:17–33、14:6–9、《申命记》22:8 | 叙事中的现场诊断、问题定义与共同动员 |
-| 36 | `cangjie-bible-voluntary-project-resource-mobilization` | 共同项目的自愿资源动员：需求明确、技能匹配与足量即止 | 《出埃及记》35:4–36:7；比较《历代志上》29:1–9、《历代志下》31:2–19、《以斯拉记》8:24–34、《哥林多前书》16:1–4、《哥林多后书》8:1–24、9:1–15 | 自愿资源动员、专业分工、资产交接、名册管理与分层分发 |
-| 37 | `cangjie-bible-long-term-displacement-adaptation` | 长期流散中的生活重建：扎根、维持共同体并寻求寄居地公益 | 《耶利米书》29:1–14 | 长期迁移中的家庭生计、共同体延续、寄居地公共福祉与虚假速返承诺核验 |
 
 ## 二、项目级研究工具（不计入文本方法卡）
 
@@ -79,7 +75,7 @@
 - `cangjie-bible-lament-structured-complaint`：组织处境、申诉、请求与信靠表达。
 - `cangjie-bible-job-causal-restraint`：限制从苦难结果反推道德罪责。
 
-### 2. 个人判断与伦理自我约束（7）
+### 2. 个人判断与伦理自我约束（6）
 
 - `cangjie-bible-personal-responsibility-and-repentance`：按个人行为及转变轨迹判断责任。
 - `cangjie-bible-self-examination-before-correction`：纠正他人前先检查自身盲点。
@@ -87,7 +83,6 @@
 - `cangjie-bible-speech-governance-and-wisdom-test`：审查发言责任、传播后果与言行一致。
 - `cangjie-bible-orderly-communal-speaking`：安排共同聚会中的轮次、理解与评估。
 - `cangjie-bible-cost-before-commitment`：高成本承诺前估算资源和承担能力。
-- `cangjie-bible-persistent-action-under-uncertainty`：在预测不完备时维持可行行动并按反馈调整。
 
 ### 3. 治理、权力与公共程序（6）
 
@@ -106,10 +101,8 @@
 - `cangjie-bible-daily-economic-safeguards-and-gleaning-access`：约束抵押、付薪和基本生计资源取得。
 - `cangjie-bible-periodic-debt-release-and-land-restoration`：防止债务和资产损失造成永久依附。
 
-### 5. 任务启动、协商与执行韧性（5）
+### 5. 任务启动、协商与执行韧性（3）
 
-- `cangjie-bible-field-reconnaissance-before-mobilization`：启动前勘察现场并形成共同问题定义。
-- `cangjie-bible-voluntary-project-resource-mobilization`：组织自愿物资与专业技能投入，监测供给并在足量后停止募集。
 - `cangjie-bible-low-risk-trial-negotiation`：在制度约束下提出有限、可逆的试行方案。
 - `cangjie-bible-high-risk-advocacy-and-staged-disclosure`：在权力不对等下组织支持并分阶段倡议。
 - `cangjie-bible-project-continuity-under-threat`：执行受威胁时维护安全、通信和任务连续性。
@@ -123,16 +116,15 @@
 
 - `cangjie-bible-covenant-memory-transmission`：把共同记忆嵌入日常教导、问答与实践。
 
-### 8. 长期流散与共同体韧性（1）
-
-- `cangjie-bible-long-term-displacement-adaptation`：在长期流散中建立家庭生计、维持共同体并促进寄居地公共福祉。
 
 ### 9. 跨卡组合路径
 
 - **从信息到决定**：开放接收与原文核验 → 公共阅读与理解确认 → 双方陈述核验 → 集体审议。具体任务不必机械经过全部环节。
-- **从发现问题到组织行动**：现场勘察 → 成本与能力评估 → 自愿资源与技能动员 → 低风险试行或高风险倡议（按情境选择） → 分层授权 → 执行连续性复核。
-- **从长期流散到共同体延续**：核验迁移处境与返归信息 → 建立基本生活基础 → 维持共同体记忆 → 促进寄居地公共福祉 → 定期复核返归或其他安置选项。
 - **从损害到恢复**：识别身份偏待或经济损害 → 证据与程序审查 → 申诉和责任确认 → 补偿、照护或规则修订。
 - **从个人纠错到共同体修复**：自我检查 → 温和纠正 → 适用条件下的分阶段冲突处理 → 复归与后续关怀。
 
 这些路径是项目层面的组合建议。不得把它们反向说成《圣经》作者共同制定的一套现代管理流程；涉及暴力、胁迫、虐待、重大权力不对等或紧急安全风险时，优先启动保护和正式问责，不得机械套用私下沟通或调解步骤。
+
+## 结案冻结说明（2027-01-02）
+
+P220现行范围按用户确认冻结为33张文本方法卡和4项项目级研究工具。冻结后追加的4张候选卡已完整转存至 [归档目录](archive/post-freeze-candidates-20270102/README.md)，不计入现行Skill数量；不再以此扩张本书方法卡。新教通行66卷全卷结构审查及跨卷专题审查保留既有记录。
