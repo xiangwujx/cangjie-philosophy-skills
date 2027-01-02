@@ -7,6 +7,7 @@ source_chapter: "项目级工具；参考§1、§4、§6"
 provenance: project-tool
 tags: [gert-project, critique, definition, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-endorse-four-readings, cangjie-gert-definition-of-morality-meta-not-substantive, cangjie-gert-definition-of-morality-unified-or-not]
+---
 
 # 检查定义是否预先写入特定立场
 
