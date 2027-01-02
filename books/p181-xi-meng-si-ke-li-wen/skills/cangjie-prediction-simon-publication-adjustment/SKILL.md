@@ -5,13 +5,28 @@ source_book: Herbert A. Simon, "Bandwagon and Underdog Effects and the Possibili
 source_chapter: The Confirmation of a Published Prediction
 provenance: author-method
 tags: [simon, bandwagon, underdog, election-prediction]
+related_skills: [cangjie-prediction-reflexive-diagnostic, cangjie-prediction-publication-ethics, cangjie-prediction-popper-oedipus-effect]
 ---
 # 把预测发布本身纳入预测模型
 
-## 原著依据
+## R — 原著依据
 西蒙研究公开发布的选举预测如何影响投票行为，区分跟风效应与逆反效应。他特别要求区分：没有公布预测时本来会出现的结果，以及预测公布后实际出现的结果。
 
-## 执行步骤
+
+## I — 方法骨架
+
+公开预测本身可能成为影响行为的输入。必须分别估计未发布预测的反事实基线、跟风效应、逆反效应和发布后的实际结果。
+
+
+## A1 — 原著/项目中的应用
+
+西蒙以选举预测为对象，分析预测公开后选民可能产生的跟风与逆反行为，并要求比较未公布预测时的结果与公布后的结果。
+
+## A2 — 触发场景
+
+当预测结果会因公开发布而改变行为时，使用本卡。
+
+## E — 执行步骤
 1. 明确将要公布的预测及其对象。
 2. 识别可能因预测而改变行为的群体。
 3. 估计跟风者：因预期某方会胜而转向支持该方的人。
@@ -21,7 +36,7 @@ tags: [simon, bandwagon, underdog, election-prediction]
 
 **产出**：反事实基线、跟风效应、逆反效应、发布后结果和净影响。
 
-## 边界
+## B — 边界
 - 西蒙的实证问题聚焦选举预测，迁移到其他领域时须重新验证行为机制。
 - 不把跟风与逆反预设为同等强度；必须有数据或合理证据。
 - 不将预测公布后的实际结果直接当作预测准确性的独立证明。
