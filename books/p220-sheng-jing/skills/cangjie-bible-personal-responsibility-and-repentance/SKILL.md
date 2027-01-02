@@ -3,7 +3,7 @@ name: cangjie-bible-personal-responsibility-and-repentance
 description: |
   当责任判断受到家族、群体或前任行为影响，或当事人过去与现在的行为发生变化时使用：区分个人过错与承受的历史后果，依据本人实际行为判断责任，同时检验其是否已经改变行为路径；不得把父辈罪责自动转嫁给子女，也不得用个人责任抹去制度和群体层面的共同责任。依据《以西结书》18:1–32。
 source_book: 《圣经》
-source_chapter: 《以西结书》18:1–32；比较《何西阿书》14:1–9、《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《加拉太书》6:1–5、《雅各书》1:22–27、2:14–26、《创世记》38:24–26；比较《启示录》2:1–3:22
+source_chapter: 《以西结书》18:1–32；比较《何西阿书》14:1–9、《历代志上》21:1–30、《诗篇》51:1–21、《约拿书》3:5–10、《加拉太书》6:1–5、《雅各书》1:22–27、2:14–26、《约翰一书》1:8–10、《创世记》38:24–26；比较《启示录》2:1–3:22
 tags: [bible, prophets, personal-responsibility, repentance, accountability, change]
 related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examination-before-correction, cangjie-bible-prophetic-justice-audit]
 ---
@@ -121,6 +121,13 @@ related_skills: [cangjie-bible-job-causal-restraint, cangjie-bible-self-examinat
 - 发生改变时，依据持续行为而非一次表态判断其轨迹。
 
 **边界**：雅各针对的是空洞的信仰宣称和不帮助缺乏者的行为，不是建立靠善行赚取救恩的功绩体系；其与保罗的争论须放在各自论战对象中理解。
+
+
+### 比较文本：《约翰一书》1:8–10的承认事实与停止自欺
+
+作者指出，若声称自己没有罪，就是自欺并使真理不在心里；若承认自己的罪，神是信实公义的，必要赦免并洁净。该段补充本卡的**事实承认环节**：责任判断先停止否认和合理化，准确说明已经发生的行为及其影响，再进入纠正和修复。
+
+**边界**：承认罪不等于接受不实指控或无止境自责；认罪不能被组织或个人用来强迫受害者公开披露隐私，也不能替代对侵害行为的正式调查和保护。
 
 ## I — 方法论骨架
 
