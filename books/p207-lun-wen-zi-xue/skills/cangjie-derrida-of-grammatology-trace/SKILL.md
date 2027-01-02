@@ -7,7 +7,7 @@ source_chapter: Part I, Chapter II, especially pp.68–71, 89–96, 102–103; P
 source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, trace, differance, archi-writing, cangjie]
-related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-grammatology-paradox]
+related_skills: [cangjie-derrida-of-grammatology-metaphysics-of-presence-dr, cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-grammatology-paradox]
 ---
 
 # 痕迹与延异：在场如何由差异关系构成
