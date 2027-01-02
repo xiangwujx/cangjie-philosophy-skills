@@ -4,6 +4,8 @@ description: |
   当一个体系、制度或方案看起来自洽，正面批评总被「你不懂它的前提」挡回时使用：内刀核——先接受对方最强的前提，再指其自我冲突；判据是「一条对方前提＋一处自我冲突」。适用于理论批评、制度审视、方案挑错、文本精读。不适用于须依上级结论作表态的事项（按上级结论）。英文触发： deconstruct from within.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 四·第四层（从内部开刀的解构读法）
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_methodological_interpretation
 tags: [derrida, method, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-expression-indication, cangjie-derrida-voice-and-phenomenon-presence-metaphysics, cangjie-derrida-voice-and-phenomenon-not-mere-negation]
 ---
