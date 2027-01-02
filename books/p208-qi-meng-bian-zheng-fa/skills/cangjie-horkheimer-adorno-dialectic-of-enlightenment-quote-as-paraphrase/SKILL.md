@@ -4,6 +4,7 @@ description: |
   用于《启蒙辩证法》的版本、作者归属和引文证据控制。区分1944年早期文本、1947年Querido版和1969年S. Fischer重印本；标明1947年增补的最后一条反犹主义论题、前三条与洛文塔尔的共同写作，以及作者1969年的自我修订说明。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Vorrede, pp.1–8; Zur Neuausgabe, pp.IX–X
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: project_source_control
 tags: [horkheimer, adorno, source-control, editions, citation, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-fragments-not-system, cangjie-horkheimer-adorno-dialectic-of-enlightenment-antisemitism-as-limit]
