@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-endless-disagreement
 description: |
   当现代道德争论反复进行，双方都提出看似合理的理由，却难以形成共同裁决时，使用麦金太尔对无休止道德分歧的诊断。重点检查概念前提是否来自不同历史传统、是否彼此不可公度；不将所有道德争论一概判为不可解决。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 2, “The Nature of Moral Disagreement Today and the Claims of Emotivism”
 provenance: author_argument
 tags: [macintyre, moral-disagreement, incommensurability, cangjie]
