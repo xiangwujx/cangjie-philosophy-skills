@@ -3,7 +3,7 @@ name: cangjie-bible-differentiated-community-care
 description: |
   当共同体成员处于不同困难状态，需要决定如何支持而非一律训诫时使用：对持续扰乱共同秩序的行为作必要提醒，对灰心者给予鼓励，对软弱者提供持续支持，并对所有人保持耐心；同时避免以恶报恶。依据《帖撒罗尼迦前书》5:12–15，重点5:14。该卡是共同体牧养劝勉，不是临床诊断或专业治疗方案。
 source_book: 《圣经》
-source_chapter: 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23
+source_chapter: 《帖撒罗尼迦前书》5:12–15；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12
 tags: [bible, paul, community-care, differentiated-support, patience, pastoral-care]
 related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible-staged-community-conflict-resolution, cangjie-bible-conscience-disagreement-accommodation, cangjie-bible-cross-boundary-emergency-care]
 ---
@@ -36,6 +36,18 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 《犹大书》22–23则要求对受疑惑影响的人施以怜悯，对处于危险中的人采取拯救行动，对另一些人以谨慎方式施怜悯。该段的希腊文抄本存在重要异文，部分抄本呈现两类回应，另一些呈现三类回应；因此本卡只提炼“按对象处境差异化施以怜悯”的方向，不将具体人数和分类写成唯一原文结构。
 
 两段均属于共同体劝勉和信仰语境，不是现代社会工作或监狱探访的完整流程；现代应用须尊重受助者意愿、专业边界和安全要求。
+
+
+### 比较文本：《约翰二书》7–11与《约翰三书》5–12的辨别式款待
+
+《约翰二书》7–11警告共同体不要以款待和支持的方式参与传播否认耶稣基督成了肉身的教导；《约翰三书》5–8则称赞该犹接待外来的弟兄和传道者，并鼓励共同体以合宜方式支持他们；9–10节批评丢特腓因追求首位而拒绝接待，并排斥愿意接待他人的成员。
+
+两封短信形成一组互补边界：
+- **款待需要辨别**：对来访者的身份、目的、所传播的内容和资源用途作适当核验，避免以善意为名资助明显有害的欺骗或剥削。
+- **辨别不能成为权力垄断**：负责人不得仅因个人竞争、地位焦虑或不愿受监督而拒绝可信的外来者、封锁信息或惩罚愿意提供帮助的成员。
+- **支持应有可说明的理由**：记录接待和资源支持的目的、对象及边界，允许共同体成员提出合理质疑。
+
+两封信的判断标准处于特定基督论争议和早期教会接待巡回传道者的背景，不能将其直接等同现代组织的政治审查或一般性排斥规则。现代应用须依据可验证的欺诈、伤害和利益冲突证据，保护思想表达、合法求助和非暴力异议。
 
 ## I — 方法论骨架
 
@@ -70,6 +82,8 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 7. **扩展识别共同体外的脆弱者**：检查是否存在陌生人、被监禁者、受虐待者或处于信仰与生活危机中的人；按其具体处境提供安全、适当且尊重意愿的支持，必要时转介专业服务。
 
+8. **在款待和资源支持前作适度核验**：确认来访者目的、所传播内容和资源用途；对可信求助提供支持，对有证据表明会造成伤害或欺骗的行为设定边界；不得让单一负责人以个人偏好垄断接待权或压制善意帮助。
+
 **预期产出**：具体困难描述、主要需要判断、匹配的提醒／鼓励／扶持方案、责任与支持安排、后续复核记录。
 
 **判停条件**：若问题涉及暴力、虐待、犯罪、严重精神或身体健康风险，或存在明显权力胁迫，应优先启动安全保护和专业／正式程序，不以一般共同体劝勉代替。
@@ -100,10 +114,10 @@ related_skills: [cangjie-bible-self-examination-before-correction, cangjie-bible
 
 ## 审计信息
 
-- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14；比较《希伯来书》13:1–3、《犹大书》22–23。
-- **原文可核范围**：希腊文数字文本；重点核对帖前5:14四个命令动词及其对象类别，来13:1–3款待陌生人和记念囚犯，犹22–23的差异化怜悯及其文本异文。
+- **原文锚点**：SBLGNT，《帖撒罗尼迦前书》5:12–15，重点5:14；比较《马太福音》25:31–46、《希伯来书》13:1–3、《犹大书》22–23、《约翰二书》7–11、《约翰三书》5–12。
+- **原文可核范围**：希腊文数字文本；重点核对帖前5:14四个命令动词及其对象类别，来13:1–3款待陌生人和记念囚犯，犹22–23的差异化怜悯及其文本异文，约二7–11与约三5–12的款待边界和权力滥用。
 - **来源层级**：针对失序者、灰心者、软弱者分别提醒、鼓励、扶持，并对所有人保持耐心，为原文依据；情境记录、支持计划和复核流程为当代操作化。
-- **底本入口**：SBLGNT《希伯来书》13章 https://ebible.org/grcsbl/HEB13.htm；《犹大书》https://ebible.org/grcsbl/JUD01.htm；https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
+- **底本入口**：SBLGNT《约翰二书》《约翰三书》https://ebible.org/grcsbl/2JN01.htm；https://ebible.org/grcsbl/3JN01.htm；《希伯来书》13章 https://ebible.org/grcsbl/HEB13.htm；《犹大书》https://ebible.org/grcsbl/JUD01.htm；https://www.sbl-site.org/wp-content/uploads/2024/12/73-SBLGNT-1Thessalonians.pdf
 - **辅助核对**：https://www.biblegateway.com/passage/?search=1+Thessalonians+5&version=SBLGNT
 - **蒸馏日期**：2027-01-02
 - **比较文本**：SBLGNT《马太福音》25:31–46 https://www.thekoinebible.com/text/sblgnt/matthew/25.html。
