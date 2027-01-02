@@ -7,6 +7,7 @@ source_chapter: "第五章《二手门徒》"
 provenance: author-concept
 tags: [kierkegaard, faith, second-hand, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-contemporaneity, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-the-moment]
+---
 
 # 没有“二手门徒”：时间距离不构成信仰等级
 
