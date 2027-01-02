@@ -1113,3 +1113,15 @@
 - **解释边界**：希伯来文“制定不义法令”和“书写压迫”所指的具体官员身份，注释中有立法者、司法官员及书写／登记人员等不同理解；不锁定为现代意义上的立法机关。经文谴责利用正式权力和文书使弱者失去公正与权利，现代制度审查属于有限的规范性操作化。
 - **原文与研究核对**：NET Bible《以赛亚书》10:1–4 https://classic.net.bible.org/passage.php/b/o/passage.php?passage=Isa+10%3A1-4；UBS Helps for Translators, Isaiah 10:1–2 https://tips.translation.bible/story/translation-commentary-on-isaiah-101/；Keil & Delitzsch, Isaiah 10:1–4 https://bible-strong.app/commentary/en/kd/isa/10；R. E. Clements, *Isaiah 1–39*，10:1–2相关注释 https://biblicalstudies.gospelstudies.org.uk/pdf/e-books/clements_r-e/isaiah-1-39_new-century_bible_clements.pdf。
 - **结论**：补充现有先知性公共伦理检验卡的制度设计审查维度，不新增Skill。
+
+
+### 《提摩太后书》2:14–26准确教导、避免无益争辩与温和纠错筛查（2027-01-02）
+
+本轮核对 SBLGNT《提摩太后书》2:14–26，将其补入 `cangjie-bible-speech-governance-and-wisdom-test`，**不新增独立Skill**。
+
+- **文本结构**：2:14警告不要为言词争辩，因为这对听众没有益处并会造成损害；2:15要求教导者成为经得起检验的工作者，正确处理真理之道；2:16–18以空洞言论和偏离真理的错误教导说明其危害；2:20–22以器皿、自我洁净和追求公义、信心、爱与和平说明教导者自身的伦理状态；2:23–26要求拒绝愚昧且缺乏教养的争论，主的仆人不应好争，而应温和待人、善于教导、能够忍耐，并以温柔纠正反对者。
+- **方法补充**：纠错者须先核对自己是否准确处理所教内容；判断争论是否有助于理解，避免把词句争胜当作求真；对确有必要纠正的异议，应准确复述对方观点、指出具体错误及其依据、提供可理解的解释，并保持耐心与温和。
+- **与既有Skill的关系**：《雅各书》3:1–18言语治理卡已处理教师责任、言语后果、智慧品质和纠错修复；《马太福音》18章分阶段冲突处理卡处理人际冲突升级程序；《马太福音》7:1–5及《加拉太书》6:1–5自我检查卡处理纠正者的自省与温柔。《提摩太后书》2章补充教导内容准确性和教导性纠错方式，适合并入言语治理卡，不另建Skill。
+- **释义边界**：2:15的 `ὀρθοτομοῦντα`（直译有“切直”之意）在此处的确切含义有不同解释，常见理解包括正确解释或正确处理真理之道；不据此推导过度精细的释经技术。2:23–25的“避免争辩”不能解释为压制合理质疑、举报或对权力者的批评；应以争论是否有助于澄清问题、是否损害听众理解为判断依据。温和纠错属于教导伦理，不替代事实调查、正式纪律程序或受害者保护。
+- **原文与研究核对**：SBLGNT《提摩太后书》2:14–26 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A14-26&version=SBLGNT；NET Bible《提摩太后书》2:14–26注释 https://www.biblegateway.com/passage/?search=2+Timothy+2%3A14-26&version=NET；关于 `ὀρθοτομέω` 词义及上下文的辅助讨论 https://www.misselbrook.org.uk/GNT/TimothyTitus.pdf。
+- **结论**：补充现有言语治理与智慧检验卡，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
