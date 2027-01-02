@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, reversal, change, fortune-misfortune]
 related_skills: [cangjie-laozi-daodejing-wuwei-not-inaction, cangjie-laozi-daodejing-know-when-enough, cangjie-laozi-daodejing-water-goodness]
+---
 # 反者道之动：不把当前趋势外推到底
 
 ## R — 原典依据
