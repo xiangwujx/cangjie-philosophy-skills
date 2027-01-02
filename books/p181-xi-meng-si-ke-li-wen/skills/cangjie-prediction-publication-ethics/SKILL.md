@@ -5,13 +5,25 @@ source_book: Project tool based on Merton (1948) and Simon (1954)
 source_chapter: Cross-source application and publication ethics
 provenance: project-tool
 tags: [prediction, ethics, publication, responsibility]
+related_skills: [cangjie-prediction-simon-publication-adjustment, cangjie-prediction-reflexive-diagnostic, cangjie-prediction-scriven-explanation-not-prediction]
 ---
 # 预测发布前评估行为影响与责任
 
-## 方法骨架
+## I — 方法骨架
+
+预测发布不仅传递信息，也可能改变受众行为和事件结果；发布者需要评估受影响者、误用路径及纠错责任。
 公开预测会成为社会情境的一部分。发布者应考虑谁会据此行动、行为如何反过来改变结果，以及错误或误用会造成什么后果。
 
-## 执行步骤
+
+## A1 — 项目中的应用
+
+本卡把Merton和Simon关于预测反身性的研究转化为发布前审查工具，分析公开预测可能引发的行为反馈和社会后果。
+
+## A2 — 触发场景
+
+当准备公开可能改变他人决策的预测、风险评级或排名时，使用本卡。
+
+## E — 执行步骤
 1. 写清预测对象、依据、适用范围和不确定性。
 2. 列出会看到预测并据此改变行为的群体。
 3. 估计跟风、逆反、自我实现或自我挫败的可能路径。
@@ -21,7 +33,7 @@ tags: [prediction, ethics, publication, responsibility]
 
 **产出**：受影响者清单、行为反馈图、误用风险、限定表述和纠错机制。
 
-## 边界
+## B — 边界
 - 这是项目级伦理扩展，不是上述作者共同提出的统一伦理准则。
 - 不以“可能引发反身性”为由隐瞒必要信息。
 - 依法应披露的信息仍须按规定披露。
