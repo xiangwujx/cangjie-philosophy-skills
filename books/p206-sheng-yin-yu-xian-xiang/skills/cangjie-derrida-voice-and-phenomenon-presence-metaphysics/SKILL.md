@@ -4,6 +4,8 @@ description: |
   当一个论证反复要求「要有据可查、当场可见、亲身在场」才算真实，因而排除了痕迹、延迟、转述时使用：在场核——查「在场」被当成了什么保证；判据是「一处以在场为保证的判断＋一条替代性说明」。适用于证据观、档案、口述史、考核留痕。不适用于须依证据规则认定事实的事项（按证据规则）。英文触发： the metaphysics of presence.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 三·3.1 哲学级定调
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: author_argument_interpretation
 tags: [derrida, critique, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-expression-indication, cangjie-derrida-voice-and-phenomenon-iterability, cangjie-derrida-voice-and-phenomenon-phonocentrism]
 ---
