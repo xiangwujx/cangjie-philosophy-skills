@@ -9,6 +9,8 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [nishi-amane, law, teaching, governance, moral-education]
 related_skills: [cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, cangjie-nishi-amane-hyakuichi-shinron-three-layer-reading]
+---
+
 # 法与教分途：治人之具与治身之具
 
 ## R — 原著依据
@@ -16,6 +18,16 @@ related_skills: [cangjie-nishi-amane-hyakuichi-shinron-hundred-learning-one, can
 
 ## I — 方法骨架
 制度性规则与内在道德教化承担不同功能。法律通过公共规则约束和治理行为；教化则旨在引导主体形成自我规范。二者需要区分，也不能互相替代。
+
+
+## A2 — 触发场景
+
+
+
+
+## A1 — 原著中的应用
+
+西周在"Volume I, discussion of 法 and 教; cited in Harimoto 2019, pp. 136–137"中围绕展开讨论；本卡将原著论点与现代执行步骤分开呈现。
 
 ## E — 项目级执行步骤
 1. 明确当前问题属于规则治理、行为约束还是价值教化。
