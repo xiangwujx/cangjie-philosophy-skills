@@ -16,7 +16,7 @@ related_skills: [cangjie-pines-standard, cangjie-esoteric-writing, cangjie-faith
 
 原作题名为`Dalālat al-ḥāʾirīn`（阿拉伯语题名，原作以希伯来字母书写）；后来的希伯来译本题名为`Moreh Nevukhim`（מורה נבוכים）。二者不是同一语言的两个拼写形式。英文书名因译者而有The Guide of the Perplexed、The Guide for the Perplexed或The Guide to the Perplexed等不同形式，引用时应照录具体版本题名。
 
-全书分三部分，共178章。引用宜采用“Part I, Chapter 1”或“第一部第一章”等结构坐标，并注明译者和版本；页码只对具体版本有效。早期希伯来译本包括Samuel ibn Tibbon（1204）和Yehuda al-Harizi（1213），两种译本的措辞并不完全相同。
+全书分三部分，共178章。引用宜采用“Part I, Chapter 1”或“第一部第一章”等结构坐标，并注明译者和版本；页码只对具体版本有效。早期希伯来译本包括Samuel ibn Tibbon初译（1204）和Yehuda al-Harizi译本（约1213），两种译本的措辞并不完全相同。另须区分：Ibn Tibbon在1204年完成初译，并于1213年修订自己的译本；al-Harizi的竞争性译本也约在1213年完成。
 
 ## I — 方法论骨架
 
@@ -24,7 +24,7 @@ related_skills: [cangjie-pines-standard, cangjie-esoteric-writing, cangjie-faith
 
 ## A1 — 原著中的应用
 
-引用原作题名时写`Dalālat al-ḥāʾirīn`并说明其为犹太—阿拉伯语文本；引用Samuel ibn Tibbon译本时写`Moreh Nevukhim`并注明1204年希伯来译本；引用Pines英译时使用该版的Part/Chapter编号及页码。
+引用原作题名时写`Dalālat al-ḥāʾirīn`并说明其为犹太—阿拉伯语文本；引用Samuel ibn Tibbon译本时写`Moreh Nevukhim`，区分1204年初译和1213年修订本；引用al-Harizi译本时注明其为另一种希伯来译本；引用Pines英译时使用该版的Part/Chapter编号及页码。
 
 ## A2 — 触发场景
 
