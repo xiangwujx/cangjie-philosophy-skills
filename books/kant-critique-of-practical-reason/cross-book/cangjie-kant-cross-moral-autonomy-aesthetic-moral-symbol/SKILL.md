@@ -5,6 +5,7 @@ description: |
 source_books: [Immanuel Kant, Kritik der praktischen Vernunft; Immanuel Kant, Kritik der Urteilskraft]
 source_chapter: 《实践理性批判》第一部分析论第三章；《判断力批判》§§ 41–42、59
 tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
+related_skills: []
 ---
 
 # 道德自律与审美经验的边界比较
@@ -18,6 +19,10 @@ tags: [kant, cross-book, critical-philosophy, cangjie, philosophy]
 ## I — 比较方法
 
 比较时分别标注规范根据、主体感受和象征关系三个层级。
+
+## A1 — 原著中的论证线索
+
+《实践理性批判》以道德法则决定意志，并把敬重说明为法则对有限主体的影响；《判断力批判》以象征性类比说明美与道德的关联。审美经验可以成为理解道德的象征入口，不能替代义务动机。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
