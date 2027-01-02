@@ -54,7 +54,7 @@ related_skills: [cangjie-time-theory, cangjie-beauty-ladder, cangjie-conversion-
 ## 相关 Skills
 
 - `cangjie-time-theory`
-- `cangjie-beauty-ladder`
+- `cangjie-genre-variant`
 - `cangjie-conversion-narrative`
 
 ## 审计信息
