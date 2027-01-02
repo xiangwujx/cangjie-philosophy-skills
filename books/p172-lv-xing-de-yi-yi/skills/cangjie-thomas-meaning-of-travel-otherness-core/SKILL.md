@@ -9,6 +9,7 @@ provenance: author-argument
 application_type: project-level-transfer
 tags: [thomas, travel, otherness, cultural-difference]
 related_skills: [cangjie-thomas-meaning-of-travel-travel-philosophy-loop, cangjie-thomas-meaning-of-travel-grand-tour, cangjie-thomas-meaning-of-travel-dark-tourism-ethics]
+---
 # 他者性：旅行不只在于走得远
 
 ## R — 原著依据
