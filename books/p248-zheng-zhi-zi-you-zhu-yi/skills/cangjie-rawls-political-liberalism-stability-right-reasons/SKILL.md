@@ -6,6 +6,7 @@ source_book: 约翰·罗尔斯《政治自由主义》
 source_chapter: "Lectures I and IV, Fundamental Ideas; The Idea of an Overlapping Consensus"
 tags: [rawls, stability, legitimacy, overlapping-consensus, cangjie]
 related_skills: [cangjie-rawls-political-liberalism-overlapping-consensus, cangjie-rawls-political-liberalism-public-reason]
+---
 
 # 检验制度是否因正当理由而稳定
 
@@ -17,7 +18,11 @@ related_skills: [cangjie-rawls-political-liberalism-overlapping-consensus, cangj
 
 不只问制度能否维持，还要问公民为何愿意维持它。
 
-## A — 触发场景
+## A1 — 原著中的应用
+
+罗尔斯在Lectures I and IV中追问政治正义观念如何在合理多元条件下稳定，并将“出于正确理由的稳定”与依赖强制、利益均衡或权宜妥协的稳定区分。
+
+## A2 — 触发场景
 
 制度表面秩序稳定，但主要依靠强制、利益分配或群体间的力量制衡。
 
