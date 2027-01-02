@@ -72,7 +72,7 @@ Crofts对这一争论作了更细致的重建：他既呈现Williams、Knox等�
 ## 相关 Skills
 
 - `cangjie-snell-discovery-semantic-field`
-- `cangjie-snell-discovery-negative-evidence-strength`
+- `cangjie-snell-discovery-elite-corpus-bias`
 - `cangjie-snell-discovery-translation-loss`
 
 ## 审计信息
