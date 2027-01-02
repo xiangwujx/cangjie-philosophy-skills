@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [merleau-ponty, body-schema, habit, motor-intentionality, skill]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-body-as-subject, cangjie-merleau-ponty-phenomenology-of-perception-expression-and-speech]
+---
 # 身体图式与习惯：身体以运动意义理解世界
 
 ## R — 原著依据
