@@ -7,6 +7,7 @@ source_chapter: "第一章《思想计划》"
 provenance: author-concept
 tags: [kierkegaard, moment, time, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth, cangjie-kierkegaard-philosophical-fragments-teacher-as-giver, cangjie-kierkegaard-philosophical-fragments-contemporaneity]
+---
 
 # 瞬间：永恒与历史相遇的决定性时刻
 
