@@ -6,6 +6,7 @@ source_book: 约翰·罗尔斯《政治自由主义》
 source_chapter: "Lectures VI and VII, The Idea of Public Reason; The Basic Structure as Subject"
 tags: [rawls, public-reason, reciprocity, civility, cangjie]
 related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, cangjie-rawls-political-liberalism-reasonable-pluralism, cangjie-rawls-political-liberalism-stability-right-reasons]
+---
 
 # 用公共理性检验基本政治论证
 
@@ -17,7 +18,11 @@ related_skills: [cangjie-rawls-political-liberalism-freestanding-conception, can
 
 先确定问题是否属于公共理性的核心适用范围，再检查政治论证是否能以互惠方式向其他公民说明。
 
-## A — 触发场景
+## A1 — 原著中的应用
+
+罗尔斯在Lectures VI–VII中把公共理性用于宪法根本与基本正义问题，要求以自由平等公民能够合理共享的政治价值说明强制性政治原则，并以互惠和公民礼让约束论证。
+
+## A2 — 触发场景
 
 公共政策论证只诉诸某一宗教教义、道德体系或个人利益，却要对所有公民施加强制性制度安排。
 
