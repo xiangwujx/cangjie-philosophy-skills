@@ -7,7 +7,7 @@ source_chapter: Part II, Chapters II–IV, especially pp.203–234, 235–378, 3
 source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: author_concept
 tags: [derrida, supplement, Rousseau, origin, cangjie]
-related_skills: [cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-metaphysics-of-presence, cangjie-derrida-of-grammatology-off-track-reading]
+related_skills: [cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-metaphysics-of-presence-dr, cangjie-derrida-of-grammatology-off-track-reading]
 ---
 
 # 补充逻辑：增加与替代同时发生
