@@ -19,7 +19,7 @@
 | 9 | 康德《纯粹理性批判》方法论项目 | 26 张（含跨书 6） | `books/kant-critique-of-pure-reason/` |
 | 10 | 康德《论心灵的力量》 | 13 张（含跨书 3） | `books/kant-power-of-mind-dietetics/` |
 | 11 | 洛克《政府论》第二篇：项目 | 21 张（含跨书 5） | `books/locke-second-treatise/` |
-| 12 | 洛克《教育漫谈》项目 | 24 张（含跨书 6） | `books/locke-some-thoughts-concerning-education/` |
+| 12 | 洛克《教育漫谈》项目 | 22 项（18项原著方法＋4项跨书目） | `books/locke-some-thoughts-concerning-education/` |
 | 13 | 密尔《论自由》 | 24 张（含跨书 6） | `books/mill-on-liberty/` |
 | 14 | 密尔《政治经济学原理》项目 | 26 张（含跨书 6） | `books/mill-principles-of-political-economy/` |
 | 15 | 密尔《逻辑学体系：演绎与归纳》 | 30 张（含跨书 6） | `books/mill-system-of-logic/` |
@@ -108,7 +108,7 @@
 | 98 | 威廉·詹姆斯《实用主义》 | 6 张（原著重蒸馏与应用验收完成，已结案） | `books/p076-shi-yong-zhu-yi/` |
 | 99 | 孔子及其门人《论语》 | 6 张（原典重蒸馏与应用验收完成，已结案） | `books/p077-lun-yu/` |
 | 100 | 孙周兴《数字存在论》 | 5 项项目级工具（按现有可得证据范围结案；原书全文未取得，不声称完成逐章核验） | `books/p078-shu-zi-cun-zai-lun/` |
-| 101 | 孟子《孟子》 | 14 张 | `books/p079-meng-zi/` |
+| 101 | 孟子《孟子》 | 11 项（10项原典方法＋1项复合工具） | `books/p079-meng-zi/` |
 | 102 | 安德鲁·巴雷特《The Origin of the Question》 | 8 张（按当前可得公开证据范围结案；正文全文未取得） | `books/p080-theoriginofthequestion/` |
 | 103 | 尤尔根·哈贝马斯《现代性：一个未完成的方案》 | 8 张（按当前可得证据范围结案；Walker完整英译核验，德文全文未逐页） | `books/p081-xian-dai-xing-yi-ge-wei/` |
 | 104 | 巴门尼德《论自然》 | 7 张（当前可访问证据范围结案；B8.4异文、B8.34–41移置及F16/F19传承已核验；未声称完成全面多版本校勘） | `books/p082-lun-zi-ran/` |
@@ -130,7 +130,7 @@
 | 120 | 德勒兹·加塔利《反俄狄浦斯》 | 6张有效卡，7张旧卡归档；已核验法语增订版pp.7–200（第三方扫描授权未确认），完整原著仍未取得，项目未结案 | `books/p098-fan-e-di-pu-si/` |
 | 121 | 德里克·帕菲特《理与人》 | 11 张作者方法Skill + 2 项项目工具 | `books/p099-li-yu-ren/` |
 | 122 | 恩斯特·卡西尔《人论：人类文化哲学导引》 | 4 张作者方法Skill（另有6项项目级研究工具，不计入作者方法卡） | `books/p100-ren-lun-ren-lei-wen-hua/` |
-| 123 | 戈特弗里德·莱布尼茨《人类理智新论》 | 12 张 | `books/p101-ren-lei-li-zhi-xin-lun/` |
+| 123 | 戈特弗里德·莱布尼茨《人类理智新论》 | 8 张作者方法Skill（另有4项项目工具） | `books/p101-ren-lei-li-zhi-xin-lun/` |
 | 124 | 戈特弗里德·莱布尼茨《单子论》 | 6 张（原著原则与论证核心2张、理论重建4张） | `books/p102-dan-zi-lun/` |
 | 125 | 戈特洛布·弗雷格《概念与对象》 | 5 张作者方法 Skill + 1 项项目级写作工具 | `books/p103-gai-nian-yu-dui-xiang/` |
 | 126 | 戈特洛布·弗雷格《概念文字》 | 7 张作者方法 Skill + 1 项项目级工具 | `books/p104-gai-nian-wen-zi/` |
@@ -216,7 +216,7 @@
 | 205 | 让-保罗·萨特《存在与虚无》 | 6 张（原13张重蒸馏；以1943年法文初版为锚点，区分1994年校订版；未取得合法全文） | `books/p184-cun-zai-yu-xu-wu/` |
 | 206 | 让-保罗·萨特《存在主义是一种人道主义》 | 5 张（原12张重蒸馏；核清1945年讲演、1946年速记出版与1996年校订版边界） | `books/p185-cun-zai-zhu-yi-shi-yi/` |
 | 207 | 让·卡瓦耶斯《论逻辑与科学理论》 | 3 张（原11张重蒸馏；明确1947年遗著、编者命名与其他文本边界） | `books/p186-lun-luo-ji-yu-ke-xue-li/` |
-| 208 | 豪斯曼&博德曼&卡哈尼《逻辑与哲学》 | 14 张 | `books/p187-luo-ji-yu-zhe-xue/` |
+| 208 | 豪斯曼&博德曼&卡哈尼《逻辑与哲学》 | 7 项（6项教材教学程序＋1项项目工具） | `books/p187-luo-ji-yu-zhe-xue/` |
 | 209 | 赫伯特·马尔库塞《单向度的人》 | 7 张（原12张重蒸馏；核读1964年英文版全文转录，移除误归属的“新感性”） | `books/p188-dan-xiang-du-de-ren/` |
 | 210 | 赫尔曼·柯亨《纯粹认识的逻辑》 | 4 张作者方法Skill（另有5项项目级研究工具） | `books/p189-chun-cui-ren-shi-de-luo/` |
 | 211 | 赫尔穆特·普列斯纳《有机体和人的阶段》 | 10项Skill（8项作者理论资源＋2项项目应用），另有3项项目级研究工具；取得17页原文选页及2017年系统注释本，完整正文未取得 | `books/p190-you-ji-ti-he-ren-de-jie/` |
@@ -399,7 +399,7 @@
 ### 洛克《教育漫谈》
 - [项目说明](books/locke-some-thoughts-concerning-education/README.md)
 - [整体理论框架](books/locke-some-thoughts-concerning-education/FRAMEWORK.md)- [原书结构与版本说明](books/locke-some-thoughts-concerning-education/BOOKS.md)
-- [24 个 Skill 索引：18 个原著 + 6 个跨书目](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
+- [22 项索引：18 项原著方法 + 4 项跨书目研究方向](books/locke-some-thoughts-concerning-education/SKILL-INDEX.md)
 - [来源与质量审计](books/locke-some-thoughts-concerning-education/audits/source-and-quality-audit.md)
 
 用户上传本为 J. V. Lehtonen 1914 年芬兰文译本；译者导论、洛克正文和注释分层处理。
