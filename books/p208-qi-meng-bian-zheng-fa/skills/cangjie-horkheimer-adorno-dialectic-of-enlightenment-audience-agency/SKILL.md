@@ -4,6 +4,7 @@ description: |
   用于项目级评估《启蒙辩证法》在当代文化分析中的适用范围。区分作者的结构性文化工业批判与后续受众研究；同时检查理想类型化、犬儒化和诊断／处方之间的落差。不得将Hall、Fiske等后续理论冒充原著观点。
 source_book: 霍克海默、阿多诺《启蒙辩证法》
 source_chapter: Project-level critique; compare Kulturindustrie, pp.128–176
+source_edition: Querido, Amsterdam, 1947 (original publication); S. Fischer 1969 edition (text base; consulted scan is 2006, 16th printing); 1944 early text used for comparison; 2022 S. Fischer edition as current publisher reference; 2002 English translation supplementary
 provenance: project_critical_tool
 tags: [horkheimer, adorno, audience-agency, critical-use, cangjie]
 related_skills: [cangjie-horkheimer-adorno-dialectic-of-enlightenment-culture-industry, cangjie-horkheimer-adorno-dialectic-of-enlightenment-instrumental-reason]
