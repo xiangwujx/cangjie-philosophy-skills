@@ -1,7 +1,7 @@
 ---
 name: cangjie-bible-field-reconnaissance-before-mobilization
 description: |
-  当工程、组织或公共任务需要启动，但实际现场状况、资源障碍和利益相关者认知尚不清楚时使用：先进行直接现场勘察，核实问题与约束，再形成可共享的问题描述，说明行动依据和已取得的支持，最后组织相关人员作出共同承诺。依据《尼希米记》2:11–18，并以《民数记》13:1–33、14:1–10作比较；夜间勘察和暂不公开计划属于特定叙事情境，不构成普遍保密原则。
+  当工程、组织或公共任务需要启动，但实际现场状况、资源障碍和利益相关者认知尚不清楚时使用：先进行直接现场勘察，核实问题与约束，再形成可共享的问题描述，说明行动依据和已取得的支持，最后组织相关人员作出共同承诺。依据《尼希米记》2:11–18，并以《民数记》13:1–33、14:1–10；比较《申命记》22:8作比较；夜间勘察和暂不公开计划属于特定叙事情境，不构成普遍保密原则。
 source_book: 《圣经》
 source_chapter: 《尼希米记》2:11–18；比较《民数记》13:1–33、14:1–10
 tags: [bible, nehemiah, field-reconnaissance, project-initiation, diagnosis, mobilization]
@@ -34,6 +34,18 @@ related_skills: [cangjie-bible-project-continuity-under-threat, cangjie-bible-de
 - 群体传播：检查报告是否把可观察事实与情绪化推断混在一起，以及多数意见是否压制了可核查的异议。
 
 《民数记》13–14章是特定盟约叙事，文本把不同探子的判断置于信仰和共同体忠诚的神学框架中。现代应用只提炼事实与推断分层的认识论纪律，不以“信心不足”否定合理风险，也不把少数意见自动当作正确结论。
+
+
+### 比较文本：《申命记》22:8的事前安全设计
+
+该条规定建造新房时，应在房顶周围设置栏杆，避免有人从屋顶跌落，使房主承担流血责任。它把安全责任前置到建造阶段，要求在事故发生前识别可预见危险，并通过物理防护降低风险。
+
+该段补充本卡的**现场勘察与安全设计衔接**：
+- 勘察不只记录当前损坏和资源障碍，也要识别项目完成后可能出现的使用风险。
+- 对可预见、可通过设计降低的危险，优先在施工或部署前设置防护措施。
+- 将安全责任、验收标准和维护责任纳入项目方案，不能把事故后追责当作主要控制手段。
+
+该条处于古代房屋屋顶使用情境，不能替代现代建筑规范、工程计算或职业安全标准；现代应用须由合格专业人员依据现行法规完成风险评估。
 
 ## I — 方法论骨架
 
@@ -84,9 +96,9 @@ related_skills: [cangjie-bible-project-continuity-under-threat, cangjie-bible-de
 
 ## 审计信息
 
-- **原文锚点**：WLC，《尼希米记》2:11–18；比较《民数记》13:1–33、14:1–10。
+- **原文锚点**：WLC，《尼希米记》2:11–18；比较《民数记》13:1–33、14:1–10、《申命记》22:8。
 - **原文可核范围**：2:11–12抵达与暂不公开计划；2:13–15实地勘察及路线障碍；2:16说明尚未告知相关群体；2:17–18提出问题、说明支持并形成集体行动回应。
 - **来源层级**：现场查看、发现道路／废墟障碍、随后向相关人员说明问题并提出重建，为叙事直接支持；现场勘察记录、事实分层、资源状态表、共同问题定义及启动决议，为现代操作化。
-- **底本入口**：WLC《尼希米记》2章 https://ebible.org/hebwlc/NEH02.htm；《民数记》13章 https://ebible.org/hebwlc/NUM13.htm；14章 https://ebible.org/hebwlc/NUM14.htm；NET Bible《尼希米记》2章 https://classic.net.bible.org/bible.php?book=Neh&chapter=2&mode=print&theme=false。
+- **底本入口**：WLC《申命记》22章 https://ebible.org/hebwlc/DEU22.htm；《尼希米记》2章 https://ebible.org/hebwlc/NEH02.htm；《民数记》13章 https://ebible.org/hebwlc/NUM13.htm；14章 https://ebible.org/hebwlc/NUM14.htm；NET Bible《尼希米记》2章 https://classic.net.bible.org/bible.php?book=Neh&chapter=2&mode=print&theme=false。
 - **研究辅助**：Cambridge Bible for Schools and Colleges, Nehemiah 2:11–20 https://biblehub.com/commentaries/cambridge/nehemiah/2.htm；Moody Bible Commentary, Nehemiah 2 https://www.raptureofchurch.com/MoodyBibleCommentary/OldTestament/Nehemiah.htm。
 - **蒸馏日期**：2027-01-02
