@@ -41,7 +41,7 @@
 | 28 | `cangjie-bible-public-reading-and-comprehension` | 公共文本学习与理解确认：共读、解释、理解、行动与共享 | 《尼希米记》8:1–12；比较《申命记》31:9–13、《列王纪下》22:8–23:3 | 公共阅读、理解确认、周期复习与制度回应 |
 | 29 | `cangjie-bible-low-risk-trial-negotiation` | 受限条件下的低风险试行谈判：提出边界、识别风险、用试行争取空间 | 《但以理书》1:8–16 | 叙事中的原则边界、替代方案与短期试行 |
 | 30 | `cangjie-bible-textual-record-and-restoration` | 重要文本的记录与复原：从口述转写到毁损后的重新形成 | 《耶利米书》36:1–32 | 先知叙事中的记录、传播、毁损与复原 |
-| 31 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 权力不对等下的高风险倡议：准备支持、选择时机、分阶段提出请求 | 《以斯帖记》4:12–17；5:1–8；7:1–6 | 宫廷叙事中的高风险倡议与分阶段沟通 |
+| 31 | `cangjie-bible-high-risk-advocacy-and-staged-disclosure` | 权力不对等下的高风险倡议：准备支持、选择时机、分阶段提出请求 | 《以斯帖记》4:12–17；5:1–8；7:1–6；比较《腓利门书》8–21 | 高风险倡议、第三方代言、关系重新定位与责任分担 |
 | 32 | `cangjie-bible-cross-boundary-emergency-care` | 跨边界的即时救助与持续照护：从发现伤害到确保后续照料 | 《路加福音》10:30–37 | 比喻中的即时救助、转介与持续照护 |
 | 33 | `cangjie-bible-project-continuity-under-threat` | 威胁下的项目连续性：风险监测、职责分配、统一警报与任务恢复 | 《尼希米记》4:7–23 | 历史叙事中的工程风险管理与任务连续性 |
 | 34 | `cangjie-bible-persistent-action-under-uncertainty` | 不确定条件下持续行动：不要等待完美时机 | 《传道书》11:3–6 | 智慧文学中的认知限度、及时行动与持续劳作 |
