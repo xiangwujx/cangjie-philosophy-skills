@@ -59,6 +59,22 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 **现代应用边界：**19:19的“以其所图待之”属于古代盟约法律中的制裁安排，不能移植为现代组织或司法中的自动对等惩罚。现代应用只提炼对证言真实性、恶意指控和调查者独立性的审查；任何处罚均须依据现行法律、证据标准和正当程序。
 
+
+
+### 比较文本：《提摩太前书》5:19–21对领导者问责与无偏裁决的补充
+
+《提摩太前书》5:19–21把多证人要求用于教会长老的指控处理，并紧接着要求对持续犯罪者在众人面前责备，同时要求执行者不存偏见、不偏私：
+
+- **5:19**：不得轻易接纳针对长老的指控，除非有两名或三名证人作为依据。
+- **5:20**：对持续犯罪者作公开责备，使其他人受到警戒。
+- **5:21**：要求处理者在上帝、基督和天使面前谨慎遵守，不存偏见、不偏私。
+
+该段补充本卡的**权力职位双向约束**：职位较高者不应因权力或敌意而成为未经充分证据指控的对象；职位较高者也不能因身份而免于经核实后的问责。调查者必须同时防止恶意指控与对有权者的偏袒。
+
+**释义争议：**5:19希腊文短语 ἐπὶ δύο ἢ τριῶν μαρτύρων 可理解为指控须以两三名证人为依据，也有解释强调在两三名证人面前受理。近年研究指出，该句与《申命记》17:6、19:15的法律用语有明显关联，但具体程序含义仍需谨慎处理。本卡采用“指控须有两三名证人依据”的较常见理解，同时标明解释争议。
+
+该段的公开责备属于早期教会共同体纪律语境，不可直接移植为现代组织的公开羞辱或未经隐私审查的披露程序；现代问责须遵守适用法律、保密义务和正当程序。
+
 ## I — 方法论骨架
 
 **严重指控不能仅凭传闻处理；先查证，再达到文本规定的证据门槛；地方无法裁决的疑难事项，提交具有制度权限的裁判者。**
@@ -138,14 +154,14 @@ related_skills: [cangjie-bible-hear-both-sides-before-judgment, cangjie-bible-de
 
 ## 审计信息
 
-- **原文锚点**：WLC，《申命记》17:2–13；比较文本《申命记》19:15–21、《民数记》35:9–34、《出埃及记》23:1–9。
+- **原文锚点**：WLC，《申命记》17:2–13；比较文本《申命记》19:15–21、《提摩太前书》5:19–21、《民数记》35:9–34、《出埃及记》23:1–9。
 - **原文可核范围**：希伯来文数字底本；重点核对《申命记》17:4、17:6–11及17:12–13的连续程序，并以《民数记》35:9–34补充审判前庇护和故意／非故意区分。
 - **来源层级**：调查、多证人门槛、疑难上送和裁判执行来自文本；现代独立调查、利益回避、申诉与纠错是当代程序正义的操作化补充，不归为原文明确规定。
 - **底本入口**：https://www.openbible.com/wlc/deuteronomy/17.htm
-- **比较文本**：《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
+- **比较文本**：《申命记》19:15–21 https://new.mechon-mamre.org/p/pt/pt0519.htm；《提摩太前书》5:19–21（SBLGNT）https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；《民数记》35:9–34 https://www.sefaria.org/Numbers.35.9-34
 - **司法证言与公正伦理比较**：https://www.biblegateway.com/passage/?search=Exodus+23%3A1-9&version=WLC
 - **辅助核对**：https://www.blueletterbible.org/wlc/deu/17/8/s_170008
-- **蒸馏日期**：2027-01-02
+- **释义争议研究**：S. Krauter, “1 Tim 5:19‒21: The Beginnings of Ecclesiastical Disciplinary Law?”（2026），讨论 ἐπὶ δύο ἢ τριῶν μαρτύρων 的两种主要理解及其与《申命记》17、19章的关系：https://www.degruyterbrill.com/document/doi/10.1515/zrgk-2026-0008/html。\n- **蒸馏日期**：2027-01-02
 - **比较文本**：WLC《申命记》16:18–20 https://www.biblegateway.com/passage/?search=Deuteronomy+16%3A18-20&version=WLC；NET Bible注释 https://classic.net.bible.org/passage.php/passage.php?passage=Deu+16%3A18-20。
 - **比较文本**：WLC《列王纪上》21:1–16 https://www.biblegateway.com/passage/?search=1+Kings+21&version=WLC；NET Bible https://classic.net.bible.org/passage.php?passage=1Ki+21%3A1-16。
 - **研究辅助**：Stephen C. Russell, “The Hierarchy of Estates in Land and Naboth’s Vineyard,” *Journal for the Study of the Old Testament* 38.4 (2014), 453–469 https://journals.sagepub.com/doi/full/10.1177/0309089214536489；关于司法程序失灵的案例研究 https://scripturecentral.org/archive/books/book-chapter/judicial-proceduresinbiblicaltimes。
