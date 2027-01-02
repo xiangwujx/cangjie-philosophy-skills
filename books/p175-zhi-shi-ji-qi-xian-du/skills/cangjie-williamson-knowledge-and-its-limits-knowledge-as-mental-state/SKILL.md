@@ -9,6 +9,7 @@ provenance: author-thesis
 application_type: epistemological-framework
 tags: [williamson, knowledge, mental-state, externalism, factivity]
 related_skills: [cangjie-williamson-knowledge-and-its-limits-knowledge-first, cangjie-williamson-knowledge-and-its-limits-evidence-as-knowledge]
+---
 # 知识是一种事实性的、世界关联的心理状态
 
 ## R — 原著依据
