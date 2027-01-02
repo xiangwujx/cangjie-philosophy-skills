@@ -9,6 +9,7 @@ provenance: author-method
 application_type: project-level-transfer
 tags: [merleau-ponty, phenomenology, return-to-phenomena, perception]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-double-critique, cangjie-merleau-ponty-phenomenology-of-perception-phenomenal-field, cangjie-merleau-ponty-phenomenology-of-perception-source-anchor-discipline]
+---
 # 重新学会看世界：回到反思前的经验
 
 ## R — 原著依据
