@@ -4,6 +4,7 @@ description: |
   用于项目级防止把补充、痕迹或延异变成解释一切的万能钥匙。要求每次应用明确文本证据、适用条件和反例边界；它是对解构式分析的质量控制，不是德里达在本书中提出的独立方法。
 source_book: 雅克·德里达《论文字学》
 source_chapter: Project-level methodological safeguard; related to Part II, Chapter II, pp.203–234
+source_edition: Les Éditions de Minuit, 1967 (work publication); text consulted via complete French scan bearing printing date 15 January 1974; third-party hosting, authorization not confirmed
 provenance: project_methodological_guardrail
 tags: [derrida, methodology, scope-control, cangjie]
 related_skills: [cangjie-derrida-of-grammatology-logic-of-supplement, cangjie-derrida-of-grammatology-trace, cangjie-derrida-of-grammatology-off-track-reading]
