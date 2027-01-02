@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-enlightenment-failure
 description: |
   当需要解释现代道德规则为何难以获得共同、理性的辩护时，使用麦金太尔对启蒙道德辩护计划的历史诊断。重点检查目的论人性观被移除后，道德规则与人的目的之间如何失去结构联系；不得将其简化成“事实不能推出应当”。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapters 4–6, “The Predecessor Culture and the Enlightenment Project”; “Why the Enlightenment Project of Justifying Morality Had to Fail”; “Some Consequences of the Failure of the Enlightenment Project”
 provenance: author_argument
 tags: [macintyre, enlightenment, teleology, moral-justification, cangjie]
