@@ -7,6 +7,7 @@ source_chapter: "项目级工具；参考§2、§3"
 provenance: project-tool
 tags: [gert-project, law, religion, custom, cangjie]
 related_skills: [cangjie-gert-definition-of-morality-public-system-test, cangjie-gert-definition-of-morality-two-senses-split, cangjie-gert-definition-of-morality-harm-to-others-scope]
+---
 
 # 区分道德、法律、宗教与习俗
 
