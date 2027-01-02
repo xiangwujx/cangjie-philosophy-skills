@@ -5,6 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der praktischen Vernunft（《实践理性批判》）
 source_chapter: Book I, Analytic, Chapter II: Table of the Categories of Freedom; Of the Typic of Pure Practical Judgement
 tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, philosophy]
+related_skills: []
 ---
 
 # 自由范畴与纯粹实践判断的类型法
@@ -18,6 +19,10 @@ tags: [kant, critique-of-practical-reason, ethics, practical-reason, cangjie, ph
 ## I — 方法论骨架
 
 在应用道德原则时，以普遍自然法则的形式作判断类型，同时保持道德法则与自然因果法则的层次差异。
+
+## A1 — 原著中的论证线索
+
+在类型法中，康德把自然法则的普遍形式用作检验准则的类比：行动者设想自己的准则如同自然法则普遍有效，再判断是否出现无法思考或无法意愿的矛盾。自然法则在此是判断类型，不是道德法则的经验来源。（依据所列原著章节作结构化转述，不是逐字引文。）
 
 ## A2 — 触发场景
 
