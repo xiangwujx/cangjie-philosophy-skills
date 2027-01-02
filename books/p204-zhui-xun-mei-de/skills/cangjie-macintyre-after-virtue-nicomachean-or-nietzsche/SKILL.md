@@ -3,6 +3,7 @@ name: cangjie-macintyre-after-virtue-nicomachean-or-nietzsche
 description: |
   当需要比较尼采对现代道德的谱系学批判与亚里士多德美德传统的解释力时使用。它是《追寻美德》第9章的理论转折结构，不是现实决策中强迫二选一、排除所有中间方案的工具。
 source_book: 阿拉斯代尔·麦金太尔《追寻美德》
+source_edition: University of Notre Dame Press, 3rd edition, 2007 (project baseline); 1981 first edition and 1984 second edition retained for edition comparison
 source_chapter: Chapter 9, “Nietzsche or Aristotle?”
 provenance: author_argument
 tags: [macintyre, aristotle, nietzsche, tradition, cangjie]
