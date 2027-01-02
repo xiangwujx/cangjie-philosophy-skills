@@ -9,6 +9,7 @@ provenance: project-tool
 application_type: source-management-tool
 tags: [merleau-ponty, citation, edition-control, translation]
 related_skills: [cangjie-merleau-ponty-phenomenology-of-perception-unfinished-work-note, cangjie-merleau-ponty-phenomenology-of-perception-relearn-to-see]
+---
 # 按版本、部章和页码定位
 
 ## R — 来源依据
