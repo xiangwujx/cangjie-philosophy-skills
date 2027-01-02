@@ -7,6 +7,7 @@ source_chapter: "项目级工具；参考《心境》《亚伯拉罕颂》与三
 provenance: project-tool
 tags: [kierkegaard-project, narrative, argument, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-four-versions, cangjie-kierkegaard-fear-and-trembling-abraham-story, cangjie-kierkegaard-fear-and-trembling-pseudonym-distance]
+---
 
 # 故事、概念与论证分层
 
