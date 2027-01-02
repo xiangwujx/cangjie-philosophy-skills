@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-textbook-position
 description: |
   用于项目级阅读《简明语言哲学》的混合编排结构：同时沿哲学家线索和核心问题线索理解全书。可讨论它对分析哲学、语言学及其他哲学传统的介绍，但不能将“会通两大传统”说成作者明确提出的方法。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 全书结构；出版社内容简介
 provenance: project_reading_tool
 tags: [chenjiaying, reading-method, philosophy-of-language, cangjie]
