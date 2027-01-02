@@ -3,7 +3,7 @@ name: cangjie-bible-prophetic-justice-audit
 description: |
   当某种宗教、道德或公共身份宣称与现实行为可能不一致时使用：先识别礼仪／身份主张，再检查司法公正、弱者处境与权力行为，最后提出可观察的纠正要求。源自《阿摩司书》5:21–24、《以赛亚书》1:10–17、《弥迦书》6:6–8 的先知性论证结构；不适用于把所有宗教仪式一概判为虚伪的场景。
 source_book: 《圣经》
-source_chapter: 《阿摩司书》1:3–2:16、5:21–24、8:4–7；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；《何西阿书》4:1–6、6:4–6；《俄巴底亚书》1:10–14；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
+source_chapter: 《阿摩司书》1:3–2:16、5:21–24、8:4–7；《以赛亚书》1:10–17、58:1–12；《弥迦书》6:6–8；《何西阿书》4:1–6、6:4–6；《俄巴底亚书》1:10–14；《约拿书》4:1–11；比较《诗篇》82:1–8、《撒迦利亚书》7:8–14、《玛拉基书》3:5
 tags: [bible, prophets, justice, ethics, public-practice]
 related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, cangjie-bible-status-bias-audit, cangjie-bible-periodic-debt-release-and-land-restoration, cangjie-bible-public-grievance-and-restitution-process]
 ---
@@ -32,6 +32,15 @@ related_skills: [cangjie-bible-daily-economic-safeguards-and-gleaning-access, ca
 
 **边界**：列国判词属于古代先知对战争和国家暴行的审判修辞，不是现代国际法条文，也不授权对当代民族、国家或群体作集体惩罚。
 
+
+
+### 比较文本：《约拿书》4:1–11的怜悯范围与自我审查
+
+约拿因上主怜悯尼尼微而愤怒，随后上主以一夜长成又枯萎的植物追问约拿：他为何珍惜自己没有劳作的植物，却不愿上主怜悯城中众多居民和牲畜。结尾没有记载约拿是否改变立场，而把问题留给读者。
+
+该段补充本卡的**怜悯范围检查**：在评价他者行为时，检查自己是否只愿意对本群体适用宽恕和怜悯，却对外群体坚持更严厉标准；也要检查自己是否把他人的生命和处境降为无关紧要的工具。
+
+**边界**：这是先知故事中的神学反问，不是要求受害者必须与加害者和解，也不取消公义、保护和责任追究。
 
 ### 比较文本：《俄巴底亚书》1:10–14的灾难中邻舍责任
 
