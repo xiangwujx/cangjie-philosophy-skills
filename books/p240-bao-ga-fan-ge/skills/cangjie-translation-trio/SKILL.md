@@ -5,7 +5,7 @@ description: |
 source_book: Bhagavadgītā / 《薄伽梵歌》
 source_chapter: editions and Chinese translations
 tags: [gita, translation, edition, project-tool, cangjie]
-related_skills: [cangjie-anchor-gita, cangjie-no-sanskrit-read, cangjie-three-paths]
+related_skills: [cangjie-anchor-gita, cangjie-sanskrit-evidence-scope, cangjie-three-paths]
 ---
 
 # 中文译本参校：身份、底本与关键术语
@@ -61,7 +61,7 @@ related_skills: [cangjie-anchor-gita, cangjie-no-sanskrit-read, cangjie-three-pa
 ## 相关 Skills
 
 - `cangjie-anchor-gita`
-- `cangjie-no-sanskrit-read`
+- `cangjie-sanskrit-evidence-scope`
 
 ## 审计信息
 
