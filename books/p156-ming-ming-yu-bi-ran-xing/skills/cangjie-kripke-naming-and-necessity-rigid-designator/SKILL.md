@@ -7,6 +7,7 @@ source_chapter: "讲演一；讲演三"
 provenance: author-concept
 tags: [kripke, rigid-designator, modality, cangjie]
 related_skills: [cangjie-kripke-naming-and-necessity-possible-world-check, cangjie-kripke-naming-and-necessity-reference-fixing, cangjie-kripke-naming-and-necessity-description-not-definition]
+---
 
 # 刚性指示词：对象存在时，名称始终指向同一对象
 
