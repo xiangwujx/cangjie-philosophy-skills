@@ -4,6 +4,8 @@ description: |
   当「解构」被理解为随便否定、破坏、唱反调时使用：解构核——把解构还原为对条件的重述；判据是「一条被误读的解构＋一条准确表述」。适用于学术介绍、理论课、宣传口径、批评写作。不适用于须依审查口径表述的事项（按审查口径）。英文触发： deconstruction is not destruction.
 source_book: 雅克·德里达《声音与现象》
 source_chapter: 四·第四层；一·Read
+source_edition: PUF, 1967 (original bibliographic anchor); 1993 PUF Quadrige text consulted via third-party OCR, authorization not verified; David B. Allison English translation, Northwestern University Press, 1973 (supplementary); 2026 PUF Quadrige Poche new edition (not page-collated)
+provenance: project_interpretive_tool
 tags: [derrida, method, cangjie]
 related_skills: [cangjie-derrida-voice-and-phenomenon-deconstruct-from-inside, cangjie-derrida-voice-and-phenomenon-three-books-division, cangjie-derrida-voice-and-phenomenon-presence-metaphysics]
 ---
