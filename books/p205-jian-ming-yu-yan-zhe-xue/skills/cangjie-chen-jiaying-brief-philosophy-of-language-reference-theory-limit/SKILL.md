@@ -3,6 +3,7 @@ name: cangjie-chen-jiaying-brief-philosophy-of-language-reference-theory-limit
 description: |
   当解释一个表达式时，需要区分它所指的对象与它呈现对象的方式时使用。结合指称论与弗雷格的涵义／指称区分，避免把意义简单等同于对象；适用于专名、描述语、同指异义和翻译辨析。
 source_book: 陈嘉映《简明语言哲学》
+source_edition: Renmin University of China Press, 2013 (project baseline; rewritten from the 2003 Peking University Press edition); 2023 Commercial Press and 2026 Guangxi Normal University Press editions retained as bibliographic and contents references, not page-collated
 source_chapter: 第3章§2；第5章§2
 provenance: author_conceptual_resource
 tags: [chenjiaying, reference, sense, frege, cangjie]
