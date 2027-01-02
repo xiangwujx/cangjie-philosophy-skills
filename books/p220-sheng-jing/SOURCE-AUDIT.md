@@ -1137,3 +1137,15 @@
 - **历史与伦理边界**：本段处于古代家庭秩序和奴隶制社会语境，包含特定性别角色分工及对奴隶的顺服要求。不得把这些社会安排当作现代普遍规范，不得据此为性别不平等、家庭支配或奴隶制辩护。现代应用仅限自愿、平等、无胁迫关系中的经验分享、榜样示范和实践指导，并保障学习者自主权与安全。
 - **原文与研究核对**：SBLGNT《提多书》2:1–10 https://thekoinebible.com/text/sblgnt/titus/02.html；NET Bible《提多书》2:1–10及注释 https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/tit.pdf；希腊文与译文对照 https://www.biblegateway.com/passage/?search=Titus+2&version=SBLGNT%3BNIV。
 - **结论**：补充现有规范记忆与代际传递卡的榜样示范和实践指导维度，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《启示录》2:1–7以弗所教会的集体自检与实践恢复筛查（2027-01-02）
+
+本轮核对 SBLGNT《启示录》2:1–7，将其作为 `cangjie-bible-personal-responsibility-and-repentance` 的比较文本，不新增独立Skill。
+
+- **文本结构**：2:2–3先确认以弗所教会的劳苦、忍耐、辨别虚假使徒和持续坚持；2:4指出其离弃起初的爱；2:5要求记念自己从何处坠落、悔改并恢复起初的行为；2:6再次指出其仍有值得肯定的辨别；2:7要求听取对众教会的劝告。
+- **方法补充**：评价共同体时，既要如实承认其已履行的责任和有效实践，也要指出当前偏离；纠正应回顾共同体原先承诺的核心价值与实践，承认偏离，形成可验证的恢复行动，并在后续复核中检查是否真正改进。
+- **与既有Skill的关系**：《以西结书》18章主要处理个人行为责任、代际归责和个人行为转变；《启示录》2:1–7以教会整体为对象，呈现“确认已有实践—指出偏离—回顾起点—悔改—恢复行动”的集体纠错结构。它补充了责任判断的组织层面，不与个人责任判断混同。
+- **解释边界**：“起初的爱”可涉及对基督的爱、共同体成员之间的爱或两者的关联，不锁定为单一现代管理指标；“灯台”属于启示文学意象，不等同现代组织牌照、法人资格或具体处分制度。本段针对特定教会的启示性劝告，不作为现代组织绩效考核标准；现代应用只提炼共同体回顾、诊断、纠正和恢复实践的结构。
+- **原文与研究核对**：SBLGNT《启示录》2:1–7 https://www.biblegateway.com/passage/?search=Revelation+2%3A1-7&version=SBLGNT；NET Bible注释 https://classic.net.bible.org/passage.php/xml/passage.php?mode=print&passage=rev+2%3A1-7；希腊文与逐节译文 https://thekoinebible.com/text/sblgnt/revelation/02.html。
+- **结论**：补充现有个人责任与行为转变卡的集体层面比较结构，不新增Skill；P220仍为35张文本方法卡、4张项目级研究工具。
