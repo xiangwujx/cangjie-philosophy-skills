@@ -9,6 +9,7 @@ provenance: author-concept
 application_type: project-level-transfer
 tags: [laozi, wuwei, governance, non-coercion]
 related_skills: [cangjie-laozi-daodejing-being-nonbeing, cangjie-laozi-daodejing-water-goodness, cangjie-laozi-daodejing-know-when-enough]
+---
 # 无为：减少强制性造作，让万物自化
 
 ## R — 原典依据
