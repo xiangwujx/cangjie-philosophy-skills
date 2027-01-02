@@ -3,6 +3,7 @@ name: cangjie-whitehead-process-and-reality-creative-advance
 description: |
   当一个过程只是重复既有形式，或把任何变化都称作进步时使用：创造性进展核——区分新颖性、合成结果和价值改善，追踪多如何形成新的统一体。适用于创新分析、文化生产、组织学习和理论研究。英文触发： creativity and creative advance.
 source_book: 阿尔弗雷德·诺思·怀特海《过程与实在》
+source_edition: 1929 Macmillan original (text consulted via 1960 fifth-printing scan); 1978 Corrected Edition (Griffin and Sherburne) as citation reference; Li Bulou Chinese translation, Commercial Press, 2011
 source_chapter: Part I, Chapter II, Section II；Part I, Chapter III, Section III；原版印刷页31–32、53
 provenance: author_concept_with_project_application
 tags: [whitehead, creativity, novelty, cangjie]
