@@ -1006,3 +1006,15 @@
 - **解释边界**：19:19“以其所图待之”是古代盟约法律的具体制裁安排，不移植为现代组织或司法中的自动对等惩罚。现代应用只提炼证言真实性与恶意指控的核查要求；处分必须依据现行法律、证据标准和正当程序。
 - **原文与研究核对**：Mechon-Mamre《申命记》19章希伯来文与英译 https://new.mechon-mamre.org/p/pt/pt0519.htm；NET Bible《申命记》19:15–21 https://www.biblegateway.com/passage/?search=Deuteronomy+19%3A15-21&version=NET%3BLEB；Peter Pett, *Commentary on the Bible*, Deuteronomy 19:15–21 https://www.bibliaplus.org/en/commentaries/138/peter-petts-commentary-on-the-bible/deuteronomy/19/15-21；Jewish Theological Seminary, “A Diligent Inquiry” https://www.jtsa.edu/torah/a-diligent-inquiry/。
 - **结论**：不新增Skill；将《申命记》19:15–21补入司法证据与疑难上送卡，P220仍为35张文本方法卡、4张项目级研究工具。
+
+
+### 《提摩太前书》5:19–21领导者指控门槛与无偏问责筛查（2027-01-02）
+
+本轮核对 SBLGNT《提摩太前书》5:19–21，将其作为 `cangjie-bible-judicial-evidence-and-escalation` 的比较文本，不新增独立Skill。
+
+- **文本观察**：5:19要求针对长老的指控须有两名或三名证人作为依据；5:20要求对持续犯罪者在众人面前责备；5:21要求执行者不存偏见、不偏私。
+- **方法补充**：该段呈现职位较高者的双向约束：防止其遭受证据不足的恶意指控，也防止其凭职位逃避经核实后的问责。裁决者自身须受无偏原则约束。
+- **释义边界**：5:19的希腊短语 `ἐπὶ δύο ἢ τριῶν μαρτύρων` 对程序含义存在讨论：常见理解是指控须以两三名证人为依据，也有解释强调在两三名证人面前受理。S. Krauter 2026年研究讨论了这两种理解，并指出该语句与《申命记》17:6、19:15的法律用语关系。当前方法卡采用“以两三名证人为依据”的常见理解，但保留争议说明。
+- **应用边界**：本段属于早期教会纪律语境；公开责备不能直接转化为现代组织的公开羞辱或不受隐私约束的信息披露。现代调查、处分和领导者问责仍须遵守适用法律、保密义务和正当程序。
+- **原文与研究核对**：SBLGNT《提摩太前书》5:19–21 https://www.biblegateway.com/passage/?search=1+Timothy+5%3A19-21&version=SBLGNT；S. Krauter, “1 Tim 5:19‒21: The Beginnings of Ecclesiastical Disciplinary Law?”（2026）https://www.degruyterbrill.com/document/doi/10.1515/zrgk-2026-0008/html；UBS Helps for Translators, 1 Timothy 5:19–20 https://tips.translation.bible/tip_source/arichea-hatton-ubs-helps-for-translators-1995/page/9/。
+- **结论**：不新增Skill；将《提摩太前书》5:19–21补入司法证据与疑难上送卡，强化对权力职位的双向约束与裁决者无偏要求。P220仍为35张文本方法卡、4张项目级研究工具。
