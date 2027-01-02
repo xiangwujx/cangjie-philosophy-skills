@@ -5,6 +5,7 @@ description: |
 source_book: G. W. F. Hegel, Vorlesungen über die Ästhetik（Osmaston 英译本 The Philosophy of Fine Art, vols. I–IV）
 source_chapter: 《美术哲学》第二卷三种艺术类型及第三、四卷艺术门类史。
 tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
+related_skills: [historical-development-of-art-forms, symbolic-art-form, classical-art-form]
 ---
 
 # 艺术史解释与文明语境审查
@@ -18,6 +19,10 @@ tags: [hegel, aesthetics, philosophy-of-art, cangjie, cross-book]
 ## I — 方法论骨架
 
 先分别重建两套理论的核心问题和概念，再比较它们解释对象、论证层级及适用边界。
+
+## A1 — 原著中的应用
+
+将象征型、古典型、浪漫型框架用于比较不同文明的艺术材料，分别记录黑格尔原有的历史分期、材料范围和阶段判断，再检验连续性、并存性及跨文明交互是否构成反例。
 
 ## A2 — 触发场景
 
