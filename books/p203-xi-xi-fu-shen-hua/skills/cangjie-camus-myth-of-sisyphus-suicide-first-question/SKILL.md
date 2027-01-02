@@ -3,6 +3,7 @@ name: cangjie-camus-myth-of-sisyphus-suicide-first-question
 description: |
   当研究者需要辨认加缪《西西弗神话》的根本问题，并检验“荒诞是否必然推出自杀”时使用。核心是把生存问题放在形而上学争论之前，追踪论证与行动之间的一致性；这是一项哲学问题定位资源，不是现实人生决策或自伤行为建议。
 source_book: 阿尔贝·加缪《西西弗神话》
+source_edition: Gallimard, 1942 (first-edition bibliographic anchor); Faded Page searchable French text consulted, which includes postwar additions; not collated against a complete 1942 first-edition facsimile
 source_chapter: Part I, Un raisonnement absurde, “L'absurde et le suicide”
 provenance: author_argument
 tags: [camus, absurd, philosophical-question, cangjie]
