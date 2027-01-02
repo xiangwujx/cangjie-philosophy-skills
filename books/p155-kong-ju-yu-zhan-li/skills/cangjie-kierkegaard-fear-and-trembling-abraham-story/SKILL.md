@@ -7,6 +7,7 @@ source_chapter: "心境；《亚伯拉罕颂》；问题一至三"
 provenance: author-concept
 tags: [kierkegaard, abraham, faith, cangjie]
 related_skills: [cangjie-kierkegaard-fear-and-trembling-suspension-of-ethics, cangjie-kierkegaard-fear-and-trembling-knight-of-faith, cangjie-kierkegaard-fear-and-trembling-silence-of-faith]
+---
 
 # 亚伯拉罕：信仰悖论的核心案例
 
