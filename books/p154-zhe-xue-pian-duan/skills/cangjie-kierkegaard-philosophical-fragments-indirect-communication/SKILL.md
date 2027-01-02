@@ -7,6 +7,7 @@ source_chapter: "项目级工具；参考序言及第一至五章的对话形式
 provenance: project-tool
 tags: [kierkegaard, communication, project-tool, cangjie]
 related_skills: [cangjie-kierkegaard-philosophical-fragments-pseudonym-device, cangjie-kierkegaard-philosophical-fragments-paradox-as-passion, cangjie-kierkegaard-philosophical-fragments-two-modes-of-truth]
+---
 
 # 用问题与思想实验呈现论证，不替读者作判断
 
